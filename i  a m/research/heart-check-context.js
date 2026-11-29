@@ -19,16 +19,14 @@
   // A scan iframe cannot isolate itself inside an ordinary portal document.
   // Promote before camera access or SDK startup, including on a fresh visit.
   if (window.top !== window && !window.crossOriginIsolated) {
-    try {
-      sessionStorage.setItem(intentKey, JSON.stringify({
-        href: location.href, at: Date.now(), fullscreen: resumeFullscreen,
-      }));
-    } catch { /* Isolation recovery also works when storage is unavailable. */ }
-    try {
-      context.redirecting = true;
-      window.top.location.replace(location.href);
-      return;
-    } catch { context.redirecting = false; }
+    context.redirecting = true;
+    const recover = () => {
+      void window.HeartCheckNavigation.navigate(location.href);
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', recover, { once: true });
+    } else recover();
+    return;
   }
 
   try {

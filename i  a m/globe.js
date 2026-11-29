@@ -673,6 +673,10 @@ function loadMainHomepage() {
     return;
   }
 
+  if (/\/(?:heart-check|research)\.php$/.test(nextUrl.pathname) && window.HeartCheckNavigation) {
+    void window.HeartCheckNavigation.navigate(nextUrl.href);
+    return;
+  }
   window.location.href = nextUrl.href;
 }
 

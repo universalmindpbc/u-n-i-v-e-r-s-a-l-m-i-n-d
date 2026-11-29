@@ -69,3 +69,9 @@ The ordinary portal uses nested documents to retain its fullscreen owner. Its to
 `heart-check-context.js` promotes an unisolated embedded scan to its same-origin top-level URL before camera access. Query parameters and the current tab's check-in state survive. An already isolated study iframe stays embedded. `research.php?study=1` retains study behavior; other legacy scan links redirect to `heart-check.php`.
 
 The camera check verifies isolation first. A fullscreen intent is carried for at most one minute across this handoff. Once camera permission resolves, a visitor who was in fullscreen can use Resume full screen. This always requires an explicit click and never retries fullscreen automatically during a browser permission prompt.
+
+## Fullscreen handoff ordering
+
+The check-in now calls `HeartCheckNavigation.navigate` before loading the scan document. This waits for the fullscreen owner to exit, allows its animation to settle, pauses outgoing media, then navigates the top-level page directly. It avoids an intermediate Heart Check iframe and prevents the isolation process switch from overlapping the old fullscreen window teardown. Existing embedded scan links use the same ordered handoff as a fallback after DOM readiness.
+
+A failed fullscreen exit keeps the existing document and exposes a retry link. Already isolated study frames retain their study owner. Automated tests model delayed standard and prefixed fullscreen exits; native Safari behavior remains part of user proofing.

@@ -15,7 +15,8 @@ header('X-Robots-Tag: noindex, nofollow');
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <script src="research/heart-check-context.js?v=20261129-1"></script>
+    <script src="research/heart-check-navigation.js?v=171b5add584c"></script>
+    <script src="research/heart-check-context.js?v=765e318a2e27"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="Optional Universal Mind Heart Check for the I AM experience.">
