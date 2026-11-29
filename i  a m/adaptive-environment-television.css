@@ -3399,8 +3399,8 @@ body.television-page-view-open .brand {
 }
 
 body.television-page-view-open .global-nav-trigger {
-  width: clamp(340px, 40vw, 820px);
-  height: clamp(68px, 5vw, 104px);
+  width: clamp(64px, 4.35vw, 90px);
+  height: clamp(64px, 4.35vw, 90px);
 }
 
 body.television-page-view-open.nav-open .adaptive-television-page-view {

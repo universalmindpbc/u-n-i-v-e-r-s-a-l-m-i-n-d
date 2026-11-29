@@ -51,7 +51,8 @@ let shenCompositorActive = false;
 let shenCompositorLastFrameAt = 0;
 let loadingSequenceTimers = [];
 
-const FINAL_READING_HOLD_MS = 2200;
+const FINAL_READING_HOLD_MS = 3000;
+const FINAL_RESULT_TIMEOUT_MS = 5000;
 const SHEN_COMPOSITOR_FRAME_MS = 1000 / 24;
 
 function revealExistingBrand() {
@@ -77,8 +78,18 @@ function experienceUrl({ heartCheckCompleted = false } = {}) {
   return target.href;
 }
 
-function showStatus(message, { allowContinue = false } = {}) {
+function showStatus(message, { allowContinue = false, allowRetry = false } = {}) {
   status.replaceChildren(document.createTextNode(message));
+  if (allowRetry && !studyMode) {
+    const retry = document.createElement("a");
+    retry.href = window.location.href;
+    retry.textContent = "Try Heart Check again.";
+    retry.addEventListener("click", event => {
+      event.preventDefault();
+      void leaveHeartCheck({ retry: true });
+    });
+    status.append(document.createTextNode(" "), retry);
+  }
   if (allowContinue && !studyMode) {
     status.append(document.createTextNode(" "));
     const link = document.createElement("a");
@@ -378,7 +389,8 @@ function leaveHeartCheck(options) {
   leavingHeartCheck = (async () => {
     try {
       await releaseShen();
-      return await window.HeartCheckNavigation.navigate(experienceUrl(options));
+      const target = options?.retry ? window.location.href : experienceUrl(options);
+      return await window.HeartCheckNavigation.navigate(target);
     } finally {
       leavingHeartCheck = null;
     }
@@ -386,13 +398,40 @@ function leaveHeartCheck(options) {
   return leavingHeartCheck;
 }
 
+async function readFinalMeasurement(sdk) {
+  let stopped = false;
+  let deadline;
+  try {
+    return await Promise.race([
+      (async () => {
+        while (!stopped && sdk === shenaiSDK) {
+          const result = await sdk.getMeasurementResults();
+          if (stopped || sdk !== shenaiSDK) break;
+          if (normalizedHeartRate(result?.heart_rate_bpm) !== null) return result;
+          await wait(100);
+        }
+        throw new Error("The final heart-rate reading is unavailable.");
+      })(),
+      new Promise((_, reject) => {
+        deadline = window.setTimeout(() => reject(new Error("The final heart-rate reading is unavailable.")), FINAL_RESULT_TIMEOUT_MS);
+      }),
+    ]);
+  } finally {
+    stopped = true;
+    window.clearTimeout(deadline);
+  }
+}
+
 async function finishAndContinue() {
-  if (isFinishing) return;
+  if (isFinishing || !shenaiSDK) return;
   isFinishing = true;
+  const completedSdk = shenaiSDK;
+  // Return control to the native completion callback before reading or destroying its SDK.
+  await wait(0);
 
   if (studyMode) {
     try {
-      const values = studyValues(shenaiSDK?.getMeasurementResults?.());
+      const values = studyValues(await readFinalMeasurement(completedSdk));
       await releaseShen();
       await saveStudyScan(values);
     } catch (error) {
@@ -407,31 +446,37 @@ async function finishAndContinue() {
   let momentaryHeartRate = null;
   let displayHeartRate = null;
   try {
-    measurementResult = shenaiSDK?.getMeasurementResults?.() || null;
+    measurementResult = await readFinalMeasurement(completedSdk);
     momentaryHeartRate = Number(measurementResult?.heart_rate_bpm);
     displayHeartRate = normalizedHeartRate(momentaryHeartRate);
+    // Persist the final reading before SDK teardown or any network handoff.
+    storeCurrentCheckinHeartRate(displayHeartRate);
+  } catch {
+    await releaseShen();
+    stage.hidden = true;
+    stage.dataset.state = "error";
+    showStatus("Your final heart-rate reading was unavailable. Please try again or continue without measuring.", {
+      allowRetry: true,
+      allowContinue: true,
+    });
+    return;
   } finally {
     measurementResult = null;
   }
 
   await releaseShen();
   try {
-    if (displayHeartRate !== null) {
-      // The measured reading belongs to this tab even if inference handoff is unavailable.
-      storeCurrentCheckinHeartRate(displayHeartRate);
-      showFinalHeartRate(displayHeartRate);
-      await wait(FINAL_READING_HOLD_MS);
-      await handoffHeartCheckToHomepage(momentaryHeartRate, {
-        storage: sessionStorage,
-        fetchImpl: (...args) => fetch(...args),
-      });
-    }
+    showFinalHeartRate(displayHeartRate);
+    // Keep the reading visible throughout the hold, handoff and navigation settling interval.
+    await wait(FINAL_READING_HOLD_MS);
+    await handoffHeartCheckToHomepage(momentaryHeartRate, {
+      storage: sessionStorage,
+      fetchImpl: (...args) => fetch(...args),
+    });
   } finally {
     momentaryHeartRate = null;
     displayHeartRate = null;
-    clearFinalHeartRate();
   }
-  stage.dataset.state = "complete";
   await leaveHeartCheck({ heartCheckCompleted: true });
 }
 
@@ -450,6 +495,7 @@ async function requestShortTermToken() {
 }
 
 function initializeWithToken(token) {
+  const initializedSdk = shenaiSDK;
   return new Promise((resolve, reject) => {
     const settings = {
       measurementPreset: studyMode && studyMeasurementSeconds === 60 ? MeasurementPreset.ONE_MINUTE_ALL_METRICS : MeasurementPreset.QUICK_HR_MODE,
@@ -469,11 +515,13 @@ function initializeWithToken(token) {
       hideShenaiLogo: true,
       showTrialMetricLabels: false,
       eventCallback(event) {
+        if (initializedSdk !== shenaiSDK) return;
         if (event === "MEASUREMENT_FINISHED" || event === "USER_FLOW_FINISHED") {
           void finishAndContinue();
         }
       },
       onCameraError() {
+        if (isFinishing || initializedSdk !== shenaiSDK) return;
         void releaseShen();
         showStatus("Camera access is needed for this optional Heart Check.", { allowContinue: true });
       },
@@ -509,6 +557,9 @@ function initializeWithToken(token) {
 async function beginShenMeasurement() {
   if (isStarting) return;
   isStarting = true;
+  isFinishing = false;
+  status.hidden = true;
+  clearFinalHeartRate();
   const lifecycle = cameraLifecycle + 1;
   cameraLifecycle = lifecycle;
   let pendingDeepAR = null;

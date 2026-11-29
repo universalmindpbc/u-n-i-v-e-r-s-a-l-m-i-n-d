@@ -8,7 +8,7 @@ const source = fs.readFileSync(new URL('../i  a m/research/shen-heart-rate.js', 
   .replace(/^import[\s\S]*?from "[^"]+";\n/gm, '')
   .replaceAll('import.meta.url', '"https://staging.universalmind.tv/vogue/iam/research/shen-heart-rate.js"');
 const flush = () => new Promise(setImmediate);
-function controller({ deinitializeFails = false, handoffAccepted = true, measuredBpm = 74 } = {}) {
+function controller({ deinitializeFails = false, handoffAccepted = true, measuredBpm = 74, resultGetter } = {}) {
   const trace = [], nodes = new Map(), timers = new Map(), storage = new Map();
   let timerId = 0, finishSdk, finishOverlay;
   const element = () => ({ dataset: {}, hidden: false, children: [], events: {}, classList: { add() {} },
@@ -30,7 +30,7 @@ function controller({ deinitializeFails = false, handoffAccepted = true, measure
     HeartCheckNavigation: {navigate: async href => { trace.push(['navigate', href]); return true; }},
     handoffHeartCheckToHomepage: async rate => { trace.push(['handoff', rate]); return {accepted: handoffAccepted}; },
     testStream: {getTracks: () => [track]},
-    testSdk: {getMeasurementResults: () => ({heart_rate_bpm: measuredBpm}), deinitialize() {
+    testSdk: {getMeasurementResults: () => resultGetter ? resultGetter() : ({heart_rate_bpm: measuredBpm}), deinitialize() {
       trace.push('sdk-release-start');
       if (deinitializeFails) throw Error('Test teardown failure');
       return new Promise(resolve => {finishSdk = () => {trace.push('sdk-release-finished');resolve();};});
@@ -51,13 +51,15 @@ test('completed-scan callback awaits SDK and camera cleanup, submits one handoff
   const result = controller();
   const finished = result.run('finishAndContinue()');
   await result.run('finishAndContinue()');
+  assert.deepEqual(result.trace, []);
+  result.tick(0); await flush();
   assert.deepEqual(result.trace, ['sdk-release-start']);
   result.finishSdk(); await flush();
   assert.deepEqual(result.trace, ['sdk-release-start','sdk-release-finished','camera-stopped','overlay-release-start']);
   assert.equal(result.track.readyState, 'ended');
   result.finishOverlay(); await flush();
   assert.equal(result.trace.some(Array.isArray), false);
-  result.tick(2200);
+  result.tick(3000);
   await finished;
   assert.deepEqual(result.trace.slice(-3), [['handoff',74],'navigation-start',['navigate','https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference']]);
   assert.equal(JSON.parse(result.storage.get('iamCurrentCheckinHeartRateV1')).heart_rate_bpm, 74);
@@ -66,9 +68,9 @@ test('completed-scan callback awaits SDK and camera cleanup, submits one handoff
 test('SDK teardown failure still stops the camera and completes the handoff', async () => {
   const result = controller({deinitializeFails: true});
   const finished = result.run('finishAndContinue()');
-  await flush();
+  result.tick(0); await flush();
   assert.equal(result.track.readyState, 'ended');
-  result.finishOverlay(); await flush(); result.tick(2200); await finished;
+  result.finishOverlay(); await flush(); result.tick(3000); await finished;
   assert.equal(result.trace.filter(Array.isArray).at(-1)[0], 'navigate');
 });
 
@@ -91,8 +93,9 @@ for (const route of ['skip', 'error']) test(`${route} departure releases resourc
 for (const handoffAccepted of [false, true]) test(`completed measurement remains visible when inference handoff acceptance is ${handoffAccepted}`, async () => {
   const result = controller({handoffAccepted});
   const finished = result.run('finishAndContinue()');
+  result.tick(0); await flush();
   result.finishSdk(); await flush(); result.finishOverlay(); await flush();
-  result.tick(2200); await finished;
+  result.tick(3000); await finished;
   assert.equal(JSON.parse(result.storage.get('iamCurrentCheckinHeartRateV1') || 'null')?.heart_rate_bpm, 74);
   assert.equal(result.trace.filter(Array.isArray).at(-1)[0], 'navigate');
 });
@@ -100,6 +103,102 @@ for (const handoffAccepted of [false, true]) test(`completed measurement remains
 test('invalid or absent measurement never creates a BPM display record', async () => {
   const result = controller({measuredBpm: null});
   const finished = result.run('finishAndContinue()');
+  result.tick(0); await flush();
+  result.tick(5000); await flush();
   result.finishSdk(); await flush(); result.finishOverlay(); await finished;
   assert.equal(result.storage.has('iamCurrentCheckinHeartRateV1'), false);
+  assert.equal(result.trace.some(Array.isArray), false, 'Missing result never navigates automatically');
+  assert.equal(result.nodes.get('[data-shen-status]').hidden, false);
+  assert.deepEqual(result.nodes.get('[data-shen-status]').children.filter(e => e.href).map(e => e.textContent), ['Try Heart Check again.', 'Continue without measuring.']);
+});
+
+// A native completion event can arrive before its result becomes readable.
+test('completion waits for callback return and a final result before releasing the SDK', async () => {
+  let ready = false;
+  const result = controller({resultGetter: () => ready ? {heart_rate_bpm: 81} : null});
+  const finished = result.run('finishAndContinue()');
+  assert.equal(result.trace.includes('sdk-release-start'), false, 'No teardown inside the SDK completion callback');
+  result.tick(0); await flush();
+  assert.equal(result.trace.includes('sdk-release-start'), false, 'Keep SDK alive while the result is unavailable');
+  ready = true;
+  result.tick(100); await flush();
+  assert.equal(result.trace.includes('sdk-release-start'), true);
+  assert.equal(JSON.parse(result.storage.get('iamCurrentCheckinHeartRateV1')).heart_rate_bpm, 81);
+  result.finishSdk(); await flush(); result.finishOverlay(); await flush(); result.tick(3000); await finished;
+});
+
+for (const kind of ['resolved-promise', 'throw', 'hung-promise']) test(`final result getter: ${kind}`, async () => {
+  const result = controller({resultGetter: () => {
+    if (kind === 'throw') throw new Error('SDK read failed');
+    if (kind === 'hung-promise') return new Promise(() => {});
+    return Promise.resolve({heart_rate_bpm: 79.4});
+  }});
+  const finished = result.run('finishAndContinue()');
+  result.tick(0); await flush();
+  if (kind === 'hung-promise') {result.tick(5000); await flush();}
+  result.finishSdk(); await flush(); result.finishOverlay(); await flush();
+  if (kind === 'resolved-promise') {
+    assert.equal(result.nodes.get('[data-heart-rate-result-value]').textContent, '79');
+    assert.equal(result.nodes.get('[data-heart-rate-result]').hidden, false);
+    assert.equal(result.trace.some(Array.isArray), false, 'No navigation before the full result hold');
+    result.tick(2999); await flush();
+    assert.equal(result.trace.some(Array.isArray), false);
+    result.tick(3000);
+  }
+  await finished;
+  if (kind !== 'resolved-promise') {
+    assert.equal(result.nodes.get('[data-shen-status]').hidden, false);
+    assert.equal(result.trace.some(Array.isArray), false);
+  }
+  assert.equal(result.track.readyState, 'ended');
+});
+
+test('result remains visible through navigation and a duplicate completion event', async () => {
+  const result = controller();
+  const finished = result.run('finishAndContinue()');
+  result.tick(0); await flush(); result.finishSdk(); await flush(); result.finishOverlay(); await flush();
+  const reading = result.nodes.get('[data-heart-rate-result]');
+  assert.equal(reading.hidden, false);
+  await result.run('finishAndContinue()');
+  assert.equal(result.trace.filter(e => e === 'sdk-release-start').length, 1);
+  result.tick(3000); await finished;
+  assert.equal(reading.hidden, false);
+  assert.equal(result.nodes.get('[data-heart-rate-result-value]').textContent, '74');
+  assert.equal(result.trace.filter(e => Array.isArray(e) && e[0] === 'handoff').length, 1);
+});
+
+test('retry restarts Heart Check through guarded navigation after cleanup', async () => {
+  const result = controller();
+  result.run('showStatus("Final reading unavailable", {allowRetry: true, allowContinue: true})');
+  const retry = result.nodes.get('[data-shen-status]').children.find(e => e.textContent === 'Try Heart Check again.');
+  let prevented = false;
+  retry.events.click({preventDefault(){prevented=true;}});
+  assert.equal(prevented,true);
+  const departure = result.run('leavingHeartCheck');
+  result.finishSdk(); await flush(); result.finishOverlay(); await departure;
+  assert.equal(result.track.readyState,'ended');
+  assert.deepEqual(result.trace.at(-1),['navigate',result.context.location.href]);
+});
+
+test('a result arriving after timeout cannot create a reading or navigate', async () => {
+  let resolveResult;
+  const result = controller({resultGetter: () => new Promise(resolve => {resolveResult=resolve;})});
+  const finished = result.run('finishAndContinue()');
+  result.tick(0); await flush(); result.tick(5000); await flush();
+  result.finishSdk(); await flush(); result.finishOverlay(); await finished;
+  resolveResult({heart_rate_bpm:82}); await flush();
+  assert.equal(result.storage.has('iamCurrentCheckinHeartRateV1'),false);
+  assert.equal(result.trace.some(Array.isArray),false);
+});
+
+test('study completion awaits its final result and retains the study save path', async () => {
+  const result = controller();
+  result.context.studyMode=true;
+  result.context.studyValues=values=>values;
+  result.context.saveStudyScan=async values=>result.trace.push(['study-save',values.heart_rate_bpm]);
+  const finished=result.run('finishAndContinue()');
+  result.tick(0); await flush(); result.finishSdk(); await flush(); result.finishOverlay(); await finished;
+  assert.deepEqual(result.trace.at(-1),['study-save',74]);
+  assert.equal(result.storage.has('iamCurrentCheckinHeartRateV1'),false);
+  assert.equal(result.trace.some(e=>Array.isArray(e)&&e[0]==='navigate'),false);
 });
