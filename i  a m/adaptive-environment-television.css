@@ -7940,3 +7940,9 @@ body.music-shelf-open .adaptive-television-fashion-shelf:not(.adaptive-televisio
     transition-duration: .01ms;
   }
 }
+
+[data-program-open]:not(:disabled) { cursor: pointer; }
+[data-program-open]:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, .85);
+  outline-offset: 3px;
+}

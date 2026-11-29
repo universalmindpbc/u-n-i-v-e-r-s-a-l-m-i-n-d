@@ -417,13 +417,14 @@ async function finishAndContinue() {
   await releaseShen();
   try {
     if (displayHeartRate !== null) {
+      // The measured reading belongs to this tab even if inference handoff is unavailable.
+      storeCurrentCheckinHeartRate(displayHeartRate);
       showFinalHeartRate(displayHeartRate);
       await wait(FINAL_READING_HOLD_MS);
-      const handoff = await handoffHeartCheckToHomepage(momentaryHeartRate, {
+      await handoffHeartCheckToHomepage(momentaryHeartRate, {
         storage: sessionStorage,
         fetchImpl: (...args) => fetch(...args),
       });
-      if (handoff.accepted) storeCurrentCheckinHeartRate(displayHeartRate);
     }
   } finally {
     momentaryHeartRate = null;

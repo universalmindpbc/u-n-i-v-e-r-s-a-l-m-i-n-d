@@ -8,7 +8,7 @@ const source = fs.readFileSync(new URL('../i  a m/research/shen-heart-rate.js', 
   .replace(/^import[\s\S]*?from "[^"]+";\n/gm, '')
   .replaceAll('import.meta.url', '"https://staging.universalmind.tv/vogue/iam/research/shen-heart-rate.js"');
 const flush = () => new Promise(setImmediate);
-function controller({ deinitializeFails = false } = {}) {
+function controller({ deinitializeFails = false, handoffAccepted = true, measuredBpm = 74 } = {}) {
   const trace = [], nodes = new Map(), timers = new Map(), storage = new Map();
   let timerId = 0, finishSdk, finishOverlay;
   const element = () => ({ dataset: {}, hidden: false, children: [], events: {}, classList: { add() {} },
@@ -28,9 +28,9 @@ function controller({ deinitializeFails = false } = {}) {
     clearTimeout: id => timers.delete(id), clearInterval() {}, cancelAnimationFrame() {}, addEventListener() {},
     HeartCheckContext: {beforeNavigation: () => trace.push('navigation-start')},
     HeartCheckNavigation: {navigate: async href => { trace.push(['navigate', href]); return true; }},
-    handoffHeartCheckToHomepage: async rate => { trace.push(['handoff', rate]); return {accepted: true}; },
+    handoffHeartCheckToHomepage: async rate => { trace.push(['handoff', rate]); return {accepted: handoffAccepted}; },
     testStream: {getTracks: () => [track]},
-    testSdk: {getMeasurementResults: () => ({heart_rate_bpm: 74}), deinitialize() {
+    testSdk: {getMeasurementResults: () => ({heart_rate_bpm: measuredBpm}), deinitialize() {
       trace.push('sdk-release-start');
       if (deinitializeFails) throw Error('Test teardown failure');
       return new Promise(resolve => {finishSdk = () => {trace.push('sdk-release-finished');resolve();};});
@@ -86,4 +86,20 @@ for (const route of ['skip', 'error']) test(`${route} departure releases resourc
   result.finishSdk(); await flush(); result.finishOverlay(); await departure;
   assert.equal(result.track.readyState,'ended');
   assert.deepEqual(result.trace.at(-1),['navigate','https://staging.universalmind.tv/iam/tv/?selection_source=checkin']);
+});
+
+for (const handoffAccepted of [false, true]) test(`completed measurement remains visible when inference handoff acceptance is ${handoffAccepted}`, async () => {
+  const result = controller({handoffAccepted});
+  const finished = result.run('finishAndContinue()');
+  result.finishSdk(); await flush(); result.finishOverlay(); await flush();
+  result.tick(2200); await finished;
+  assert.equal(JSON.parse(result.storage.get('iamCurrentCheckinHeartRateV1') || 'null')?.heart_rate_bpm, 74);
+  assert.equal(result.trace.filter(Array.isArray).at(-1)[0], 'navigate');
+});
+
+test('invalid or absent measurement never creates a BPM display record', async () => {
+  const result = controller({measuredBpm: null});
+  const finished = result.run('finishAndContinue()');
+  result.finishSdk(); await flush(); result.finishOverlay(); await finished;
+  assert.equal(result.storage.has('iamCurrentCheckinHeartRateV1'), false);
 });

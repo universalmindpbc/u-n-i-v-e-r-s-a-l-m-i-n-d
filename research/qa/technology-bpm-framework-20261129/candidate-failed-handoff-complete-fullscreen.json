@@ -1,0 +1,143 @@
+{
+  "label": "candidate-failed-handoff",
+  "browserName": "webkit",
+  "scenario": "complete-fullscreen",
+  "candidate": true,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 503
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795925680038
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795925682486
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795925687974
+    }
+  ],
+  "playback": "blocked at media API, audio API and network",
+  "phase": "technology-loading",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "unavailable",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "false",
+    "deeparComposite": "unavailable"
+  },
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 834,
+          "height": 1194
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 176.265625,
+          "height": 35.015625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9965384476338527,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795925684855,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795925682836
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795925684653
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795925684654
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795925684855,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795925687063
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795925687464,
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "technology": {
+    "url": "https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+    "heart": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795925684855,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}",
+    "visible": true,
+    "checkin": "calm and curious"
+  },
+  "framework": {
+    "url": "https://staging.universalmind.tv/iam/program/",
+    "frames": [
+      "https://staging.universalmind.tv/iam/program/",
+      "https://staging.universalmind.tv/vogue/iam/community-globe.html?v=flora-travel-globe-1",
+      "https://staging.universalmind.tv/vogue/iam/program.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+      "https://staging.universalmind.tv/iam/technology/?homepageRadar=1"
+    ],
+    "body": "adaptive-television-page homepage-radar-highlight-physiological adaptive-typewriter-complete adaptive-music-selection-ready television-wallet-pointer-locked television-is-fullscreen television-room-open television-page-view-open"
+  },
+  "failure": "locator.waitFor: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-television-page-frame]').contentFrame().locator('.radar-frame.is-kernel-open') to be visible\u001b[22m\n\n    at /private/tmp/um-technology-bpm-framework-20261129/research/qa/technology-bpm-framework-20261129/journey-qa.mjs:193:58"
+}

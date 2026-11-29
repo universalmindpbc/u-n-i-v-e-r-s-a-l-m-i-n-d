@@ -814,7 +814,9 @@
       return null;
     }
 
-    const url = new URL(link.getAttribute("href"), document.baseURI);
+    const href = (link.getAttribute("href") || "").trim();
+    if (!href || href.startsWith("#")) return null;
+    const url = new URL(href, document.baseURI);
     if (url.origin !== window.location.origin) return null;
     const pageName = pageNameFromUrl(url);
     if (!normalPages.has(pageName) && !framePages.has(pageName) && !standalonePages.has(pageName)) return null;

@@ -886,6 +886,40 @@ deploy_heart_check() {
   echo "Heart Check: fifteen committed files published through Panthur FTP."
 }
 
+# Navigation repair uses the same Panthur transport and a committed file list.
+deploy_iam_navigation() {
+  local relative remote manifest_key manifest_tmp
+  local paths=()
+  local release_list="$ROOT_DIR/tools/iam-navigation-release-files.txt"
+  git -C "$ROOT_DIR" diff --quiet HEAD -- tools/iam-navigation-release-files.txt deploy-panthurlive.sh || return 1
+  while IFS= read -r relative; do
+    [[ "$relative" != *".."* && ( "$relative" == "i  a m/"* || "$relative" == "iam/"* ) ]] || return 1
+    paths+=("$relative")
+  done < "$release_list"
+  [[ ${#paths[@]} -gt 0 ]] || return 1
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
+    echo "Refusing to deploy uncommitted I AM navigation source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+    [[ -f "$ROOT_DIR/$relative" ]] || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then cp "$MANIFEST_FILE" "$manifest_tmp"; fi
+  for relative in "${paths[@]}"; do
+    remote="$relative"
+    if [[ "$relative" == "i  a m/"* ]]; then remote="vogue/iam/${relative#i  a m/}"; fi
+    manifest_key="${remote#vogue/iam/}"
+    put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
+    mv "$manifest_tmp.next" "$manifest_tmp"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "I AM navigation: ${#paths[@]} committed files published through Panthur FTP."
+}
+
 # Publish both RCT reading routes and their PDF through the existing transport.
 deploy_rct_research() {
   local index relative remote manifest_key manifest_tmp
@@ -1061,6 +1095,9 @@ if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
 fi
 
 case "$DEPLOY_MODE" in
+  iam-navigation)
+    deploy_iam_navigation
+    ;;
   heart-check)
     deploy_heart_check
     ;;
@@ -1146,7 +1183,7 @@ case "$DEPLOY_MODE" in
     provision_sovereignty_runtime configure
     ;;
   *)
-    echo "Usage: $0 [heart-check|rct-research|lab|ai-wiki|happiness|directory|events|iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
+    echo "Usage: $0 [iam-navigation|heart-check|rct-research|lab|ai-wiki|happiness|directory|events|iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
     exit 2
     ;;
 esac

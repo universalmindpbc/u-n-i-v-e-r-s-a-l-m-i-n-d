@@ -1,0 +1,167 @@
+{
+  "label": "candidate-chromium-all-2",
+  "browserName": "chromium",
+  "scenario": "complete-fullscreen",
+  "candidate": true,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795926067491
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795926069942
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795926078956
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "program",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "official-bright-glasses",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "true",
+    "deeparComposite": "full-frame-with-live-shen-pixel-planes"
+  },
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9975958333333333,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795926075823,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795926070365
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795926075806
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795926075808
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795926075808,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795926078052
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795926078453,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795926079026,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "programCursor": "pointer",
+  "compactMenu": {
+    "hidden": [
+      "business-model",
+      "traction",
+      "impact",
+      "check-in",
+      "our-team",
+      "shop",
+      "contact"
+    ],
+    "keyboardToggle": true
+  },
+  "technology": {
+    "url": "https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+    "heart": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795926075823,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}",
+    "visible": true,
+    "checkin": "calm and curious"
+  },
+  "framework": {
+    "url": "https://staging.universalmind.tv/iam/technology/",
+    "frames": [
+      "https://staging.universalmind.tv/iam/technology/",
+      "https://staging.universalmind.tv/vogue/iam/community-globe.html?v=flora-travel-globe-1",
+      "https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+      "https://staging.universalmind.tv/iam/technology/?homepageRadar=1"
+    ],
+    "body": "adaptive-television-page homepage-radar-highlight-physiological adaptive-typewriter-complete adaptive-music-selection-ready television-wallet-pointer-locked television-is-fullscreen television-room-open television-page-view-open"
+  },
+  "failure": "locator.click: Error: strict mode violation: locator('[data-program-mode=\"videos\"]') resolved to 2 elements:\n    1) <section id=\"program-panel\" aria-hidden=\"false\" class=\"program-panel\" data-program-panel=\"\" data-program-standalone=\"\" data-program-mode=\"videos\" aria-labelledby=\"program-title\">…</section> aka getByRole('region', { name: 'PROGRAM', exact: true })\n    2) <button role=\"tab\" type=\"button\" aria-selected=\"true\" data-program-mode=\"videos\">VIDEOS</button> aka getByRole('tab', { name: 'VIDEOS' })\n\nCall log:\n\u001b[2m  - waiting for locator('[data-television-page-frame]').contentFrame().locator('[data-program-mode=\"videos\"]')\u001b[22m\n\n    at /private/tmp/um-technology-bpm-framework-20261129/research/qa/technology-bpm-framework-20261129/journey-qa.mjs:224:56"
+}

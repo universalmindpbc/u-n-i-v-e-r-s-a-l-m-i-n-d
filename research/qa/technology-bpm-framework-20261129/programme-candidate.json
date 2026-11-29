@@ -1,0 +1,251 @@
+{
+  "candidate": true,
+  "muted": true,
+  "nativeFullscreen": false,
+  "channel": "video-safety-cushion",
+  "before": {
+    "url": "https://staging.universalmind.tv/iam/program/",
+    "checkin": null
+  },
+  "after": {
+    "url": "https://staging.universalmind.tv/iam/tv/",
+    "room": true,
+    "checkin": null,
+    "state": {
+      "mode": "videos",
+      "activeItemId": "broadcast-video-safety-cushion",
+      "activeRadioStationId": "",
+      "shelfOpen": false,
+      "recommendations": {
+        "videos": [
+          "broadcast-video-inner-planes",
+          "broadcast-video-champagne-bohemia",
+          "broadcast-video-modul8-infinity"
+        ],
+        "parties": [
+          "broadcast-party-inner-planes",
+          "broadcast-party-champagne-bohemia",
+          "broadcast-party-modul8-infinity"
+        ],
+        "radio": [
+          "broadcast-radio-inner-planes",
+          "broadcast-radio-champagne-bohemia",
+          "broadcast-radio-modul8-infinity"
+        ],
+        "fashion": [
+          "broadcast-fashion-restore",
+          "broadcast-fashion-social-uplift",
+          "broadcast-fashion-underground-intensity"
+        ]
+      },
+      "radioStationCount": 13,
+      "groupQueue": [],
+      "inGroup": false,
+      "atWork": false,
+      "broadcast": {
+        "mode": "shared",
+        "channelId": "video-safety-cushion",
+        "entryOpen": false,
+        "pendingChannelId": "",
+        "trackId": "david-bowie-fashion",
+        "stationId": "",
+        "targetSeconds": 101.271,
+        "driftSeconds": -0.063,
+        "correction": "entry_seek"
+      },
+      "fashionBroadcast": {
+        "mode": "personal",
+        "channelId": "",
+        "runwayId": "",
+        "pairingSource": "",
+        "targetSeconds": 0,
+        "driftSeconds": 0,
+        "correction": ""
+      },
+      "radioVisualBroadcast": {
+        "mode": "stopped",
+        "channelId": "",
+        "runwayId": "",
+        "targetSeconds": 0,
+        "driftSeconds": 0,
+        "correction": ""
+      },
+      "radioPlayback": {
+        "state": "stopped",
+        "transport": "",
+        "bufferSeconds": 0,
+        "initialBufferSeconds": 0,
+        "waitingCount": 0,
+        "stalledCount": 0,
+        "recoveryCount": 0,
+        "lastHlsError": ""
+      }
+    }
+  },
+  "videos": [
+    {
+      "src": "blob:https://staging.universalmind.tv/14f38a0f-f2ee-4df1-997e-e740414dafe8",
+      "paused": true,
+      "time": 8.519142,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/6e5c8e15-e36c-4f03-9953-97bfa21d2483",
+      "paused": true,
+      "time": 7.012426,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/362e1413-8845-4957-8cb9-c47b47b79b88",
+      "paused": false,
+      "time": 101.34046,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/1fc00214-db46-456d-a2ac-f726fd4d823d",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    }
+  ],
+  "playback": [
+    {
+      "advanced": 1.5034920000000085,
+      "ready": 4,
+      "paused": false
+    }
+  ],
+  "passed": true
+}

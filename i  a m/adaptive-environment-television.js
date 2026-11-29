@@ -9455,6 +9455,12 @@
         frameDocument.documentElement.dataset.portalNavigationBound='true';
         frameDocument.addEventListener('click', event => {
           const link=event.target.closest('a[href]');if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||link.target==='_blank'||link.hasAttribute('download'))return;
+          // Fragment controls belong to the embedded page, even with a shared <base>.
+          const href=(link.getAttribute('href')||'').trim();
+          if(!href||href.startsWith('#'))return;
+          const target=new URL(link.href,frameDocument.baseURI);
+          const current=new URL(frameDocument.location.href);
+          if(target.origin===current.origin&&target.pathname===current.pathname&&target.search===current.search&&target.hash)return;
           const route=window.PortalRoutes?.resolve(link.href);if(route?.portal!=='iam')return;
           event.preventDefault();event.stopImmediatePropagation();if(route.id==='home')returnToTelevisionRoom();else openInVideoPageLayer(link);
         },true);
@@ -10668,6 +10674,7 @@
     else {const link=document.createElement("a");link.href=route.href;openInVideoPageLayer(link);}
   });
   window.IAMTelevisionRoom = {
+    returnToProgramme() { returnToTelevisionRoom(); },
     navigatePage(href) { const link=document.createElement("a");link.href=href;openInVideoPageLayer(link); },
     version: "programme_presentations_v2",
     async prepareStudyExperience(uid, studyTitle = 'Study experience', {enter = true, artist = ''} = {}) {

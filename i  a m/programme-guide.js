@@ -666,11 +666,24 @@
     if (restoreFocus) previouslyFocusedElement?.focus?.({ preventScroll: true });
   }
 
+  function activeTelevisionWindow() {
+    let owner = window;
+    try {
+      while (true) {
+        if (owner.document.body?.classList.contains("television-room-open") && owner.IAMTelevisionRoom) return owner;
+        if (owner.parent === owner) break;
+        owner = owner.parent;
+      }
+    } catch { /* Cross-origin parents keep their own navigation. */ }
+    return null;
+  }
+
   async function enterLive(event) {
     event.preventDefault();
     event.stopPropagation();
     const channelId = channelForRoom()?.id || "";
-    if (standalone) {
+    const television = activeTelevisionWindow();
+    if (standalone && !television) {
       document.body.dataset.programLiveState = activeMode === "comedy" ? "channel-entry" : "induction";
       document.body.dataset.programLiveChannel = channelId;
       if (activeMode === "comedy") {
@@ -688,17 +701,19 @@
     try {
       let joinRequest;
       if (activeMode === "comedy") {
-        joinRequest = window.IAMComedyChannel?.joinBroadcast?.(channelId);
+        joinRequest = (television || window).IAMComedyChannel?.joinBroadcast?.(channelId);
       } else {
-        window.IAMMusicChannels?.setMode?.(activeMode);
-        joinRequest = window.IAMMusicChannels?.joinBroadcast?.(channelId);
+        (television || window).IAMMusicChannels?.setMode?.(activeMode);
+        joinRequest = (television || window).IAMMusicChannels?.joinBroadcast?.(channelId);
       }
       if (!joinRequest) throw new Error(`${MODE_LABELS[activeMode]} channel is unavailable`);
       document.body.dataset.programLiveState = "joining";
       enterLiveButton.disabled = false;
       enterLiveButton.textContent = "ENTER LIVE";
       closeProgram(null, { restoreFocus: false });
-      await joinRequest;
+      const joined = await joinRequest;
+      if (joined === false) throw new Error(`${MODE_LABELS[activeMode]} channel is unavailable`);
+      television?.IAMTelevisionRoom.returnToProgramme?.();
       document.body.dataset.programLiveState = "joined";
     } catch (error) {
       document.body.dataset.programLiveState = "error";
@@ -716,26 +731,30 @@
   function exploreChannels(event) {
     event.preventDefault();
     event.stopPropagation();
-    if (standalone) {
+    const television = activeTelevisionWindow();
+    if (standalone && !television) {
       if (activeMode === "comedy") window.location.assign("index.html?comedy=1");
       else window.location.assign("induction.html");
       return;
     }
     closeProgram(null, { restoreFocus: false });
-    if (activeMode === "comedy") window.IAMComedyChannel?.joinBroadcast?.();
-    else window.IAMMusicChannels?.openChannels?.(activeMode);
+    television?.IAMTelevisionRoom.returnToProgramme?.();
+    if (activeMode === "comedy") (television || window).IAMComedyChannel?.joinBroadcast?.();
+    else (television || window).IAMMusicChannels?.openChannels?.(activeMode);
   }
 
   function openSexEdCatalogue(event) {
     event?.preventDefault();
     event?.stopPropagation();
     document.body.dataset.programSexEdState = "opening-catalogue";
-    if (standalone) {
+    const television = activeTelevisionWindow();
+    if (standalone && !television) {
       window.location.assign("index.html?sexEd=1");
       return;
     }
     closeProgram(null, { restoreFocus: false });
-    const opened = window.IAMSexEdProgramme?.openShelf?.();
+    television?.IAMTelevisionRoom.returnToProgramme?.();
+    const opened = (television || window).IAMSexEdProgramme?.openShelf?.();
     document.body.dataset.programSexEdState = opened ? "catalogue-open" : "unavailable";
   }
 

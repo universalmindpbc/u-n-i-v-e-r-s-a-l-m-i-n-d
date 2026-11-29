@@ -94,6 +94,8 @@ def iam_nav_item(e,child=False):
  if e['id']=='home':extra+='${shopReturn}'
  result='<a'+cls+' href="'+e['url']+'" '+attr+'="'+e['id']+'"'+extra+'>'+e['label']+'</a>'
  if e.get('children'):result+='\n<div class="global-nav-submenu"'+(' id="global-nav-research"'if e['id']=='research'else'')+' data-nav-submenu="'+e['id']+'">'+''.join(iam_nav_item(x,True)for x in e['children'])+'</div>'
+ if not child and e['id']=='business-model':result='<button class="global-nav-item global-nav-more" type="button" data-nav-more aria-expanded="false" aria-controls="global-nav-more-items" aria-label="Show more navigation">\n  <svg viewBox="0 0 88 24" aria-hidden="true" focusable="false"><path d="M4 12h16M12 4v16M36 12h16M44 4v16M68 12h16M76 4v16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>\n</button>\n<div class="global-nav-more-items" id="global-nav-more-items" data-nav-more-items hidden>\n'+result
+ if not child and e['id']=='contact':result+='\n</div>'
  return result
 p=ROOT/'i  a m/global-navigation.js';s=p.read_text();s=re.sub(r'(<nav class="global-nav-menu" aria-label="Primary">)[\s\S]*?(</nav>)',lambda m:m[1]+'\n'+ '\n'.join(iam_nav_item(x)for x in portals['iam']['entries'])+'\n'+m[2],s,count=1);p.write_text(s)
 # Keep the existing content-hash convention for I AM controllers.
