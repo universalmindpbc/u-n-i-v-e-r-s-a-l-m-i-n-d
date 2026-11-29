@@ -202,3 +202,26 @@ test('study completion awaits its final result and retains the study save path',
   assert.equal(result.storage.has('iamCurrentCheckinHeartRateV1'),false);
   assert.equal(result.trace.some(e=>Array.isArray(e)&&e[0]==='navigate'),false);
 });
+
+test('an early token rejection waits for SDK creation and shows recovery without an unhandled rejection', async () => {
+  const result=controller();
+  let resolveSdk;
+  Object.assign(result.context, {
+    SharedArrayBuffer, crossOriginIsolated:true,
+    navigator:{mediaDevices:{getUserMedia:async()=>({getTracks:()=>[result.track],getVideoTracks:()=>[result.track],getAudioTracks:()=>[]})}},
+    createDeepARBrightGlasses:async()=>null,
+    CreateShenaiSDK:()=>new Promise(resolve=>{resolveSdk=resolve;}),
+    fetch:async()=>({ok:false,json:async()=>({error:'Please wait before starting another heart-rate check.'})}),
+  });
+  result.context.HeartCheckContext.beforeCamera=()=>{};
+  result.context.HeartCheckContext.afterCamera=()=>{};
+  result.run('shenaiSDK=null; deepARSession=null; sharedCameraStream=null;');
+  const starting=result.run('beginShenMeasurement()');
+  await flush(); await flush();
+  resolveSdk(result.context.testSdk); await flush();
+  result.finishSdk(); await starting;
+  assert.equal(result.track.readyState,'ended');
+  assert.equal(result.nodes.get('[data-shen-status]').hidden,false);
+  assert.equal(result.nodes.get('[data-shen-status]').children[0].textContent,'Please wait before starting another heart-rate check.');
+  assert.equal(result.trace.some(Array.isArray),false);
+});

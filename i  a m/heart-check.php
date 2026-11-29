@@ -120,6 +120,6 @@ header('X-Robots-Tag: noindex, nofollow');
 
     <script src="cloudflare-stream-catalogue.js?v=stream-catalogue-20ad6337934c"></script>
     <script src="cloudflare-stream-controller.js?v=stream-controller-91f344a44abb"></script>
-    <script type="module" src="research/shen-heart-rate.js?v=shen-heart-rate-js-8569b909c7b7"></script>
+    <script type="module" src="research/shen-heart-rate.js?v=shen-heart-rate-js-091b8311ba4c"></script>
   </body>
 </html>

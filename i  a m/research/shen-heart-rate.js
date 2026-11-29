@@ -587,7 +587,11 @@ async function beginShenMeasurement() {
     }
     sharedCameraStream = acquiredStream;
     window.HeartCheckContext?.afterCamera();
-    const tokenPromise = requestShortTermToken();
+    // Handle early token failures while WASM loads, then report them through the recovery UI.
+    const tokenPromise = requestShortTermToken().then(
+      token => ({ token }),
+      error => ({ error }),
+    );
     pendingDeepAR = createDeepARBrightGlasses({
       previewElement: deepARPreviewElement,
       videoElement: deepARVideoElement,
@@ -603,8 +607,9 @@ async function beginShenMeasurement() {
         return new URL(path, prefix || import.meta.url).href;
       },
     });
-    const token = await tokenPromise;
-    await initializeWithToken(token);
+    const tokenResult = await tokenPromise;
+    if (tokenResult.error) throw tokenResult.error;
+    await initializeWithToken(tokenResult.token);
     const initializedDeepAR = await pendingDeepAR;
     pendingDeepAR = null;
     if (lifecycle !== cameraLifecycle) {
