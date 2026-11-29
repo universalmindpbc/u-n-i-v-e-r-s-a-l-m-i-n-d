@@ -1,0 +1,23 @@
+✔ completed-scan callback awaits SDK and camera cleanup, submits one handoff, then uses guarded TV navigation (2.884ms)
+✔ SDK teardown failure still stops the camera and completes the handoff (1.019459ms)
+✔ skip departure releases resources and uses the same guarded navigation (0.623292ms)
+✔ error departure releases resources and uses the same guarded navigation (0.588917ms)
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.823708ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (0.967167ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.568334ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.2975ms)
+✔ completed scans and skipped scans wait for fullscreen exit before canonical TV entry (1.8345ms)
+✔ failed fullscreen exit retains the completed-scan page with a TV retry (0.42325ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.861ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.272458ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.469958ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.260459ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (0.888625ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52.046833

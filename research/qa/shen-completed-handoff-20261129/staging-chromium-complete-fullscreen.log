@@ -1,0 +1,105 @@
+QA phase: portal
+QA phase: offer
+QA phase: sdk-ready
+QA phase: completion-dispatched
+QA phase: tv
+{
+  "label": "staging-chromium",
+  "scenario": "complete-fullscreen",
+  "browserName": "chromium",
+  "passed": true,
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "0.877928"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976138888888889
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795922588458
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795922599209
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795922599210
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795922599210,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795922601449
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795922601851,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795922602430,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ]
+}

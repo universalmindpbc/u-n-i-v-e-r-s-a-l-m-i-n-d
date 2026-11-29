@@ -1,0 +1,26 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+✔ completed-scan callback awaits SDK and camera cleanup, submits one handoff, then uses guarded TV navigation (2.929208ms)
+✔ SDK teardown failure still stops the camera and completes the handoff (1.142459ms)
+✔ skip departure releases resources and uses the same guarded navigation (0.778583ms)
+✔ error departure releases resources and uses the same guarded navigation (0.647917ms)
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.934875ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (0.991625ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.493625ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.318583ms)
+✔ completed scans and skipped scans wait for fullscreen exit before canonical TV entry (1.485042ms)
+✔ failed fullscreen exit retains the completed-scan page with a TV retry (0.381458ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.652959ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.286834ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.4445ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.261791ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (0.571459ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41.297541
+Heart Check: fifteen committed files published through Panthur FTP.
+Deploy complete: heart-check

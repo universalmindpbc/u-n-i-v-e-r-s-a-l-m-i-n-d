@@ -1,0 +1,7 @@
+2026-11-29 14:10:49.125 Df Safari[1177:2bd0] [com.apple.WebKit:Fullscreen] WebContent[89412] WebFullScreenManager::willExitFullScreen(B8082552) <HTML id="">
+2026-11-29 14:10:49.178 Df Safari[1177:2761] [com.apple.WebKit:ProcessSwapping] [address] - NetworkProcessProxy::considerProcessSwapForNavigationResponse: pageID=258673, navigationID=259072, reason=0, browsingContextGroupSwitchDecision=1, existingNetworkResourceLoadIdentifierToResume=287449
+2026-11-29 14:10:49.524 Df Safari[1177:2761] [com.apple.WebKit:Loading] [address] - [pageProxyID=258673, webPageID=258752, PID=89412] WebPageProxy::swapToProvisionalPage: newWebPageID=259074
+2026-11-29 14:10:49.545 Df Safari[1177:2761] [com.apple.WebKit:Fullscreen] -[WKFullScreenWindowController finishedExitFullScreenAnimationAndExitImmediately:](D81C775B)  - finished posting snapshot notification
+2026-11-29 14:10:49.545 Df Safari[1177:2bd0] [com.apple.WebKit:Fullscreen] WebContent[89412] WebFullScreenManager::willExitFullScreen(B8082552) <HTML id="">
+2026-11-29 14:10:49.591 Df Safari[1177:2761] [com.apple.WebKit:Fullscreen] -[WKFullScreenWindowController finishedExitFullScreenAnimationAndExitImmediately:](D81C775B)  - finished posting snapshot notification
+2026-11-29 14:10:50.081 Df Safari[1177:2bd0] [com.apple.WebKit:Fullscreen] WebContent[89412] WebFullScreenManager::didExitFullScreen(B8082552) <HTML id="">

@@ -1,0 +1,18 @@
+{
+  "heart_check_handoff": "passed",
+  "success_contract": {
+    "status": 202,
+    "body": {
+      "accepted": true
+    }
+  },
+  "encryption": "AES-256-GCM",
+  "ttl_seconds": 60,
+  "cookie": "opaque_secure_httponly_samesite_strict",
+  "consumption": "atomic_single_use_before_upstream",
+  "php_runtime": "not_available",
+  "homepage_pipeline": {
+    "inference_calls": 1,
+    "selector_calls": 1
+  }
+}
