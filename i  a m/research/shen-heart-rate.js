@@ -480,7 +480,7 @@ function initializeWithToken(token) {
         const quickHrConfirmed = await confirmQuickHeartRatePreset();
         stage.dataset.shenMeasurementPreset = quickHrConfirmed ? (studyMode && studyMeasurementSeconds === 60 ? "one-minute-all-metrics" : "quick-hr-mode") : "unexpected";
         if (!quickHrConfirmed) {
-          reject(new Error(studyMode && studyMeasurementSeconds === 60 ? "The study Heart Check could not be confirmed." : "The 10-second Heart Check could not be confirmed."));
+          reject(new Error(studyMode && studyMeasurementSeconds === 60 ? "The study Heart Check was not confirmed." : "The 10-second Heart Check was not confirmed."));
           return;
         }
         shenaiSDK.setShowFaceMask?.(true);
@@ -492,7 +492,7 @@ function initializeWithToken(token) {
         resolve();
         return;
       }
-      reject(new Error("The Heart Check could not start."));
+      reject(new Error("The Heart Check did not start."));
     });
   });
 }
@@ -513,9 +513,20 @@ async function beginShenMeasurement() {
   void warmHeartCheckAssets();
 
   try {
+    if (window.HeartCheckContext?.redirecting) return;
+    if (!window.crossOriginIsolated || typeof SharedArrayBuffer === "undefined") {
+      throw new Error("Heart Check needs a secure, isolated page. Please reload Heart Check and try again.");
+    }
+    window.HeartCheckContext?.beforeCamera();
     if (studyMode) await authoriseStudyScan();
     transientMeasurementId = createTransientMeasurementId();
-    sharedCameraStream = await acquireSharedVideoStream();
+    const acquiredStream = await acquireSharedVideoStream();
+    if (lifecycle !== cameraLifecycle) {
+      acquiredStream.getTracks().forEach((track) => track.stop());
+      return;
+    }
+    sharedCameraStream = acquiredStream;
+    window.HeartCheckContext?.afterCamera();
     const tokenPromise = requestShortTermToken();
     pendingDeepAR = createDeepARBrightGlasses({
       previewElement: deepARPreviewElement,

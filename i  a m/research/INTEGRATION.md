@@ -5,7 +5,7 @@ This B route reuses the canonical check-in at render time. It does not duplicate
 ## Route
 
 1. `check-in-research.php` renders `vogue-self-report.html` exactly as it currently exists and changes only its `data-iam-next-page` destination.
-2. The completed check-in reaches `research.php?offer=heart-rate`, preserving the selected song handoff.
+2. The completed check-in reaches `heart-check.php?offer=heart-rate`, preserving the selected song handoff.
 3. `research.php` reuses the homepage `styles.css`, Chanel background asset, cover fallback, `background-video`, `scene-veil` and brand components.
 4. The existing compact `induction-permission` component contains one clear camera prompt immediately before the deliberate camera action: a short explanation, one italic on-device/no-recording privacy line, a dominant `Scan my pulse` action and a smaller `Skip for now` action. It does not repeat the earlier induction/check-in wellness copy.
 5. Accepting the prompt opens exactly one video-only raw camera stream, shows a Universal Mind flower and Loading presentation, then gives that same raw stream to Shen on `#mxcanvas` and to the official DeepAR Bright Glasses display layer. Shen remains the sole measurement engine and never receives DeepAR-rendered pixels.
@@ -46,13 +46,13 @@ The proprietary DeepAR runtime is kept at `research/vendor/deepar-5.6.22/` with 
 
 ## Browser headers
 
-`research.php` sends the Web SDK’s required isolation headers itself:
+`heart-check.php` sends the Web SDK’s required isolation headers itself:
 
 - `Cross-Origin-Opener-Policy: same-origin`
 - `Cross-Origin-Embedder-Policy: require-corp`
 - `Permissions-Policy: camera=(self), microphone=()`
 
-The route must remain a PHP response or receive equivalent server headers if it is later mapped to `/research`.
+The route must remain a PHP response or receive equivalent server headers if it is later mapped to another route.
 
 ## Ephemeral result and homepage handoff
 
@@ -61,3 +61,11 @@ The Shen camera stream is processed live and is never recorded or stored by this
 The first-party endpoint sets a single-use, short-lived opaque `Secure; HttpOnly; SameSite=Strict` cookie and never returns an id or raw BPM to JavaScript. The existing homepage pending-check-in pipeline remains canonical and is the journey's only `Tuning your experience` phase. Its first-party Worker consumes the opaque handoff, strips raw BPM before constructing its OpenAI request, and returns no raw BPM. No BPM, signal quality, timestamp, provider, photo, video, raw waveform, heartbeat array, HRV, Stress Index, pseudonymous biometric identifier or research record is stored in the browser, logged, placed in a URL or sent to ordinary analytics. Earlier prototype keys are removed if present.
 
 Heart Rate never directly selects or writes a song, room, `band_intent`, `carrier_intent` or DSP value. Self-report and time, weather and approximate location remain the inference authority across Horizons 1, 2 and 3. Missing, declined, invalid or failed Heart Rate reconciliation remains safe and non-blocking.
+
+## First-visit portal isolation
+
+The ordinary portal uses nested documents to retain its fullscreen owner. Its top-level document has no shared-memory isolation, so a Shen iframe inside it has no `SharedArrayBuffer`, even when the scan response has both required headers. A direct reload loads the scan as the top-level document and changes that result; this is independent of cached SDK assets.
+
+`heart-check-context.js` promotes an unisolated embedded scan to its same-origin top-level URL before camera access. Query parameters and the current tab's check-in state survive. An already isolated study iframe stays embedded. `research.php?study=1` retains study behavior; other legacy scan links redirect to `heart-check.php`.
+
+The camera check verifies isolation first. A fullscreen intent is carried for at most one minute across this handoff. Once camera permission resolves, a visitor who was in fullscreen can use Resume full screen. This always requires an explicit click and never retries fullscreen automatically during a browser permission prompt.
