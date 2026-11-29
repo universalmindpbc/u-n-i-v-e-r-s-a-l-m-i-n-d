@@ -1,0 +1,16 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+✔ fresh embedded scan promotes once with the complete check-in handoff (1.583375ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.264125ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.423417ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.2275ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (1.565417ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37.566625
+Heart Check: eight committed files published through Panthur FTP.
+Deploy complete: heart-check

@@ -1,0 +1,54 @@
+[
+  {
+    "path": "vogue/iam/research/heart-check-context.js",
+    "hash_match": true,
+    "sha256": "6708e4226adbc53129cdbb812a7dd49921cfff183b1e608268de0084340aa991"
+  },
+  {
+    "path": "vogue/iam/research/shen-heart-rate.js",
+    "hash_match": true,
+    "sha256": "8ed93f4db60690da416cd9e51020391f81f28ada547063ace85931bec9a5a111"
+  },
+  {
+    "path": "vogue/iam/research/shen-heart-rate.css",
+    "hash_match": true,
+    "sha256": "9c31962256687363d073f2fd52b67f4d4740fc05a5ea208abe1c65a08be8aeea"
+  },
+  {
+    "path": "vogue/iam/vogue-self-report.html?navigationShell=1",
+    "hash_match": true,
+    "sha256": "46c04bfffa4e8cb97c4edd9712905488f23f8b4f256c1e8c905596bf507d2444"
+  },
+  {
+    "path": "iam/check-in/index.html",
+    "hash_match": true,
+    "sha256": "5e80c0fbaebda93c6ad544d105aed2fedaeb9145c180d913be5fb937a6d13569"
+  },
+  {
+    "path": "vogue/iam/heart-check.php?offer=heart-rate",
+    "headers": [
+      "HTTP/2 200 ",
+      "cross-origin-opener-policy: same-origin",
+      "cross-origin-embedder-policy: require-corp",
+      "permissions-policy: camera=(self), microphone=()"
+    ],
+    "study_template": null
+  },
+  {
+    "path": "vogue/iam/research.php?study=1&embedded=1",
+    "headers": [
+      "HTTP/2 200 ",
+      "cross-origin-opener-policy: same-origin",
+      "cross-origin-embedder-policy: require-corp",
+      "permissions-policy: camera=(self), microphone=()"
+    ],
+    "study_template": true
+  },
+  {
+    "path": "vogue/iam/check-in-research.php",
+    "headers": [
+      "HTTP/2 200 "
+    ],
+    "study_template": null
+  }
+]

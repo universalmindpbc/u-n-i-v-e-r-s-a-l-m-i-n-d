@@ -1,0 +1,27 @@
+✔ research check-in renders the canonical page instead of duplicating it (3.107667ms)
+✔ research page is the existing I AM scene with one compact native prompt (1.522917ms)
+✔ Heart Check warms the versioned on-device engines before the scan and caches immutable vendor assets (1.456084ms)
+✔ browser controller delegates the supported 10-second Quick HR face-map measurement to Shen (1.337125ms)
+✔ official DeepAR Bright Glasses uses the same raw video stream and never owns a camera (3.610208ms)
+✔ DeepAR uses the complete frame while live Shen pixel planes preserve the SDK UI (0.398041ms)
+✔ heart rate remains bounded to the first-party handoff and a current-tab display record (1.056334ms)
+✔ heart-rate completion hands off once without returning raw BPM from the endpoint (5.711ms)
+✔ Citizen Needs imports the accepted current-tab Heart Rate into Latest Check In (0.949875ms)
+✔ short-term Shen token endpoint keeps the permanent credential server-side (0.44875ms)
+﹣ protected Shen secret resolution works and missing configuration fails closed (1.661042ms) # PHP is unavailable in this environment.
+✔ DeepAR browser licence is domain-bound and loaded only through the protected server adapter (0.489834ms)
+﹣ protected DeepAR secret resolution works and missing configuration fails closed (0.9025ms) # PHP is unavailable in this environment.
+✔ research response supplies both Web SDK isolation and camera boundaries (0.360416ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (1.715042ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.297291ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.429166ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.231458ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (2.075833ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 2
+ℹ todo 0
+ℹ duration_ms 57.640708
