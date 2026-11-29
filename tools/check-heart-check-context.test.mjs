@@ -88,6 +88,34 @@ test('windowed entry navigates directly and external destinations are rejected',
   assert.deepEqual(result.trace, ['pause', ['navigate', scanUrl]]);
 });
 
+test('completed scans and skipped scans wait for fullscreen exit before canonical TV entry', async () => {
+  for (const prefixed of [false, true]) {
+    for (const source of ['heart_check_inference', 'checkin']) {
+      const result = navigationBrowser({ prefixed });
+      const target = 'https://staging.universalmind.tv/iam/tv/?selection_source=' + source;
+      const pending = result.api.navigate(target);
+      assert.equal(result.api.navigate(target), pending);
+      assert.deepEqual(result.trace, ['exit-request']);
+      result.finishExit();
+      await new Promise(setImmediate);
+      assert.equal(result.trace.some(Array.isArray), false);
+      result.tick(500);
+      assert.equal(await pending, true);
+      assert.deepEqual(result.trace, ['exit-request', 'exit-finished', 'pause', ['navigate', target]]);
+      assert.equal(result.storage.size, 0, 'TV navigation does not create a new scan fullscreen intent');
+    }
+  }
+});
+
+test('failed fullscreen exit retains the completed-scan page with a TV retry', async () => {
+  const result = navigationBrowser();
+  const pending = result.api.navigate('https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference');
+  result.tick(5000);
+  assert.equal(await pending, false);
+  assert.deepEqual(result.trace, ['exit-request']);
+  assert.match(result.recovery[0].textContent, /continue to TV/);
+});
+
 function browser({ embedded = false, isolated = true, fullscreen = false, storageBlocked = false, storage = new Map() } = {}) {
   const events = {}, buttons = {}, navigations = [], requests = [];
   const button = { hidden: true, addEventListener: (name, fn) => { buttons[name] = fn; } };
@@ -137,6 +165,9 @@ test('fullscreen restoration requires a fresh click after camera permission', as
   await result.buttons.click();
   assert.equal(result.requests.length, 1);
   assert.equal(result.button.hidden, true);
+  result.document.fullscreenElement = null;
+  result.context.HeartCheckContext.beforeNavigation();
+  assert.equal(result.button.hidden, true, 'Fullscreen cannot be resumed during departure');
 });
 
 test('isolated embedding and standalone scans do not navigate or force fullscreen', () => {

@@ -44,7 +44,6 @@ let isStarting = false;
 let isFinishing = false;
 let liveHeartRateTimer = 0;
 let sharedCameraStream = null;
-let shenOwnsSharedCameraStream = false;
 let deepARSession = null;
 let cameraLifecycle = 0;
 let shenCompositorFrame = 0;
@@ -67,7 +66,7 @@ function revealExistingBrand() {
 
 function experienceUrl({ heartCheckCompleted = false } = {}) {
   if (studyMode) return new URL('study.php?resume=1', window.location.href).href;
-  const target = new URL("index.html", window.location.href);
+  const target = new URL("/iam/tv/", window.location.href);
   const current = new URLSearchParams(window.location.search);
   const selectedTrackId = current.get("selected_track_id");
   if (selectedTrackId) target.searchParams.set("selected_track_id", selectedTrackId);
@@ -85,6 +84,10 @@ function showStatus(message, { allowContinue = false } = {}) {
     const link = document.createElement("a");
     link.href = experienceUrl();
     link.textContent = "Continue without measuring.";
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      void leaveHeartCheck();
+    });
     status.append(link);
   }
   status.hidden = false;
@@ -336,21 +339,14 @@ async function acquireSharedVideoStream() {
   return stream;
 }
 
-function stopSharedVideoStream() {
-  const stream = sharedCameraStream;
-  sharedCameraStream = null;
-  if (!stream) return;
-  stream.getTracks().forEach((track) => {
-    if (track.readyState !== "ended") track.stop();
-  });
-}
-
 async function releaseShen() {
   cameraLifecycle += 1;
   const active = shenaiSDK;
   const activeDeepAR = deepARSession;
+  const stream = sharedCameraStream;
   shenaiSDK = null;
   deepARSession = null;
+  sharedCameraStream = null;
   stopLoadingSequence();
   stopLiveHeartRateMonitor();
   stopShenPixelCompositor();
@@ -359,22 +355,35 @@ async function releaseShen() {
   delete stage.dataset.deeparReady;
   delete stage.dataset.deeparComposite;
   transientMeasurementId = null;
-  const shenOwnedStream = shenOwnsSharedCameraStream;
-  shenOwnsSharedCameraStream = false;
-  let shenReleaseStarted = false;
   try {
-    active?.deinitialize?.();
-    shenReleaseStarted = Boolean(active && shenOwnedStream);
+    await active?.deinitialize?.();
   } catch {
-    // The application-owned fallback below still releases the camera.
+    // Explicit track cleanup remains authoritative if SDK teardown fails.
+  } finally {
+    stream?.getTracks().forEach(track => {
+      if (track.readyState !== "ended") track.stop();
+    });
   }
-  if (shenReleaseStarted) sharedCameraStream = null;
-  else stopSharedVideoStream();
   try {
     await activeDeepAR?.cleanup?.();
   } catch {
     // Camera release remains authoritative if the display-only overlay fails.
   }
+}
+
+let leavingHeartCheck = null;
+function leaveHeartCheck(options) {
+  if (leavingHeartCheck) return leavingHeartCheck;
+  window.HeartCheckContext?.beforeNavigation();
+  leavingHeartCheck = (async () => {
+    try {
+      await releaseShen();
+      return await window.HeartCheckNavigation.navigate(experienceUrl(options));
+    } finally {
+      leavingHeartCheck = null;
+    }
+  })();
+  return leavingHeartCheck;
 }
 
 async function finishAndContinue() {
@@ -422,7 +431,7 @@ async function finishAndContinue() {
     clearFinalHeartRate();
   }
   stage.dataset.state = "complete";
-  window.location.assign(experienceUrl({ heartCheckCompleted: true }));
+  await leaveHeartCheck({ heartCheckCompleted: true });
 }
 
 async function requestShortTermToken() {
@@ -476,7 +485,6 @@ function initializeWithToken(token) {
           return;
         }
         shenaiSDK.setMediaStream(sharedCameraStream, true);
-        shenOwnsSharedCameraStream = true;
         const quickHrConfirmed = await confirmQuickHeartRatePreset();
         stage.dataset.shenMeasurementPreset = quickHrConfirmed ? (studyMode && studyMeasurementSeconds === 60 ? "one-minute-all-metrics" : "quick-hr-mode") : "unexpected";
         if (!quickHrConfirmed) {
@@ -568,7 +576,7 @@ async function beginShenMeasurement() {
 }
 
 acceptButton.addEventListener("click", beginShenMeasurement);
-skipButton.addEventListener("click", () => window.location.assign(experienceUrl()));
+skipButton.addEventListener("click", () => { void leaveHeartCheck(); });
 window.addEventListener("beforeunload", releaseShen);
 window.addEventListener("pagehide", releaseShen);
 

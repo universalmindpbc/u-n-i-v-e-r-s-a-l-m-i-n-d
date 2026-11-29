@@ -38,15 +38,15 @@
     } catch { /* Other origins manage their own media. */ }
   }
 
-  function showRecovery(href) {
+  function showRecovery(href, label) {
     const status = document.querySelector('[data-shen-status]') || document.createElement('p');
     status.className = 'shen-heart-rate-status';
     status.style.cssText = 'position:fixed;inset:auto 24px 24px;z-index:1000;padding:16px;background:#111;color:#fff;font:16px/1.5 sans-serif;text-align:center';
     status.setAttribute('role', 'status');
-    status.textContent = 'Please exit full screen, then continue to Heart Check. ';
+    status.textContent = `Please exit full screen, then continue to ${label}. `;
     const link = document.createElement('a');
     link.href = href;
-    link.textContent = 'Continue to Heart Check';
+    link.textContent = `Continue to ${label}`;
     link.addEventListener('click', event => { event.preventDefault(); void navigate(href); });
     status.append(link);
     status.hidden = false;
@@ -56,8 +56,10 @@
   function navigate(value) {
     if (pending) return pending;
     const destination = new URL(value, location.href);
+    const enteringScan = /\/vogue\/iam\/(?:heart-check|research)\.php$/.test(destination.pathname);
+    const returningToTv = destination.pathname === '/iam/tv/';
     if (destination.origin !== location.origin
-      || !/\/vogue\/iam\/(?:heart-check|research)\.php$/.test(destination.pathname)) {
+      || !(enteringScan || returningToTv)) {
       return Promise.resolve(false);
     }
     pending = (async () => {
@@ -65,8 +67,8 @@
       try {
         const fullscreen = active(owner.document);
         try {
-          sessionStorage.setItem(intentKey, JSON.stringify({
-            href: destination.href, at: Date.now(), fullscreen,
+          if (enteringScan) sessionStorage.setItem(intentKey, JSON.stringify({
+              href: destination.href, at: Date.now(), fullscreen,
           }));
         } catch { /* Navigation remains available without storage. */ }
         const exited = await leaveFullscreen(owner);
@@ -76,7 +78,7 @@
         owner.location.assign(destination.href);
         return true;
       } catch {
-        showRecovery(destination.href);
+        showRecovery(destination.href, returningToTv ? 'TV' : 'Heart Check');
         return false;
       } finally { pending = null; }
     })();

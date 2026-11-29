@@ -62,7 +62,7 @@ fi
 
 # Events is an independent PHP microsite; validate its own source for scoped releases.
 if [[ "${1:-}" == heart-check ]]; then
-  "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs"
+  "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs"
   "$NODE_BIN" --check "$ROOT_DIR/i  a m/research/shen-heart-rate.js"
   if command -v php >/dev/null 2>&1; then
     for source in heart-check.php research.php check-in-research.php; do php -l "$ROOT_DIR/i  a m/$source"; done

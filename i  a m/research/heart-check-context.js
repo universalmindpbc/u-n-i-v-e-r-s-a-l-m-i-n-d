@@ -47,6 +47,7 @@
   };
   context.beforeCamera = () => { resumeFullscreen ||= parentDocuments().some(hasFullscreen); };
   context.afterCamera = () => { cameraReady = true; sync(); };
+  context.beforeNavigation = () => { cameraReady = false; sync(); };
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('[data-heart-check-fullscreen]')?.addEventListener('click', async () => {
       const root = document.documentElement;

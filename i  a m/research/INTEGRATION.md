@@ -75,3 +75,9 @@ The camera check verifies isolation first. A fullscreen intent is carried for at
 The check-in now calls `HeartCheckNavigation.navigate` before loading the scan document. This waits for the fullscreen owner to exit, allows its animation to settle, pauses outgoing media, then navigates the top-level page directly. It avoids an intermediate Heart Check iframe and prevents the isolation process switch from overlapping the old fullscreen window teardown. Existing embedded scan links use the same ordered handoff as a fallback after DOM readiness.
 
 A failed fullscreen exit keeps the existing document and exposes a retry link. Already isolated study frames retain their study owner. Automated tests model delayed standard and prefixed fullscreen exits; native Safari behavior remains part of user proofing.
+
+### Completed scan departure
+
+Normal scan completion, Skip, and Continue without measuring all call `leaveHeartCheck`. It awaits SDK/overlay release and explicitly stops any remaining camera tracks, then uses `HeartCheckNavigation` to exit fullscreen and settle before navigating directly to `/iam/tv/`. Completion keeps `selection_source=heart_check_inference`; skip/recovery keeps the existing selection context. The legacy index redirect is absent from this handoff.
+
+The staging preflight runs `tools/check-heart-check-completion.test.mjs` alongside context/navigation regressions. Browser QA must exercise the real completion callback, including duplicate SDK completion events, then verify camera release, fullscreen exit ordering, one TV navigation, visible destination controls, and a nonblank destination screenshot. SDK startup followed by Skip does not cover completion. Automated SDK results and fullscreen transitions are synthetic; native Safari behavior remains a separate proof boundary.
