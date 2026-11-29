@@ -63,6 +63,7 @@ fi
 # Events is an independent PHP microsite; validate its own source for scoped releases.
 if [[ "${1:-}" == iam-navigation ]]; then
   "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs" "$ROOT_DIR/tools/check-program-embedded.test.mjs" "$ROOT_DIR/tools/check-fashion-track-continuity.test.mjs"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-fashion-emdr-gif-mix.mjs"
   for source in global-navigation.js adaptive-environment.js adaptive-environment-television.js impact.js programme-guide.js research/shen-heart-rate.js; do "$NODE_BIN" --check "$ROOT_DIR/i  a m/$source"; done
 elif [[ "${1:-}" == heart-check ]]; then
   "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs"

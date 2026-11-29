@@ -1,0 +1,94 @@
+{
+  "label": "staging-emdr",
+  "scenario": "fashion",
+  "errors": [],
+  "navigations": [
+    "https://staging.universalmind.tv/vogue/iam/index.html",
+    "https://staging.universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "before": {
+        "music": "inxs-dont-change",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "dolce-gabbana-valley-of-the-temples",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 29.819,
+          "driftSeconds": -2.021,
+          "correction": "recovery_buffering"
+        },
+        "src": "blob:https://staging.universalmind.tv/1e4c23b2-44e2-4479-a87c-5e2dc2293210",
+        "time": 29.635955,
+        "blend": "50"
+      },
+      "after": {
+        "music": "kate-bush-running-up-that-hill",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "dolce-gabbana-valley-of-the-temples",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 50.827,
+          "driftSeconds": -2.185,
+          "correction": "recovery_buffering"
+        },
+        "src": "blob:https://staging.universalmind.tv/1e4c23b2-44e2-4479-a87c-5e2dc2293210",
+        "time": 49.688149,
+        "connected": true,
+        "paused": false,
+        "blend": "50",
+        "opacity": "0.500",
+        "events": [],
+        "handoff": "complete",
+        "emdr": true,
+        "gif": true
+      }
+    },
+    {
+      "before": {
+        "music": "kate-bush-running-up-that-hill",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "dolce-gabbana-valley-of-the-temples",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 50.827,
+          "driftSeconds": -2.185,
+          "correction": "recovery_buffering"
+        },
+        "src": "blob:https://staging.universalmind.tv/1e4c23b2-44e2-4479-a87c-5e2dc2293210",
+        "time": 50.528987,
+        "blend": "0"
+      },
+      "after": {
+        "music": "men-at-work-who-can-it-be-now",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "dolce-gabbana-valley-of-the-temples",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 71.833,
+          "driftSeconds": -2.192,
+          "correction": "recovery_buffering"
+        },
+        "src": "blob:https://staging.universalmind.tv/1e4c23b2-44e2-4479-a87c-5e2dc2293210",
+        "time": 70.362374,
+        "connected": true,
+        "paused": false,
+        "blend": "0",
+        "opacity": "1.000",
+        "events": [],
+        "handoff": "complete",
+        "emdr": true,
+        "gif": true
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "music rollover at 0% music",
+  "selectionSource": "no_checkin_random",
+  "emdr": true,
+  "passed": true
+}

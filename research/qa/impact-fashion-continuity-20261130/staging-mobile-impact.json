@@ -1,0 +1,56 @@
+{
+  "label": "staging-mobile",
+  "scenario": "impact",
+  "errors": [],
+  "navigations": [
+    "https://staging.universalmind.tv/vogue/iam/index.html",
+    "https://staging.universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "target": "theory-of-change",
+      "frame": "https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#theory-of-change",
+      "music": {
+        "track": "rihanna-diamonds",
+        "time": 2.36263,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-measurement",
+      "frame": "https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-measurement",
+      "music": {
+        "track": "rihanna-diamonds",
+        "time": 2.947958,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-funnel",
+      "frame": "https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-funnel",
+      "music": {
+        "track": "rihanna-diamonds",
+        "time": 3.512018,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-introduction",
+      "frame": "https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-introduction",
+      "music": {
+        "track": "rihanna-diamonds",
+        "time": 4.446621,
+        "paused": false,
+        "ready": 4
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "scroll impact-introduction",
+  "selectionSource": "no_checkin_random",
+  "frameStart": "https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+  "passed": true
+}
