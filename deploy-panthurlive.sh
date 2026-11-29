@@ -874,7 +874,8 @@ deploy_heart_check() {
   manifest_tmp="$(mktemp)"
   if [[ -f "$MANIFEST_FILE" ]]; then cp "$MANIFEST_FILE" "$manifest_tmp"; fi
   for relative in "${paths[@]}"; do
-    remote="${relative/i  a m\//vogue\/iam\/}"
+    remote="$relative"
+    if [[ "$relative" == "i  a m/"* ]]; then remote="vogue/iam/${relative#i  a m/}"; fi
     manifest_key="${remote#vogue/iam/}"
     put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
     awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
