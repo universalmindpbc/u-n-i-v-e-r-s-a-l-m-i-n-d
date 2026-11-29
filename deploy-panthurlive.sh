@@ -862,7 +862,7 @@ deploy_events() {
 # Heart Check uses the existing Panthur transport with only its committed files.
 deploy_heart_check() {
   local relative remote manifest_key manifest_tmp
-  local paths=("i  a m/research/heart-check-navigation.js" "i  a m/globe.js" "i  a m/research/heart-check-context.js" "i  a m/research/shen-heart-rate.js" "i  a m/research/shen-heart-rate.css" "i  a m/heart-check.php" "i  a m/research.php" "i  a m/check-in-research.php" "i  a m/vogue-self-report.html" "iam/check-in/index.html")
+  local paths=("i  a m/research/heart-check-navigation.js" "i  a m/globe.js" "i  a m/research/heart-check-context.js" "i  a m/research/shen-heart-rate.js" "i  a m/research/shen-heart-rate.css" "i  a m/heart-check.php" "i  a m/research.php" "i  a m/check-in-research.php" "i  a m/vogue-self-report.html" "iam/check-in/index.html" "i  a m/index.html" "i  a m/index-alt.html" "i  a m/globe.html" "i  a m/community-globe.html" "iam/tv/index.html")
   if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
     echo "Refusing to deploy uncommitted Heart Check source." >&2
     return 1
@@ -883,7 +883,7 @@ deploy_heart_check() {
     printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
   done
   mv "$manifest_tmp" "$MANIFEST_FILE"
-  echo "Heart Check: ten committed files published through Panthur FTP."
+  echo "Heart Check: fifteen committed files published through Panthur FTP."
 }
 
 # Publish both RCT reading routes and their PDF through the existing transport.
