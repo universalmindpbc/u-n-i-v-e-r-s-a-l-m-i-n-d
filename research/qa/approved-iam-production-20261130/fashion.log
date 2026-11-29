@@ -1,0 +1,98 @@
+random visitor entry
+Safety Cushion programme
+Fashion playing
+music rollover at 50% music
+music rollover at 0% music
+{
+  "label": "production",
+  "scenario": "fashion",
+  "errors": [],
+  "navigations": [
+    "https://universalmind.tv/vogue/iam/index.html",
+    "https://universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "before": {
+        "music": "icehouse-electric-blue",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "jacquemus-le-coup-de-soleil",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 266.437,
+          "driftSeconds": -1.389,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/7b54c116-a7cd-4b19-a0bb-8c8f4244a4ba",
+        "time": 265.061688,
+        "blend": "50"
+      },
+      "after": {
+        "music": "david-bowie-fashion",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "jacquemus-le-coup-de-soleil",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 287.444,
+          "driftSeconds": -1.437,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/7b54c116-a7cd-4b19-a0bb-8c8f4244a4ba",
+        "time": 287.197732,
+        "connected": true,
+        "paused": false,
+        "blend": "50",
+        "opacity": "0.500",
+        "events": [],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    },
+    {
+      "before": {
+        "music": "david-bowie-fashion",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "jacquemus-le-coup-de-soleil",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 287.444,
+          "driftSeconds": -1.437,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/7b54c116-a7cd-4b19-a0bb-8c8f4244a4ba",
+        "time": 288.560779,
+        "blend": "0"
+      },
+      "after": {
+        "music": "gerry-rafferty-baker-street",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "jacquemus-le-coup-de-soleil",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 308.45,
+          "driftSeconds": -1.44,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/7b54c116-a7cd-4b19-a0bb-8c8f4244a4ba",
+        "time": 308.206154,
+        "connected": true,
+        "paused": false,
+        "blend": "0",
+        "opacity": "1.000",
+        "events": [],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "music rollover at 0% music",
+  "selectionSource": "no_checkin_random",
+  "passed": true
+}
