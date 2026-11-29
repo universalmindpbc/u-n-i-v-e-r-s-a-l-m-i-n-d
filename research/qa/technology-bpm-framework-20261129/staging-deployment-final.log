@@ -1,0 +1,35 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+✔ completed-scan callback awaits SDK and camera cleanup, submits one handoff, then uses guarded TV navigation (3.144875ms)
+✔ SDK teardown failure still stops the camera and completes the handoff (1.211709ms)
+✔ skip departure releases resources and uses the same guarded navigation (0.834167ms)
+✔ error departure releases resources and uses the same guarded navigation (0.631834ms)
+✔ completed measurement remains visible when inference handoff acceptance is false (0.651875ms)
+✔ completed measurement remains visible when inference handoff acceptance is true (0.61325ms)
+✔ invalid or absent measurement never creates a BPM display record (0.496958ms)
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.83975ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (1.223375ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.495125ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.327084ms)
+✔ completed scans and skipped scans wait for fullscreen exit before canonical TV entry (1.427167ms)
+✔ failed fullscreen exit retains the completed-scan page with a TV retry (0.338333ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.64925ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.25575ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.429709ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.248583ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (0.317833ms)
+✔ embedded videos selection uses the active TV and never restarts check-in (1.219625ms)
+✔ embedded parties selection uses the active TV and never restarts check-in (0.317541ms)
+✔ embedded radio selection uses the active TV and never restarts check-in (0.25825ms)
+✔ embedded comedy selection uses the active TV and never restarts check-in (0.271042ms)
+✔ failed channel switch keeps the Program page and exposes retry (0.29025ms)
+✔ standalone Program retains the existing entry journey (0.248708ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42.909958
+I AM navigation: 47 committed files published through Panthur FTP.
+Deploy complete: iam-navigation

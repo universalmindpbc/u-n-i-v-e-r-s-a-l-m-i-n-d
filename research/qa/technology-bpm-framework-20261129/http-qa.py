@@ -52,10 +52,22 @@ def check(relative):
 paths = (root / 'tools/iam-navigation-release-files.txt').read_text().splitlines()
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     results = list(pool.map(check, paths))
+assets = {('/' + path.replace('i  a m/', 'vogue/iam/', 1)): path for path in paths if path.endswith(('.js', '.css'))}
+asset_urls = set()
+for path in paths:
+    for reference in re.findall(r'["\']([^"\']+\.(?:js|css)\?v=[^"\']+)["\']', (root / path).read_text()):
+        url = urllib.parse.urljoin(origin + 'vogue/iam/', reference)
+        if urllib.parse.urlparse(url).path in assets:
+            asset_urls.add(url)
+for url in sorted(asset_urls):
+    path = assets[urllib.parse.urlparse(url).path]
+    headers, body = fetch(url)
+    assert body == (root / path).read_bytes(), ('browser asset URL', url)
+    results.append({'browserAssetUrl': url, 'exactSource': True})
 for route in ('iam/tv/', 'iam/technology/', 'iam/program/'):
     headers, body = fetch(origin + route)
     expected = (root / route / 'index.html').read_bytes()
     assert body == expected, route
     results.append({'canonicalRoute': route, 'status': 200, 'exactSource': True})
 (audit / 'http-qa.json').write_text(json.dumps({'passed': True, 'checks': results}, indent=2) + '\n')
-print(f'{len(paths)} deployed files and 3 canonical routes verified')
+print(f'{len(paths)} deployed files, {len(asset_urls)} exact browser asset URLs and 3 canonical routes verified')

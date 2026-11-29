@@ -26,6 +26,9 @@ try {
  });
  const page=await context.newPage();page.setDefaultTimeout(20000);
  await page.goto('https://staging.universalmind.tv/vogue/iam/index.html',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>document.body.dataset.adaptiveSelectionSource==='no_checkin_random');
+ result.selectionSource=await page.locator('body').getAttribute('data-adaptive-selection-source');
+ assert.equal(result.selectionSource,'no_checkin_random');
  await page.locator('[data-adaptive-play]').click();
  await page.locator('body.television-room-open').waitFor({state:'attached'});
  await page.locator('.global-nav-trigger').click();
@@ -59,11 +62,12 @@ try {
    await page.screenshot({path:output+'menu-'+(candidate?'candidate':'staging')+'-'+viewport.width+'-expanded.png'});
    result.layouts.push(layout);
    await page.keyboard.press('Escape');
+   await page.locator('[data-global-nav]').waitFor({state:'hidden'});
    await page.locator('.global-nav-trigger').click();
    await page.locator('[data-global-nav]').waitFor({state:'visible'});
    assert.equal(await more.getAttribute('aria-expanded'),'false');
  }
- await page.goto('https://staging.universalmind.tv/iam/technology/');
+ await page.goto('https://staging.universalmind.tv/iam/technology/',{waitUntil:'domcontentloaded'});
  await page.locator('[data-tensor-open]').first().waitFor({state:'visible'});
  assert.equal(await page.locator('[data-checkin-heart-rate]').isHidden(),true);
  await page.locator('[data-tensor-open]').first().click();
@@ -72,4 +76,4 @@ try {
  result.emptySessionBpmHidden=true;result.standaloneFramework=true;
  result.passed=true;
 } catch(error){result.error=error.stack;process.exitCode=1;}
-finally{if(context)await context.close();await fs.rm(profile,{recursive:true,force:true});await fs.writeFile(output+'menu-qa.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));}
+finally{if(context){for(const p of context.pages())for(const frame of p.frames())await Promise.race([frame.evaluate(()=>document.querySelectorAll('video,audio').forEach(m=>m.pause())).catch(()=>{}),new Promise(r=>setTimeout(r,1000))]);await context.close();}await fs.rm(profile,{recursive:true,force:true});await fs.writeFile(output+'menu-qa.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));}

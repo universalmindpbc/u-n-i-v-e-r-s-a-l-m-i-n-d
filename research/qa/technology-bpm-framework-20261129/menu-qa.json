@@ -1,7 +1,8 @@
 {
-  "candidate": true,
+  "candidate": false,
   "muted": true,
   "nativeFullscreen": false,
+  "selectionSource": "no_checkin_random",
   "before": {
     "hidden": "false",
     "classes": "global-nav is-open",
@@ -23,5 +24,70 @@
       }
     ]
   },
+  "layouts": [
+    {
+      "bottom": 902.03125,
+      "width": 1440,
+      "height": 1000,
+      "overflow": false
+    },
+    {
+      "bottom": 740.0625,
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    }
+  ],
+  "buttonLayout": {
+    "rect": {
+      "x": 46.796875,
+      "y": 478.28125,
+      "width": 88,
+      "height": 44,
+      "top": 478.28125,
+      "right": 134.796875,
+      "bottom": 522.28125,
+      "left": 46.796875
+    },
+    "display": "flex",
+    "visibility": "visible",
+    "html": "<button class=\"global-nav-item global-nav-more\" type=\"button\" data-nav-more=\"\" aria-expanded=\"false\" aria-controls=\"global-nav-more-items\" aria-label=\"Show more navigation\">\n  <svg viewBox=\"0 0 88 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16M12 4v16M36 12h16M44 4v16M68 12h16M76 4v16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"square\"></path></svg>\n</button>",
+    "rules": [
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/styles.css?v=global-nav-single-shell-2-technology-submenu-133pct-normal-1",
+        "rule": "* { box-sizing: border-box; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/styles.css?v=global-nav-single-shell-2-technology-submenu-133pct-normal-1",
+        "rule": ".global-nav-item, .global-nav-submenu a, .global-nav-submenu button { display: block; padding: 0px; border: 0px; background: transparent; color: rgba(255, 255, 255, 0.96); cursor: pointer; font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; line-height: 1; text-align: left; text-decoration: none; text-transform: lowercase; transition: color 260ms, opacity 260ms; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/styles.css?v=global-nav-single-shell-2-technology-submenu-133pct-normal-1",
+        "rule": ".global-nav-item { font-size: clamp(28px, 2.25vw, 46px); font-weight: 700; letter-spacing: 0.46em; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+        "rule": ".global-nav, .global-nav * { box-sizing: border-box; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+        "rule": ".global-nav .global-nav-item, .global-nav-submenu { flex-shrink: 0; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+        "rule": ".global-nav .global-nav-item, .global-nav-submenu a, .global-nav-submenu button { display: block; padding: 0px; border: 0px; background: transparent; color: rgba(255, 255, 255, 0.96); cursor: pointer; font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; line-height: 1; text-align: left; text-decoration: none; text-transform: lowercase; transition: color 260ms, opacity 260ms; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+        "rule": ".global-nav .global-nav-item { font-size: clamp(26.446px, 2.12513vw, 43.447px); font-weight: 700; letter-spacing: 0.43447em; }"
+      },
+      {
+        "sheet": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+        "rule": ".global-nav .global-nav-more { display: flex; align-items: center; min-height: 44px; min-width: 88px; }"
+      }
+    ]
+  },
+  "emptySessionBpmHidden": true,
+  "standaloneFramework": true,
   "passed": true
 }
