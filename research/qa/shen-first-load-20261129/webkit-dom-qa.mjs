@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+import fs from 'node:fs/promises';
+import {webkit} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const origin='https://staging.universalmind.tv';
+const output=fileURLToPath(new URL('./webkit.json',import.meta.url));
+const browser=await webkit.launch({headless:true});
+const result={playback:'blocked at API and network; no camera or native fullscreen invoked',cases:[]};
+try{
+ const context=await browser.newContext({viewport:{width:1440,height:1000}});
+ await context.addInitScript(()=>{
+  HTMLMediaElement.prototype.play=function(){return Promise.resolve();};
+  // Exercise Safari's prefixed, void-returning exit without native fullscreen.
+  let fullscreen=false;
+  Object.defineProperty(document,'fullscreenElement',{configurable:true,get:()=>null});
+  Object.defineProperty(document,'webkitFullscreenElement',{configurable:true,get:()=>fullscreen?document.documentElement:null});
+  Element.prototype.requestFullscreen=function(){fullscreen=true;document.dispatchEvent(new Event('webkitfullscreenchange'));return Promise.resolve();};
+  Element.prototype.webkitRequestFullscreen=Element.prototype.requestFullscreen;
+  document.exitFullscreen=undefined;
+  document.webkitExitFullscreen=()=>{
+    sessionStorage.setItem('qaExitRequested',String(Date.now()));
+    setTimeout(()=>{fullscreen=false;sessionStorage.setItem('qaExitFinished',String(Date.now()));document.dispatchEvent(new Event('webkitfullscreenchange'));},350);
+  };
+  window.AudioContext=window.webkitAudioContext=function(){throw Error('Audio disabled for DOM-only QA');};
+  if(navigator.mediaDevices)navigator.mediaDevices.getUserMedia=()=>Promise.reject(Error('Camera disabled for DOM-only QA'));
+ });
+ await context.route('**/*',route=>{
+  const request=route.request();
+  if(request.resourceType()==='media'||/\.(m3u8|mp4|mp3|aac|m4a|wav|ts)(\?|$)|cloudflarestream\.com|radio\.co|somafm\.com/.test(request.url()))return route.abort();
+  return route.continue();
+ });
+ const page=await context.newPage();
+ const scanRequests=[];
+ page.on('request',request=>{if(request.isNavigationRequest()&&new URL(request.url()).pathname.endsWith('/heart-check.php'))scanRequests.push({mainFrame:request.frame()===page.mainFrame(),at:Date.now()});});
+ await page.goto(origin+'/',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>!!window.UniversalMindEntry);
+ await page.evaluate(()=>window.UniversalMindEntry.openDestination('/iam/check-in/','Check in'));
+ const frame=page.frameLocator('.um-experience-frame');
+ await frame.locator('[data-iam-start]').click({timeout:60000});
+ await frame.locator('[data-iam-input]').fill('calm and curious');
+ await frame.locator('[data-iam-input]').press('Enter');
+ await page.waitForURL('**/heart-check.php?**',{timeout:60000});
+ await page.locator('[data-heart-rate-accept]').waitFor();
+ const first=await page.evaluate(()=>({url:location.href,isolated:crossOriginIsolated,sharedArrayBuffer:typeof SharedArrayBuffer,topLevel:window===top,checkin:sessionStorage.getItem('iamLatestCheckinValue')}));
+ assert.equal(first.isolated,true);assert.equal(first.sharedArrayBuffer,'function');assert.equal(first.topLevel,true);
+ const navigation=await page.evaluate(()=>({exitRequested:Number(sessionStorage.getItem('qaExitRequested')),exitFinished:Number(sessionStorage.getItem('qaExitFinished'))}));
+ assert.equal(scanRequests.length,1);
+ assert.equal(scanRequests[0].mainFrame,true);
+ assert.ok(navigation.exitFinished>navigation.exitRequested);
+ assert.ok(scanRequests[0].at-navigation.exitFinished>=450);
+ result.cases.push({name:'fresh portal check-in with prefixed asynchronous fullscreen exit',...first,navigation,scanRequests:scanRequests.slice()});
+ await page.waitForTimeout(1200);
+ assert.equal(scanRequests.length,1,'Offer remains visible without a second navigation');
+ await page.locator('[data-heart-rate-accept]').waitFor({state:'visible'});
+ await page.reload({waitUntil:'domcontentloaded'});
+ result.cases.push({name:'repeat direct visit',...await page.evaluate(()=>({isolated:crossOriginIsolated,topLevel:window===top}))});
+ await page.setViewportSize({width:834,height:1194});
+ await page.locator('[data-heart-rate-accept]').waitFor();
+ await page.screenshot({path:output.replace('webkit.json','webkit-offer-tablet.png')});
+ await page.setViewportSize({width:1920,height:1080});
+ await page.screenshot({path:output.replace('webkit.json','webkit-offer-desktop.png')});
+ await page.goto(origin+'/vogue/iam/study.php?login=1',{waitUntil:'domcontentloaded'});
+ await page.evaluate(()=>{const frame=document.createElement('iframe');frame.id='study-scan-qa';frame.src='research.php?study=1&embedded=1';frame.allow='camera; fullscreen';document.body.append(frame);});
+ const study=page.frameLocator('#study-scan-qa');
+ await study.locator('[data-heart-rate-accept]').waitFor();
+ const studyState=await study.locator('body').evaluate(()=>({isolated:crossOriginIsolated,topLevel:top===window,study:document.body.classList.contains('study-heart-check')}));
+ assert.equal(studyState.isolated,true);assert.equal(studyState.topLevel,false);assert.equal(studyState.study,true);
+ result.cases.push({name:'existing isolated study frame retained',...studyState});
+ await fs.writeFile(output,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+}finally{await browser.close();}

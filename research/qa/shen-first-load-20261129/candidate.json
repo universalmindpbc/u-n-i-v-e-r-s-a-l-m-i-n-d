@@ -1,0 +1,118 @@
+{
+  "mode": "after",
+  "candidate": true,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "cold": {
+    "url": "https://staging.universalmind.tv/vogue/iam/heart-check.php?offer=heart-rate&selection_source=checkin",
+    "isolated": true,
+    "sharedArrayBuffer": "function",
+    "topLevel": true,
+    "frames": 0,
+    "pendingCheckIn": "I am calm and curious"
+  },
+  "navigation": {
+    "exitRequested": 1795921238966,
+    "exitFinished": 1795921239317,
+    "cameraRequests": 0,
+    "scanRequests": [
+      {
+        "mainFrame": true,
+        "at": 1795921239822
+      }
+    ]
+  },
+  "scan": {
+    "stage": {
+      "shenStage": "",
+      "state": "measurement",
+      "shenLoadingProgress": "100",
+      "cameraStreams": "1",
+      "cameraVideoTracks": "1",
+      "cameraAudioTracks": "0",
+      "shenMeasurementPresetExpected": "10",
+      "shenMeasurementPresetActive": "10",
+      "shenMeasurementPreset": "quick-hr-mode",
+      "shenBranding": "sdk-controlled",
+      "deeparEffect": "official-bright-glasses",
+      "shenVisualizationConfig": "face-map-and-blood-flow",
+      "shenMeasurement": "quick-heart-rate-10-seconds",
+      "deeparReady": "true",
+      "deeparComposite": "full-frame-with-live-shen-pixel-planes"
+    },
+    "cameraRequests": 1,
+    "fullscreenButton": true,
+    "fullscreenRequests": 0
+  },
+  "repeat": {
+    "isolated": true,
+    "topLevel": true
+  },
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=checkin",
+    "html": {
+      "adaptiveEnvironment": "ready"
+    },
+    "body": {
+      "adaptiveSelectionState": "ready",
+      "broadcastClockState": "ready",
+      "broadcastInteractionState": "idle",
+      "broadcastInteractionChannel": "",
+      "broadcastInteractionProgramme": "",
+      "broadcastInteractionReceivedBlooms": "0",
+      "circleRoomsReady": "true",
+      "mantraVolumePercent": "77",
+      "mantraVolumeGain": "1.0000",
+      "broadcastClockSource": "server_midpoint_monotonic",
+      "broadcastClockOffsetMs": "128.0",
+      "broadcastClockAnchor": "performance_monotonic",
+      "broadcastClockLastSyncMs": "1795921249896",
+      "broadcastClockRoundTripMs": "41.7",
+      "mantraSampleCount": "0",
+      "mantraActiveVoiceCount": "0",
+      "audioWalletJoined": "false",
+      "fashionRunway": "jacquemus-le-coup-de-soleil",
+      "fashionVisualScope": "public",
+      "fashionSelectionSource": "algorithm",
+      "musicChannelMode": "videos",
+      "musicChannelItem": "broadcast-video-inner-planes",
+      "quantumTreePeakVolume": "0.0550",
+      "quantumTreeConfigSource": "platform",
+      "musicVideosRecommendationCount": "4",
+      "musicPartiesRecommendationCount": "4",
+      "musicRadioRecommendationCount": "4",
+      "musicFashionRecommendationCount": "3",
+      "musicRecommendationSource": "editorial_taste_exploration",
+      "musicAtWorkContext": "false",
+      "programGuideState": "ready",
+      "fashionRecommendationCount": "3",
+      "fashionRecommendationSource": "editorial_and_taste",
+      "adaptiveSoundOutputMultiplier": "1.00",
+      "adaptiveSoundPanel": "ready",
+      "adaptiveSoundPanelOpen": "false",
+      "adaptiveSoundEngine": "no_current_session_selection",
+      "radioFashionPreloadTargets": "0",
+      "radioFashionPreloadReady": "0",
+      "adaptiveTrackId": "rihanna-diamonds",
+      "adaptiveSelectionSource": "checkin"
+    }
+  }
+}

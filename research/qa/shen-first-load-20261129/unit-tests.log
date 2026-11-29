@@ -1,0 +1,17 @@
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.412833ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (0.817125ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.370667ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.268208ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.572583ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.220917ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.375125ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.226875ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (0.857ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36.778083
