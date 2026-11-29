@@ -1,0 +1,67 @@
+{
+  "environment": "https://universalmind.tv",
+  "released_at": "2026-11-29T14:57:36.886649+11:00",
+  "timezone": "Australia/Sydney",
+  "release_tag": "production-2026-11-29-1457",
+  "approved_staging_commit": "f001892535ff4075d82dc21c080c3b7d4740bfb4",
+  "prior_production_commit": "2c9f2a998568cc4a176fc13b2e87df97fe979fb5",
+  "authorization": "Ben confirmed the staging fix worked and explicitly requested production deployment in this chat.",
+  "website_source": "Exact approved staging source; no additional website changes.",
+  "deployment": "./deploy-panthurlive.sh heart-check; fifteen committed files via existing Panthur FTP transport.",
+  "verification": {
+    "local_regressions_passed": 15,
+    "portal_navigation": "14 legacy routes and 29 chapters passed.",
+    "browser_cases": [
+      {
+        "record": "production-chromium-complete-fullscreen.json",
+        "passed": true,
+        "browser": "chromium",
+        "scenario": "complete-fullscreen",
+        "destination": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.99761875
+      },
+      {
+        "record": "production-chromium-complete-windowed.json",
+        "passed": true,
+        "browser": "chromium",
+        "scenario": "complete-windowed",
+        "destination": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.9976208333333333
+      },
+      {
+        "record": "production-chromium-skip-fullscreen.json",
+        "passed": true,
+        "browser": "chromium",
+        "scenario": "skip-fullscreen",
+        "destination": "https://universalmind.tv/iam/tv/?selection_source=checkin",
+        "nonwhite_pixel_ratio": 0.9976076388888889
+      },
+      {
+        "record": "production-chromium-camera-denied.json",
+        "passed": true,
+        "browser": "chromium",
+        "scenario": "camera-denied",
+        "destination": "https://universalmind.tv/iam/tv/?selection_source=checkin",
+        "nonwhite_pixel_ratio": 0.9975979166666666
+      },
+      {
+        "record": "production-webkit-complete-fullscreen.json",
+        "passed": true,
+        "browser": "webkit",
+        "scenario": "complete-fullscreen",
+        "destination": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.9965384476338527
+      }
+    ],
+    "http": "Twelve deployed static assets match approved hashes; isolation headers, script versions, query-preserving legacy redirect and study markup verified.",
+    "visual": "Production Chromium desktop and WebKit portrait TV screenshots inspected; all five cases verify visible controls and nonblank screenshot pixels.",
+    "api": "Completed scans send one synthetic result to the handoff endpoint (202); inference and music selection each return 200 once and render TV."
+  },
+  "limits": [
+    "Chromium uses the real Shen SDK with a synthetic camera and controlled synthetic final result.",
+    "WebKit uses a test SDK and stream with playback and real camera blocked.",
+    "Native fullscreen is simulated asynchronously; Ben confirmed the actual Safari staging flow before approval.",
+    "Password login and physiological measurement accuracy are outside these automated checks."
+  ],
+  "safety": "Chromium --mute-audio confirmed before navigation; one playback-capable test process at a time; every browser and fake camera closes in finally handlers."
+}

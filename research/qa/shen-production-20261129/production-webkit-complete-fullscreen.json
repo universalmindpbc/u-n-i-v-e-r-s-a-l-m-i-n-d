@@ -1,0 +1,126 @@
+{
+  "label": "production-webkit",
+  "browserName": "webkit",
+  "scenario": "complete-fullscreen",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795924529108
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795924531629
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795924537140
+    }
+  ],
+  "playback": "blocked at media API, audio API and network",
+  "phase": "tv",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "unavailable",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "false",
+    "deeparComposite": "unavailable"
+  },
+  "tv": {
+    "url": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 834,
+          "height": 1194
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 176.265625,
+          "height": 35.015625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9965384476338527
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795924531999
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795924533798
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795924533800
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795924534001,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795924536231
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795924536632,
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "passed": true
+}

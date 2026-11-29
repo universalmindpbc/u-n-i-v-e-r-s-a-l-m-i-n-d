@@ -1,0 +1,95 @@
+{
+  "label": "production-chromium",
+  "browserName": "chromium",
+  "scenario": "skip-fullscreen",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795924588774
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795924591161
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795924592484
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "tv",
+  "tv": {
+    "url": "https://universalmind.tv/iam/tv/?selection_source=checkin",
+    "state": "ready",
+    "source": "checkin",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976076388888889
+  },
+  "trace": [
+    {
+      "name": "fullscreen-enter",
+      "at": 1795924591555
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795924591580
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795924591981,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795924592551,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "passed": true
+}
