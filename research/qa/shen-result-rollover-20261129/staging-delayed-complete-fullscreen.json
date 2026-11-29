@@ -1,0 +1,272 @@
+{
+  "label": "staging-delayed",
+  "browserName": "chromium",
+  "scenario": "complete-fullscreen",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "resultMode": "delayed",
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795929095788
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795929098315
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795929113023
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "program",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "official-bright-glasses",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "true",
+    "deeparComposite": "full-frame-with-live-shen-pixel-planes"
+  },
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976131944444444,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795929109083,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795929098743
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795929108641
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795929108642
+    },
+    {
+      "name": "result-ready",
+      "at": 1795929109024
+    },
+    {
+      "name": "sdk-deinitialize",
+      "at": 1795929109084,
+      "ready": true
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795929109084,
+      "state": "ended"
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795929109090,
+      "state": "ended"
+    },
+    {
+      "name": "result-visible",
+      "at": 1795929109091,
+      "bpm": "\n            \n            Your heart rate\n            74 BPM\n          ",
+      "record": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795929109083,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795929112120
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795929112521,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795929113089,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "programCursor": "pointer",
+  "compactMenu": {
+    "hidden": [
+      "business-model",
+      "traction",
+      "impact",
+      "check-in",
+      "our-team",
+      "shop",
+      "contact"
+    ],
+    "keyboardToggle": true
+  },
+  "technology": {
+    "url": "https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+    "heart": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795929109083,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}",
+    "visible": true,
+    "checkin": "calm and curious"
+  },
+  "rollover": {
+    "width": 64,
+    "labelX": 99.828125
+  },
+  "framework": {
+    "url": "https://staging.universalmind.tv/iam/technology/",
+    "frames": [
+      "https://staging.universalmind.tv/iam/technology/",
+      "https://staging.universalmind.tv/vogue/iam/community-globe.html?v=flora-travel-globe-1",
+      "https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+      "https://staging.universalmind.tv/iam/technology/?homepageRadar=1"
+    ],
+    "body": "adaptive-television-page homepage-radar-highlight-physiological adaptive-typewriter-complete adaptive-music-selection-ready television-wallet-pointer-locked television-is-fullscreen television-room-open television-page-view-open"
+  },
+  "program": {
+    "channel": "video-safety-cushion",
+    "beforeNavigations": 3,
+    "after": {
+      "url": "https://staging.universalmind.tv/iam/tv/",
+      "roomOpen": true,
+      "state": {
+        "mode": "videos",
+        "activeItemId": "broadcast-video-safety-cushion",
+        "activeRadioStationId": "",
+        "shelfOpen": false,
+        "recommendations": {
+          "videos": [
+            "broadcast-video-inner-planes",
+            "broadcast-video-champagne-bohemia",
+            "broadcast-video-modul8-infinity"
+          ],
+          "parties": [
+            "broadcast-party-inner-planes",
+            "broadcast-party-champagne-bohemia",
+            "broadcast-party-modul8-infinity"
+          ],
+          "radio": [
+            "broadcast-radio-inner-planes",
+            "broadcast-radio-champagne-bohemia",
+            "broadcast-radio-modul8-infinity"
+          ],
+          "fashion": [
+            "broadcast-fashion-restore",
+            "broadcast-fashion-social-uplift",
+            "broadcast-fashion-underground-intensity"
+          ]
+        },
+        "radioStationCount": 13,
+        "groupQueue": [],
+        "inGroup": false,
+        "atWork": false,
+        "broadcast": {
+          "mode": "shared",
+          "channelId": "video-safety-cushion",
+          "entryOpen": false,
+          "pendingChannelId": "",
+          "trackId": "peter-gabriel-sledgehammer",
+          "stationId": "",
+          "targetSeconds": 306.395,
+          "driftSeconds": -0.063,
+          "correction": "entry_seek"
+        },
+        "fashionBroadcast": {
+          "mode": "personal",
+          "channelId": "",
+          "runwayId": "",
+          "pairingSource": "",
+          "targetSeconds": 0,
+          "driftSeconds": 0,
+          "correction": ""
+        },
+        "radioVisualBroadcast": {
+          "mode": "stopped",
+          "channelId": "",
+          "runwayId": "",
+          "targetSeconds": 0,
+          "driftSeconds": 0,
+          "correction": ""
+        },
+        "radioPlayback": {
+          "state": "stopped",
+          "transport": "",
+          "bufferSeconds": 0,
+          "initialBufferSeconds": 0,
+          "waitingCount": 0,
+          "stalledCount": 0,
+          "recoveryCount": 0,
+          "lastHlsError": ""
+        }
+      },
+      "heart": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795929109083,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}",
+      "checkin": "I am calm and curious"
+    }
+  },
+  "passed": true
+}

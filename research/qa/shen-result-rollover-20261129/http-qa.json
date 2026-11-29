@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "vogue/iam/adaptive-environment-television.css",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "9b9dbe33e1d8643a43635124ebb9b01b191fc67a2cd77eba5851d1ba6f9b446f"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment-television.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "1a7d505f64e29cf372a00f6df5343f847b5ca96bc555407e3be2dbc8ee722d49"
+    },
+    {
+      "path": "vogue/iam/heart-check.php",
+      "status": 200,
+      "dynamicPageHeadersAndScriptVerified": true
+    },
+    {
+      "path": "vogue/iam/index-alt.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "54779dbfc99765d787c23a261713fddfcb3f742237f63a9e7100b279174ff3a0"
+    },
+    {
+      "path": "vogue/iam/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "96adaca2b233b26f88ccaa006151f534753f946aa30452904741c1a289eb489c"
+    },
+    {
+      "path": "vogue/iam/research/shen-heart-rate.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "091b8311ba4c14f9313baeb889a449fc22d5d5855650a4e19e1491711098af2c"
+    },
+    {
+      "path": "iam/tv/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "42f78d62fd66d4c36943ce7a08bddfe2be78a52e2513a4a241c439911d474275"
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.css?v=music-tv-css-9b9dbe33e1d8",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/research/shen-heart-rate.js?v=shen-heart-rate-js-091b8311ba4c",
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/tv/",
+      "status": 200,
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/technology/",
+      "status": 200,
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/program/",
+      "status": 200,
+      "exactSource": true
+    }
+  ]
+}

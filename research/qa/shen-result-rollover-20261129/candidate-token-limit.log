@@ -1,0 +1,26 @@
+QA phase: portal
+QA phase: offer
+{
+  "label": "candidate-token-limit",
+  "scenario": "complete-fullscreen",
+  "browserName": "chromium",
+  "passed": true,
+  "api": [
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 429
+    },
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ]
+}

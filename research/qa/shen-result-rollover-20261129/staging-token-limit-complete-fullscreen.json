@@ -1,0 +1,46 @@
+{
+  "label": "staging-token-limit",
+  "browserName": "chromium",
+  "scenario": "complete-fullscreen",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "resultMode": "delayed",
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 429
+    },
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795929646433
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795929648943
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795929654266
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "offer",
+  "recovery": "Please wait before starting another heart-rate check. Continue without measuring.",
+  "passed": true
+}

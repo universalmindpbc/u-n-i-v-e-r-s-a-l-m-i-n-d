@@ -1,0 +1,106 @@
+{
+  "label": "staging",
+  "candidate": false,
+  "viewports": [
+    {
+      "viewport": {
+        "width": 1470,
+        "height": 956
+      },
+      "trigger": {
+        "x": 20.125,
+        "y": 19.84375,
+        "width": 64,
+        "height": 64
+      },
+      "label": {
+        "x": 100.28125,
+        "y": 36.4765625,
+        "width": 128.4375,
+        "height": 30.734375
+      },
+      "opacity": "1"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "trigger": {
+        "x": 20,
+        "y": 19.4375,
+        "width": 64,
+        "height": 64
+      },
+      "label": {
+        "x": 99.828125,
+        "y": 36.0703125,
+        "width": 128.4375,
+        "height": 30.734375
+      },
+      "opacity": "1"
+    },
+    {
+      "viewport": {
+        "width": 834,
+        "height": 1194
+      },
+      "trigger": {
+        "x": 20,
+        "y": 14,
+        "width": 64,
+        "height": 64
+      },
+      "label": {
+        "x": 96,
+        "y": 30.6328125,
+        "width": 128.4375,
+        "height": 30.734375
+      },
+      "opacity": "1"
+    }
+  ],
+  "errors": [],
+  "mutedProcessConfirmed": true,
+  "selection": {
+    "broadcastClockState": "ready",
+    "broadcastInteractionState": "idle",
+    "broadcastInteractionChannel": "",
+    "broadcastInteractionProgramme": "",
+    "broadcastInteractionReceivedBlooms": "0",
+    "circleRoomsReady": "true",
+    "mantraVolumePercent": "77",
+    "mantraVolumeGain": "1.0000",
+    "audioWalletJoined": "false",
+    "fashionRunway": "jacquemus-le-coup-de-soleil",
+    "fashionVisualScope": "public",
+    "fashionSelectionSource": "algorithm",
+    "musicChannelMode": "videos",
+    "musicChannelItem": "broadcast-video-inner-planes",
+    "adaptiveTrackId": "charli-xcx-house-john-cale",
+    "adaptiveSelectionSource": "no_checkin_random",
+    "quantumTreePeakVolume": "0.0550",
+    "quantumTreeConfigSource": "platform",
+    "programGuideState": "loading",
+    "mantraSampleCount": "0",
+    "mantraActiveVoiceCount": "0",
+    "fashionRecommendationCount": "3",
+    "fashionRecommendationSource": "editorial_and_taste",
+    "adaptiveSoundOutputMultiplier": "1.00",
+    "adaptiveSoundPanel": "ready",
+    "adaptiveSoundPanelOpen": "false",
+    "broadcastClockSource": "server_midpoint_monotonic",
+    "broadcastClockOffsetMs": "29.0",
+    "broadcastClockAnchor": "performance_monotonic",
+    "broadcastClockLastSyncMs": "1795929260713",
+    "broadcastClockRoundTripMs": "53.8",
+    "musicVideosRecommendationCount": "4",
+    "musicPartiesRecommendationCount": "4",
+    "musicRadioRecommendationCount": "4",
+    "musicFashionRecommendationCount": "3",
+    "musicRecommendationSource": "editorial_taste_exploration",
+    "musicAtWorkContext": "false"
+  },
+  "fullscreenRequestsSuppressed": 1,
+  "passed": true
+}

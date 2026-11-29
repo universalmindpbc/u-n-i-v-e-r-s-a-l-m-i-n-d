@@ -1,0 +1,32 @@
+QA phase: portal
+QA phase: offer
+QA phase: sdk-ready
+locator.waitFor: Timeout 180000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-shen-stage][data-state="measurement"]') to be visible[22m
+
+    at /private/tmp/um-shen-result-rollover-20261129/research/qa/shen-result-rollover-20261129/journey-qa.mjs:155:74
+{
+  "label": "candidate-missing",
+  "scenario": "complete-windowed",
+  "browserName": "chromium",
+  "failure": "locator.waitFor: Timeout 180000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-shen-stage][data-state=\"measurement\"]') to be visible\u001b[22m\n\n    at /private/tmp/um-shen-result-rollover-20261129/research/qa/shen-result-rollover-20261129/journey-qa.mjs:155:74",
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    }
+  ]
+}
