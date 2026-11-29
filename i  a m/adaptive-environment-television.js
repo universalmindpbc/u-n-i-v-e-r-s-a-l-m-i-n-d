@@ -5972,7 +5972,6 @@
     musicModeManuallySelected = options.source !== "automatic_continuation";
     try {
       let video = localVideo || mountPlayer();
-      await setVideoBlend(100);
       const bufferedHandoff = options.broadcastChannelId
         ? await activateBufferedMusicHandoff(nextTrack, options)
         : null;
@@ -5999,6 +5998,9 @@
         window.IAMStreamController?.setPriority?.(video, "primary");
       }
       track = nextTrack;
+      // The runway and visual mix belong to the viewing session. Reapply the
+      // current mix to the incoming music video without releasing Fashion.
+      applyVideoBlend(requestedVideoBlend);
       syncSelectedTrackCopy();
       setMusicTelevisionMetadata();
       if (options.broadcastChannelId && !bufferedHandoff) {

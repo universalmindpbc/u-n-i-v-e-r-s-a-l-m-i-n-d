@@ -1,7 +1,8 @@
-i  a m/adaptive-environment-television.css
 i  a m/adaptive-environment-television.html
-i  a m/heart-check.php
+i  a m/adaptive-environment-television.js
+i  a m/impact.html
+i  a m/impact.js
 i  a m/index-alt.html
 i  a m/index.html
-i  a m/research/shen-heart-rate.js
+iam/impact/index.html
 iam/tv/index.html

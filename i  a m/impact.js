@@ -3,6 +3,24 @@
   const chapters = Array.from(document.querySelectorAll("[data-impact-chapter]"));
   const pagination = Array.from(document.querySelectorAll(".impact-pagination a"));
 
+  // The shared asset base points at the TV entry. Keep chapter links attached
+  // to this document, including when Impact is inside the active player.
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    const fragment = link.getAttribute("href");
+    const target = document.getElementById(decodeURIComponent(fragment.slice(1)));
+    if (!target) return;
+    link.href = new URL(fragment, window.location.href).href;
+    link.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      target.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+        block: "start",
+      });
+      history.replaceState(history.state, "", link.href);
+    });
+  });
+
   if (video) {
     const reveal = () => video.classList.add("is-ready");
     video.muted = true;
