@@ -1,7 +1,7 @@
 (() => {
   const VERSION = "global-navigation-canonical-14";
   const scriptUrl = document.currentScript?.src || window.location.href;
-  const stylesheetUrl = new URL("global-navigation.css?v=ba8148ef9217", scriptUrl).href;
+  const stylesheetUrl = new URL("global-navigation.css?v=ba8148ef9217-menu-1", scriptUrl).href;
 
   function ensureStylesheet() {
     let stylesheet = document.querySelector("link[data-global-navigation-styles]");

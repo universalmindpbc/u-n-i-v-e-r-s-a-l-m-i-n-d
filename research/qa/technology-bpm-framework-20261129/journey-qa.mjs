@@ -93,7 +93,7 @@ try{
        '/vogue/iam/research/heart-check-navigation.js':'i  a m/research/heart-check-navigation.js',
        '/vogue/iam/research/heart-check-context.js':'i  a m/research/heart-check-context.js',
      };
-     if(files[url.pathname]){const response=await route.fetch();return route.fulfill({response,body:await fs.readFile(root+'/'+files[url.pathname])});}
+     if(files[url.pathname])return route.fulfill({contentType:url.pathname.endsWith('.css')?'text/css':'text/javascript',body:await fs.readFile(root+'/'+files[url.pathname])});
    }
    return route.continue();
  });

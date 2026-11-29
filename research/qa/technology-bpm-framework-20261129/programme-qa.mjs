@@ -21,11 +21,11 @@ try {
  });
  if(candidate)await context.route('**/*',async route=>{
    const url=new URL(route.request().url());
-   if(['/vogue/iam/global-navigation.js','/vogue/iam/global-navigation.css','/vogue/iam/adaptive-environment-television.css','/vogue/iam/adaptive-environment-television.js','/vogue/iam/adaptive-environment.js','/vogue/iam/programme-guide.js'].includes(url.pathname))return route.fulfill({response:await route.fetch(),body:await fs.readFile(root+'i  a m/'+url.pathname.split('/').pop())});
+   if(['/vogue/iam/global-navigation.js','/vogue/iam/global-navigation.css','/vogue/iam/adaptive-environment-television.css','/vogue/iam/adaptive-environment-television.js','/vogue/iam/adaptive-environment.js','/vogue/iam/programme-guide.js'].includes(url.pathname))return route.fulfill({contentType:url.pathname.endsWith('.css')?'text/css':'text/javascript',body:await fs.readFile(root+'i  a m/'+url.pathname.split('/').pop())});
    await route.continue();
  });
  const page=await context.newPage();page.setDefaultTimeout(20000);
- await page.goto('https://staging.universalmind.tv/vogue/iam/index.html');
+ await page.goto('https://staging.universalmind.tv/vogue/iam/index.html',{waitUntil:'domcontentloaded'});
  await page.locator('[data-adaptive-play]').click();
  await page.locator('body.television-room-open').waitFor({state:'attached'});
  await page.locator('.global-nav-trigger').click();

@@ -21,11 +21,11 @@ try {
  });
  if(candidate)await context.route('**/*',async route=>{
    const url=new URL(route.request().url());
-   if(['/vogue/iam/global-navigation.js','/vogue/iam/global-navigation.css','/vogue/iam/adaptive-environment-television.css'].includes(url.pathname))return route.fulfill({response:await route.fetch(),body:await fs.readFile(root+'i  a m/'+url.pathname.split('/').pop())});
+   if(['/vogue/iam/global-navigation.js','/vogue/iam/global-navigation.css','/vogue/iam/adaptive-environment-television.css'].includes(url.pathname))return route.fulfill({contentType:url.pathname.endsWith('.css')?'text/css':'text/javascript',body:await fs.readFile(root+'i  a m/'+url.pathname.split('/').pop())});
    await route.continue();
  });
  const page=await context.newPage();page.setDefaultTimeout(20000);
- await page.goto('https://staging.universalmind.tv/vogue/iam/index.html');
+ await page.goto('https://staging.universalmind.tv/vogue/iam/index.html',{waitUntil:'domcontentloaded'});
  await page.locator('[data-adaptive-play]').click();
  await page.locator('body.television-room-open').waitFor({state:'attached'});
  await page.locator('.global-nav-trigger').click();
@@ -49,6 +49,8 @@ try {
    await page.setViewportSize(viewport);
    assert.equal(await page.locator('[data-nav-more-items]').isVisible(),false);
    await page.screenshot({path:output+'menu-'+(candidate?'candidate':'staging')+'-'+viewport.width+'-compact.png'});
+   result.buttonLayout=await more.evaluate(el=>({rect:el.getBoundingClientRect().toJSON(),display:getComputedStyle(el).display,visibility:getComputedStyle(el).visibility,html:el.outerHTML,rules:[...document.styleSheets].flatMap(sheet=>{try{return [...sheet.cssRules].filter(rule=>rule.selectorText&&el.matches(rule.selectorText)).map(rule=>({sheet:sheet.href,rule:rule.cssText}));}catch{return [];}})}));
+   console.log(JSON.stringify(result.buttonLayout,null,2));
    await more.click();
    assert.equal(await more.getAttribute('aria-expanded'),'true');
    const contact=page.locator('[data-nav-item="contact"]');await contact.scrollIntoViewIfNeeded();
