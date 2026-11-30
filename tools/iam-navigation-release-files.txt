@@ -6,3 +6,7 @@ i  a m/study/navigation.js
 i  a m/study/experience.js
 i  a m/index.html
 iam/tv/index.html
+i  a m/programme-guide.js
+i  a m/program.html
+iam/program/index.html
+i  a m/index-alt.html

@@ -508,6 +508,9 @@
         item.artist,
         item.title,
         item.previewVideoSrc,
+        // Rebuild placeholders when image metadata arrives; ignore live time changes.
+        String(item.thumbnailUrl || "").split("?")[0],
+        item.radioLogoSrc,
         item.unavailable === true,
       ]),
     });
