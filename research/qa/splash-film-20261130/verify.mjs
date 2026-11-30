@@ -1,0 +1,80 @@
+import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const out=fileURLToPath(new URL('./',import.meta.url));
+const root=fileURLToPath(new URL('../../../',import.meta.url));
+const candidate=process.env.QA_CANDIDATE==='1';
+const label=candidate?'candidate':'staging';
+const report={label,results:[]};
+for(const viewport of [{width:1470,height:956},{width:390,height:844}]){
+ const profile=await fs.mkdtemp('/private/tmp/um-film-muted-');let context;
+ const item={viewport,errors:[],checks:[]};report.results.push(item);
+ try {
+  context=await chromium.launchPersistentContext(profile,{headless:true,viewport,args:['--mute-audio']});
+  const lines=execFileSync('ps',['-axo','command'],{encoding:'utf8'}).split('\n').filter(l=>l.includes('--user-data-dir='+profile));
+  assert.ok(lines.length&&lines.every(l=>l.includes('--mute-audio')));item.mutedProcessConfirmed=true;
+  await context.addInitScript(()=>{
+   window.__fullscreenCalls=0;
+   Element.prototype.requestFullscreen=async function(){window.__fullscreenCalls++;};
+   Element.prototype.webkitRequestFullscreen=Element.prototype.requestFullscreen;
+   HTMLVideoElement.prototype.webkitEnterFullscreen=Element.prototype.requestFullscreen;
+   document.exitFullscreen=async()=>{};document.webkitExitFullscreen=document.exitFullscreen;
+  });
+  const page=await context.newPage();page.setDefaultTimeout(20000);
+  page.on('pageerror',e=>item.errors.push(e.message));
+  const streamRequests=[];
+  page.on('request',r=>{if(r.url().includes('/da48a54da635c4b751951d6bc2064ae3/'))streamRequests.push(r.url());});
+  if(candidate)await page.route('https://staging.universalmind.tv/',r=>r.fulfill({status:200,contentType:'text/html',path:root+'index.html'}));
+  await page.goto('https://staging.universalmind.tv/',{waitUntil:'networkidle'});
+  const open=page.getByRole('button',{name:'watch the film',exact:true});
+  await open.waitFor();assert.equal(streamRequests.length,0);assert.equal(await page.locator('video').getAttribute('src'),null);
+  await page.locator('[data-access-password]').fill('keep-this-draft');
+  await page.screenshot({path:out+label+'-'+viewport.width+'-splash.png'});
+  item.checks.push('No media request or playback on initial splash; login remains visible');
+  await open.click();
+  await page.waitForFunction(()=>document.querySelector('[data-film-video]').currentTime>1,{},{timeout:60000});
+  const state=await page.locator('video').evaluate(v=>({time:v.currentTime,width:v.videoWidth,height:v.videoHeight,duration:v.duration,controls:v.controls,paused:v.paused,objectFit:getComputedStyle(v).objectFit}));
+  assert.ok(state.duration>71&&state.duration<72);assert.equal(state.controls,false);assert.equal(state.objectFit,'contain');assert.equal(state.paused,false);assert.ok(Math.min(state.width,state.height)<=1080);
+  assert.equal(await page.locator('iframe').count(),0);
+  assert.equal(await page.evaluate(()=>window.__fullscreenCalls),0);
+  item.playback=state;item.checks.push('Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen');
+  const box=await page.locator('dialog').boundingBox();assert.equal(box.width,viewport.width);assert.equal(box.height,viewport.height);
+  await page.getByRole('button',{name:'Pause film',exact:true}).click();
+  const pauseTime=await page.locator('video').evaluate(v=>v.currentTime);
+  await page.waitForTimeout(250);
+  assert.equal(await page.locator('video').evaluate(v=>v.paused),true);
+  assert.ok(Math.abs(await page.locator('video').evaluate(v=>v.currentTime)-pauseTime)<0.15);
+  await page.getByRole('slider',{name:'Seek through the film'}).fill('500');
+  await page.waitForFunction(()=>document.querySelector('video').currentTime>35);
+  await page.getByRole('button',{name:'Mute film',exact:true}).click();assert.equal(await page.locator('video').evaluate(v=>v.muted),true);
+  await page.getByRole('button',{name:'Unmute film',exact:true}).click();assert.equal(await page.locator('video').evaluate(v=>v.muted),false);
+  await page.getByRole('slider',{name:'Film volume'}).fill('0');
+  await page.getByRole('button',{name:'Unmute film',exact:true}).click();
+  assert.equal(await page.locator('video').evaluate(v=>v.muted||v.volume===0),false);
+  await page.getByRole('button',{name:'Enter fullscreen',exact:true}).click();assert.equal(await page.evaluate(()=>window.__fullscreenCalls),1);
+  await page.screenshot({path:out+label+'-'+viewport.width+'-player.png'});
+  item.checks.push('Full viewport layout, pause, seek, mute, volume recovery and fullscreen control routing');
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('dialog').evaluate(d=>d.open),false);
+  assert.equal(await page.locator('video').getAttribute('src'),null);
+  assert.equal(await page.locator('video').evaluate(v=>v.paused),true);
+  assert.equal(await page.locator('[data-access-password]').inputValue(),'keep-this-draft');
+  assert.equal(await open.evaluate(b=>b===document.activeElement),true);
+  item.checks.push('Escape closes, stops and unloads media; focus and typed login restored');
+  await open.click();
+  await page.waitForFunction(()=>document.querySelector('video').currentTime>0.3,{},{timeout:60000});
+  assert.ok(await page.locator('video').evaluate(v=>v.currentTime<10));
+  await page.getByRole('button',{name:'Close film',exact:true}).click();
+  assert.equal(await page.locator('video').getAttribute('src'),null);
+  item.checks.push('Reopening starts from the beginning; close button unloads the film');
+  assert.deepEqual(item.errors,[]);item.passed=true;
+  console.log(label,viewport.width,'passed');
+ } catch(error){item.failure=error.stack;console.error(error.message);process.exitCode=1;}
+ finally {
+  for(const page of context?.pages()||[]) await page.evaluate(()=>document.querySelectorAll('video,audio').forEach(m=>m.pause())).catch(()=>{});
+  await context?.close();await fs.rm(profile,{recursive:true,force:true});
+  await fs.writeFile(out+label+'-verification.json',JSON.stringify(report,null,2)+'\n');
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "fileName": "i a m  [ t e a s e r ] v i b i e r v 2 . 2 2.mp4",
+  "sizeBytes": 461847771,
+  "videoId": "da48a54da635c4b751951d6bc2064ae3",
+  "status": "ready",
+  "readyToStreamAt": "2026-11-30T05:55:12.28081Z",
+  "durationSeconds": 71.08,
+  "sourceDimensions": [2160, 3840],
+  "maximumPlaybackDimensions": [1080, 1920],
+  "adaptiveRenditions": [[1080, 1920], [720, 1280], [480, 852], [360, 640], [240, 426]],
+  "hls": "https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/da48a54da635c4b751951d6bc2064ae3/manifest/video.m3u8",
+  "uploadMethod": "Existing Cloudflare Stream dashboard, user-authenticated session",
+  "productionWebsiteModified": false
+}

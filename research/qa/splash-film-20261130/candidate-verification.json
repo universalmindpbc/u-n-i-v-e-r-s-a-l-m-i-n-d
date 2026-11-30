@@ -1,0 +1,55 @@
+{
+  "label": "candidate",
+  "results": [
+    {
+      "viewport": {
+        "width": 1470,
+        "height": 956
+      },
+      "errors": [],
+      "checks": [
+        "No media request or playback on initial splash; login remains visible",
+        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
+        "Full viewport layout, pause, seek, mute, volume recovery and fullscreen control routing",
+        "Escape closes, stops and unloads media; focus and typed login restored",
+        "Reopening starts from the beginning; close button unloads the film"
+      ],
+      "mutedProcessConfirmed": true,
+      "playback": {
+        "time": 1.025856,
+        "width": 240,
+        "height": 426,
+        "duration": 71.07,
+        "controls": false,
+        "paused": false,
+        "objectFit": "contain"
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "checks": [
+        "No media request or playback on initial splash; login remains visible",
+        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
+        "Full viewport layout, pause, seek, mute, volume recovery and fullscreen control routing",
+        "Escape closes, stops and unloads media; focus and typed login restored",
+        "Reopening starts from the beginning; close button unloads the film"
+      ],
+      "mutedProcessConfirmed": true,
+      "playback": {
+        "time": 1.017675,
+        "width": 240,
+        "height": 426,
+        "duration": 71.07,
+        "controls": false,
+        "paused": false,
+        "objectFit": "contain"
+      },
+      "passed": true
+    }
+  ]
+}
