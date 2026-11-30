@@ -1,0 +1,17 @@
+✔ embedded videos selection uses the active TV and never restarts check-in (1.051458ms)
+✔ embedded parties selection uses the active TV and never restarts check-in (0.367667ms)
+✔ embedded radio selection uses the active TV and never restarts check-in (0.277334ms)
+✔ embedded comedy selection uses the active TV and never restarts check-in (0.260708ms)
+✔ failed channel switch keeps the Program page and exposes retry (0.313292ms)
+✔ standalone Program retains the existing entry journey (0.254666ms)
+✔ Program replaces an empty placeholder when thumbnail metadata arrives (1.248417ms)
+✔ Live thumbnail time changes preserve the card and its preview (0.285334ms)
+✔ Late radio logos replace their placeholders (0.269291ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34.689042

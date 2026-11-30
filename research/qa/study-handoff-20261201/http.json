@@ -1,0 +1,45 @@
+[
+  {
+    "path": "i  a m/api/study.php",
+    "url": "https://staging.universalmind.tv/vogue/iam/api/study.php",
+    "passed": true
+  },
+  {
+    "path": "i  a m/study.php",
+    "url": "https://staging.universalmind.tv/vogue/iam/study.php",
+    "passed": true
+  },
+  {
+    "path": "i  a m/study/app.js",
+    "url": "https://staging.universalmind.tv/vogue/iam/study/app.js",
+    "passed": true
+  },
+  {
+    "path": "i  a m/study/app-return.js",
+    "url": "https://staging.universalmind.tv/vogue/iam/study/app-return.js",
+    "passed": true
+  },
+  {
+    "path": "i  a m/study/navigation.js",
+    "url": "https://staging.universalmind.tv/vogue/iam/study/navigation.js",
+    "passed": true
+  },
+  {
+    "path": "i  a m/study/experience.js",
+    "url": "https://staging.universalmind.tv/vogue/iam/study/experience.js",
+    "passed": true
+  },
+  {
+    "path": "i  a m/index.html",
+    "url": "https://staging.universalmind.tv/vogue/iam/index.html",
+    "passed": true,
+    "canonical": "https://staging.universalmind.tv/iam/tv/",
+    "source_verification_url": "https://staging.universalmind.tv/vogue/iam/study-experience.php",
+    "sha256": "349d7917207d51a9fd2c6435d211e89aa74709e4a34f25a89fd170c5fbf41b9b"
+  },
+  {
+    "path": "iam/tv/index.html",
+    "url": "https://staging.universalmind.tv/iam/tv/index.html",
+    "passed": true
+  }
+]

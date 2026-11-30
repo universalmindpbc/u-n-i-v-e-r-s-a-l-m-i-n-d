@@ -1,0 +1,35 @@
+{
+  "mode": "proof",
+  "url": "https://staging.universalmind.tv/vogue/iam/study-ending-test.php",
+  "checks": [
+    {
+      "text": "Separate ending page buffers actual final 30 seconds before native Play; no skip controls or fabricated baseline",
+      "time": 458.14,
+      "duration": 488.14,
+      "paused": true,
+      "seeking": false,
+      "ready": 4
+    },
+    {
+      "text": "Native Play starts real video and bottom-left timer; navigation locked",
+      "time": 458.655712,
+      "duration": 488.151654,
+      "timer": "7:38 / 8:08",
+      "locked": true
+    },
+    {
+      "text": "Natural video end opens after-check; no forced completion or fullscreen exit",
+      "observedExposure": 29.78619100000003,
+      "endedRequests": 1
+    },
+    {
+      "text": "After-check opens real Heart Check UI and saves a synthetic reading in isolated test storage"
+    },
+    {
+      "text": "After surveys, reward display, results and navigation unlock complete"
+    }
+  ],
+  "errors": [],
+  "endedRequests": 1,
+  "ordinaryRequests": 32
+}

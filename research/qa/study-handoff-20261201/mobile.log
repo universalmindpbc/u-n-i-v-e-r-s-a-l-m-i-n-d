@@ -1,0 +1,47 @@
+Dedicated Chromium process audio disabled
+API GET study-ending-test.php {"status":200,"ending":true,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Separate ending page buffers actual final 10 seconds before native Play; no skip controls or fabricated baseline {"time":478.14,"duration":488.14,"paused":true,"seeking":false,"ready":4}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+Native Play starts real video and bottom-left timer; navigation locked {"time":478.64669,"duration":488.151654,"timer":"7:58 / 8:08","locked":true}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Natural video end opens after-check; no forced completion or fullscreen exit {"observedExposure":9.886103999999989,"endedRequests":1}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After-check opens real Heart Check UI and saves a synthetic reading in isolated test storage 
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After surveys, reward display, results and navigation unlock complete 
+Completed-study wallet leaves research document and opens the ordinary app {"url":"https://staging.universalmind.tv/iam/tv/"}
+Program thumbnails decoded after study completion {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/8c93a0419c8da7f73bb601d8dfd53943/thumbnails/thumbnail.jpg?time=109s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/faf51e94a65e76d5fe46f70bb58005f5/thumbnails/thumbnail.jpg?time=195s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/32b3a112597ecd17905e280f5a6d1570/thumbnails/thumbnail.jpg?time=158s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/f903cfefe0fd849f4cb54fab4b9e851b/thumbnails/thumbnail.jpg?time=47s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/d75e5205f40538c5ea95774d0fc879a4/thumbnails/thumbnail.jpg?time=62s&height=360","width":640}]}
+All Sex-ed thumbnails decoded {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/9162e29e524b6db596d72d8c9720729d/thumbnails/thumbnail.jpg?time=900s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/a821a9447efb3dd9381008eafac0ff78/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/ef8bbcd95a067bbc294d0d493b93fabc/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/af6f972e12eb0e9317a0d4e0d694b382/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/b35b5890ca38c7b99bfc7adaae5bc16c/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/7f60e29d9e432bf4198df7dc223b66ef/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/aca91449b729422592f1a50b0be16f17/thumbnails/thumbnail.jpg?time=750s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/72faef830b2a04cf6d896d7d46183f49/thumbnails/thumbnail.jpg?time=1070s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/643d869642d2e8c22e4e1cb50349bf83/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/3402ec81630055d4a93b2c408b8b0b30/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/1124ec6a14f347fdc6890bef57b740e5/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/7a112346afc60ea4bfc0ce2c79af95cb/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/6e2bfe6ab74a8a6d76b340f05c9b9a6b/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/381e8054dfa617a0e9a428b4be4f379e/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/3be25d8ba3bb884e35ab57cc6f5c43c3/thumbnails/thumbnail.jpg?time=789s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/2c099816dba26973d4d4d36452d05f99/thumbnails/thumbnail.jpg?time=600s&height=360","width":640}]}
+All Fashion thumbnails decoded {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/00fe2d47012a31b3b0796fcf2e544360/thumbnails/thumbnail.jpg?time=18s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/30b3a8a9a753d23f089f480689bd14f6/thumbnails/thumbnail.jpg?time=6s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/90c027288fe81ad915971988aafebafd/thumbnails/thumbnail.jpg?time=4s&height=360","width":640}]}
+Repeated wallet flower and wallet-home actions remain in TV {"url":"https://staging.universalmind.tv/iam/tv/","initialTV":"https://staging.universalmind.tv/iam/tv/"}
+Global TV link returns to the app without study results {"url":"https://staging.universalmind.tv/iam/tv/"}
+External and deliberate study links retain their destinations {"links":[{"text":"informatics","href":"https://staging.universalmind.tv/informatics/","target":"_blank"},{"text":"participate","href":"https://staging.universalmind.tv/study","target":""},{"text":"contact","href":"mailto:bk@universalmind.tv?subject=I%20Am%20Vogue%20%7C%20Referral","target":""}]}

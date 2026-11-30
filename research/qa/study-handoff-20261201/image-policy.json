@@ -1,0 +1,29 @@
+[
+  {
+    "label": "study document",
+    "url": "https://staging.universalmind.tv/vogue/iam/study.php",
+    "headers": [
+      "HTTP/2 200 ",
+      "content-type: text/html; charset=UTF-8",
+      "cross-origin-opener-policy: same-origin",
+      "cross-origin-embedder-policy: require-corp"
+    ]
+  },
+  {
+    "label": "ordinary TV",
+    "url": "https://staging.universalmind.tv/iam/tv/",
+    "headers": [
+      "HTTP/2 200 ",
+      "content-type: text/html"
+    ]
+  },
+  {
+    "label": "Stream thumbnail",
+    "url": "https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/9162e29e524b6db596d72d8c9720729d/thumbnails/thumbnail.jpg?time=900s&height=360",
+    "headers": [
+      "HTTP/2 200 ",
+      "content-type: image/jpeg",
+      "access-control-allow-origin: *"
+    ]
+  }
+]

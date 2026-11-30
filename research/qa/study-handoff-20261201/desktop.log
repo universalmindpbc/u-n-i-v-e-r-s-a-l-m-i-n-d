@@ -1,0 +1,76 @@
+Dedicated Chromium process audio disabled
+API GET study-ending-test.php {"status":200,"ending":true,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Separate ending page buffers actual final 10 seconds before native Play; no skip controls or fabricated baseline {"time":478.14,"duration":488.14,"paused":true,"seeking":false,"ready":4}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+Native Play starts real video and bottom-left timer; navigation locked {"time":478.702216,"duration":488.151654,"timer":"7:58 / 8:08","locked":true}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Natural video end opens after-check; no forced completion or fullscreen exit {"observedExposure":9.838371999999993,"endedRequests":1}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After-check opens real Heart Check UI and saves a synthetic reading in isolated test storage 
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After surveys, reward display, results and navigation unlock complete 
+Completed-study wallet leaves research document and opens the ordinary app {"url":"https://staging.universalmind.tv/iam/tv/"}
+Program thumbnails decoded after study completion {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/722da24280e5ee6617e01c47d1689278/thumbnails/thumbnail.jpg?time=163s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/fe21473d2b3980739ff1046b819a6ef0/thumbnails/thumbnail.jpg?time=24s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/e8d1ffe1bb389abb17b29099424d4afa/thumbnails/thumbnail.jpg?time=158s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/538d9c2dc4ce62687cf12f599bd474f1/thumbnails/thumbnail.jpg?time=205s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/868cb171465d3b5f9987e3525ff9853e/thumbnails/thumbnail.jpg?time=20s&height=360","width":640}]}
+All Sex-ed thumbnails decoded {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/9162e29e524b6db596d72d8c9720729d/thumbnails/thumbnail.jpg?time=900s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/a821a9447efb3dd9381008eafac0ff78/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/ef8bbcd95a067bbc294d0d493b93fabc/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/af6f972e12eb0e9317a0d4e0d694b382/thumbnails/thumbnail.jpg?time=180s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/b35b5890ca38c7b99bfc7adaae5bc16c/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/7f60e29d9e432bf4198df7dc223b66ef/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/aca91449b729422592f1a50b0be16f17/thumbnails/thumbnail.jpg?time=750s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/72faef830b2a04cf6d896d7d46183f49/thumbnails/thumbnail.jpg?time=1070s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/643d869642d2e8c22e4e1cb50349bf83/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/3402ec81630055d4a93b2c408b8b0b30/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/1124ec6a14f347fdc6890bef57b740e5/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/7a112346afc60ea4bfc0ce2c79af95cb/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/6e2bfe6ab74a8a6d76b340f05c9b9a6b/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/381e8054dfa617a0e9a428b4be4f379e/thumbnails/thumbnail.jpg?time=60s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/3be25d8ba3bb884e35ab57cc6f5c43c3/thumbnails/thumbnail.jpg?time=789s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/2c099816dba26973d4d4d36452d05f99/thumbnails/thumbnail.jpg?time=600s&height=360","width":640}]}
+All Fashion thumbnails decoded {"images":[{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/f6eefc5a83e53f24990a7477ecd04010/thumbnails/thumbnail.jpg?time=12s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/b582b1bff1de6e3952f815b9e2f79ebc/thumbnails/thumbnail.jpg?time=14s&height=360","width":640},{"src":"https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/792c884e5d63177f32dd85a2f7e97c28/thumbnails/thumbnail.jpg?time=9s&height=360","width":640}]}
+Repeated wallet flower and wallet-home actions remain in TV {"url":"https://staging.universalmind.tv/iam/tv/","initialTV":"https://staging.universalmind.tv/iam/tv/"}
+Opening menu destination about
+Global navigation loaded about {"title":"About | I Am","text":"SKIP TO ABOUT CONTENTS\n00\n\nOVERVIEW\n\nRESEARCH PARTNER INTRODUCTION\n\nONE-PAGE PDF / 04 SEP 2026\nDOWNLOAD PDF\n↓\n\nI AM / THE EXPERIENCE\n\nFrom anxiety to ","url":"https://staging.universalmind.tv/vogue/iam/about.html?navigationShell=1"}
+Opening menu destination program
+Global menu Program thumbnails decoded {"images":5}
+Global navigation loaded program {"title":"Program | I Am","text":"Skip to Program\nPROGRAM / UM LIVE NETWORK\n\nUM / LIVE NETWORK\n\nUniversal Mind is live electronic music television for mental health, together as one.\n\n","url":"https://staging.universalmind.tv/vogue/iam/program.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination technology-needs
+Global navigation loaded technology-needs {"title":"Citizen Needs | I Am","text":"Interpreting Your Latest Check In\n\nI am xyz\n\nLast updated; 2 minutes ago\n\nTECHNOLOGY\n\nCitizen\nNeeds\nINFERENCE ENGINE\nOverview\n|\nCode\n|\nFramework\nEMOTI","url":"https://staging.universalmind.tv/vogue/iam/technology-citizen-needs.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination technology-recommendations
+Global navigation loaded technology-recommendations {"title":"Adaptive Content Matrix | Universal Mind","text":"SKIP TO THE ADAPTIVE CONTENT MATRIX\n\nTECHNOLOGY / ADAPTIVE CONTENT MATRIX\n\nTECHNOLOGY / WHAT HAPPENS NEXT\n\nAdaptive Content\nMatrix\n01\nVoluntary Check-","url":"https://staging.universalmind.tv/vogue/iam/technology-inference-engine.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination science
+Global navigation loaded science {"title":"Science | I Am","text":"SKIP TO RESEARCH TRACKER\n\nSCIENCE / EVIDENCE COMMAND / UM-001\n\nscience\nin public.\nOPEN RECORD\nCLINICAL HUMILITY\nNO PREPRINTS\n\nEvidence is not decorati","url":"https://staging.universalmind.tv/vogue/iam/science.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination research-rct
+Global navigation loaded research-rct {"title":"Research | Universal Mind","text":"Skip to 1. Trial Architecture & Arm Design\n\nRCT TITLE & PLATFORM IDENTIFICATION\n\nTRIAL TITLE:\nThe modul8 infinity Study: A 4-Arm Randomized Controlled","url":"https://staging.universalmind.tv/vogue/iam/research.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination research-computer-vision
+Global navigation loaded research-computer-vision {"title":"Universal Light | Horizon 3","text":"Skip to patent abstract\n\nHORIZON 3 / COMPUTER VISION\n\nuniversal\nlight\n\nHyperspectral analysis.\nSystems biology.\nMental health.\n\nREAD THE PATENT ABSTRA","url":"https://staging.universalmind.tv/vogue/iam/light.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination privacy-first
+Global navigation loaded privacy-first {"title":"Privacy First | I Am","text":"SKIP TO PRIVACY DIAGRAM\nPRIVACY FIRST / I AM\n00 / PRIVACY FIRST\nPrivacy-first\ninfrastructure\nfor mental health\n\nYOUR DATA / YOUR CHOICE / YOUR CONTROL","url":"https://staging.universalmind.tv/vogue/iam/privacy-first.html?privacyFrame=single-nav-2&adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination business-model
+Global navigation loaded business-model {"title":"Business Model | I Am","text":"SKIP TO BUSINESS MODEL\nUNIVERSAL MIND / TELEVISION WITH PURPOSE\n\n01 / 08 — THE MODEL\n\nUniversal Mind is a\nCO-OP / COMMUNITY TV NETWORK\nfor electronic ","url":"https://staging.universalmind.tv/vogue/iam/business-model.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination traction
+Global navigation loaded traction {"title":"Traction | Universal Mind","text":"SKIP TO TRACTION\n\n01 / 09 — PROOF OF POSSIBILITY\n\nTRACTION\n\nThe platform is built.\nThe market is understood.\nThe experience to deliver it has been ear","url":"https://staging.universalmind.tv/vogue/iam/traction.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination impact
+Global navigation loaded impact {"title":"Impact | I Am","text":"SKIP TO IMPACT STORY\n\n01 / 04 — IMPACT\n\nOUR IMPACT IS\nDESIGNED INTO\nTHE SYSTEM.\n\nUniversal Mind combines livestream electronic music and fashion telev","url":"https://staging.universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination check-in
+Global navigation loaded check-in {"title":"Check In | I Am","text":"VOGUE.COM/IAM\n\nI am...\n\nCHECK IN. UNLOCK EXCLUSIVE CONTENT.\n\nPRIVACY FIRST. ENCRYPTED. YOU OWN YOUR DATA.\n\n[ Proposed Partnership ]","url":"https://staging.universalmind.tv/vogue/iam/vogue-self-report.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination our-team
+Global navigation loaded our-team {"title":"Our Team | I Am","text":"SKIP TO THE TEAM PROFILE\n\nPEOPLE / UNIVERSAL MIND / UM-001\n\nOur\nTeam\n\n“My passion is music and purpose is mental health.”\n\nBEN KORBEL / FOUNDER + CEO\n","url":"https://staging.universalmind.tv/vogue/iam/our-team.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Opening menu destination shop-james-bondage-health
+Global navigation loaded shop-james-bondage-health {"title":"James Bondage | Shop","text":"Skip to the edit\nHOME\nABOUT\nSHOP\nGIVING BACK\nSEX ED\nSCIENCE\nDAY\nPLAYING / MADONNA — FROZEN\nJames\nBondage\n詹姆斯\n邦德束缚\nДжеймс\nБондаж\n\nBORDELLE\nANGELA DRESS","url":"https://staging.universalmind.tv/vogue/iam/shop.html?v=396e412d1a8a&shopTheme=day&shopThemeSource=music-room&adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1"}
+Global TV link returns to the app without study results {"url":"https://staging.universalmind.tv/iam/tv/"}
+External and deliberate study links retain their destinations {"links":[{"text":"informatics","href":"https://staging.universalmind.tv/informatics/","target":"_blank"},{"text":"participate","href":"https://staging.universalmind.tv/study","target":""},{"text":"contact","href":"mailto:bk@universalmind.tv?subject=I%20Am%20Vogue%20%7C%20Referral","target":""}]}

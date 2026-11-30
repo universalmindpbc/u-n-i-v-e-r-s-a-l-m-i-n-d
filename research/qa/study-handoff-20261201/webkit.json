@@ -1,0 +1,17 @@
+{
+  "engine": "Playwright WebKit",
+  "playback": "disabled before navigation; media requests blocked",
+  "checks": [
+    {
+      "entry": "program",
+      "decoded": 5,
+      "url": "https://staging.universalmind.tv/iam/tv/"
+    },
+    {
+      "entry": "sex-ed",
+      "decoded": 16,
+      "url": "https://staging.universalmind.tv/iam/tv/"
+    }
+  ],
+  "passed": true
+}

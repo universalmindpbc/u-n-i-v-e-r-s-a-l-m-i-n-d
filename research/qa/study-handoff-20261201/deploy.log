@@ -1,0 +1,54 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+✔ music handoff retains 0% music, fallback (5.813417ms)
+✔ music handoff retains 27% music, fallback (0.363458ms)
+✔ music handoff retains 50% music, fallback (0.288334ms)
+✔ music handoff retains 100% music, fallback (0.283875ms)
+✔ music handoff retains 0% music, buffered (0.261ms)
+✔ music handoff retains 27% music, buffered (0.25975ms)
+✔ music handoff retains 50% music, buffered (0.237709ms)
+✔ music handoff retains 100% music, buffered (0.225042ms)
+✔ a crossfader change made during buffering remains the final mix (0.344916ms)
+✔ completed-scan callback awaits SDK and camera cleanup, submits one handoff, then uses guarded TV navigation (4.210583ms)
+✔ SDK teardown failure still stops the camera and completes the handoff (0.814208ms)
+✔ skip departure releases resources and uses the same guarded navigation (0.834ms)
+✔ error departure releases resources and uses the same guarded navigation (0.598625ms)
+✔ completed measurement remains visible when inference handoff acceptance is false (0.67825ms)
+✔ completed measurement remains visible when inference handoff acceptance is true (0.743375ms)
+✔ invalid or absent measurement never creates a BPM display record (0.731125ms)
+✔ completion waits for callback return and a final result before releasing the SDK (0.825167ms)
+✔ final result getter: resolved-promise (0.63425ms)
+✔ final result getter: throw (0.521958ms)
+✔ final result getter: hung-promise (0.859875ms)
+✔ result remains visible through navigation and a duplicate completion event (0.456583ms)
+✔ retry restarts Heart Check through guarded navigation after cleanup (0.514833ms)
+✔ a result arriving after timeout cannot create a reading or navigate (0.498625ms)
+✔ study completion awaits its final result and retains the study save path (0.425709ms)
+✔ an early token rejection waits for SDK creation and shows recovery without an unhandled rejection (0.642625ms)
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (3.7585ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (1.16225ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.600417ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.32525ms)
+✔ completed scans and skipped scans wait for fullscreen exit before canonical TV entry (1.564834ms)
+✔ failed fullscreen exit retains the completed-scan page with a TV retry (0.388333ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.63725ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.254ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.419458ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.242667ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (0.484292ms)
+✔ embedded videos selection uses the active TV and never restarts check-in (1.13275ms)
+✔ embedded parties selection uses the active TV and never restarts check-in (0.312ms)
+✔ embedded radio selection uses the active TV and never restarts check-in (0.258375ms)
+✔ embedded comedy selection uses the active TV and never restarts check-in (0.468042ms)
+✔ failed channel switch keeps the Program page and exposes retry (0.365041ms)
+✔ standalone Program retains the existing entry journey (0.275875ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50.094375
+Fashion and EMDR GIF mix checks passed.
+I AM navigation: 8 committed files published through Panthur FTP.
+Deploy complete: iam-navigation

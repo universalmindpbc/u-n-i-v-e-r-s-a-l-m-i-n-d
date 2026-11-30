@@ -1,0 +1,14 @@
+[
+  {
+    "link": "Informatics",
+    "status": "200",
+    "final": "https://staging.universalmind.tv/informatics/",
+    "interaction": "read-only GET; no enrolment, messages or media playback"
+  },
+  {
+    "link": "Participate",
+    "status": "200",
+    "final": "https://staging.universalmind.tv/vogue/iam/study.php?login=1",
+    "interaction": "read-only GET; no enrolment, messages or media playback"
+  }
+]

@@ -1,0 +1,138 @@
+Dedicated Chromium process audio disabled
+API GET study-ending-test.php {"status":200,"ending":true,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Separate ending page buffers actual final 30 seconds before native Play; no skip controls or fabricated baseline {"time":458.14,"duration":488.14,"paused":true,"seeking":false,"ready":4}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"experience"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+Native Play starts real video and bottom-left timer; navigation locked {"time":458.655712,"duration":488.151654,"timer":"7:38 / 8:08","locked":true}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+Natural video end opens after-check; no forced completion or fullscreen exit {"observedExposure":29.78619100000003,"endedRequests":1}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_vitals"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After-check opens real Heart Check UI and saves a synthetic reading in isolated test storage 
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"after_report"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API POST study-ending-test.php {"status":200,"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+API GET study-ending-test.php {"status":200,"ending":true,"id":"ENDING-TEST","sessions":[{"state":"complete"}],"stream":"895caf7ddb62713b142dbc32f6d32c08"}
+After surveys, reward display, results and navigation unlock complete 
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-reaction-wallet-trigger]')[22m
+[2m    - locator resolved to <button type="button" aria-expanded="false" data-reaction-wallet-trigger="" aria-label="Open Universal Mind wallet" class="adaptive-television-reaction-trigger">…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+[2m    - <div data-reaction-wallet="" data-wallet-view="categories" data-emdr-controls-view="gif" aria-label="Universal Mind wallet" data-wallet-resume-view="categories" class="adaptive-television-reaction-wallet is-reaction-wallet-open">…</div> intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <span aria-hidden="true" class="adaptive-television-reaction__glyph adaptive-television-reaction__glyph--flower adaptive-television-reaction__glyph--trans-flower"></span> from <div aria-hidden="true" data-wallet-panel="emoji" class="adaptive-television-wallet-panel adaptive-television-wallet-panel--emoji">…</div> subtree intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not stable[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is not stable[22m
+[2m  53 × retrying click action[22m
+[2m       - waiting 500ms[22m
+[2m       - waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <button tabindex="0" type="button" aria-expanded="false" data-audio-mode-open="" data-wallet-category="audio" data-wallet-tooltip="circle" aria-label="circle — open audio room" class="adaptive-television-wallet-category">…</button> from <div aria-hidden="false" data-wallet-categories="" class="adaptive-television-wallet-categories">…</div> subtree intercepts pointer events[22m
+[2m  - retrying click action[22m
+[2m    - waiting 500ms[22m
+
+    at /private/tmp/um-study-handoff-20261201/tools/qa-study-reproduction.mjs:106:58 {
+  log: [
+    "  - waiting for locator('[data-reaction-wallet-trigger]')",
+    '    - locator resolved to <button type="button" aria-expanded="false" data-reaction-wallet-trigger="" aria-label="Open Universal Mind wallet" class="adaptive-television-reaction-trigger">…</button>',
+    '  - attempting click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is visible, enabled and stable',
+    '    - scrolling into view if needed',
+    '    - done scrolling',
+    '    - performing click action',
+    '    - <div data-reaction-wallet="" data-wallet-view="categories" data-emdr-controls-view="gif" aria-label="Universal Mind wallet" data-wallet-resume-view="categories" class="adaptive-television-reaction-wallet is-reaction-wallet-open">…</div> intercepts pointer events',
+    '  - retrying click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is visible, enabled and stable',
+    '    - scrolling into view if needed',
+    '    - done scrolling',
+    '    - <span aria-hidden="true" class="adaptive-television-reaction__glyph adaptive-television-reaction__glyph--flower adaptive-television-reaction__glyph--trans-flower"></span> from <div aria-hidden="true" data-wallet-panel="emoji" class="adaptive-television-wallet-panel adaptive-television-wallet-panel--emoji">…</div> subtree intercepts pointer events',
+    '  - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not stable',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is not stable',
+    '  53 × retrying click action',
+    '       - waiting 500ms',
+    '       - waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <button tabindex="0" type="button" aria-expanded="false" data-audio-mode-open="" data-wallet-category="audio" data-wallet-tooltip="circle" aria-label="circle — open audio room" class="adaptive-television-wallet-category">…</button> from <div aria-hidden="false" data-wallet-categories="" class="adaptive-television-wallet-categories">…</div> subtree intercepts pointer events',
+    '  - retrying click action',
+    '    - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3
