@@ -29,7 +29,7 @@ for(const viewport of [{width:1470,height:956},{width:390,height:844}]){
   if(candidate)await page.route('https://staging.universalmind.tv/',r=>r.fulfill({status:200,contentType:'text/html',path:root+'index.html'}));
   await page.goto('https://staging.universalmind.tv/',{waitUntil:'networkidle'});
   const open=page.getByRole('button',{name:'watch the film',exact:true});
-  await open.waitFor();assert.equal(streamRequests.length,0);assert.equal(await page.locator('video').getAttribute('src'),null);
+  await open.waitFor();assert.equal(await page.evaluate(()=>typeof window.UniversalMindEntry?.open),'function');assert.equal(await page.locator('a.ai-wiki-link').getAttribute('href'),'/read/');assert.equal(streamRequests.length,0);assert.equal(await page.locator('video').getAttribute('src'),null);
   await page.locator('[data-access-password]').fill('keep-this-draft');
   await page.screenshot({path:out+label+'-'+viewport.width+'-splash.png'});
   item.checks.push('No media request or playback on initial splash; login remains visible');
@@ -39,14 +39,14 @@ for(const viewport of [{width:1470,height:956},{width:390,height:844}]){
   assert.ok(state.duration>71&&state.duration<72);assert.equal(state.controls,false);assert.equal(state.objectFit,'contain');assert.equal(state.paused,false);assert.ok(Math.min(state.width,state.height)<=1080);
   assert.equal(await page.locator('iframe').count(),0);
   assert.equal(await page.evaluate(()=>window.__fullscreenCalls),0);
-  item.playback=state;item.checks.push('Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen');
+  item.playback=state;item.checks.push('Cloudflare HLS decodes and advances; no native controls or third-party iframe; no automatic native fullscreen');
   const box=await page.locator('dialog').boundingBox();assert.equal(box.width,viewport.width);assert.equal(box.height,viewport.height);
   const phone=await page.locator('[data-film-phone]').boundingBox();
   const screen=await page.locator('.film-screen').boundingBox();
   assert.ok(phone.x>=0&&phone.y>=0&&phone.x+phone.width<=viewport.width&&phone.y+phone.height<viewport.height-20);
   assert.ok(screen.x>phone.x&&screen.width<phone.width);
   assert.equal(await page.locator('[data-film-phone-frame]').evaluate(i=>i.complete&&i.naturalWidth===350),true);
-  item.phone={phone,screen};item.checks.push('Original transparent iPhone PNG encloses the uncropped film; controls remain below the phone');
+  item.phone={phone,screen};item.checks.push('Original transparent iPhone PNG encloses the uncropped film; close and fullscreen controls stay outside the phone');
   assert.equal(await page.getByRole('slider').count(),0);
   assert.equal(await page.locator('[data-film-centre-play]').isVisible(),false);
   const countdown=page.locator('[data-film-remaining]');

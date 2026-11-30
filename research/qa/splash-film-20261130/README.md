@@ -9,3 +9,7 @@ Cloudflare Stream upload: `da48a54da635c4b751951d6bc2064ae3`, ready, 71.08 secon
 Candidate verification uses the exact candidate HTML at the permanent staging origin via a route override. Published verification runs against the real staging response. Both run sequential desktop and mobile journeys in dedicated headless Chromium processes with `--mute-audio` positively confirmed before navigation. Native fullscreen calls are stubbed before navigation; only explicit viewport layout and control dispatch are tested. All media are paused and browser contexts closed in teardown. This does not assess subjective sound quality or native operating-system fullscreen.
 
 Evidence: candidate/staging verification JSON, desktop/mobile screenshots, the original supplied phone frame and the compact upload record. No credentials are included.
+
+The final candidate incorporates the current `origin/staging` release `78021bd1f0fcbcc0a1b42c49d758bc50976478d6`. Existing login, retained directory shell, crawler metadata, and AI wiki link are preserved; the website diff against that release consists solely of the film addition in `index.html`. Published evidence below is regenerated after this integration.
+
+The existing redirects preflight contained an outdated exact-source assertion for the Sex-Ed shelf: the current approved Program implementation targets `(television || window)` so the shelf opens in the retained television frame. The assertion now checks that current implementation; no Program runtime code changes.
