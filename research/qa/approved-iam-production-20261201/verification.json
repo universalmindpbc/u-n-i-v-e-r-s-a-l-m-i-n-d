@@ -1,0 +1,20 @@
+{
+  "approved_staging_commit": "a2c45c479e82bda79b432b0d640c91dadca52d08",
+  "previous_production_commit": "78021bd1f0fcbcc0a1b42c49d758bc50976478d6",
+  "release_tag": "production-2026-12-01-0528",
+  "production_url": "https://universalmind.tv/",
+  "website_source_identical_to_approved_staging": true,
+  "portal_files_already_matching_staging": 48,
+  "production_http_checks": 59,
+  "unit_checks_passed": 42,
+  "film_scenarios_passed": 7,
+  "portal_section_transitions_passed": 4,
+  "production_deployment": "./deploy-panthurlive.sh redirects",
+  "production_deployment_exit_code": 0,
+  "native_fullscreen_tested": false,
+  "audio_qa": "Dedicated Chromium processes with --mute-audio confirmed before navigation. WebKit playback blocked. All contexts closed.",
+  "browser_records": [
+    "production-verification.json",
+    "production-impact.json"
+  ]
+}

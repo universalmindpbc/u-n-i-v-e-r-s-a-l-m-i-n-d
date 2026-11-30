@@ -1,0 +1,62 @@
+random visitor entry
+Impact navigation from active TV
+scroll theory-of-change
+scroll impact-measurement
+scroll impact-funnel
+scroll impact-introduction
+{
+  "label": "production",
+  "scenario": "impact",
+  "errors": [],
+  "navigations": [
+    "https://universalmind.tv/vogue/iam/index.html",
+    "https://universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "target": "theory-of-change",
+      "frame": "https://universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#theory-of-change",
+      "music": {
+        "track": "mondo-rock-come-said-the-boy",
+        "time": 1.692624,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-measurement",
+      "frame": "https://universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-measurement",
+      "music": {
+        "track": "mondo-rock-come-said-the-boy",
+        "time": 2.435341,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-funnel",
+      "frame": "https://universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-funnel",
+      "music": {
+        "track": "mondo-rock-come-said-the-boy",
+        "time": 3.123084,
+        "paused": false,
+        "ready": 4
+      }
+    },
+    {
+      "target": "impact-introduction",
+      "frame": "https://universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1#impact-introduction",
+      "music": {
+        "track": "mondo-rock-come-said-the-boy",
+        "time": 4.148889,
+        "paused": false,
+        "ready": 4
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "scroll impact-introduction",
+  "selectionSource": "no_checkin_random",
+  "frameStart": "https://universalmind.tv/vogue/iam/impact.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+  "passed": true
+}

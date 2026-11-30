@@ -1,0 +1,340 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "vogue/iam/about.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "179ff51445e53759938101c8a29161a62eff30ae5dfcdffbd726140a35ca863d"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment-television.css",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "9b9dbe33e1d8643a43635124ebb9b01b191fc67a2cd77eba5851d1ba6f9b446f"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment-television.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "bcb075b6b5539c34d695cad3442c4b1bd490dc9e0f1a75b1bbfdd0ff147bab24"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment-television.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "1148566f929bd860fcaadc455a9f94499062051de113ea46a3f3ea6e8ce2012c"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "1dbf81f4f9f9a02ae29513f1a4138cd58e5fda2337c31450f3daeeedf6c85d6e"
+    },
+    {
+      "path": "vogue/iam/adaptive-music-video.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "60747086f7835fe6c1259b40a5240cb8c84139cd9790e42524c0852c32e3f2b0"
+    },
+    {
+      "path": "vogue/iam/business-model.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "58144450066b3ab5b8be4866018e40cb2304d09ef119414cb9393fc5d312dc51"
+    },
+    {
+      "path": "vogue/iam/cafe-del-mar-home.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "bb3596056b4979e8ba14807ba4ab4985d8de7f73b43b8fe21b46b6ab14d6a108"
+    },
+    {
+      "path": "vogue/iam/global-navigation.css",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "ba8148ef9217a9344e992e4a6542d01d4d1aa57672ba4874e087f265eb5ac8f5"
+    },
+    {
+      "path": "vogue/iam/global-navigation.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "c04bba5594969d5a285a30199c8ebe10a023d5d378de2a0bd490be986f6247ab"
+    },
+    {
+      "path": "vogue/iam/globe.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "19aefb2430b830f838e987d775c9a1b52187ad0b2f5cc1a7812fbc66231d83d1"
+    },
+    {
+      "path": "vogue/iam/heart-check.php",
+      "status": 200,
+      "dynamicPageHeadersAndScriptVerified": true
+    },
+    {
+      "path": "vogue/iam/impact.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "f2069a02fa396a75fe130a659e00f81fdd9719b56107de35e0c72b91c8821cd5"
+    },
+    {
+      "path": "vogue/iam/impact.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "511fadd80fdc62890e085d7b214b9e6d3e69618c8be235397c734c8987102677"
+    },
+    {
+      "path": "vogue/iam/index-alt.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "9786694ae0103d6dc729e615a5f10637809d6d698181239254c39ef009df87d2"
+    },
+    {
+      "path": "vogue/iam/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "3053cdb98c7914486c9bfc7aab27720ec8b5cd7d701c89db73bb1a81a8272929"
+    },
+    {
+      "path": "vogue/iam/light.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "3e739e912fe19ba4f864b982191b4b3c893aabe74d473d686b7b2730f2ef75ff"
+    },
+    {
+      "path": "vogue/iam/our-team-concept.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "7b8c26df4daa6a1534c1dbb798c19ecbda2ec0a4a005dfac7da99c0f463383a4"
+    },
+    {
+      "path": "vogue/iam/our-team.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "11e58f68807b1da37dd46b06eda0e97c42fb83d148fc12bfee160dfbb8e61f13"
+    },
+    {
+      "path": "vogue/iam/privacy-first.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "ed9cf0ab798eb45b707281ea4956bc69ffbd56cb7e0ac3ea36ea0baaa044f53f"
+    },
+    {
+      "path": "vogue/iam/program.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "a9519445ed788c2489495ff266154e05b4cbe92a18a5f7636ec6fb8218bbc96b"
+    },
+    {
+      "path": "vogue/iam/programme-guide.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "dc04ae0662ed5707f715f1aa2786cb69d003ab6965f3d06728fafcc6af5c13a4"
+    },
+    {
+      "path": "vogue/iam/research.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "cbee14bb358530097cdfecba38fc0ba2320720b17fc7a2fb2c271f3edefc104c"
+    },
+    {
+      "path": "vogue/iam/research/shen-heart-rate.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "091b8311ba4c14f9313baeb889a449fc22d5d5855650a4e19e1491711098af2c"
+    },
+    {
+      "path": "vogue/iam/science.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "34729975c57251f97cc99f8a7b1b2b54da847234cac662daf1a2a966e299c579"
+    },
+    {
+      "path": "vogue/iam/shop-science.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "e170e3a7da02a55ca2d766e03478555f8e35aa14cb665727d7ff9e2cc4fbc412"
+    },
+    {
+      "path": "vogue/iam/shop.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "f9998d5e6e66df5209ad467e3f280e59b233beae121dfc603226aa3bab8c2266"
+    },
+    {
+      "path": "vogue/iam/sound-prototype-research.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "398500d8037d01e742662a66e2c270bbce7db96eb79d3b7853367c4acb3e0419"
+    },
+    {
+      "path": "vogue/iam/technology-citizen-needs.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "4c3e4a937428c87828325fd465760c4af5598dd048f5520cfc3513f68c1ec4ee"
+    },
+    {
+      "path": "vogue/iam/technology-inference-engine.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "9133f6c51be91cd34aead93658c445d895b2d51b7f6aab2768088e4ea03ea98c"
+    },
+    {
+      "path": "vogue/iam/traction.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "bb1c646737a0138be7f95def8a92e142be38961557e7459ea0fe537ad40235e7"
+    },
+    {
+      "path": "vogue/iam/vogue-self-report.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "e26bbac6e0d6d63ceb888d5cb57f16f8a3bdaf26238d68276cc13299f52bfca4"
+    },
+    {
+      "path": "vogue/iam/wallet.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "eea6b4c8f85dde4073c6a64cc1afc544eda1b71bb24d9bd84ab6ef3aa75a3b6c"
+    },
+    {
+      "path": "iam/about/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "fc3741e6602113eba969415cc7867aa08a9a605c08c85a9e12031f20a6dc7460"
+    },
+    {
+      "path": "iam/business-model/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "a76eb62359a330f383d38b9af2a366a1a6ef4f7efae0ca6bc7c2ede19e049510"
+    },
+    {
+      "path": "iam/check-in/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "d06f82f1d589f4b3d93b61da92e2ee96342f7560a4bc52447ac0d7fe1a4516bf"
+    },
+    {
+      "path": "iam/impact/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "cf43360dfae1feca482bc50d5ed3995db6acee584dfd9d7dcb2c91f547bef98d"
+    },
+    {
+      "path": "iam/our-team/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "2d8a0cc82d7972b1595b87f260b75e0415e0864335cc329532c8c4a89efb9a85"
+    },
+    {
+      "path": "iam/privacy-first/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "f6aaab8864b5ed65512f54dfed352cf2a9c62dad0129f133f755664036b03870"
+    },
+    {
+      "path": "iam/program/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "6aa5a4d6de8c96c6a5b0165e8b46421e8fbe69f7c9cacddf1ef99cc2bcef7108"
+    },
+    {
+      "path": "iam/research/computer-vision/index.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "a93524fb3824714ccbe98101d0348b106a4b19e86e8a2091ea0890decde2cb4b"
+    },
+    {
+      "path": "iam/research/index.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "4694c2ee6387cb77a571fa2ef2ed8817534362067e042681a214c2e91ea95750"
+    },
+    {
+      "path": "iam/science/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "589799a7d1c47fce2b1d50eebc4bd399c50e36e1e7a33bb23a0e61ee4ec25db3"
+    },
+    {
+      "path": "iam/shop/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "a8cde79d01bb6e2bc08f263fa182400fa29cc798a10420b4262e79b633ab6eb9"
+    },
+    {
+      "path": "iam/technology/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "81b374f048eb77d0b24dd85205c327188247510af865c1a0f0f1516804263b15"
+    },
+    {
+      "path": "iam/technology/recommendations/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "89e07a1b3758a50db0eae4e515e543e36eb8691e506fb9892c7f00239366ea1d"
+    },
+    {
+      "path": "iam/traction/index.html",
+      "status": 200,
+      "emailProtectionNormalized": true,
+      "sha256": "6f55c53cb9be4e34566f567dfa3f7308d69752c90e0401223da3220141f06dd6"
+    },
+    {
+      "path": "iam/tv/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "289764c804728dbc5673dc2924a0d394a1c1d941dcceb91670a7dd526fa97fa5"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "19e2fbb75bf5efe2385ebc362599d4270575bf3c14a8ca0aadaf1f53fd4b4eba"
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.css?v=music-tv-css-9b9dbe33e1d8",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.js?v=music-tv-1148566f929b",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/adaptive-environment.js?v=adaptive-env-1dbf81f4f9f9",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/global-navigation.css?v=ba8148ef9217-menu-1",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/global-navigation.js?v=global-navigation-canonical-14-c04bba559496",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/impact.js?v=impact-page-511fadd80fdc",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/programme-guide.js?v=programme-guide-dc04ae0662ed",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/research/shen-heart-rate.js?v=shen-heart-rate-js-091b8311ba4c",
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/tv/",
+      "status": 200,
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/impact/",
+      "status": 200,
+      "exactSource": true
+    }
+  ]
+}
