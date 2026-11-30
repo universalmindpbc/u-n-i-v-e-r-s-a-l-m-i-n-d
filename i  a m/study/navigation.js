@@ -1,7 +1,8 @@
+import {completionDestination} from './app-return.js?v=study-return-1';
 // Keep the native animated controls on screen, without allowing a research detour.
 const lockedRoots='[data-nav-open], [data-global-nav-host], [data-reaction-wallet], .iam-realtime-voice, [data-television-live-pill], [data-community-globe-overlay]';
 const chromeRoots='.brand, .global-nav-trigger, [data-global-nav-host], [data-reaction-wallet], .iam-realtime-voice, [data-television-live-pill], [data-community-globe-overlay], [data-study-completion-background]';
-let locked=true,checkout=false,lastOpen=false;
+let locked=true,checkout=false;
 const priorInert=new Map(),concealed=new Set();
 const send=(open)=>parent.postMessage({type:'study-navigation',open},location.origin);
 function syncLock(){
@@ -10,7 +11,6 @@ function syncLock(){
   root.inert=locked||priorInert.get(root);
  }
 }
-function restoreScene(){for(const element of concealed)element.removeAttribute('data-study-concealed');concealed.clear();}
 function showChrome(){
  if(!document.querySelector('[data-study-completion-background]')){
   const backdrop=document.createElement('div'),image=document.createElement('img');
@@ -26,24 +26,20 @@ function showChrome(){
  }
  for(const child of document.body.children)visit(child);
 }
-function syncCheckout(){
- if(!checkout)return;
- const open=document.body.classList.contains('nav-open')||document.body.classList.contains('community-globe-open')
-  ||document.querySelector('[data-reaction-wallet-trigger]')?.getAttribute('aria-expanded')==='true'
-  ||document.querySelector('.iam-realtime-voice__summon')?.getAttribute('aria-expanded')==='true';
- if(open===lastOpen)return;lastOpen=open;
- document.documentElement.toggleAttribute('data-study-checkout-chrome',!open);
- if(open)restoreScene();else showChrome();
- send(open);
-}
 export function lockNavigation(){
  document.documentElement.setAttribute('data-study-navigation-locked','');syncLock();
- new MutationObserver(()=>{if(locked)syncLock();else syncCheckout();}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','aria-expanded','data-wallet-view']});
- for(const name of ['click','pointerdown','pointerover','pointerenter','mouseover','mouseenter','keydown','focusin'])document.addEventListener(name,event=>{
-  if(locked&&event.target.closest?.(lockedRoots)){event.preventDefault();event.stopImmediatePropagation();}
+ new MutationObserver(()=>{if(locked)syncLock();}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','aria-expanded','data-wallet-view']});
+ for(const name of ['click','pointerdown','pointerover','pointerenter','mouseover','mouseenter','pointermove','mousemove','keydown','focusin'])document.addEventListener(name,event=>{
+  if((locked||(checkout&&name!=='click'&&name!=='keydown'))&&event.target.closest?.(lockedRoots)){event.preventDefault();event.stopImmediatePropagation();}
  },true);
- document.addEventListener('click',event=>{
-  if(checkout&&event.target.closest?.('a[href]'))event.target.closest('a[href]').target='_top';
+ // Leave the research document before the regular app handles any entry click.
+ // Its COEP policy and checkout observer must never own ordinary TV navigation.
+ window.addEventListener('click',event=>{
+  if(!checkout)return;
+  const destination=completionDestination(event.target,document.baseURI);
+  if(!destination)return;
+  event.preventDefault();event.stopImmediatePropagation();
+  void parent.IAMStudyShell.leaveForApp(destination);
  },true);
 }
 export function unlockNavigation(){

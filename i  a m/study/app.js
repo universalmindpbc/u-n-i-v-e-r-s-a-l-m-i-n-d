@@ -1,3 +1,4 @@
+import {leaveFullscreen} from '../fullscreen-navigation.js';
 import {mountReflection} from './reflection.js?v=73e7b539696c';
 import {createExposureSync} from './exposure-sync.js?v=ec88d9bc9d06';
 const endingTest=document.body.dataset.endingTest==='true';
@@ -189,7 +190,21 @@ function resumeEntry(){
 function startScan(){
  setPage('scan');app.innerHTML=`<div class="study-scan"><iframe title="Your Heart Check" src="research.php?study=1&embedded=1${testQuery}" allow="camera; fullscreen" allowfullscreen></iframe></div>`;
 }
-window.IAMStudyShell={startExperience:startExposure};
+let leavingForApp=false;
+async function leaveForApp(href){
+ if(leavingForApp||currentSession()||state?.participant?.withdrawn||state?.participant?.sessions.at(-1)?.state!=='complete')return;
+ const destination=new URL(href,location.href);
+ if(destination.origin!==location.origin)return;
+ leavingForApp=true;
+ try{
+  exposure?.sync.close();
+  exposure?.frame.contentWindow.postMessage({type:'study-stop'},location.origin);
+  // Keep the WebView mounted until Safari has completed any fullscreen exit.
+  await leaveFullscreen(document);
+  location.assign(destination.href);
+ }catch{leavingForApp=false;notice('Please exit fullscreen, then open the app again.');}
+}
+window.IAMStudyShell={startExperience:startExposure,leaveForApp};
 document.addEventListener('click',async event=>{
  const control=event.target.closest('[data-action]');if(!control||busy)return;const action=control.dataset.action;
  try{busy=true;control.disabled=true;
@@ -234,7 +249,7 @@ window.addEventListener('message',async event=>{
  const scan=app.querySelector('.study-scan iframe');
  if(scan&&event.origin===location.origin&&event.source===scan.contentWindow&&event.data?.type==='study-scan-complete'){await refresh();return;}
  if(!exposure||event.origin!==location.origin||event.source!==exposure.frame.contentWindow)return;
- if(event.data?.type==='study-navigation'){exposure.shell.classList.toggle('is-navigating',event.data.open);return;}
+ if(event.data?.type==='study-navigation')return;
  if(event.data?.type==='study-ready'){exposure.frame.contentWindow.postMessage({type:'study-config',uid:state.config.stream_uid,completedSessionId:exposure.completed?exposure.sessionId:null},location.origin);return;}
  if(event.data?.type==='study-prepared'){
   exposure.ready=true;if(exposure.completed)syncNavigation(document.body.dataset.studyState);const control=document.querySelector('[data-action="exposure"]');

@@ -24,7 +24,7 @@
         document.documentElement.dataset.studyExperience = 'true';
         document.documentElement.setAttribute('data-study-navigation-locked','');
         const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'study/experience.css?v=1d6b97c85f8b'; document.head.append(css);
-        const script = document.createElement('script'); script.type = 'module'; script.src = 'study/experience.js?v=8d08d2ed82b1'; document.head.append(script);
+        const script = document.createElement('script'); script.type = 'module'; script.src = 'study/experience.js?v=study-return-1'; document.head.append(script);
       }
       if (new URLSearchParams(window.location.search).get("shop") === "1") {
         document.documentElement.dataset.shopEntry = "requested";
@@ -1835,5 +1835,6 @@
     <script src="realtime-voice-assistant.js?v=realtime-voice-d8cde42eedcb"></script>
     <script src="adaptive-page-metadata-v1.js"></script>
     <script async data-agora-rtc-sdk src="https://download.agora.io/sdk/release/AgoraRTC_N-4.24.6.js"></script>
+  <script type="module" src="study/app-return.js?v=study-return-1"></script>
   </body>
 </html>

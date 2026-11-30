@@ -242,10 +242,10 @@ try {
   assert.equal(proof.participant.id,'ENDING-TEST');assert.equal(proof.participant.consent.test_fixture,true);
   assert.equal(tail.state,'experience');assert.equal(tail.before_vitals,null);assert.equal(tail.before_report,null);assert.equal(tail.exposure_seconds,0);
   const tick={session_id:tail.id,position:488.14,duration:488.14,media_time:0,ended:true,playing:true};
-  assert.equal((await ending('exposure.tick',tick)).state,'experience','Even the ending test must wait for its actual 30-second clock');
+  assert.equal((await ending('exposure.tick',tick)).state,'experience','Even the ending test must wait for its actual 10-second clock');
   const proofFile=php.listFiles('/app/api/.runtime-private/study').find(name=>name.startsWith('preview-')&&name.endsWith('.json')&&php.readFileAsText('/app/api/.runtime-private/study/'+name).includes('ENDING-TEST'));
   assert.ok(proofFile);const proofPath='/app/api/.runtime-private/study/'+proofFile;
-  const caught=JSON.parse(php.readFileAsText(proofPath));caught.participants['ENDING-TEST'].sessions[0].exposure_started_epoch=Date.now()/1000-31;
+  const caught=JSON.parse(php.readFileAsText(proofPath));caught.participants['ENDING-TEST'].sessions[0].exposure_started_epoch=Date.now()/1000-11;
   php.writeFile(proofPath,JSON.stringify(caught));
   assert.equal((await ending('exposure.tick',{...tick,ended:false})).state,'experience');
   assert.equal((await ending('exposure.tick',tick)).state,'after_vitals');
@@ -255,7 +255,7 @@ try {
   assert.equal(php.readFileAsText(cohortPath),cohortBefore);
   assert.deepEqual((await ok()).participant,ordinary.participant);assert.equal(cookies.iam_study,ordinaryCookie);
   await ending();await ending('ending.reset');assert.notEqual((await ending()).participant.sessions[0].id,tail.id);
-  checks.push('Dedicated ending test is staging-only, uses a separate cookie/store, has no fabricated baseline, requires real end plus 30-second clock, completes ordinary after flow, and leaves cohort and participant unchanged');
+  checks.push('Dedicated ending test is staging-only, uses a separate cookie/store, has no fabricated baseline, requires real end plus 10-second clock, completes ordinary after flow, and leaves cohort and participant unchanged');
   for(const name of ['study.php','study-ending-test.php'])php.writeFile('/app/'+name,await fs.readFile(path.join(root,'i  a m',name),'utf8'));
   const productionPage=await php.run({scriptPath:'/app/study-ending-test.php',headers:{Host:'universalmind.tv'}});
   assert.equal(productionPage.httpStatusCode,404);assert.equal(productionPage.text,'Not found.');assert.equal(productionPage.errors,'');

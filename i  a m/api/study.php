@@ -362,9 +362,9 @@ try {
             $duration = $s['video_duration_seconds'] ?? null;
             $ended = ($request['ended'] ?? false) === true && $duration !== null && $position !== null && abs($position-$duration) <= 1;
             $elapsed = $now-$s['exposure_started_epoch'];
-            // The isolated ending test watches the real final 30 seconds, using the same end/clock gate.
+            // The isolated ending test watches the real final 10 seconds, using the same end/clock gate.
             $endingFixture = $preview && !empty($s['ending_test']);
-            $requiredElapsed = $endingFixture ? min(30, $duration ?? 30) : $duration;
+            $requiredElapsed = $endingFixture ? min(10, $duration ?? 10) : $duration;
             if ($ended && (($preview && !$endingFixture) || $elapsed >= $requiredElapsed-1)) {
                 $s['state'] = 'after_vitals'; $s['exposure_completed_at'] = gmdate('c');
             }

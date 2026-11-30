@@ -1,4 +1,4 @@
-import {lockNavigation,unlockNavigation} from './navigation.js?v=26c0222b315f';
+import {lockNavigation,unlockNavigation} from './navigation.js?v=study-return-1';
 // Reuse the canonical M8 viewer, foreground mirror, native GIF pages and sound engines.
 const send=(type,extra={})=>parent.postMessage({type,...extra},location.origin);
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -65,11 +65,11 @@ async function configure(uid,completedSessionId){
   if(endingTest){
    // Position and buffer the actual tail before enabling the native play control.
    // No completion event or watched time is fabricated by this seek.
-   const position=Math.max(0,video.duration-30);
+   const position=Math.max(0,video.duration-10);
    video.currentTime=position;
    await window.IAMStreamController.preloadMedia(video,{targetSeconds:4});
    for(let i=0;i<300&&(video.seeking||Math.abs(video.currentTime-position)>0.25||video.readyState<2);i++)await wait(100);
-   if(video.seeking||Math.abs(video.currentTime-position)>0.25||video.readyState<2)throw new Error('Please refresh to load the final 30 seconds.');
+   if(video.seeking||Math.abs(video.currentTime-position)>0.25||video.readyState<2)throw new Error('Please refresh to load the final 10 seconds.');
    lastVideoTime=video.currentTime;
   }
   positionOpeningPage();

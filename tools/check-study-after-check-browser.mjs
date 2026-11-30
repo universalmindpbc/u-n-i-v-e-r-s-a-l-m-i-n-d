@@ -66,9 +66,9 @@ try {
  const beforeState=await state();
  if(ordinary){assert.equal(before.time,0);assert.equal(beforeState.ending_test,false);record('Ordinary participant preview starts at zero with no proof controls',before);}
  else{
-  assert.ok(before.duration>488&&before.duration<489);assert.ok(Math.abs(before.duration-before.time-30)<0.25);assert.equal(before.paused,true);assert.equal(before.seeking,false);assert.ok(before.ready>=2);
+  assert.ok(before.duration>488&&before.duration<489);assert.ok(Math.abs(before.duration-before.time-10)<0.25);assert.equal(before.paused,true);assert.equal(before.seeking,false);assert.ok(before.ready>=2);
   assert.equal(beforeState.ending_test,true);assert.equal(beforeState.participant.sessions[0].before_vitals,null);assert.equal(beforeState.participant.sessions[0].before_report,null);
-  record('Separate ending page buffers actual final 30 seconds before native Play; no skip controls or fabricated baseline',before);
+  record('Separate ending page buffers actual final 10 seconds before native Play; no skip controls or fabricated baseline',before);
  }
  await page.screenshot({path:`/private/tmp/um-study-ending-${mode}-home.png`,animations:'disabled'});
  await player.locator('[data-television-play]').click();
@@ -83,7 +83,7 @@ try {
   await player.evaluate(()=>{parent.postMessage({type:'study-error',message:'QA late stopped-player error'},location.origin);parent.postMessage({type:'study-paused'},location.origin);});
   await page.waitForTimeout(300);
   const after=await state(),s=after.participant.sessions[0];
-  assert.equal(s.state,'after_vitals');assert.ok(!s.preview_exposure_skipped);assert.ok(s.exposure_seconds>27&&s.exposure_seconds<34);
+  assert.equal(s.state,'after_vitals');assert.ok(!s.preview_exposure_skipped);assert.ok(s.exposure_seconds>7&&s.exposure_seconds<14);
   if(mode==='retry')assert.ok(report.endedRequests>=3);
   assert.equal(await page.locator('.study-exposure').isVisible(),false);
   assert.equal(await player.evaluate(()=>document.querySelector('.adaptive-television-local-video').paused),true);
@@ -109,8 +109,8 @@ try {
    const fresh=await state();assert.notEqual(fresh.participant.sessions[0].id,completedId);assert.equal(fresh.participant.sessions[0].state,'experience');
    const freshFrame=await(await page.locator('.study-exposure iframe').elementHandle()).contentFrame();
    const freshRemaining=await freshFrame.evaluate(()=>{const v=document.querySelector('.adaptive-television-local-video');return {remaining:v.duration-v.currentTime,paused:v.paused};});
-   assert.ok(Math.abs(freshRemaining.remaining-30)<0.25);assert.equal(freshRemaining.paused,true);
-   record('Reload creates a fresh final-30-second test without login or extra controls');
+   assert.ok(Math.abs(freshRemaining.remaining-10)<0.25);assert.equal(freshRemaining.paused,true);
+   record('Reload creates a fresh final-10-second test without login or extra controls');
   }
  }
  assert.equal(await page.evaluate(()=>window.__qa.camera),0);assert.equal(report.errors.length,0,report.errors.join('\n'));
