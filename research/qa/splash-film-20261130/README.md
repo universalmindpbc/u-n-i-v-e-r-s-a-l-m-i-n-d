@@ -13,3 +13,7 @@ Evidence: candidate/staging verification JSON, desktop/mobile screenshots, the o
 The final candidate incorporates the current `origin/staging` release `78021bd1f0fcbcc0a1b42c49d758bc50976478d6`. Existing login, retained directory shell, crawler metadata, and AI wiki link are preserved; the website diff against that release consists solely of the film addition in `index.html`. Published evidence below is regenerated after this integration.
 
 The existing redirects preflight contained an outdated exact-source assertion for the Sex-Ed shelf: the current approved Program implementation targets `(television || window)` so the shelf opens in the retained television frame. The assertion now checks that current implementation; no Program runtime code changes.
+
+Additional preflight repairs retain the checks while matching the approved Program channel targets and compact flower control from releases `b8dda10d4` and `274d0b902`. The tracked-file privacy check now permits 16 MiB of Git output, since the current file list exceeds Node’s default 1 MiB buffer. No privacy assertions are removed.
+
+The Shop navigation checks now include the closing container of the approved “more” menu from `b8dda10d4`, while retaining the Shop-before-Contact order and the full Shop submenu assertions.

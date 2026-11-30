@@ -110,7 +110,7 @@ assert.doesNotMatch(JSON.stringify(schedule), /future psychedelic beats|hiphop/i
 assert.match(guide, /const standalone = programPanel\?\.hasAttribute\("data-program-standalone"\)/);
 assert.match(guide, /window\.location\.assign\("index\.html\?comedy=1"\)/);
 assert.match(guide, /window\.location\.assign\("index\.html\?sexEd=1"\)/);
-assert.match(guide, /window\.IAMSexEdProgramme\?\.openShelf\?\.\(\)/);
+assert.match(guide, /\(television \|\| window\)\.IAMSexEdProgramme\?\.openShelf\?\.\(\)/);
 assert.doesNotMatch(guide, /sexEdEpisode=/);
 assert.match(guide, /window\.location\.assign\("induction\.html"\)/);
 assert.match(guide, /if \(!standalone && item\.previewVideoSrc/);

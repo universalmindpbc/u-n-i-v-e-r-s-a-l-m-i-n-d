@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
-const tracked=execFileSync('git',['ls-files','-z'],{cwd:root,encoding:'utf8'}).split('\0');
+const tracked=execFileSync('git',['ls-files','-z'],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024}).split('\0');
 for(const file of tracked)assert.ok(!file.startsWith('.private/')&&!file.startsWith('i  a m/api/.runtime-private/')&&!file.startsWith('i  a m/a s s e t s/s o v e r e i g n t y/'),`Private file tracked: ${file}`);
 const ignored=read('.gitignore');assert.ok(ignored.includes('\n.private/\n'));assert.ok(ignored.includes('i  a m/a s s e t s/s o v e r e i g n t y/'));
 const deployment=read('deploy-panthurlive.sh');
