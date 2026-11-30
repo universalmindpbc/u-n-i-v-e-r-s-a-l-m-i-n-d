@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "environment": "https://staging.universalmind.tv",
+  "source_commit": "92687e38a",
+  "initial_source_commit": "bef378395",
+  "cause": "The portal retained a non-isolated top-level document and embedded the scan. The embedded scan had crossOriginIsolated=false and no SharedArrayBuffer; direct navigation had both. Reload changed the document context, independently of cached SDK assets.",
+  "changes": [
+    "Ordinary check-ins route to heart-check.php; non-study legacy research.php URLs redirect with their query intact.",
+    "Unisolated embedded scans promote to their top-level URL before camera access. Existing isolated study frames remain embedded.",
+    "Isolation is checked before camera permission; camera streams arriving after navigation are closed.",
+    "Previous fullscreen intent exposes a Resume full screen control after camera permission. Only a visitor click requests fullscreen."
+  ],
+  "verification": [
+    "17 local tests passed; 2 existing PHP runtime tests skipped because local PHP is unavailable.",
+    "Portal navigation checks passed: 14 legacy routes and 29 chapter checks.",
+    "Fresh-profile muted Chromium: real check-in form, one synthetic video-only camera stream, successful Shen token response and real SDK Quick HR initialization; DeepAR initialized.",
+    "Repeat visit and Skip: the pending check-in survived; Citizen Needs inference and music selection returned HTTP 200; TV reported adaptiveSelectionSource=checkin and ready.",
+    "WebKit with media, camera and native fullscreen blocked: fresh check-in and repeat visits isolated successfully; study scan remained in its isolated iframe.",
+    "Desktop 1920x1080 and tablet 834x1194 offer layout inspected; scan at 1440x1000 inspected.",
+    "Five deployed static asset hashes matched committed files; PHP scan headers, check-in wrapper and study markup verified over HTTP."
+  ],
+  "limits": [
+    "Automated fullscreen calls were stubbed; no native fullscreen was invoked.",
+    "Real Safari camera permission UI and actual biometric measurement require user proof.",
+    "The regression journey used the real portal shell and check-in form; password login itself was not exercised."
+  ],
+  "safety": "Chromium process audio disabled and verified before navigation; synthetic camera only. WebKit media play and network blocked. All automated contexts closed after checks.",
+  "deployment": "Existing ./deploy-panthur-staging.sh heart-check; eight committed website files. Production untouched.",
+  "references": [
+    "https://developer.shen.ai/getting-started/system-requirements",
+    "https://developer.shen.ai/getting-started/web-troubleshooting"
+  ]
+}

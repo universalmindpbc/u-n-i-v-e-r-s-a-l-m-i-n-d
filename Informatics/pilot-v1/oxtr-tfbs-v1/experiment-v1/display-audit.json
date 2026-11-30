@@ -1,5 +1,5 @@
 {
-  "version": "oxtr-display-audit-2026-10-20-v1",
+  "version": "oxtr-display-audit-2026-10-21-v2",
   "reference": {
     "species": "Homo sapiens",
     "assembly": "GRCh38 / hg38",
@@ -20,18 +20,21 @@
     "coordinate_convention": "0-based, end-exclusive"
   },
   "comparison": "Same fixed gene-body-plus-flanks window for all sources; no fitted bounds or rotation.",
-  "bin_definition": "72 equal DNA-coordinate sections counting interval-centre anchors. Zero centres does not establish absence of binding.",
+  "bin_definition": "Historical 72-section summary retained for comparison and zoom range selection; displayed marks no longer aggregate neighbouring bases.",
+  "position_count_definition": "One count per identical anchor_offset_bp. Counts are evidence records, not distinct confirmed binding sites.",
   "coverage_definition": "Union of clipped source intervals, counting overlapping bases once. This is record coverage, not a map of confirmed OXTR regulation.",
   "sources": {
     "studies": {
-      "records": 2,
+      "records": 128,
       "coordinates_match_archived_sources": true,
-      "file_sha256": "0f94e13faf7bb1c49aacfe4f961155179a06a54ed81ee44642002d7ec1707b66",
-      "factors_or_reported_labels": 2,
+      "file_sha256": "73b83ada4f22caf94c4d039490594d1bd8a84b4c2c41e9801df76261943490d3",
+      "factors_or_reported_labels": 45,
       "motif_models": 0,
-      "cell_types": 0,
+      "cell_types": 13,
       "experiments": 0,
-      "unique_exact_intervals": 2,
+      "unique_exact_intervals": 127,
+      "distinct_plotted_centres": 81,
+      "maximum_observations_at_one_centre": 6,
       "bin_counts": [
         0,
         0,
@@ -42,8 +45,8 @@
         0,
         0,
         0,
-        0,
-        0,
+        4,
+        4,
         0,
         0,
         0,
@@ -51,10 +54,10 @@
         0,
         2,
         0,
+        113,
+        1,
         0,
-        0,
-        0,
-        0,
+        4,
         0,
         0,
         0,
@@ -106,10 +109,10 @@
         0,
         0
       ],
-      "empty_bins": 71,
-      "interval_union_bp": 37,
-      "uncovered_bp": 39211,
-      "interval_union_percent": 0.094
+      "empty_bins": 66,
+      "interval_union_bp": 2685,
+      "uncovered_bp": 36563,
+      "interval_union_percent": 6.841
     },
     "encode": {
       "records": 255,
@@ -120,6 +123,8 @@
       "cell_types": 119,
       "experiments": 444,
       "unique_exact_intervals": 253,
+      "distinct_plotted_centres": 236,
+      "maximum_observations_at_one_centre": 3,
       "bin_counts": [
         0,
         5,
@@ -208,6 +213,8 @@
       "cell_types": 0,
       "experiments": 0,
       "unique_exact_intervals": 6719,
+      "distinct_plotted_centres": 5280,
+      "maximum_observations_at_one_centre": 38,
       "bin_counts": [
         115,
         168,

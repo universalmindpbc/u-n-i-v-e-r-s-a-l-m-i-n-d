@@ -1,0 +1,41 @@
+✔ completed-scan callback awaits SDK and camera cleanup, submits one handoff, then uses guarded TV navigation (3.556625ms)
+✔ SDK teardown failure still stops the camera and completes the handoff (0.713916ms)
+✔ skip departure releases resources and uses the same guarded navigation (0.601459ms)
+✔ error departure releases resources and uses the same guarded navigation (0.591292ms)
+✔ completed measurement remains visible when inference handoff acceptance is false (0.701625ms)
+✔ completed measurement remains visible when inference handoff acceptance is true (0.592792ms)
+✔ invalid or absent measurement never creates a BPM display record (0.627958ms)
+✔ completion waits for callback return and a final result before releasing the SDK (0.600458ms)
+✔ final result getter: resolved-promise (0.611625ms)
+✔ final result getter: throw (0.558041ms)
+✔ final result getter: hung-promise (0.966583ms)
+✔ result remains visible through navigation and a duplicate completion event (0.499917ms)
+✔ retry restarts Heart Check through guarded navigation after cleanup (0.457791ms)
+✔ a result arriving after timeout cannot create a reading or navigate (0.490833ms)
+✔ study completion awaits its final result and retains the study save path (0.445667ms)
+✔ an early token rejection waits for SDK creation and shows recovery without an unhandled rejection (0.675833ms)
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.604125ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (1.219875ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.493208ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.311584ms)
+✔ completed scans and skipped scans wait for fullscreen exit before canonical TV entry (1.368375ms)
+✔ failed fullscreen exit retains the completed-scan page with a TV retry (0.389ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.644625ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.256042ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.416666ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.263084ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (1.640167ms)
+✔ embedded videos selection uses the active TV and never restarts check-in (1.141291ms)
+✔ embedded parties selection uses the active TV and never restarts check-in (0.3045ms)
+✔ embedded radio selection uses the active TV and never restarts check-in (0.278ms)
+✔ embedded comedy selection uses the active TV and never restarts check-in (0.259667ms)
+✔ failed channel switch keeps the Program page and exposes retry (0.287667ms)
+✔ standalone Program retains the existing entry journey (0.245792ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46.267583

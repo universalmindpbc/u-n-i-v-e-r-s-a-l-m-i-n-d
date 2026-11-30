@@ -1,0 +1,70 @@
+{
+  "updatedAt": "2026-10-30T08:12:47.463684+00:00",
+  "status": "staging-verified-awaiting-human-review",
+  "baselineCommit": "36fe9a2d3869f90083907ff7c9001aa9c5d8a21f",
+  "batchRevision": "batch-8bd70e21e48d9a70",
+  "metrics": {
+    "screenedRaw": 671,
+    "screenedUnique": 634,
+    "sourceInspectedUnique": 430,
+    "automatedTitleScreenedUnique": 215,
+    "assessed": 120,
+    "reviewReady": 116,
+    "deduplicatedNew": 118,
+    "existingAssessed": 2,
+    "primaryStudyProgramGroups": 83,
+    "groupsWithUncertainLinkage": 31,
+    "randomizedReportGroups": 47,
+    "registeredRandomizedReportGroups": 19,
+    "independentStudyFamilyCount": null,
+    "independenceStatus": "Cohort independence has not been exhaustively reconciled; group counts are provisional.",
+    "reviewPublications": 21,
+    "excludedUnique": 248,
+    "deferredUnique": 264,
+    "existingNotReassessed": 2,
+    "otherScreeningDispositionUnique": 0,
+    "sourceClarificationNeeded": 4,
+    "duplicateCandidateReports": 0,
+    "screenedPublicationVersions": 634,
+    "screenedReportGroups": 622,
+    "preprintVersionGroups": 12,
+    "versionGroupingStatus": "Provisional normalized-title linkage; author/cohort reconciliation is not exhaustive."
+  },
+  "extraSpendAUD": 0,
+  "purchases": 0,
+  "paidAPIJobs": 0,
+  "recurringMonitors": 0,
+  "productionAuthorized": false,
+  "productionModified": false,
+  "sourceAccess": {
+    "abstract": 90,
+    "selected-methods": 17,
+    "full-text": 13
+  },
+  "relations": {
+    "direct": 112,
+    "related": 5,
+    "context": 3
+  },
+  "designCrosses": {
+    "1": 54,
+    "0": 66
+  },
+  "lastCompleted": "Count-clarified batch deployed; 13 live asset hashes and responsive browser checks verified; all 120 assessment hashes preserved",
+  "nextActions": [
+    "Record and push verified count clarification metadata",
+    "Continue separate evidence addendum",
+    "Await human content approval before final chapters"
+  ],
+  "deploymentBaselineCommit": "4900e9e0a33a85c154104b25ec09586a03216675",
+  "baselineReconciliation": "New staging commit adds release evidence only. Approved Informatics source and export version are unchanged.",
+  "sourceCommit": "a66baba1d65b374d134b89865715b2a8302f5e26",
+  "stagingURL": "https://staging.universalmind.tv/informatics/review/domestic-violence-20261030/",
+  "continuation": {
+    "activeLane": "adult-therapy",
+    "folder": "/Users/benkorbel/Documents/Codex/2026-10-30/task/research-work/continuation/adult-therapy",
+    "purpose": "Resolve source holds and assess additional methods-accessible evidence"
+  },
+  "priorVerifiedReleaseCommit": "eac00182fbad92f83d278d0bdd22b5087f74ca97",
+  "priorGitHubRecordVerified": true
+}

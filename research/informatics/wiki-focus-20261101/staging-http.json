@@ -1,0 +1,369 @@
+{
+  "passed": true,
+  "base": "https://staging.universalmind.tv",
+  "files": [
+    {
+      "path": "index.html",
+      "request_url": "https://staging.universalmind.tv/index.html",
+      "bytes": 22185,
+      "sha256": "6b5b0d273ff9a3db1c0b03121fd39accdefa711f57e02deffbf44600a8b2ee8b"
+    },
+    {
+      "path": "home/index.html",
+      "request_url": "https://staging.universalmind.tv/home/index.html",
+      "bytes": 8933,
+      "sha256": "0388c8b1199da7c5b1447f754a25e9aa904aa3afb78a22aa88bc4bcbc3c30c04"
+    },
+    {
+      "path": "read/index.html",
+      "request_url": "https://staging.universalmind.tv/read/index.html",
+      "bytes": 20849,
+      "sha256": "cdb5a023b6179c29cabe9bf2c675f1e21cda91d2a1f1cac7337d8a9b19812598"
+    },
+    {
+      "path": "read/resources.json",
+      "request_url": "https://staging.universalmind.tv/read/resources.json",
+      "bytes": 28997,
+      "sha256": "7531ab961eeeed1de9dd33cd87f3500eccf5aa4e8c963dad72de64e03097932a"
+    },
+    {
+      "path": "llms.txt",
+      "request_url": "https://staging.universalmind.tv/llms.txt",
+      "bytes": 17979,
+      "sha256": "fd8a6f696f327fec7daf6aff330fc1264a1f7201ffea9cc6649e5a9a21427a7d"
+    },
+    {
+      "path": "sitemap.xml",
+      "request_url": "https://staging.universalmind.tv/sitemap.xml",
+      "bytes": 220738,
+      "sha256": "3c39ab0fbeb738aabdd2c7436603e677cef0522decd6246010e6158a80dfde36"
+    },
+    {
+      "path": "informatics/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/index.html",
+      "bytes": 572999,
+      "sha256": "3f3622d109a9e56137334dd301939a7812a951dd6d8429c31e200096c116ea7b"
+    },
+    {
+      "path": "informatics/llms.txt",
+      "request_url": "https://staging.universalmind.tv/informatics/llms.txt",
+      "bytes": 7161,
+      "sha256": "d1fb25cfd74e2a6db7b7190e344f58f4046a5037b6d5837f4c639b3fec091d50"
+    },
+    {
+      "path": "informatics/read/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/index.html",
+      "bytes": 8666,
+      "sha256": "379e175db6c0a0e13954764f01fdea08ceeaf49c9849ad142f83963469a0d4ee"
+    },
+    {
+      "path": "informatics/read/reading.css",
+      "request_url": "https://staging.universalmind.tv/informatics/read/reading.css",
+      "bytes": 1392,
+      "sha256": "a6c5b9a1322752f93c8f67fca24e35efc2c79cf447e2673eb7a9695844db99a0"
+    },
+    {
+      "path": "informatics/read/atlas-guide.css",
+      "request_url": "https://staging.universalmind.tv/informatics/read/atlas-guide.css",
+      "bytes": 682,
+      "sha256": "783e75a6583cd5d81b5cff6011ec6327699f71d938e191d1378540fb459920ea"
+    },
+    {
+      "path": "informatics/read/quantum/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/quantum/index.html",
+      "bytes": 65057,
+      "sha256": "492eef579c464e10064273097eb9b9c44e605bb2c652cbd3a5b98747b675715d"
+    },
+    {
+      "path": "informatics/read/vision/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/vision/index.html",
+      "bytes": 7809,
+      "sha256": "14592429f62422ec15b55d4f0fc7b44241dd3e8c2ff1a0937a73d93370648e8e"
+    },
+    {
+      "path": "informatics/read/computer-vision/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/computer-vision/index.html",
+      "bytes": 3438,
+      "sha256": "2e026593853a997a442d6779a97bb806420ad43ea406fec08a84ca66e3a6e242"
+    },
+    {
+      "path": "informatics/quantum/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/quantum/index.html",
+      "bytes": 416825,
+      "sha256": "f607375f31088557a941c2d56b40ab7c269d2390f0ef48d2babb454582ce3754"
+    },
+    {
+      "path": "informatics/quantum/reading/links.css",
+      "request_url": "https://staging.universalmind.tv/informatics/quantum/reading/links.css",
+      "bytes": 317,
+      "sha256": "64c041baff03db22377e2865d0682d786c858d70ed4fb89c50d0a12b28ff4680"
+    },
+    {
+      "path": "informatics/exports/manifest.json",
+      "request_url": "https://staging.universalmind.tv/informatics/exports/manifest.json",
+      "bytes": 2398063,
+      "sha256": "aeb7423807c1f2dced864fc6047b4a72d8a4de96adec31c6540c08a76bc082c9"
+    },
+    {
+      "path": "informatics/read/music/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/music/index.html",
+      "bytes": 24579,
+      "sha256": "fb886c58809ebdaf8b51a937fda709f2e94fbe58f3f41cbecb401bdb9fcf6d94"
+    },
+    {
+      "path": "informatics/quantum/reading/quantum-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/quantum/reading/quantum-atlas.json?v=2026-11-01-topic-focus-2",
+      "bytes": 321545,
+      "sha256": "45b431418476b27db8fbedadf2361cda5fecf09513dceb6d663e54c27b3b54b9"
+    },
+    {
+      "path": "informatics/quantum/reading/quantum-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/quantum/reading/quantum-atlas.csv?v=2026-11-01-topic-focus-2",
+      "bytes": 675587,
+      "sha256": "f8e101f31f3413337e995c8dadd59fb367ab31d8eaad9ff4bc119cd7f2794d89"
+    },
+    {
+      "path": "informatics/quantum/reading/quantum-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/quantum/reading/quantum-atlas.md?v=2026-11-01-topic-focus-2",
+      "bytes": 361988,
+      "sha256": "d3f6e077dc9848fc90da405eff5a9319079bf4dbe569dbd790db06ca3c4f1ec3"
+    },
+    {
+      "path": "informatics/music-atlas/music-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/music-atlas/music-atlas.json?v=2026-11-01-page-narrative-3",
+      "bytes": 34963,
+      "sha256": "568b5e858604556d896f1fd51c4a40dbfde7373c50b2a62474917d3929e971f1"
+    },
+    {
+      "path": "informatics/music-atlas/music-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/music-atlas/music-atlas.csv?v=2026-11-01-page-narrative-3",
+      "bytes": 48593,
+      "sha256": "a12559a93a7538e9b8cf1b430370c2f74ad959e43b15a77abdaaf0d2bc5b5bf9"
+    },
+    {
+      "path": "informatics/music-atlas/music-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/music-atlas/music-atlas.md?v=2026-11-01-page-narrative-3",
+      "bytes": 17494,
+      "sha256": "bfc29c5e4fccfbe968f9ff78424b88182e818b2a582fc44c38a36e67f0ceb878"
+    },
+    {
+      "path": "informatics/library-data/domestic-violence-expansion.json",
+      "request_url": "https://staging.universalmind.tv/informatics/library-data/domestic-violence-expansion.json?v=dv-paper-trust-20261101",
+      "bytes": 4794015,
+      "sha256": "6fdae7a666a8199ebd245580dbf831a5feb605afeefe71cff4562d226bc930bf"
+    },
+    {
+      "path": "informatics/library.js",
+      "request_url": "https://staging.universalmind.tv/informatics/library.js?v=dv-paper-trust-20261101",
+      "bytes": 49483,
+      "sha256": "46269d021587ca243e426093be539db1d12fc5e131239fe658690b91f87db952"
+    },
+    {
+      "path": "informatics/library.html",
+      "request_url": "https://staging.universalmind.tv/informatics/library.html",
+      "bytes": 35565,
+      "sha256": "2c829a9fd3a57e524a16a84bf275fd210a348e7551aa374ce3979242b00450d8"
+    },
+    {
+      "path": "informatics/read/publications/dv-sound-24766169-ceb162f4.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/publications/dv-sound-24766169-ceb162f4.html",
+      "bytes": 42851,
+      "sha256": "038f7abbd140177c1737d69ba0150d13e49b82db696ac74f06c10d5d9f974605"
+    },
+    {
+      "path": "informatics/read/publications/dv-vision-11036736-2ce3a898.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/publications/dv-vision-11036736-2ce3a898.html",
+      "bytes": 42718,
+      "sha256": "6f6c664f1bd9f63e4a61e8ab61ad499e0d56d60ddeaf88eddea94dd473d9bbcf"
+    },
+    {
+      "path": "informatics/read/publications/dv-adult-therapy-10783523-cf56230a.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/publications/dv-adult-therapy-10783523-cf56230a.html",
+      "bytes": 47139,
+      "sha256": "7154109a1004b2a553fdf0c0f88cc351e9203dbbaf31981d5306d5c4ceb3d073"
+    },
+    {
+      "path": "informatics/read/transcription/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/transcription/index.html",
+      "bytes": 189575,
+      "sha256": "fe2c88bb93d1fa32ce4fb3a3265161c3308e95a71627b5233a1e817370fb0f2e"
+    },
+    {
+      "path": "informatics/read/molecular/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/molecular/index.html",
+      "bytes": 88862,
+      "sha256": "3d62ec2e5172aa46e4f7d383446df0d4efb37fd304df938e45c574d0e60f4267"
+    },
+    {
+      "path": "informatics/read/language/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/language/index.html",
+      "bytes": 3060,
+      "sha256": "2fcb4c310c5e9c1b37f5a98ea1be910dbb38f4ad7ce11f30dd023b73b34067be"
+    },
+    {
+      "path": "informatics/read/atlas/index.html",
+      "request_url": "https://staging.universalmind.tv/informatics/read/atlas/index.html",
+      "bytes": 57226,
+      "sha256": "a4316405e40f4d886f6bbb0328fc91f33907dcdcda72355e7d6a9ab03067930f"
+    },
+    {
+      "path": "informatics/atlas-guides/transcription-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/transcription-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 167488,
+      "sha256": "bd345e1b5e8729e5b97da236b55a7a6acf90579669a8a1affc86ed2d8136e1c7"
+    },
+    {
+      "path": "informatics/atlas-guides/molecular-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/molecular-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 70344,
+      "sha256": "87a5e3760e92fd99ee96a4affa3d0fa33e1e5be8e743f4191e3a1c845dd0512c"
+    },
+    {
+      "path": "informatics/atlas-guides/vision-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/vision-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 10744,
+      "sha256": "5d339eeddb7bd61ec241d7c6345bd281bf1b2ddaf7c57cd76eb371c5f666d042"
+    },
+    {
+      "path": "informatics/atlas-guides/geometry-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/geometry-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 9100476,
+      "sha256": "0b7e2669ef125307f444b20e1525ff7e70eb8411181457171eb38ef599c1ffb0"
+    },
+    {
+      "path": "informatics/atlas-guides/geometry-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/geometry-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 10201417,
+      "sha256": "0720b4a80f0e84337d0a933c3f7963a8fa75e7c1e6d3e89b3b5c667470970bfb"
+    },
+    {
+      "path": "informatics/atlas-guides/transcription-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/transcription-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 266034,
+      "sha256": "1371616efbc71ffd257a7d51838462bbcdbbd6dd523a527a8ff6efdda6fafa4d"
+    },
+    {
+      "path": "informatics/atlas-guides/language-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/language-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 1779,
+      "sha256": "9fe597d7595af1f27e6eb875587145be6c550b6779c3043f0f924bdd10f2dc16"
+    },
+    {
+      "path": "informatics/atlas-guides/computer-vision-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/computer-vision-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 1841,
+      "sha256": "edc014fa0d8fbda72a90e79fd9e94403cca6075074cd39226298c3cddc874fa0"
+    },
+    {
+      "path": "informatics/atlas-guides/language-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/language-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 3191,
+      "sha256": "adccb6cb2cfd2d93f616e678a5a31df148a3b9e83aa56a5397f4d3dbc70b5a6c"
+    },
+    {
+      "path": "informatics/atlas-guides/molecular-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/molecular-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 78136,
+      "sha256": "505f63ff29abfab885b98ee1c156cc73e6592a117b0381dfff6101c4dd515905"
+    },
+    {
+      "path": "informatics/atlas-guides/geometry-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/geometry-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 9189631,
+      "sha256": "c36eeacf40de569564fabf0e24517c898e5b2102dea0f1e84021ecc532419419"
+    },
+    {
+      "path": "informatics/atlas-guides/computer-vision-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/computer-vision-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 2825,
+      "sha256": "68d72b2b31d931ca51136774b2615cb9347958bd0390c551c1be2d84c41331a7"
+    },
+    {
+      "path": "informatics/atlas-guides/vision-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/vision-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 6196,
+      "sha256": "d335eb2d44a4e48eeea81732d4fe8ba44660c069a4a59a1ae8b790be9266de9f"
+    },
+    {
+      "path": "informatics/atlas-guides/language-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/language-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 2613,
+      "sha256": "a6583481b2becad59c027717e9967d82c218ba25ad92fb4cb3ac2ef463aabe71"
+    },
+    {
+      "path": "informatics/atlas-guides/computer-vision-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/computer-vision-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 2448,
+      "sha256": "1db3130921b3baedd38861bd3b1b302b4c98b12afdec4a0a71b72520b7fab540"
+    },
+    {
+      "path": "informatics/atlas-guides/transcription-atlas.md",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/transcription-atlas.md?v=2026-11-01-page-narrative-4",
+      "bytes": 153410,
+      "sha256": "4d81d4d6d317a5657f8bc4088ffa07e86c99e0e6a785a5cf72e58c83cb3648f3"
+    },
+    {
+      "path": "informatics/atlas-guides/vision-atlas.json",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/vision-atlas.json?v=2026-11-01-page-narrative-4",
+      "bytes": 8790,
+      "sha256": "5bcdeb6ab5b62b50b3ea7ce5e88edc9c88de3adeda905ff399d3df1cc2542ebc"
+    },
+    {
+      "path": "informatics/atlas-guides/molecular-atlas.csv",
+      "request_url": "https://staging.universalmind.tv/informatics/atlas-guides/molecular-atlas.csv?v=2026-11-01-page-narrative-4",
+      "bytes": 140131,
+      "sha256": "c9054566235aedeb6acfb94cf5f04641509fb9974cf527a3314fc6b1ba068575"
+    },
+    {
+      "path": "informatics/media/music-measurement/unified-timeline.jpeg",
+      "request_url": "https://staging.universalmind.tv/informatics/media/music-measurement/unified-timeline.jpeg",
+      "bytes": 300340,
+      "sha256": "0fcea50f6142724b49d8c6636b31a1fe346c26bee90cdcad7bdf4ce8db9c1e69"
+    },
+    {
+      "path": "informatics/media/music-measurement/brain-state-dashboard.jpeg",
+      "request_url": "https://staging.universalmind.tv/informatics/media/music-measurement/brain-state-dashboard.jpeg",
+      "bytes": 230429,
+      "sha256": "b1028ab6bc8ec78a582663c0902cfdf44de49637fee7f553d8b9002c164fa324"
+    },
+    {
+      "path": "informatics/media/music-measurement/peak-moment-timeline.jpeg",
+      "request_url": "https://staging.universalmind.tv/informatics/media/music-measurement/peak-moment-timeline.jpeg",
+      "bytes": 214097,
+      "sha256": "9394e9cb9b1ad1bda88e8eb5f13636c30fb20280fab2243fe76e1794a8030d9b"
+    },
+    {
+      "path": "informatics/music-measurement.js",
+      "request_url": "https://staging.universalmind.tv/informatics/music-measurement.js",
+      "bytes": 2025,
+      "sha256": "ca00e88ac12a729ec40e1bf2f6976e4eba38c5e3dbe4979739cc653748ca9e4c"
+    },
+    {
+      "path": "informatics/music-measurement.css",
+      "request_url": "https://staging.universalmind.tv/informatics/music-measurement.css",
+      "bytes": 3304,
+      "sha256": "7543aabb560b07d18b6e966898f6c01097598f4775224b46e6c027cffbe8eb02"
+    }
+  ],
+  "ordinary_page_request_user_agents": [
+    "ChatGPT-User/1.0",
+    "Googlebot",
+    "Claude-User",
+    "PerplexityBot",
+    "AtlasReadingVerification/1.0"
+  ],
+  "user_agent_checks_are_http_delivery_tests_not_external_provider_sessions": true,
+  "topic_focused_reading_layers": true,
+  "download_content_types": {
+    "json": "application/json",
+    "csv": "text/csv",
+    "md": "text/markdown"
+  },
+  "versioned_downloads": {
+    "json": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.json?v=2026-11-01-topic-focus-2",
+    "csv": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.csv?v=2026-11-01-topic-focus-2",
+    "md": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.md?v=2026-11-01-topic-focus-2"
+  },
+  "staging_excluded": true,
+  "production_review_http_status": null
+}

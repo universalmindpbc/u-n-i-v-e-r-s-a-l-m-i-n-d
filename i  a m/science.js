@@ -1,8 +1,6 @@
 (function () {
   const record = window.IAMScienceResearch;
   const tracker = document.querySelector("[data-research-tracker]");
-  const liveStatus = document.querySelector("[data-live-status]");
-  const liveCount = document.querySelector("[data-live-count]");
   const methodToggle = document.querySelector("[data-method-toggle]");
   const methodPanel = document.querySelector("[data-method-panel]");
   const numberFormat = new Intl.NumberFormat("en-AU");
@@ -17,11 +15,10 @@
       .replaceAll("'", "&#039;");
   }
 
-  function formatBytes(bytes) {
-    const size = Number(bytes);
-    if (!Number.isFinite(size) || size <= 0) return "";
-    if (size >= 1024 * 1024) return `${(size / (1024 * 1024)).toFixed(1)} MB`;
-    return `${Math.round(size / 1024)} KB`;
+  function collectionURL(value) {
+    const url = new URL(value, document.baseURI);
+    if (url.origin === 'https://universalmind.tv') return url.pathname + url.search + url.hash;
+    return url.href;
   }
 
   function heroStudyMarkup(study) {
@@ -57,7 +54,7 @@
 
   function layerMarkup(layer) {
     const panelId = `research-detail-${layer.id}`;
-    const dossier = layer.dossier;
+    const statistics = layer.statistics;
 
     return `
       <article class="research-layer" id="research-${escapeHtml(layer.id)}" data-research-layer="${escapeHtml(layer.id)}">
@@ -66,7 +63,7 @@
           <span class="research-position">${escapeHtml(layer.position)}</span>
           <span class="research-grade" aria-label="Grade ${escapeHtml(layer.grade)}">${escapeHtml(layer.grade)}</span>
           <span class="research-role">${escapeHtml(layer.role)}</span>
-          <span class="research-evidence"><b>${numberFormat.format(dossier.publications)} publications</b><small>${numberFormat.format(dossier.citations)} citations catalogued in 2022 dossier</small></span>
+          <span class="research-evidence"><b>${numberFormat.format(statistics.publications)} publications</b><small>${numberFormat.format(statistics.journals)} journals · ${numberFormat.format(statistics.citations)} recorded citations</small></span>
           <span class="research-expand" aria-hidden="true">+</span>
         </button>
 
@@ -83,18 +80,16 @@
                 <p>${escapeHtml(layer.boundary)}</p>
               </div>
               <div>
-                <span class="research-dossier-label">Original 2022 source collection</span>
+                <span class="research-dossier-label">Universal Informatics collection</span>
                 <div class="research-dossier-stats">
-                  <span><b>${numberFormat.format(dossier.articles)}</b><small>articles catalogued</small></span>
-                  <span><b>${numberFormat.format(dossier.publications)}</b><small>publications catalogued</small></span>
-                  <span><b>${numberFormat.format(dossier.citations)}</b><small>citations stated</small></span>
-                  <span><b>${numberFormat.format(dossier.pages)}</b><small>PDF pages</small></span>
+                  <span><b>${numberFormat.format(statistics.publications)}</b><small>publications</small></span>
+                  <span><b>${numberFormat.format(statistics.journals)}</b><small>journals</small></span>
+                  <span title="Historical citation counts available for ${numberFormat.format(statistics.citationCoverage)} of ${numberFormat.format(statistics.publications)} publications"><b>${numberFormat.format(statistics.citations)}</b><small>recorded citations</small></span>
                 </div>
               </div>
-              <p class="research-source-state" data-source-state="${escapeHtml(layer.id)}">Checking PDF source…</p>
+              <p class="research-source-state">Universal Informatics · ${escapeHtml(layer.repository.collection)} research · Opens in a new tab</p>
               <div class="research-links">
-                <a class="research-link" href="${escapeHtml(dossier.file)}" target="_blank" rel="noopener">Open dossier ↗</a>
-                <a class="research-link" href="${escapeHtml(dossier.file)}" download>Download PDF ↓</a>
+                <a class="research-link" href="${escapeHtml(collectionURL(layer.repository.url))}" target="_blank" rel="noopener noreferrer" aria-label="Explore ${escapeHtml(layer.repository.collection)} research in Universal Informatics (opens in a new tab)">Explore research ↗</a>
               </div>
             </div>
 
@@ -160,33 +155,6 @@
     });
   }
 
-  async function headSource(layer) {
-    const sourceState = document.querySelector(`[data-source-state="${layer.id}"]`);
-
-    try {
-      const response = await fetch(layer.dossier.file, { method: "HEAD", cache: "no-store" });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const size = formatBytes(response.headers.get("content-length"));
-      const modifiedHeader = response.headers.get("last-modified");
-      const modified = modifiedHeader
-        ? new Intl.DateTimeFormat("en-AU", { day: "2-digit", month: "short", year: "numeric" }).format(new Date(modifiedHeader))
-        : "source verified";
-      if (sourceState) sourceState.textContent = `PDF online${size ? ` · ${size}` : ""} · ${modified}`;
-      return true;
-    } catch {
-      if (sourceState) sourceState.textContent = "PDF source check pending · download link retained";
-      return false;
-    }
-  }
-
-  async function verifySources() {
-    if (!record?.layers?.length) return;
-    const results = await Promise.all(record.layers.map(headSource));
-    const online = results.filter(Boolean).length;
-    if (liveCount) liveCount.textContent = `${online} / ${record.layers.length} online`;
-    if (liveStatus) liveStatus.textContent = online === record.layers.length ? "All source dossiers verified" : "Source verification incomplete";
-  }
-
   async function crossrefCitationCount(doi) {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), 6500);
@@ -233,5 +201,4 @@
   bindMethod();
   openLayerFromHash();
   window.addEventListener("hashchange", openLayerFromHash);
-  verifySources();
 }());

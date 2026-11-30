@@ -3,12 +3,25 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Universal Mind</title>
+    <meta name="robots" content="index,follow,max-snippet:-1">
+    <meta name="description" content="Universal Mind is a project of Ben Korbel connecting electronic music and mental health through I AM television, athousandminds events, Happiness and Universal Informatics research.">
+    <title>Universal Mind | Electronic Music &amp; Mental Health</title>
+    <link rel="canonical" href="https://universalmind.tv/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Universal Mind">
+    <meta property="og:title" content="Universal Mind | Electronic Music &amp; Mental Health">
+    <meta property="og:description" content="A project of Ben Korbel connecting music television, live events, festival participation and bioinformatics research.">
+    <meta property="og:url" content="https://universalmind.tv/">
+    <meta name="twitter:card" content="summary">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Universal Mind AI reading guide">
+    <link rel="alternate" type="application/json" href="/read/resources.json" title="Universal Mind structured guide">
+    <link rel="stylesheet" href="/home/ai-wiki-link.css?v=1">
     <link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3">
     <link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3">
     <link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3">
     <link rel="preload" as="image" href="/vogue/iam/a s s e t s/Universal Mind [ I o H ] Logo.PNG">
+    <link rel="stylesheet" href="/home/entry-shell.css?v=2">
+    <script src="/home/entry-shell.js?v=5" defer></script>
     <style>
       :root {
         color-scheme: dark;
@@ -593,7 +606,11 @@
         };
 
         const render = (time) => {
-          if (document.hidden) return;
+          if (document.hidden || document.body.classList.contains("is-experience-shell")) {
+            state.frame = 0;
+            canvas.dataset.rainStatus = "paused";
+            return;
+          }
           if (time - state.lastTime < 1000 / 30 && state.lastTime) {
             state.frame = window.requestAnimationFrame(render);
             return;
@@ -646,11 +663,16 @@
           "04cc1d5a8f6064365e2354950c913fad1ed461b6b987f5527a32ec6e34bbecee",
           "81d1ffce2dc2c055dd3227ff91ff565ae933cf65ec257c68eb363a2d62fd196b",
           "01bb0398cdfba847f8d87dc6b3717ced62b64e7ed84e1bbe03640df723c01838",
-          "496b4c5aa15bbee56055d8366f4094f1a5b77c65ddb5a5e426cac7a02f9909d4"
+          "496b4c5aa15bbee56055d8366f4094f1a5b77c65ddb5a5e426cac7a02f9909d4",
+          "9cd7de050145d23ded8f86f9d513184aaca0ee5234a6eee8b16a939ca09d8bd6",
+          "18c090fc658c037648bfe54fb55d7bf2c9f14eb6551f8a99eb79701a38c583da"
         ]);
         const form = document.querySelector("[data-access-form]");
         const passwordInput = document.querySelector("[data-access-password]");
         const errorMessage = document.querySelector("[data-access-error]");
+        let entryPending = false;
+        let cachedPassword = "";
+        let cachedDigest = "";
 
         passwordInput.addEventListener("focus", () => {
           document.body.dataset.accessFocus = "true";
@@ -673,8 +695,21 @@
           return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
         };
 
+        // Precompute while typing so the Enter action retains user activation.
+        const prepareEntry = () => {
+          const value = passwordInput.value.trim();
+          cachedPassword = value;
+          cachedDigest = "";
+          if (value) hashPassword(value).then((digest) => {
+            if (cachedPassword === value) cachedDigest = digest;
+          }).catch(() => {});
+        };
+        passwordInput.addEventListener("input", prepareEntry);
+        passwordInput.addEventListener("change", prepareEntry);
+
         form.addEventListener("submit", async (event) => {
           event.preventDefault();
+          if (entryPending) return;
           errorMessage.textContent = "";
 
           const password = passwordInput.value.trim();
@@ -684,13 +719,35 @@
             return;
           }
 
+          entryPending = true;
+          window.UniversalMindEntry?.beginDirectoryPlayback();
           try {
-            const passwordHash = await hashPassword(password);
+            const passwordHash = cachedPassword === password && cachedDigest
+              ? cachedDigest : await hashPassword(password);
             if (allowedPasswordHashes.has(passwordHash)) {
+              void window.UniversalMindEntry?.requestFullscreen(true);
+              // Establish the existing Events session before showing the directory.
+              // All other destinations retain their current password-free entry.
+              const entry = await fetch("/events/portal-entry.php", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ password }),
+                credentials: "same-origin",
+                cache: "no-store",
+                redirect: "error",
+                signal: AbortSignal.timeout(15000)
+              });
+              if (!entry.ok || (await entry.json()).granted !== true) {
+                throw new Error("Entry unavailable");
+              }
+              passwordInput.value = "";
+              cachedPassword = "";
+              cachedDigest = "";
               document.body.dataset.accessState = "granted";
               document.dispatchEvent(new CustomEvent("um:access-granted"));
               window.setTimeout(() => {
-                window.location.assign("/vogue/iam/induction.html");
+                if (window.UniversalMindEntry) window.UniversalMindEntry.open();
+                else window.location.assign("/home/");
               }, 700);
               // This optional receipt never participates in the entry timer.
               // No credential or receipt is persisted in browser storage.
@@ -713,10 +770,15 @@
               return;
             }
           } catch (error) {
+            window.UniversalMindEntry?.cancelDirectoryPlayback();
+            window.UniversalMindEntry?.cancelLoginFullscreen();
             rejectAccess("unable to verify — please try again");
             return;
+          } finally {
+            entryPending = document.body.dataset.accessState === "granted";
           }
 
+          window.UniversalMindEntry?.cancelDirectoryPlayback();
           rejectAccess("password not recognised");
           passwordInput.select();
         });
@@ -849,5 +911,6 @@
         window.addEventListener("pagehide", stop);
       })();
     </script>
+    <a class="ai-wiki-link" href="/read/" target="_top">Wiki For AI / LLMs</a>
   </body>
 </html>

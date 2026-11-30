@@ -1,0 +1,48 @@
+i  a m/about.html
+i  a m/adaptive-environment-television.css
+i  a m/adaptive-environment-television.html
+i  a m/adaptive-environment-television.js
+i  a m/adaptive-environment.js
+i  a m/adaptive-music-video.html
+i  a m/business-model.html
+i  a m/cafe-del-mar-home.html
+i  a m/global-navigation.css
+i  a m/global-navigation.js
+i  a m/globe.html
+i  a m/heart-check.php
+i  a m/impact.html
+i  a m/impact.js
+i  a m/index-alt.html
+i  a m/index.html
+i  a m/light.html
+i  a m/our-team-concept.html
+i  a m/our-team.html
+i  a m/privacy-first.html
+i  a m/program.html
+i  a m/programme-guide.js
+i  a m/research.html
+i  a m/research/shen-heart-rate.js
+i  a m/science.html
+i  a m/shop-science.html
+i  a m/shop.html
+i  a m/sound-prototype-research.html
+i  a m/technology-citizen-needs.html
+i  a m/technology-inference-engine.html
+i  a m/traction.html
+i  a m/vogue-self-report.html
+i  a m/wallet.html
+iam/about/index.html
+iam/business-model/index.html
+iam/check-in/index.html
+iam/impact/index.html
+iam/our-team/index.html
+iam/privacy-first/index.html
+iam/program/index.html
+iam/research/computer-vision/index.html
+iam/research/index.html
+iam/science/index.html
+iam/shop/index.html
+iam/technology/index.html
+iam/technology/recommendations/index.html
+iam/traction/index.html
+iam/tv/index.html

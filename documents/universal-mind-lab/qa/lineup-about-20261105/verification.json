@@ -1,0 +1,67 @@
+{
+  "live": true,
+  "mutedChromium": true,
+  "mediaPlaybackStubbed": true,
+  "hashes": {
+    "index.html": "8dc162c43d533d5f70c6f2893152ad0a74284ce102bf6ae6221e256584261207",
+    "lab.css": "c295f2cd769c7cfc16698b0074930500efe1e01bc0b12d55e4628cecb7a03e92",
+    "lab.mjs": "fdd8149201c6f23ec452a1eb63f787f1931f27771ac32f6d3d618673478c73e9",
+    "research.html": "0b82912aefcec4abfb8188c3479bbd57423503ccea333840c548298ec9528c95"
+  },
+  "checks": [
+    {
+      "mobile": true,
+      "width": 393,
+      "height": 780,
+      "researchAndImpactVisibleOnSplash": true,
+      "researchInSceneAndAbout": true,
+      "mobileLineupOnlyInAbout": true,
+      "testedCollapsedOnReopen": true,
+      "artists": [
+        "Tame Impala",
+        "Justice",
+        "Flume",
+        "Sampa the Great"
+      ]
+    },
+    {
+      "mobile": true,
+      "width": 320,
+      "height": 658,
+      "researchAndImpactVisibleOnSplash": true,
+      "researchInSceneAndAbout": true,
+      "mobileLineupOnlyInAbout": true,
+      "testedCollapsedOnReopen": true,
+      "artists": [
+        "Tame Impala",
+        "Justice",
+        "Flume",
+        "Sampa the Great"
+      ]
+    },
+    {
+      "mobile": true,
+      "width": 844,
+      "height": 390,
+      "researchAndImpactVisibleOnSplash": true,
+      "researchInSceneAndAbout": true,
+      "mobileLineupOnlyInAbout": true,
+      "testedCollapsedOnReopen": true,
+      "artists": [
+        "Tame Impala",
+        "Justice",
+        "Flume",
+        "Sampa the Great"
+      ]
+    },
+    {
+      "mobile": false,
+      "width": 1440,
+      "height": 900,
+      "researchAndImpactVisibleOnSplash": false,
+      "researchInSceneAndAbout": true,
+      "mobileLineupOnlyInAbout": false,
+      "testedCollapsedOnReopen": false
+    }
+  ]
+}

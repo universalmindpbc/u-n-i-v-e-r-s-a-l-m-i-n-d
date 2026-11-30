@@ -1,0 +1,212 @@
+{
+  "label": "staging",
+  "scenario": "fashion",
+  "errors": [],
+  "navigations": [
+    "https://staging.universalmind.tv/vogue/iam/index.html",
+    "https://staging.universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "before": {
+        "music": "mondo-rock-come-said-the-boy",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 23.908,
+          "driftSeconds": -0.376,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 23.552002,
+        "blend": "50"
+      },
+      "after": {
+        "music": "inxs-dont-change",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 41.909,
+          "driftSeconds": -0.424,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 43.722506,
+        "connected": true,
+        "paused": false,
+        "blend": "50",
+        "opacity": "0.500",
+        "events": [],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    },
+    {
+      "before": {
+        "music": "inxs-dont-change",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 44.909,
+          "driftSeconds": -0.425,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 44.59552,
+        "blend": "0"
+      },
+      "after": {
+        "music": "kate-bush-running-up-that-hill",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 62.909,
+          "driftSeconds": -0.424,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 64.327623,
+        "connected": true,
+        "paused": false,
+        "blend": "0",
+        "opacity": "1.000",
+        "events": [],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    },
+    {
+      "before": {
+        "music": "kate-bush-running-up-that-hill",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 62.909,
+          "driftSeconds": -0.424,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 65.069012,
+        "blend": "27"
+      },
+      "after": {
+        "music": "men-at-work-who-can-it-be-now",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 83.912,
+          "driftSeconds": -0.43,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 84.820257,
+        "connected": true,
+        "paused": false,
+        "blend": "27",
+        "opacity": "0.730",
+        "events": [],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    },
+    {
+      "before": {
+        "music": "men-at-work-who-can-it-be-now",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 83.912,
+          "driftSeconds": -0.43,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/38899f39-0206-4fe5-9ea0-4015774ef555",
+        "time": 0,
+        "blend": "100"
+      },
+      "after": {
+        "music": "eurythmics-here-comes-the-rain-again",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-restore",
+          "runwayId": "chanel-paris-rooftops",
+          "pairingSource": "manual_fashion_channel",
+          "targetSeconds": 104.917,
+          "driftSeconds": -0.363,
+          "correction": "locked"
+        },
+        "src": "blob:https://staging.universalmind.tv/d26106dd-e2f8-4604-842a-0513a4678836",
+        "time": 105.739649,
+        "connected": true,
+        "paused": false,
+        "blend": "100",
+        "opacity": "0.000",
+        "events": [
+          {
+            "type": "loadstart",
+            "at": 81031.89999985695,
+            "time": 0
+          },
+          {
+            "type": "loadstart",
+            "at": 81031.89999985695,
+            "time": 0
+          },
+          {
+            "type": "loadstart",
+            "at": 81031.89999985695,
+            "time": 0
+          },
+          {
+            "type": "loadstart",
+            "at": 81031.89999985695,
+            "time": 0
+          },
+          {
+            "type": "pause",
+            "at": 81980.79999995232,
+            "time": 0.547833
+          },
+          {
+            "type": "pause",
+            "at": 81980.79999995232,
+            "time": 0.547833
+          },
+          {
+            "type": "pause",
+            "at": 81980.79999995232,
+            "time": 0.547833
+          },
+          {
+            "type": "pause",
+            "at": 81980.79999995232,
+            "time": 0.547833
+          }
+        ],
+        "handoff": "complete",
+        "emdr": false,
+        "gif": false
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "music rollover at 100% music",
+  "selectionSource": "no_checkin_random",
+  "passed": true
+}

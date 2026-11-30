@@ -1,0 +1,59 @@
+random visitor entry
+Safety Cushion programme
+Fashion playing
+music rollover at 50% music
+{
+  "label": "production-emdr",
+  "scenario": "fashion",
+  "errors": [],
+  "navigations": [
+    "https://universalmind.tv/vogue/iam/index.html",
+    "https://universalmind.tv/iam/tv/"
+  ],
+  "checks": [
+    {
+      "before": {
+        "music": "icehouse-electric-blue",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "annies-ibiza-runway",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 63.619,
+          "driftSeconds": -1.126,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/92c26600-b1d4-40c6-9f95-ebcfe8c30fec",
+        "time": 65.338581,
+        "blend": "50"
+      },
+      "after": {
+        "music": "david-bowie-fashion",
+        "fashion": {
+          "mode": "shared",
+          "channelId": "fashion-social-uplift",
+          "runwayId": "annies-ibiza-runway",
+          "pairingSource": "emdr_m8",
+          "targetSeconds": 84.621,
+          "driftSeconds": -1.174,
+          "correction": "within_tolerance"
+        },
+        "src": "blob:https://universalmind.tv/92c26600-b1d4-40c6-9f95-ebcfe8c30fec",
+        "time": 85.904099,
+        "connected": true,
+        "paused": false,
+        "blend": "50",
+        "opacity": "0.500",
+        "events": [],
+        "handoff": "complete",
+        "emdr": true,
+        "gif": true
+      }
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "music rollover at 50% music",
+  "selectionSource": "no_checkin_random",
+  "emdr": true,
+  "passed": true
+}

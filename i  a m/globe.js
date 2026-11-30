@@ -468,6 +468,9 @@ function stopAdaptiveMediaOnCheckInArrival() {
     document.querySelector("[data-iam-skip-transfer]")?.dataset.iamSkipTransfer === "true" ||
     document.body?.dataset.iamSkipTransfer === "true";
   if (!isCheckInPage) return;
+  // Browsing Check In inside the TV layer retains the current programme.
+  // Submitting the form still runs the existing media and selection handoff.
+  if (window.parent !== window && new URLSearchParams(location.search).get("musicTelevisionFrame") === "1") return;
   stopActiveAdaptiveMedia();
 }
 
@@ -623,7 +626,7 @@ function loadMainHomepage() {
     document.querySelector("[data-iam-next-page]")?.dataset.iamNextPage ||
     document.body?.dataset.iamNextPage ||
     "index.html";
-  const nextUrl = new URL(nextPage, window.location.href);
+  const nextUrl = new URL(nextPage, document.baseURI);
   const currentParams = new URLSearchParams(window.location.search);
   const isMusicTelevisionFrame = currentParams.get("musicTelevisionFrame") === "1";
   const isAdaptiveFrame = currentParams.get("adaptiveFrame") === "1";
@@ -670,6 +673,10 @@ function loadMainHomepage() {
     return;
   }
 
+  if (/\/(?:heart-check|research)\.php$/.test(nextUrl.pathname) && window.HeartCheckNavigation) {
+    void window.HeartCheckNavigation.navigate(nextUrl.href);
+    return;
+  }
   window.location.href = nextUrl.href;
 }
 

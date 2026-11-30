@@ -1,0 +1,116 @@
+QA phase: portal
+QA phase: offer
+QA phase: sdk-ready
+QA phase: completion-dispatched
+QA phase: tv
+QA phase: technology
+TV record: {"schema_version":"iam_current_checkin_heart_rate_v1","heart_rate_bpm":74,"measured_at":1795926433129,"measurement_duration_seconds":10,"source":"shen_quick_hr","scope":"current_tab_session"}
+QA phase: room-entered
+QA phase: menu-open
+locator.waitFor: Timeout 20000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-nav-more]') to be visible[22m
+[2m    44 × locator resolved to hidden <button type="button" data-nav-more="" aria-expanded="false" aria-label="Show more navigation" aria-controls="global-nav-more-items" class="global-nav-item global-nav-more">…</button>[22m
+
+    at /private/tmp/um-technology-bpm-framework-20261129/research/qa/technology-bpm-framework-20261129/journey-qa.mjs:189:13
+{
+  "label": "staging-chromium-final",
+  "scenario": "complete-fullscreen",
+  "browserName": "chromium",
+  "failure": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-nav-more]') to be visible\u001b[22m\n\u001b[2m    44 × locator resolved to hidden <button type=\"button\" data-nav-more=\"\" aria-expanded=\"false\" aria-label=\"Show more navigation\" aria-controls=\"global-nav-more-items\" class=\"global-nav-item global-nav-more\">…</button>\u001b[22m\n\n    at /private/tmp/um-technology-bpm-framework-20261129/research/qa/technology-bpm-framework-20261129/journey-qa.mjs:189:13",
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "0.967064"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976138888888889,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795926433129,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795926420843
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795926433113
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795926433114
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795926433115,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795926435359
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795926435759,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795926436327,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ]
+}

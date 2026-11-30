@@ -1,0 +1,16 @@
+{
+  "mode": "before",
+  "errors": [],
+  "api": [],
+  "mutedProcessConfirmed": true,
+  "embedded": {
+    "isolated": false,
+    "sharedArrayBuffer": "undefined",
+    "topLevel": false
+  },
+  "direct": {
+    "isolated": true,
+    "sharedArrayBuffer": "function",
+    "topLevel": true
+  }
+}

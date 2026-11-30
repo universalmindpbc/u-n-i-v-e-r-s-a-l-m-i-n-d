@@ -1,0 +1,32 @@
+{
+  "source_commit": "73b67cc6ab64874f7496ff46ab69b1c3bde6d8c5",
+  "production_unchanged": true,
+  "automated_checks": 33,
+  "staging_checks": {
+    "http-qa.json": {
+      "passed": true,
+      "errors": []
+    },
+    "staging-delayed-complete-fullscreen.json": {
+      "passed": true,
+      "errors": []
+    },
+    "staging-webkit-complete-fullscreen.json": {
+      "passed": true,
+      "errors": []
+    },
+    "staging-tooltip.json": {
+      "passed": true,
+      "errors": []
+    },
+    "staging-retry-final-complete-windowed.json": {
+      "passed": true,
+      "errors": []
+    },
+    "staging-token-limit-complete-fullscreen.json": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "physical_safari_camera_scan_verified": false
+}

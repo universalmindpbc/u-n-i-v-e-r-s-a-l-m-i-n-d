@@ -44,7 +44,6 @@ let isStarting = false;
 let isFinishing = false;
 let liveHeartRateTimer = 0;
 let sharedCameraStream = null;
-let shenOwnsSharedCameraStream = false;
 let deepARSession = null;
 let cameraLifecycle = 0;
 let shenCompositorFrame = 0;
@@ -52,7 +51,8 @@ let shenCompositorActive = false;
 let shenCompositorLastFrameAt = 0;
 let loadingSequenceTimers = [];
 
-const FINAL_READING_HOLD_MS = 2200;
+const FINAL_READING_HOLD_MS = 3000;
+const FINAL_RESULT_TIMEOUT_MS = 5000;
 const SHEN_COMPOSITOR_FRAME_MS = 1000 / 24;
 
 function revealExistingBrand() {
@@ -67,7 +67,7 @@ function revealExistingBrand() {
 
 function experienceUrl({ heartCheckCompleted = false } = {}) {
   if (studyMode) return new URL('study.php?resume=1', window.location.href).href;
-  const target = new URL("index.html", window.location.href);
+  const target = new URL("/iam/tv/", window.location.href);
   const current = new URLSearchParams(window.location.search);
   const selectedTrackId = current.get("selected_track_id");
   if (selectedTrackId) target.searchParams.set("selected_track_id", selectedTrackId);
@@ -78,13 +78,27 @@ function experienceUrl({ heartCheckCompleted = false } = {}) {
   return target.href;
 }
 
-function showStatus(message, { allowContinue = false } = {}) {
+function showStatus(message, { allowContinue = false, allowRetry = false } = {}) {
   status.replaceChildren(document.createTextNode(message));
+  if (allowRetry && !studyMode) {
+    const retry = document.createElement("a");
+    retry.href = window.location.href;
+    retry.textContent = "Try Heart Check again.";
+    retry.addEventListener("click", event => {
+      event.preventDefault();
+      void leaveHeartCheck({ retry: true });
+    });
+    status.append(document.createTextNode(" "), retry);
+  }
   if (allowContinue && !studyMode) {
     status.append(document.createTextNode(" "));
     const link = document.createElement("a");
     link.href = experienceUrl();
     link.textContent = "Continue without measuring.";
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      void leaveHeartCheck();
+    });
     status.append(link);
   }
   status.hidden = false;
@@ -336,21 +350,14 @@ async function acquireSharedVideoStream() {
   return stream;
 }
 
-function stopSharedVideoStream() {
-  const stream = sharedCameraStream;
-  sharedCameraStream = null;
-  if (!stream) return;
-  stream.getTracks().forEach((track) => {
-    if (track.readyState !== "ended") track.stop();
-  });
-}
-
 async function releaseShen() {
   cameraLifecycle += 1;
   const active = shenaiSDK;
   const activeDeepAR = deepARSession;
+  const stream = sharedCameraStream;
   shenaiSDK = null;
   deepARSession = null;
+  sharedCameraStream = null;
   stopLoadingSequence();
   stopLiveHeartRateMonitor();
   stopShenPixelCompositor();
@@ -359,17 +366,15 @@ async function releaseShen() {
   delete stage.dataset.deeparReady;
   delete stage.dataset.deeparComposite;
   transientMeasurementId = null;
-  const shenOwnedStream = shenOwnsSharedCameraStream;
-  shenOwnsSharedCameraStream = false;
-  let shenReleaseStarted = false;
   try {
-    active?.deinitialize?.();
-    shenReleaseStarted = Boolean(active && shenOwnedStream);
+    await active?.deinitialize?.();
   } catch {
-    // The application-owned fallback below still releases the camera.
+    // Explicit track cleanup remains authoritative if SDK teardown fails.
+  } finally {
+    stream?.getTracks().forEach(track => {
+      if (track.readyState !== "ended") track.stop();
+    });
   }
-  if (shenReleaseStarted) sharedCameraStream = null;
-  else stopSharedVideoStream();
   try {
     await activeDeepAR?.cleanup?.();
   } catch {
@@ -377,13 +382,56 @@ async function releaseShen() {
   }
 }
 
+let leavingHeartCheck = null;
+function leaveHeartCheck(options) {
+  if (leavingHeartCheck) return leavingHeartCheck;
+  window.HeartCheckContext?.beforeNavigation();
+  leavingHeartCheck = (async () => {
+    try {
+      await releaseShen();
+      const target = options?.retry ? window.location.href : experienceUrl(options);
+      return await window.HeartCheckNavigation.navigate(target);
+    } finally {
+      leavingHeartCheck = null;
+    }
+  })();
+  return leavingHeartCheck;
+}
+
+async function readFinalMeasurement(sdk) {
+  let stopped = false;
+  let deadline;
+  try {
+    return await Promise.race([
+      (async () => {
+        while (!stopped && sdk === shenaiSDK) {
+          const result = await sdk.getMeasurementResults();
+          if (stopped || sdk !== shenaiSDK) break;
+          if (normalizedHeartRate(result?.heart_rate_bpm) !== null) return result;
+          await wait(100);
+        }
+        throw new Error("The final heart-rate reading is unavailable.");
+      })(),
+      new Promise((_, reject) => {
+        deadline = window.setTimeout(() => reject(new Error("The final heart-rate reading is unavailable.")), FINAL_RESULT_TIMEOUT_MS);
+      }),
+    ]);
+  } finally {
+    stopped = true;
+    window.clearTimeout(deadline);
+  }
+}
+
 async function finishAndContinue() {
-  if (isFinishing) return;
+  if (isFinishing || !shenaiSDK) return;
   isFinishing = true;
+  const completedSdk = shenaiSDK;
+  // Return control to the native completion callback before reading or destroying its SDK.
+  await wait(0);
 
   if (studyMode) {
     try {
-      const values = studyValues(shenaiSDK?.getMeasurementResults?.());
+      const values = studyValues(await readFinalMeasurement(completedSdk));
       await releaseShen();
       await saveStudyScan(values);
     } catch (error) {
@@ -398,31 +446,38 @@ async function finishAndContinue() {
   let momentaryHeartRate = null;
   let displayHeartRate = null;
   try {
-    measurementResult = shenaiSDK?.getMeasurementResults?.() || null;
+    measurementResult = await readFinalMeasurement(completedSdk);
     momentaryHeartRate = Number(measurementResult?.heart_rate_bpm);
     displayHeartRate = normalizedHeartRate(momentaryHeartRate);
+    // Persist the final reading before SDK teardown or any network handoff.
+    storeCurrentCheckinHeartRate(displayHeartRate);
+  } catch {
+    await releaseShen();
+    stage.hidden = true;
+    stage.dataset.state = "error";
+    showStatus("Your final heart-rate reading was unavailable. Please try again or continue without measuring.", {
+      allowRetry: true,
+      allowContinue: true,
+    });
+    return;
   } finally {
     measurementResult = null;
   }
 
   await releaseShen();
   try {
-    if (displayHeartRate !== null) {
-      showFinalHeartRate(displayHeartRate);
-      await wait(FINAL_READING_HOLD_MS);
-      const handoff = await handoffHeartCheckToHomepage(momentaryHeartRate, {
-        storage: sessionStorage,
-        fetchImpl: (...args) => fetch(...args),
-      });
-      if (handoff.accepted) storeCurrentCheckinHeartRate(displayHeartRate);
-    }
+    showFinalHeartRate(displayHeartRate);
+    // Keep the reading visible throughout the hold, handoff and navigation settling interval.
+    await wait(FINAL_READING_HOLD_MS);
+    await handoffHeartCheckToHomepage(momentaryHeartRate, {
+      storage: sessionStorage,
+      fetchImpl: (...args) => fetch(...args),
+    });
   } finally {
     momentaryHeartRate = null;
     displayHeartRate = null;
-    clearFinalHeartRate();
   }
-  stage.dataset.state = "complete";
-  window.location.assign(experienceUrl({ heartCheckCompleted: true }));
+  await leaveHeartCheck({ heartCheckCompleted: true });
 }
 
 async function requestShortTermToken() {
@@ -440,6 +495,7 @@ async function requestShortTermToken() {
 }
 
 function initializeWithToken(token) {
+  const initializedSdk = shenaiSDK;
   return new Promise((resolve, reject) => {
     const settings = {
       measurementPreset: studyMode && studyMeasurementSeconds === 60 ? MeasurementPreset.ONE_MINUTE_ALL_METRICS : MeasurementPreset.QUICK_HR_MODE,
@@ -459,11 +515,13 @@ function initializeWithToken(token) {
       hideShenaiLogo: true,
       showTrialMetricLabels: false,
       eventCallback(event) {
+        if (initializedSdk !== shenaiSDK) return;
         if (event === "MEASUREMENT_FINISHED" || event === "USER_FLOW_FINISHED") {
           void finishAndContinue();
         }
       },
       onCameraError() {
+        if (isFinishing || initializedSdk !== shenaiSDK) return;
         void releaseShen();
         showStatus("Camera access is needed for this optional Heart Check.", { allowContinue: true });
       },
@@ -476,11 +534,10 @@ function initializeWithToken(token) {
           return;
         }
         shenaiSDK.setMediaStream(sharedCameraStream, true);
-        shenOwnsSharedCameraStream = true;
         const quickHrConfirmed = await confirmQuickHeartRatePreset();
         stage.dataset.shenMeasurementPreset = quickHrConfirmed ? (studyMode && studyMeasurementSeconds === 60 ? "one-minute-all-metrics" : "quick-hr-mode") : "unexpected";
         if (!quickHrConfirmed) {
-          reject(new Error(studyMode && studyMeasurementSeconds === 60 ? "The study Heart Check could not be confirmed." : "The 10-second Heart Check could not be confirmed."));
+          reject(new Error(studyMode && studyMeasurementSeconds === 60 ? "The study Heart Check was not confirmed." : "The 10-second Heart Check was not confirmed."));
           return;
         }
         shenaiSDK.setShowFaceMask?.(true);
@@ -492,7 +549,7 @@ function initializeWithToken(token) {
         resolve();
         return;
       }
-      reject(new Error("The Heart Check could not start."));
+      reject(new Error("The Heart Check did not start."));
     });
   });
 }
@@ -500,6 +557,9 @@ function initializeWithToken(token) {
 async function beginShenMeasurement() {
   if (isStarting) return;
   isStarting = true;
+  isFinishing = false;
+  status.hidden = true;
+  clearFinalHeartRate();
   const lifecycle = cameraLifecycle + 1;
   cameraLifecycle = lifecycle;
   let pendingDeepAR = null;
@@ -513,10 +573,25 @@ async function beginShenMeasurement() {
   void warmHeartCheckAssets();
 
   try {
+    if (window.HeartCheckContext?.redirecting) return;
+    if (!window.crossOriginIsolated || typeof SharedArrayBuffer === "undefined") {
+      throw new Error("Heart Check needs a secure, isolated page. Please reload Heart Check and try again.");
+    }
+    window.HeartCheckContext?.beforeCamera();
     if (studyMode) await authoriseStudyScan();
     transientMeasurementId = createTransientMeasurementId();
-    sharedCameraStream = await acquireSharedVideoStream();
-    const tokenPromise = requestShortTermToken();
+    const acquiredStream = await acquireSharedVideoStream();
+    if (lifecycle !== cameraLifecycle) {
+      acquiredStream.getTracks().forEach((track) => track.stop());
+      return;
+    }
+    sharedCameraStream = acquiredStream;
+    window.HeartCheckContext?.afterCamera();
+    // Handle early token failures while WASM loads, then report them through the recovery UI.
+    const tokenPromise = requestShortTermToken().then(
+      token => ({ token }),
+      error => ({ error }),
+    );
     pendingDeepAR = createDeepARBrightGlasses({
       previewElement: deepARPreviewElement,
       videoElement: deepARVideoElement,
@@ -532,8 +607,9 @@ async function beginShenMeasurement() {
         return new URL(path, prefix || import.meta.url).href;
       },
     });
-    const token = await tokenPromise;
-    await initializeWithToken(token);
+    const tokenResult = await tokenPromise;
+    if (tokenResult.error) throw tokenResult.error;
+    await initializeWithToken(tokenResult.token);
     const initializedDeepAR = await pendingDeepAR;
     pendingDeepAR = null;
     if (lifecycle !== cameraLifecycle) {
@@ -557,7 +633,7 @@ async function beginShenMeasurement() {
 }
 
 acceptButton.addEventListener("click", beginShenMeasurement);
-skipButton.addEventListener("click", () => window.location.assign(experienceUrl()));
+skipButton.addEventListener("click", () => { void leaveHeartCheck(); });
 window.addEventListener("beforeunload", releaseShen);
 window.addEventListener("pagehide", releaseShen);
 

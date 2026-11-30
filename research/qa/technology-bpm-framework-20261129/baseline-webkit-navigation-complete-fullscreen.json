@@ -1,0 +1,135 @@
+{
+  "label": "baseline-webkit-navigation",
+  "browserName": "webkit",
+  "scenario": "complete-fullscreen",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795925430689
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795925433073
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795925438568
+    },
+    {
+      "path": "/vogue/iam/technology-citizen-needs.html",
+      "at": 1795925455653
+    },
+    {
+      "path": "/iam/technology/",
+      "at": 1795925455830
+    }
+  ],
+  "playback": "blocked at media API, audio API and network",
+  "phase": "technology",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "unavailable",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "false",
+    "deeparComposite": "unavailable"
+  },
+  "tv": {
+    "url": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 834,
+          "height": 1194
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 176.265625,
+          "height": 35.015625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9965384476338527,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795925437658,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795925433389
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795925435222
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795925435224
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795925435425,
+      "state": "ended"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795925437660
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795925438060,
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "failure": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-television-page-frame]').contentFrame().locator('[data-tensor-open]').first() to be visible\u001b[22m\n\n    at /private/tmp/um-technology-bpm-framework-20261129/research/qa/technology-bpm-framework-20261129/journey-qa.mjs:175:57"
+}

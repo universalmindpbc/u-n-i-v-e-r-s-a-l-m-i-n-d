@@ -1,0 +1,133 @@
+QA phase: portal
+QA phase: offer
+QA phase: sdk-ready
+QA phase: completion-dispatched
+QA phase: tv
+QA phase: technology
+TV record: {"schema_version":"iam_current_checkin_heart_rate_v1","heart_rate_bpm":74,"measured_at":1795977132780,"measurement_duration_seconds":10,"source":"shen_quick_hr","scope":"current_tab_session"}
+QA phase: room-entered
+QA phase: menu-open
+QA phase: technology-submenu
+QA phase: technology-loading
+QA phase: program
+{
+  "label": "production",
+  "scenario": "complete-fullscreen",
+  "browserName": "chromium",
+  "passed": true,
+  "tv": {
+    "url": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "0.761677"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976076388888889,
+    "heartRate": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795977132780,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795977121720
+    },
+    {
+      "name": "fullscreen-enter",
+      "at": 1795977132405
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795977132406
+    },
+    {
+      "name": "result-ready",
+      "at": 1795977132780
+    },
+    {
+      "name": "sdk-deinitialize",
+      "at": 1795977132780,
+      "ready": true
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795977132783,
+      "state": "ended"
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795977132809,
+      "state": "ended"
+    },
+    {
+      "name": "result-visible",
+      "at": 1795977132809,
+      "bpm": "\n            \n            Your heart rate\n            74 BPM\n          ",
+      "record": "{\"schema_version\":\"iam_current_checkin_heart_rate_v1\",\"heart_rate_bpm\":74,\"measured_at\":1795977132780,\"measurement_duration_seconds\":10,\"source\":\"shen_quick_hr\",\"scope\":\"current_tab_session\"}"
+    },
+    {
+      "name": "fullscreen-exit-request",
+      "at": 1795977135840
+    },
+    {
+      "name": "fullscreen-exit-finished",
+      "at": 1795977136241,
+      "fullscreen": false,
+      "liveTracks": 0
+    },
+    {
+      "name": "pagehide",
+      "at": 1795977136829,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ]
+}

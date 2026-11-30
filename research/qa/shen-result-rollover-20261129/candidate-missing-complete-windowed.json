@@ -1,0 +1,62 @@
+{
+  "label": "candidate-missing",
+  "browserName": "chromium",
+  "scenario": "complete-windowed",
+  "candidate": true,
+  "syntheticFinalResult": true,
+  "resultMode": "missing",
+  "nativeFullscreen": false,
+  "errors": [
+    "ErrorEvent",
+    "function signature mismatch"
+  ],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795928713962
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795928716394
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "sdk-ready",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "official-bright-glasses",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "true",
+    "deeparComposite": "full-frame-with-live-shen-pixel-planes"
+  },
+  "recovery": "Your final heart-rate reading was unavailable. Please try again or continue without measuring. Try Heart Check again. Continue without measuring.",
+  "failure": "locator.waitFor: Timeout 180000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-shen-stage][data-state=\"measurement\"]') to be visible\u001b[22m\n\n    at /private/tmp/um-shen-result-rollover-20261129/research/qa/shen-result-rollover-20261129/journey-qa.mjs:155:74"
+}

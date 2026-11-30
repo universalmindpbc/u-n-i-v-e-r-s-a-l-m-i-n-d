@@ -397,6 +397,11 @@ deploy_redirects() {
     printf '%s\n' 'Options -MultiViews'
     printf '%s\n' 'DirectoryIndex index.html'
     printf '\n'
+    printf '%s\n' '# Serve AI reading guides with their declared text encoding.'
+    printf '%s\n' '<Files "llms.txt">'
+    printf '%s\n' '  AddDefaultCharset UTF-8'
+    printf '%s\n' '</Files>'
+    printf '\n'
     printf '%s\n' '# Keep app-shell HTML current while versioned assets retain their normal cache behaviour.'
     printf '%s\n' '<IfModule mod_headers.c>'
     printf '%s\n' '  <FilesMatch "\.html?$">'
@@ -432,6 +437,7 @@ deploy_redirects() {
     printf '%s\n' 'RewriteCond %{REQUEST_URI} !^/vogue/iam/(induction|about|program|science|research|light|privacy-first|business-model|traction|impact|our-team|shop|shop-science)\.html$ [NC]'
     printf '%s\n' 'RewriteRule ^vogue/iam/.*\.html$ /vogue/iam/induction.html?mobile=1 [R=302,L,NE]'
     printf '\n'
+    cat "$ROOT_DIR/site-navigation/redirects.htaccess"
     printf '%s\n' '# Password-free Universal Mind I AM entrypoints.'
     printf '%s\n' 'RewriteRule ^light/?$ /vogue/iam/light.html [L]'
     printf '%s\n' 'RewriteRule ^study/dashboard/?$ /vogue/iam/study.php?dashboard=1 [R=302,L,NE]'
@@ -459,6 +465,14 @@ deploy_redirects() {
   put_file "$ROBOTS_FILE" "robots.txt"
   put_file "$ROOT_DIR/sitemap.xml" "sitemap.xml"
   put_file "$ROOT_DIR/llms.txt" "llms.txt"
+  put_file "$ROOT_DIR/site-navigation/redirects.htaccess" "site-navigation/redirects.htaccess"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    local compatibility_manifest
+    compatibility_manifest="$(mktemp)"
+    awk -F '\t' '$2 != "site-navigation/redirects.htaccess"' "$MANIFEST_FILE" > "$compatibility_manifest"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/site-navigation/redirects.htaccess")" "site-navigation/redirects.htaccess" >> "$compatibility_manifest"
+    mv "$compatibility_manifest" "$MANIFEST_FILE"
+  fi
 }
 
 deploy_iam() {
@@ -510,6 +524,15 @@ deploy_iam_changed() {
     : > "$old_manifest"
   fi
 
+  if [[ -n "${IAM_RELEASE_FILES:-}" ]]; then
+    [[ -s "$IAM_RELEASE_FILES" ]] || { echo "Missing I AM release file list" >&2; return 1; }
+    while IFS= read -r relative; do
+      [[ "$relative" == "i  a m/"* && "$relative" != *".."* ]] || return 1
+      git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+      git -C "$ROOT_DIR" diff --quiet HEAD -- "$relative" || return 1
+    done < "$IAM_RELEASE_FILES"
+    cp "$old_manifest" "$new_manifest"
+  fi
   while IFS= read -r -d '' source_file; do
     if should_skip_iam_source "$source_file"; then
       continue
@@ -522,6 +545,10 @@ deploy_iam_changed() {
     relative_path="${source_file#"$IAM_DIR"/}"
     checksum="$(file_hash "$source_file")"
     previous_checksum="$(awk -F '\t' -v path="$relative_path" '$2 == path { print $1; exit }' "$old_manifest")"
+    if [[ -n "${IAM_RELEASE_FILES:-}" ]]; then
+      awk -F '\t' -v path="$relative_path" '$2 != path' "$new_manifest" > "$new_manifest.next"
+      mv "$new_manifest.next" "$new_manifest"
+    fi
     printf '%s\t%s\n' "$checksum" "$relative_path" >> "$new_manifest"
 
     if [[ "$checksum" == "$previous_checksum" ]]; then
@@ -531,7 +558,14 @@ deploy_iam_changed() {
 
     put_file "$source_file" "vogue/iam/$relative_path"
     upload_count=$((upload_count + 1))
-  done < <(find "$IAM_DIR" -type f -print0)
+  done < <(if [[ -n "${IAM_RELEASE_FILES:-}" ]]; then
+    while IFS= read -r relative; do
+      [[ "$relative" == "i  a m/"* && "$relative" != *".."* ]] || exit 1
+      git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || exit 1
+      git -C "$ROOT_DIR" diff --quiet HEAD -- "$relative" || exit 1
+      printf '%s\0' "$ROOT_DIR/$relative"
+    done < "$IAM_RELEASE_FILES"
+  else find "$IAM_DIR" -type f -print0; fi)
 
   mv "$new_manifest" "$MANIFEST_FILE"
   echo "Changed non-video files uploaded: $upload_count; unchanged skipped: $skip_count"
@@ -615,16 +649,19 @@ provision_sovereignty_runtime() {
 # Scoped Informatics deployment, using the existing Panthur transport.
 deploy_informatics() {
   local manifest_tmp queue_tmp
+  python3 "$ROOT_DIR/tools/check-informatics-discovery.py" || return 1
+  # Public dataset exports travel with every Informatics release.
+  python3 "$ROOT_DIR/tools/export-informatics.py" --check || return 1
   # Same Panthur FTP transport and manifest. Validate the entire scoped source
   # before uploading; publish entry points only after all referenced assets exist.
-  if ! git -C "$ROOT_DIR" diff --quiet HEAD -- Informatics research/informatics/legacy-uppercase.htaccess; then
+  if ! git -C "$ROOT_DIR" diff --quiet HEAD -- Informatics research/informatics/legacy-uppercase.htaccess sitemaps/informatics-publications.xml sitemaps/informatics-records.xml; then
     echo "Refusing to deploy uncommitted Informatics source." >&2
     return 1
   fi
   manifest_tmp="$(mktemp)"
   queue_tmp="$(mktemp)"
   if [[ -f "$MANIFEST_FILE" ]]; then
-    awk -F '\t' '$2 !~ /^(Informatics|informatics)\//' "$MANIFEST_FILE" > "$manifest_tmp"
+    awk -F '\t' '$2 !~ /^(Informatics|informatics)\// && $2 != "sitemaps/informatics-publications.xml" && $2 != "sitemaps/informatics-records.xml"' "$MANIFEST_FILE" > "$manifest_tmp"
   fi
   python3 - "$ROOT_DIR" "$MANIFEST_FILE" "$manifest_tmp" "$queue_tmp" <<'PYQUEUE'
 import hashlib, pathlib, subprocess, sys
@@ -634,14 +671,16 @@ if old_file.exists():
     for line in old_file.read_text().splitlines():
         digest, path = line.split('\t', 1)
         old[path] = digest
-tracked = subprocess.check_output(['git', '-C', str(root), 'ls-files', '-z', 'Informatics', 'research/informatics/legacy-uppercase.htaccess']).decode().split('\0')
+tracked = subprocess.check_output(['git', '-C', str(root), 'ls-files', '-z', 'Informatics', 'research/informatics/legacy-uppercase.htaccess', 'sitemaps/informatics-publications.xml', 'sitemaps/informatics-records.xml']).decode().split('\0')
 entries = []
 for path in filter(None, tracked):
     remote = 'Informatics/.htaccess' if path.endswith('legacy-uppercase.htaccess') else 'informatics/' + path.removeprefix('Informatics/')
+    if path.startswith('sitemaps/'):
+        remote = path
     digest = hashlib.sha256((root / path).read_bytes()).hexdigest()
     entries.append((path, remote, digest))
 # Data and images first; the index and HTML/JS entry points form the final batch.
-entries.sort(key=lambda x: (x[0].endswith(('index.json', '.html', '.js')), x[0]))
+entries.sort(key=lambda x: (2 if x[0] == 'Informatics/exports/manifest.json' else 1 if x[0].endswith(('index.json', '.html', '.js')) else 0, x[0]))
 with manifest.open('a') as f, queue.open('w') as q:
     for path, remote, digest in entries:
         f.write(digest + '\t' + remote + '\n')
@@ -685,6 +724,370 @@ PYCONFIG
   echo "Informatics: completed changed uploads through the existing Panthur curl/FTP transport."
 }
 
+# Protected patent route. Runtime records never enter Git or public assets.
+patent_target_guard() {
+  if [[ -n "$REMOTE_ROOT" ]]; then echo "Unexpected patent deployment root." >&2; return 1; fi
+  case "$FTP_USER" in
+    stagingdeploy@universalmind.tv) PATENT_TARGET_ORIGIN="https://staging.universalmind.tv" ;;
+    codexdeploy@universalmind.tv)
+      [[ "${PATENT_PRODUCTION_APPROVED:-}" == "1" ]] || { echo "Explicit production release authorization is required." >&2; return 1; }
+      PATENT_TARGET_ORIGIN="https://universalmind.tv" ;;
+    *) echo "Unrecognised patent deployment target." >&2; return 1 ;;
+  esac
+}
+
+deploy_patent() {
+  patent_target_guard || return 1
+  git -C "$ROOT_DIR" diff --quiet HEAD -- patent Informatics/universal-one.js deploy-panthur-staging.sh deploy-panthurlive.sh || return 1
+  local patent_manifest patent_source patent_remote
+  patent_manifest="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^patent\// && $2 != "informatics/universal-one.js"' "$MANIFEST_FILE" > "$patent_manifest"
+  fi
+  put_file "$ROOT_DIR/patent/private-deny.htaccess" "patent/.private/.htaccess"
+  put_file "$ROOT_DIR/Informatics/universal-one.js" "informatics/universal-one.js"
+  printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/Informatics/universal-one.js")" "informatics/universal-one.js" >> "$patent_manifest"
+  while IFS= read -r patent_source; do
+    [[ -n "$patent_source" ]] || continue
+    patent_remote="$patent_source"
+    [[ "$patent_source" == "patent/private-deny.htaccess" ]] && patent_remote="patent/.private/.htaccess"
+    put_file "$ROOT_DIR/$patent_source" "$patent_remote"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$patent_source")" "$patent_remote" >> "$patent_manifest"
+  done < <(git -C "$ROOT_DIR" ls-files patent | sort | awk '$0 != "patent/index.php" {print} END {print "patent/index.php"}')
+  mv "$patent_manifest" "$MANIFEST_FILE"
+}
+
+# Update the official filing notice through the existing private Panthur route.
+deploy_patent_receipt() {
+  patent_target_guard || return 1
+  local runtime="${PATENT_RUNTIME_DIR:-}" relative status manifest_tmp
+  [[ -f "$runtime/filing-notice.pdf" && -f "$runtime/filing-notice-page-1.jpg" ]] || return 1
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- patent/index.php patent/receipt.php patent/private-deny.htaccess deploy-panthur-staging.sh deploy-panthurlive.sh)" ]]; then
+    echo "Refusing to deploy uncommitted patent filing notice source." >&2
+    return 1
+  fi
+  put_file "$ROOT_DIR/patent/private-deny.htaccess" "patent/.private/.htaccess"
+  for relative in filing-notice.pdf filing-notice-page-1.jpg; do
+    status="$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "$PATENT_TARGET_ORIGIN/patent/.private/$relative")"
+    [[ "$status" == "403" ]] || { echo "Private filing notice storage denial failed." >&2; return 1; }
+  done
+  for relative in filing-notice.pdf filing-notice-page-1.jpg; do
+    put_file "$runtime/$relative" "patent/.private/$relative"
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 != "patent/index.php" && $2 != "patent/receipt.php" && $2 != "patent/.private/.htaccess"' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/patent/private-deny.htaccess")" "patent/.private/.htaccess" >> "$manifest_tmp"
+  for relative in patent/receipt.php patent/index.php; do
+    put_file "$ROOT_DIR/$relative" "$relative"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Patent filing notice: private PDF, preview and committed source published through Panthur."
+}
+
+configure_patent_content() {
+  patent_target_guard || return 1
+  local runtime="${PATENT_RUNTIME_DIR:-}" image status
+  [[ -f "$runtime/chapters.json" && -f "$runtime/drawing-gallery.json" ]] || return 1
+  [[ "$(find "$runtime/drawings" -name 'image-*.jpg' -type f | wc -l | tr -d ' ')" == "91" ]] || return 1
+  put_file "$ROOT_DIR/patent/private-deny.htaccess" "patent/.private/.htaccess"
+  status="$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "$PATENT_TARGET_ORIGIN/patent/.private/document.json")"
+  [[ "$status" == "403" ]] || { echo "Private storage denial failed." >&2; return 1; }
+  for image in "$runtime"/drawings/image-*.jpg; do put_file "$image" "patent/.private/drawings/$(basename "$image")"; done
+  put_file "$runtime/drawing-gallery.json" "patent/.private/drawing-gallery.json"
+  put_file "$runtime/chapters.json" "patent/.private/chapters.json"
+  if [[ -f "$runtime/ai-config.json" ]]; then put_file "$runtime/ai-config.json" "patent/.private/ai-config.json"; fi
+  echo "Private patent chapters and 91 drawings uploaded through Panthur."
+}
+
+configure_patent_ai() {
+  patent_target_guard || return 1
+  local runtime="${PATENT_RUNTIME_DIR:-}" status
+  [[ -f "$runtime/ai-config.json" ]] || return 1
+  status="$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "$PATENT_TARGET_ORIGIN/patent/.private/ai-config.json")"
+  [[ "$status" == "403" ]] || { echo "Private storage denial failed." >&2; return 1; }
+  put_file "$runtime/ai-config.json" "patent/.private/ai-config.json"
+  echo "Private patent service configuration uploaded through Panthur."
+}
+
+configure_patent_private() {
+  patent_target_guard || return 1
+  local patent_runtime="${PATENT_RUNTIME_DIR:-}" patent_probe patent_status
+  [[ -n "$patent_runtime" && -f "$patent_runtime/access.json" && -f "$patent_runtime/document.json" && -f "$patent_runtime/specification.pdf" ]] || return 1
+  put_file "$ROOT_DIR/patent/private-deny.htaccess" "patent/.private/.htaccess"
+  patent_probe="$(mktemp)"
+  printf 'Private route access test\n' > "$patent_probe"
+  put_file "$patent_probe" "patent/.private/access-probe.txt"
+  rm -f "$patent_probe"
+  patent_status="$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' "$PATENT_TARGET_ORIGIN/patent/.private/access-probe.txt")"
+  [[ "$patent_status" == "403" ]] || { echo "Private storage denial failed; no private content uploaded." >&2; return 1; }
+  put_file "$patent_runtime/access.json" "patent/.private/access.json"
+  put_file "$patent_runtime/document.json" "patent/.private/document.json"
+  put_file "$patent_runtime/specification.pdf" "patent/.private/specification.pdf"
+  if [[ -f "$patent_runtime/receipt.jpg" ]]; then
+    put_file "$patent_runtime/receipt.jpg" "patent/.private/receipt.jpg"
+  fi
+  echo "Private patent runtime uploaded after denial verification."
+}
+
+
+# Scoped Events publishing retains the same Panthur FTP transport and manifest.
+deploy_events() {
+  local source relative checksum manifest_tmp
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- events)" ]]; then
+    echo "Refusing to deploy uncommitted Events source." >&2
+    return 1
+  fi
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^events\//' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  # Install directory protection first, then assets and the PHP entry point last.
+  put_file "$ROOT_DIR/events/private/.htaccess" "events/private/.htaccess"
+  while IFS= read -r relative; do
+    [[ "$relative" == "events/index.php" ]] && continue
+    source="$ROOT_DIR/$relative"
+    checksum="$(file_hash "$source")"
+    put_file "$source" "$relative"
+    printf '%s\t%s\n' "$checksum" "$relative" >> "$manifest_tmp"
+  done < <(git -C "$ROOT_DIR" ls-files events)
+  put_file "$ROOT_DIR/events/index.php" "events/index.php"
+  printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/events/index.php")" "events/index.php" >> "$manifest_tmp"
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Events: committed source published through Panthur FTP."
+}
+
+# Heart Check uses the existing Panthur transport with only its committed files.
+deploy_heart_check() {
+  local relative remote manifest_key manifest_tmp
+  local paths=("i  a m/research/heart-check-navigation.js" "i  a m/globe.js" "i  a m/research/heart-check-context.js" "i  a m/research/shen-heart-rate.js" "i  a m/research/shen-heart-rate.css" "i  a m/heart-check.php" "i  a m/research.php" "i  a m/check-in-research.php" "i  a m/vogue-self-report.html" "iam/check-in/index.html" "i  a m/index.html" "i  a m/index-alt.html" "i  a m/globe.html" "i  a m/community-globe.html" "iam/tv/index.html")
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
+    echo "Refusing to deploy uncommitted Heart Check source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+    [[ -f "$ROOT_DIR/$relative" ]] || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then cp "$MANIFEST_FILE" "$manifest_tmp"; fi
+  for relative in "${paths[@]}"; do
+    remote="$relative"
+    if [[ "$relative" == "i  a m/"* ]]; then remote="vogue/iam/${relative#i  a m/}"; fi
+    manifest_key="${remote#vogue/iam/}"
+    put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
+    mv "$manifest_tmp.next" "$manifest_tmp"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Heart Check: fifteen committed files published through Panthur FTP."
+}
+
+# Navigation repair uses the same Panthur transport and a committed file list.
+deploy_iam_navigation() {
+  local relative remote manifest_key manifest_tmp
+  local paths=()
+  local release_list="$ROOT_DIR/tools/iam-navigation-release-files.txt"
+  git -C "$ROOT_DIR" diff --quiet HEAD -- tools/iam-navigation-release-files.txt deploy-panthurlive.sh || return 1
+  while IFS= read -r relative; do
+    [[ "$relative" != *".."* && ( "$relative" == "i  a m/"* || "$relative" == "iam/"* ) ]] || return 1
+    paths+=("$relative")
+  done < "$release_list"
+  [[ ${#paths[@]} -gt 0 ]] || return 1
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
+    echo "Refusing to deploy uncommitted I AM navigation source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+    [[ -f "$ROOT_DIR/$relative" ]] || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then cp "$MANIFEST_FILE" "$manifest_tmp"; fi
+  for relative in "${paths[@]}"; do
+    remote="$relative"
+    if [[ "$relative" == "i  a m/"* ]]; then remote="vogue/iam/${relative#i  a m/}"; fi
+    manifest_key="${remote#vogue/iam/}"
+    put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
+    mv "$manifest_tmp.next" "$manifest_tmp"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "I AM navigation: ${#paths[@]} committed files published through Panthur FTP."
+}
+
+# Publish both RCT reading routes and their PDF through the existing transport.
+deploy_rct_research() {
+  local index relative remote manifest_key manifest_tmp
+  local paths=("i  a m/a s s e t s/research/modul8-infinity-rct-scientific-briefing-v1.pdf" "i  a m/research.html" "iam/research/index.html")
+  local destinations=("vogue/iam/a s s e t s/research/modul8-infinity-rct-scientific-briefing-v1.pdf" "vogue/iam/research.html" "iam/research/index.html")
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
+    echo "Refusing to deploy uncommitted RCT research source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+    [[ -f "$ROOT_DIR/$relative" ]] || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    cp "$MANIFEST_FILE" "$manifest_tmp"
+  fi
+  for index in "${!paths[@]}"; do
+    relative="${paths[$index]}"
+    remote="${destinations[$index]}"
+    manifest_key="${remote#vogue/iam/}"
+    put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
+    mv "$manifest_tmp.next" "$manifest_tmp"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "RCT research: two reading routes and one PDF published through Panthur FTP."
+}
+
+# Publish the organisation guide through the existing Panthur transport.
+deploy_ai_wiki() {
+  local relative manifest_tmp
+  local paths=(read/wiki.css read/resources.json read/index.html home/ai-wiki-link.css home/directory.css llms.txt sitemap.xml home/index.html index.html)
+  while IFS= read -r relative; do paths+=("$relative"); done < <(git -C "$ROOT_DIR" ls-files sitemap sitemaps site-navigation iam | awk '$0 != "iam/index.html"')
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}" robots.txt robots-staging.txt)" ]]; then
+    echo "Refusing to deploy uncommitted AI wiki source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^read\// && $2 !~ /^(site-navigation|sitemap|sitemaps)\// && !($2 ~ /^iam\// && $2 != "iam/index.html") && $2 != "home/ai-wiki-link.css" && $2 != "home/directory.css" && $2 != "llms.txt" && $2 != "sitemap.xml" && $2 != "robots.txt" && $2 != "home/index.html" && $2 != "index.html"' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  put_file "$ROBOTS_FILE" "robots.txt"
+  printf '%s\t%s\n' "$(file_hash "$ROBOTS_FILE")" "robots.txt" >> "$manifest_tmp"
+  for relative in "${paths[@]}"; do
+    put_file "$ROOT_DIR/$relative" "$relative"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "AI wiki: committed source published through Panthur FTP."
+}
+
+# The directory is published by the existing transport, with the root entry last.
+deploy_directory() {
+  local relative manifest_tmp
+  local paths=(home/assets/festival-loop.mp4 home/assets/festival-poster.jpg home/entry-shell.css home/entry-shell.js home/directory.css home/directory.js home/directory-story.js home/directory-rain.js events/portal-entry.php home/index.html index.html)
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- "${paths[@]}")" ]]; then
+    echo "Refusing to deploy uncommitted directory source." >&2
+    return 1
+  fi
+  for relative in "${paths[@]}"; do
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+  done
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^home\// && $2 != "events/portal-entry.php" && $2 != "index.html"' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  for relative in "${paths[@]}"; do
+    put_file "$ROOT_DIR/$relative" "$relative"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Directory: committed source published through Panthur FTP."
+}
+
+# Happiness uses the existing transport with a committed, narrowly scoped source.
+deploy_happiness() {
+  local relative manifest_tmp
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- happiness events/happiness-entry.php)" ]]; then
+    echo "Refusing to deploy uncommitted Happiness source." >&2
+    return 1
+  fi
+  git -C "$ROOT_DIR" ls-files --error-unmatch happiness/index.php events/happiness-entry.php >/dev/null || return 1
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^happiness\// && $2 != "events/happiness-entry.php"' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  while IFS= read -r relative; do
+    [[ "$relative" == "happiness/index.php" ]] && continue
+    put_file "$ROOT_DIR/$relative" "$relative"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done < <(git -C "$ROOT_DIR" ls-files happiness)
+  for relative in happiness/index.php events/happiness-entry.php; do
+    put_file "$ROOT_DIR/$relative" "$relative"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Happiness: committed source published through Panthur FTP."
+}
+
+# Lab is scoped to committed files, using the established FTP upload function.
+deploy_lab() {
+  local relative manifest_tmp
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- lab tools/check-lab-stage.mjs deploy-panthur-staging.sh deploy-panthurlive.sh)" ]]; then
+    echo "Refusing to deploy uncommitted Lab source." >&2
+    return 1
+  fi
+  git -C "$ROOT_DIR" ls-files --error-unmatch lab/index.html lab/lab.mjs lab/lab.css >/dev/null || return 1
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^lab\//' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  while IFS= read -r relative; do
+    [[ "$relative" == "lab/index.html" ]] && continue
+    put_file "$ROOT_DIR/$relative" "$relative" || { rm -f "$manifest_tmp"; return 1; }
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$relative" >> "$manifest_tmp"
+  done < <(git -C "$ROOT_DIR" ls-files lab)
+  put_file "$ROOT_DIR/lab/index.html" "lab/index.html" || { rm -f "$manifest_tmp"; return 1; }
+  printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/lab/index.html")" "lab/index.html" >> "$manifest_tmp"
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Lab: committed source published through Panthur FTP."
+}
+
+# Remove only the inventoried Spacetime files from the staging account.
+remove_spacetime() {
+  local relative manifest_tmp
+  local -a commands=()
+  local -a retired_files=(
+    index.html app.mjs data.mjs environment.mjs hls.min.js human.mjs
+    kernel-manifest.mjs kernel.json kernel.schema.json model.mjs navigation.mjs
+    spacetime.css weather.mjs data/TIMEWAVE-LICENSE.txt data/silso-monthly.txt
+    data/silso-yearly.txt media/inner-planes-loop.mp4 .htaccess
+  )
+  if [[ "$FTP_HOST" != "sh00023.pa.smartservers.com.au" || "$FTP_USER" != "stagingdeploy@universalmind.tv" || -n "$REMOTE_ROOT" || "$MANIFEST_FILE" != "$ROOT_DIR/.panthur-staging-deploy-manifest.tsv" ]]; then
+    echo "Spacetime removal is restricted to the configured Panthur staging account." >&2
+    return 1
+  fi
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- Informatics/spacetime 'tools/*spacetime*' deploy-panthur-staging.sh deploy-panthurlive.sh)" ]]; then
+    echo "Commit the Spacetime removal before deploying it." >&2
+    return 1
+  fi
+  if [[ -n "$(git -C "$ROOT_DIR" ls-tree -r --name-only HEAD -- Informatics/spacetime)" || -e "$ROOT_DIR/Informatics/spacetime" ]]; then
+    echo "The committed source still contains Spacetime." >&2
+    return 1
+  fi
+  for relative in "${retired_files[@]}"; do
+    # The leading asterisk tolerates an already absent file; it is not a path wildcard.
+    commands+=(--quote "*DELE informatics/spacetime/$relative")
+  done
+  commands+=(--quote "*RMD informatics/spacetime/data" --quote "*RMD informatics/spacetime/media")
+  # This final command fails if any unlisted file or directory remains.
+  commands+=(--quote "RMD informatics/spacetime")
+  curl --globoff --fail --silent --show-error \
+    --connect-timeout 30 --max-time 180 \
+    --user "$FTP_USER:$FTP_PASS" "${commands[@]}" \
+    "ftp://$FTP_HOST/" --output /dev/null || return 1
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^informatics\/spacetime\//' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Spacetime removed from Panthur staging; unrelated manifest entries retained."
+}
+
 DEPLOY_MODE="${1:-iam}"
 
 if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
@@ -692,6 +1095,48 @@ if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
 fi
 
 case "$DEPLOY_MODE" in
+  iam-navigation)
+    deploy_iam_navigation
+    ;;
+  heart-check)
+    deploy_heart_check
+    ;;
+  rct-research)
+    deploy_rct_research
+    ;;
+  remove-spacetime)
+    remove_spacetime
+    ;;
+  lab)
+    deploy_lab
+    ;;
+  ai-wiki)
+    deploy_ai_wiki
+    ;;
+  happiness)
+    deploy_happiness
+    ;;
+  directory)
+    deploy_directory
+    ;;
+  events)
+    deploy_events
+    ;;
+  patent)
+    deploy_patent
+    ;;
+  patent-receipt)
+    deploy_patent_receipt
+    ;;
+  patent-content)
+    configure_patent_content
+    ;;
+  patent-ai-configure)
+    configure_patent_ai
+    ;;
+  patent-configure)
+    configure_patent_private
+    ;;
   informatics)
     deploy_informatics
     ;;
@@ -738,7 +1183,7 @@ case "$DEPLOY_MODE" in
     provision_sovereignty_runtime configure
     ;;
   *)
-    echo "Usage: $0 [iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
+    echo "Usage: $0 [iam-navigation|heart-check|rct-research|lab|ai-wiki|happiness|directory|events|iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
     exit 2
     ;;
 esac

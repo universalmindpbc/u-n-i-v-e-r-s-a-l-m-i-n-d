@@ -1,0 +1,68 @@
+{
+  "staticFiles": [
+    {
+      "route": "/vogue/iam/research/heart-check-navigation.js",
+      "sha256": "4cf93c229c1c3117132b0e3ebfdceba0f32cce61749d4041afa36508596ca393",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/research/heart-check-context.js",
+      "sha256": "c166405d00ca33361d1b5139dc001540ce0f6c20224b8337229328e2d58b29d1",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/research/shen-heart-rate.js",
+      "sha256": "66fb0478ba6d44c9884d0c203b312ec4caf1c9243a1ae484a48c23d12cd650e1",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/research/shen-heart-rate.css",
+      "sha256": "9c31962256687363d073f2fd52b67f4d4740fc05a5ea208abe1c65a08be8aeea",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/globe.js",
+      "sha256": "137f8e264082befc894b920bea47acaa07e22b2f430c90ede3aac77d50d37308",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/vogue-self-report.html",
+      "sha256": "fd3bbace553c4727c854340c1ee73b8195d5cdc2bc46db6577c5c8eaf1028cb1",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/iam/check-in/index.html",
+      "sha256": "8c0d1a3fd7c85dc7a8a5339148a3fcf6f250fde30b210a575558484c4ac9c760",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/index.html",
+      "sha256": "ea742e482b2265cb6a11fd786d8e2107925fd247e5cf59c6e63d12308b1c6419",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/index-alt.html",
+      "sha256": "5b1a56efa2cbb985509082cb74159800e2db3483f0bbbc30ce2d8ff38c73f243",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/globe.html",
+      "sha256": "358cf536e564b892ea00c96260dd62f6c738edbe6b19e176a1e28f8a2156f26d",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/vogue/iam/community-globe.html",
+      "sha256": "8b1cb321f092fe8c0ee994627d56e669ed9308aee511c05b978fcf2e2e499b94",
+      "matchesCommittedSource": true
+    },
+    {
+      "route": "/iam/tv/index.html",
+      "sha256": "cd2cd477e8ac38cc50097ff96b33db10cfe41f7ac6c61a67eb7d4cc09c559ff7",
+      "matchesCommittedSource": true
+    }
+  ],
+  "heartCheckIsolationHeaders": true,
+  "phpScriptVersionsMatch": true,
+  "studyMarkupPreserved": true,
+  "legacyRedirectPreservesQuery": true
+}

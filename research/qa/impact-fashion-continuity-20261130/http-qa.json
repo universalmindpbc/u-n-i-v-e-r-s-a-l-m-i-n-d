@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "vogue/iam/adaptive-environment-television.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "bcb075b6b5539c34d695cad3442c4b1bd490dc9e0f1a75b1bbfdd0ff147bab24"
+    },
+    {
+      "path": "vogue/iam/adaptive-environment-television.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "1148566f929bd860fcaadc455a9f94499062051de113ea46a3f3ea6e8ce2012c"
+    },
+    {
+      "path": "vogue/iam/impact.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "f2069a02fa396a75fe130a659e00f81fdd9719b56107de35e0c72b91c8821cd5"
+    },
+    {
+      "path": "vogue/iam/impact.js",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "511fadd80fdc62890e085d7b214b9e6d3e69618c8be235397c734c8987102677"
+    },
+    {
+      "path": "vogue/iam/index-alt.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "9786694ae0103d6dc729e615a5f10637809d6d698181239254c39ef009df87d2"
+    },
+    {
+      "path": "vogue/iam/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "3053cdb98c7914486c9bfc7aab27720ec8b5cd7d701c89db73bb1a81a8272929"
+    },
+    {
+      "path": "iam/impact/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "cf43360dfae1feca482bc50d5ed3995db6acee584dfd9d7dcb2c91f547bef98d"
+    },
+    {
+      "path": "iam/tv/index.html",
+      "status": 200,
+      "emailProtectionNormalized": false,
+      "sha256": "289764c804728dbc5673dc2924a0d394a1c1d941dcceb91670a7dd526fa97fa5"
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.js?v=music-tv-1148566f929b",
+      "exactSource": true
+    },
+    {
+      "browserAssetUrl": "https://staging.universalmind.tv/vogue/iam/impact.js?v=impact-page-511fadd80fdc",
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/tv/",
+      "status": 200,
+      "exactSource": true
+    },
+    {
+      "canonicalRoute": "iam/impact/",
+      "status": 200,
+      "exactSource": true
+    }
+  ]
+}

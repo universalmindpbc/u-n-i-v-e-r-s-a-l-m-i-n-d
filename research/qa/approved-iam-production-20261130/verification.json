@@ -1,0 +1,19 @@
+{
+  "approved_staging_commit": "d815f3705cb9654e0d114959addc1a0879811144",
+  "release_payload_commit": "fcd00a78526d6297ed486d41c642933b73964586",
+  "previous_production_commit": "2f712d4873539ebf678d88a36d6881d79a28950f",
+  "release_tag": "production-2026-11-30-0536",
+  "production_url": "https://universalmind.tv",
+  "website_source_identical_to_approved_staging": true,
+  "published_file_count": 48,
+  "production_http_checks": 58,
+  "unit_checks_passed": 42,
+  "browser_records": [
+    "production-complete-fullscreen.json",
+    "production-impact.json",
+    "production-fashion.json",
+    "production-emdr-fashion.json"
+  ],
+  "playback_qa": "Dedicated Chromium with process-level mute and fullscreen simulation; camera uses a fake device and final BPM is controlled test data.",
+  "physical_safari_test": false
+}

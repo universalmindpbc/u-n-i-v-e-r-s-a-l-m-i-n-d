@@ -3399,8 +3399,8 @@ body.television-page-view-open .brand {
 }
 
 body.television-page-view-open .global-nav-trigger {
-  width: clamp(340px, 40vw, 820px);
-  height: clamp(68px, 5vw, 104px);
+  width: clamp(64px, 4.35vw, 90px);
+  height: clamp(64px, 4.35vw, 90px);
 }
 
 body.television-page-view-open.nav-open .adaptive-television-page-view {
@@ -3635,6 +3635,7 @@ body.television-room-open.nav-open .global-nav-scrim {
   pointer-events: auto;
   position: relative;
   transform: scale(1);
+  z-index: 30; /* Keep category hit targets above the hidden reaction layer. */
 }
 
 .adaptive-television-wallet-category {
@@ -4157,6 +4158,15 @@ body .adaptive-television-reaction-wallet[data-wallet-view="categories"].is-reac
   background: rgba(255, 255, 255, 0.11);
   outline: 0;
   transform: translateY(-1px) scale(1.04);
+}
+
+/* The flower and its foreground icon are one button, not separate hover layers. */
+.adaptive-television-wallet-category {
+  pointer-events: auto;
+}
+
+.adaptive-television-wallet-category > * {
+  pointer-events: none;
 }
 
 .adaptive-television-wallet-category .adaptive-television-reaction__glyph--flora-flower {
@@ -7929,4 +7939,10 @@ body.music-shelf-open .adaptive-television-fashion-shelf:not(.adaptive-televisio
   .jbh-ethics__panel {
     transition-duration: .01ms;
   }
+}
+
+[data-program-open]:not(:disabled) { cursor: pointer; }
+[data-program-open]:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, .85);
+  outline-offset: 3px;
 }

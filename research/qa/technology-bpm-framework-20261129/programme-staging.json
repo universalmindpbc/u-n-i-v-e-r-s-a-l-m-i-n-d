@@ -1,0 +1,252 @@
+{
+  "candidate": false,
+  "muted": true,
+  "nativeFullscreen": false,
+  "selectionSource": "no_checkin_random",
+  "channel": "video-safety-cushion",
+  "before": {
+    "url": "https://staging.universalmind.tv/iam/program/",
+    "checkin": null
+  },
+  "after": {
+    "url": "https://staging.universalmind.tv/iam/tv/",
+    "room": true,
+    "checkin": null,
+    "state": {
+      "mode": "videos",
+      "activeItemId": "broadcast-video-safety-cushion",
+      "activeRadioStationId": "",
+      "shelfOpen": false,
+      "recommendations": {
+        "videos": [
+          "broadcast-video-inner-planes",
+          "broadcast-video-champagne-bohemia",
+          "broadcast-video-modul8-infinity"
+        ],
+        "parties": [
+          "broadcast-party-inner-planes",
+          "broadcast-party-champagne-bohemia",
+          "broadcast-party-modul8-infinity"
+        ],
+        "radio": [
+          "broadcast-radio-inner-planes",
+          "broadcast-radio-champagne-bohemia",
+          "broadcast-radio-modul8-infinity"
+        ],
+        "fashion": [
+          "broadcast-fashion-restore",
+          "broadcast-fashion-social-uplift",
+          "broadcast-fashion-underground-intensity"
+        ]
+      },
+      "radioStationCount": 13,
+      "groupQueue": [],
+      "inGroup": false,
+      "atWork": false,
+      "broadcast": {
+        "mode": "shared",
+        "channelId": "video-safety-cushion",
+        "entryOpen": false,
+        "pendingChannelId": "",
+        "trackId": "echo-and-the-bunnymen-the-killing-moon",
+        "stationId": "",
+        "targetSeconds": 126.108,
+        "driftSeconds": -0.101,
+        "correction": "entry_seek"
+      },
+      "fashionBroadcast": {
+        "mode": "personal",
+        "channelId": "",
+        "runwayId": "",
+        "pairingSource": "",
+        "targetSeconds": 0,
+        "driftSeconds": 0,
+        "correction": ""
+      },
+      "radioVisualBroadcast": {
+        "mode": "stopped",
+        "channelId": "",
+        "runwayId": "",
+        "targetSeconds": 0,
+        "driftSeconds": 0,
+        "correction": ""
+      },
+      "radioPlayback": {
+        "state": "stopped",
+        "transport": "",
+        "bufferSeconds": 0,
+        "initialBufferSeconds": 0,
+        "waitingCount": 0,
+        "stalledCount": 0,
+        "recoveryCount": 0,
+        "lastHlsError": ""
+      }
+    }
+  },
+  "videos": [
+    {
+      "src": "blob:https://staging.universalmind.tv/8e64f33a-42da-4134-950c-38717134e074",
+      "paused": true,
+      "time": 9.838208,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/6cd626c3-3413-4ff1-982b-461bc86ab49d",
+      "paused": true,
+      "time": 3.99343,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/eb84bb48-9f76-48d5-9132-0e38c8e30a3b",
+      "paused": false,
+      "time": 126.14096,
+      "ready": 4
+    },
+    {
+      "src": "blob:https://staging.universalmind.tv/8385f610-101a-468d-8649-1c121d1c8b27",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    },
+    {
+      "src": "",
+      "paused": true,
+      "time": 0,
+      "ready": 0
+    }
+  ],
+  "playback": [
+    {
+      "advanced": 1.4977389999999957,
+      "ready": 4,
+      "paused": false
+    }
+  ],
+  "passed": true
+}

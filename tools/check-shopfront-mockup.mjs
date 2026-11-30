@@ -520,7 +520,7 @@ assert.match(shop, /class="shop-universal-nav global-nav-trigger"[\s\S]*Universa
 assert.match(shopScript, /iam:return-to-television/, "The Shop flower must return framed visitors to their continuing Music Television room");
 assert.match(shop, /data-global-nav-host[\s\S]*global-navigation\.js\?v=global-navigation-canonical-14/, "Shop must load the canonical global navigation");
 assert.match(globalNavigation, /class="global-nav"[\s\S]*data-nav-item="shop"[^>]*>shop<\/a>\s*<div class="global-nav-submenu" data-nav-submenu="shop">[\s\S]*?<\/div>\s*<a[^>]*data-nav-item="contact"[^>]*>contact<\/a>\s*<\/nav>/, "Shop must use the full shared global navigation with Shop immediately before final Contact");
-assert.match(globalNavigation, /data-nav-item="shop"[^>]*aria-expanded="false"[^>]*>shop<\/a>\s*<div class="global-nav-submenu" data-nav-submenu="shop">\s*<a href="shop\.html" data-nav-subitem="shop-james-bondage-health">james bondage health - now open<\/a>/, "Shop must expand to the James Bondage Health now-open destination");
+assert.match(globalNavigation, /data-nav-item="shop"[^>]*aria-expanded="false"[^>]*>shop<\/a>\s*<div class="global-nav-submenu" data-nav-submenu="shop">\s*<a href="\/iam\/shop\/" data-nav-subitem="shop-james-bondage-health">james bondage health - now open<\/a>/, "Shop must expand to the James Bondage Health now-open destination");
 assert.equal((globalNavigation.match(/data-nav-subitem="shop-/g) || []).length, 1, "The global Shop submenu must contain only James Bondage Health now open");
 assert.match(globalNavigation, /function keepExpandedSubmenuVisible\(navItem\)[\s\S]*menu\.scrollTop \+= bottomOverflow/, "Expanded Shop context must remain fully visible inside short navigation viewports");
 assert.match(globalNavigationStyle, /\.global-nav-menu\s*\{[^}]*padding:\s*0 34px 32px 0;[^}]*scroll-padding-bottom:\s*32px;/s, "Expanded Shop context must have enough bottom scroll clearance to become readable");
@@ -671,7 +671,7 @@ assert.match(shopStyle, /\.shop-footer__legal\s*\{[\s\S]*grid-template-columns:\
 assert.equal((shop.match(/data-shop-home/g) || []).length, 2, "Shop Home must appear exactly once in the sticky navigation and once in the footer");
 assert.match(shopStyle, /\.shop-product__copy--brand-only\s*\{\s*min-height:\s*76px;/, "Brand-only edit cards must fill the shared caption row without exposing a grey strip");
 assert.ok(shop.includes(`shop.css?v=${expectedShopStyleToken}`), "The Shop shell must load its content-derived stylesheet revision");
-assert.match(shop, /shop\.js\?v=shop-836f8a905982/, "The Shop shell must load the content-derived Accessories | Health runtime");
+assert.match(shop, new RegExp("shop\\.js\\?v=shop-" + createHash("sha256").update(shopScript).digest("hex").slice(0,12)), "The Shop shell must load the content-derived Accessories | Health runtime");
 assert.match(
   shopStyle,
   /@media \(max-width: 700px\)[\s\S]*?\.shop-masthead__nav \{ gap: 6px; \}[\s\S]*?\.shop-masthead__actions \{ gap: 0; \}[\s\S]*?\.shop-theme,[\s\S]*?\.shop-music \{[\s\S]*?width: 28px;[\s\S]*?height: 44px;[\s\S]*?\.shop-theme \[data-shop-theme-label\],[\s\S]*?\.shop-music \[data-shop-music-label\] \{ font-size: 0; \}/,

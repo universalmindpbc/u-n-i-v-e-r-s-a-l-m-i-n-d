@@ -4,6 +4,49 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 NODE_BIN="${NODE_BIN:-}"
 
+# Retire the cancelled research route through the existing Panthur transport.
+if [[ "${1:-}" == "remove-spacetime" ]]; then
+  export FTP_HOST="${FTP_HOST:-sh00023.pa.smartservers.com.au}"
+  export FTP_USER="${FTP_USER:-stagingdeploy@universalmind.tv}"
+  export FTP_PASS_FILE="${FTP_PASS_FILE:-/private/tmp/um-staging-ftp-pass.txt}"
+  export FTP_KEYCHAIN_SERVICE="${FTP_KEYCHAIN_SERVICE:-universalmind-staging-ftp}"
+  export REMOTE_ROOT=""
+  export MANIFEST_FILE="${MANIFEST_FILE:-$ROOT_DIR/.panthur-staging-deploy-manifest.tsv}"
+  exec "$ROOT_DIR/deploy-panthurlive.sh" remove-spacetime
+fi
+
+# Lab publishes an independent concept route through the existing Panthur transport.
+if [[ "${1:-}" == "lab" ]]; then
+  export NODE_BIN="${NODE_BIN:-/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node}"
+  "$NODE_BIN" --check "$ROOT_DIR/lab/lab.mjs"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-lab-stage.mjs"
+  export FTP_HOST="${FTP_HOST:-sh00023.pa.smartservers.com.au}"
+  export FTP_USER="${FTP_USER:-stagingdeploy@universalmind.tv}"
+  export FTP_PASS_FILE="${FTP_PASS_FILE:-/private/tmp/um-staging-ftp-pass.txt}"
+  export FTP_KEYCHAIN_SERVICE="${FTP_KEYCHAIN_SERVICE:-universalmind-staging-ftp}"
+  export REMOTE_ROOT=""
+  export MANIFEST_FILE="${MANIFEST_FILE:-$ROOT_DIR/.panthur-staging-deploy-manifest.tsv}"
+  exec "$ROOT_DIR/deploy-panthurlive.sh" lab
+fi
+
+# The patent route has a scoped preflight and uses the same Panthur transport.
+if [[ "${1:-}" == "patent" || "${1:-}" == "patent-configure" || "${1:-}" == "patent-content" || "${1:-}" == "patent-ai-configure" || "${1:-}" == "patent-receipt" ]]; then
+  export NODE_BIN="${NODE_BIN:-/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node}"
+  if [[ "${1:-}" != "patent-receipt" ]]; then
+    for source in "$ROOT_DIR"/patent/*.js "$ROOT_DIR/Informatics/universal-one.js"; do "$NODE_BIN" --check "$source"; done
+  fi
+  if command -v php >/dev/null 2>&1; then
+    for patent_source in "$ROOT_DIR"/patent/*.php; do php -l "$patent_source"; done
+  fi
+  export FTP_HOST="${FTP_HOST:-sh00023.pa.smartservers.com.au}"
+  export FTP_USER="${FTP_USER:-stagingdeploy@universalmind.tv}"
+  export FTP_PASS_FILE="${FTP_PASS_FILE:-/private/tmp/um-staging-ftp-pass.txt}"
+  export FTP_KEYCHAIN_SERVICE="${FTP_KEYCHAIN_SERVICE:-universalmind-staging-ftp}"
+  export REMOTE_ROOT=""
+  export MANIFEST_FILE="${MANIFEST_FILE:-$ROOT_DIR/.panthur-staging-deploy-manifest.tsv}"
+  exec "$ROOT_DIR/deploy-panthurlive.sh" "$1"
+fi
+
 if [[ -z "$NODE_BIN" ]]; then
   if command -v node >/dev/null 2>&1; then
     NODE_BIN="$(command -v node)"
@@ -15,6 +58,48 @@ if [[ -z "$NODE_BIN" ]]; then
   fi
 fi
 
+"$NODE_BIN" "$ROOT_DIR/tools/check-portal-navigation.mjs"
+
+# Events is an independent PHP microsite; validate its own source for scoped releases.
+if [[ "${1:-}" == iam-navigation ]]; then
+  "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs" "$ROOT_DIR/tools/check-program-embedded.test.mjs" "$ROOT_DIR/tools/check-fashion-track-continuity.test.mjs"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-fashion-emdr-gif-mix.mjs"
+  for source in global-navigation.js adaptive-environment.js adaptive-environment-television.js impact.js programme-guide.js research/shen-heart-rate.js; do "$NODE_BIN" --check "$ROOT_DIR/i  a m/$source"; done
+elif [[ "${1:-}" == heart-check ]]; then
+  "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs"
+  "$NODE_BIN" --check "$ROOT_DIR/i  a m/research/shen-heart-rate.js"
+  if command -v php >/dev/null 2>&1; then
+    for source in heart-check.php research.php check-in-research.php; do php -l "$ROOT_DIR/i  a m/$source"; done
+  fi
+elif [[ "${1:-}" == rct-research ]]; then
+  python3 "$ROOT_DIR/tools/check-research-page-copy.py"
+  "$NODE_BIN" --check "$ROOT_DIR/tools/check-rct-scientific-briefing-browser.mjs"
+elif [[ "${1:-}" == ai-wiki ]]; then
+  python3 "$ROOT_DIR/tools/build-universal-mind-wiki.py" --check
+  python3 "$ROOT_DIR/tools/check-universal-mind-wiki.py"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-directory-source.mjs"
+elif [[ "${1:-}" == happiness ]]; then
+  "$NODE_BIN" "$ROOT_DIR/tools/check-happiness-microsite.mjs"
+  for source in "$ROOT_DIR"/happiness/assets/*.js; do "$NODE_BIN" --check "$source"; done
+  if command -v php >/dev/null 2>&1; then
+    for source in "$ROOT_DIR"/happiness/*.php "$ROOT_DIR/events/happiness-entry.php"; do php -l "$source"; done
+  fi
+elif [[ "${1:-}" == directory ]]; then
+  "$NODE_BIN" "$ROOT_DIR/tools/check-directory-source.mjs"
+  "$NODE_BIN" --check "$ROOT_DIR/home/directory.js"
+  "$NODE_BIN" --check "$ROOT_DIR/home/directory-story.js"
+  "$NODE_BIN" --check "$ROOT_DIR/home/directory-rain.js"
+  "$NODE_BIN" --check "$ROOT_DIR/home/entry-shell.js"
+  if command -v php >/dev/null 2>&1; then php -l "$ROOT_DIR/events/portal-entry.php"; fi
+elif [[ "${1:-}" == informatics ]]; then
+  # Informatics also validates discovery and exports inside its existing deploy scope.
+  for source in "$ROOT_DIR"/Informatics/*.js; do "$NODE_BIN" --check "$source"; done
+elif [[ "${1:-}" == events ]]; then
+  for source in "$ROOT_DIR"/events/assets/*.js; do "$NODE_BIN" --check "$source"; done
+  if command -v php >/dev/null 2>&1; then
+    for source in "$ROOT_DIR"/events/*.php; do php -l "$source"; done
+  fi
+else
 "$NODE_BIN" --check "$ROOT_DIR/i  a m/adaptive-environment-television.js"
 "$NODE_BIN" --check "$ROOT_DIR/i  a m/mantra-sampler.js"
 "$NODE_BIN" --check "$ROOT_DIR/i  a m/broadcast-interactions-v1.js"
@@ -41,6 +126,7 @@ fi
 "$NODE_BIN" "$ROOT_DIR/tools/check-circle-rooms.mjs"
 "$NODE_BIN" "$ROOT_DIR/tools/check-care-worlds.mjs"
 "$NODE_BIN" "$ROOT_DIR/tools/check-public-crawler-surface.mjs"
+python3 "$ROOT_DIR/tools/check-informatics-discovery.py"
 "$NODE_BIN" "$ROOT_DIR/tools/check-sovereignty-boundaries.mjs"
 "$NODE_BIN" "$ROOT_DIR/tools/check-shopfront-mockup.mjs"
 "$NODE_BIN" "$ROOT_DIR/tools/check-happiness-rewards.mjs"
@@ -60,6 +146,8 @@ if command -v php >/dev/null 2>&1; then
   php -l "$ROOT_DIR/i  a m/apple-wallet/happiness-apple-lib.php"
   php -l "$ROOT_DIR/i  a m/apple-wallet/pass.php"
   php -l "$ROOT_DIR/i  a m/apple-wallet/service.php"
+fi
+
 fi
 
 export NODE_BIN

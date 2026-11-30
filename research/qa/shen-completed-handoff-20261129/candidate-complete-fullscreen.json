@@ -1,0 +1,18 @@
+{
+  "label": "candidate",
+  "scenario": "complete-fullscreen",
+  "candidate": true,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795922304003
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "portal",
+  "failure": "page.waitForURL: Timeout 60000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/heart-check.php?**\" until \"load\"\n  navigated to \"https://staging.universalmind.tv/iam/check-in/?checkin=calm+and+curious\"\n============================================================\n    at /private/tmp/um-shen-completed-handoff-20261129/research/qa/shen-completed-handoff-20261129/completion-qa.mjs:75:13"
+}

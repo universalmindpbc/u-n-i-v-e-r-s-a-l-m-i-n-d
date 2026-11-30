@@ -1,0 +1,68 @@
+{
+  "label": "baseline",
+  "candidate": false,
+  "viewports": [
+    {
+      "viewport": {
+        "width": 1470,
+        "height": 956
+      },
+      "trigger": {
+        "x": 20.125,
+        "y": 19.84375,
+        "width": 588,
+        "height": 73.5
+      },
+      "label": {
+        "x": 624.28125,
+        "y": 41.2265625,
+        "width": 128.4375,
+        "height": 30.734375
+      },
+      "opacity": "1"
+    }
+  ],
+  "errors": [],
+  "mutedProcessConfirmed": true,
+  "selection": {
+    "broadcastClockState": "ready",
+    "broadcastInteractionState": "idle",
+    "broadcastInteractionChannel": "",
+    "broadcastInteractionProgramme": "",
+    "broadcastInteractionReceivedBlooms": "0",
+    "circleRoomsReady": "true",
+    "mantraVolumePercent": "77",
+    "mantraVolumeGain": "1.0000",
+    "audioWalletJoined": "false",
+    "fashionRunway": "jacquemus-le-coup-de-soleil",
+    "fashionVisualScope": "public",
+    "fashionSelectionSource": "algorithm",
+    "musicChannelMode": "videos",
+    "musicChannelItem": "broadcast-video-modul8-infinity",
+    "adaptiveTrackId": "nirvana-smells-like-teen-spirit",
+    "adaptiveSelectionSource": "no_checkin_random",
+    "quantumTreePeakVolume": "0.0550",
+    "quantumTreeConfigSource": "platform",
+    "programGuideState": "ready",
+    "mantraSampleCount": "0",
+    "mantraActiveVoiceCount": "0",
+    "fashionRecommendationCount": "3",
+    "fashionRecommendationSource": "editorial_and_taste",
+    "adaptiveSoundOutputMultiplier": "1.00",
+    "adaptiveSoundPanel": "ready",
+    "adaptiveSoundPanelOpen": "false",
+    "broadcastClockSource": "server_midpoint_monotonic",
+    "broadcastClockOffsetMs": "19.0",
+    "broadcastClockAnchor": "performance_monotonic",
+    "broadcastClockLastSyncMs": "1795928594692",
+    "broadcastClockRoundTripMs": "44.9",
+    "musicVideosRecommendationCount": "4",
+    "musicPartiesRecommendationCount": "4",
+    "musicRadioRecommendationCount": "4",
+    "musicFashionRecommendationCount": "3",
+    "musicRecommendationSource": "editorial_taste_exploration",
+    "musicAtWorkContext": "false",
+    "adaptiveSoundEngine": "no_current_session_selection"
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: Explore hit area stays aligned with the flower\n    at file:///private/tmp/um-shen-result-rollover-20261129/research/qa/shen-result-rollover-20261129/tooltip-qa.mjs:37:11"
+}

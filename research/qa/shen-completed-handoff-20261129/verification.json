@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "environment": "https://staging.universalmind.tv",
+  "source_commit": "ec86fd9f38c5ac8213fe778c11605fcb9c3b750e",
+  "reported_failure": "The scan succeeds, then TV displays a white page after completion; refreshing TV recovers it.",
+  "diagnosis": [
+    "The completed-scan callback bypassed the fullscreen navigation guard and navigated through the legacy index route.",
+    "The expanded regression against the prior release recorded departure with fullscreen active and one camera track still live.",
+    "Safari diagnostics at 14:10:49 show the return browsing-context process switch overlapping native fullscreen teardown. This matches the reported transition; native rendering was not reproduced by headless automation."
+  ],
+  "changes": [
+    "Completion, Skip, and Continue without measuring use one guarded exit to the canonical /iam/tv/ route.",
+    "SDK and overlay cleanup are awaited; remaining shared camera tracks are explicitly stopped even if SDK teardown fails.",
+    "Fullscreen exit and its settling interval finish before navigation; repeated completion events do not duplicate the handoff.",
+    "The staging preflight now includes actual-controller completion, cleanup-failure, skip, recovery, and navigation-order regressions."
+  ],
+  "verification": {
+    "local_regressions_passed": 15,
+    "prior_release_regression": "failed as expected: departure with fullscreen active and live camera track",
+    "browser_cases": [
+      {
+        "record": "staging-chromium-complete-fullscreen.json",
+        "passed": true,
+        "scenario": "complete-fullscreen",
+        "browser": "chromium",
+        "destination": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.9976138888888889
+      },
+      {
+        "record": "staging-chromium-complete-windowed.json",
+        "passed": true,
+        "scenario": "complete-windowed",
+        "browser": "chromium",
+        "destination": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.9975909722222223
+      },
+      {
+        "record": "staging-chromium-skip-fullscreen.json",
+        "passed": true,
+        "scenario": "skip-fullscreen",
+        "browser": "chromium",
+        "destination": "https://staging.universalmind.tv/iam/tv/?selection_source=checkin",
+        "nonwhite_pixel_ratio": 0.9976138888888889
+      },
+      {
+        "record": "staging-chromium-camera-denied.json",
+        "passed": true,
+        "scenario": "camera-denied",
+        "browser": "chromium",
+        "destination": "https://staging.universalmind.tv/iam/tv/?selection_source=checkin",
+        "nonwhite_pixel_ratio": 0.9975895833333334
+      },
+      {
+        "record": "staging-webkit-complete-fullscreen.json",
+        "passed": true,
+        "scenario": "complete-fullscreen",
+        "browser": "webkit",
+        "destination": "https://staging.universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+        "nonwhite_pixel_ratio": 0.9965384476338527
+      }
+    ],
+    "http": "Twelve deployed assets match content hashes. PHP isolation headers, script versions, legacy redirect and study markup pass. Asset verification uses content-version URLs to avoid an old cached audit URL.",
+    "api": "Completed scans sent one synthetic final result to heart-check-handoff (202). TV inference and music selection each returned 200 once. Results rendered in TV.",
+    "portal": "14 legacy routes and 29 chapters passed.",
+    "handoff_contract": "Existing privacy and single-use handoff source checks passed; local PHP runtime unavailable.",
+    "visual": "Live Chromium desktop and WebKit portrait TV screenshots inspected. Every live case checks visible controls and nonblank screenshot pixels."
+  },
+  "limits": [
+    "Fullscreen is simulated asynchronously; native Safari fullscreen is not invoked.",
+    "Chromium uses the real Shen SDK and a synthetic camera, with a controlled synthetic final result to trigger the real completion callback.",
+    "WebKit uses a test SDK and fake stream; media, audio and real camera access are blocked.",
+    "These checks verify the handoff, not physiological measurement accuracy or the native camera-permission UI.",
+    "The real portal shell and check-in form are used; password login itself is not exercised."
+  ],
+  "safety": "Chromium process --mute-audio verified before navigation. Only one playback-capable test context runs at a time. All contexts and fake camera tracks close in finally handlers.",
+  "deployment": "Existing ./deploy-panthur-staging.sh heart-check, fifteen committed files. Production unchanged."
+}

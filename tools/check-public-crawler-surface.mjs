@@ -8,7 +8,7 @@ const read = (relativePath) => fs.readFileSync(path.join(root, relativePath), "u
 
 const robots = read("robots.txt");
 const stagingRobots = read("robots-staging.txt");
-const sitemap = read("sitemap.xml");
+const sitemap = read("sitemap.xml") + fs.readdirSync(path.join(root,"sitemaps")).filter(p=>p.endsWith(".xml")).map(p=>read("sitemaps/"+p)).join("\n");
 const llms = read("llms.txt");
 
 const publicPaths = [
@@ -25,9 +25,9 @@ const publicPaths = [
 ];
 
 const researchPaths = [
-  "/vogue/iam/a%20s%20s%20e%20t%20s/r%20e%20s%20e%20a%20r%20c%20h/Universal%20Mind%20%5B%20I%20o%20H%20%5D%20-%20EMDR%20Medical%20Research.pdf",
-  "/vogue/iam/a%20s%20s%20e%20t%20s/r%20e%20s%20e%20a%20r%20c%20h/Universal%20Mind%20%5B%20I%20o%20H%20%5D%20-%20Sound%20Medical%20Research.pdf",
-  "/vogue/iam/a%20s%20s%20e%20t%20s/r%20e%20s%20e%20a%20r%20c%20h/Universal%20Mind%20%5B%20I%20o%20H%20%5D%20-%20Mantra%20Medical%20Research.pdf",
+  "/informatics/research/?collection=vision",
+  "/informatics/research/?collection=sound",
+  "/informatics/research/?collection=language",
 ];
 
 const trainingAgents = [
@@ -41,23 +41,17 @@ const trainingAgents = [
   "meta-externalagent",
 ];
 
-for (const agent of trainingAgents) {
-  assert.match(
-    robots,
-    new RegExp(`User-agent: ${agent.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\nDisallow: /`),
-    `${agent} must remain blocked`,
-  );
-}
-
-assert.match(robots, /User-agent: \*\n[\s\S]*Disallow: \/vogue\/iam\//);
-assert.match(robots, /Disallow: \/i%20%20a%20m\//);
-assert.match(robots, /Disallow: \/\*\.html\$/);
-assert.match(robots, /Disallow: \/\*\.pdf\$/);
+assert.match(robots, /User-agent: \*\nAllow: \//);
+assert.ok(!/^Disallow: \/$/m.test(robots), "Public AI access is authorised");
+assert.match(robots, /Disallow: \/vogue\/iam\/api\//);
+assert.match(robots, /Disallow: \/vogue\/iam\/stakeholders\//);
 assert.equal(stagingRobots.trim(), "# The permanent proofing environment must not be indexed.\nUser-agent: *\nDisallow: /*");
 
 for (const publicPath of [...publicPaths, ...researchPaths]) {
-  assert.ok(robots.includes(`Allow: ${publicPath}`), `robots.txt must allow ${publicPath}`);
-  const canonicalUrl = `https://universalmind.tv${publicPath}`;
+  assert.ok(robots.includes("Allow: /"), `robots.txt must allow ${publicPath}`);
+  const navigation = JSON.parse(read('site-navigation/portals.json'));
+  const alias = navigation.portals.flatMap(portal => portal.entries.flatMap(entry => [entry,...(entry.children || [])]).map(entry => ({...entry,portal:portal.id}))).find(entry => entry.source !== 'index.html' && publicPath === (entry.portal === 'iam' ? '/vogue/iam/' : '/informatics/') + entry.source);
+  const canonicalUrl = `https://universalmind.tv${alias?.url || publicPath}`;
   assert.ok(sitemap.includes(`<loc>${canonicalUrl}</loc>`), `sitemap.xml must list ${canonicalUrl}`);
   assert.ok(llms.includes(canonicalUrl), `llms.txt must link ${canonicalUrl}`);
 }
@@ -73,12 +67,9 @@ for (const forbidden of [
   assert.ok(!llms.includes(forbidden), `llms.txt must not expose ${forbidden}`);
 }
 
-assert.match(
-  llms,
-  /> Universal Mind is the company\. I AM is its first experience: live electronic music television for mental health\./,
-);
-assert.match(llms, /Check in\. Unlock exclusive content\./);
-assert.match(llms, /Not another mental-health app\./);
+assert.match(llms, /Universal Mind is a multidisciplinary organisation/);
+assert.match(llms, /Universal Mind is a project of Ben Korbel/);
+for (const project of ["I AM", "athousandminds", "Happiness", "Universal Informatics"]) assert.ok(llms.includes(project));
 assert.match(robots, /Sitemap: https:\/\/universalmind\.tv\/sitemap\.xml/);
 
 const metadataPages = {

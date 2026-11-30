@@ -1,0 +1,123 @@
+{
+  "label": "production-chromium",
+  "browserName": "chromium",
+  "scenario": "complete-windowed",
+  "candidate": false,
+  "syntheticFinalResult": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "api": [
+    {
+      "path": "/vogue/iam/api/deepar-license.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/shen-token.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/heart-check-handoff.php",
+      "status": 202
+    },
+    {
+      "path": "/vogue/iam/api/citizen-needs-inference.php",
+      "status": 200
+    },
+    {
+      "path": "/vogue/iam/api/adaptive-music-video-selection.php",
+      "status": 200
+    }
+  ],
+  "navigations": [
+    {
+      "path": "/",
+      "at": 1795924559822
+    },
+    {
+      "path": "/vogue/iam/heart-check.php",
+      "at": 1795924562257
+    },
+    {
+      "path": "/iam/tv/",
+      "at": 1795924572662
+    }
+  ],
+  "mutedProcessConfirmed": true,
+  "phase": "tv",
+  "sdk": {
+    "shenStage": "",
+    "state": "measurement",
+    "shenLoadingProgress": "100",
+    "cameraStreams": "1",
+    "cameraVideoTracks": "1",
+    "cameraAudioTracks": "0",
+    "shenMeasurementPresetExpected": "10",
+    "shenMeasurementPresetActive": "10",
+    "shenMeasurementPreset": "quick-hr-mode",
+    "shenBranding": "sdk-controlled",
+    "deeparEffect": "official-bright-glasses",
+    "shenVisualizationConfig": "face-map-and-blood-flow",
+    "shenMeasurement": "quick-heart-rate-10-seconds",
+    "deeparReady": "true",
+    "deeparComposite": "full-frame-with-live-shen-pixel-planes"
+  },
+  "tv": {
+    "url": "https://universalmind.tv/iam/tv/?selection_source=heart_check_inference",
+    "state": "ready",
+    "source": "heart_check_inference",
+    "checkin": "I am calm and curious",
+    "rendered": [
+      {
+        "tag": "MAIN",
+        "rect": {
+          "width": 1440,
+          "height": 1000
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "rect": {
+          "width": 114,
+          "height": 114
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "SPAN",
+        "rect": {
+          "width": 152.5,
+          "height": 29.515625
+        },
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "nonWhitePixelRatio": 0.9976208333333333
+  },
+  "trace": [
+    {
+      "name": "camera-request",
+      "at": 1795924562680
+    },
+    {
+      "name": "measurement-finished",
+      "at": 1795924570430
+    },
+    {
+      "name": "camera-stopped",
+      "at": 1795924570430,
+      "state": "ended"
+    },
+    {
+      "name": "pagehide",
+      "at": 1795924572741,
+      "path": "/vogue/iam/heart-check.php",
+      "fullscreen": false,
+      "liveTracks": 0
+    }
+  ],
+  "passed": true
+}

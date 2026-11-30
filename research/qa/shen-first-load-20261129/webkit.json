@@ -1,0 +1,34 @@
+{
+  "playback": "blocked at API and network; no camera or native fullscreen invoked",
+  "cases": [
+    {
+      "name": "fresh portal check-in with prefixed asynchronous fullscreen exit",
+      "url": "https://staging.universalmind.tv/vogue/iam/heart-check.php?offer=heart-rate&selection_source=checkin",
+      "isolated": true,
+      "sharedArrayBuffer": "function",
+      "topLevel": true,
+      "checkin": "I am calm and curious",
+      "navigation": {
+        "exitRequested": 1795921488558,
+        "exitFinished": 1795921488909
+      },
+      "scanRequests": [
+        {
+          "mainFrame": true,
+          "at": 1795921489419
+        }
+      ]
+    },
+    {
+      "name": "repeat direct visit",
+      "isolated": true,
+      "topLevel": true
+    },
+    {
+      "name": "existing isolated study frame retained",
+      "isolated": true,
+      "topLevel": false,
+      "study": true
+    }
+  ]
+}

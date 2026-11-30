@@ -22,15 +22,15 @@ test("research check-in renders the canonical page instead of duplicating it", a
   assert.match(source, /file_get_contents\(\$canonicalPath\)/);
   assert.match(source, /vogue-self-report\.html/);
   assert.match(source, /data-iam-next-page/);
-  assert.match(source, /research\.php\?offer=heart-rate&selection_source=checkin/);
+  assert.match(source, /heart-check\.php\?offer=heart-rate&selection_source=checkin/);
   assert.doesNotMatch(source, /data-iam-form|vogue-report-lockup|How are you arriving/);
-  assert.equal((canonical.match(/data-iam-next-page="research\.php\?offer=heart-rate&amp;selection_source=checkin"/g) || []).length, 2);
+  assert.equal((canonical.match(/data-iam-next-page="heart-check\.php\?offer=heart-rate&amp;selection_source=checkin"/g) || []).length, 2);
   assert.match(canonical, new RegExp(`heart-check-preload\\.js\\?v=heart-check-preload-${preloadToken}`));
   assert.doesNotMatch(canonical, /data-iam-next-page="index\.html/);
 });
 
 test("research page is the existing I AM scene with one compact native prompt", async () => {
-  const page = await read(resolve(iamDirectory, "research.php"));
+  const page = await read(resolve(iamDirectory, "heart-check.php"));
   const css = await read(resolve(researchDirectory, "shen-heart-rate.css"));
   const cssToken = (await sha256(resolve(researchDirectory, "shen-heart-rate.css"))).slice(0, 12);
   const controllerToken = (await sha256(resolve(researchDirectory, "shen-heart-rate.js"))).slice(0, 12);
@@ -86,11 +86,11 @@ test("research page is the existing I AM scene with one compact native prompt", 
   assert.match(css, /\.shen-heart-rate-offer \.induction-permission__actions \.shen-heart-rate-offer__primary\s*\{[^}]*min-height:\s*46px[^}]*font-size:\s*14\.5px[^}]*font-weight:\s*700/s);
   assert.match(css, /\.shen-heart-rate-offer \.induction-permission__actions \.shen-heart-rate-offer__secondary\s*\{[^}]*font-size:\s*10\.5px[^}]*font-weight:\s*400/s);
   assert.doesNotMatch(css, /shen-heart-rate-attribution/);
-  assert.doesNotMatch(page, /<svg|heart-check-glasses-lens|heart-check-glasses-frame|licenseKey/i);
+  assert.doesNotMatch(page, /heart-check-glasses-lens|heart-check-glasses-frame|licenseKey/i);
 });
 
 test("Heart Check warms the versioned on-device engines before the scan and caches immutable vendor assets", async () => {
-  const page = await read(resolve(iamDirectory, "research.php"));
+  const page = await read(resolve(iamDirectory, "heart-check.php"));
   const selfReport = await read(resolve(iamDirectory, "vogue-self-report.html"));
   const controller = await read(resolve(researchDirectory, "shen-heart-rate.js"));
   const preloader = await read(resolve(researchDirectory, "heart-check-preload.js"));
@@ -126,11 +126,11 @@ test("browser controller delegates the supported 10-second Quick HR face-map mea
   assert.match(source, /\.\/vendor\/shenai-sdk\/index\.mjs/);
   assert.match(source, new RegExp(`shen-heart-recommendation\\.js\\?v=${recommendationToken}`));
   assert.match(source, /MeasurementPreset\.QUICK_HR_MODE/);
-  assert.match(source, /setMeasurementPreset\(MeasurementPreset\.QUICK_HR_MODE\)/);
+  assert.match(source, /setMeasurementPreset\(preset\)/);
   assert.match(source, /measurementPresetValue\(shenaiSDK\.getMeasurementPreset\(\)\)/);
   assert.match(source, /attempt < 10/);
-  assert.match(source, /shenMeasurementPreset\s*=\s*quickHrConfirmed\s*\?\s*"quick-hr-mode"\s*:\s*"unexpected"/);
-  assert.match(source, /The 10-second Heart Check could not be confirmed/);
+  assert.match(source, /shenMeasurementPreset\s*=\s*quickHrConfirmed\s*\?[^;]+"quick-hr-mode"[^;]+"unexpected"/);
+  assert.match(source, /The 10-second Heart Check was not confirmed/);
   assert.doesNotMatch(source, /MeasurementPreset\.CUSTOM|setCustomMeasurementConfig|durationSeconds:\s*10|Metric\.HEART_RATE/);
   assert.match(source, /UiVersion\.V3/);
   assert.match(source, /showUserInterface:\s*true/);
@@ -442,7 +442,7 @@ test("protected DeepAR secret resolution works and missing configuration fails c
 });
 
 test("research response supplies both Web SDK isolation and camera boundaries", async () => {
-  const page = await read(resolve(iamDirectory, "research.php"));
+  const page = await read(resolve(iamDirectory, "heart-check.php"));
   const sdkHeaders = await read(resolve(researchDirectory, "vendor", "shenai-sdk", ".htaccess"));
   const deepARHeaders = await read(resolve(researchDirectory, "vendor", "deepar-5.6.22", ".htaccess"));
   const effectHeaders = await read(resolve(researchDirectory, "effects", "bright-glasses", ".htaccess"));

@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "environment": "https://staging.universalmind.tv",
+  "source_commit": "5169c1e4d97d7d6a88e0fdbb6bf022efa2efa5e2",
+  "navigation_fix_commit": "c2e10ccf6",
+  "reported_failure": "Safari displayed the Heart Check offer briefly, then navigated to a blank white screen before the visitor clicked Scan. Refresh recovered the page.",
+  "evidence": [
+    "The old check-in loaded the offer in a non-isolated iframe; its head script immediately promoted the scan to the top-level page.",
+    "The supplied screenshot interval matches Safari logs where a COOP browsing-context process switch overlapped fullscreen exit and snapshot notifications.",
+    "The user retest places failure before the scan action; camera permission timing from the earlier report remains unconfirmed."
+  ],
+  "assessment": "The automatic iframe-to-top handoff racing fullscreen teardown is the leading explanation. Native Safari confirmation remains pending; automated tests model asynchronous exit rather than invoking it.",
+  "changes": [
+    "Check-in navigates directly to the isolated Heart Check page, removing the intermediate offer iframe.",
+    "Navigation awaits standard or prefixed fullscreen exit and a 500 ms settling interval, then pauses outgoing media before one top-level navigation.",
+    "A failed or timed-out exit leaves the existing document intact with a retry link; no forced navigation follows.",
+    "Previous fullscreen intent survives navigation; resuming fullscreen still requires a visitor click after camera permission.",
+    "Legacy embedded entry uses the same navigation helper; isolated study embedding is retained.",
+    "All seven shared check-in script references use the current content hash."
+  ],
+  "verification": [
+    "Nine regression tests cover asynchronous standard and prefixed fullscreen exit, timeout recovery, one navigation, isolation promotion and study routing.",
+    "Portal navigation check passed: 14 legacy routes, 29 chapters, three ordered maps.",
+    "Adaptive music handoff preflight passed after materializing its small required assets in the sparse worktree.",
+    "Live fresh-profile Chromium uses process-level --mute-audio verified before navigation and a synthetic camera. It exercises check-in, a single top-level scan load after simulated fullscreen exit, real Shen initialization, repeat visit, and Skip to TV.",
+    "Live WebKit blocks media, camera and native fullscreen. Its prefixed asynchronous-exit test confirms one scan navigation, a stable offer, isolation and SharedArrayBuffer availability, repeat entry, and retained isolated study embedding.",
+    "Twelve deployed static files match source SHA-256 hashes. Heart Check headers and script versions, legacy query-preserving redirect, and study markup pass HTTP checks.",
+    "Offer desktop/tablet screenshots and the synthetic-camera scan screenshot were inspected."
+  ],
+  "limits": [
+    "Actual Safari native fullscreen animation and permission UI require Ben to proof the staging journey.",
+    "Synthetic camera verifies SDK startup and single-stream behavior, not a physiological measurement.",
+    "The real portal shell and check-in form are exercised; password login itself is not exercised."
+  ],
+  "deployment": "Existing ./deploy-panthur-staging.sh heart-check. Fifteen committed website files, using Panthur FTP. Production untouched.",
+  "safety": "No native fullscreen or user browser operation. No real camera or microphone. Automated media uses a separate verified-muted Chromium process; WebKit playback is blocked. All test contexts close in finally handlers."
+}

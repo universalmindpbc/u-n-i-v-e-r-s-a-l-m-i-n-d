@@ -1,0 +1,20 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+✔ scan navigation waits for fullscreen exit and its settling interval, without loading an iframe (2.616458ms)
+✔ prefixed Safari exit waits for fullscreenchange when the API returns no promise (0.854416ms)
+✔ a failed fullscreen exit keeps the document and exposes a retry (0.367208ms)
+✔ windowed entry navigates directly and external destinations are rejected (0.29225ms)
+✔ fresh embedded scan promotes once with the complete check-in handoff (0.577166ms)
+✔ fullscreen restoration requires a fresh click after camera permission (0.24825ms)
+✔ isolated embedding and standalone scans do not navigate or force fullscreen (0.417959ms)
+✔ unavailable storage does not prevent first-visit isolation recovery (0.2285ms)
+✔ ordinary check-in routes and legacy study scans stay distinct (1.223417ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39.005583
+Heart Check: fifteen committed files published through Panthur FTP.
+Deploy complete: heart-check

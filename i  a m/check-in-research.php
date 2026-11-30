@@ -14,22 +14,22 @@ if ($canonical === false) {
     exit;
 }
 
-$researchDestination = 'research.php?offer=heart-rate&selection_source=checkin';
+$researchDestination = 'heart-check.php?offer=heart-rate&selection_source=checkin';
 $rendered = preg_replace(
-    '/data-iam-next-page="(?:index\.html|research\.php)[^\"]*"/',
+    '/data-iam-next-page="(?:index\.html|research\.php|heart-check\.php)[^\"]*"/',
     'data-iam-next-page="' . $researchDestination . '"',
     $canonical
 );
 
 if (!is_string($rendered)) {
     http_response_code(503);
-    echo 'The research check-in could not be prepared.';
+    echo 'The Heart Check is temporarily unavailable.';
     exit;
 }
 
 $rendered = str_replace(
     '<title>Check In | I Am</title>',
-    '<meta name="robots" content="noindex, nofollow">' . "\n    " . '<title>Research Check In | I Am</title>',
+    '<meta name="robots" content="noindex, nofollow">' . "\n    " . '<title>Check In | I Am</title>',
     $rendered
 );
 

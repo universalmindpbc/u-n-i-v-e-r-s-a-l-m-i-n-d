@@ -32,45 +32,122 @@ const active=stage===1?uni:stage===4?doubling:null;const tracer=$('#tracer');tra
 $('#play').textContent=playing?'Ⅱ':'▷';$('#play').setAttribute('aria-label',playing?'Pause animation':'Play animation');}
 $('#play').onclick=()=>{playing=!playing;if(playing&&elapsed>=total-1)elapsed=0;last=null;render()};$('#replay').onclick=()=>{elapsed=0;playing=true;last=null;render()};document.querySelectorAll('button[data-stage]').forEach(b=>b.onclick=()=>{elapsed=Number(b.dataset.stage)*duration+duration-1;playing=false;render()});
 const film=$('#film'),experience=$('#experience'),launch=$('#launch');
-let atlasOpen=false, resumeAnimation=false;
-function showAtlas(open){
- if(open===atlasOpen)return;
- atlasOpen=open;
- if(open){resumeAnimation=playing;playing=false;const frame=$('#atlas-frame');if(!frame.getAttribute('src'))frame.src=frame.dataset.src+"&record="+encodeURIComponent(new URLSearchParams(location.search).get("record")||"fibonacci-m9-p24")+location.hash;}
- else {playing=resumeAnimation;last=null;}
- $('#atlas-panel').hidden=!open;experience.querySelector('main').hidden=open;experience.querySelector('footer').hidden=open;
- experience.classList.toggle('atlas-open',open);$('#atlas-toggle').textContent=open?'Home':'Research Atlas';$('#atlas-toggle').setAttribute('aria-expanded',String(open));
- if(open)$('#atlas-frame').focus();else $('#atlas-toggle').focus();
+const M9='fibonacci-m9-p24',initialParams=new URLSearchParams(location.search),initialRoute=window.PortalRoutes?.resolve();
+// Retain deep links even when cached data resolves before the deferred frame bridge.
+if(initialRoute?.id==='research'){const url=new URL(initialRoute.href);document.documentElement.dataset.libraryQuery=url.search;document.documentElement.dataset.libraryHash=url.hash;}
+if(initialRoute?.portal==='informatics'&&!['home','document'].includes(initialRoute.id)){initialParams.set('area',initialRoute.id);initialParams.set('entry','research');}
+let area='home',resumeAnimation=true,recordId=initialParams.get('record')||M9,recordMode=initialParams.get('record-mode')||((initialParams.get('area')==='geometry'||initialParams.get('atlas')==='1'||recordId!==M9)?'research':'animation'),recordView=location.hash.slice(1);
+const researchFrame=$('#atlas-frame');
+function announceRecord(){document.dispatchEvent(new CustomEvent('atlas:selection',{detail:{id:recordId,mode:recordMode}}));}
+let routeHistoryMode='replace',pendingRoute=null;
+function syncURL(){
+ const current=new URL(location.href);let target;
+ if(area==='home')target=new URL('/informatics/',location.origin);
+ else if(area==='document')target=new URL(document.documentElement.dataset.portalDocument||'/informatics/read/',location.origin);
+ else target=new URL(window.InformaticsNavigation.entries.find(e=>e.id===area)?.url||'/informatics/',location.origin);
+ for(const [key,value]of (window.PortalRoutes.resolve(current.href)?.id===area?current.searchParams:[]))if(!['entry','area','atlas','about','record','record-mode','section'].includes(key))target.searchParams.set(key,value);
+ if(pendingRoute?.id===area){target.search=new URL(pendingRoute.href).search;target.hash=new URL(pendingRoute.href).hash;}
+ if(area==='quantum'&&/^#study=[a-f0-9-]{36}&result=[a-f0-9]{64}$/.test(current.hash))target.hash=current.hash;
+ if(area==='research'){target.search=document.documentElement.dataset.libraryQuery||'';target.hash=document.documentElement.dataset.libraryHash||'';}
+ if(area==='geometry'){target.searchParams.set('record',recordId);target.searchParams.set('record-mode',recordMode);target.hash=recordView;}
+ window.PortalRoutes.commit(target.href,routeHistoryMode);
+ routeHistoryMode='replace';pendingRoute=null;
 }
-$('#atlas-toggle').onclick=()=>showAtlas(!atlasOpen);
-document.addEventListener('science:open-atlas',e=>{
- const view=e.detail;if(!['alpha','beta','gamma','epsilon','geometry-summary'].includes(view))return;
- if(!entered)launch.click();
- const frame=$('#atlas-frame');
- const select=()=>frame.contentDocument.dispatchEvent(new frame.contentWindow.CustomEvent('science:atlas-view',{detail:view}));
- if(frame.contentDocument?.readyState==='complete'&&frame.contentDocument.querySelector('#research-record'))select();
- else frame.addEventListener('load',select,{once:true});
- showAtlas(true);
+
+function loadResearch(){
+ researchFrame.dataset.record=recordId;researchFrame.dataset.view=recordView;
+ if(!researchFrame.getAttribute('src'))researchFrame.src=researchFrame.dataset.src+'&record='+encodeURIComponent(recordId)+(recordView?'#'+recordView:'');
+ else researchFrame.contentWindow.AtlasResearch?.selectRecord(recordId,recordView);
+}
+researchFrame.addEventListener('load',()=>{researchFrame.contentDocument.addEventListener('pointerdown',()=>{closeMenu();document.dispatchEvent(new Event('atlas:close-records'));});if(area==='geometry')loadResearch();});
+function chooseRecord(id,mode='research',view){
+ if(mode==='animation')id=M9;
+ if(id!==recordId)recordView='';if(view!==undefined)recordView=view;
+ recordId=id;recordMode=mode;showArea(mode==='animation'?'home':'geometry');$('#record-toggle').focus({preventScroll:true});
+}
+document.addEventListener('atlas:choose-record',event=>chooseRecord(event.detail.id,event.detail.mode));
+document.addEventListener('atlas:record',event=>{const detail=event.detail;if(area!=='geometry'||(!detail.user&&detail.id!==recordId))return;recordId=detail.id;recordMode='research';recordView=detail.view||'';researchFrame.dataset.record=recordId;researchFrame.dataset.view=recordView;syncURL();announceRecord();});
+const areas=['document','about','research','connect','geometry','transcription','molecular','quantum','genomics','sound','vision','language','partners'];
+const menu=$('#atlas-menu'),menuToggle=$('#atlas-menu-toggle'),atlasNav=$('#atlas-navigation');let menuTimer;
+function closeMenu({focus=false}={}){clearTimeout(menuTimer);menu.hidden=true;menuToggle.setAttribute('aria-expanded','false');$('#atlas-toggle').setAttribute('aria-expanded','false');if(focus)menuToggle.focus();}
+function openMenu({focus=false,lastItem=false}={}){document.dispatchEvent(new Event('atlas:close-records'));clearTimeout(menuTimer);menu.hidden=false;menuToggle.setAttribute('aria-expanded','true');$('#atlas-toggle').setAttribute('aria-expanded','true');if(focus){const items=menu.querySelectorAll('[role=menuitem]');items[lastItem?items.length-1:0].focus();}}
+function showArea(name,{focus=false}={}){
+ if(!areas.includes(name))name='home';
+ if(area==='home'&&name!=='home'){resumeAnimation=playing;playing=false;}
+ area=name;const auxiliary=['document','about','research','connect'].includes(name),home=name==='home',geometry=name==='geometry',molecular=name==='molecular',quantum=name==='quantum',transcription=name==='transcription';experience.dataset.area=name;
+ experience.classList.toggle('atlas-open',!home);
+ $('#atlas-panel').hidden=!geometry;$('#molecular-panel').hidden=!molecular;$('#quantum-panel').hidden=!quantum;$('#transcription-panel').hidden=!transcription;for(const id of ['about','research','connect'])$('#'+id+'-panel').hidden=id!==(name==='document'?'connect':name);$('#record-navigation').hidden=molecular||quantum||transcription||auxiliary;$('#atlas-sections').hidden=home||geometry||molecular||quantum||transcription||auxiliary;
+ experience.querySelector('main').hidden=!home;experience.querySelector('footer').hidden=!home;
+ for(const id of ['genomics','sound','vision','language','partners'])$('#area-'+id).hidden=id!==name;
+ if(geometry){recordMode='research';loadResearch();}
+ if(home){recordId=M9;recordMode='animation';playing=resumeAnimation&&elapsed<total-1;last=null;render();}
+ $('#atlas-toggle').textContent='Research Atlas';
+ menu.querySelectorAll('[data-area]').forEach(button=>button.setAttribute('aria-current',button.dataset.area===name?'page':'false'));
+ syncURL();announceRecord();
+ closeMenu();document.dispatchEvent(new Event('atlas:close-records'));document.dispatchEvent(new CustomEvent('atlas:area',{detail:name}));
+ if(focus){const heading=$('#area-'+name+' h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}else $('#atlas-toggle').focus();}
+}
+$('#atlas-toggle').setAttribute('aria-haspopup','menu');$('#atlas-toggle').setAttribute('aria-controls','atlas-menu');$('#atlas-toggle').onclick=()=>openMenu({focus:true});
+document.addEventListener('atlas:open-records',()=>closeMenu());
+document.addEventListener('atlas:close-navigation',()=>{closeMenu();document.dispatchEvent(new Event('atlas:close-records'));});
+menuToggle.addEventListener('click',()=>menu.hidden?openMenu({focus:true}):closeMenu({focus:true}));
+
+atlasNav.addEventListener('pointerleave',()=>{menuTimer=setTimeout(()=>{if(!menu.contains(document.activeElement))closeMenu();},160);});
+atlasNav.addEventListener('focusout',()=>setTimeout(()=>{if(!atlasNav.contains(document.activeElement))closeMenu();},0));
+for(const trigger of [$('#atlas-toggle'),menuToggle])trigger.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();openMenu({focus:true,lastItem:e.key==='ArrowUp'});}});
+menu.addEventListener('keydown',e=>{const items=[...menu.querySelectorAll('[role=menuitem]')],index=items.indexOf(document.activeElement);if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?items.length-1:(index+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items[next].focus();}});
+document.addEventListener('pointerdown',e=>{if(!atlasNav.contains(e.target))closeMenu();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){e.preventDefault();closeMenu({focus:true});}if(e.key==='Escape')$('.atlas-brand-wrap').classList.add('tooltip-dismissed');});
+$('.atlas-brand-wrap').addEventListener('pointerleave',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
+$('.atlas-brand-wrap').addEventListener('focusout',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
+document.addEventListener('click',e=>{const button=e.target.closest('a[data-area],button[data-area]');if(button&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();routeHistoryMode='push';showArea(button.dataset.area,{focus:true});$('#atlas-sections').scrollTop=0;}if(e.target.closest('[data-about],[data-science-tfbs]'))closeMenu();});
+document.addEventListener('science:open-atlas',event=>{
+ const view=event.detail;if(!['alpha','beta','gamma','epsilon','geometry-summary'].includes(view))return;
+ if(!entered)launch.click();chooseRecord(M9,'research',view);
 });
+// Research navigation retains the frame; first entry starts muted background video.
+function navigateFromResearch(name,{focus=true}={}){
+ if(name!=='home'&&!areas.includes(name))return;
+ document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+ const firstEntry=!entered;entered=true;document.body.dataset.entered='true';$('#landing').hidden=true;experience.hidden=false;
+ if(firstEntry&&!film.src){film.muted=true;film.src=film.dataset.src;film.play().catch(()=>{});syncSound();}
+ showArea(name,{focus:focus&&!firstEntry});
+}
+document.addEventListener('atlas:navigate',event=>{routeHistoryMode=event.routeHistoryMode||'push';navigateFromResearch(event.detail);});
+function navigateRoute(route,mode='push'){
+ pendingRoute=route;routeHistoryMode=mode;
+ if(route.id==='document'){document.documentElement.dataset.portalDocument=route.path;window.PortalRoutes.loadFrame($('#connect-frame'),route.path);}
+ if(route.id==='research'){const url=new URL(route.href);document.documentElement.dataset.libraryQuery=url.search;document.documentElement.dataset.libraryHash=url.hash;}
+ if(route.id==='geometry'){recordId=route.query.get('record')||M9;recordMode=route.query.get('record-mode')||'research';recordView=new URL(route.href).hash.slice(1);}
+ navigateFromResearch(route.id);
+}
+document.addEventListener('atlas:route',event=>navigateRoute(event.detail.route,event.detail.mode));
+window.PortalRoutes.register('informatics',route=>navigateRoute(route,'replace'));
 function syncSound(){const label=film.muted?'Unmute video':'Mute video';$('#sound').textContent=film.muted?'♪̸':'♫';$('#sound').setAttribute('aria-label',label);$('#sound').title=label;}
 $('#sound').onclick=()=>{if(film.paused){film.muted=false;film.play().catch(()=>{});}else film.muted=!film.muted;syncSound();};
 function fullscreen(){if(!document.fullscreenElement && experience.requestFullscreen)experience.requestFullscreen().catch(()=>{});}
 launch.disabled=false;
-launch.onclick=()=>{entered=true;document.body.dataset.entered='true';$('#landing').hidden=true;experience.hidden=false;fullscreen();film.muted=false;film.volume=1;syncSound();if(!film.src)film.src=film.dataset.src;film.play().catch(()=>{$('#sound').textContent='▷';$('#sound').setAttribute('aria-label','Play video with sound');$('#sound').title='Play video with sound';});elapsed=reduced.matches?total-1:0;playing=!reduced.matches;last=null;render();if(new URLSearchParams(location.search).get('atlas')==='1')showAtlas(true);else $('#play').focus();};
+launch.onclick=()=>{entered=true;document.body.dataset.entered='true';$('#landing').hidden=true;experience.hidden=false;fullscreen();film.muted=false;film.volume=1;syncSound();if(!film.src)film.src=film.dataset.src;film.play().catch(()=>{$('#sound').textContent='▷';$('#sound').setAttribute('aria-label','Play video with sound');$('#sound').title='Play video with sound';});elapsed=reduced.matches?total-1:0;playing=!reduced.matches;last=null;render();resumeAnimation=!reduced.matches;const params=new URLSearchParams(location.search);showArea(params.get('area')||(recordMode==='research'?'geometry':'home'));$('#atlas-toggle').focus();};
 $('#fullscreen').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else fullscreen();};
 document.addEventListener('fullscreenchange',()=>$('#fullscreen').setAttribute('aria-label',document.fullscreenElement?'Exit full screen':'Enter full screen'));
-$('#back').onclick=()=>{showAtlas(false);film.pause();playing=false;entered=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});experience.hidden=true;$('#landing').hidden=false;document.body.dataset.entered='false';document.dispatchEvent(new Event('informatics:return'));launch.focus();};
+$('#back').onclick=()=>{closeMenu();document.dispatchEvent(new Event('atlas:close-records'));document.dispatchEvent(new CustomEvent('atlas:area',{detail:null}));film.pause();playing=false;entered=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});experience.hidden=true;$('#landing').hidden=false;document.body.dataset.entered='false';document.dispatchEvent(new Event('informatics:return'));launch.focus();};
 window.addEventListener('pagehide',()=>{film.pause();playing=false;});
 document.addEventListener('visibilitychange',()=>{last=null;if(document.hidden)film.pause();else if(entered)film.play().catch(()=>{});});
 function frame(now){const dt=last===null?0:Math.min(now-last,60);last=now;if(entered&&playing&&!document.hidden){elapsed=Math.min(total-1,elapsed+dt);if(elapsed>=total-1)playing=false;render();}requestAnimationFrame(frame);}render();requestAnimationFrame(frame);
+document.dispatchEvent(new Event('atlas:ready'));
+if(initialParams.get('entry')==='research'&&[...areas,'transcription'].includes(initialParams.get('area'))){const enter=()=>{routeHistoryMode='replace';navigateFromResearch(initialParams.get('area'),{focus:false});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enter,{once:true});else enter();}
 })().catch(error=>{console.error(error);document.querySelector('#launch-status').textContent='Unable to load geometry. Please reload.';});
 
 // About opens from the discreet static title.
 (()=>{
-const about=document.querySelector('#about');let opener;
-document.querySelectorAll('[data-about]').forEach(button=>button.addEventListener('click',()=>{opener=button;(document.fullscreenElement||document.body).append(about);about.showModal();}));
-document.querySelector('#about-close').onclick=()=>about.close();
-about.addEventListener('click',e=>{if(e.target===about){const r=about.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)about.close();}});
-about.addEventListener('close',()=>opener?.focus());
-if(new URLSearchParams(location.search).has('about')){opener=document.querySelector('[data-about]');about.showModal();}
+const about=document.querySelector('#about');
+const panel=document.querySelector('#about-panel');panel.append(about);about.setAttribute('open','');
+document.querySelectorAll('[data-about]').forEach(button=>button.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();document.dispatchEvent(new CustomEvent('atlas:navigate',{detail:'about'}));}));
+document.querySelector('#about-close').onclick=()=>document.dispatchEvent(new CustomEvent('atlas:navigate',{detail:'geometry'}));
+const focusDialog=document.querySelector('#initial-focus'),focusButton=document.querySelector('#initial-focus-open');
+focusButton.addEventListener('click',()=>{(document.fullscreenElement||document.body).append(focusDialog);focusDialog.showModal();});
+focusDialog.querySelectorAll('[data-close-initial-focus]').forEach(button=>button.addEventListener('click',()=>focusDialog.close()));
+focusDialog.addEventListener('click',e=>{if(e.target===focusDialog){const r=focusDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)focusDialog.close();}});
+focusDialog.addEventListener('close',()=>{if(!panel.hidden)focusButton.focus({preventScroll:true});});
+if(new URLSearchParams(location.search).has('about'))document.addEventListener('atlas:ready',()=>document.dispatchEvent(new CustomEvent('atlas:navigate',{detail:'about'})),{once:true});
 })();
