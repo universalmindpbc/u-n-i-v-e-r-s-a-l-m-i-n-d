@@ -9,15 +9,15 @@
       "errors": [],
       "checks": [
         "No media request or playback on initial splash; login remains visible",
-        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
-        "Original transparent iPhone PNG encloses the uncropped film; controls remain below the phone",
+        "Cloudflare HLS decodes and advances; no native controls or third-party iframe; no automatic native fullscreen",
+        "Original transparent iPhone PNG encloses the uncropped film; close and fullscreen controls stay outside the phone",
         "No playback bar or sliders; uninterrupted playback; decreasing time counter at bottom-left inside phone; optional fullscreen dispatch",
         "Escape closes, stops and unloads media; focus and typed login restored",
         "Reopening starts from the beginning; close button unloads the film"
       ],
       "mutedProcessConfirmed": true,
       "playback": {
-        "time": 1.021534,
+        "time": 1.021311,
         "width": 240,
         "height": 426,
         "duration": 71.07,
@@ -49,15 +49,15 @@
       "errors": [],
       "checks": [
         "No media request or playback on initial splash; login remains visible",
-        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
-        "Original transparent iPhone PNG encloses the uncropped film; controls remain below the phone",
+        "Cloudflare HLS decodes and advances; no native controls or third-party iframe; no automatic native fullscreen",
+        "Original transparent iPhone PNG encloses the uncropped film; close and fullscreen controls stay outside the phone",
         "No playback bar or sliders; uninterrupted playback; decreasing time counter at bottom-left inside phone; optional fullscreen dispatch",
         "Escape closes, stops and unloads media; focus and typed login restored",
         "Reopening starts from the beginning; close button unloads the film"
       ],
       "mutedProcessConfirmed": true,
       "playback": {
-        "time": 1.013706,
+        "time": 1.012394,
         "width": 240,
         "height": 426,
         "duration": 71.07,

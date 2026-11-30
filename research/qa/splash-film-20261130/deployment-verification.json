@@ -1,8 +1,46 @@
 {
-  "sourceCommit": "42a0b20e28e534c2b67da1e46d89890b7116d96e",
+  "sourceCommit": "b565e0d575299413c505451bffd8f2e2872ff88e",
   "stagingUrl": "https://staging.universalmind.tv/",
-  "sha256": "3be271582beb8f272675749c1c33c9a471c5ff675999a4009fb442790425340b",
-  "matchesCommittedSource": true,
+  "checkedAt": "2026-11-30T06:25:27.937469+00:00",
+  "assets": [
+    {
+      "path": "/",
+      "sha256": "02ed956cbe081d7215a96ab81438f3e00f1b6c1f7bd9a5c74cea06eddd6bf249",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "_redirects",
+      "sha256": "710accf73ab67380f28583a466aa8d93b9cd6c37486a0bf342ff60d8bbab602b",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "iam/index.html",
+      "sha256": "629d533da4898c991b271d8a26f4bdcd09ab56115d2b33c8949e1afd1de8d99b",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "vogue/index.html",
+      "sha256": "629d533da4898c991b271d8a26f4bdcd09ab56115d2b33c8949e1afd1de8d99b",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "859eef86606facf7d1910d81fe123eafb60ca9f3a9dbc40765ccfeb772daae0b",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "69a6c2195641c02deaf0fc2ba721c54cfcff3dcf31eaaf237f66479af5c1c7c3",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "0e81c4dcd14655098c51221a7a0554b32afe52235272fecf21e91d1db37f8492",
+      "matchesCommittedSource": true
+    }
+  ],
+  "deploymentCommand": "SHOPFRONT_MUGLER_FIXTURE=<verified fixture> ./deploy-panthur-staging.sh redirects",
+  "productionUnchanged": true,
   "productionHasFilmButton": false,
-  "deploymentCommand": "SHOPFRONT_MUGLER_FIXTURE=<verified fixture> ./deploy-panthur-staging.sh redirects"
+  "productionSha256": "837bf8922cfdf386b7863884bc4c811248b12750b5715446598d465625bd0342"
 }
