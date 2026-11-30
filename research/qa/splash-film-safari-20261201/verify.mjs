@@ -85,8 +85,8 @@ for(const config of cases){
   assert.equal(initial.requests.length,auto?1:0);
   if(auto){assert.equal(initial.requests[0].tag,'HTML');assert.equal(initial.requests[0].userActivation,true);if(!config.media)assert.equal(initial.requests[0].plays,1);}
   assert.equal(initial.focus,true);assert.equal(initial.outline,'none');
-  assert.equal(initial.background,'rgba(0, 0, 0, 0.96)');assert.equal(initial.backdrop,'rgba(0, 0, 0, 0)');assert.equal(initial.splash,'hidden');
-  item.checks.push('Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop');
+  assert.equal(initial.background,'rgba(0, 0, 0, 0.77)');assert.equal(initial.backdrop,'rgba(0, 0, 0, 0)');assert.equal(initial.splash,'hidden');
+  item.checks.push('Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop');
   if(config.media){
    await page.waitForFunction(()=>document.querySelector('[data-film-video]').currentTime>1,{},{timeout:60000});
    const t=await video.evaluate(v=>v.currentTime);await page.waitForTimeout(1200);assert.ok(await video.evaluate(v=>v.currentTime)>t);

@@ -5,7 +5,7 @@
     {
       "name": "desktop",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Real muted Cloudflare playback advances and countdown decreases with no playback bar",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Keyboard navigation retains a visible focus indicator",
@@ -41,7 +41,7 @@
     {
       "name": "mobile",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Real muted Cloudflare playback advances and countdown decreases with no playback bar",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Fullscreen control enters and exits via the supported API while the film stays open",
@@ -66,7 +66,7 @@
     {
       "name": "webkit",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Fullscreen control enters and exits via the supported API while the film stays open",
         "Close leaves a clean splash after successful or rejected fullscreen"
@@ -99,7 +99,7 @@
     {
       "name": "denied",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Close leaves a clean splash after successful or rejected fullscreen"
       ],
@@ -132,7 +132,7 @@
     {
       "name": "close-during-request",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Closing during a pending fullscreen request releases fullscreen after it resolves"
       ],
@@ -165,7 +165,7 @@
     {
       "name": "webkit-close-during-request",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Closing during a pending fullscreen request releases fullscreen after it resolves"
       ],
@@ -197,7 +197,7 @@
     {
       "name": "existing-fullscreen",
       "checks": [
-        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 96% black with transparent backdrop",
+        "Desktop fullscreen requested on HTML in the original click, after initiating native HLS playback; mobile keeps inline lightbox; no close-button focus ring; 77% black with transparent backdrop",
         "Countdown rectangle remains inside curved screen at normal and fullscreen-sized viewports",
         "Pre-existing fullscreen is preserved on close"
       ],

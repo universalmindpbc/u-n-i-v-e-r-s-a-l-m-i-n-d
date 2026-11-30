@@ -12,7 +12,7 @@ Only `index.html` changes the website. The base is staging release `9b128155df22
 - Track fullscreen ownership: closing the film releases fullscreen entered by this film, including a delayed entry after closing. A pre-existing fullscreen session survives closing the film.
 - Focus the stage on opening; retain visible focus for keyboard navigation. The close icon has no resting circular background.
 - Inset the countdown by 9% from the screen's left and 4.5% from its bottom, clear of the curved clipping region.
-- Set the lightbox to 96% black opacity with a transparent modal backdrop. Hide the underlying login and wiki controls while retaining the rain canvas.
+- Set the lightbox to 77% black opacity with a transparent modal backdrop, following Ben's visibility adjustment after proofing the initial 96% version. Hide the underlying login and wiki controls while retaining the rain canvas.
 
 The original video, transparent phone frame, adaptive 1080p limit, minimal controls and existing login behavior remain intact.
 
@@ -29,3 +29,9 @@ Source commit `1fb357b3ab78bb66049e67c8c046858f8528556d` was deployed with `./de
 Native Safari fullscreen and subjective sound quality are outside these automated checks. Ben can proof the native Safari interaction at the permanent staging URL. No native fullscreen, personal browser operation, or audible test is performed.
 
 Reference: [Fullscreen API specification](https://fullscreen.spec.whatwg.org/), [requestFullscreen documentation](https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen).
+
+## Rain visibility follow-up
+
+Ben confirmed that native Safari fullscreen, the close icon and the countdown work, and requested more visible digital rain. The only additional website source change is the backdrop alpha, from `0.96` to `0.77`: 77% black opacity lets 23% of the underlying rain through. Fullscreen, playback, phone layout and countdown code remain identical to the proofed version.
+
+All seven existing candidate checks pass with the updated backdrop expectation. The refreshed desktop candidate screenshot confirms clearly visible rain around the phone. Earlier 96% evidence remains in Git at `92fbb7c873addc6c8c3221c4d9fbedb70d48039f`; current candidate evidence reflects the 77% version.
