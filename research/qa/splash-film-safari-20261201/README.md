@@ -22,7 +22,9 @@ The original video, transparent phone frame, adaptive 1080p limit, minimal contr
 
 Real Stream playback runs only in dedicated headless Chromium processes with `--mute-audio` positively confirmed in the process arguments before navigation. Desktop and mobile playback advance with a decreasing countdown and no playback bar. WebKit media methods are replaced and Stream requests blocked; WebKit provides layout and prefixed API-path checks only. Fullscreen methods are stubbed in every browser before navigation. Layout is checked at explicit 1470 × 956, 1920 × 1080 and 390 × 844 viewports. Every browser context is paused and closed in teardown.
 
-Candidate tests replace only the root HTML response at the permanent staging origin with the candidate source. Published tests use the actual staging response. The seven candidate scenarios pass. Published evidence is added after deploying the committed candidate with the existing Panthur staging script.
+Candidate tests replace only the root HTML response at the permanent staging origin with the candidate source. Published tests use the actual staging response. All seven scenarios pass on both the candidate and published staging page. Desktop and mobile screenshots were inspected after publication.
+
+Source commit `1fb357b3ab78bb66049e67c8c046858f8528556d` was deployed with `./deploy-panthur-staging.sh redirects`; all existing preflight checks passed and the script exited successfully. The existing staging manifest had no resulting diff. The published root page matches the committed source byte for byte, SHA-256 `64fc3ffcffd6d62f693490729666e5bd8a86d5b83f51aaec8547a53bd9d9b375`. Production's root page remains identical to the pre-deployment baseline, SHA-256 `837bf8922cfdf386b7863884bc4c811248b12750b5715446598d465625bd0342`. See `deployment-verification.json` and `staging-verification.json`.
 
 Native Safari fullscreen and subjective sound quality are outside these automated checks. Ben can proof the native Safari interaction at the permanent staging URL. No native fullscreen, personal browser operation, or audible test is performed.
 
