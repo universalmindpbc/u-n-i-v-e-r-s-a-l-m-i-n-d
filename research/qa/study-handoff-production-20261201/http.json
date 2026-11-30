@@ -1,0 +1,111 @@
+{
+  "approved_source": "fddc286c1f904c84d9b505cba731cda20e232ae5",
+  "passed": true,
+  "checks": [
+    {
+      "file": "i  a m/api/study.php",
+      "url": "https://universalmind.tv/vogue/iam/api/study.php",
+      "status": 200,
+      "interface": "Ordinary production API; ending and preview modes disabled",
+      "keys": [
+        "analysis_configured",
+        "config",
+        "csrf",
+        "ending_test",
+        "owner",
+        "participant",
+        "preview",
+        "preview_available",
+        "protocol",
+        "readiness",
+        "server_now",
+        "stakeholder",
+        "website_password_available"
+      ]
+    },
+    {
+      "file": "i  a m/study.php",
+      "url": "https://universalmind.tv/vogue/iam/study.php",
+      "status": 200,
+      "interface": "Study return script and research isolation headers verified"
+    },
+    {
+      "file": "i  a m/study/app.js",
+      "url": "https://universalmind.tv/vogue/iam/study/app.js",
+      "status": 200,
+      "sha256": "cfbf1482a72c5de15d368f9cbd17484926b9cce704533716b2e457c69f1d8c6d",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/study/app-return.js",
+      "url": "https://universalmind.tv/vogue/iam/study/app-return.js",
+      "status": 200,
+      "sha256": "5e629b24fb65fe5a74abb615c9adfcd9f584cd9a149c572ab605189ca563b67b",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/study/navigation.js",
+      "url": "https://universalmind.tv/vogue/iam/study/navigation.js",
+      "status": 200,
+      "sha256": "d49d3b1e3de3b1d8a86371ef78358b5549f6dc3624ae149a06c9c108687493dc",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/study/experience.js",
+      "url": "https://universalmind.tv/vogue/iam/study/experience.js",
+      "status": 200,
+      "sha256": "03eb524bae492406b0c6c12689428f7c5569cace174d378e6c38bb0cf9001de2",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/index.html",
+      "url": "https://universalmind.tv/vogue/iam/study-experience.php",
+      "status": 200,
+      "sha256": "e26bd6a6afb4e1961ffe4ed34f8dc1daab82f7c0b5928b7c89540b909434a733",
+      "matches_approved_source": true
+    },
+    {
+      "file": "iam/tv/index.html",
+      "url": "https://universalmind.tv/iam/tv/index.html",
+      "status": 200,
+      "sha256": "91a14eccca4311eec4133d52e1f6c7fdac50f3ae5864dbc26c26ff41256e083f",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/programme-guide.js",
+      "url": "https://universalmind.tv/vogue/iam/programme-guide.js",
+      "status": 200,
+      "sha256": "4fbffe55aa6b71e44895c5d98687dafb1a526d55d270c36b3b04c793022b558a",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/program.html",
+      "url": "https://universalmind.tv/vogue/iam/program.html?adaptiveFrame=1&musicTelevisionFrame=1&navigationShell=1",
+      "status": 200,
+      "sha256": "403e8b4b57f256f3d3cc37c68981c1571ccbaffb85511ca2928409df22ad7a96",
+      "matches_approved_source": true
+    },
+    {
+      "file": "iam/program/index.html",
+      "url": "https://universalmind.tv/iam/program/index.html",
+      "status": 200,
+      "sha256": "d8b27c6e3c3895615cf546c80af0fa8fd7c9661009fb535ec0b62167d6d34e3a",
+      "matches_approved_source": true
+    },
+    {
+      "file": "i  a m/index-alt.html",
+      "url": "https://universalmind.tv/vogue/iam/index-alt.html",
+      "status": 200,
+      "sha256": "0407f9cff0f7828885e2772caf2ad68b6487f341ed87aa4ee7c662345fefcf09",
+      "matches_approved_source": true
+    },
+    {
+      "url": "https://universalmind.tv/vogue/iam/study-ending-test.php",
+      "status": 404
+    },
+    {
+      "url": "https://universalmind.tv/vogue/iam/api/study-ending-test.php",
+      "status": 404
+    }
+  ]
+}

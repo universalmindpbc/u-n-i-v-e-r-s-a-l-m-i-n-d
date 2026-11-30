@@ -1,0 +1,8 @@
+{
+  "mode": "production-browser-completed-fixture",
+  "url": "https://universalmind.tv/vogue/iam/study.php",
+  "checks": [],
+  "errors": [],
+  "blockedStudyWrites": [],
+  "failure": "frame.waitForFunction: Timeout 120000ms exceeded."
+}

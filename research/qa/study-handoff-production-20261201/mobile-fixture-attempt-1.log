@@ -1,0 +1,12 @@
+Dedicated Chromium process audio disabled
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+frame.waitForFunction: Timeout 120000ms exceeded.
+    at /private/tmp/um-study-production-20261201/tools/check-study-production-browser.mjs:36:15 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3
