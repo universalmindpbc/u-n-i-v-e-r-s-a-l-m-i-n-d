@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "42a0b20e28e534c2b67da1e46d89890b7116d96e",
+  "stagingUrl": "https://staging.universalmind.tv/",
+  "sha256": "3be271582beb8f272675749c1c33c9a471c5ff675999a4009fb442790425340b",
+  "matchesCommittedSource": true,
+  "productionHasFilmButton": false,
+  "deploymentCommand": "SHOPFRONT_MUGLER_FIXTURE=<verified fixture> ./deploy-panthur-staging.sh redirects"
+}

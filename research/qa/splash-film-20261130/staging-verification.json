@@ -1,0 +1,85 @@
+{
+  "label": "staging",
+  "results": [
+    {
+      "viewport": {
+        "width": 1470,
+        "height": 956
+      },
+      "errors": [],
+      "checks": [
+        "No media request or playback on initial splash; login remains visible",
+        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
+        "Original transparent iPhone PNG encloses the uncropped film; controls remain below the phone",
+        "No playback bar or sliders; uninterrupted playback; decreasing time counter at bottom-left inside phone; optional fullscreen dispatch",
+        "Escape closes, stops and unloads media; focus and typed login restored",
+        "Reopening starts from the beginning; close button unloads the film"
+      ],
+      "mutedProcessConfirmed": true,
+      "playback": {
+        "time": 1.021534,
+        "width": 240,
+        "height": 426,
+        "duration": 71.07,
+        "controls": false,
+        "paused": false,
+        "objectFit": "contain"
+      },
+      "phone": {
+        "phone": {
+          "x": 546.5,
+          "y": 104.171875,
+          "width": 377,
+          "height": 779.640625
+        },
+        "screen": {
+          "x": 554.1875,
+          "y": 114.421875,
+          "width": 361.625,
+          "height": 759.140625
+        }
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "checks": [
+        "No media request or playback on initial splash; login remains visible",
+        "Cloudflare HLS decodes and advances with custom controls; no iframe; no automatic native fullscreen",
+        "Original transparent iPhone PNG encloses the uncropped film; controls remain below the phone",
+        "No playback bar or sliders; uninterrupted playback; decreasing time counter at bottom-left inside phone; optional fullscreen dispatch",
+        "Escape closes, stops and unloads media; focus and typed login restored",
+        "Reopening starts from the beginning; close button unloads the film"
+      ],
+      "mutedProcessConfirmed": true,
+      "playback": {
+        "time": 1.013706,
+        "width": 240,
+        "height": 426,
+        "duration": 71.07,
+        "controls": false,
+        "paused": false,
+        "objectFit": "contain"
+      },
+      "phone": {
+        "phone": {
+          "x": 24,
+          "y": 84.375,
+          "width": 342,
+          "height": 707.25
+        },
+        "screen": {
+          "x": 30.96875,
+          "y": 93.671875,
+          "width": 328.0625,
+          "height": 688.65625
+        }
+      },
+      "passed": true
+    }
+  ]
+}
