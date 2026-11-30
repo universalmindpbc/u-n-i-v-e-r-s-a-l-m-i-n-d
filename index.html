@@ -288,14 +288,17 @@
         padding: 0;
         border: 0;
         overflow: hidden;
-        background: #000;
+        background: rgba(0, 0, 0, .96);
         color: #fff;
       }
-      .film-lightbox::backdrop { background: #000; }
+      .film-lightbox::backdrop { background: transparent; }
+      body.film-open .access-shell,
+      body.film-open > .ai-wiki-link { visibility: hidden; }
       .film-lightbox[open] { display: block; animation: film-reveal 280ms ease-out; }
       .film-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
 
       .film-stage { position: absolute; inset: 68px 24px 36px; display: grid; place-items: center; }
+      .film-stage:focus { outline: none; }
       .film-phone {
         position: relative;
         width: min(calc((100dvh - 104px) * 147 / 304), calc(100vw - 48px), 377px);
@@ -350,7 +353,7 @@
       }
       .film-icon-button:hover { background: #ffffff17; }
       .film-icon-button svg { width: 22px; height: 22px; }
-      .film-close { pointer-events: auto; background: #0006; }
+      .film-close { pointer-events: auto; }
       .film-centre {
         position: absolute;
         inset: 50% auto auto 50%;
@@ -379,8 +382,8 @@
       .film-retry { border: 1px solid #ffffff80; padding: 12px 20px; background: #111; font: inherit; pointer-events: auto; }
       .film-remaining {
         position: absolute;
-        left: 14px;
-        bottom: 16px;
+        left: 9%;
+        bottom: 4.5%;
         z-index: 3;
         margin: 0;
         color: #fff;
@@ -437,7 +440,7 @@
 
 
     <dialog class="film-lightbox" id="film-lightbox" aria-labelledby="film-title" data-film-dialog>
-      <div class="film-stage">
+      <div class="film-stage" tabindex="-1" autofocus data-film-focus>
         <div class="film-phone" data-film-phone>
           <div class="film-screen">
             <video class="film-video" data-film-video playsinline preload="none"></video>
@@ -797,8 +800,53 @@
         const retry = dialog.querySelector("[data-film-retry]");
         const remaining = dialog.querySelector("[data-film-remaining]");
         const fullscreen = dialog.querySelector("[data-film-fullscreen]");
+        const focusTarget = dialog.querySelector("[data-film-focus]");
+        const fullscreenRoot = document.documentElement;
         let hls = null, libraryPromise = null, session = 0;
         let loading = false, failed = false, previousOverflow = "";
+        let filmOwnsFullscreen = false, fullscreenPending = null, lastFullscreenElement = null;
+        const fullscreenElement = () => document.fullscreenElement || document.webkitFullscreenElement;
+        const fullscreenRequest = () => (
+          document.fullscreenEnabled !== false && fullscreenRoot.requestFullscreen
+        ) || (
+          document.webkitFullscreenEnabled !== false && fullscreenRoot.webkitRequestFullscreen
+        );
+        const exitFullscreen = () => {
+          const exit = document.exitFullscreen || document.webkitExitFullscreen;
+          filmOwnsFullscreen = false;
+          try { return Promise.resolve(exit?.call(document)).catch(() => {}); }
+          catch (_) { return Promise.resolve(); }
+        };
+        const fullscreenChange = () => {
+          const active = fullscreenElement();
+          fullscreen.setAttribute("aria-label", active ? "Exit fullscreen" : "Enter fullscreen");
+          if (active === fullscreenRoot && filmOwnsFullscreen) {
+            if (!dialog.open) { void exitFullscreen(); }
+            else if (active !== lastFullscreenElement) {
+              // Keep the modal above the page after the fullscreen top-layer change.
+              // The media element stays mounted and keeps its current playback position.
+              dialog.close(); dialog.showModal();
+              focusTarget.focus({ preventScroll: true });
+            }
+          }
+          if (!active && lastFullscreenElement) filmOwnsFullscreen = false;
+          lastFullscreenElement = active;
+        };
+        const enterFullscreen = () => {
+          const request = fullscreenRequest();
+          if (!request || fullscreenElement() || fullscreenPending) return;
+          filmOwnsFullscreen = true;
+          try {
+            // Invoke in the original click without awaiting playback or other work.
+            // HTML dialog elements cannot be fullscreen targets; the page retains rain.
+            fullscreenPending = Promise.resolve(request.call(fullscreenRoot)).then(() => {
+              fullscreenPending = null;
+              fullscreenChange();
+            }).catch(() => {
+              fullscreenPending = null; filmOwnsFullscreen = false;
+            });
+          } catch (_) { fullscreenPending = null; filmOwnsFullscreen = false; }
+        };
         const clock = (seconds) => {
           const value = Number.isFinite(seconds) ? Math.max(0, Math.ceil(seconds)) : 0;
           return `${Math.floor(value / 60)}:${String(value % 60).padStart(2, "0")}`;
@@ -874,37 +922,39 @@
         };
         const close = () => {
           stop();
-          if (document.fullscreenElement === dialog) void document.exitFullscreen().catch(() => {});
-          if (document.webkitFullscreenElement === dialog) document.webkitExitFullscreen?.();
           dialog.close(); document.body.style.overflow = previousOverflow;
+          document.body.classList.remove("film-open");
+          if (filmOwnsFullscreen && fullscreenElement() === fullscreenRoot) void exitFullscreen();
           opener.focus({ preventScroll: true });
         };
-        const toggleFullscreen = async () => {
-          try {
-            if (document.fullscreenElement) await document.exitFullscreen();
-            else if (document.webkitFullscreenElement) document.webkitExitFullscreen?.();
-            else if (dialog.requestFullscreen) await dialog.requestFullscreen();
-            else if (dialog.webkitRequestFullscreen) dialog.webkitRequestFullscreen();
-          } catch (_) { /* Keep the full-viewport phone lightbox available. */ }
+        const toggleFullscreen = () => {
+          if (fullscreenElement()) void exitFullscreen();
+          else enterFullscreen();
         };
         opener.addEventListener("click", () => {
           if (dialog.open) return;
           previousOverflow = document.body.style.overflow;
           document.body.style.overflow = "hidden";
-          dialog.showModal(); void start();
+          document.body.classList.add("film-open");
+          dialog.showModal();
+          focusTarget.focus({ preventScroll: true });
+          fullscreenChange();
+          // Safari starts native HLS playback while the click is still active.
+          // Fullscreen can consume that activation, so request it immediately after.
+          void start();
+          if (matchMedia("(min-width: 768px) and (hover: hover) and (pointer: fine)").matches) enterFullscreen();
         });
         dialog.querySelector("[data-film-close]").addEventListener("click", close);
         dialog.addEventListener("cancel", (event) => { event.preventDefault(); close(); });
         centre.addEventListener("click", () => void play());
         retry.addEventListener("click", () => void start());
         fullscreen.addEventListener("click", toggleFullscreen);
-        if (!dialog.requestFullscreen && !dialog.webkitRequestFullscreen) fullscreen.hidden = true;
+        if (!fullscreenRequest()) fullscreen.hidden = true;
         for (const event of ["play", "pause", "ended"]) video.addEventListener(event, updatePlayback);
         for (const event of ["timeupdate", "durationchange", "loadedmetadata"]) video.addEventListener(event, updateTime);
         video.addEventListener("waiting", () => { if (dialog.open && !failed) { loading = true; status.textContent = "Loading the film…"; updatePlayback(); } });
         for (const event of ["canplay", "playing"]) video.addEventListener(event, () => { if (!failed) { loading = false; status.textContent = ""; updatePlayback(); } });
         video.addEventListener("error", () => { if (dialog.open && video.getAttribute("src")) fail(); });
-        const fullscreenChange = () => fullscreen.setAttribute("aria-label", document.fullscreenElement === dialog || document.webkitFullscreenElement === dialog ? "Exit fullscreen" : "Enter fullscreen");
         document.addEventListener("fullscreenchange", fullscreenChange);
         document.addEventListener("webkitfullscreenchange", fullscreenChange);
         document.addEventListener("visibilitychange", () => { if (document.hidden && dialog.open) video.pause(); });
