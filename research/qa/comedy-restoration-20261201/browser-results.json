@@ -1,0 +1,283 @@
+{
+  "checkedAt": "2026-12-01T00:38:06.787Z",
+  "sourceCommit": "5b429719fe626799be4a73014146d12e41989fcc",
+  "nativeFullscreenInvoked": false,
+  "microphoneUsed": false,
+  "parity": [
+    {
+      "requested": "i  a m/adaptive-environment-television.html",
+      "verified": "i  a m/adaptive-environment-television.html"
+    },
+    {
+      "requested": "i  a m/broadcast-clock-v1.js",
+      "verified": "i  a m/broadcast-clock-v1.js"
+    },
+    {
+      "requested": "i  a m/broadcast-schedule-v1.json",
+      "verified": "i  a m/broadcast-schedule-v1.json"
+    },
+    {
+      "requested": "i  a m/comedy-channel-v1.js",
+      "verified": "i  a m/comedy-channel-v1.js"
+    },
+    {
+      "requested": "i  a m/index-alt.html",
+      "verified": "i  a m/index-alt.html"
+    },
+    {
+      "requested": "i  a m/index.html",
+      "verified": "iam/tv/index.html"
+    },
+    {
+      "requested": "i  a m/program.html",
+      "verified": "iam/program/index.html"
+    },
+    {
+      "requested": "i  a m/programme-catalogue-v1.js",
+      "verified": "i  a m/programme-catalogue-v1.js"
+    },
+    {
+      "requested": "i  a m/programme-guide.js",
+      "verified": "i  a m/programme-guide.js"
+    },
+    {
+      "requested": "i  a m/realtime-voice-assistant.js",
+      "verified": "i  a m/realtime-voice-assistant.js"
+    },
+    {
+      "requested": "i  a m/universal-one-programme-guide-v1.txt",
+      "verified": "i  a m/universal-one-programme-guide-v1.txt"
+    },
+    {
+      "requested": "i  a m/universal-one-programme-sources-v1.json",
+      "verified": "i  a m/universal-one-programme-sources-v1.json"
+    },
+    {
+      "requested": "iam/tv/index.html",
+      "verified": "iam/tv/index.html"
+    },
+    {
+      "requested": "iam/program/index.html",
+      "verified": "iam/program/index.html"
+    }
+  ],
+  "errors": [],
+  "processAudioDisabled": true,
+  "guide": {
+    "state": {
+      "open": true,
+      "standalone": true,
+      "activeMode": "comedy",
+      "activeRoom": "comedy-jarrad-wright",
+      "activeChannelId": "comedy-jarrad-wright",
+      "activeZone": "local",
+      "timeZone": "Australia/Sydney",
+      "expanded": false,
+      "scheduleVersion": "broadcast_schedule_v1.15",
+      "catalogueTrackCount": 101,
+      "liveCardCount": 1,
+      "previewingChannelId": "",
+      "clockSource": "server_midpoint_monotonic",
+      "error": ""
+    },
+    "thumbnails": [
+      {
+        "src": "https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/1b558b5faf122bc1f1f7da3edf8ff0e6/thumbnails/thumbnail.jpg?time=8s&height=360",
+        "width": 640
+      }
+    ]
+  },
+  "slots": [
+    {
+      "id": "comedy-big-lez-show-1",
+      "seconds": 1630.97
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-1",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-big-lez-show-2",
+      "seconds": 2969.65
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-2",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-big-lez-show-3",
+      "seconds": 5634.53
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-3",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-big-lez-show-4",
+      "seconds": 6975.37
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-4",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolan-show-1",
+      "seconds": 306.32
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-1",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolan-show-2",
+      "seconds": 288.28
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-2",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolan-show-3",
+      "seconds": 312.38
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-3",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolan-show-4",
+      "seconds": 328.4
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-4",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolan-show-5",
+      "seconds": 384.78
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-5",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-mike-nolans-long-weekend",
+      "seconds": 1764.11
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolans-long-weekend",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-clarence-claymore",
+      "seconds": 960.28
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-clarence-claymore",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-sassy-the-sasquatch",
+      "seconds": 4784.36
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-sassy-the-sasquatch",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-1",
+      "seconds": 326.8
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-1",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-2",
+      "seconds": 397
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-2",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-3",
+      "seconds": 273
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-3",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-4",
+      "seconds": 385.08
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-4",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-5",
+      "seconds": 465.03
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-5",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-donny-clarence-show-6",
+      "seconds": 491.01
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-6",
+      "seconds": 144.34
+    },
+    {
+      "id": "comedy-sassy-behind-the-scenes",
+      "seconds": 611.54
+    },
+    {
+      "id": "comedy-midnight-gospel-trailer-after-comedy-sassy-behind-the-scenes",
+      "seconds": 144.34
+    }
+  ],
+  "beforeTrailer": {
+    "id": "comedy-big-lez-show-1",
+    "time": 1615.982209
+  },
+  "trailer": {
+    "id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-1",
+    "title": "The Midnight Gospel · Official Trailer",
+    "file": "The Midnight Gospel _ Official Trailer _ Netflix.mp4",
+    "currentTime": 2.135508,
+    "readyState": 4,
+    "videoWidth": 426,
+    "streamUid": "34acf7465e8ca30e8d7e2e4d39ca9f67",
+    "duration": 144.20000000000002
+  },
+  "afterTrailer": {
+    "id": "comedy-big-lez-show-2",
+    "file": "THE BIG LEZ SHOW - ALL OF SEASON 2.mp4",
+    "time": 0.594334
+  },
+  "mobile": {
+    "mode": "comedy",
+    "overflow": 0
+  },
+  "voice": {
+    "statuses": [
+      {
+        "url": "https://realtime-staging-iam-citizen-needs-inference.universalmind.workers.dev/realtime-client-secret",
+        "status": 200
+      },
+      {
+        "url": "https://api.openai.com/v1/realtime/calls",
+        "status": 201
+      }
+    ],
+    "transcript": "oneOkay, let me lay out the Comedy wheel structure and the trailer flow clearly.oneThe Comedy channel is a shared, linear live wheel. That means everyone who joins is stepping into whatever is playing right now, not starting a private playlist.\n\nThe seven show groups play in this exact order: first, “The Big Lez Show · Seasons 1–4.” Next, “The Mike Nolan Show · Episodes 1–5.” Then “Mike Nolan’s Long Weekend.” Fourth, “On Location with Clarence Claymore.” Fifth, “Sassy the Sasquatch.” Sixth, “The Donny & Clarence Show · Episodes 1–6.” And seventh, “Sassy Behind the Scenes.”\n\nInside those groups, The Mike Nolan Show runs in this order: “Yeah Nah Yeah,” “FTC,” “Anotha Day Anotha Dolla,” “Ding Dong Delli,” then “Lantana Bush.” The Donny & Clarence Show runs as: “Prankz,” “Thunda,” “Put Em Up,” “Fore,” “Grit Mailman,” then “Sugar Glider.” And yes, the creator’s name is spelled Jarrad Wright.\n\nAfter every scheduled show or episode video, a “The Midnight Gospel” trailer plays, then the wheel continues to the next scheduled item. It’s a repeating sequence of show, then trailer, then next show all the way through. Big Lez season compilations, Sassy, and Long Weekend keep their complete existing files. For The Mike Nolan Show and The Donny & Clarence Show, the trailer sits between their separate episode files.\n\nThe Midnight Gospel follows Clancy, a spacecaster using a malfunctioning multiverse simulator to interview beings in other worlds. It was created by Pendleton Ward and Duncan Trussell. When you enter Comedy directly, you join whatever is live, including the trailer if that’s the current slot. And it’s importantoneOkay, let me lay out the Comedy wheel structure and the trailer flow clearly. The Comedy channel is a shared, linear live wheel. That means everyone who joins is stepping into whatever is playing right now, not starting a private playlist.\n\nThe seven show groups play in this exact order: first, “The Big Lez Show · Seasons 1–4.” Next, “The Mike Nolan Show · Episodes 1–5.” Then “Mike Nolan’s Long Weekend.” Fourth, “On Location with Clarence Claymore.” Fifth, “Sassy the Sasquatch.” Sixth, “The Donny & Clarence Show · Episodes 1–6.” And seventh, “Sassy Behind the Scenes.”\n\nInside those groups, The Mike Nolan Show runs in this order: “Yeah Nah Yeah,” “FTC,” “Anotha Day Anotha Dolla,” “Ding Dong Delli,” then “Lantana Bush.” The Donny & Clarence Show runs as: “Prankz,” “Thunda,” “Put Em Up,” “Fore,” “Grit Mailman,” then “Sugar Glider.” And yes, the creator’s name is spelled Jarrad Wright.\n\nAfter every scheduled show or episode video, a “The Midnight Gospel” trailer plays, then the wheel continues to the next scheduled item. It’s a repeating sequence of show, then trailer, then next show all the way through. Big Lez season compilations, Sassy, and Long Weekend keep their complete existing files. For The Mike Nolan Show and The Donny & Clarence Show, the trailer sits between their separate episode files.\n\nThe Midnight Gospel follows Clancy, a spacecaster using a malfunctioning multiverse simulator to interview beings in other worlds. It was created by Pendleton Ward and Duncan Trussell. When you enter Comedy directly, you join whatever is live, including the trailer if that’s the current slot. And it’s important",
+    "status": "Staging voice check complete",
+    "visibleInInterface": true
+  },
+  "passed": true
+}

@@ -24,7 +24,8 @@ await context.addInitScript(()=>{
 const close=async page=>{await page.evaluate(()=>{window.IAMRealtimeVoice?.end?.();document.querySelector('[data-voice-end]')?.click();document.querySelectorAll('video,audio').forEach(v=>v.pause());}).catch(()=>{});await page.close();};
 try {
  for(const file of fs.readFileSync(path.join(root,'tools/iam-navigation-release-files.txt'),'utf8').trim().split('\n')){
-  const url=file.startsWith('i  a m/')?base+file.slice(7):'https://staging.universalmind.tv/'+file;
+  const sourceHash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex').slice(0,12);
+  const url=(file.startsWith('i  a m/')?base+file.slice(7):'https://staging.universalmind.tv/'+file)+'?v=qa-'+sourceHash;
   const response=await context.request.get(url);assert.equal(response.status(),200,url);
   const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
   const resolved = new URL(response.url()).pathname;
