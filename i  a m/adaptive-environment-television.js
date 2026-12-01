@@ -9234,13 +9234,21 @@
 
   function requestViewingFullscreen(video) {
     const fullscreenTarget = studyExperienceRequested ? window.parent.document.documentElement : (siteShell || document.documentElement);
+    // Native-video fallback follows the current presentation, never a paused
+    // music source retained underneath Comedy, Sex Ed, radio or editorial TV.
+    if (document.body.classList.contains("jbh-ethics-open")) video = jbhEthicsVideo;
+    else if (document.body.classList.contains("television-emdr-jbh-editorial-active")) video = emdrJbhForeground;
+    else if (document.body.classList.contains("television-sex-ed-active")) video = sexEdEpisodeVideo;
+    else if (document.body.classList.contains("television-comedy-active")) video = document.querySelector("[data-comedy-video]");
+    else if (playerMount?.dataset.videoBlend === "fashion") video = fashionVideo;
+    else if (document.body.classList.contains("television-radio-continuation")) video = radioVisualVideo;
 
     try {
       if (fullscreenTarget.requestFullscreen) {
         fullscreenTarget.requestFullscreen({ navigationUI: "hide" }).catch(() => null);
       } else if (fullscreenTarget.webkitRequestFullscreen) {
         fullscreenTarget.webkitRequestFullscreen();
-      } else if (video.webkitEnterFullscreen) {
+      } else if (video?.webkitEnterFullscreen) {
         video.webkitEnterFullscreen();
       }
     } catch {
@@ -9853,7 +9861,8 @@
   fullscreenButton?.addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();
-    requestViewingFullscreen(localVideo || mountPlayer());
+    // Fullscreen changes the existing presentation; it creates no new player.
+    requestViewingFullscreen(localVideo);
   });
   reactionWallet?.addEventListener("pointerenter", (event) => {
     setAudioWalletInteracting(true);

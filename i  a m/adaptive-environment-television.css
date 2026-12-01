@@ -532,9 +532,8 @@ body.television-page-view-open.television-wallet-page-open .adaptive-television-
   }
 }
 
-/* Keep Safari Live Text from placing its recognition control over the
-   continuous full-screen broadcast. The wallet and player controls remain
-   separate interactive elements above this media layer. */
+/* Avoid selection/drag interaction on the broadcast picture. These rules do
+   not disable Safari's native Live Text recognition. */
 .adaptive-television-player video,
 .adaptive-television-sex-ed-episode,
 .adaptive-television-emdr-jbh-background,
@@ -546,8 +545,7 @@ body.television-page-view-open.television-wallet-page-open .adaptive-television-
   -webkit-touch-callout: none;
 }
 
-/* Safari can attach Live Text to the element that owns fullscreen rather than
-   the video itself, so carry the same suppression onto the viewing root. */
+/* Preserve the same selection behaviour in element fullscreen. */
 .site-shell:fullscreen,
 .site-shell:-webkit-full-screen,
 body.television-is-fullscreen .site-shell {
@@ -555,6 +553,34 @@ body.television-is-fullscreen .site-shell {
   user-select: none;
   -webkit-user-drag: none;
   -webkit-touch-callout: none;
+}
+
+/* WebKit chooses a fullscreen video's owner by rendered bounds, including
+   paused videos behind opaque overlays or opacity/visibility-hidden layers.
+   Remove dormant media from layout BEFORE the fullscreen request. Keep the
+   elements and their sources for buffered handoffs and return navigation.
+   These state selectors also apply during channel switches inside fullscreen.
+   See WebFullScreenManager::updateMainVideoElement (WebKit 283671). */
+body.television-room-opening .background-video video,
+body.television-room-open .background-video video,
+body.television-comedy-active .adaptive-television-player video,
+body.television-sex-ed-active .adaptive-television-player video,
+body.television-radio-continuation .adaptive-television-local-video-frame video,
+body.television-emdr-jbh-editorial-active .adaptive-television-player video,
+body:not(.television-comedy-active) .adaptive-television-comedy-world,
+body:not(.television-sex-ed-active) .adaptive-television-sex-ed-world,
+body:not(.television-emdr-jbh-editorial-active) .adaptive-television-emdr-jbh-background,
+body:not(.television-emdr-jbh-editorial-active) .adaptive-television-emdr-jbh-foreground,
+body:not(.jbh-ethics-open) .jbh-ethics__video,
+.adaptive-television-emdr-gif-world:not(.is-active) video,
+.adaptive-television-emdr-gif-grid:not(.is-active) video,
+.adaptive-television-radio-visual-video:not(.is-radio-visual-active),
+body:not(.television-radio-continuation) .adaptive-television-radio-visual-video,
+.adaptive-television-fashion-video:not(.is-fashion-active),
+.adaptive-television-player[data-video-blend="music"] .adaptive-television-fashion-video,
+.adaptive-television-player[data-video-blend="radio-visual"] .adaptive-television-fashion-video,
+.adaptive-television-local-video[data-stream-standby] {
+  display: none !important;
 }
 
 .adaptive-television-local-video-frame {
