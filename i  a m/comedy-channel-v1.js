@@ -235,6 +235,12 @@
     try {
       await window.IAMStreamReady;
       if (sequence !== attachSequence || !active) return false;
+      // attach() reuses an existing transport for this element. Release the old
+      // source before a scheduled show/trailer handoff so picture and label agree.
+      const attachedFile = video.dataset.streamFile || activeSegmentFile;
+      if (attachedFile && attachedFile !== state.segment.fileName) {
+        window.IAMStreamController?.release?.(video, "comedy_programme_changed");
+      }
       video.crossOrigin = "anonymous";
       window.IAMStreamController?.setPriority?.(video, "primary");
       await window.IAMStreamController?.attach?.(video, {

@@ -41,6 +41,7 @@ try {
  await guide.waitForFunction(()=>Array.from(document.querySelectorAll('[data-program-channel-rail] img')).every(i=>i.complete&&i.naturalWidth>0));
  results.guide=await guide.evaluate(()=>({state:window.IAMProgrammeGuide.getState(),thumbnails:Array.from(document.querySelectorAll('[data-program-channel-rail] img')).map(i=>({src:i.currentSrc,width:i.naturalWidth}))}));
  assert.ok(results.guide.thumbnails.length);
+ await guide.locator('[data-program-panel]').evaluate(el=>el.scrollIntoView({block:'start'}));
  await guide.screenshot({path:path.join(out,'comedy-programme-desktop.png')});await close(guide);
  console.log('Comedy guide and thumbnails passed.');
  const page=await context.newPage();
@@ -55,25 +56,27 @@ try {
  });
  await page.waitForFunction(()=>document.querySelector('[data-comedy-video]').readyState>=2&&document.body.dataset.comedyProgramme==='comedy-big-lez-show-1',{},{timeout:45000});
  results.beforeTrailer=await page.evaluate(()=>({id:document.body.dataset.comedyProgramme,time:document.querySelector('[data-comedy-video]').currentTime}));
- await page.waitForFunction(()=>document.body.dataset.comedyProgramme?.includes('midnight-gospel')&&document.querySelector('[data-comedy-video]').readyState>=2,{},{timeout:45000});
+ await page.waitForFunction(()=>document.body.dataset.comedyProgramme?.includes('midnight-gospel')&&document.querySelector('[data-comedy-video]').dataset.streamUid==='34acf7465e8ca30e8d7e2e4d39ca9f67'&&document.querySelector('[data-comedy-video]').readyState>=2&&Math.abs(document.querySelector('[data-comedy-video]').duration-144.34)<1,{},{timeout:45000});
  const firstTime=await page.locator('[data-comedy-video]').evaluate(v=>v.currentTime);
  await page.waitForFunction(t=>document.querySelector('[data-comedy-video]').currentTime>t+2,firstTime,{timeout:20000});
- results.trailer=await page.evaluate(()=>({id:document.body.dataset.comedyProgramme,title:document.body.dataset.comedyProgrammeTitle,file:document.body.dataset.comedyStreamFile,currentTime:document.querySelector('[data-comedy-video]').currentTime,readyState:document.querySelector('[data-comedy-video]').readyState,videoWidth:document.querySelector('[data-comedy-video]').videoWidth}));
+ results.trailer=await page.evaluate(()=>({id:document.body.dataset.comedyProgramme,title:document.body.dataset.comedyProgrammeTitle,file:document.body.dataset.comedyStreamFile,currentTime:document.querySelector('[data-comedy-video]').currentTime,readyState:document.querySelector('[data-comedy-video]').readyState,videoWidth:document.querySelector('[data-comedy-video]').videoWidth,streamUid:document.querySelector('[data-comedy-video]').dataset.streamUid,duration:document.querySelector('[data-comedy-video]').duration}));
  assert.equal(results.trailer.file,'The Midnight Gospel _ Official Trailer _ Netflix.mp4');assert.ok(results.trailer.videoWidth>0);
  await page.screenshot({path:path.join(out,'midnight-gospel-playback.png')});
  await page.evaluate(()=>{const c=window.IAMProgrammeCatalogue;const t=performance.now();window.IAMBroadcastClock.nowMs=()=>Date.parse(c.comedyEpochUtc)+(c.comedyBroadcastSlots[0].durationSeconds+144.34-8)*1000+performance.now()-t;});
- await page.waitForFunction(()=>document.body.dataset.comedyProgramme==='comedy-big-lez-show-2'&&document.querySelector('[data-comedy-video]').readyState>=2,{},{timeout:45000});
+ await page.waitForFunction(()=>document.body.dataset.comedyProgramme==='comedy-big-lez-show-2'&&document.querySelector('[data-comedy-video]').readyState>=2&&Math.abs(document.querySelector('[data-comedy-video]').duration-2969.65)<1,{},{timeout:45000});
  results.afterTrailer=await page.evaluate(()=>({id:document.body.dataset.comedyProgramme,file:document.body.dataset.comedyStreamFile,time:document.querySelector('[data-comedy-video]').currentTime}));
  await close(page);console.log('Live show → trailer → next show playback passed.');
  const mobile=await context.newPage();await mobile.setViewportSize({width:390,height:844});
  await mobile.goto(base+'program.html?mode=comedy',{waitUntil:'domcontentloaded'});await mobile.waitForFunction(()=>document.body.dataset.programGuideState==='ready');
  results.mobile=await mobile.evaluate(()=>({mode:window.IAMProgrammeGuide.getState().activeMode,overflow:document.documentElement.scrollWidth-innerWidth}));
  assert.equal(results.mobile.mode,'comedy');assert.ok(results.mobile.overflow<=1);
+ await mobile.locator('[data-program-panel]').evaluate(el=>el.scrollIntoView({block:'start'}));
  await mobile.screenshot({path:path.join(out,'comedy-programme-mobile.png')});await close(mobile);
  const voice=await context.newPage();const statuses=[];
  voice.on('response',r=>{if(r.url().includes('/realtime-client-secret')||r.url().startsWith('https://api.openai.com/'))statuses.push({url:r.url().split('?')[0],status:r.status()});});
  await voice.goto(base+'index.html?qa=realtime-voice&voice_test=comedy-programming',{waitUntil:'domcontentloaded'});
  await voice.waitForSelector('[data-voice-qa]',{state:'attached'});
+ await voice.evaluate(()=>window.IAMTelevisionRoom.preparePresentationEntry());
  await voice.locator('[data-voice-qa]').evaluate(button=>button.click());console.log('Universal One staging QA requested without microphone.');
  await voice.waitForFunction(()=>document.querySelector('[data-voice-status]')?.textContent==='Staging voice check complete',{},{timeout:240000});
  const transcript=await voice.locator('[data-voice-transcript]').innerText();
@@ -82,6 +85,8 @@ try {
  assert.ok(statuses.some(s=>s.url.includes('/realtime-client-secret')&&s.status===200));
  assert.ok(statuses.some(s=>s.url.startsWith('https://api.openai.com/')&&s.status>=200&&s.status<300));
  await voice.locator('[data-voice-captions]').evaluate(button=>button.click());
+ await voice.locator('[data-voice-transcript]').waitFor({state:'visible'});
+ results.voice.visibleInInterface=true;
  await voice.screenshot({path:path.join(out,'universal-one-comedy-response.png')});await close(voice);
  results.passed=true;console.log('Universal One live request, OpenAI response and interface transcript passed.');
 } finally {
