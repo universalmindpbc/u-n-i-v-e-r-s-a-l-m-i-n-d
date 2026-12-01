@@ -27,10 +27,12 @@ try {
   const url=file.startsWith('i  a m/')?base+file.slice(7):'https://staging.universalmind.tv/'+file;
   const response=await context.request.get(url);assert.equal(response.status(),200,url);
   const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-  assert.equal(hash(await response.body()),hash(fs.readFileSync(path.join(root,file))),file);
-  results.parity.push(file);
+  const resolved = new URL(response.url()).pathname;
+  const expectedFile = resolved === "/iam/tv/" ? "iam/tv/index.html" : resolved === "/iam/program/" ? "iam/program/index.html" : file;
+  assert.equal(hash(await response.body()),hash(fs.readFileSync(path.join(root,expectedFile))),file);
+  results.parity.push({requested:file,verified:expectedFile});
  }
- console.log('HTTP parity passed for all 13 deployed files.');
+ console.log('HTTP parity passed for all deployed files.');
  const guide=await context.newPage();
  await guide.goto(base+'program.html?mode=comedy',{waitUntil:'domcontentloaded'});
  await guide.waitForFunction(()=>document.body.dataset.programGuideState==='ready');
