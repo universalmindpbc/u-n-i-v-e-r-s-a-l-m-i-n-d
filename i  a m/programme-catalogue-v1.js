@@ -133,18 +133,38 @@
     Object.freeze(programme);
   });
 
+  // Keep the content library grouped; the broadcast clock alternates each video
+  // with the trailer, including the final show before the cycle wraps.
+  const trailer = comedyProgrammes.find((item) => item.id === "comedy-midnight-gospel-trailer");
+  const comedyBroadcastSlots = comedyProgrammes.filter((item) => item !== trailer).flatMap((programme) =>
+    programme.segments.flatMap((segment, index) => {
+      const id = programme.segments.length === 1 ? programme.id : `${programme.id}-${index + 1}`;
+      const show = Object.freeze({
+        id,
+        programmeId: programme.id,
+        title: programme.segments.length === 1 ? programme.title : `${programme.title.split(" · ")[0]} · ${segment.title}`,
+        artist: programme.artist,
+        fileName: segment.fileName,
+        durationSeconds: segment.durationSeconds,
+        segments: Object.freeze([segment]),
+      });
+      return [show, Object.freeze({ ...trailer, id: `${trailer.id}-after-${id}`, interstitial: true, afterId: id })];
+    })
+  );
+
   sexEdEpisodes.forEach(Object.freeze);
-  const items = new Map([...comedyProgrammes, ...sexEdEpisodes].map((item) => [item.id, item]));
+  const items = new Map([...comedyProgrammes, ...sexEdEpisodes, ...comedyBroadcastSlots].map((item) => [item.id, item]));
 
   window.IAMProgrammeCatalogue = Object.freeze({
     version: "programme_catalogue_v1",
     comedyChannelId: "comedy-jarrad-wright",
     comedyEpochUtc: "2026-07-24T00:00:00.000Z",
     comedyProgrammes: Object.freeze(comedyProgrammes),
+    comedyBroadcastSlots: Object.freeze(comedyBroadcastSlots),
     sexEdEpisodes: Object.freeze(sexEdEpisodes),
     itemFor(id) {
       return items.get(String(id || "")) || null;
     },
-    totalComedySeconds: comedyProgrammes.reduce((sum, item) => sum + item.durationSeconds, 0),
+    totalComedySeconds: comedyBroadcastSlots.reduce((sum, item) => sum + Math.round(item.durationSeconds * 100), 0) / 100,
   });
 })();

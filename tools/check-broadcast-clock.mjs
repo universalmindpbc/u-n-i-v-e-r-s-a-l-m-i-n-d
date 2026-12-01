@@ -10,6 +10,8 @@ const schedule = JSON.parse(await fs.readFile(path.join(IAM_DIR, "broadcast-sche
 const controller = await fs.readFile(path.join(IAM_DIR, "adaptive-environment-television.js"), "utf8");
 const trackCatalogue = await fs.readFile(path.join(IAM_DIR, "music-track-catalogue-v1.js"), "utf8");
 const programmeCatalogue = await fs.readFile(path.join(IAM_DIR, "programme-catalogue-v1.js"), "utf8");
+const programmeWindow = {};
+vm.runInNewContext(programmeCatalogue, {window: programmeWindow});
 const clockController = await fs.readFile(path.join(IAM_DIR, "broadcast-clock-v1.js"), "utf8");
 const streamCatalogue = await fs.readFile(path.join(IAM_DIR, "cloudflare-stream-catalogue.js"), "utf8");
 const index = await fs.readFile(path.join(IAM_DIR, "index.html"), "utf8");
@@ -285,7 +287,7 @@ for (const channel of schedule.channels) {
     assert.equal(channel.media_type, "video");
     assert.equal(channel.id, "comedy-jarrad-wright");
     for (const entry of channel.schedule) {
-      assert.ok(programmeCatalogue.includes(`id: "${entry.track_id}"`), `${entry.track_id} must exist in the shared Programme catalogue.`);
+      assert.ok(programmeWindow.IAMProgrammeCatalogue.itemFor(entry.track_id), `${entry.track_id} must exist in the shared Programme catalogue.`);
       assert.ok(Number(entry.duration_seconds) > 0, `${entry.track_id} must use a measured duration.`);
     }
   } else {

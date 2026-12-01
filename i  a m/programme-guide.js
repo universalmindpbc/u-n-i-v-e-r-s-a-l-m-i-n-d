@@ -821,7 +821,7 @@
   async function initialize() {
     document.body.dataset.programGuideState = "loading";
     const [scheduleResponse, catalogueResponse, stationsResponse] = await Promise.all([
-      fetch("broadcast-schedule-v1.json?v=broadcast-schedule-8ac1add7f875", {
+      fetch("broadcast-schedule-v1.json?v=broadcast-schedule-18260e814728", {
         cache: "no-store",
         credentials: "same-origin",
         headers: { Accept: "application/json" },

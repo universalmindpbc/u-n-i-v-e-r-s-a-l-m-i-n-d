@@ -14,7 +14,7 @@ const tracks = new Map(trackSandbox.window.IAMTrackCatalogue.tracks.map((track) 
 const radioTensor = JSON.parse(await fs.readFile(path.join(iam, "radio-station-tensor-notion-export-v1.0.json"), "utf8"));
 const programmeSandbox = { window: {} };
 vm.runInNewContext(await fs.readFile(path.join(iam, "programme-catalogue-v1.js"), "utf8"), programmeSandbox);
-const comedy = new Map(programmeSandbox.window.IAMProgrammeCatalogue.comedyProgrammes.map((item) => [item.id, item]));
+const comedy = new Map(programmeSandbox.window.IAMProgrammeCatalogue.comedyBroadcastSlots.map((item) => [item.id, item]));
 const stations = new Map(radioTensor.records.map((station) => [station.id, station]));
 
 const timeZones = {
@@ -146,8 +146,8 @@ for (const channel of schedule.channels.filter(({ format, internal }) => ["video
       "Editorial Direction": directionFor(profile),
       "Global Moment": notionRichText(context
         ? `Sydney ${context.sydney.daypart.toLowerCase()} / ${context.sydney.solar_phase} · Ibiza ${context.ibiza.daypart.toLowerCase()} / ${context.ibiza.solar_phase} · Los Angeles ${context.los_angeles.daypart.toLowerCase()} / ${context.los_angeles.solar_phase}`
-        : `Exact ${channel.name} ${formatLabels[channel.format].toLowerCase()} cycle`),
-      "Transition Notes": notionRichText(isComedy ? "Shared linear comedy clock. Join the current slot; play complete programmes in cycle order. The Midnight Gospel trailer plays once after Sassy Behind the Scenes, then the cycle returns to The Big Lez Show." : transitionFor(sydneyPart)),
+        : isComedy ? "Shared Comedy cycle: show → trailer → next show" : `Exact ${channel.name} ${formatLabels[channel.format].toLowerCase()} cycle`),
+      "Transition Notes": notionRichText(isComedy ? "Shared linear comedy clock. Join the current slot; play complete videos in cycle order. Each scheduled show or episode video is followed by The Midnight Gospel trailer, then the next show. The same alternation continues across the cycle boundary." : transitionFor(sydneyPart)),
       "Tensor Source": relation ? [relation] : null,
       "Review Status": "Ben reviewing",
       "Scheduler Ready": "__YES__",
@@ -156,7 +156,7 @@ for (const channel of schedule.channels.filter(({ format, internal }) => ["video
       Canonical: "__YES__",
       "Coverage Note": notionRichText(channel.id === "party-modul8-infinity"
         ? "32 complete programmes × four reordered rotations. Sydney is the editorial anchor; Ibiza and Los Angeles daypart plus sunrise/sunset context is recorded for every occurrence. No programme is truncated, omitted or overlapped."
-        : `Exact one-cycle runtime mirror for ${channel.name} ${formatLabels[channel.format]}.`),
+        : isComedy ? "Exact broadcast slot. The trailer follows every scheduled video; full-season compilation files remain intact." : `Exact one-cycle runtime mirror for ${channel.name} ${formatLabels[channel.format]}.`),
       "Sync Key": notionRichText(syncKey),
     }) });
     cursorSeconds += durationSeconds;

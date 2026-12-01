@@ -44,20 +44,20 @@ assert.equal(channel("radio-safety-cushion"), undefined);
 const exportResult = spawnSync(process.execPath, [path.join(root, "tools", "export-universal-programme-notion-pages.mjs"), "0", "1000"], { encoding: "utf8" });
 assert.equal(exportResult.status, 0, exportResult.stderr);
 const notionExport = JSON.parse(exportResult.stdout);
-assert.equal(notionExport._meta.total, 256);
-assert.equal(notionExport.pages.length, 256);
+assert.equal(notionExport._meta.total, 286);
+assert.equal(notionExport.pages.length, 286);
 const syncKeys = notionExport.pages.map(({ properties }) => properties["Sync Key"]);
-assert.equal(new Set(syncKeys).size, 256);
+assert.equal(new Set(syncKeys).size, 286);
 assert.equal(notionExport.pages.filter(({ properties }) => properties.Deployment === "Programming Gap").length, 2);
 assert.equal(notionExport.pages.filter(({ properties }) => properties["Tensor Source"]?.length).length, 144);
 
 const comedyRows = notionExport.pages.filter(({ properties }) => properties.Format === "Comedy");
-assert.equal(comedyRows.length, 8);
+assert.equal(comedyRows.length, 38);
 assert.deepEqual(comedyRows.map(({ properties }) => properties["Track ID"]), channel("comedy-jarrad-wright").schedule.map((entry) => entry.track_id));
 assert.deepEqual(comedyRows.map(({ properties }) => properties["Duration Seconds"]), channel("comedy-jarrad-wright").schedule.map((entry) => entry.duration_seconds));
 assert.ok(comedyRows.every(({ properties }) => properties.Canonical === "__YES__" && properties["Music Room"] === "Supporting"));
 assert.equal(comedyRows.at(-1).properties.Artist, "Pendleton Ward & Duncan Trussell");
-assert.equal(comedyRows.at(-1).properties["Cycle Sequence"], 8);
+assert.equal(comedyRows.at(-1).properties["Cycle Sequence"], 38);
 
 const tensorRelations = JSON.parse(fs.readFileSync(path.join(root, "tools", "programme-tensor-relations-v1.json"), "utf8"));
 const newManifest = JSON.parse(fs.readFileSync(path.join(root, "cloudflare-stream-new-videos-20260827-manifest.json"), "utf8"));
@@ -67,4 +67,4 @@ const scheduleToken = `broadcast-schedule-${sha12(scheduleSource)}`;
 assert.ok(read("broadcast-clock-v1.js").includes(scheduleToken));
 assert.ok(read("programme-guide.js").includes(scheduleToken));
 
-console.log("Universal programme checks passed: 32 programmes × four complete contextual rotations, 246 runtime rows, 256 Notion control rows, 21/21 new Tensor relations, and two explicit safety cushion coverage gaps.");
+console.log("Universal programme checks passed: 32 programmes × four complete contextual rotations, 246 runtime rows, 286 Notion control rows, 21/21 new Tensor relations, and two explicit safety cushion coverage gaps.");

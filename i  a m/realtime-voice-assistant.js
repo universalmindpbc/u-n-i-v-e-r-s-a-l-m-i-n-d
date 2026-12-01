@@ -185,7 +185,7 @@
     if (qaScenario === "comedy-programming") {
       return {
         microphone: false,
-        qaPrompt: "Describe the current Comedy channel as a shared linear wheel. Name all eight programme groups in exact order, include the internal order of The Mike Nolan Show and The Donny & Clarence Show, and keep Jarrad's spelling correct. Then give The Midnight Gospel's premise and creators and explain its scheduled slot, repeat interval, direct-entry behaviour and its separate identity from Wright's universe. Do not call Netflix the creator.",
+        qaPrompt: "Describe the current Comedy channel as a shared linear wheel. Name the seven show groups in exact order and explain the trailer between each scheduled video, include the internal order of The Mike Nolan Show and The Donny & Clarence Show, and keep Jarrad's spelling correct. Then give The Midnight Gospel's premise and creators and explain the show → trailer → next show sequence, the complete-compilation source boundary, and direct-entry behaviour and its separate identity from Wright's universe. Do not call Netflix the creator.",
       };
     }
     if (qaScenario === "sex-ed") {

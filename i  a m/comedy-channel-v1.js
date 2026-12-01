@@ -8,7 +8,7 @@
   if (!world || !video || !startButton || !catalogue) return;
 
   const COMEDY_SOUND_OUTPUT_MULTIPLIER = 0.11;
-  const programmes = catalogue.comedyProgrammes;
+  const programmes = catalogue.comedyBroadcastSlots;
   const cycleSeconds = Number(catalogue.totalComedySeconds || 0);
   const epochMs = Date.parse(catalogue.comedyEpochUtc);
   let active = false;

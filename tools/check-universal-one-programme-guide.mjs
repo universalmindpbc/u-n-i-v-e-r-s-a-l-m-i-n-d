@@ -135,9 +135,9 @@ assert.deepEqual(Array.from(comedyProgrammes[0].segments, (segment) => segment.t
 assert.deepEqual(Array.from(comedyProgrammes[1].segments, (segment) => segment.title), ["Yeah Nah Yeah", "FTC", "Anotha Day Anotha Dolla", "Ding Dong Delli", "Lantana Bush"]);
 assert.deepEqual(Array.from(comedyProgrammes[5].segments, (segment) => segment.title), ["Prankz", "Thunda", "Put Em Up", "Fore", "Grit Mailman", "Sugar Glider"]);
 assert.equal(comedyProgrammes[7].id, "comedy-midnight-gospel-trailer");
-assert.match(guide, /The Midnight Gospel trailer” is a 2 minute 24 second trailer scheduled as item eight/);
+assert.match(guide, /The Midnight Gospel trailer” is a 2 minute 24 second trailer scheduled after every show\/episode video/);
 assert.match(guide, /series was created by Pendleton Ward and Duncan Trussell and animated by Titmouse/);
-assert.match(guide, /once per full rotation/);
+assert.match(guide, /show → trailer → next show throughout the schedule/);
 assert.match(guide, /Netflix is the distributor\/platform named by the official trailer source, not the creator/);
 
 const expectedEditorial = new Map([

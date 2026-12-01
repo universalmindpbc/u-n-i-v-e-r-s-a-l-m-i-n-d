@@ -20,7 +20,7 @@ const catalogue = sandbox.window.IAMProgrammeCatalogue;
 const comedy = Array.from(catalogue.comedyProgrammes);
 const sexEd = Array.from(catalogue.sexEdEpisodes);
 
-assert.equal(catalogue.totalComedySeconds, 29433.23, "The direct-entry Comedy wheel must last 08:10:33.23.");
+assert.equal(catalogue.totalComedySeconds, 32031.35, "The direct-entry Comedy wheel must last 08:53:51.35.");
 assert.equal(comedy[0].artist, "Jarrad Wright", "The live Comedy wheel must open directly in Jarrad Wright programming.");
 assert.deepEqual(
   comedy.map((item) => item.id),
@@ -36,7 +36,7 @@ assert.deepEqual(
   ],
   "The live Comedy wheel must contain the seven Jarrad Wright programme blocks followed by the restored Midnight Gospel trailer.",
 );
-assert.equal(comedy.filter((item) => item.id === "comedy-midnight-gospel-trailer").length, 1, "The trailer plays exactly once per cycle.");
+assert.equal(comedy.filter((item) => item.id === "comedy-midnight-gospel-trailer").length, 1, "The library contains one trailer asset; broadcast slots repeat it.");
 assert.equal(comedy.at(-1).durationSeconds, 144.34);
 assert.equal(comedy.at(-1).artist, "Pendleton Ward & Duncan Trussell");
 
@@ -69,9 +69,9 @@ assert.equal(new Set(newlyUploadedAssets.map((asset) => asset.uid)).size, 29, "E
 
 const comedyChannel = schedule.channels.find((channel) => channel.id === "comedy-jarrad-wright");
 const sexEdAudioChannel = schedule.channels.find((channel) => channel.id === "sex-ed");
-assert.deepEqual(comedyChannel.schedule.map((entry) => entry.track_id), comedy.map((item) => item.id));
-assert.equal(comedyChannel.schedule.at(-1).track_id, "comedy-midnight-gospel-trailer");
-assert.deepEqual(comedyChannel.schedule.map((entry) => entry.duration_seconds), comedy.map((item) => Number(item.durationSeconds.toFixed(2))));
+assert.deepEqual(comedyChannel.schedule.map((entry) => entry.track_id), Array.from(catalogue.comedyBroadcastSlots, (item) => item.id));
+assert.ok(comedyChannel.schedule.at(-1).track_id.startsWith("comedy-midnight-gospel-trailer-after-"));
+assert.deepEqual(comedyChannel.schedule.map((entry) => entry.duration_seconds), Array.from(catalogue.comedyBroadcastSlots, (item) => Number(item.durationSeconds.toFixed(2))));
 assert.equal(schedule.channels.some((channel) => channel.id === "sex-ed-james-bondage"), false, "Sex-Ed must not be represented as a false public 24/7 schedule.");
 assert.equal(sexEdAudioChannel?.internal, true, "The private synchronized Zip audio channel must remain available to on-demand lessons.");
 assert.match(guide, /channel\?\.format === mode && channel\?\.internal !== true/, "The private Sex Ed audio clock must never appear as a second public Sex Ed card.");

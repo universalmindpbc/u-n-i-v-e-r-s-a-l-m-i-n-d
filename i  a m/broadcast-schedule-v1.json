@@ -6576,35 +6576,155 @@
       "description": "The Big Lez Show · Mike Nolan · Sassy the Sasquatch · Donny & Clarence · The Midnight Gospel trailer",
       "schedule": [
         {
-          "track_id": "comedy-big-lez-show",
-          "duration_seconds": 17210.52
+          "track_id": "comedy-big-lez-show-1",
+          "duration_seconds": 1630.97
         },
         {
-          "track_id": "comedy-mike-nolan-show",
-          "duration_seconds": 1620.16
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-1",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-big-lez-show-2",
+          "duration_seconds": 2969.65
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-2",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-big-lez-show-3",
+          "duration_seconds": 5634.53
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-3",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-big-lez-show-4",
+          "duration_seconds": 6975.37
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-4",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-mike-nolan-show-1",
+          "duration_seconds": 306.32
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-1",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-mike-nolan-show-2",
+          "duration_seconds": 288.28
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-2",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-mike-nolan-show-3",
+          "duration_seconds": 312.38
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-3",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-mike-nolan-show-4",
+          "duration_seconds": 328.4
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-4",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-mike-nolan-show-5",
+          "duration_seconds": 384.78
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-5",
+          "duration_seconds": 144.34
         },
         {
           "track_id": "comedy-mike-nolans-long-weekend",
           "duration_seconds": 1764.11
         },
         {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-mike-nolans-long-weekend",
+          "duration_seconds": 144.34
+        },
+        {
           "track_id": "comedy-clarence-claymore",
           "duration_seconds": 960.28
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-clarence-claymore",
+          "duration_seconds": 144.34
         },
         {
           "track_id": "comedy-sassy-the-sasquatch",
           "duration_seconds": 4784.36
         },
         {
-          "track_id": "comedy-donny-clarence-show",
-          "duration_seconds": 2337.92
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-sassy-the-sasquatch",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-1",
+          "duration_seconds": 326.8
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-1",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-2",
+          "duration_seconds": 397
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-2",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-3",
+          "duration_seconds": 273
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-3",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-4",
+          "duration_seconds": 385.08
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-4",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-5",
+          "duration_seconds": 465.03
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-5",
+          "duration_seconds": 144.34
+        },
+        {
+          "track_id": "comedy-donny-clarence-show-6",
+          "duration_seconds": 491.01
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-6",
+          "duration_seconds": 144.34
         },
         {
           "track_id": "comedy-sassy-behind-the-scenes",
           "duration_seconds": 611.54
         },
         {
-          "track_id": "comedy-midnight-gospel-trailer",
+          "track_id": "comedy-midnight-gospel-trailer-after-comedy-sassy-behind-the-scenes",
           "duration_seconds": 144.34
         }
       ]
