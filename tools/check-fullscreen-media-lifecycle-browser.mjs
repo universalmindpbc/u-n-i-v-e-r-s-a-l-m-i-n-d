@@ -34,17 +34,21 @@ const finishPage=async page=>{await page.evaluate(()=>document.querySelectorAll(
 async function verify(page,label,{screenshot=false}={}){
  await page.waitForFunction(()=>{
   let largest=null,area=0;for(const v of document.querySelectorAll('.site-shell video')){const r=v.getBoundingClientRect();if(r.width*r.height>area){area=r.width*r.height;largest=v;}}
-  return largest&&!largest.paused&&largest.readyState>=2;
+  if(!largest||largest.paused||largest.readyState<2)return false;
+  let opacity=1;for(let el=largest;el;el=el.parentElement){const style=getComputedStyle(el);if(style.display==='none'||style.visibility==='hidden')return false;opacity*=Number(style.opacity);}
+  return opacity>0.5;
  },null,{timeout:60000});
  await page.evaluate(()=>document.exitFullscreen());
  const before=await page.evaluate(()=>document.querySelectorAll('video').length);
  await page.locator('[data-television-fullscreen]').evaluate(el=>el.click());
  assert.equal(await page.evaluate(()=>document.querySelectorAll('video').length),before,'Fullscreen creates no dormant player');
+ const clock=await page.evaluate(()=>{let v=null,area=0;for(const item of document.querySelectorAll('.site-shell video')){const r=item.getBoundingClientRect();if(r.width*r.height>area){area=r.width*r.height;v=item;}}window.__qaCurrentVideo=v;return v?.currentTime;});
+ await page.waitForFunction(time=>{const v=window.__qaCurrentVideo;return v&&!v.paused&&!v.seeking&&v.readyState>=2&&v.currentTime>time+.35;},clock,{timeout:60000,polling:100});
  const state=await page.evaluate(inspect);
+ report.steps.push({label,...state});console.log(label,JSON.stringify(state.candidate));
  assert.ok(state.candidate&&!state.candidate.paused&&!state.candidate.hidden&&state.candidate.opacity>0,label+': playing current presentation owns the largest rendered video');
  for(const v of state.videos.filter(v=>v.loaded&&v.paused))assert.ok(v.area===0||(!v.hidden&&v.opacity>0),label+': no hidden paused video retains bounds: '+v.class);
  assert.ok(state.body.includes('television-is-fullscreen'));
- report.steps.push({label,...state});console.log(label,JSON.stringify(state.candidate));
  if(screenshot)await page.screenshot({path:path.join(out,label+'.png')});
 }
 async function load(page){
@@ -54,6 +58,7 @@ async function load(page){
  await page.waitForFunction(()=>document.body.dataset.adaptiveSelectionSource==='no_checkin_random',null,{timeout:45000});
 }
 try{
+ if(!process.env.QA_STUDY_ONLY){
  const page=await context.newPage();await load(page);
  await page.evaluate(()=>window.IAMTelevisionRoom.enterFromVoicePreflight());
  await verify(page,'fresh-music');
@@ -62,8 +67,9 @@ try{
  const held=await page.locator('.adaptive-television-local-video:not([data-stream-standby])').evaluate(v=>({time:v.currentTime,file:v.dataset.streamFile,area:v.getBoundingClientRect().width*v.getBoundingClientRect().height}));
  assert.equal(held.file,previous.file);assert.equal(held.area,0);assert.ok(held.time>=previous.time);
  await page.evaluate(()=>document.querySelector('[data-emdr-preset="stella"]').click());
- await verify(page,'comedy-stella');
+ await page.waitForTimeout(1500);await verify(page,'comedy-stella',{screenshot:true});
  await page.evaluate(()=>document.querySelector('[data-emdr-preset="m8"]').click());
+ await page.waitForFunction(()=>[...document.querySelectorAll('[data-emdr-gif-preset="m8"].is-active img')].filter(i=>i.complete&&i.naturalWidth>0).length>=6,null,{timeout:60000});
  await verify(page,'comedy-gif',{screenshot:true});
  await page.evaluate(()=>window.IAMEMDRGif.setActive(false));
  await page.evaluate(()=>window.IAMComedyChannel.close());await verify(page,'comedy-return-music');
@@ -75,10 +81,15 @@ try{
  await verify(page,'comedy-to-live-music');
  await page.evaluate(()=>{const slider=document.querySelector('[data-video-crossfader]');slider.value='0';slider.dispatchEvent(new Event('input',{bubbles:true}));});
  await page.waitForFunction(()=>document.querySelector('.adaptive-television-player')?.dataset.videoBlend==='fashion',null,{timeout:60000});
+ await page.waitForFunction(()=>{const v=document.querySelector('.adaptive-television-fashion-video.is-fashion-active');return v&&!v.paused&&v.readyState>=2&&getComputedStyle(v).opacity>.9;},null,{timeout:60000});
  await verify(page,'music-to-fashion',{screenshot:true});
+ const fashionFile=await page.locator('.adaptive-television-fashion-video.is-fashion-active').getAttribute('data-stream-file');
  await page.evaluate(()=>document.querySelector('[data-fashion-runway-next]').click());
- await page.waitForTimeout(2000);await verify(page,'fashion-next');
+ await page.locator('[data-broadcast-join]').click();
+ await page.waitForFunction(file=>{const v=document.querySelector('.adaptive-television-fashion-video.is-fashion-active');return v&&v.dataset.streamFile!==file&&!v.paused&&v.readyState>=2&&getComputedStyle(v).opacity>.9;},fashionFile,{timeout:60000});
+ await verify(page,'fashion-next');
  await page.evaluate(()=>{document.querySelector('[data-fashion-shelf-toggle]').click();});
+ await page.locator('[data-broadcast-entry-close]').first().evaluate(el=>el.click());
  await page.locator('[data-fashion-card]').first().hover();await page.waitForTimeout(1500);
  await page.locator('[data-fashion-shelf-close]').last().click();await verify(page,'fashion-preview-return');
  await page.evaluate(()=>window.IAMMusicChannels.joinBroadcast(window.IAMMusicChannels.programmeItems('radio')[0].broadcastChannelId));
@@ -86,25 +97,32 @@ try{
  await page.evaluate(()=>window.IAMComedyChannel.joinBroadcast());await verify(page,'radio-to-comedy');
  await page.setViewportSize({width:390,height:844});await verify(page,'mobile-comedy',{screenshot:true});
  await finishPage(page);
+ }
 
- const study=await context.newPage();
+ console.log('Starting completed study route');
+ const study=await context.newPage();console.log('Loading study fixture');
+ study.on('pageerror',e=>console.log('Study error',e.message));
+ await study.addInitScript(()=>window.addEventListener('message',e=>{if(e.data?.type?.startsWith('study-'))console.log('Study message',e.data.type,e.data.message||'');}));
+ study.on('console',m=>{if(m.text().startsWith('Study message'))console.log(m.text());});
  const completedState={csrf:'qa-browser-only',preview:false,preview_available:false,ending_test:false,owner:false,stakeholder:false,participant:{id:'QA-BROWSER-ONLY',consent:{participation:true},withdrawn:false,sessions:[1,2,3].map(number=>({id:'qa-'+number,number,state:'complete'})),reward:{status:'paid'}},config:{stream_uid:'895caf7ddb62713b142dbc32f6d32c08',video_title:'Study experience'},protocol:{}};
  await study.route('**/vogue/iam/api/study.php',route=>route.request().method()==='GET'?route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(completedState)}):route.abort());
  await study.goto(base+'study.php',{waitUntil:'domcontentloaded'});
  await study.getByRole('heading',{name:'Thank you.',exact:true}).waitFor();
  await study.locator('.study-exposure iframe').waitFor();
  const frame=await(await study.locator('.study-exposure iframe').elementHandle()).contentFrame();
- await frame.waitForFunction(()=>window.IAMStudyExperience&&!document.documentElement.hasAttribute('data-study-navigation-locked'),null,{timeout:90000});
+ await frame.waitForFunction(()=>window.IAMStudyExperience&&!document.documentElement.hasAttribute('data-study-navigation-locked'),null,{timeout:90000,polling:100});
+ console.log('Study navigation unlocked');
  await frame.locator('[data-reaction-wallet-trigger]').click();
  await study.waitForURL(url=>!url.pathname.includes('study'),{timeout:45000});
+ console.log('Study returned to',study.url());
  await study.waitForFunction(()=>window.IAMComedyChannel,null,{timeout:60000});
  await study.evaluate(()=>window.IAMComedyChannel.joinBroadcast());await verify(study,'completed-study-to-comedy',{screenshot:true});
  assert.equal(await study.locator('#study-app,.study-exposure').count(),0);
  await finishPage(study);
  report.passed=true;
-}catch(error){report.failure=String(error);throw error;}
+}catch(error){report.failure=String(error);for(const p of context.pages()){console.log('Failure page',p.url(),await p.locator('body').innerText().catch(()=>''));for(const f of p.frames())console.log('Failure frame',f.url(),await f.evaluate(()=>({api:!!window.IAMStudyExperience,room:!!window.IAMTelevisionRoom,body:document.body.className,locked:document.documentElement.hasAttribute('data-study-navigation-locked')})).catch(()=>null));}throw error;}
 finally{
  for(const page of context.pages())await finishPage(page);
  await context.close();await browser.close();await server.close();
- fs.writeFileSync(path.join(out,'browser-results.json'),JSON.stringify(report,null,2)+'\n');
+ fs.writeFileSync(path.join(out,process.env.QA_STUDY_ONLY?'study-results.json':'browser-results.json'),JSON.stringify(report,null,2)+'\n');
 }

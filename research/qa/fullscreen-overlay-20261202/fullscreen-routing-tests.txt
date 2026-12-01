@@ -1,0 +1,31 @@
+✔ music: standard fullscreen uses the current presentation (2.210459ms)
+✔ music: prefixed fullscreen uses the current presentation (0.357625ms)
+✔ music: video fullscreen uses the current presentation (0.272625ms)
+✔ comedy: standard fullscreen uses the current presentation (0.267584ms)
+✔ comedy: prefixed fullscreen uses the current presentation (0.271625ms)
+✔ comedy: video fullscreen uses the current presentation (0.23875ms)
+✔ sex-ed: standard fullscreen uses the current presentation (0.243583ms)
+✔ sex-ed: prefixed fullscreen uses the current presentation (0.228667ms)
+✔ sex-ed: video fullscreen uses the current presentation (0.253583ms)
+✔ radio: standard fullscreen uses the current presentation (0.319416ms)
+✔ radio: prefixed fullscreen uses the current presentation (0.256ms)
+✔ radio: video fullscreen uses the current presentation (0.26325ms)
+✔ fashion: standard fullscreen uses the current presentation (0.228042ms)
+✔ fashion: prefixed fullscreen uses the current presentation (0.205292ms)
+✔ fashion: video fullscreen uses the current presentation (0.219375ms)
+✔ editorial: standard fullscreen uses the current presentation (0.225334ms)
+✔ editorial: prefixed fullscreen uses the current presentation (0.239708ms)
+✔ editorial: video fullscreen uses the current presentation (0.247416ms)
+✔ ethics: standard fullscreen uses the current presentation (0.260959ms)
+✔ ethics: prefixed fullscreen uses the current presentation (0.252333ms)
+✔ ethics: video fullscreen uses the current presentation (0.240375ms)
+✔ study embedding requests its parent fullscreen owner (0.392208ms)
+✔ missing media and unavailable native fullscreen leave playback untouched (0.327667ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 86.406292

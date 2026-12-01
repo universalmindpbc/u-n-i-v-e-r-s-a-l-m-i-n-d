@@ -1,0 +1,38 @@
+[
+  {
+    "source": "i  a m/adaptive-environment-television.css",
+    "url": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.css?v=803ef6f611e4",
+    "sha256": "803ef6f611e4a89aa862b67a45edf46a3ef586909f7b8c0614500656173085bf",
+    "matches": true
+  },
+  {
+    "source": "i  a m/adaptive-environment-television.js",
+    "url": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.js?v=714bcc508621",
+    "sha256": "714bcc508621ad85a76c115ebce353568bd9ca491e4485be45b378f4a6173ea6",
+    "matches": true
+  },
+  {
+    "source": "i  a m/adaptive-environment-television.html",
+    "url": "https://staging.universalmind.tv/vogue/iam/adaptive-environment-television.html?v=bc1f65d61d58",
+    "sha256": "bc1f65d61d5893fd354fce36e16f40a77acbfddc51b313e943bba2a45369495f",
+    "matches": true
+  },
+  {
+    "source": "i  a m/index-alt.html",
+    "url": "https://staging.universalmind.tv/vogue/iam/index-alt.html?v=46024ec1ef16",
+    "sha256": "46024ec1ef164d0592b04c9d617d60dff72372b4a78800b015d86b9a7fe4a6c7",
+    "matches": true
+  },
+  {
+    "source": "iam/tv/index.html",
+    "url": "https://staging.universalmind.tv/iam/tv/index.html?v=d943ff9d9048",
+    "sha256": "d943ff9d9048f99153d971330bb5c08ab77662150e60e007dfe8b337bdbf105d",
+    "matches": true
+  },
+  {
+    "source": "i  a m/index.html",
+    "legacyEntryCheck": "200 https://staging.universalmind.tv/iam/tv/",
+    "canonicalSource": "iam/tv/index.html",
+    "note": "Legacy entry redirects to the byte-verified canonical TV document."
+  }
+]

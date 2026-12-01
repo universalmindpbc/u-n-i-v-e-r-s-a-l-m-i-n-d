@@ -1,0 +1,304 @@
+{
+  "sourceCommit": "0c5e5e96c405cf10f55dca01f249b62ffd82822f",
+  "checkedAt": "2026-12-01T17:40:37.859Z",
+  "nativeFullscreenInvoked": false,
+  "microphoneUsed": false,
+  "steps": [
+    {
+      "label": "completed-study-to-comedy",
+      "body": "adaptive-television-page adaptive-music-selection-ready television-room-open homepage-radar-highlight-physiological television-comedy-active television-is-fullscreen",
+      "fullscreenCalls": 1,
+      "videos": [
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 4,
+          "time": 1.510257,
+          "loaded": true,
+          "opacity": 1,
+          "hidden": true,
+          "streamFile": "Homepage - Hero Background Video - Chanel 2020 Runway Show.mp4"
+        },
+        {
+          "class": "adaptive-television-local-video",
+          "area": 0,
+          "paused": true,
+          "ready": 4,
+          "time": 0.411247,
+          "loaded": true,
+          "opacity": 1,
+          "hidden": true,
+          "streamFile": "Sampa The Great - Final Form.mp4"
+        },
+        {
+          "class": "adaptive-television-fashion-video is-fashion-active",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "adaptive-television-emdr-jbh-background",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "adaptive-television-emdr-jbh-foreground",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "adaptive-television-sex-ed-background",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": "a s s e t s/f a s h i o n [ r u n w a y ]/Mugler - Fall Winter 2021.mp4"
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": null
+        },
+        {
+          "class": "adaptive-television-sex-ed-episode",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": "From Doula to Stripper - Reclaiming the Forbidden Feminine with Caitlin Erica.mp4"
+        },
+        {
+          "class": "adaptive-television-comedy-video",
+          "area": 1411200,
+          "paused": false,
+          "ready": 4,
+          "time": 485.921888,
+          "loaded": true,
+          "opacity": 0.98594,
+          "hidden": false,
+          "streamFile": "MIKE NOLAN'S LONG WEEKEND - ALL EPS.mp4"
+        },
+        {
+          "class": "jbh-ethics__video",
+          "area": 0,
+          "paused": true,
+          "ready": 0,
+          "time": 0,
+          "loaded": false,
+          "opacity": 0,
+          "hidden": true,
+          "streamFile": "The Shamen - LSI (Love Sex Intelligence) HD_1.mp4"
+        }
+      ],
+      "candidate": {
+        "class": "adaptive-television-comedy-video",
+        "area": 1411200,
+        "paused": false,
+        "ready": 4,
+        "time": 485.921888,
+        "loaded": true,
+        "opacity": 0.98594,
+        "hidden": false,
+        "streamFile": "MIKE NOLAN'S LONG WEEKEND - ALL EPS.mp4"
+      }
+    }
+  ],
+  "errors": [],
+  "processAudioDisabled": true,
+  "passed": true
+}
