@@ -1,0 +1,313 @@
+{
+  "verifiedAt": "2026-12-01T18:04:07.647Z",
+  "database": "https://app.notion.com/p/0a66cd9779e74fc0ae8f21f9a848a692",
+  "count": 38,
+  "allProductionApproved": true,
+  "approvedScheduleMatches": true,
+  "records": [
+    {
+      "url": "https://app.notion.com/4297b9c99c568184bea7eca8f27a7aa8",
+      "Track ID": "comedy-big-lez-show-1",
+      "Sequence": 1,
+      "Duration Seconds": 1630.97,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56810a8e45e21bce545a41",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-1",
+      "Sequence": 2,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681b89cbdfa47d64a0ea8",
+      "Track ID": "comedy-big-lez-show-2",
+      "Sequence": 3,
+      "Duration Seconds": 2969.65,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56811a93efddc5ccada5aa",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-2",
+      "Sequence": 4,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568131bd86ebfbbc181d4b",
+      "Track ID": "comedy-big-lez-show-3",
+      "Sequence": 5,
+      "Duration Seconds": 5634.53,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56818c9304e92927c4ad4b",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-3",
+      "Sequence": 6,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681d09bb3d45de4c44aa5",
+      "Track ID": "comedy-big-lez-show-4",
+      "Sequence": 7,
+      "Duration Seconds": 6975.37,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681418893e8488fc3199a",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-big-lez-show-4",
+      "Sequence": 8,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681d4bc30c9f5ed27857d",
+      "Track ID": "comedy-mike-nolan-show-1",
+      "Sequence": 9,
+      "Duration Seconds": 306.32,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681999e23f34e39dd28be",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-1",
+      "Sequence": 10,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681aa9e6fc802abdbcfd7",
+      "Track ID": "comedy-mike-nolan-show-2",
+      "Sequence": 11,
+      "Duration Seconds": 288.28,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568145a15ced7e1268e798",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-2",
+      "Sequence": 12,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681d691dfce703ae7ff4e",
+      "Track ID": "comedy-mike-nolan-show-3",
+      "Sequence": 13,
+      "Duration Seconds": 312.38,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681ca8cd9e84e6daa81da",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-3",
+      "Sequence": 14,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681a39285f8d761beeee8",
+      "Track ID": "comedy-mike-nolan-show-4",
+      "Sequence": 15,
+      "Duration Seconds": 328.4,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56815ab486cbe72c9bc99c",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-4",
+      "Sequence": 16,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568180af44c0db85c10143",
+      "Track ID": "comedy-mike-nolan-show-5",
+      "Sequence": 17,
+      "Duration Seconds": 384.78,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56819ca400d984e34d608f",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolan-show-5",
+      "Sequence": 18,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681bd955cdb9de399c94d",
+      "Track ID": "comedy-mike-nolans-long-weekend",
+      "Sequence": 19,
+      "Duration Seconds": 1764.11,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681029d34f93eb9028e3e",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-mike-nolans-long-weekend",
+      "Sequence": 20,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681779ab5f5067889dafd",
+      "Track ID": "comedy-clarence-claymore",
+      "Sequence": 21,
+      "Duration Seconds": 960.28,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568132bc7ad45a80162f21",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-clarence-claymore",
+      "Sequence": 22,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568193b960d260ea648ba5",
+      "Track ID": "comedy-sassy-the-sasquatch",
+      "Sequence": 23,
+      "Duration Seconds": 4784.36,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681a68165e627da0283aa",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-sassy-the-sasquatch",
+      "Sequence": 24,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681689112d6268a26a7ef",
+      "Track ID": "comedy-donny-clarence-show-1",
+      "Sequence": 25,
+      "Duration Seconds": 326.8,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681c9a62adf480a7e09df",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-1",
+      "Sequence": 26,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56816daccbc9b3fcef0a07",
+      "Track ID": "comedy-donny-clarence-show-2",
+      "Sequence": 27,
+      "Duration Seconds": 397,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568119a6c2e6f0a0be2cf4",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-2",
+      "Sequence": 28,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56817eac45ccfc24be9f9f",
+      "Track ID": "comedy-donny-clarence-show-3",
+      "Sequence": 29,
+      "Duration Seconds": 273,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56819d8cead953515cec17",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-3",
+      "Sequence": 30,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568137a5bbdd4d9a3928d8",
+      "Track ID": "comedy-donny-clarence-show-4",
+      "Sequence": 31,
+      "Duration Seconds": 385.08,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681c59cb9c5c1d162e085",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-4",
+      "Sequence": 32,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568171a02ae0f5867908b6",
+      "Track ID": "comedy-donny-clarence-show-5",
+      "Sequence": 33,
+      "Duration Seconds": 465.03,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56813abbcbf7589387f30c",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-5",
+      "Sequence": 34,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c56811eb3bce48feeb42aff",
+      "Track ID": "comedy-donny-clarence-show-6",
+      "Sequence": 35,
+      "Duration Seconds": 491.01,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681f499ccc76e58058cdf",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-donny-clarence-show-6",
+      "Sequence": 36,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c568192acb4f293a9f3ec4e",
+      "Track ID": "comedy-sassy-behind-the-scenes",
+      "Sequence": 37,
+      "Duration Seconds": 611.54,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    },
+    {
+      "url": "https://app.notion.com/4297b9c99c5681cab8a0caceac7df98d",
+      "Track ID": "comedy-midnight-gospel-trailer-after-comedy-sassy-behind-the-scenes",
+      "Sequence": 38,
+      "Duration Seconds": 144.34,
+      "Deployment": "Production",
+      "Review Status": "Approved"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "verifiedAt": "2026-12-02T05:04:55.306123+11:00",
+  "approvedWebsiteCommit": "1a5946dd642e8a12f972f5ac320702305aca941d",
+  "deploymentScopeCommit": "f7ed20557b8649e8ed9c9bf45410ccec7f86a265",
+  "previousProductionCommit": "7746a50df9b442ac7234db63833cd78625995a69",
+  "panthurWorkflow": "./deploy-panthurlive.sh iam-navigation",
+  "publishedFiles": [
+    "i  a m/adaptive-environment-television.css",
+    "i  a m/adaptive-environment-television.html",
+    "i  a m/adaptive-environment-television.js",
+    "i  a m/broadcast-clock-v1.js",
+    "i  a m/broadcast-schedule-v1.json",
+    "i  a m/comedy-channel-v1.js",
+    "i  a m/index-alt.html",
+    "i  a m/index.html",
+    "i  a m/program.html",
+    "i  a m/programme-catalogue-v1.js",
+    "i  a m/programme-guide.js",
+    "i  a m/realtime-voice-assistant.js",
+    "i  a m/universal-one-programme-guide-v1.txt",
+    "i  a m/universal-one-programme-sources-v1.json",
+    "iam/program/index.html",
+    "iam/tv/index.html"
+  ],
+  "workerBefore": {
+    "id": "c6e59c1a-7da0-4854-9171-14e0c0ddee6d",
+    "created_on": "2026-08-31T12:51:15.467261Z",
+    "versions": [
+      {
+        "version_id": "20005ca3-1eeb-4238-9d0f-d9903c3a7939",
+        "percentage": 100
+      }
+    ]
+  },
+  "workerAfter": {
+    "id": "7e8d3494-aac4-482a-9093-88831b23fb8e",
+    "created_on": "2026-12-01T17:57:37.107589Z",
+    "versions": [
+      {
+        "version_id": "c9748fd8-9bdc-4719-89f1-21e7814cb493",
+        "percentage": 100
+      }
+    ]
+  },
+  "websiteSourceChangedDuringPromotion": false
+}
