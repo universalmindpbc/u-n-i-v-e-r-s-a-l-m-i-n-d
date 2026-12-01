@@ -12,6 +12,9 @@ const trackSandbox = { window: {} };
 vm.runInNewContext(await fs.readFile(path.join(iam, "music-track-catalogue-v1.js"), "utf8"), trackSandbox);
 const tracks = new Map(trackSandbox.window.IAMTrackCatalogue.tracks.map((track) => [track.id, track]));
 const radioTensor = JSON.parse(await fs.readFile(path.join(iam, "radio-station-tensor-notion-export-v1.0.json"), "utf8"));
+const programmeSandbox = { window: {} };
+vm.runInNewContext(await fs.readFile(path.join(iam, "programme-catalogue-v1.js"), "utf8"), programmeSandbox);
+const comedy = new Map(programmeSandbox.window.IAMProgrammeCatalogue.comedyProgrammes.map((item) => [item.id, item]));
 const stations = new Map(radioTensor.records.map((station) => [station.id, station]));
 
 const timeZones = {
@@ -26,7 +29,7 @@ const roomLabels = {
   "james-bondage": "james bondage",
   "safety-cushion": "safety cushion",
 };
-const formatLabels = { videos: "Videos", parties: "Parties", radio: "Radio" };
+const formatLabels = { videos: "Videos", parties: "Parties", radio: "Radio", comedy: "Comedy" };
 const notionRichText = (value) => String(value).replace(/[\\*~`$\[\]<>{}|^]/g, "\\$&");
 const cleanProperties = (properties) => Object.fromEntries(Object.entries(properties).filter(([, value]) => value !== null && value !== undefined && value !== ""));
 
@@ -80,7 +83,7 @@ function identityFor(entry) {
       title: station.display_title || station.title || entry.station_id,
     };
   }
-  const track = tracks.get(entry.track_id) || {};
+  const track = tracks.get(entry.track_id) || comedy.get(entry.track_id) || {};
   return {
     id: entry.track_id,
     artist: track.artist || "Universal Mind",
@@ -89,9 +92,11 @@ function identityFor(entry) {
 }
 
 const rows = [];
-for (const channel of schedule.channels.filter(({ format, internal }) => ["videos", "parties", "radio"].includes(format) && internal !== true)) {
+for (const channel of schedule.channels.filter(({ format, internal }) => ["videos", "parties", "radio", "comedy"].includes(format) && internal !== true)) {
   const roomId = channel.editorial_id || channel.id.replace(/^(video|party|radio)-/, "");
-  if (!roomLabels[roomId]) continue;
+  const isComedy = channel.format === "comedy";
+  const roomLabel = isComedy ? "Supporting" : roomLabels[roomId];
+  if (!roomLabel) continue;
   const epochMs = Date.parse(channel.epoch_utc || schedule.epoch_utc);
   let cursorSeconds = 0;
   channel.schedule.forEach((entry, index) => {
@@ -111,7 +116,7 @@ for (const channel of schedule.channels.filter(({ format, internal }) => ["video
       "Track ID": notionRichText(identity.id),
       "Media ID": notionRichText(identity.id),
       "Channel ID": notionRichText(channel.id),
-      "Music Room": roomLabels[roomId],
+      "Music Room": roomLabel,
       Format: formatLabels[channel.format],
       Sequence: index + 1,
       "Cycle Sequence": index + 1,
@@ -142,7 +147,7 @@ for (const channel of schedule.channels.filter(({ format, internal }) => ["video
       "Global Moment": notionRichText(context
         ? `Sydney ${context.sydney.daypart.toLowerCase()} / ${context.sydney.solar_phase} · Ibiza ${context.ibiza.daypart.toLowerCase()} / ${context.ibiza.solar_phase} · Los Angeles ${context.los_angeles.daypart.toLowerCase()} / ${context.los_angeles.solar_phase}`
         : `Exact ${channel.name} ${formatLabels[channel.format].toLowerCase()} cycle`),
-      "Transition Notes": notionRichText(transitionFor(sydneyPart)),
+      "Transition Notes": notionRichText(isComedy ? "Shared linear comedy clock. Join the current slot; play complete programmes in cycle order. The Midnight Gospel trailer plays once after Sassy Behind the Scenes, then the cycle returns to The Big Lez Show." : transitionFor(sydneyPart)),
       "Tensor Source": relation ? [relation] : null,
       "Review Status": "Ben reviewing",
       "Scheduler Ready": "__YES__",

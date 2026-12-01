@@ -590,6 +590,11 @@
   }
 
   function syncFromLiveBroadcast() {
+    const requestedMode = standalone ? new URLSearchParams(window.location.search).get("mode") : null;
+    if (MODES.includes(requestedMode)) {
+      activeMode = requestedMode;
+      return;
+    }
     if (document.body.classList.contains("television-comedy-active")) {
       activeMode = "comedy";
       activeRooms.comedy = "comedy-jarrad-wright";
@@ -816,7 +821,7 @@
   async function initialize() {
     document.body.dataset.programGuideState = "loading";
     const [scheduleResponse, catalogueResponse, stationsResponse] = await Promise.all([
-      fetch("broadcast-schedule-v1.json?v=broadcast-schedule-616a545d8da6", {
+      fetch("broadcast-schedule-v1.json?v=broadcast-schedule-8ac1add7f875", {
         cache: "no-store",
         credentials: "same-origin",
         headers: { Accept: "application/json" },

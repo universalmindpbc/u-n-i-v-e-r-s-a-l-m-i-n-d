@@ -127,16 +127,17 @@ assert.deepEqual(
     "Sassy the Sasquatch",
     "The Donny & Clarence Show · Episodes 1–6",
     "Sassy Behind the Scenes",
+    "The Midnight Gospel · Official Trailer",
   ],
 );
-assert.ok(comedyProgrammes.every((programme) => programme.artist === "Jarrad Wright"));
+assert.ok(comedyProgrammes.slice(0, 7).every((programme) => programme.artist === "Jarrad Wright"));
 assert.deepEqual(Array.from(comedyProgrammes[0].segments, (segment) => segment.title), ["Season 1", "Season 2", "Season 3", "Season 4"]);
 assert.deepEqual(Array.from(comedyProgrammes[1].segments, (segment) => segment.title), ["Yeah Nah Yeah", "FTC", "Anotha Day Anotha Dolla", "Ding Dong Delli", "Lantana Bush"]);
 assert.deepEqual(Array.from(comedyProgrammes[5].segments, (segment) => segment.title), ["Prankz", "Thunda", "Put Em Up", "Fore", "Grit Mailman", "Sugar Glider"]);
-assert.doesNotMatch(programmeCatalogueSource, /midnight-gospel/i);
-assert.match(guide, /The Midnight Gospel trailer” is a separately uploaded/);
+assert.equal(comedyProgrammes[7].id, "comedy-midnight-gospel-trailer");
+assert.match(guide, /The Midnight Gospel trailer” is a 2 minute 24 second trailer scheduled as item eight/);
 assert.match(guide, /series was created by Pendleton Ward and Duncan Trussell and animated by Titmouse/);
-assert.match(guide, /deliberately not in the current Comedy live wheel/);
+assert.match(guide, /once per full rotation/);
 assert.match(guide, /Netflix is the distributor\/platform named by the official trailer source, not the creator/);
 
 const expectedEditorial = new Map([

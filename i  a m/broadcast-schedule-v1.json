@@ -6572,8 +6572,8 @@
       "energy_id": "social-uplift",
       "editorial_id": "jarrad-wright-multiverse",
       "name": "Comedy",
-      "descriptor": "Jarrad Wright multiverse",
-      "description": "The Big Lez Show · Mike Nolan · Sassy the Sasquatch · Donny & Clarence",
+      "descriptor": "Jarrad Wright · The Midnight Gospel",
+      "description": "The Big Lez Show · Mike Nolan · Sassy the Sasquatch · Donny & Clarence · The Midnight Gospel trailer",
       "schedule": [
         {
           "track_id": "comedy-big-lez-show",
@@ -6602,6 +6602,10 @@
         {
           "track_id": "comedy-sassy-behind-the-scenes",
           "duration_seconds": 611.54
+        },
+        {
+          "track_id": "comedy-midnight-gospel-trailer",
+          "duration_seconds": 144.34
         }
       ]
     }

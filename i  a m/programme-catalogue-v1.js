@@ -66,6 +66,13 @@
       fileName: "Behind the Scenes of SASSY THE SASQUATCH.mp4",
       durationSeconds: 611.54,
     },
+    {
+      id: "comedy-midnight-gospel-trailer",
+      title: "The Midnight Gospel · Official Trailer",
+      artist: "Pendleton Ward & Duncan Trussell",
+      fileName: "The Midnight Gospel _ Official Trailer _ Netflix.mp4",
+      durationSeconds: 144.34,
+    },
   ];
 
   const sexEdEpisodes = [

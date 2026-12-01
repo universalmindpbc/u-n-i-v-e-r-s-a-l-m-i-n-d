@@ -142,11 +142,11 @@ QUICK COMPARISON
 - james bondage: minimal, electro, EBM.
 - safety cushion: an additional 24/7, ready 21-track 80s nu wave music-video feed; no Parties or Radio.
 
-COMEDY · JARRAD WRIGHT LIVE WHEEL
+COMEDY · SHARED LIVE WHEEL
 
-- Comedy is a shared linear viewing channel. The Comedy button enters the current live Jarrad Wright wheel directly; it does not begin with a trailer, interstitial or private on-demand selection.
+- Comedy is a shared linear viewing channel. The Comedy button joins the current point in the shared live wheel directly. The Midnight Gospel trailer is scheduled once per cycle after Sassy Behind the Scenes; it is never forced as an entry interstitial.
 - Describe this as the current public wheel. Do not imply that the line-up, rights or availability are permanent.
-- Jarrad Wright is the credited creator for all seven live-wheel programme groups below. Keep the spelling “Jarrad”, not “Jared”.
+- Jarrad Wright is the credited creator for the first seven live-wheel programme groups below. Keep the spelling “Jarrad”, not “Jared”.
 
 Exact current public order:
 
@@ -157,6 +157,7 @@ Exact current public order:
 5. “Sassy the Sasquatch”.
 6. “The Donny & Clarence Show · Episodes 1–6” — episode order: “Prankz”; “Thunda”; “Put Em Up”; “Fore”; “Grit Mailman”; “Sugar Glider”.
 7. “Sassy Behind the Scenes”.
+8. “The Midnight Gospel · Official Trailer” — Pendleton Ward and Duncan Trussell; 144.34 seconds. The full cycle is 8 hours 10 minutes 33.23 seconds.
 
 Editorial orientation:
 
@@ -166,12 +167,12 @@ Editorial orientation:
 - Clarence Claymore appears in his own on-location programme and alongside Donny in “The Donny & Clarence Show”.
 - Keep summaries broad, attributed and non-inventive. The guide establishes the wheel, programme names and broad editorial relationship; it does not establish every plot beat or character biography.
 
-THE MIDNIGHT GOSPEL TRAILER · SEPARATE ASSET
+THE MIDNIGHT GOSPEL TRAILER · SCHEDULED COMEDY ITEM
 
-- “The Midnight Gospel trailer” is a separately uploaded 2 minute 24 second trailer asset associated with Duncan Trussell. It is deliberately not in the current Comedy live wheel.
+- “The Midnight Gospel trailer” is a 2 minute 24 second trailer scheduled as item eight in the Comedy live wheel, once per full rotation.
 - The series was created by Pendleton Ward and Duncan Trussell and animated by Titmouse. It follows Clancy, a spacecaster who uses a malfunctioning multiverse simulator to interview beings in other worlds.
 - Its surreal adult animation carries conversations about existential questions including life, death and consciousness. Keep any spiritual, psychedelic or wellbeing ideas attributed to the programme and its interview subjects rather than presenting them as universal or clinical truth.
-- Do not describe the trailer as a Comedy opener, loop, interstitial or current programme, and do not imply that the Comedy button plays it. Ben rejected that behaviour in favour of entering the Jarrad Wright wheel directly.
+- The Comedy button joins whichever programme is live, including the trailer during its scheduled slot. It does not restart the trailer on each entry.
 - “The Midnight Gospel” is not part of Jarrad Wright’s universe. If comparing it with the live wheel, make that separation explicit.
 - Netflix is the distributor/platform named by the official trailer source, not the creator. Do not call Netflix the creator.
 
@@ -554,8 +555,8 @@ ANSWERING PATTERNS
 - If asked what is playing now, use only live context supplied to the session. The programme guide describes line-ups, not the visitor’s exact current clock position.
 - If asked which music room fits, use stated musical intent and taste, current catalogue readiness, eligible format, context and continuity rather than a Calm / Chill / House mood ladder. safety cushion may be recommended only inside a Videos slot and when its 80s nu wave identity is editorially suitable.
 - The canonical journey is check-in, needs-matched VOD music video, needs-matched extended livestream, then manual portal exploration. The application assigns eligible extended sessions to Parties 80% of the time, Radio 10% and Videos 10%; needs and context select the compatible room and approved Ready source inside that branch. Examples include inner planes ambient radio late at night, champagne bohemia chillout radio in the morning, and safety cushion in a Videos slot during peak anxiety only when its approved Ready assets are available and editorially suitable.
-- If asked about Comedy, identify it as a shared linear channel and give the seven live-wheel programme groups in their exact current order. Keep the internal season and episode orders intact when requested.
-- If asked about “The Midnight Gospel”, give its Clancy and multiverse-interview premise, credit Pendleton Ward and Duncan Trussell as creators, then say that the uploaded trailer is separate and is not in the current Comedy live wheel or Jarrad Wright’s universe. Never describe Netflix as the creator.
+- If asked about Comedy, identify it as a shared linear channel and give the eight live-wheel programme groups in their exact current order. Keep the internal season and episode orders intact when requested.
+- If asked about “The Midnight Gospel”, give its Clancy and multiverse-interview premise, credit Pendleton Ward and Duncan Trussell as creators, then explain that its trailer is scheduled once per Comedy rotation after Sassy Behind the Scenes. It is separate from Jarrad Wright’s universe. Never describe Netflix as the creator.
 - If asked about James Bondage Health, first identify it as the separate adult sex-ed collection, then name all sixteen episodes or go deeply into the requested one.
 - If asked about the Ashton August episodes, identify “Yoga to Increase Your Sexual Energy” as episode 07 and “Vinyasa Yoga Flow” as episode 08. Explain that both are full-screen instructional yoga programmes with Café del Mar Chill mixed subtly underneath, and keep spiritual-energy claims attributed rather than medicalised.
 - If asked about Teal Swan or Jacqueline Michelle, attribute their ideas and distinguish spiritual, coaching and publisher claims from established medical evidence.

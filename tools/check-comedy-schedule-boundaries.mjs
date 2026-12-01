@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const root = new URL('../', import.meta.url);
+const read = name => fs.readFileSync(new URL('i%20%20a%20m/' + name, root), 'utf8');
+const element = { addEventListener() {} };
+let now = 0;
+const window = { location: {search: ''}, dispatchEvent() {}, IAMBroadcastClock: { nowMs: () => now } };
+const sandbox = {window, document: {querySelector: () => element}, URLSearchParams, CustomEvent: class {} };
+for (const name of ['programme-catalogue-v1.js', 'cloudflare-stream-catalogue.js', 'comedy-channel-v1.js']) vm.runInNewContext(read(name), sandbox);
+const catalogue = window.IAMProgrammeCatalogue;
+const epoch = Date.parse(catalogue.comedyEpochUtc);
+const state = seconds => { now = epoch + seconds * 1000; return window.IAMComedyChannel.getState(); };
+assert.equal(state(29288.88).programme.id, 'comedy-sassy-behind-the-scenes');
+assert.equal(state(29288.891).programme.id, 'comedy-midnight-gospel-trailer');
+assert.ok(Math.abs(state(29298.89).segmentOffset - 10) < .002);
+assert.equal(state(29433.22).programme.id, 'comedy-midnight-gospel-trailer');
+assert.equal(state(29433.231).programme.id, 'comedy-big-lez-show');
+for (const cycle of [0, 1, 7, 100]) {
+ const result = state(cycle * 29433.23 + 29298.89);
+ assert.equal(result.programme.id, 'comedy-midnight-gospel-trailer');
+ assert.ok(Math.abs(result.segmentOffset - 10) < .002);
+ const card = window.IAMComedyChannel.programmeItems()[0];
+ assert.equal(card.unavailable, false);
+ assert.match(card.thumbnailUrl, /34acf7465e8ca30e8d7e2e4d39ca9f67/);
+ assert.equal(card.artist, 'Pendleton Ward & Duncan Trussell');
+}
+assert.equal(state(120).programme.id, 'comedy-big-lez-show');
+assert.equal(state(120).segmentOffset, 120);
+console.log('Comedy runtime boundaries passed: predecessor → trailer → cycle wrap, four rotations, correct media/card, and direct clock entry.');

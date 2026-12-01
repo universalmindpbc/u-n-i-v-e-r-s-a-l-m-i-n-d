@@ -1,0 +1,47 @@
+[
+  {
+    "test": "check-portal-navigation.mjs",
+    "exitCode": 0,
+    "output": "{\"passed\":true,\"legacyRoutes\":14,\"chapterChecks\":29,\"orderedMaps\":3,\"retainedParentHistory\":true}\n"
+  },
+  {
+    "test": "check-comedy-sex-ed-programme.mjs",
+    "exitCode": 0,
+    "output": "Comedy and Sex Ed programme sequence, presentation, and navigation checks passed.\n"
+  },
+  {
+    "test": "check-comedy-schedule-boundaries.mjs",
+    "exitCode": 0,
+    "output": "Comedy runtime boundaries passed: predecessor \u2192 trailer \u2192 cycle wrap, four rotations, correct media/card, and direct clock entry.\n"
+  },
+  {
+    "test": "check-comedy-sex-ed-player-contract.mjs",
+    "exitCode": 0,
+    "output": "Comedy canonical player and on-demand Sex-Ed contracts passed.\n"
+  },
+  {
+    "test": "check-comedy-sound-masking.mjs",
+    "exitCode": 0,
+    "output": "Comedy sound masking checks passed: both routes use 0.11, dynamic Quantum masking remains active, and 77/77/86 plus adaptive profile allocations are unchanged.\n"
+  },
+  {
+    "test": "check-universal-programme.mjs",
+    "exitCode": 0,
+    "output": "Universal programme checks passed: 32 programmes \u00d7 four complete contextual rotations, 246 runtime rows, 256 Notion control rows, 21/21 new Tensor relations, and two explicit safety cushion coverage gaps.\n"
+  },
+  {
+    "test": "check-universal-one-programme-guide.mjs",
+    "exitCode": 0,
+    "output": "Universal One programme guide checks passed.\n"
+  },
+  {
+    "test": "check-programme-catalogue-release.mjs",
+    "exitCode": 0,
+    "output": "Programme catalogue release checks passed: Notion/Tensor 25/25, exact routes, 18 live Rave cues, Bloom wallet recovery, and the complete 128-slot modul8 infinity cycle.\n"
+  },
+  {
+    "test": "check-broadcast-clock.mjs",
+    "exitCode": 0,
+    "output": "Broadcast clock preflight passed: five canonical music rooms use buffered, clock-aligned video handoffs; Safety Cushion has one ready 21-track Videos feed and no Parties or Radio.\n"
+  }
+]

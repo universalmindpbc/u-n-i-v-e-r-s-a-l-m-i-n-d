@@ -27,12 +27,12 @@
         "https://biglezshowofficial.weebly.com/",
         "https://www.abc.net.au/news/2018-02-17/big-lez-show-mike-nolan-jarrad-wright-australian-animation/9457130"
       ],
-      "coverage_note": "The current live wheel contains seven Jarrad Wright programme groups. The separately uploaded Midnight Gospel trailer is deliberately excluded from that wheel."
+      "coverage_note": "The current live wheel contains seven Jarrad Wright programme groups followed by The Midnight Gospel official trailer, once per complete rotation."
     },
     {
       "id": "midnight-gospel-trailer",
       "title": "The Midnight Gospel trailer",
-      "source_type": "separate_uploaded_asset_and_official_title_page",
+      "source_type": "scheduled_uploaded_asset_and_official_title_page",
       "url": "https://www.netflix.com/title/80987903",
       "companion_source": "https://media.netflix.com/en/only-on-netflix/80987903",
       "cloudflare_uid": "34acf7465e8ca30e8d7e2e4d39ca9f67",
@@ -40,9 +40,9 @@
       "associated_creator": "Duncan Trussell",
       "series_creators": ["Pendleton Ward", "Duncan Trussell"],
       "animation_studio": "Titmouse",
-      "current_comedy_wheel": false,
+      "current_comedy_wheel": true,
       "verified": true,
-      "coverage_note": "Do not call Netflix the creator or describe this asset as a Comedy opener, loop, interstitial or current live-wheel programme."
+      "coverage_note": "Scheduled as Comedy item eight after Sassy Behind the Scenes; 144.34 seconds once per 29433.23-second cycle. Direct entry joins the shared clock without a forced trailer. Credit Pendleton Ward and Duncan Trussell as creators, Netflix as distributor."
     },
     {
       "id": "programme-2026-07-30",

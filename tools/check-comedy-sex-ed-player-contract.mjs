@@ -21,7 +21,7 @@ for (const html of [index, program]) {
 assert.match(guideCss, /\.program-panel__header[\s\S]{0,160}grid-template-columns: minmax\(360px, 1fr\) auto auto 34px/);
 assert.match(guideCss, /\.program-destination-switcher[\s\S]{0,180}justify-self: end/);
 assert.match(guide, /const MODES = \["videos", "parties", "radio", "comedy"\]/);
-assert.match(guide, /function openSexEdCatalogue\(event\)[\s\S]{0,500}window\.IAMSexEdProgramme\?\.openShelf\?\.\(\)/);
+assert.match(guide, /function openSexEdCatalogue\(event\)[\s\S]{0,500}\(television \|\| window\)\.IAMSexEdProgramme\?\.openShelf\?\.\(\)/);
 assert.match(guide, /window\.location\.assign\("index\.html\?sexEd=1"\)/);
 assert.doesNotMatch(guide, /activeMode === "sex-ed"|sexEdEpisode=/);
 
