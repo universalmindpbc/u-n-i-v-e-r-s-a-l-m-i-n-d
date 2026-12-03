@@ -1,0 +1,17 @@
+{
+  "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+  "observedAt": "2026-12-04T05:32:44+11:00",
+  "crawler": "Google Inspection Tool smartphone",
+  "liveResult": "URL is available to Google",
+  "crawlAllowed": true,
+  "fetch": "Successful",
+  "indexingAllowed": true,
+  "userDeclaredCanonical": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+  "indexingRequestAccepted": true,
+  "indexedCopyBeforeLiveTest": {
+    "lastCrawl": "2026-12-04T02:40:33+11:00",
+    "canonical": "https://universalmind.tv/informatics/research/",
+    "reason": "Alternative page with proper canonical tag"
+  },
+  "limit": "Priority crawl request accepted; refreshed Google indexing is pending."
+}

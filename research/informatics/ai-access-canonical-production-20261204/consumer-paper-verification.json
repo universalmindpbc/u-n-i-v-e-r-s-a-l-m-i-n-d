@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "chatgpt": 8,
+  "gemini": 2,
+  "approvedSource": "6230efccd52f02239b19ddf96d314d9906b476a8",
+  "checks": [
+    {
+      "collection": "sound",
+      "chapter": 1,
+      "titleReturned": "The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Postdeployment Stress",
+      "recordId": "pmid-28544507",
+      "sourceTitle": "The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Postdeployment Stress",
+      "returnedPaperTrustScore": 3,
+      "sourcePaperTrustScore": 3,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "collection": "sound",
+      "chapter": 1,
+      "titleReturned": "Auditory driving of the autonomic nervous system: Listening to theta-frequency binaural beats post-exercise increases parasympathetic activation and sympathetic withdrawal",
+      "recordId": "pmid-25452734",
+      "sourceTitle": "Auditory driving of the autonomic nervous system: Listening to theta-frequency binaural beats post-exercise increases parasympathetic activation and sympathetic withdrawal",
+      "returnedPaperTrustScore": 3,
+      "sourcePaperTrustScore": 3,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "collection": "language",
+      "chapter": 1,
+      "titleReturned": "Effects of a Randomized Controlled Trial of Transcendental Meditation on Components of the Metabolic Syndrome in Subjects With Coronary Heart Disease",
+      "recordId": "pmid-16772250",
+      "sourceTitle": "Effects of a Randomized Controlled Trial of Transcendental Meditation on Components of the Metabolic Syndrome in Subjects With Coronary Heart Disease",
+      "returnedPaperTrustScore": 2,
+      "sourcePaperTrustScore": 2,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "collection": "language",
+      "chapter": 1,
+      "titleReturned": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+      "recordId": "pmid-23149426",
+      "sourceTitle": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+      "returnedPaperTrustScore": 2,
+      "sourcePaperTrustScore": 2,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "collection": "general",
+      "chapter": 1,
+      "titleReturned": "Maternal DRD2, SLC6A3, and OXTR genotypes as potential moderators of the relation between maternal history of care and maternal cortisol secretion in the context of mother-infant separation",
+      "recordId": "pmid-28890000",
+      "sourceTitle": "Maternal DRD2, SLC6A3, and OXTR genotypes as potential moderators of the relation between maternal history of care and maternal cortisol secretion in the context of mother-infant separation",
+      "returnedPaperTrustScore": 1,
+      "sourcePaperTrustScore": 1,
+      "passed": true,
+      "providers": [
+        "ChatGPT",
+        "Gemini"
+      ]
+    },
+    {
+      "collection": "general",
+      "chapter": 1,
+      "titleReturned": "Oxytocin receptor gene rs53576 polymorphism modulates oxytocin–dopamine interaction and neuroticism traits—A SPECT study",
+      "recordId": "pmid-25001970",
+      "sourceTitle": "Oxytocin receptor gene rs53576 polymorphism modulates oxytocin–dopamine interaction and neuroticism traits—A SPECT study",
+      "returnedPaperTrustScore": 1,
+      "sourcePaperTrustScore": 1,
+      "passed": true,
+      "providers": [
+        "ChatGPT",
+        "Gemini"
+      ]
+    },
+    {
+      "collection": "vision",
+      "chapter": 1,
+      "titleReturned": "Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients",
+      "recordId": "pmid-30858808",
+      "sourceTitle": "Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients.",
+      "returnedPaperTrustScore": 1,
+      "sourcePaperTrustScore": 1,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "collection": "vision",
+      "chapter": 1,
+      "titleReturned": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial",
+      "recordId": "pmid-30186192",
+      "sourceTitle": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial.",
+      "returnedPaperTrustScore": 2,
+      "sourcePaperTrustScore": 2,
+      "passed": true,
+      "providers": [
+        "ChatGPT"
+      ]
+    }
+  ]
+}

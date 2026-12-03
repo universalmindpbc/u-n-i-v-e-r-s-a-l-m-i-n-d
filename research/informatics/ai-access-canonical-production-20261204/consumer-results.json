@@ -1,0 +1,80 @@
+{
+  "observedAt": "2026-12-04T05:40:31.442921+11:00",
+  "mode": "Consumer chat UI, ordinary web/search; no agent mode, source uploads, connectors, deep research or pasted paper content. Public URLs and questions only.",
+  "rootPrompt": "Read https://universalmind.tv/informatics/research/ using your normal chat web access. List every research collection, its chapter count and chapter titles. Then open one chapter from each collection and report two publication titles with their individual paper Trust Factors. Explain how paper and chapter Trust Factors differ. Cite the exact pages you used. Distinguish content retrieved from the supplied page from search snippets or memory, and report any access failure explicitly.",
+  "directChapterURLs": [
+    "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+    "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+    "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+    "https://universalmind.tv/informatics/research/?collection=general&chapter=1"
+  ],
+  "scope": "All collection names/counts/titles plus two papers from the first chapter of each collection. This does not test retrieval of every paper in every chat provider.",
+  "ChatGPT": {
+    "surface": "guest web chat",
+    "conversation": "https://chatgpt.com/uc/6b11b719-a3c4-83ea-ad3e-c90cdbae778d",
+    "result": "passed_sample",
+    "collections": 4,
+    "chapterTitles": 37,
+    "chapterCounts": {
+      "sound": 8,
+      "language": 7,
+      "general": 14,
+      "vision": 8
+    },
+    "chaptersRetrieved": 4,
+    "paperTitlesAndScoresVerified": 8,
+    "chapterTrustScoresVerified": {
+      "sound": 3,
+      "language": 3,
+      "general": 3,
+      "vision": 2
+    },
+    "trustDistinction": "Returned individual study-design classification and chapter threshold of three distinct qualifying studies.",
+    "provenance": "Cited root and all four exact chapter pages; reported direct retrieval. Answer checked against committed website data."
+  },
+  "Gemini": {
+    "surface": "signed-in Gemini web; Auto/Chat; Task off; content apps unused",
+    "conversation": "https://gemini.google.com/app/11f432d463e1b5ed",
+    "result": "partial",
+    "rootInventory": {
+      "collections": 4,
+      "chapterTitles": 37,
+      "countsCorrect": true
+    },
+    "rootResponseLimitation": "Reported unresolved placeholder chapter links in its extracted summary.",
+    "directChapterResult": {
+      "general": "Two correct paper titles and scores (1/3 each), verified against committed data.",
+      "sound": "Provider reported URL_FETCH_STATUS_MISC_ERROR",
+      "vision": "Provider reported URL_FETCH_STATUS_MISC_ERROR",
+      "language": "Provider reported URL_FETCH_STATUS_MISC_ERROR"
+    },
+    "readableFallbacks": {
+      "https://universalmind.tv/informatics/read/research/sound/1.html": "Provider reported URL_FETCH_STATUS_MISC_ERROR",
+      "https://universalmind.tv/informatics/read/research/vision/1.html": "Provider reported URL_FETCH_STATUS_MISC_ERROR",
+      "https://universalmind.tv/informatics/read/research/language/1.html": "Provider reported URL_FETCH_STATUS_MISC_ERROR"
+    },
+    "limit": "Status names are provider response claims, not an independently exposed provider fetch trace."
+  },
+  "GoogleAIMode": {
+    "surface": "signed-in Google AI Mode web; native iPhone Google Search app not operated",
+    "result": "partial_insufficient_paper_evidence",
+    "rootResponse": "Returned four collection counts; omitted all requested chapter titles and papers. Claimed indexing limitations without authoritative evidence.",
+    "directChapterResponse": "Returned four correct chapter titles; claimed four successful retrievals but omitted all eight requested publication titles and Trust Factors.",
+    "limit": "No paper-level pass; private retrieval behavior and cause are unverified."
+  },
+  "Perplexity": {
+    "surface": "guest; Search on, Computer off",
+    "result": "blocked_by_signup",
+    "conversation": "https://www.perplexity.ai/session/6ea1a11b-e0ea-476e-b432-7b3843ec4bb4",
+    "detail": "Submitting the public root prompt opened a signup gate before any answer. No account created. This is not evidence of a website fetch failure."
+  },
+  "Claude": {
+    "result": "not_retested_this_release",
+    "priorResult": "Security verification prevented prior consumer QA."
+  },
+  "Grok": {
+    "result": "not_retested_this_release",
+    "priorResult": "Guest signup gate prevented prior consumer QA."
+  },
+  "overall": "Website deployment and canonical checks pass. ChatGPT sample passes. Cross-chatbot access is partial; universal reliability and refreshed search indexing remain unverified."
+}

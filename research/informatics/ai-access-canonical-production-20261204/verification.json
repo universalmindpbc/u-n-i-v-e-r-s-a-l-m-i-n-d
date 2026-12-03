@@ -1,0 +1,55 @@
+{
+  "approvedStagingCommit": "6230efccd52f02239b19ddf96d314d9906b476a8",
+  "runtimeVersion": "f469034e4158",
+  "authorization": "Ben explicitly requested production deployment and QA in the current message.",
+  "deployment": {
+    "method": "Existing deploy-panthurlive.sh research-routing through Panthur FTP",
+    "assets": 21,
+    "result": "passed"
+  },
+  "qa": {
+    "canonicalUnitTests": {
+      "chapterRoutes": 37,
+      "uniqueRecordRoutes": 1621,
+      "collectionRoutes": 4,
+      "result": "passed"
+    },
+    "portalNavigation": {
+      "legacyRoutes": 14,
+      "chapters": 29,
+      "maps": 3,
+      "parentHistory": "passed",
+      "result": "passed"
+    },
+    "productionBrowser": {
+      "chapters": 37,
+      "mobileNavigationJourneys": 4,
+      "errors": 0,
+      "audioMutedAtProcessLaunch": true,
+      "allBrowserPagesClosed": true,
+      "result": "passed"
+    },
+    "productionAssets": {
+      "http200": 21,
+      "javascriptBytesMatchApprovedSource": true,
+      "htmlRuntimeTokenVerified": 19,
+      "note": "HTML is served through the existing dynamic renderer; raw response hashes differ from static source files."
+    },
+    "supportRoutes": {
+      "http200": 18
+    },
+    "googleLiveCrawl": {
+      "correctChapterCanonical": true,
+      "indexingRequestAccepted": true,
+      "freshIndexPublication": "pending"
+    },
+    "consumerChat": "See consumer-results.json for sampled pass, partial and blocked outcomes."
+  },
+  "productionSourceChangeScope": "Previously approved route metadata correction and cache keys only; no new website source edits in this release.",
+  "limitations": [
+    "Consumer chat tests sample four chapters, not every paper.",
+    "Google AI Mode web was tested; the native iPhone app was not operated.",
+    "No claim of universal cross-chatbot retrieval.",
+    "No OpenAI API code was changed; this QA does not represent a new embedded API workflow test."
+  ]
+}

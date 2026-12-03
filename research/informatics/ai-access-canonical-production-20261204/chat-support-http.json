@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "count": 18,
+  "limit": "Ordinary HTTP checks do not prove a private provider fetch succeeded.",
+  "results": [
+    {
+      "url": "https://universalmind.tv/informatics/connect/",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 44765,
+      "sha256": "cad6e13c86878ec26eb051b04d863d49d0c00f8d3490ae655679a602d754d234"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 9517,
+      "sha256": "fe847796fa7313fd952d118060d77b30fc5a9266eed6032a21a15b12ebaeeb9d"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/research/index.html",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 21782,
+      "sha256": "eefa39746e15b3492f3d4813ad443137ff5daf12aaed3c1c4646ee7098bbcce8"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/research/sound/1.html",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 180523,
+      "sha256": "5d0396338e352fb8fa1e464ccd6f7c21fa6d8e96ca14f639df8d74e4deefe731"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/research/vision/1.html",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 155392,
+      "sha256": "9c37e3b11df12b07b0f4b321c2ea009222a25891281824df1da33b7f45ec8343"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/research/language/1.html",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 188044,
+      "sha256": "baedc8981726d5c970aa58a9af287050fcfbc8155761dad64b14af23dba39770"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/sound/1.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 635988,
+      "sha256": "d883f4f46b3cee0250a7555d5de8915590af38d44f4dc11c71809da87671856c",
+      "recordCount": 79
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/sound/1.csv",
+      "status": 200,
+      "contentType": "text/csv",
+      "bytes": 719438,
+      "sha256": "1be8fbdb857d49b9ac56a7258025abd9bdb071e4e98d3188a0160fe8002d513c"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/sound/1.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 88990,
+      "sha256": "46f214865c5f41b99bdfe23ba21af9b7e7fa6a58b3814b2ebe128f6df0971ea9"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/vision/1.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 716928,
+      "sha256": "5650e3046876302cd7275a2204d812a66a39f1d2b2036d99e87a6cd2238489be",
+      "recordCount": 53
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/vision/1.csv",
+      "status": 200,
+      "contentType": "text/csv",
+      "bytes": 797920,
+      "sha256": "5b4e045593687f599587876aecd02eb54162caa72d30406d5b455a171ea1c8f9"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/vision/1.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 76162,
+      "sha256": "3f0dc231181141a5717160ff7845d649f40329ca46fa6c0e1af7023d88bca9ad"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/language/1.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 736018,
+      "sha256": "9511bf445294cbbb2230ba6f61ab050af09a50623bf7cf672211f1561d7333de",
+      "recordCount": 94
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/language/1.csv",
+      "status": 200,
+      "contentType": "text/csv",
+      "bytes": 830043,
+      "sha256": "62dfbef5235ebbe84cebd34f5bcb1d8a98761b1a452ea71f4c411151e1f0f7f9"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/language/1.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 81379,
+      "sha256": "fc21e0ab3489db3aada424763aab995b1b7f65b953b8fc3d390f7db53f54a89e"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/general/1.json",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 345130,
+      "sha256": "21885a5c2e69879638b4b405b92fa81e0756f4926162cc281039f1c5d472e126",
+      "recordCount": 48
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/general/1.csv",
+      "status": 200,
+      "contentType": "text/csv",
+      "bytes": 388174,
+      "sha256": "406ce460dc4ea6d8c655f8f95ffca663f28a59d1b87317136ef8e2232192dc89"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/general/1.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 32385,
+      "sha256": "1bb55938e4b43be35b893302745e887a80e3302b6878d0d7ad32c01b9e89442a"
+    }
+  ]
+}
