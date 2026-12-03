@@ -1,0 +1,58 @@
+[
+  {
+    "collection": "sound",
+    "id": "pmid-28544507",
+    "title": "The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Postdeployment Stress",
+    "expected_score": 3,
+    "matched": true
+  },
+  {
+    "collection": "sound",
+    "id": "pmid-25452734",
+    "title": "Auditory driving of the autonomic nervous system: Listening to theta-frequency binaural beats post-exercise increases parasympathetic activation and sympathetic withdrawal",
+    "expected_score": 3,
+    "matched": true
+  },
+  {
+    "collection": "language",
+    "id": "pmid-16772250",
+    "title": "Effects of a Randomized Controlled Trial of Transcendental Meditation on Components of the Metabolic Syndrome in Subjects With Coronary Heart Disease",
+    "expected_score": 2,
+    "matched": true
+  },
+  {
+    "collection": "language",
+    "id": "pmid-23149426",
+    "title": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+    "expected_score": 2,
+    "matched": true
+  },
+  {
+    "collection": "general",
+    "id": "pmid-28890000",
+    "title": "Maternal DRD2, SLC6A3, and OXTR genotypes as potential moderators of the relation between maternal history of care and maternal cortisol secretion in the context of mother-infant separation",
+    "expected_score": 1,
+    "matched": true
+  },
+  {
+    "collection": "general",
+    "id": "pmid-25001970",
+    "title": "Oxytocin receptor gene rs53576 polymorphism modulates oxytocin\u2013dopamine interaction and neuroticism traits\u2014A SPECT study",
+    "expected_score": 1,
+    "matched": true
+  },
+  {
+    "collection": "vision",
+    "id": "pmid-30858808",
+    "title": "Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients.",
+    "expected_score": 1,
+    "matched": true
+  },
+  {
+    "collection": "vision",
+    "id": "pmid-30186192",
+    "title": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial.",
+    "expected_score": 2,
+    "matched": true
+  }
+]

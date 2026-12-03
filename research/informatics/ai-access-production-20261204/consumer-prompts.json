@@ -1,0 +1,9 @@
+{
+  "root_directory": "Read https://universalmind.tv/informatics/research/ using your normal chat web access. List every research collection, its chapter count and chapter titles. Then open one chapter from each collection and report two publication titles with their individual paper Trust Factors. Explain how paper and chapter Trust Factors differ. Cite the exact pages you used. Distinguish content retrieved from the supplied page from search snippets or memory, and report any access failure explicitly.",
+  "modes": {
+    "Google": "AI Mode web",
+    "Gemini": "Auto, Chat selected, Task off",
+    "Perplexity": "Search selected, Computer off"
+  },
+  "specific_chapters": "Read these four exact pages using ordinary chat web access: https://universalmind.tv/informatics/research/?collection=sound&chapter=1 , https://universalmind.tv/informatics/research/?collection=vision&chapter=1 , https://universalmind.tv/informatics/research/?collection=language&chapter=1 , https://universalmind.tv/informatics/research/?collection=general&chapter=1 . For each page, give its chapter title, two publication titles found there and their paper Trust Factors. Cite the page. Explicitly flag any page you failed to retrieve; use no guesses or substituted search snippets."
+}

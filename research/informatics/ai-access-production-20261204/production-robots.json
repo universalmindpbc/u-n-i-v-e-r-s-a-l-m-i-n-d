@@ -1,0 +1,56 @@
+{
+  "Googlebot": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "Google-Extended": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "Claude-User": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "Claude-SearchBot": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "ChatGPT-User": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "OAI-SearchBot": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "PerplexityBot": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "Perplexity-User": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  },
+  "Grok": {
+    "/informatics/research/": true,
+    "/informatics/research/?collection=sound&chapter=1": true,
+    "/informatics/read/": true,
+    "/informatics/exports/research/index.json": true
+  }
+}

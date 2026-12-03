@@ -1,0 +1,82 @@
+[
+  {
+    "collection": "sound",
+    "width": 1365,
+    "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+    "papers": 79,
+    "trustBadges": 62,
+    "heading": "Brain entrainment, sound and gene expression",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "vision",
+    "width": 1365,
+    "url": "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+    "papers": 56,
+    "trustBadges": 51,
+    "heading": "EMDR: PTSD and mental health",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "language",
+    "width": 1365,
+    "url": "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+    "papers": 95,
+    "trustBadges": 86,
+    "heading": "Mantra, mindfulness and molecular biology",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "general",
+    "width": 1365,
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=1",
+    "papers": 49,
+    "trustBadges": 37,
+    "heading": "Oxytocin pathways and social connection",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "sound",
+    "width": 390,
+    "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+    "papers": 79,
+    "trustBadges": 62,
+    "heading": "Brain entrainment, sound and gene expression",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "vision",
+    "width": 390,
+    "url": "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+    "papers": 56,
+    "trustBadges": 51,
+    "heading": "EMDR: PTSD and mental health",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "language",
+    "width": 390,
+    "url": "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+    "papers": 95,
+    "trustBadges": 86,
+    "heading": "Mantra, mindfulness and molecular biology",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "collection": "general",
+    "width": 390,
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=1",
+    "papers": 49,
+    "trustBadges": 37,
+    "heading": "Oxytocin pathways and social connection",
+    "overflow": false,
+    "errors": []
+  }
+]

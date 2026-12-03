@@ -1,0 +1,300 @@
+[
+  {
+    "agent": "qa",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain",
+      "Server": "cloudflare",
+      "CF-RAY": "a6438006688de7e5-SYD"
+    },
+    "canonical": [],
+    "robots": [],
+    "body_bytes": 901,
+    "error_excerpt": null
+  },
+  {
+    "agent": "qa",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a643800669d7be91-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/research/?collection=general&amp;chapter=14\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 360405,
+    "error_excerpt": null
+  },
+  {
+    "agent": "qa",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380066ef64c7b-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/read/research/general/14.html\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 326061,
+    "error_excerpt": null
+  },
+  {
+    "agent": "python",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a6438006cf4d4c7b-SYD"
+    },
+    "canonical": [],
+    "robots": [
+      "<meta name=\"robots\" content=\"noindex, nofollow\" />"
+    ],
+    "body_bytes": 7458,
+    "error_excerpt": "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" lang=\"en-US\">\n    <!--<![endif]-->\n    <head>\n        <title>Access denied | universalmind.tv used Cloudflare to res"
+  },
+  {
+    "agent": "python",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380070fb1e7e6-SYD"
+    },
+    "canonical": [],
+    "robots": [
+      "<meta name=\"robots\" content=\"noindex, nofollow\" />"
+    ],
+    "body_bytes": 7458,
+    "error_excerpt": "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" lang=\"en-US\">\n    <!--<![endif]-->\n    <head>\n        <title>Access denied | universalmind.tv used Cloudflare to res"
+  },
+  {
+    "agent": "python",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380071e0b334e-SYD"
+    },
+    "canonical": [],
+    "robots": [
+      "<meta name=\"robots\" content=\"noindex, nofollow\" />"
+    ],
+    "body_bytes": 7458,
+    "error_excerpt": "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" lang=\"en-US\">\n    <!--<![endif]-->\n    <head>\n        <title>Access denied | universalmind.tv used Cloudflare to res"
+  },
+  {
+    "agent": "perplexity_user",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380077cf1eff4-SYD"
+    },
+    "canonical": [],
+    "robots": [],
+    "body_bytes": 901,
+    "error_excerpt": null
+  },
+  {
+    "agent": "perplexity_user",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380077bb6164e-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/research/?collection=general&amp;chapter=14\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 360405,
+    "error_excerpt": null
+  },
+  {
+    "agent": "perplexity_user",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "CF-RAY": "a6438007e9efdb45-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/read/research/general/14.html\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 326061,
+    "error_excerpt": null
+  },
+  {
+    "agent": "perplexity_bot",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380082fb3cb69-SYD"
+    },
+    "canonical": [],
+    "robots": [],
+    "body_bytes": 901,
+    "error_excerpt": null
+  },
+  {
+    "agent": "perplexity_bot",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380088bf85bf4-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/research/?collection=general&amp;chapter=14\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 360405,
+    "error_excerpt": null
+  },
+  {
+    "agent": "perplexity_bot",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "CF-RAY": "a6438008ab7ac0f5-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/read/research/general/14.html\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 326061,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380094dadf426-SYD"
+    },
+    "canonical": [],
+    "robots": [],
+    "body_bytes": 901,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a64380095b805e4f-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/research/?collection=general&amp;chapter=14\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 360405,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "CF-RAY": "a6438009cb816a09-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/read/research/general/14.html\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 326061,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google_extended",
+    "url": "https://universalmind.tv/robots.txt",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain",
+      "Server": "cloudflare",
+      "CF-RAY": "a643800a0ec7322b-SYD"
+    },
+    "canonical": [],
+    "robots": [],
+    "body_bytes": 901,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google_extended",
+    "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "CF-RAY": "a643800a4fc514dc-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/research/?collection=general&amp;chapter=14\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 360405,
+    "error_excerpt": null
+  },
+  {
+    "agent": "google_extended",
+    "url": "https://universalmind.tv/informatics/read/research/general/14.html",
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "CF-RAY": "a643800a6b4ce7ec-SYD"
+    },
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://universalmind.tv/informatics/read/research/general/14.html\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow,max-snippet:-1\">"
+    ],
+    "body_bytes": 326061,
+    "error_excerpt": null
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "url": "https://universalmind.tv/informatics/research-sharing.css?v=20261203-2",
+      "status": 200
+    }
+  ],
+  "state": {
+    "readyState": "complete",
+    "links": [
+      "https://universalmind.tv/Informatics/style.css?v=ai-wiki-20261026-1",
+      "https://universalmind.tv/informatics/science.css?v=qrc-15",
+      "https://universalmind.tv/informatics/atlas.css?v=d89bcbd76042",
+      "https://universalmind.tv/informatics/music-measurement.css?v=1",
+      "https://universalmind.tv/informatics/vision-science.css?v=1",
+      "https://universalmind.tv/informatics/library-launcher.css?v=4",
+      "https://universalmind.tv/informatics/molecular-entry.css?v=2",
+      "https://universalmind.tv/informatics/page-markers.css?v=1",
+      "https://universalmind.tv/informatics/quantum-entry.css?v=1",
+      "https://universalmind.tv/vogue/iam/realtime-voice-assistant.css?v=uo-reuse-1",
+      "https://universalmind.tv/informatics/universal-one.css?v=9",
+      "https://universalmind.tv/informatics/shared-experience.css?v=1",
+      "https://universalmind.tv/informatics/research-sharing.css?v=20261203-2"
+    ],
+    "sheets": [
+      {
+        "href": "https://universalmind.tv/Informatics/style.css?v=ai-wiki-20261026-1",
+        "rules": 143
+      },
+      {
+        "href": "https://universalmind.tv/informatics/science.css?v=qrc-15",
+        "rules": 393
+      },
+      {
+        "href": "https://universalmind.tv/informatics/atlas.css?v=d89bcbd76042",
+        "rules": 171
+      },
+      {
+        "href": "https://universalmind.tv/informatics/music-measurement.css?v=1",
+        "rules": 36
+      },
+      {
+        "href": "https://universalmind.tv/informatics/vision-science.css?v=1",
+        "rules": 63
+      },
+      {
+        "href": "https://universalmind.tv/informatics/library-launcher.css?v=4",
+        "rules": 122
+      },
+      {
+        "href": "https://universalmind.tv/informatics/molecular-entry.css?v=2",
+        "rules": 6
+      },
+      {
+        "href": "https://universalmind.tv/informatics/page-markers.css?v=1",
+        "rules": 6
+      },
+      {
+        "href": "https://universalmind.tv/informatics/quantum-entry.css?v=1",
+        "rules": 3
+      },
+      {
+        "href": "https://universalmind.tv/vogue/iam/realtime-voice-assistant.css?v=uo-reuse-1",
+        "rules": 125
+      },
+      {
+        "href": "https://universalmind.tv/informatics/universal-one.css?v=9",
+        "rules": 77
+      },
+      {
+        "href": "https://universalmind.tv/informatics/shared-experience.css?v=1",
+        "rules": 10
+      },
+      {
+        "href": "https://universalmind.tv/informatics/research-sharing.css?v=20261203-2",
+        "rules": 23
+      }
+    ],
+    "display": "block",
+    "trustBadges": 66
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-04T02:17:10.874183+11:00",
+  "method": "Authenticated Cloudflare dashboard, read only",
+  "settings_changed": false,
+  "window": "Last 7 days",
+  "crawler_rows": {
+    "PerplexityBot": {
+      "allowed": 495,
+      "unsuccessful": 0,
+      "blocked": false
+    },
+    "Perplexity-User": {
+      "allowed": 2,
+      "unsuccessful": 0,
+      "blocked": false
+    },
+    "Googlebot": {
+      "allowed": 465,
+      "unsuccessful": 0,
+      "blocked": false
+    },
+    "ChatGPT-User": {
+      "allowed": 22,
+      "unsuccessful": 0,
+      "blocked": false
+    },
+    "Claude-User": {
+      "allowed": 0,
+      "unsuccessful": 0,
+      "blocked": false
+    },
+    "Grok Bot": {
+      "allowed": 0,
+      "unsuccessful": 0,
+      "blocked": false
+    }
+  },
+  "aggregate_limit": "Counts are site-wide and may include QA requests. They do not prove that the specific consumer prompts reached the site.",
+  "security_events": "All visible events in the last-24-hour sampled log were Browser integrity check blocks from the local QA connection. No visible event established a block of a real Gemini or Perplexity request.",
+  "matched_event": {
+    "ray": "a64380070fb1e7e6",
+    "time": "2026-12-04 02:10:46 GMT+11",
+    "service": "Browser integrity check",
+    "action": "Block",
+    "user_agent": "Python-urllib/3.9",
+    "path": "/informatics/research/",
+    "query": "?collection=general&chapter=14"
+  },
+  "privacy": "Client IP and account identifiers omitted."
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "check": "zone_access",
+    "status": 403,
+    "success": false,
+    "errors": [
+      {
+        "code": 9109,
+        "message": "Invalid access token"
+      }
+    ]
+  }
+]

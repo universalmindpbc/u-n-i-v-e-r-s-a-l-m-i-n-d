@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://universalmind.tv/sitemap.xml",
+    "status": 200,
+    "count": 6,
+    "research_links": [],
+    "sitemaps": [
+      "https://universalmind.tv/sitemaps/portals.xml",
+      "https://universalmind.tv/sitemaps/informatics.xml",
+      "https://universalmind.tv/sitemaps/iam.xml",
+      "https://universalmind.tv/sitemaps/informatics-records.xml",
+      "https://universalmind.tv/sitemaps/informatics-publications.xml",
+      "https://universalmind.tv/sitemaps/other-public-pages.xml"
+    ],
+    "latest_dates": []
+  },
+  {
+    "url": "https://universalmind.tv/sitemaps/informatics.xml",
+    "status": 200,
+    "count": 16,
+    "research_links": [
+      "https://universalmind.tv/informatics/research/",
+      "https://universalmind.tv/informatics/research/?collection=vision",
+      "https://universalmind.tv/informatics/research/?collection=sound",
+      "https://universalmind.tv/informatics/research/?collection=language"
+    ],
+    "sitemaps": [],
+    "latest_dates": []
+  },
+  {
+    "url": "https://universalmind.tv/sitemaps/informatics-records.xml",
+    "status": 200,
+    "count": 1100,
+    "research_count": 79,
+    "examples": [
+      "https://universalmind.tv/informatics/read/research/index.html",
+      "https://universalmind.tv/informatics/read/research/sound/index.html",
+      "https://universalmind.tv/informatics/read/research/sound/1.html"
+    ]
+  },
+  {
+    "url": "https://universalmind.tv/sitemaps/informatics-publications.xml",
+    "status": 200,
+    "count": 1622,
+    "research_count": 0,
+    "examples": []
+  },
+  {
+    "url": "https://universalmind.tv/sitemaps/other-public-pages.xml",
+    "status": 200,
+    "count": 15,
+    "research_count": 0,
+    "examples": []
+  }
+]

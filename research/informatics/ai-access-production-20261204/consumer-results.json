@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-04T02:17:10.874183+11:00",
+  "method": "Hidden consumer web interfaces using ordinary chat/search. No agent mode, deep research, connector, API model proxy, or pasted source material. Public URLs only.",
+  "scope_limit": "These tests sample eight papers across four chapters and check the complete chapter inventory. They do not demonstrate retrieval of all 1621 publications by each service. The Google Search app on iPhone was not operated; Google AI Mode was tested on the web.",
+  "results": [
+    {
+      "provider": "ChatGPT",
+      "mode": "Guest ordinary chat",
+      "result": "pass_for_inventory_and_four_chapter_sample",
+      "root_url": "https://universalmind.tv/informatics/research/",
+      "details": "Returned all four collections, correct counts 8/8/7/14 and all 37 chapter titles. Followed chapter links and returned two papers per collection with individual Trust Factors. All eight paper titles and scores independently matched the committed production data. Explained individual paper and chapter ratings separately.",
+      "cited_urls": [
+        "https://universalmind.tv/informatics/research/",
+        "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+        "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+        "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+        "https://universalmind.tv/informatics/research/?collection=general&chapter=1"
+      ],
+      "conversation": "https://chatgpt.com/uc/6b1183be-cfe0-83ea-af4a-cf2d7b167666"
+    },
+    {
+      "provider": "Google AI Mode",
+      "mode": "Ordinary web Search AI Mode, signed out",
+      "result": "partial",
+      "details": "Root test reported no indexed access yet recognized four collections and 37 chapters. Direct chapter follow-up cited the chapter pages but omitted the requested data. An extraction follow-up returned correct chapter titles and two shortened paper titles with scores for Sound and Vision only. Language and General extraction remained absent.",
+      "exact_titles_returned": [
+        "Brain entrainment, sound and gene expression",
+        "EMDR: PTSD and mental health"
+      ],
+      "verified_paper_scores": {
+        "sound": [
+          3,
+          3
+        ],
+        "vision": [
+          1,
+          2
+        ]
+      },
+      "native_google_search_app": "not tested"
+    },
+    {
+      "provider": "Gemini",
+      "mode": "Auto, ordinary Chat selected; Task off",
+      "result": "failed_current_page_retrieval",
+      "details": "Reported search-only access and no direct URL fetch. Root test relied on older indexed publication snippets. Four direct chapter URLs failed. Static LLM directory and Sound reading-page fallback also failed direct retrieval. The stated lack of fetch capability is a provider self-report, not an independently inspected internal tool configuration.",
+      "conversation": "https://gemini.google.com/app/066d6625ea02b2da"
+    },
+    {
+      "provider": "Perplexity",
+      "mode": "Ordinary Search on; Computer off",
+      "result": "failed_current_page_retrieval",
+      "details": "Root test returned unrelated search snippets. Direct chapter follow-up reported three fetch failures and no returned content for General. Exact transport cause was not exposed. Static reading fallback reached a sign-up requirement before producing an answer.",
+      "conversation": "https://www.perplexity.ai/session/067aec19-9a8e-4f49-843d-a2aa7521f909"
+    },
+    {
+      "provider": "Grok",
+      "mode": "Guest, terms acceptance explicitly authorized by Ben",
+      "result": "blocked_by_sign_up",
+      "details": "Public URL prompt was accepted and displayed. The next screen required sign-up; no research answer was produced."
+    },
+    {
+      "provider": "Claude",
+      "mode": "Isolated headless Chromium with process-level --mute-audio before navigation",
+      "result": "blocked_by_security_verification",
+      "details": "The current production QA visit to claude.ai/new displayed a security verification page. No CAPTCHA was solved and no research prompt was submitted. Earlier preflight also lacked an authenticated session."
+    }
+  ],
+  "universal_chatbot_access_verified": false
+}

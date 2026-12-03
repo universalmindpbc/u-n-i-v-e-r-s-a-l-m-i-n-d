@@ -1,0 +1,30 @@
+{
+  "approved_staging": "93515ff532e159e0b05e738df21bcef81ef4dbb3",
+  "production_before": "8f33c852e13a6eb4f84c328c29ae59cb66061e73",
+  "authorization": "User explicitly requested production publication and renewed QA in ordinary chat interfaces.",
+  "scope": "All 37 research chapters, 1621 publication records, eight Atlas guides, Connect and the LLM wiki.",
+  "consumer_test_criteria": [
+    "Retrieve the exact URL, distinguish retrieval from snippets or memory",
+    "Identify chapter content across Sound, Vision, Language and General",
+    "Read publication names and paper-level Trust Factors",
+    "Follow the public directory and permanent formats without a connector or agent setup"
+  ],
+  "consumer_results": "consumer-results.json",
+  "checked_at": "2026-12-04T02:17:10.874183+11:00",
+  "production_deployed": true,
+  "deployment": "Existing deploy-panthurlive.sh informatics through Panthur FTP; 8340 changed assets uploaded.",
+  "technical_verification": {
+    "chapters": 37,
+    "chapter_requests": 296,
+    "site_routes": 15,
+    "atlas_guides": 8,
+    "atlas_downloads": 43,
+    "interactive_browser_pages": 8,
+    "no_javascript_pages": 3,
+    "passed": true
+  },
+  "browser_test_note": "Initial no-JavaScript stylesheet wait timed out. A diagnostic confirmed HTTP 200 and loaded CSS. The QA harness now waits for the browser load event before asserting stylesheet rules; all three no-JavaScript cases passed. Site source unchanged.",
+  "approved_source_preserved": true,
+  "cross_chatbot_access_complete": false,
+  "production_tag": "production-2026-12-04-0217"
+}

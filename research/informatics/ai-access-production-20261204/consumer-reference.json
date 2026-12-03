@@ -1,0 +1,239 @@
+[
+  {
+    "collection": "sound",
+    "chapter_count": 8,
+    "chapter_titles": [
+      "Brain entrainment, sound and gene expression",
+      "Music, heart-rate variability and autonomic regulation",
+      "Music and gene expression",
+      "Electromagnetic stimulation and Schumann resonance",
+      "Brain entrainment, music and mental health in at-risk communities",
+      "OXTR, human connection and psychological resources",
+      "AI Guided Recommendations",
+      "AI Guided Youth Research"
+    ],
+    "samples": [
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+        "title": "Brain entrainment, sound and gene expression",
+        "paper_examples": [
+          {
+            "id": "pmid-30414050",
+            "title": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat\u2019s brain and analysis of behavioral changes",
+            "score": 1
+          },
+          {
+            "id": "pmid-20640802",
+            "title": "Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy",
+            "score": 1
+          },
+          {
+            "id": "pmid-39004412",
+            "title": "Brain wave modulation and EEG power changes during auditory beats stimulation",
+            "score": 1
+          }
+        ]
+      },
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=8",
+        "title": "AI Guided Youth Research",
+        "paper_examples": [
+          {
+            "id": "youth-pmid-37205669",
+            "title": "Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention.",
+            "score": 1
+          },
+          {
+            "id": "youth-pmid-42389090",
+            "title": "The impact of sound intervention on sleep quality and stress levels in college students: a randomized controlled trial.",
+            "score": 2
+          },
+          {
+            "id": "youth-pmid-39910150",
+            "title": "A parametric investigation of binaural beats for brain entrainment and enhancing sustained attention.",
+            "score": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "collection": "language",
+    "chapter_count": 7,
+    "chapter_titles": [
+      "Mantra, mindfulness and molecular biology",
+      "Mindfulness, physiology and mental health",
+      "Mental health, communities and access to care",
+      "Mindfulness: molecular studies and clinical trials",
+      "AI Guided Recommendations",
+      "AI Guided Youth Research",
+      "Sub-audible mantra & masked-language processing"
+    ],
+    "samples": [
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+        "title": "Mantra, mindfulness and molecular biology",
+        "paper_examples": [
+          {
+            "id": "doi-0bf0e1873d286226",
+            "title": "Impact of mindfulness based stress reduction on sperm DNA damage",
+            "score": 2
+          },
+          {
+            "id": "pmid-28889075",
+            "title": "Epigenetic clock analysis in long-term meditators",
+            "score": 2
+          },
+          {
+            "id": "pmid-28890349",
+            "title": "Molecular hydrogen modulates gene expression via histone modification and induces the mitochondrial unfolded protein response",
+            "score": 1
+          }
+        ]
+      },
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=language&chapter=7",
+        "title": "Sub-audible mantra & masked-language processing",
+        "paper_examples": [
+          {
+            "id": "src-e9b23a765f28",
+            "title": "Yogic meditation reverses NF- \u03ba B and IRF-related transcriptome dynamics in leukocytes of family dementia caregivers in a randomized controlled trial",
+            "score": 2
+          },
+          {
+            "id": "pmid-23847555",
+            "title": "Music structure determines heart rate variability of singers",
+            "score": 1
+          },
+          {
+            "id": "pmid-19715763",
+            "title": "Cerebral bases of subliminal speech priming",
+            "score": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "collection": "general",
+    "chapter_count": 14,
+    "chapter_titles": [
+      "Oxytocin pathways and social connection",
+      "Schumann resonance and electromagnetic research",
+      "Molecular hydrogen",
+      "Digital health, communication and access",
+      "Population health and wellbeing",
+      "Visual interventions and art therapy",
+      "Computing, trust and economics",
+      "Neurotransmitters, stress and synaptic plasticity",
+      "Fibonacci mathematics in computation and biology",
+      "Quantum Computing: geometry, stability and error correction",
+      "Hyperspectral Imaging",
+      "DOCK2, trauma and PTSD: DNA methylation and gene expression",
+      "Oxytocin, OXTR and IL-6",
+      "IL-6 and mental health"
+    ],
+    "samples": [
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=1",
+        "title": "Oxytocin pathways and social connection",
+        "paper_examples": [
+          {
+            "id": "pmid-30737392",
+            "title": "Oxytocin pathway gene networks in the human brain",
+            "score": 1
+          },
+          {
+            "id": "pmid-32795360",
+            "title": "Oxytocin receptor gene polymorphism (rs53576) and digit ratio associates with aggression: comparison in seven ethnic groups",
+            "score": 1
+          },
+          {
+            "id": "pmid-31521905",
+            "title": "Examining the link between emotional childhood abuse and social relationships in midlife: The moderating role of the oxytocin receptor gene",
+            "score": 1
+          }
+        ]
+      },
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=14",
+        "title": "IL-6 and mental health",
+        "paper_examples": [
+          {
+            "id": "pmid-42160062",
+            "title": "Interleukin 6 as a Treatment Target for Depression: A Proof-of-Concept Randomized Clinical Trial.",
+            "score": 3
+          },
+          {
+            "id": "pmid-29090685",
+            "title": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial of Tocilizumab, An Interleukin-6 Receptor Antibody, For Residual Symptoms in Schizophrenia.",
+            "score": 3
+          },
+          {
+            "id": "pmid-30322824",
+            "title": "The benefit of minocycline on negative symptoms of schizophrenia in patients with recent-onset psychosis (BeneMin): a randomised, double-blind, placebo-controlled trial.",
+            "score": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "collection": "vision",
+    "chapter_count": 8,
+    "chapter_titles": [
+      "EMDR: PTSD and mental health",
+      "Clinical guidance on EMDR for PTSD",
+      "Group, online and EMDR-derived self-help interventions",
+      "EMDR and molecular research",
+      "Bilateral stimulation and neural mechanisms",
+      "Geometry of vision",
+      "AI Guided Recommendations",
+      "AI Guided Youth Research"
+    ],
+    "samples": [
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+        "title": "EMDR: PTSD and mental health",
+        "paper_examples": [
+          {
+            "id": "portal-7c6d9225444d",
+            "title": "A multisite retrospective review exploring the delivery of eye movement desensitization and reprocessing (EMDR) therapy to veterans via telehealth (TH) versus in person (IP).",
+            "score": 1
+          },
+          {
+            "id": "pmid-30858808",
+            "title": "Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients.",
+            "score": 1
+          },
+          {
+            "id": "pmid-29946275",
+            "title": "An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial.",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=vision&chapter=8",
+        "title": "AI Guided Youth Research",
+        "paper_examples": [
+          {
+            "id": "pmid-42324567",
+            "title": "Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study).",
+            "score": 2
+          },
+          {
+            "id": "pmid-41340540",
+            "title": "Clinical and Cost-Effectiveness of Eye Movement Desensitisation and Reprocessing for Post-Traumatic Stress Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis.",
+            "score": 1
+          },
+          {
+            "id": "pmid-40243164",
+            "title": "Effects of eye movement desensitisation and reprocessing on depressive symptoms, stress and rumination in adolescents with depression: a randomised controlled trial.",
+            "score": 2
+          }
+        ]
+      }
+    ]
+  }
+]

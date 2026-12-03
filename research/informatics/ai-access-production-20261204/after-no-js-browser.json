@@ -1,0 +1,19 @@
+[
+  {
+    "collection": "sound",
+    "width": 390,
+    "noJavaScript": true,
+    "trustBadges": 66
+  },
+  {
+    "collection": "general",
+    "width": 390,
+    "noJavaScript": true,
+    "trustBadges": 42
+  },
+  {
+    "readingRoom": true,
+    "width": 390,
+    "trustBadges": 62
+  }
+]

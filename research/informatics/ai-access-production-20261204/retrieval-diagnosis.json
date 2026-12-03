@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-04T02:17:10.874183+11:00",
+  "confirmed": [
+    "Live chapter and reading pages return initial HTML containing research content, individual Trust Factors and permanent download links.",
+    "All 37 chapters passed production HTTP content/export equivalence checks.",
+    "Live production permits indexing and snippets. Sitemap includes 79 research-directory and chapter URLs plus 1621 individual publication pages.",
+    "Cloudflare permits Google and Perplexity crawlers. Default Python user agent is separately blocked by Browser Integrity Check.",
+    "ChatGPT ordinary guest chat retrieved the new directory and sampled chapter content."
+  ],
+  "unconfirmed": [
+    "Whether each newly published URL is in the Google index.",
+    "Whether provider-side index freshness, session limits or another retrieval issue caused the Gemini and Perplexity failures.",
+    "The absence of a sampled Cloudflare event does not prove that every provider request succeeded."
+  ],
+  "resolution": [
+    "Use Search Console URL Inspection to check the live chapter URLs, Google-selected canonical, last crawl and indexed HTML. Request recrawling and verify sitemap processing.",
+    "Repeat fresh ordinary chats after indexing changes, using exact production chapter URLs and the same answer-validation criteria.",
+    "If Perplexity still fails while a matching origin/CDN request succeeds, retain the prompt, timestamp and URL for a provider-side retrieval issue. Change firewall rules only if an actual blocked provider request identifies a relevant rule.",
+    "Immediate manual fallback already available: Share / AI -> Copy research for AI, or permanent text export. This supplies content to a chat with no URL retrieval; it does not count as a URL-access pass."
+  ],
+  "search_console_access": "Checked in hidden browser. Redirected to Google sign-in. No authenticated Search Console session was available; no recrawl request was submitted.",
+  "sources": [
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+  ]
+}
