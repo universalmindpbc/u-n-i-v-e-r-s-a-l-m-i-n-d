@@ -1,0 +1,19 @@
+High-Color-Temperature Lighting Is Associated With Activation of MAPK/ERK-nNOS Signaling and MMP-2-Related Pathways in Ocular Tissues
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42339887-ac402183.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+High-Color-Temperature Lighting Is Associated With Activation of MAPK/ERK-nNOS Signaling and MMP-2-Related Pathways in Ocular Tissues (https://pmc.ncbi.nlm.nih.gov/articles/PMC13313043/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Investigative ophthalmology & visual science · 2026
+
+ Controlled mouse lighting experiment
+
+ Study summary
+
+After 21 days, higher-colour-temperature lighting was associated with increased nNOS, IL-6, TNF and other signalling proteins, without detectable axial-length or structural changes.
+
+Protein abundance is not an RNA-expression measurement. The result concerns a defined mouse exposure and includes inflammatory responses rather than an established benefit.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13313043/)Citation details (/informatics/read/publications/pmid-42339887-ac402183.html)

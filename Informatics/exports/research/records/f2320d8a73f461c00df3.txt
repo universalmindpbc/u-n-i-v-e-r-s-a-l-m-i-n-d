@@ -1,0 +1,65 @@
+Efficacy of Eye Movement Desensitization and Reprocessing in Children and Adolescent with Post-traumatic Stress Disorder: A Meta-Analysis of Randomized Controlled Trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-29066991-f2320d8a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Efficacy of Eye Movement Desensitization and Reprocessing in Children and Adolescent with Post-traumatic Stress Disorder: A Meta-Analysis of Randomized Controlled Trials. (https://doi.org/10.3389/fpsyg.2017.01750) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2017
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+EMDR reduced PTSD and anxiety relative to inactive comparators; the depression result was not statistically significant. Comparisons with CBT did not establish a clear advantage.
+
+Small older evidence base, variable bias and populations, and substantial overlap with later reviews; not an additional set of independent trials.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Provides historical context for clinical EMDR access; prioritise newer syntheses for current claims.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-29066991. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+EMDR versus waiting, usual care, active listening or CBT; searches through January 2017.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+Eight RCTs, 295 participants.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-29066991
+
+Provides historical context for clinical EMDR access; prioritise newer syntheses for current claims. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review-meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29066991/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2017.01750) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5641384/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5641384/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2017.01750)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2017.01750)Citation details (/informatics/read/publications/youth-pmid-29066991-f2320d8a.html)

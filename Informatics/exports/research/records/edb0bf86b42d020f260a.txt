@@ -1,0 +1,41 @@
+Self-administered mindfulness interventions reduce stress in a large, randomized controlled multi-site study
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38862815-edb0bf86.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Self-administered mindfulness interventions reduce stress in a large, randomized controlled multi-site study (https://www.nature.com/articles/s41562-024-01907-7) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Nature Human Behaviour · 2024
+
+ Randomized controlled multisite study · 24 citations
+
+ Study summary
+
+Across 37 sites and 2,239 participants, four brief self-administered mindfulness exercises reduced immediate self-reported stress compared with an active control. The body-scan exercise produced the largest reduction among the tested exercises.
+
+The outcomes were short term and self-reported, with predominantly English-speaking participants in higher-income settings. Gene expression was not measured.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Participants
+
+2,239 participants at 37 sites
+
+Measurement
+
+Immediate self-reported stress
+
+The outcomes were short term and self-reported, with predominantly English-speaking participants in higher-income settings. Gene expression was not measured.
+
+Study design and blinding
+
+Random assignment and an active comparison are reported. A single- or double-blind classification is not established from the reviewed methods.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41562-024-01907-7) · Study source 2 ↗ (https://doi.org/10.1038/s41562-024-01907-7) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11420060/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/38862815/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41562-024-01907-7)Citation details (/informatics/read/publications/pmid-38862815-edb0bf86.html)

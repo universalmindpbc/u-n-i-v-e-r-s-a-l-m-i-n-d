@@ -1,0 +1,55 @@
+Child-parent psychotherapy: 6-month follow-up of a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-16865033-eb49cdac.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Child-parent psychotherapy: 6-month follow-up of a randomized controlled trial. (https://doi.org/10.1097/01.chi.0000222784.03735.92) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of the American Academy of Child and Adolescent Psychiatry · 2006
+
+ Follow-up report of a randomized controlled trial
+
+ Study summary
+
+Child behavior benefits persisted six months after treatment. Maternal distress benefits were present for completers but not significant in intention-to-treat analyses.
+
+Follow-up of the original CPP trial, not an independent replication; differential completer and ITT findings temper maternal-effect claims.
+
+ Study methods and measurements
+
+Evidence
+
+Follow-up report of a randomized controlled trial
+
+Intervention
+
+Child-parent psychotherapy (CPP) One year of weekly treatment; this is the six-month follow-up report.
+
+Comparison
+
+Case management plus community treatment referrals.
+
+Participants
+
+Original cohort 75; original 2006 analysis denominator unresolved. Linked 2011 reanalysis reports 27 CPP+25 comparison follow-ups; program-author 2018 summary lists 50 children with additional comparator exclusions. Do not treat these as interchangeable denominators.
+
+Measurement
+
+Child behavior problems; Maternal general distress
+
+Timing
+
+Six months after one-year treatment; Six-month follow-up
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Abstract explicitly identifies the same 75 randomly assigned dyads as the 2005 CPP trial.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/16865033/) · Study source 2 ↗ (https://europepmc.org/article/MED/16865033) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/16865033/)
+
+ Read publication ↗ (https://doi.org/10.1097/01.chi.0000222784.03735.92)Citation details (/informatics/read/publications/dv-children-16865033-eb49cdac.html)

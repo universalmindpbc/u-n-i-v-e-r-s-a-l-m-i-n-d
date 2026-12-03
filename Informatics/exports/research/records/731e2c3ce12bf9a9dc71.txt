@@ -1,0 +1,27 @@
+Central and Peripheral Immune Dysregulation in Posttraumatic Stress Disorder: Convergent Multi-Omics Evidence
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dock2-immune2022-731e2c3c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Central and Peripheral Immune Dysregulation in Posttraumatic Stress Disorder: Convergent Multi-Omics Evidence (https://doi.org/10.3390/biomedicines10051107) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biomedicines · 2022
+
+ Review with cross-study convergence analysis
+
+ Study summary
+
+The authors identify DOCK2 among immune-related genes overlapping animal-model and human postmortem brain transcriptomic findings. This provides a research lead linking peripheral associations with central immune biology.
+
+The DOCK2 convergence statement was reviewed in the synthesis; a DOCK2-specific effect estimate from each underlying brain dataset was not independently reconstructed. It supplies mechanistic context, not proof of OXTR mediation or a validated intervention endpoint. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review with cross-study convergence analysis
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/biomedicines10051107)Citation details (/informatics/read/publications/dock2-immune2022-731e2c3c.html)

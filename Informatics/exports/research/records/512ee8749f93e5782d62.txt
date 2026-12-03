@@ -1,0 +1,55 @@
+Systematic Investigation of Meta-Analysis Data on Treatment Effectiveness for Physical, Psychological, and Sexual Intimate Partner Violence Perpetration.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-cont-37383644-512ee874.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Systematic Investigation of Meta-Analysis Data on Treatment Effectiveness for Physical, Psychological, and Sexual Intimate Partner Violence Perpetration. (https://doi.org/10.5093/pi2023a6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Psychosocial intervention · 2023
+
+ Secondary meta-regression of previously reviewed intervention studies
+
+ Study summary
+
+The analysis relates study-average baseline violence patterns and treatment components to pre/post changes. It cannot establish which component works for an individual or prove superiority between treatments.
+
+Ecological associations, uncontrolled change scores, heterogeneous programmes and imputation limit inference. Missing predictors were imputed with k-nearest neighbors (k=5); narrative study-flow arithmetic and sexual-violence study totals are inconsistent, so exact subsidiary counts and treatment rankings are not adopted.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary meta-regression of previously reviewed intervention studies
+
+Intervention
+
+Study-level combinations of CBT, substance-use treatment, motivational work and other perpetrator programme components. Varied by source study; no shared regimen.
+
+Comparison
+
+Within-study pre/post mean changes and variance changes, related to study-level treatment indicators; not a randomized comparison of treatment components.
+
+Participants
+
+16 studies reused from Karakurt et al. 2019; no new eligible studies added by the update search. Participant total not established in this assessment.
+
+Measurement
+
+Physical, psychological and sexual IPV change; Variance change
+
+Timing
+
+Source study pre/post periods
+
+Adds a methodological audit of a previously included evidence base; it is not new independent trial evidence or a basis for individualized treatment ranking. Ecological associations, uncontrolled change scores, heterogeneous programmes and imputation limit inference. Missing predictors were imputed with k-nearest neighbors (k=5); narrative study-flow arithmetic and sexual-violence study totals are inconsistent, so exact subsidiary counts and treatment rankings are not adopted.
+
+Study design and blinding
+
+Evidence synthesis or secondary meta-regression; this publication does not randomize participants. Included-study design labels do not confer trial crosses.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10294456/) · Study source 2 ↗ (https://api.crossref.org/works/10.5093%2Fpi2023a6)
+
+ Read publication ↗ (https://doi.org/10.5093/pi2023a6)Citation details (/informatics/read/publications/dv-reviews-cont-37383644-512ee874.html)

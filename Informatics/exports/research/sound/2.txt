@@ -1,0 +1,951 @@
+Music, heart-rate variability and autonomic regulation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 02
+
+Music, heart-rate variability and autonomic regulation
+
+Trust FactorChapter Trust Factor: 3 of 379 papers
+
+Music, heart-rate variability, cognition, emotional regulation, pain and mental health
+
+Trust FactorSubchapter Trust Factor: 3 of 3
+
+48 papers
+
+ The effect of music and music in combination with therapeutic suggestions on postoperative recovery (http://www.diva-portal.org/smash/record.jsf?pid=diva2:248080&dswid=8121) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Linköping University, Department of Medicine and Care, Nursing Science
+
+ randomised controlled trial, double blind · 23 citations
+
+ “Music or music in combination with therapeutic suggestions during surgery and postoperative recovery can be used as an adjunct in multimodal regimes to improve patient recovery process”
+
+ Read publication ↗ (http://www.diva-portal.org/smash/record.jsf?pid=diva2:248080&dswid=8121)Citation details (/informatics/read/publications/src-d57b7c82f21d-77b153f4.html)
+
+ Does Intraoperative Music Therapy or Positive Therapeutic Suggestions during General Anaesthesia affect the postoperative outcome? A double blind randomised controlled trial. (https://journals.lww.com/ijaweb/abstract/2006/50040/does_intraoperative_music_therapy_or_positive.2.aspx) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Indian Journal of Anaesthesia
+
+ randomised controlled trial, double blind · 17 citations
+
+ “study results are similar to that of some previous studies and has clearly proven that music and music with therapeutic suggestions have a definite role in the improvement on the postoperative events as this group required less rescue analgesics and antiemetics.”
+
+ Read publication ↗ (https://journals.lww.com/ijaweb/abstract/2006/50040/does_intraoperative_music_therapy_or_positive.2.aspx)Citation details (/informatics/read/publications/src-18c0ce413c5b-de4ef6ba.html)
+
+ Improved recovery after music and therapeutic suggestions during general anaesthesia: a double‐blind randomised controlled trial (https://pubmed.ncbi.nlm.nih.gov/11472279/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Acta anaesthesiologica Scandinavica · 2001
+
+ randomised controlled trial, double blind · 243 citations
+
+ “intra‐operative music and music in combination with therapeutic suggestions may have some beneficial effects on postoperative recovery after hysterectomy”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11472279/)Citation details (/informatics/read/publications/pmid-11472279-ade6d183.html)
+
+ Comparative Effect of Nature-Based Sounds Intervention and Headphones Intervention on Pain Severity After Cesarean Section: A Prospective Double-Blind Randomized Trial (https://doi.org/10.5812/aapm.67835) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Anesthesiology and Pain Medicine
+
+ randomised controlled trial, double blind · 4 citations
+
+ “Nature-based sounds help in the compatibility with emotional stress and stimulation of relaxing reactions by diverting the listeners’ attention from anxiety, pain, and negative experiences to more pleasant one”
+
+“The results of our study showed that using nature based sounds can reduce pain.”
+
+“listening to music was effective in reducing pain. It is es- sential to note that neither types of music are superior to others for increasing the relaxation of patients. The most important point is interesting in music (25). Most authors suggested that music should be wordless in order to allow the patient to focus on the music rather than the meaning of words (26).”
+
+ Read publication ↗ (https://doi.org/10.5812/aapm.67835)Citation details (/informatics/read/publications/src-5e9624ec353b-db3f7962.html)
+
+ Intraoperative Music Reduces Perceived Pain After Total Knee Arthroplasty–A Blinded, Prospective, Randomized, Placebo-Controlled Clinical Trial (https://www.thieme-connect.com/products/ejournals/html/10.1055/s-0030-1247831) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The journal of knee surgery · 2008
+
+ randomised controlled trial, double blind · 35 citations
+
+ “Intraoperative music provides an inexpensive nonpharmacological option to further reduce postoperative pain.”
+
+ Read publication ↗ (https://www.thieme-connect.com/products/ejournals/html/10.1055/s-0030-1247831)Citation details (/informatics/read/publications/pmid-18979928-65220c6b.html)
+
+ Treating hypertension with a device that slows and regularises breathing: a randomised, double-blind controlled study (https://www.nature.com/articles/1001148) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Journal of Human Hypertension (Nature Portfolio) · 2001
+
+ randomised controlled trial, double blind · 248 citations
+
+ “The rhythmic music device was found to be efficacious in reducing high BP during 2 months of self-treatment by patients at home. Breathing pattern modification appears to be an important component in this reduction.”
+
+ Read publication ↗ (https://www.nature.com/articles/1001148)Citation details (/informatics/read/publications/pmid-11319676-bb53b13b.html)
+
+ Music Programs Designed to Remedy Burnout Symptoms Show Significant Effects after Five Weeks (https://pubmed.ncbi.nlm.nih.gov/19673817/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Annals of the New York Academy of Sciences · 2009
+
+ randomised controlled trial, double blind · 40 citations
+
+ “two specific music programs significantly reduced burnout symptoms after 5 weeks.”
+
+“The effects were maintained over a long time period.”
+
+“This newly developed method of receptive music therapy was also evaluated for the treatment of depression and dysthymia, with significant outcomes.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19673817/)Citation details (/informatics/read/publications/pmid-19673817-f2500622.html)
+
+ Effects of music intervention on physiological stress response and anxiety level of mechanically ventilated patients in China: a randomised controlled trial (https://pubmed.ncbi.nlm.nih.gov/20492042/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of clinical nursing · 2010
+
+ randomised controlled trial · 177 citations
+
+ “Our findings confirm that short‐term therapeutic effects of music listening results in substantial reduction in physiological stress responses arising from anxiety in mechanically ventilated patients.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20492042/)Citation details (/informatics/read/publications/pmid-20492042-dbd28d21.html)
+
+ Rehabilitative Effect of Music Therapy for Residual Schizophrenia: A One-Month Randomised Controlled Trial in Shanghai (https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/rehabilitative-effect-of-music-therapy-for-residual-schizophrenia/B39038F33917B6CA95328499F9C687E6) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The British Journal of Psychiatry
+
+ randomised controlled trial · 145 citations
+
+ “Music therapy significantly diminished patients' negative symptoms, increased their ability to converse with others, reduced their social isolation, and increased their level of interest in external events”
+
+ Read publication ↗ (https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/rehabilitative-effect-of-music-therapy-for-residual-schizophrenia/B39038F33917B6CA95328499F9C687E6)Citation details (/informatics/read/publications/src-57c7d2ae83b8-db080486.html)
+
+ Effectiveness of music therapy: a summary of systematic reviews based on randomized controlled trials of music interventions (https://pmc.ncbi.nlm.nih.gov/articles/PMC4036702/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Patient preference and adherence · 2014
+
+ randomised controlled trial · 116 citations
+
+ “music therapy treatment improved the following: global and social functioning in schizophrenia and/or serious mental disorders, gait and related activities in Parkinson’s disease, depressive symptoms, and sleep quality.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4036702/)Citation details (/informatics/read/publications/pmid-24876768-babab5a5.html)
+
+ Effects of music relaxation video on pain and anxiety for women with gynaecological cancer receiving intracavitary brachytherapy: a randomised controlled trial (https://doi.org/10.1177/1744987114529298) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of Research in Nursing · 2014
+
+ randomised controlled trial · 14 citations
+
+ Read publication ↗ (https://doi.org/10.1177/1744987114529298)Citation details (/informatics/read/publications/doi-1ee8c9dc33b350fa-795ca97b.html)
+
+ Effects of music listening on cortisol levels and propofol consumption during spinal anesthesia (https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00058/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2011
+
+ 124 citations
+
+ “listening to music during surgery under regional anesthesia has effects on cortisol levels (reflecting stress-reducing effects) and reduces sedative requirements to reach light sedation.”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00058/full)Citation details (/informatics/read/publications/pmid-21716581-6e5850c1.html)
+
+ Soothing music can increase oxytocin levels during bed rest after open-heart surgery: a randomised control trial (https://pubmed.ncbi.nlm.nih.gov/19583647/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of clinical nursing · 2009
+
+ randomised control trial · 307 citations
+
+ “Listening to music during bed rest after open-heart surgery has some effects on the relaxation system as regards s-oxytocin and subjective relaxations levels. This effect seems to have a causal relation from the psychological (music makes patients relaxed) to the physical (oxytocin release).”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19583647/)Citation details (/informatics/read/publications/pmid-19583647-4c966526.html)
+
+ Music interventions in patients during coronary angiographic procedures: a randomized controlled study of the effect on patients' anxiety and well-being (https://pubmed.ncbi.nlm.nih.gov/20685168/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of cardiovascular nursing · 2011
+
+ randomised controlled trial · 95 citations
+
+ “the use of a specially designed music reduced anxiety and increased well-being in patients during coronary angiographic procedures.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20685168/)Citation details (/informatics/read/publications/pmid-20685168-daf8a733.html)
+
+ Effects of music on patients undergoing a C-clamp procedure after percutaneous coronary interventions: a randomized controlled trial (https://doi.org/10.1016/j.hrtlng.2007.05.003) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Heart & lung : the journal of critical care · 2007
+
+ randomised controlled trial · 86 citations
+
+ “Music is a simple, safe, and effective method of reducing potentially harmful physiologic and psychologic responses arising from pain in patients post-PCI undergoing a C-clamp procedure”
+
+ Read publication ↗ (https://doi.org/10.1016/j.hrtlng.2007.05.003)Citation details (/informatics/read/publications/pmid-18005804-cc3e566d.html)
+
+ Stress reduction and analgesia in patients exposed to calming music postoperatively: a randomized controlled trial (https://www.cambridge.org/core/journals/european-journal-of-anaesthesiology/article/stress-reduction-and-analgesia-in-patients-exposed-to-calming-music-postoperatively-a-randomized-controlled-trial/F4C1C17F3A173BE3270ECD27CB50933A) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European Journal of Anaesthesiology
+
+ randomized controlled trial · 304 citations
+
+ Read publication ↗ (https://www.cambridge.org/core/journals/european-journal-of-anaesthesiology/article/stress-reduction-and-analgesia-in-patients-exposed-to-calming-music-postoperatively-a-randomized-controlled-trial/F4C1C17F3A173BE3270ECD27CB50933A)Citation details (/informatics/read/publications/src-badc7276ec5f-72122fd3.html)
+
+ Effects of Music Therapy on Psychological Symptoms and Heart Rate Variability in Patients with Dementia. A Pilot Study (https://doi.org/10.2174/1874609811003030242)
+
+ Current Aging Sciencee
+
+ 57 citations
+
+ ”music therapy may improve symptoms of depression and increase HRV in demented patients”
+
+ Read publication ↗ (https://doi.org/10.2174/1874609811003030242)Citation details (/informatics/read/publications/src-4bfecb06eee8-e8a8e1aa.html)
+
+ Emotion‐related Changes in Heart Rate and Its Variability during Performance and Perception of Music (https://pubmed.ncbi.nlm.nih.gov/19673808/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Annals of the New York Academy of Sciences · 2009
+
+ 87 citations
+
+ “musical performance would lead to a greater effect of emotion‐related modulation in cardiac autonomic nerve activity than musical perception”
+
+modul8 infinity hypothesize that music with visuals modulate the brain and heart equivalent to performing music
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19673808/)Citation details (/informatics/read/publications/pmid-19673808-a0b26cfe.html)
+
+ Using heart rate variability analysis to assess the effect of music therapy on anxiety reduction of patients (https://ieeexplore.ieee.org/abstract/document/1291194)
+
+ Computers in Cardiology · 2003
+
+ 27 citations
+
+ “listening to the music has the influences on autonomic control. Using HRV analysis can help evaluating the effects of music therapy”
+
+ Read publication ↗ (https://ieeexplore.ieee.org/abstract/document/1291194)Citation details (/informatics/read/publications/doi-70f1db616203b86f-f3d3db7f.html)
+
+ Heart Rate Variability, Emotions, and Music (https://doi.org/10.1027/0269-8803/a000021)
+
+ Journal of Psychophysiology
+
+ 22 citations
+
+ “These findings promote the potential for HRV to reflect complex emotional stimuli and suggest that residual emotional reactions continue to occur in the vegetative state. HRV descriptors and data-mining appear applicable in brain function research in the absence of consciousness.”
+
+ Read publication ↗ (https://doi.org/10.1027/0269-8803/a000021)Citation details (/informatics/read/publications/src-539bacc5aeee-f54ef534.html)
+
+ Auditory stimulation with music influences the geometric indices of heart rate variability in men (https://intarchmed.biomedcentral.com/articles/10.1186/1755-7682-7-27) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International archives of medicine · 2014
+
+ 28 citations
+
+ “We suggest that excitatory heavy metal music acutely decreases global HRV as compared with classical music”
+
+ Read publication ↗ (https://intarchmed.biomedcentral.com/articles/10.1186/1755-7682-7-27)Citation details (/informatics/read/publications/pmid-24883104-52bb0f7b.html)
+
+ Music and heart rate variability. Study of the effect of music on heart rate variability in healthy adolescents (https://europepmc.org/abstract/med/10412282)
+
+ Europe PMC
+
+ 27 citations
+
+ Read publication ↗ (https://europepmc.org/abstract/med/10412282)Citation details (/informatics/read/publications/src-2b28c61a6dab-e3b10d04.html)
+
+ Art and science: how musical training shapes the brain (https://pmc.ncbi.nlm.nih.gov/articles/PMC3797461/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2013
+
+ 97 citations
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3797461/)Citation details (/informatics/read/publications/pmid-24137142-d1097ba1.html)
+
+ A Little Goes a Long Way: How the Adult Brain Is Shaped by Musical Training in Childhood (https://doi.org/10.1523/jneurosci.1949-12.2012)
+
+ The Journal of Neuroscience
+
+ 207 citations
+
+ Read publication ↗ (https://doi.org/10.1523/jneurosci.1949-12.2012)Citation details (/informatics/read/publications/src-1d69fc1d3629-788df8e1.html)
+
+ The effects of music on the cardiovascular system and cardiovascular health (https://pubmed.ncbi.nlm.nih.gov/21062776/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Heart (British Cardiac Society) · 2010
+
+ 163 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/21062776/)Citation details (/informatics/read/publications/pmid-21062776-71cd686c.html)
+
+ Music and social bonding: “self-other” merging and neurohormonal mechanisms (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01096/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2014
+
+ 272 citations
+
+ “some combination of endorphin release and self-other merging lead to the social bonding effects of music”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01096/full)Citation details (/informatics/read/publications/pmid-25324805-8567d18c.html)
+
+ Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2017
+
+ 26 citations
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075)Citation details (/informatics/read/publications/pmid-29211795-70b3c7c7.html)
+
+ Music and Learning‐Induced Cortical Plasticity (https://pubmed.ncbi.nlm.nih.gov/14681168/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Annals of the New York Academy of Sciences · 2003
+
+ 207 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/14681168/)Citation details (/informatics/read/publications/pmid-14681168-7da955cf.html)
+
+ Music structure determines heart rate variability of singers (https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00334/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2013
+
+ 160 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00334/full)Citation details (/informatics/read/publications/pmid-23847555-8f35a628.html)
+
+ The neurochemistry and social flow of singing: bonding and oxytocin (https://www.frontiersin.org/articles/10.3389/fnhum.2015.00518/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Human Neuroscience · 2015
+
+ 97 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fnhum.2015.00518/full)Citation details (/informatics/read/publications/pmid-26441614-4106e271.html)
+
+ Effects of choir singing or listening on secretory immunoglobulin A, cortisol, and emotional state (https://link.springer.com/article/10.1007/s10865-004-0006-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of behavioral medicine · 2004
+
+ 569 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s10865-004-0006-9)Citation details (/informatics/read/publications/pmid-15669447-a96c999a.html)
+
+ Does singing facilitate social bonding (https://doi.org/10.47513/mmd.v6i2.180)
+
+ Music and Medicine
+
+ 125 citations
+
+ Read publication ↗ (https://doi.org/10.47513/mmd.v6i2.180)Citation details (/informatics/read/publications/src-c05ccb0f9eb2-2c977d82.html)
+
+ Tapping polyrhythms in music activates language areas (https://doi.org/10.1016/j.neulet.2011.03.015) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience letters · 2011
+
+ 57 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.neulet.2011.03.015)Citation details (/informatics/read/publications/pmid-21397659-f5f211f3.html)
+
+ Music and social bonding: “self-other” merging and neurohormonal mechanisms (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01096/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2014
+
+ 272 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01096/full)Citation details (/informatics/read/publications/pmid-25324805-8567d18c.html)
+
+ A patient-controlled, smartphone-based music intervention to reduce pain—A multi-center observational study of patients with chronic pain (https://doi.org/10.1016/j.eujim.2016.01.002)
+
+ European Journal of Integrative Medicine
+
+ observational study of patients with chronic pain · 13 citations
+
+ “The use of the Music Care application within this setting proved good feasibility”
+
+ Read publication ↗ (https://doi.org/10.1016/j.eujim.2016.01.002)Citation details (/informatics/read/publications/src-e48f73f227c2-5cd57ffe.html)
+
+ Music and Memory in Advertising: Music as a Device of Implicit Learning and Recall (https://doi.org/10.3828/msmi.1.1.7)
+
+ Music, Sound, and the Moving Image
+
+ 38 citations
+
+ “music is effective in facilitating both implicit learning and recall of the advertised product, showing that, under non-attentive conditions, there appears to be a certain mechanism of unconscious elaboration of the musical signal”
+
+ Read publication ↗ (https://doi.org/10.3828/msmi.1.1.7)Citation details (/informatics/read/publications/src-20d1ad4a5931-073043e7.html)
+
+ Listening to polyphonic music recruits domain-general attention and working memory circuits (https://link.springer.com/article/10.3758/CABN.2.2.121) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cognitive, affective & behavioral neuroscience · 2002
+
+ 296 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.3758/CABN.2.2.121)Citation details (/informatics/read/publications/pmid-12455680-cfcfe694.html)
+
+ Effects of Background Music on Phonological Short-Term Memory (https://doi.org/10.1080/14640748908402355)
+
+ The Quarterly Journal of Experimental Psychology Section A
+
+ 537 citations
+
+ Read publication ↗ (https://doi.org/10.1080/14640748908402355)Citation details (/informatics/read/publications/src-f8862893c189-d1148e1b.html)
+
+ Music-based memory enhancement in Alzheimer's Disease: Promise and limitations (https://doi.org/10.1016/j.neuropsychologia.2012.09.019)
+
+ Neuropsychologia
+
+ 118 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuropsychologia.2012.09.019)Citation details (/informatics/read/publications/src-374faac36b5c-329136e8.html)
+
+ Music-dependent memory: The roles of tempo change and mood mediation (https://psycnet.apa.org/record/1996-06524-003) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Experimental Psychology: Learning, Memory, and Cognition · 1996
+
+ 162 citations
+
+ Read publication ↗ (https://psycnet.apa.org/record/1996-06524-003)Citation details (/informatics/read/publications/doi-e7641c6e0eb6fd54-c0fcef68.html)
+
+ Remembrance of Things Past: Music, Autobiographical Memory and Emotion (http://www.acrwebsite.org/search/view-conference-proceedings.aspx?Id=7363)
+
+ Advances in Consumer Research
+
+ 295 citations
+
+ Read publication ↗ (http://www.acrwebsite.org/search/view-conference-proceedings.aspx?Id=7363)Citation details (/informatics/read/publications/src-c597fbe363bf-ebf99fa1.html)
+
+ Music, memory and emotion (https://jbiol.biomedcentral.com/articles/10.1186/jbiol82) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of biology · 2008
+
+ 226 citations
+
+ Read publication ↗ (https://jbiol.biomedcentral.com/articles/10.1186/jbiol82)Citation details (/informatics/read/publications/pmid-18710596-894753e4.html)
+
+ An overview of research on music and learning (https://www.researchgate.net/publication/245362946_An_overview_of_research_on_music_and_learning)
+
+ New England Conservatory
+
+ 86 citations
+
+ Read publication ↗ (https://www.researchgate.net/publication/245362946_An_overview_of_research_on_music_and_learning)Citation details (/informatics/read/publications/src-dec9f0a63b40-448fb418.html)
+
+ The Effect of Background Music on Learning (https://doi.org/10.1007/978-1-4020-9018-9_56)
+
+ Psychology of Music
+
+ 115 citations
+
+ “an improvement in co-ordination was observed”
+
+ Read publication ↗ (https://doi.org/10.1007/978-1-4020-9018-9_56)Citation details (/informatics/read/publications/src-9c5bb934b060-62468abf.html)
+
+ Music therapy for the treatment of anxiety: a systematic review with multilevel meta-analyses (https://doi.org/10.1016/j.eclinm.2025.103293) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ EClinicalMedicine · 2025
+
+ Systematic review + meta-analysis
+
+ Study summary
+
+Fifty-one studies and 3,276 participants produced a medium overall effect on anxiety, including a medium effect for self-reported anxiety.
+
+Physiological outcomes were small and non-significant; 39.2% of included studies were rated weak.
+
+ Read publication ↗ (https://doi.org/10.1016/j.eclinm.2025.103293)Citation details (/informatics/read/publications/pmid-40547443-3aa584eb.html)
+
+ Music interventions for posttraumatic stress disorder: A systematic review (https://doi.org/10.1016/j.xjmad.2024.100053) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of mood and anxiety disorders · 2024
+
+ Systematic review
+
+ Study summary
+
+Fourteen studies were included; 13 reported decreased PTSD symptoms, and passive-listening studies also showed promise.
+
+Nine studies were feasibility studies; small samples and weak control groups limit certainty.
+
+ Read publication ↗ (https://doi.org/10.1016/j.xjmad.2024.100053)Citation details (/informatics/read/publications/pmid-40655918-e2edb0b2.html)
+
+ Anatomically distinct dopamine release during anticipation and experience of peak emotion to music (https://www.nature.com/articles/nn.2726) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2011
+
+ Human PET and functional MRI study · 1,354 citations
+
+ Study summary
+
+Pleasurable music was associated with dopamine release in the striatum. Anticipation and peak emotional experience recruited different regions, with caudate involvement during anticipation and nucleus accumbens involvement during peak pleasure.
+
+A small laboratory study of selected listeners. Dopamine release is not a measurement of DRD2 gene expression or a music-therapy outcome.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Healthy listeners selected for strong emotional responses to music
+
+Measurement
+
+PET dopamine-sensitive radioligand imaging and fMRI
+
+A small laboratory study of selected listeners. Dopamine release is not a measurement of DRD2 gene expression or a music-therapy outcome.
+
+Study design and blinding
+
+Human PET and functional MRI study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.2726) · Study source 2 ↗ (https://doi.org/10.1038/nn.2726) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/21217764/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.2726)Citation details (/informatics/read/publications/pmid-21217764-d4f20bbc.html)
+
+ Biological principles for music and mental health (https://www.nature.com/articles/s41398-023-02671-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2023
+
+ Narrative review · 51 citations
+
+ Study summary
+
+The authors organise music and mental-health research around biological principles involving reward, rhythm, learning and social connection. The review examines neural and physiological mechanisms, including dopamine and oxytocin signalling, that may help explain responses to music.
+
+A broad mechanistic review; it does not supply one pooled treatment effect or establish that every music intervention acts through the same pathways.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Human and animal literature
+
+Measurement
+
+Review of biological mechanisms relevant to music and mental health
+
+A broad mechanistic review; it does not supply one pooled treatment effect or establish that every music intervention acts through the same pathways.
+
+Study design and blinding
+
+Narrative review. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41398-023-02671-4) · Study source 2 ↗ (https://doi.org/10.1038/s41398-023-02671-4) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10695969/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/38049408/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41398-023-02671-4)Citation details (/informatics/read/publications/pmid-38049408-98157081.html)
+
+ Brain correlates of music-evoked emotions (https://www.nature.com/articles/nrn3666) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Reviews Neuroscience · 2014
+
+ Narrative review · 1,237 citations
+
+ Study summary
+
+Neuroimaging research links music-evoked emotions to networks involving reward, autonomic regulation and emotional processing, including the nucleus accumbens, amygdala and hypothalamus. The review examines how musical structure and expectation engage these systems.
+
+A review of mechanisms and brain responses; it does not estimate clinical efficacy for a defined music-therapy programme.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Human neuroimaging literature
+
+Measurement
+
+Review of music-evoked emotion and brain activity
+
+A review of mechanisms and brain responses; it does not estimate clinical efficacy for a defined music-therapy programme.
+
+Study design and blinding
+
+Narrative review. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nrn3666) · Study source 2 ↗ (https://doi.org/10.1038/nrn3666) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/24552785/)
+
+ Read publication ↗ (https://www.nature.com/articles/nrn3666)Citation details (/informatics/read/publications/pmid-24552785-e8682aad.html)
+
+Music and therapeutic suggestions during surgery and recovery
+
+3 papers
+
+ The effect of music and music in combination with therapeutic suggestions on postoperative recovery (http://www.diva-portal.org/smash/record.jsf?pid=diva2:248080&dswid=8121) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Linköping University, Department of Medicine and Care, Nursing Science
+
+ randomised controlled trial, double blind · 23 citations
+
+ “Music or music in combination with therapeutic suggestions during surgery and postoperative recovery can be used as an adjunct in multimodal regimes to improve patient recovery process”
+
+ Read publication ↗ (http://www.diva-portal.org/smash/record.jsf?pid=diva2:248080&dswid=8121)Citation details (/informatics/read/publications/src-d57b7c82f21d-77b153f4.html)
+
+ Does Intraoperative Music Therapy or Positive Therapeutic Suggestions during General Anaesthesia affect the postoperative outcome? A double blind randomised controlled trial. (https://journals.lww.com/ijaweb/abstract/2006/50040/does_intraoperative_music_therapy_or_positive.2.aspx) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Indian Journal of Anaesthesia
+
+ randomised controlled trial, double blind · 17 citations
+
+ “study results are similar to that of some previous studies and has clearly proven that music and music with therapeutic suggestions have a definite role in the improvement on the postoperative events as this group required less rescue analgesics and antiemetics.”
+
+ Read publication ↗ (https://journals.lww.com/ijaweb/abstract/2006/50040/does_intraoperative_music_therapy_or_positive.2.aspx)Citation details (/informatics/read/publications/src-18c0ce413c5b-de4ef6ba.html)
+
+ Improved recovery after music and therapeutic suggestions during general anaesthesia: a double‐blind randomised controlled trial (https://pubmed.ncbi.nlm.nih.gov/11472279/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Acta anaesthesiologica Scandinavica · 2001
+
+ randomised controlled trial, double blind · 243 citations
+
+ “intra‐operative music and music in combination with therapeutic suggestions may have some beneficial effects on postoperative recovery after hysterectomy”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11472279/)Citation details (/informatics/read/publications/pmid-11472279-ade6d183.html)
+
+Baroreflex, heart-rate variability and Mayer waves around 0.1 Hz
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+31 papers
+
+ Baroreflex control of heart rate by oxytocin in the solitary-vagal complex (https://pubmed.ncbi.nlm.nih.gov/11792664/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Regulatory, integrative and comparative physiology · 2002
+
+ 140 citations
+
+ “Our data suggest that OT terminals in the solitary vagal complex modulate reflex control of the heart, acting to facilitate vagal outflow and the slowdown of the heart.”
+
+ Bibliography provenance · NPL-31
+
+NPL-31 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedHiga KT et al. (2002). "Baroreflex control of heart rate by oxytocin in the solitary-vagal complex." American Journal of Physiology – Regulatory, Integrative and Comparative Physiology 282(2):R537–R545 (PMID 11792664)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11792664+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11792664/)Citation details (/informatics/read/publications/pmid-11792664-8e7d262c.html)
+
+ Effect of aortic baroreceptor deafferentation on plasma vasopressin and oxytocin in the conscious rat (https://doi.org/10.1016/s0006-8993(96)00813-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain research · 1996
+
+ 5 citations
+
+ “Oxytocin is modulated differently after aortic baroreceptor deafferentation”
+
+ Read publication ↗ (https://doi.org/10.1016/s0006-8993(96)00813-x)Citation details (/informatics/read/publications/pmid-8955924-61f406c5.html)
+
+ Ovarian Hormone Deprivation Reduces Oxytocin Expression in Paraventricular Nucleus Preautonomic Neurons and Correlates with Baroreflex Impairment in Rats (https://www.frontiersin.org/articles/10.3389/fphys.2016.00461/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2016
+
+ 13 citations
+
+ “Several studies have shown that OTergic drive from PVN to brainstem increases baroreflex sensitivity and improves autonomic control of the circulation”
+
+“reduced PVN oxytocin protein levels were positively correlated with decreased baroreflex sensitivity”
+
+ Bibliography provenance · NPL-32
+
+NPL-32 · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedMartins AS et al. (2016). "Ovarian Hormone Deprivation Reduces Oxytocin Expression in Paraventricular Nucleus." Frontiers in Physiology (PMC 5063006)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3389%2Ffphys.2016.00461%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2016.00461/full)Citation details (/informatics/read/publications/pmid-27790154-0c03ebc5.html)
+
+ Neurochemical Circuits Subserving Fluid Balance and Baroreflex: A Role for Serotonin, Oxytocin, and Gonadal Steroids (https://doi.org/10.1201/b15544-13)
+
+ Europe PMC
+
+ 19 citations
+
+ Read publication ↗ (https://doi.org/10.1201/b15544-13)Citation details (/informatics/read/publications/src-a91553bc6cb6-f9632c7c.html)
+
+ Oxytocin augments baroreflex bradycardia in conscious rats (https://doi.org/10.1016/0196-9781(94)90049-3)
+
+ Peptides
+
+ 22 citations
+
+ Read publication ↗ (https://doi.org/10.1016/0196-9781(94)90049-3)Citation details (/informatics/read/publications/src-8696e46a8595-fbb4507f.html)
+
+ Baroreceptor influences on oxytocin and vasopressin secretion. (https://pubmed.ncbi.nlm.nih.gov/2914733/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Hypertension (Dallas, Tex. : 1979) · 1989
+
+ 66 citations
+
+ Bibliography provenance · NPL-34
+
+NPL-34 · Metadata matchedJournal publication · Not independently appraised
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedHaanwinckel MA et al. (1995). "Baroreceptor influences on oxytocin and vasopressin secretion." Experimental Physiology (PMID 2914733)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A2914733+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/2914733/)Citation details (/informatics/read/publications/pmid-2914733-75aa972b.html)
+
+ Oxytocinergic regulation of cardiovascular function: studies in oxytocin-deficient mice (https://pubmed.ncbi.nlm.nih.gov/12531722/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Heart and circulatory physiology · 2003
+
+ 77 citations
+
+ “OT's role in BP and baroreflex/autonomic balance. The data provide the first experimental evidence for a role of endogenous OT in the maintenance of tonic BP”
+
+“Alterations in baroreflex function were noted in mice lacking OT”
+
+“There is much evidence to show that brain peptides regulate BP and autonomic balance”
+
+“For the highly complementary peptides vasopressin and OT, there are effects on BP, HR, and baroreflex activity”
+
+ Bibliography provenance · NPL-33
+
+NPL-33 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedMichelini LC et al. (2003). "Oxytocinergic regulation of cardiovascular function: studies in oxytocin-deficient mice." American Journal of Physiology – Heart and Circulatory Physiology 284(6):H2269–H2276
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Oxytocinergic+regulation+of+cardiovascular+function%3A+studies+in+oxytocin-deficient+mice%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/12531722/)Citation details (/informatics/read/publications/pmid-12531722-c730ef5a.html)
+
+ Differential effects of vasopressin (AVP) and oxytocin (OXT) on the baroreceptor reflex in conscious rats (https://pubmed.ncbi.nlm.nih.gov/6532580/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical and experimental hypertension. Part A, Theory and practice · 1984
+
+ 9 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/6532580/)Citation details (/informatics/read/publications/pmid-6532580-c05a4c97.html)
+
+ The cardiovascular effects of oxytocin in conscious male rats (https://doi.org/10.1016/0014-2999(85)90497-2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of pharmacology · 1985
+
+ 67 citations
+
+ Read publication ↗ (https://doi.org/10.1016/0014-2999(85)90497-2)Citation details (/informatics/read/publications/pmid-4029259-3438592b.html)
+
+ Dorsal medullary oxytocin, vasopressin, oxytocin antagonist, and TRH effects on gastric acid secretion and heart rate (https://doi.org/10.1016/0196-9781(85)90441-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Peptides · 1985
+
+ 126 citations
+
+ “These findings indicate that oxytocin in the dorsal motor nucleus of the vagus may act as a regulator of vagally-mediated gastric and cardiovascular functions”
+
+ Read publication ↗ (https://doi.org/10.1016/0196-9781(85)90441-3)Citation details (/informatics/read/publications/pmid-3938842-9294cf3d.html)
+
+ Heart Rate Variability Biofeedback as a Method for Assessing Baroreflex Function: A Preliminary Study of Resonance in the Cardiovascular System (https://link.springer.com/article/10.1023/A:1014587304314) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Applied psychophysiology and biofeedback · 2002
+
+ 274 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1023/A:1014587304314)Citation details (/informatics/read/publications/pmid-12001882-84afcf83.html)
+
+ Baroreflex and oscillation of heart period at 0.1 Hz studied by α ‐blockade and cross‐spectral analysis in healthy humans (https://pubmed.ncbi.nlm.nih.gov/11179406/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Journal of physiology · 2001
+
+ 169 citations
+
+ “Here we address the question as to whether the low frequency variability ( ∼ 0.1 Hz) of the heart period may depend on a baroreflex‐mediated response to blood pressure oscillations, induced by the α ‐sympathetic drive on the peripheral resistance.”
+
+“We conclude that in supine rest conditions, the oscillation of RR at low frequency is almost entirely accounted for by a baroreflex mechanism, since it is not produced in the absence of a 0.1 Hz pressure oscillation.”
+
+“The results provide physiological support for the use of non‐invasive estimates of the closed‐loop baroreflex gain from cross‐spectral analysis of blood pressure and heart period variability in the 0.1 Hz range.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11179406/)Citation details (/informatics/read/publications/pmid-11179406-7412867e.html)
+
+ Supine low-frequency power of heart rate variability reflects baroreflex function, not cardiac sympathetic innervation (https://www.ccjm.org/content/76/4_suppl_2/S51)
+
+ Cleveland Clinic Journal of Medicine
+
+ 203 citations
+
+ “LF and LFa were unrelated to myocardial 6-[18F]fluorodopamine-derived radioactivity.”
+
+“LF power, with or without respiratory adjustment, reflects baroreflex modulation and not cardiac sympathetic tone.”
+
+ Read publication ↗ (https://www.ccjm.org/content/76/4_suppl_2/S51)Citation details (/informatics/read/publications/src-701e0de57bdb-0905e2a9.html)
+
+ Heart Rate Variability, Baroreflex Function and Heart Rate Turbulence: Possible Origin and Implications (https://hellenicjcardiol.org/archive/full_text/2007/5/2007_5_278.pdf)
+
+ Hellenic Journal of Cardiology
+
+ 65 citations
+
+ Read publication ↗ (https://hellenicjcardiol.org/archive/full_text/2007/5/2007_5_278.pdf)Citation details (/informatics/read/publications/src-f9a2700acce6-e455a946.html)
+
+ Effects of respiratory time ratio on heart rate variability and spontaneous baroreflex sensitivity (https://pubmed.ncbi.nlm.nih.gov/24092689/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of applied physiology (Bethesda, Md. : 1985) · 2013
+
+ 26 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24092689/)Citation details (/informatics/read/publications/pmid-24092689-f7c3db24.html)
+
+ Heart Rate Variability Biofeedback Increases Baroreflex Gain and Peak Expiratory Flow (https://doi.org/10.1097/01.psy.0000089200.81962.19)
+
+ Psychosomatic Medicine
+
+ 507 citations
+
+ “Heart rate variability biofeedback had strong long-term influences on resting baroreflex gain and pulmonary function. It should be examined as a method for treating cardiovascular and pulmonary diseases.
+
+Also, this study demonstrates neuroplasticity of the baroreflex.”
+
+ Read publication ↗ (https://doi.org/10.1097/01.psy.0000089200.81962.19)Citation details (/informatics/read/publications/src-a880894db1fb-c164576b.html)
+
+ Arterial baroreflex influence on heart rate variability: A mathematical model-based analysis (https://link.springer.com/article/10.1007/BF02344775) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical & biological engineering & computing · 2000
+
+ 41 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/BF02344775)Citation details (/informatics/read/publications/pmid-10829412-93820596.html)
+
+ Physiology and Pathophysiology of Heart Rate and Blood Pressure Variability in Humans: Is Power Spectral Analysis Largely An Index of Baroreflex Gain? (https://doi.org/10.1042/cs0880103)
+
+ Clinical Science
+
+ 348 citations
+
+ “It is often assumed that the power in the low-(around 0.10 Hz) and high-frequency (around 0.25 Hz) bands obtained by power spectral analysis of cardiovascular variables reflects vagal and sympathetic tone respectively.”
+
+ Read publication ↗ (https://doi.org/10.1042/cs0880103)Citation details (/informatics/read/publications/src-6ab0a4d396b2-838b4f1d.html)
+
+ Frequency-dependent baroreflex modulation of blood pressure and heart rate variability in conscious mice (https://pubmed.ncbi.nlm.nih.gov/15951338/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Heart and circulatory physiology · 2005
+
+ 60 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/15951338/)Citation details (/informatics/read/publications/pmid-15951338-7c8c9905.html)
+
+ How Does Heart Rate Variability Biofeedback Work? Resonance, the Baroreflex, and Other Mechanisms (https://doi.org/10.5298/1081-5937-41.1.02)
+
+ Biofeedback
+
+ 79 citations
+
+ Read publication ↗ (https://doi.org/10.5298/1081-5937-41.1.02)Citation details (/informatics/read/publications/src-e981e4a9d34d-280b0fa5.html)
+
+ The enigma of Mayer waves: Facts and models (https://doi.org/10.1016/j.cardiores.2005.11.008)
+
+ Cardiovascular Research
+
+ 569 citations
+
+ “Mayer waves are oscillations of arterial pressure occurring spontaneously in conscious subjects at a frequency lower than respiration ( ∼ 0.1 Hz in humans).”
+
+ Read publication ↗ (https://doi.org/10.1016/j.cardiores.2005.11.008)Citation details (/informatics/read/publications/src-efe6d52e05ce-8bf19412.html)
+
+ A healthy heart is not a metronome: an integrative review of the heart's anatomy and heart rate variability (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01040/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2014
+
+ 807 citations
+
+ “Physiological coherence is used broadly and includes all of the specific approaches for quantifying the various types of coherence measures, such as cross-coherence (frequency entrainment between respiration, BP, and heart rhythms), or synchronization among systems (e.g., synchronization between various EEG rhythms and the cardiac cycle), auto-coherence (stability of a single waveform such as respiration or HRV patterns), and system resonance.”
+
+“A coherent heart rhythm is defined as a relatively harmonic (sine-wave-like) signal with a very narrow, high-amplitude peak in the LF region of the HRV power spectrum with no major peaks in the VLF or HF regions. Coherence is assessed by identifying the maximum peak in the 0.04–0.26 Hz range of the HRV power spectrum, calculating the integral in a window 0.030 Hz wide, centered on the highest peak in that region, and then calculating the total power of the entire spectrum. The coherence ratio is formulated as: (Peak Power/[Total Power – Peak Power])”
+
+“With practice, people can learn to breathe at their cardiovascular system's resonance frequency. This aligns the three oscillators (baroreflex, HR, and BP) at that frequency and moves the peak frequency from the HF range (≈0.2 Hz) to the LF range (≈0.1 Hz). Breathing at the resonance frequency more than doubles the energy in the LF band (0.04–0.15 Hz). This corresponds to the Institute of HeartMath's heart rhythm coherence, which is associated with a “narrow, high-amplitude, easily visualized peak” from 0.09 to 0.14 Hz”
+
+“The resonance frequency model uses the mechanism of slow breathing at an individual’s resonance frequency, while the psychological coherence model adds and emphasizes the importance of the pattern and stability of vagal afferent traffic as important components of emotional self-regulation. Both approaches have been associated with increased overall HRV over time.”
+
+“There is agreement that the concept of “coherence” in the heart rate signal is observed as a peak in the HRV power spectrum around 0.1 Hz, which reflects resonance frequency of breathing and resonance in the baroreflex. The authors’ “psychophysiological coherence model” advocates biofeedback training that actually creates a maximum of HRV variability at this virtual single frequency.”
+
+“It is known that the power spectrum distribution of normal fluctuations in a healthy heart follows an 1/f pattern, characteristic of fractal signals. So, this leads us to juxtapose Coherence and simplicity vs fractals and complexity.”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01040/full)Citation details (/informatics/read/publications/pmid-25324790-a2c541d6.html)
+
+ Heart rate variability – a historical perspective (https://www.frontiersin.org/articles/10.3389/fphys.2011.00086/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2011
+
+ 646 citations
+
+ “The most common methods evaluate fractal-like properties of the heart rate time series. For example, the heart rate frequency (f) spectrum exhibits an inverse power law relationship”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2011.00086/full)Citation details (/informatics/read/publications/pmid-22144961-e80899f5.html)
+
+ Hypothetical Control of Heart Rate Variability (https://www.frontiersin.org/articles/10.3389/fphys.2019.01078/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2019
+
+ 4 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2019.01078/full)Citation details (/informatics/read/publications/pmid-31507444-dd00a38f.html)
+
+ Fractals in the nervous system: conceptual implications for theoretical neuroscience (https://www.frontiersin.org/articles/10.3389/fphys.2010.00015/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2010
+
+ 213 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2010.00015/full)Citation details (/informatics/read/publications/pmid-21423358-dbbcc120.html)
+
+ Fractal physiology and the fractional calculus: a perspective (https://www.frontiersin.org/articles/10.3389/fphys.2010.00012/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2010
+
+ 201 citations
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2010.00012/full)Citation details (/informatics/read/publications/pmid-21423355-d9a4dee1.html)
+
+ Oxytocin Increases Heart Rate Variability in Humans at Rest: Implications for Social Approach-Related Motivation and Capacity for Social Engagement (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044014) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ PloS one · 2012
+
+ 123 citations
+
+ “Together with the broader literature on OT and HRV, findings suggest that acute administration of OT may facilitate a fundamental psychophysiological feature of social behaviour, increasing capacity for social engagement.
+
+Findings also suggest that HRV changes may provide a novel biomarker of response to OT nasal spray that can be incorporated into research on response to treatment.”
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044014)Citation details (/informatics/read/publications/pmid-22937145-c459a28c.html)
+
+ Intranasally administered oxytocin decreases heart rate and increases heart rate variability in dogs (https://doi.org/10.1016/j.jveb.2014.09.050)
+
+ Journal of Veterinary Behavior
+
+ 22 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.jveb.2014.09.050)Citation details (/informatics/read/publications/src-1f31858ead8a-4a11e59b.html)
+
+ Oxytocin increases autonomic cardiac control: Moderation by loneliness (https://doi.org/10.1016/j.biopsycho.2010.11.006)
+
+ Biological Psychology
+
+ 174 citations
+
+ “oxytocin increased high frequency heart rate variability, a relatively pure measure of parasympathetic cardiac control, and decreased pre-ejection period, a well-validated marker of enhanced sympathetic cardiac control”
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsycho.2010.11.006)Citation details (/informatics/read/publications/src-065117587152-1d0d3557.html)
+
+ Intranasal oxytocin increases heart-rate variability in men at clinical high risk for psychosis: a proof-of-concept study (https://www.nature.com/articles/s41398-020-00890-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2020
+
+ 1 citation
+
+ “Autonomic nervous system (ANS) dysfunction (i.e., increased sympathetic and/or decreased parasympathetic activity) has been proposed to contribute to psychosis vulnerability.”
+
+ Read publication ↗ (https://www.nature.com/articles/s41398-020-00890-7)Citation details (/informatics/read/publications/pmid-32655132-82c00011.html)
+
+ Benefits of oxytocin administration in obstructive sleep apnea (https://pubmed.ncbi.nlm.nih.gov/28798255/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Lung cellular and molecular physiology · 2017
+
+ 11 citations
+
+ “Oxytocin significantly increased indexes of parasympathetic activity, including heart rate variability”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28798255/)Citation details (/informatics/read/publications/pmid-28798255-e5426425.html)
+
+← Brain entrainment, sound and gene expression (/informatics/research/?collection=sound&chapter=1)Music and gene expression → (/informatics/research/?collection=sound&chapter=3)

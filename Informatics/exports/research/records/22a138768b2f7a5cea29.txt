@@ -1,0 +1,27 @@
+Theoretical principles of transcription factor traffic on folded chromatin.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-3775d2078838e2-22a13876.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Theoretical principles of transcription factor traffic on folded chromatin. (https://pubmed.ncbi.nlm.nih.gov/29712907/)
+
+ Nature communications · 2018
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Fractal TFBS Analysis.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-206
+
+NPL-206 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedCortini R, Filion GJ (2018). "Theoretical principles of transcription factor traffic on folded chromatin." Nature Communications 9:1740. DOI: 10.1038/s41467-018-04130-x
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-018-04130-x%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29712907/)Citation details (/informatics/read/publications/hsi-3775d2078838e2-22a13876.html)

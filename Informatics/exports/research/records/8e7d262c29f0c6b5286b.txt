@@ -1,0 +1,23 @@
+Baroreflex control of heart rate by oxytocin in the solitary-vagal complex
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-11792664-8e7d262c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Baroreflex control of heart rate by oxytocin in the solitary-vagal complex (https://pubmed.ncbi.nlm.nih.gov/11792664/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Regulatory, integrative and comparative physiology · 2002
+
+ 140 citations
+
+ “Our data suggest that OT terminals in the solitary vagal complex modulate reflex control of the heart, acting to facilitate vagal outflow and the slowdown of the heart.”
+
+ Bibliography provenance · NPL-31
+
+NPL-31 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedHiga KT et al. (2002). "Baroreflex control of heart rate by oxytocin in the solitary-vagal complex." American Journal of Physiology – Regulatory, Integrative and Comparative Physiology 282(2):R537–R545 (PMID 11792664)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11792664+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11792664/)Citation details (/informatics/read/publications/pmid-11792664-8e7d262c.html)

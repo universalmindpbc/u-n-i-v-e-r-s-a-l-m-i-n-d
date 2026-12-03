@@ -1,0 +1,55 @@
+Cognitive behavioral treatment of PTSD in residents of battered women's shelters: results of a randomized clinical trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-21787052-734e8f78.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Cognitive behavioral treatment of PTSD in residents of battered women's shelters: results of a randomized clinical trial. (https://doi.org/10.1037/a0023822) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of consulting and clinical psychology · 2011
+
+ Randomized controlled trial
+
+ Study summary
+
+The trial found lower reabuse risk and improvement in selected PTSD symptom clusters. It did not establish a clear overall PTSD-severity benefit.
+
+Small Phase I trial; interviewers not assured masked and depression imbalance required adjustment. Most women left shelter before completing therapy.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Shelter-based HOPE cognitive-behavioral treatment. Up to twelve sessions, approximately twice weekly while in shelter.
+
+Comparison
+
+Standard shelter services.
+
+Participants
+
+Urn allocation stratified by PTSD status and psychotropic medication: 35 per arm.
+
+Measurement
+
+Reabuse; Overall PTSD severity/diagnosis
+
+Timing
+
+Six months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Urn allocation stratified by PTSD status and psychotropic medication: 35 per arm.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21787052%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3144508/)
+
+ Read publication ↗ (https://doi.org/10.1037/a0023822)Citation details (/informatics/read/publications/dv-adult-therapy-21787052-734e8f78.html)

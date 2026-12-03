@@ -1,0 +1,27 @@
+The Oxytocin Receptor as an Acute Phase Protein and its Signaling Pathways in Response to Inflammation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/oxtr-il6-sun2015-f3a13140.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Oxytocin Receptor as an Acute Phase Protein and its Signaling Pathways in Response to Inflammation (https://scholarship.miami.edu/esploro/outputs/graduate/The-Oxytocin-Receptor-as-an-Acute/991031447797402976)
+
+ University of Miami thesis repository · 2015
+
+ University of Miami master’s thesis; repository abstract
+
+ Study summary
+
+The abstract reports inflammatory induction of OXTR in THP-1 cells and investigates NF-κB-associated regulation. IL-6 alone did not reproduce the LPS-related receptor increase in the reported experiment.
+
+Full text was restricted at review. This work comes from the research lineage of the later Szeto macrophage paper; it is not counted as an independent replication. The exact dataset overlap remains unresolved. Access: Repository abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+University of Miami master’s thesis; repository abstract
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://scholarship.miami.edu/esploro/outputs/graduate/The-Oxytocin-Receptor-as-an-Acute/991031447797402976)Citation details (/informatics/read/publications/oxtr-il6-sun2015-f3a13140.html)

@@ -1,0 +1,59 @@
+A Randomized Controlled Clinical Trial of the Strength at Home Men's Program for Partner Violence in Military Veterans.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-26613288-cb985ae2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A Randomized Controlled Clinical Trial of the Strength at Home Men's Program for Partner Violence in Military Veterans. (https://doi.org/10.4088/jcp.15m10020) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+The Journal of clinical psychiatry · 2016
+
+ Randomized controlled trial
+
+ Study summary
+
+Modeled physical and psychological IPV trajectories favored SAH-M. Immediate post-treatment benefit was clearer; the later physical-recidivism comparison was not statistically significant.
+
+Selected male military/veteran population; incomplete follow-up, limited collateral coverage, and referral comparator. The later physical-violence comparison was inconclusive.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Strength at Home Men: trauma-informed group programme 12 weekly two-hour closed-group sessions
+
+Comparison
+
+Enhanced treatment as usual with mental-health and IPV-service referrals
+
+Participants
+
+135 men in longitudinal intention-to-treat analyses: SAH-M67, ETAU68; 111 partners supplied collateral information. Follow-up observations were incomplete.
+
+Measurement
+
+Physical IPV trajectory; Psychological IPV trajectory; Physical recidivism; Physical recidivism; Physical IPV between-group effect; Psychological IPV between-group effect; Emotional-abuse subdomains
+
+Timing
+
+Baseline, post-treatment (~3months), final follow-up (~6months from baseline); Same three assessments; Post-treatment; 3months after treatment (~6months after baseline); Final follow-up; Across assessments
+
+Trial
+
+NCT01435512
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. A veteran/service-member sample and referral comparator limit generalization; masking and attrition not established from abstract.
+
+Study design and blinding
+
+After baseline assessment, blocks of4–5 men were allocated with a random-number generator.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/26613288) · Study source 2 ↗ (https://api.crossref.org/works/10.4088%2Fjcp.15m10020) · Study source 3 ↗ (https://strengthathome.org/wp-content/uploads/2020/05/RCT-for-SAH-Mens-Program-2016.pdf) · Trial register ↗ (https://clinicaltrials.gov/study/NCT01435512)
+
+ Read publication ↗ (https://doi.org/10.4088/jcp.15m10020)Citation details (/informatics/read/publications/dv-reviews-26613288-cb985ae2.html)

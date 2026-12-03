@@ -1,0 +1,55 @@
+Individually tailored Internet-delivered cognitive-behavioral therapy for survivors of intimate partner violence: A randomized controlled pilot trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-34584851-9aea7273.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Individually tailored Internet-delivered cognitive-behavioral therapy for survivors of intimate partner violence: A randomized controlled pilot trial. (https://doi.org/10.1016/j.invent.2021.100453) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Internet interventions · 2021
+
+ Randomized controlled trial
+
+ Study summary
+
+Some PTSD/depression measures favored guided internet CBT, while others did not. Follow-up improvements after both arms received treatment are within-group findings.
+
+Small feasibility study, waitlist comparison, moderate adherence and substantial long-term attrition. Ongoing IPV excluded; later follow-up lacked an untreated comparator.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Individually tailored internet CBT with guided self-help. Eight weeks; symptom-focused modules.
+
+Comparison
+
+Waitlist with delayed treatment.
+
+Participants
+
+64 randomized and included in multilevel models; 58 completed post-treatment assessment and 42 follow-up.
+
+Measurement
+
+PTSD, IES-R; Depression, BDI-II; PDS, PHQ-9, anxiety and quality of life
+
+Timing
+
+Post-treatment
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Independent person used a random-number service for 1:1 allocation: 32 per arm.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34584851%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1016%2Fj.invent.2021.100453) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8452796/)
+
+ Read publication ↗ (https://doi.org/10.1016/j.invent.2021.100453)Citation details (/informatics/read/publications/dv-adult-therapy-34584851-9aea7273.html)

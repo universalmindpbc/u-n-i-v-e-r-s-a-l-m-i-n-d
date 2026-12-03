@@ -1,0 +1,11 @@
+Predicting Depression via Social Media
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-346c18a7b207-3a66bab1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Predicting Depression via Social Media (https://www.microsoft.com/en-us/research/publication/predicting-depression-via-social-media/)
+
+ Proceedings of the International AAAI Conference on Web and Social Media
+
+ Read publication ↗ (https://www.microsoft.com/en-us/research/publication/predicting-depression-via-social-media/)Citation details (/informatics/read/publications/src-346c18a7b207-3a66bab1.html)

@@ -1,0 +1,29 @@
+Structural basis for the activation and ligand recognition of the human oxytocin receptor.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-aecb6ce44b1875-0e944040.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Structural basis for the activation and ligand recognition of the human oxytocin receptor. (https://pubmed.ncbi.nlm.nih.gov/35851571/)
+
+ Nature communications · 2022
+
+ Journal publication
+
+ Study summary
+
+Reference associated with OXTR Influence on Facial Microcirculation.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-27
+
+NPL-27 · Metadata matchedJournal publication · Not independently appraised
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedYin J et al. (2022). "Structural basis for the activation and ligand recognition of the human oxytocin receptor." Nature Communications 13:4153
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Structural+basis+for+the+activation+and+ligand+recognition+of+the+human+oxytocin+receptor%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35851571/)Citation details (/informatics/read/publications/hsi-aecb6ce44b1875-0e944040.html)

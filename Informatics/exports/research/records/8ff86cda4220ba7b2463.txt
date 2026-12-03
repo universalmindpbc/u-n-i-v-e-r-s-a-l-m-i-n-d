@@ -1,0 +1,51 @@
+Effect of Mindfulness Meditation on Intraocular Pressure and Trabecular Meshwork Gene Expression: A Randomized Controlled Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-33393484-8ff86cda.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effect of Mindfulness Meditation on Intraocular Pressure and Trabecular Meshwork Gene Expression: A Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/33393484/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ American journal of ophthalmology · 2021
+
+ Single-blind randomized controlled trial · 32 citations
+
+ Study summary
+
+In 60 glaucoma patients, a three-week meditation adjunct reduced intraocular pressure relative to medication alone and was associated with trabecular-meshwork expression changes involving nitric-oxide and inflammatory pathways.
+
+The measured tissue was ocular rather than brain tissue. The short, small trial and multiple molecular endpoints do not establish a general genomic mechanism or replacement for glaucoma care.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Intervention
+
+Three-week meditation adjunct
+
+Comparison
+
+Glaucoma medication alone
+
+Participants
+
+60 glaucoma patients
+
+Measurement
+
+Trabecular-meshwork gene expression and intraocular pressure
+
+Genes measured
+
+NOS1, NOS3
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33393484/) · Study source 2 ↗ (https://doi.org/10.1016/j.ajo.2020.10.012)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33393484/)Citation details (/informatics/read/publications/pmid-33393484-8ff86cda.html)

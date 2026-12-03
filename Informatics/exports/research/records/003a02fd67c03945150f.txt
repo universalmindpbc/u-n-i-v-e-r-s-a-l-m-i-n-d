@@ -1,0 +1,37 @@
+Fractional Transport of Photons in Deterministic Aperiodic Structures
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-017-02170-9-003a02fd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Fractional Transport of Photons in Deterministic Aperiodic Structures (https://www.nature.com/articles/s41598-017-02170-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Numerical wave transport and analytical fractional-dynamics modelling · 23 citations
+
+ Study summary
+
+Transfer-matrix simulations compare photon propagation in deterministic aperiodic structures. Fibonacci and Thue–Morse stacks exhibit anomalous power-law transport, while Rudin–Shapiro structures exhibit a distinct logarithmic regime.
+
+These are modelled transport regimes under specified optical assumptions. The logarithmic result is associated with Rudin–Shapiro structures, not a finding unique to Fibonacci sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Numerical wave transport and analytical fractional-dynamics modelling
+
+Measurement
+
+Time-domain transfer matrices and fractional transport models
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Numerical wave transport and analytical fractional-dynamics modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-017-02170-9)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-017-02170-9)Citation details (/informatics/read/publications/nature-fibonacci-s41598-017-02170-9-003a02fd.html)

@@ -1,0 +1,27 @@
+Positional distribution of transcription factor binding sites in Arabidopsis thaliana.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-a2182f3ffa9feb-9689378b.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Positional distribution of transcription factor binding sites in Arabidopsis thaliana. (https://pubmed.ncbi.nlm.nih.gov/27117388/)
+
+ Scientific reports · 2016
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Fractal TFBS Analysis.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-208
+
+NPL-208 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedYu CP, Lin JJ, Li WH (2016). "Positional distribution of transcription factor binding sites in Arabidopsis thaliana." Scientific Reports 6:25164. DOI: 10.1038/srep25164
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fsrep25164%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/27117388/)Citation details (/informatics/read/publications/hsi-a2182f3ffa9feb-9689378b.html)

@@ -1,0 +1,45 @@
+Social stress induces neurovascular pathology promoting depression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-29184215-506e584f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Social stress induces neurovascular pathology promoting depression (https://www.nature.com/articles/s41593-017-0010-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2017
+
+ Experimental mouse study with human postmortem comparison · 971 citations
+
+ Study summary
+
+Chronic social stress reduced the tight-junction protein claudin-5 in susceptible mice, increasing blood–brain barrier permeability and allowing peripheral IL-6 into the brain. Reduced CLDN5 was also observed in postmortem tissue from people with depression.
+
+Causal manipulations were performed in mice. IL-6 infiltration is a protein-level finding; the human comparison is observational.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Participants
+
+Mice and human postmortem tissue
+
+Measurement
+
+Blood–brain barrier permeability, CLDN5 expression and IL-6 protein
+
+Genes measured
+
+CLDN5
+
+Causal manipulations were performed in mice. IL-6 infiltration is a protein-level finding; the human comparison is observational.
+
+Study design and blinding
+
+Experimental mouse study with human postmortem comparison. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41593-017-0010-3) · Study source 2 ↗ (https://doi.org/10.1038/s41593-017-0010-3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5726568/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/29184215/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41593-017-0010-3)Citation details (/informatics/read/publications/pmid-29184215-506e584f.html)

@@ -1,0 +1,37 @@
+Flowing Landscapes: A Motion-Synced In-Car VR Mindfulness Experience with Biofeedback-Driven Adjustments for Motion Sickness
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-70831a49e6f6d0-94522253.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Flowing Landscapes: A Motion-Synced In-Car VR Mindfulness Experience with Biofeedback-Driven Adjustments for Motion Sickness (https://doi.org/10.1007/978-3-031-92689-1_9)
+
+ Lecture Notes in Computer Science · 2025
+
+ Methods verification incomplete
+
+ Study summary
+
+Twenty participants tested four conditions. The reported benefit concerns motion sickness and the experience of the virtual landscape. It has limited bearing on anxiety treatment.
+
+The abstract confirms physiology-driven adjustments during testing with 20 people. It leaves the specific signal unidentified.
+
+ Study methods and measurements
+
+Evidence
+
+Signal or implementation unclear
+
+Measurement
+
+Signal or implementation unclear
+
+The abstract confirms physiology-driven adjustments during testing with 20 people. It leaves the specific signal unidentified.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1007/978-3-031-92689-1_9)
+
+ Read publication ↗ (https://doi.org/10.1007/978-3-031-92689-1_9)Citation details (/informatics/read/publications/lab-70831a49e6f6d0-94522253.html)

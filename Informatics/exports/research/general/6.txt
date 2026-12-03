@@ -1,0 +1,77 @@
+Visual interventions and art therapy
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 06
+
+Visual interventions and art therapy
+
+Trust FactorChapter Trust Factor: 1 of 36 papers
+
+Virtual reality interventions for PTSD in veterans
+
+2 papers
+
+ Virtual reality exposure-based therapy for the treatment of post-traumatic stress disorder: a review of its efficacy, the adequacy of the treatment protocol, and its acceptability (https://doi.org/10.2147/ndt.s89542)
+
+ Neuropsychiatric disease and treatment · 2015
+
+ 157 citations
+
+ Read publication ↗ (https://doi.org/10.2147/ndt.s89542)Citation details (/informatics/read/publications/pmid-26491332-dad40376.html)
+
+ Baseline psychophysiological and cortisol reactivity as a predictor of PTSD treatment outcome in virtual reality exposure therapy (https://pmc.ncbi.nlm.nih.gov/articles/PMC5392238/)
+
+ Behaviour research and therapy
+
+ 74 citations
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5392238/)Citation details (/informatics/read/publications/src-507ea85612c7-8385e3f4.html)
+
+Near-infrared treatment research for traumatic brain injury
+
+1 paper
+
+ Treatments for traumatic brain injury with emphasis on transcranial near-infrared laser phototherapy (https://doi.org/10.2147/ndt.s65809) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuropsychiatric disease and treatment · 2015
+
+ 97 citations
+
+ Read publication ↗ (https://doi.org/10.2147/ndt.s65809)Citation details (/informatics/read/publications/pmid-26347062-cb1f781f.html)
+
+Art therapy with military personnel and veterans
+
+1 paper
+
+ Art therapy for PTSD and TBI: A senior active duty military service member’s therapeutic journey (https://doi.org/10.1016/j.aip.2016.05.015) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2016
+
+ 52 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2016.05.015)Citation details (/informatics/read/publications/doi-2f565d066e4e774b-e63ed569.html)
+
+Art therapy with at-risk youth
+
+2 papers
+
+ The art of wellness: A 14-week art therapy program for at-risk youth (https://doi.org/10.1016/j.aip.2015.05.007) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2015
+
+ 42 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2015.05.007)Citation details (/informatics/read/publications/doi-b2b4a7cf6604ec4e-409e2bb9.html)
+
+ Ethical implications of cross-cultural international art therapy (https://doi.org/10.1016/j.aip.2017.08.005) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2017
+
+ 16 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2017.08.005)Citation details (/informatics/read/publications/doi-befa7b53c55cb589-a7e40625.html)
+
+← Population health and wellbeing (/informatics/research/?collection=general&chapter=5)Computing, trust and economics → (/informatics/research/?collection=general&chapter=7)

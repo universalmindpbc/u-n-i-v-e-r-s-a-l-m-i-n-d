@@ -1,0 +1,553 @@
+AI Guided Recommendations
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 07
+
+AI Guided Recommendations
+
+10 papers
+
+Domestic & Family Violence
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+10 papers
+
+Vision includes 10 publications: 6 randomized trial reports, 0 reviews or meta-analyses, and 4 other studies. Primary collection labels describe the research approach, not established effectiveness.
+
+This approved research collection contains 117 publications: 51 randomized controlled trial reports, 25 reviews or meta-analyses, and 41 other studies. These are publication counts, not independent trials or participants. Selected approaches include 10 EMDR publications, 9 on mindfulness or meditation, and 8 on music-based approaches; these groups overlap and do not cover every approach.
+
+AI assessed; human approved for publication. These are research summaries, not personal treatment recommendations. Evidence was assessed from 74 abstracts, 22 selected-methods sources and 21 retained full-text appraisals. No double-blind trial is verified. Benefits, null results, harms-reporting gaps and population limits remain attached to each paper.
+
+Trust Factor describes the study designs represented in this subchapter. Two crosses mean at least three distinct randomized controlled trials are represented. Linked reports of the same trial count once. The crosses do not establish that every approach is effective or suitable for every person; read each paper’s findings and limitations.
+
+ A pilot study of the feasibility and preliminary outcomes of sequential TF-CBT and EMDR online group therapy for adult women with histories of childhood sexual abuse. (https://doi.org/10.3389/fpsyg.2026.1872104) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+Frontiers in Psychology · 2026
+
+ Pilot randomized sequence study; completer analysis
+
+ Study summary
+
+Most statistical tests were nonsignificant; descriptive gains among nine completers do not establish efficacy.
+
+71% attrition, tiny sequence groups and no long-term follow-up; not independent replication of the 2024 report.
+
+ Study methods and measurements
+
+Evidence
+
+Pilot randomized sequence study; completer analysis
+
+Intervention
+
+Sequential EMDR G-TEP and TF-CBT Sixteen sessions across two eight-week phases.
+
+Comparison
+
+Reverse treatment sequence; no untreated control.
+
+Participants
+
+9 of 31 eligible recruits completed both phases (5 EMDR→CBT, 4 CBT→EMDR).
+
+Measurement
+
+Feasibility/retention; Symptoms and life satisfaction
+
+Timing
+
+end of sixteen-week sequence; end of sequence
+
+Trial
+
+NCT04813224
+
+Related adult childhood-abuse evidence with explicit family-violence exposure in part of the cohort. Family violence is documented for part of the cohort, but not a whole-sample adult-IPV effect; no ongoing-violence outcome.
+
+Study design and blinding
+
+Full text reports randomized sequence assignment; same family as the 2024 trial.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42529059/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2026.1872104) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416442/fullTextXML) · Study source 4 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1872104)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2026.1872104)Citation details (/informatics/read/publications/dv-vision-42529059-ed030cb6.html)
+
+ Psychological intervention in women victims of childhood sexual abuse: a randomized controlled clinical trial comparing EMDR psychotherapy and trauma-focused cognitive behavioral therapy. (https://doi.org/10.3389/fpsyt.2024.1360388) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+Frontiers in Psychiatry · 2024
+
+ Randomized active-comparator trial
+
+ Study summary
+
+No significant between-group differences were found; within-group changes varied by symptom.
+
+Small completer analysis and no long-term follow-up; nonsignificant differences do not prove equivalence.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized active-comparator trial
+
+Intervention
+
+EMDR group traumatic-episode protocol via Zoom Eight weekly approximately 60-minute sessions; groups of 2–4.
+
+Comparison
+
+Online group trauma-focused CBT.
+
+Participants
+
+19 women in first-phase analysis; later report identifies 31 eligible recruits.
+
+Measurement
+
+PTSD, dissociation, psychopathology and quality-of-life measures
+
+Timing
+
+immediately after treatment
+
+Trial
+
+NCT04813224
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Family/partner perpetration is not established for the whole sample; do not label this an adult IPV trial.
+
+Study design and blinding
+
+Permuted blocks generated with Randomizer.org; assignment followed enrollment order.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38868491/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2024.1360388) · Study source 3 ↗ (https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1360388/full) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11167727/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2024.1360388)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2024.1360388)Citation details (/informatics/read/publications/dv-vision-38868491-3889e875.html)
+
+ Skills training followed by either EMDR or narrative therapy for posttraumatic stress disorder in adult survivors of childhood abuse: a randomized controlled trial. (https://doi.org/10.1080/20008066.2024.2332104) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+European Journal of Psychotraumatology · 2024
+
+ Assessor-blinded randomized controlled trial
+
+ Study summary
+
+Both phase-based treatments improved symptoms; no significant between-treatment differences were found.
+
+Substantial late missingness and limited power mean no detected difference does not establish equivalence.
+
+ Study methods and measurements
+
+Evidence
+
+Assessor-blinded randomized controlled trial
+
+Intervention
+
+STAIR followed by EMDR Eight weekly 60-minute STAIR sessions, then 8–12 weekly 90-minute EMDR sessions.
+
+Comparison
+
+Same STAIR phase followed by narrative therapy.
+
+Participants
+
+68 randomized; intention-to-treat mixed models.
+
+Measurement
+
+Clinician/self-rated PTSD; Depression, anxiety, regulation, dissociation, interpersonal functioning
+
+Timing
+
+post-treatment, three and twelve months; post-treatment and follow-up
+
+Trial
+
+NCT01443182
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Family/partner perpetration is not established for the whole sample; do not label this an adult IPV trial.
+
+Study design and blinding
+
+Independent researcher performed permuted-block randomization.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38629403/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2024.2332104) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11025408/fullTextXML) · Study source 4 ↗ (https://api.crossref.org/works/10.1080%2F20008066.2024.2332104)
+
+ Read publication ↗ (https://doi.org/10.1080/20008066.2024.2332104)Citation details (/informatics/read/publications/dv-vision-38629403-047d475c.html)
+
+ Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: randomised clinical trial (https://doi.org/10.1192/bjo.2021.1057) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+BJPsych Open · 2021
+
+ Single-blind randomized controlled trial
+
+ Study summary
+
+Adding STAIR produced no significant advantage over immediate EMDR at post-treatment or follow-up.
+
+No inactive control; null superiority is not proof of equivalence. Historical abuse findings do not establish care for ongoing IPV.
+
+ Study methods and measurements
+
+Evidence
+
+Single-blind randomized controlled trial
+
+Intervention
+
+Immediate EMDR versus STAIR followed by EMDR 16 EMDR sessions; comparator adds eight STAIR sessions; twice-weekly 90-minute sessions.
+
+Comparison
+
+Eight STAIR sessions followed by the same 16-session EMDR course.
+
+Participants
+
+57 STAIR–EMDR and 64 EMDR; 11 discontinued before treatment.
+
+Measurement
+
+PTSD and complex-PTSD symptoms; PTSD diagnostic status
+
+Timing
+
+post-treatment, three and six months; post-treatment
+
+Trial
+
+NTR5991
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Eligibility included caretaker/authority abuse; not all perpetrators necessarily relatives. Ongoing physical/sexual abuse was excluded, so do not generalize to ongoing IPV.
+
+Study design and blinding
+
+Outcome report states random assignment; linked protocol specifies computer-generated blocks of six/eight by site, generated independently and assigned in envelope order.
+
+Study source 1 ↗ (https://doi.org/10.1192/bjo.2021.1057) · Study source 2 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8612023/fullTextXML) · Study source 3 ↗ (https://api.crossref.org/works/10.1192%2Fbjo.2021.1057) · Study source 4 ↗ (https://link.springer.com/article/10.1186/s13063-018-2508-8)
+
+ Read publication ↗ (https://doi.org/10.1192/bjo.2021.1057)Citation details (/informatics/read/publications/dv-vision-426ce6386119-13fd6b54.html)
+
+ Effectiveness of Cognitive Behavioral Therapy and Eye Movement Desensitization and Reprocessing in Child Victims of Domestic Violence. (https://doi.org/10.18502/ijps.v14i1.425) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Iranian journal of psychiatry · 2019
+
+ Randomized comparative trial with blinded assessment
+
+ Study summary
+
+CBT and EMDR improved posttraumatic symptom scores relative to controls; classroom behavior and academic performance did not show clear benefit.
+
+37/139 dropped out, with higher attrition in active arms. Analysis involved completers; alternating allocation details and baseline imbalance raise bias concerns. Follow-up was only two weeks.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized comparative trial with blinded assessment
+
+Intervention
+
+Abuse-focused CBT versus EMDR Up to 12 individual 45–60-minute sessions over 4–12 weeks; treatment-specific stopping rules.
+
+Comparison
+
+CBT, EMDR and no-treatment control; all parents received psychoeducation.
+
+Participants
+
+Reported cohort/enrollment: 139. Analyzed/interviewed: 102.
+
+Measurement
+
+Child/parent posttraumatic symptoms; Classroom behavior and school performance
+
+Timing
+
+Two weeks after treatment
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Methods describe age/sex matching and drawing names from a hat while alternating assignments; concealment is uncertain.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31114620/) · Study source 2 ↗ (https://europepmc.org/article/MED/31114620) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6505052/)
+
+ Read publication ↗ (https://doi.org/10.18502/ijps.v14i1.425)Citation details (/informatics/read/publications/dv-children-31114620-f636aada.html)
+
+ The effectiveness of EMDR with adult female survivors of childhood sexual abuse (https://doi.org/10.1093/swr/23.2.103) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+Social Work Research · 1999
+
+ Randomized controlled trial
+
+ Study summary
+
+EMDR outperformed delayed treatment on four measures post-treatment; at three months it outperformed routine therapy on two of four measures.
+
+Small trial; access restricted to abstract; not an IPV-specific cohort.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Clinical EMDR Six individual EMDR sessions.
+
+Comparison
+
+Six routine individual therapy sessions or delayed treatment.
+
+Participants
+
+59 women randomized among three groups; analysis denominator not established in abstract.
+
+Measurement
+
+Trauma-related symptoms
+
+Timing
+
+post-treatment and three months
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Family/partner perpetration is not established for the whole sample; do not label this an adult IPV trial.
+
+Study design and blinding
+
+Primary publisher abstract explicitly reports random assignment of 59 women.
+
+Study source 1 ↗ (https://doi.org/10.1093/swr/23.2.103) · Study source 2 ↗ (https://academic.oup.com/swr/article-abstract/23/2/103/1637508) · Study source 3 ↗ (https://api.crossref.org/works/10.1093%2Fswr%2F23.2.103)
+
+ Read publication ↗ (https://doi.org/10.1093/swr/23.2.103)Citation details (/informatics/read/publications/dv-vision-d1f88a25c475-89a09758.html)
+
+ A Mixed Methods Evaluation of EMDR for Treating Female Survivors of Sexual and Domestic Violence (https://doi.org/10.1080/21501378.2018.1561146) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Counseling Outcome Research and Evaluation · 2020
+
+ Uncontrolled mixed-methods pre–post study
+
+ Study summary
+
+Depression, anxiety, PTSD and overall distress measures improved after eight sessions; interviews described perceived benefits.
+
+Within-group improvement does not establish EMDR-specific efficacy; overlap with the later 41-client agency report remains unresolved.
+
+ Study methods and measurements
+
+Evidence
+
+Uncontrolled mixed-methods pre–post study
+
+Intervention
+
+Clinical EMDR Eight EMDR sessions.
+
+Comparison
+
+Within-person pretreatment baseline; no concurrent control.
+
+Participants
+
+21 adult female clients; four counselors also interviewed.
+
+Measurement
+
+Depression, anxiety, PTSD, overall wellness
+
+Timing
+
+post-treatment
+
+Directly relevant clinical EMDR evidence for the target population. Do not treat the pooled result as a domestic-violence-only subgroup effect.
+
+Study design and blinding
+
+No random assignment or comparator arm reported.
+
+Study source 1 ↗ (https://doi.org/10.1080/21501378.2018.1561146) · Study source 2 ↗ (https://api.crossref.org/works/10.1080%2F21501378.2018.1561146) · Study source 3 ↗ (https://www.researchgate.net/publication/333591296_A_Mixed_Methods_Evaluation_of_EMDR_for_Treating_Female_Survivors_of_Sexual_and_Domestic_Violence) · Study source 4 ↗ (https://api.crossref.org/works/10.1080%2F21501378.2018.1561146)
+
+ Read publication ↗ (https://doi.org/10.1080/21501378.2018.1561146)Citation details (/informatics/read/publications/dv-vision-da3bfad76f98-d1265939.html)
+
+ Eye movement desensitization and reprocessing (EMDR) therapy in the treatment of victims of domestic violence: A pilot study (https://doi.org/10.1016/j.erap.2012.08.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Revue européenne de psychologie appliquée · 2012
+
+ Nonrandomized controlled pilot
+
+ Study summary
+
+EMDR showed larger PTSD/anxiety reductions than eclectic therapy; both treated groups improved versus untreated controls, with gains reported at six months.
+
+Self-selection, 12-person groups and restrictive trauma-history eligibility limit causal interpretation and generalization.
+
+ Study methods and measurements
+
+Evidence
+
+Nonrandomized controlled pilot
+
+Intervention
+
+Clinical EMDR Five 60-minute sessions after two preliminary interviews.
+
+Comparison
+
+Eclectic psychotherapy and women declining psychotherapy.
+
+Participants
+
+12 EMDR, 12 eclectic therapy, 12 untreated controls; not randomized.
+
+Measurement
+
+PTSD/anxiety/depression scales
+
+Timing
+
+post-treatment and six months
+
+Directly relevant clinical EMDR evidence for the target population. Results do not establish effects on ongoing violence, safety or children.
+
+Study design and blinding
+
+Methods explicitly state randomization was not used; women chose treatment.
+
+Study source 1 ↗ (https://doi.org/10.1016/j.erap.2012.08.006) · Study source 2 ↗ (https://www.efpe.fr/assets/4.-tarquinio---al.-(2012).-eye-movement-desensitization-and-reprocessing-therapy-in-the-treatment-of-victims....pdf) · Study source 3 ↗ (https://api.crossref.org/works/10.1016%2Fj.erap.2012.08.006)
+
+ Read publication ↗ (https://doi.org/10.1016/j.erap.2012.08.006)Citation details (/informatics/read/publications/dv-vision-2a09962793c2-5322487b.html)
+
+ EMDR Treatment of Past Domestic Violence: A Clinical Vignette (https://doi.org/10.1891/1933-3196.3.3.192) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of EMDR Practice and Research · 2009
+
+ Clinical case report
+
+ Study summary
+
+The case no longer met PTSD criteria after treatment; improvement was maintained at three months.
+
+One person cannot establish comparative efficacy, typical response or safety rates.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical case report
+
+Intervention
+
+Clinical EMDR Nine active EMDR sessions.
+
+Comparison
+
+None
+
+Participants
+
+One woman.
+
+Measurement
+
+PTSD/depression/intrusive thoughts
+
+Timing
+
+post-treatment, one and three months
+
+Directly relevant clinical EMDR evidence for the target population. Results do not establish effects on ongoing violence, safety or children.
+
+Study design and blinding
+
+Single case, not randomized.
+
+Study source 1 ↗ (https://doi.org/10.1891/1933-3196.3.3.192) · Study source 2 ↗ (https://api.crossref.org/works/10.1891%2F1933-3196.3.3.192) · Study source 3 ↗ (https://scholarship.miami.edu/esploro/outputs/journalArticle/EMDR-Treatment-of-Past-Domestic-Violence/991031600519702976) · Study source 4 ↗ (https://api.crossref.org/works/10.1891%2F1933-3196.3.3.192)
+
+ Read publication ↗ (https://doi.org/10.1891/1933-3196.3.3.192)Citation details (/informatics/read/publications/dv-vision-d0356a161cd2-b34abf99.html)
+
+ The relative effectiveness of EMDR versus relaxation training with battered women prisoners. (https://doi.org/10.1177/0145445500245006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Behavior Modification · 2000
+
+ Repeated-measures case series
+
+ Study summary
+
+Four of five women showed no additional improvement after EMDR; one improved in anxiety and intrusive thoughts.
+
+Five cases and fixed treatment order cannot establish comparative efficacy or general ineffectiveness.
+
+ Study methods and measurements
+
+Evidence
+
+Repeated-measures case series
+
+Intervention
+
+Clinical EMDR Relaxation phase followed by EMDR; session count not established.
+
+Comparison
+
+Earlier relaxation-training phase in the same participants; no randomized concurrent control.
+
+Participants
+
+Five women; single-case A–B–C sequence.
+
+Measurement
+
+Anxiety, avoidance and intrusive thoughts
+
+Timing
+
+post-treatment
+
+Directly relevant clinical EMDR evidence for the target population. Results do not establish effects on ongoing violence, safety or children.
+
+Study design and blinding
+
+Sequential assessment, relaxation and EMDR phases; no random allocation described.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/11036736/) · Study source 2 ↗ (https://doi.org/10.1177/0145445500245006) · Study source 3 ↗ (https://api.crossref.org/works/10.1177%2F0145445500245006)
+
+ Read publication ↗ (https://doi.org/10.1177/0145445500245006)Citation details (/informatics/read/publications/dv-vision-11036736-2ce3a898.html)
+
+← Geometry of vision (/informatics/research/?collection=vision&chapter=6)AI Guided Youth Research → (/informatics/research/?collection=vision&chapter=8)

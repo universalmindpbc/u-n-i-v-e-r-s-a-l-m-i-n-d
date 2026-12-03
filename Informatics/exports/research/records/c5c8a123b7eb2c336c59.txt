@@ -1,0 +1,19 @@
+Light disrupts social memory via a retina-to-supraoptic nucleus circuit
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37531065-c5c8a123.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Light disrupts social memory via a retina-to-supraoptic nucleus circuit (https://doi.org/10.15252/embr.202356839) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ EMBO reports · 2023
+
+ Mouse neural-circuit experiment
+
+ Study summary
+
+Acute light exposure impaired social-recognition memory through a retinal pathway that inhibited supraoptic oxytocin neurons. Experimental activation of these neurons altered the behavioural response.
+
+Neural activity and behavioural changes are separate from OXTR gene expression. The animal circuit findings do not validate a human visual intervention.
+
+ Read publication ↗ (https://doi.org/10.15252/embr.202356839)Citation details (/informatics/read/publications/pmid-37531065-c5c8a123.html)

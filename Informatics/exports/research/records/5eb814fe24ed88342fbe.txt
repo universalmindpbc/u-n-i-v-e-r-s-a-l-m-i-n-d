@@ -1,0 +1,29 @@
+DNA-guided transcription factor interactions extend human gene regulatory code.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-640ffd898d4f0f-5eb814fe.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+DNA-guided transcription factor interactions extend human gene regulatory code. (https://pubmed.ncbi.nlm.nih.gov/40205063/)
+
+ Nature · 2025
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Fractal TFBS Analysis.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-202
+
+NPL-202 · Metadata matchedJournal publication · Not independently appraised
+
+Publication notice: Erratum in; 40461788
+
+Original bibliography wording · not independently appraisedXie Z, Sokolov I, Osmala M, Yue X et al. (2025). "DNA-guided transcription factor interactions extend human gene regulatory code." Nature 641:1329–1338. DOI: 10.1038/s41586-025-08844-z
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-025-08844-z%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40205063/)Citation details (/informatics/read/publications/hsi-640ffd898d4f0f-5eb814fe.html)

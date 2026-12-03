@@ -1,0 +1,31 @@
+Beating stress: music with monaural beats reduces anxiety and improves mood in a non-clinical population
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/masked-language-beats2025-ad605e23.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Beating stress: music with monaural beats reduces anxiety and improves mood in a non-clinical population (https://pmc.ncbi.nlm.nih.gov/articles/PMC12213757/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Carrier-audio control context · Randomized sound comparison
+
+Function in the rationale: Documents potential effects from the carrier audio itself, informing controls for masked-language research.
+
+PMC publication record · 2025
+
+ Single-blind randomized sound study; 308 participants
+
+ Study summary
+
+The trial compared music with monaural beats, beats and pure-tone conditions on anxiety and mood.
+
+No music-only arm; nonlinguistic beats are distinct from verbal messages.
+
+ Study methods and measurements
+
+Evidence
+
+Single-blind randomized sound study; 308 participants
+
+Documents potential effects from the carrier audio itself, informing controls for masked-language research.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12213757/)Citation details (/informatics/read/publications/masked-language-beats2025-ad605e23.html)

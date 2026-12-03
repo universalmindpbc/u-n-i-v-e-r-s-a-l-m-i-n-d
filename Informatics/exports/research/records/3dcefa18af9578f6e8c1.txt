@@ -1,0 +1,31 @@
+The effect of speech masking on the human subcortical response to continuous speech
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40127932-3dcefa18.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effect of speech masking on the human subcortical response to continuous speech (https://pubmed.ncbi.nlm.nih.gov/40127932/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated auditory mechanism · Controlled electrophysiological evidence
+
+Function in the rationale: Extends the evidence map to early auditory encoding and signal degradation.
+
+eNeuro · 2025
+
+ Auditory brainstem responses to competing speech; 25 participants
+
+ Study summary
+
+Brainstem responses to individual speech streams remained measurable in mixtures. More competing talkers reduced response amplitude and increased latency.
+
+Published in 2025 after the indexed preprint. Brainstem encoding is an early processing stage, distinct from understanding meaning.
+
+ Study methods and measurements
+
+Evidence
+
+Auditory brainstem responses to competing speech; 25 participants
+
+Extends the evidence map to early auditory encoding and signal degradation.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40127932/)Citation details (/informatics/read/publications/pmid-40127932-3dcefa18.html)

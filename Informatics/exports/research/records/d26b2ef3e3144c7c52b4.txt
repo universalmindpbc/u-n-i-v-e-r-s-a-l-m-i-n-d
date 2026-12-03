@@ -1,0 +1,65 @@
+The Effects of Meditation, Yoga, and Mindfulness on Depression, Anxiety, and Stress in Tertiary Education Students: A Meta-Analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-31068842-d26b2ef3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Effects of Meditation, Yoga, and Mindfulness on Depression, Anxiety, and Stress in Tertiary Education Students: A Meta-Analysis. (https://doi.org/10.3389/fpsyt.2019.00193) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychiatry · 2019
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Moderate effects on depression/anxiety/stress versus broad controls; active-control effect g=0.13 (95% CI −0.18 to 0.43) not conclusive.
+
+Most studies high risk of bias; intervention heterogeneity; no RCT reported safety; academic effects uncertain.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Use an active comparator and collect harms in lab research; positive waitlist comparisons do not isolate a specific meditation/yoga effect.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-31068842. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+24 RCTs qualitative; 23 studies/1,373 participants meta-analysed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-31068842
+
+Use an active comparator and collect harms in lab research; positive waitlist comparisons do not isolate a specific meditation/yoga effect. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31068842/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2019.00193) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6491852/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6491852/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2019.00193)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2019.00193)Citation details (/informatics/read/publications/youth-pmid-31068842-d26b2ef3.html)

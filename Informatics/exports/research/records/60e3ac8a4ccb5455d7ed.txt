@@ -1,0 +1,27 @@
+Quantum Chemistry in the Age of Quantum Computing.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-73d87fc83f0d66-60e3ac8a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantum Chemistry in the Age of Quantum Computing. (https://pubmed.ncbi.nlm.nih.gov/31469277/)
+
+ Chemical reviews · 2019
+
+ Review
+
+ Study summary
+
+Reference associated with Quantum Computing in Genomics.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-14
+
+NPL-14 · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedCao Y et al. (2019). "Quantum Chemistry in the Age of Quantum Computing." Chemical Reviews 119(19):10856–10915
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Quantum+Chemistry+in+the+Age+of+Quantum+Computing%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31469277/)Citation details (/informatics/read/publications/hsi-73d87fc83f0d66-60e3ac8a.html)

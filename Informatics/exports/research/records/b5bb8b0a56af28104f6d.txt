@@ -1,0 +1,31 @@
+Investigation on the influence of the skin tone on hyperspectral imaging for free flap surgery.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-cc72c20d20ad93-b5bb8b0a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Investigation on the influence of the skin tone on hyperspectral imaging for free flap surgery. (https://pubmed.ncbi.nlm.nih.gov/38886457/)
+
+ Scientific reports · 2024
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Detectability by HSI / Optical Imaging.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-46
+
+NPL-46 · Metadata matchedJournal publication · Not independently appraised
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedWisotzky EL et al. (2024). "Investigation on the influence of the skin tone on hyperspectral imaging." Scientific Reports (Nature) 14:14349
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Investigation+on+the+influence+of+the+skin+tone+on+hyperspectral+imaging%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38886457/)Citation details (/informatics/read/publications/hsi-cc72c20d20ad93-b5bb8b0a.html)

@@ -1,0 +1,55 @@
+A Randomized Controlled Trial Comparing HOPE Treatment and Present-Centered Therapy in Women Residing in Shelter with PTSD from Intimate Partner Violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-34305273-09e9d8ac.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A Randomized Controlled Trial Comparing HOPE Treatment and Present-Centered Therapy in Women Residing in Shelter with PTSD from Intimate Partner Violence. (https://doi.org/10.1177/0361684320953120) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Psychology of women quarterly · 2020
+
+ Randomized active-comparator trial; author describes double-blind, but only assessor masking is explicitly role-verified
+
+ Study summary
+
+HOPE did not outperform an attention-matched PCT+ intervention on PTSD, IPV or secondary outcomes. Both active groups improved; no untreated control supports an absolute treatment-effect estimate.
+
+Treatment providers knew protocols, and shared shelters permit contamination. Participant masking identity is not explicitly role-confirmed despite double-blind labeling. Missing-at-random models assume an unproven missingness mechanism; only 127/172 remained at 12 months. Active-comparator null results are not equivalence evidence.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized active-comparator trial; author describes double-blind, but only assessor masking is explicitly role-verified
+
+Intervention
+
+Empowerment-oriented, present-centered CBT with safety planning, cognitive restructuring and coping/relationship skills; current symptoms are linked to IPV but traumatic memories are not processed. Up to 16 sessions of 50–60 minutes during shelter and first 3 months after leaving; HOPE mean 8.86 sessions (SD 6.17), 44.2% attended at least 8. Eleven participants across arms received optional shelter boosters.
+
+Comparison
+
+Attention-matched PCT+ with present-focused problem solving, psychoeducation and safety planning, up to 16 sessions; mean 10.06 (SD 5.82). Both groups also received standard shelter services.
+
+Participants
+
+HOPE 83 versus PCT+ 89. ITT models use all available observations, not complete follow-up for 172. Follow-up counts 154, 142, 135, 127 at post-shelter, post-treatment, 6 and 12 months; outcome-specific denominators vary.
+
+Measurement
+
+CAPS PTSD severity and IPV measures; Reliable PTSD improvement and diagnosis; Depression, empowerment, posttraumatic cognitions and health-related quality of life
+
+Timing
+
+Post-shelter, post-treatment, 6 and 12 months; Post-treatment and later follow-up; Through 12 months post-treatment
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Urn randomization assigned 83 toHOPE and 89 toPCT+, stratifying substance-use diagnosis and medication status. Allocation-concealment implementation is not separately established from the report.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34305273%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1177%2F0361684320953120) · Study source 3 ↗ (https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC8294703/unicode)
+
+ Read publication ↗ (https://doi.org/10.1177/0361684320953120)Citation details (/informatics/read/publications/dv-adult-therapy-34305273-09e9d8ac.html)

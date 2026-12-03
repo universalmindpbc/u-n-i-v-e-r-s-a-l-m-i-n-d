@@ -1,0 +1,37 @@
+Feeling-the-Beat: Enhancing Empathy and Engagement During Public Speaking Through Heart Rate Sharing
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-f825944bbd00ce-6da51ca5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Feeling-the-Beat: Enhancing Empathy and Engagement During Public Speaking Through Heart Rate Sharing (https://www.microsoft.com/en-us/research/publication/feeling-the-beat-enhancing-empathy-and-engagement-during-public-speaking-through-heart-rate-sharing/)
+
+ 2024
+
+ Participant study
+
+ Study summary
+
+In a 36-person experiment comparing real, fabricated and absent heart-rate sharing, audience members reported greater empathy towards the speaker with the system. This is a context-specific self-report.
+
+The system shared heart rate between speakers and audience members. The comparison used fabricated or absent signals.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart rate / heartbeat
+
+The system shared heart rate between speakers and audience members. The comparison used fabricated or absent signals.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://www.microsoft.com/en-us/research/publication/feeling-the-beat-enhancing-empathy-and-engagement-during-public-speaking-through-heart-rate-sharing/)
+
+ Read publication ↗ (https://www.microsoft.com/en-us/research/publication/feeling-the-beat-enhancing-empathy-and-engagement-during-public-speaking-through-heart-rate-sharing/)Citation details (/informatics/read/publications/lab-f825944bbd00ce-6da51ca5.html)

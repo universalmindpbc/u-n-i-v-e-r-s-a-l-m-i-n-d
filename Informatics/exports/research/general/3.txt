@@ -1,0 +1,199 @@
+Molecular hydrogen
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 03
+
+Molecular hydrogen
+
+Trust FactorChapter Trust Factor: 3 of 319 papers
+
+Molecular hydrogen: inflammation, cognition and gene expression
+
+Trust FactorSubchapter Trust Factor: 3 of 3
+
+19 papers
+
+ Therapeutic efficacy of infused molecular hydrogen in saline on rheumatoid arthritis: A randomized, double-blind, placebo-controlled pilot study (https://doi.org/10.1016/j.intimp.2014.06.001) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ International immunopharmacology · 2014
+
+ randomized, double-blind, placebo-controlled pilot study · 47 citations
+
+ “we have demonstrated that intravenous infusion of H2 is effective in treating RA. This method could be useful not only for controlling RA but also for preventing age-related inflammatory diseases”
+
+ Read publication ↗ (https://doi.org/10.1016/j.intimp.2014.06.001)Citation details (/informatics/read/publications/pmid-24929023-2aac5d7f.html)
+
+ Pilot study of H2 therapy in Parkinson's disease: A randomized double‐blind placebo‐controlled trial (https://pubmed.ncbi.nlm.nih.gov/23400965/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Movement disorders : official journal of the Movement Disorder Society · 2013
+
+ randomised controlled trial, double blind · 108 citations
+
+ “drinking hydrogen (H2) water for 48 weeks significantly improved the total Unified Parkinson’s Disease Rating Scale (UPDRS) score of Parkinson’s disease (PD) patients treated with levodopa”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23400965/)Citation details (/informatics/read/publications/pmid-23400965-e7640a5b.html)
+
+ Therapeutic efficacy of infused molecular hydrogen in saline on rheumatoid arthritis: a randomized, double-blind, placebo-controlled pilot study (https://doi.org/10.1016/j.intimp.2014.06.001) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ International immunopharmacology · 2014
+
+ randomized, double-blind, placebo-controlled pilot study · 47 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.intimp.2014.06.001)Citation details (/informatics/read/publications/pmid-24929023-2aac5d7f.html)
+
+ Open-label trial and randomized, double-blind, placebo-controlled, crossover trial of hydrogen-enriched water for mitochondrial and inflammatory myopathies (https://doi.org/10.1186/2045-9912-1-24) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Medical gas research · 2011
+
+ randomised controlled trial, double blind · 70 citations
+
+ “Hydrogen-enriched water improves mitochondrial dysfunction in MM and inflammatory processes in PM/DM polymyositis/dermatomyositis”
+
+ Read publication ↗ (https://doi.org/10.1186/2045-9912-1-24)Citation details (/informatics/read/publications/pmid-22146674-a8a7603b.html)
+
+ Hydrogen Activates ATP-Binding Cassette Transporter A1-Dependent Efflux Ex Vivo and Improves High-Density Lipoprotein Function in Patients With Hypercholesterolemia: A Double-Blinded, Randomized, and Placebo-Controlled Trial (https://pubmed.ncbi.nlm.nih.gov/25978109/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The Journal of clinical endocrinology and metabolism · 2015
+
+ randomised controlled trial, double blind · 30 citations
+
+ “The present findings highlight the potential role of H2 in the regression of hypercholesterolemia and atherosclerosis.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25978109/)Citation details (/informatics/read/publications/pmid-25978109-01fea415.html)
+
+ Effects of Molecular Hydrogen Assessed by an Animal Model and a Randomized Clinical Study on Mild Cognitive Impairment (https://doi.org/10.2174/1567205014666171106145017) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Current Alzheimer research · 2018
+
+ randomised controlled trial · 38 citations
+
+ “H2-water may have a potential for suppressing dementia in an oxidative stress model”
+
+ Read publication ↗ (https://doi.org/10.2174/1567205014666171106145017)Citation details (/informatics/read/publications/pmid-29110615-6a731ebb.html)
+
+ Hydrogen Gas Inhalation Treatment in Acute Cerebral Infarction: A Randomized Controlled Clinical Study on Safety and Neuroprotection (https://doi.org/10.1016/j.jstrokecerebrovasdis.2017.06.012) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of stroke and cerebrovascular diseases : the official journal of National Stroke Association · 2017
+
+ randomised controlled trial · 59 citations
+
+ “H2 treatment was safe and effective in patients with acute cerebral infarction. These results suggested a potential for widespread and general application of H2 gas.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.jstrokecerebrovasdis.2017.06.012)Citation details (/informatics/read/publications/pmid-28669654-881c5172.html)
+
+ Molecular hydrogen: an overview of its neurobiological effects and therapeutic potential for bipolar disorder and schizophrenia (https://doi.org/10.1186/2045-9912-3-11) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical gas research · 2013
+
+ 21 citations
+
+ “it is hypothesized that administration of hydrogen molecule may have potential as a novel therapy for bipolar disorder, schizophrenia, and other concurrent disorders characterized by oxidative, inflammatory and apoptotic dysregulation.”
+
+ Read publication ↗ (https://doi.org/10.1186/2045-9912-3-11)Citation details (/informatics/read/publications/pmid-23742229-029e2805.html)
+
+ Suppression of Oxidative Stress-Induced Apoptosis of Neuronal Cells by Electrolyzed-Reduced Water (https://doi.org/10.1007/1-4020-3103-3_50)
+
+ Animal Cell Technology Meets Genomics
+
+ 3 citations
+
+ “These results suggested the effectiveness of ERW electrolyzed reduced water for prevention of various brain diseases caused by oxidative stress.”
+
+ Read publication ↗ (https://doi.org/10.1007/1-4020-3103-3_50)Citation details (/informatics/read/publications/doi-5bb0d2cb9d5aa958-73c1e384.html)
+
+ Hydrogen-rich saline attenuates anxiety-like behaviors in morphine-withdrawn mice (https://doi.org/10.1016/j.neuropharm.2017.03.029) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuropharmacology · 2017
+
+ 15 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuropharm.2017.03.029)Citation details (/informatics/read/publications/pmid-28359771-931c9643.html)
+
+ Hydrogen-rich water for improvements of mood, anxiety, and autonomic nerve function in daily life (https://doi.org/10.4103/2045-9912.222448) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical gas research · 2017
+
+ 24 citations
+
+ Read publication ↗ (https://doi.org/10.4103/2045-9912.222448)Citation details (/informatics/read/publications/pmid-29497485-4d453219.html)
+
+ Molecular Hydrogen Prevents Social Deficits and Depression-Like Behaviors Induced by Low-Intensity Blast in Mice (https://pubmed.ncbi.nlm.nih.gov/30053086/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of neuropathology and experimental neurology · 2018
+
+ 7 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/30053086/)Citation details (/informatics/read/publications/pmid-30053086-a1856e77.html)
+
+ Hydrogen-rich water improves cognitive impairment gender-dependently in APP/PS1 mice without affecting A β clearance (https://pubmed.ncbi.nlm.nih.gov/29683360/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Free radical research · 2018
+
+ 10 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29683360/)Citation details (/informatics/read/publications/pmid-29683360-61338950.html)
+
+ Hydrogen-rich saline attenuates isoflurane-induced caspase-3 activation and cognitive impairment via inhibition of isoflurane-induced oxidative stress, mitochondrial dysfunction, and reduction in ATP levels (https://pmc.ncbi.nlm.nih.gov/articles/PMC5376007/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of translational research · 2017
+
+ 17 citations
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5376007/)Citation details (/informatics/read/publications/pmid-28386342-e455fe58.html)
+
+ Hydrogen-rich saline reverses oxidative stress, cognitive impairment, and mortality in rats submitted to sepsis by cecal ligation and puncture (https://doi.org/10.1016/j.jss.2012.01.041) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Journal of surgical research · 2012
+
+ 52 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.jss.2012.01.041)Citation details (/informatics/read/publications/pmid-22482765-7196c2f6.html)
+
+ Hydrogen-rich saline protects against oxidative damage and cognitive deficits after mild traumatic brain injury (https://doi.org/10.1016/j.brainresbull.2012.06.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain research bulletin · 2012
+
+ 59 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.brainresbull.2012.06.006)Citation details (/informatics/read/publications/pmid-22742936-4b760c80.html)
+
+ Drinking Hydrogen Water Ameliorated Cognitive Impairment in Senescence-Accelerated Mice (https://doi.org/10.3164/jcbn.10-19) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of clinical biochemistry and nutrition · 2010
+
+ 58 citations
+
+ Read publication ↗ (https://doi.org/10.3164/jcbn.10-19)Citation details (/informatics/read/publications/pmid-20490324-6011d132.html)
+
+ Molecular hydrogen stimulates the gene expression of transcriptional coactivator PGC-1 α to enhance fatty acid metabolism (https://doi.org/10.1038/npjamd.2016.8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ npj Aging and Mechanisms of Disease (Nature Portfolio) · 2016
+
+ 33 citations
+
+ Read publication ↗ (https://doi.org/10.1038/npjamd.2016.8)Citation details (/informatics/read/publications/pmid-28721265-dd7d57ec.html)
+
+ Molecular hydrogen regulates gene expression by modifying the free radical chain reaction-dependent generation of oxidized phospholipid mediators (https://www.nature.com/articles/srep18971)
+
+ Scientific Reports (Nature Portfolio)
+
+ 72 citations
+
+ “Our data provided important insights into one of the mechanisms by which H2 regulates signal transduction and gene expression; however, H2 might contribute to other types of signaling pathways as well because H2 regulates many genes belonging to various signaling pathways.”
+
+ Read publication ↗ (https://www.nature.com/articles/srep18971)Citation details (/informatics/read/publications/src-073eaac7c1c6-dd90b4d2.html)
+
+ Molecular hydrogen modulates gene expression via histone modification and induces the mitochondrial unfolded protein response (https://doi.org/10.1016/j.bbrc.2017.09.024) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biochemical and biophysical research communications · 2017
+
+ 16 citations
+
+ “our study suggests that H2 can induce beneficial effects through mtUPR activation via epigenetic histone modification and by modification of gene expression”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbrc.2017.09.024)Citation details (/informatics/read/publications/pmid-28890349-0bc2d14a.html)
+
+← Schumann resonance and electromagnetic research (/informatics/research/?collection=general&chapter=2)Digital health, communication and access → (/informatics/research/?collection=general&chapter=4)

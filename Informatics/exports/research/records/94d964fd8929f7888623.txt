@@ -1,0 +1,27 @@
+SAT-059 Randomized Controlled Trial Examining Effects of 8 weeks of Intranasal Oxytocin on the Circulating Inflammatory Proteome in Adults with Obesity
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/oxtr-il6-boutin2025-94d964fd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+SAT-059 Randomized Controlled Trial Examining Effects of 8 weeks of Intranasal Oxytocin on the Circulating Inflammatory Proteome in Adults with Obesity (https://doi.org/10.1210/jendso/bvaf149.1541)
+
+ Journal of the Endocrine Society · 2025
+
+ Conference abstract: eight-week placebo-controlled trial in 61 adults with obesity
+
+ Study summary
+
+The inflammatory proteome analysis reported no treatment effects that survived Benjamini–Hochberg correction. Some nominal findings pointed toward increased inflammatory proteins rather than a consistent reduction.
+
+This is a conference abstract, with limited methodological detail, rather than a complete peer-reviewed clinical report. The corrected null result remains relevant and does not prove exact equivalence or absence of every possible effect. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Conference abstract: eight-week placebo-controlled trial in 61 adults with obesity
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1210/jendso/bvaf149.1541)Citation details (/informatics/read/publications/oxtr-il6-boutin2025-94d964fd.html)

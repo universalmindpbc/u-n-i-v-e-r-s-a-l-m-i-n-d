@@ -1,0 +1,1637 @@
+AI Guided Youth Research
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 08
+
+AI Guided Youth Research
+
+11 papers
+
+105 approved publications: 47 randomized trial reports, 42 reviews or syntheses, eight qualitative studies and eight observational studies. They comprise 100 additions and five existing-library matches. The 47 randomized reports represent 42 conservatively linked trial units. Cross-listed papers and institutional groups overlap; publication counts are not independent participants or trials.
+
+AI assessed; human approved for publication. This rapid review inspected selected methods and retained source evidence; it is not an independent systematic risk-of-bias or GRADE assessment. Age ranges often extend below 16 or above 24. Source access, age fit, masking, attrition and transfer limits remain attached to each paper. Article crosses describe study design, not benefit, certainty or human clinical review. Reviews do not inherit the crosses of their included trials.
+
+Universal Mind Mobile Lab · Direct response and inspired by
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+11 papers
+
+11 publications in Sound; cross-listing is not additional evidence. Reported ages and source limits remain visible in each record.
+
+Chapter Trust Factor counts distinct qualifying study families. Paper crosses identify each publication’s design. Neither score establishes effectiveness; related reports and overlapping reviews are not independent replications.
+
+The Universal Mind Mobile Lab is planned as an education and creative-skills initiative: electronic music, fashion and mindfulness experiences, stigma reduction and referral pathways. Reduced short-term stress and greater felt connection are exploratory outcomes to measure. No included paper tests the combined lab model.
+
+Direct response means a response to a documented need or access barrier. Inspired by means a design or evaluation idea informed by relevant research. Neither label establishes that the proposed lab will reproduce a study outcome. Null findings and limits are included alongside supportive evidence.
+
+Ben has identified Central Coast, Bondi / Bondi Junction and Northern Rivers near Byron Bay as the first three destinations. Permanent sites depend on community and council agreement. Public self-nomination, touring and smaller pop-ups are planned access routes. Headspace, Black Dog Institute and Orygen are prospective partners; no partnership or endorsement is asserted.
+
+Programme planning includes youth co-design, community authority, mentoring for 16–17-year-olds, separate clinical referral and nonclinical learning pathways, and independent choices about research and filming. Continuity after a visit, referral follow-through, affordability, transport, accessibility and culturally governed participation remain practical design and evaluation questions.
+
+ Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. (https://doi.org/10.1371/journal.pone.0286023) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PloS one · 2023
+
+ Review / synthesis
+
+ Study summary
+
+The review found inconsistent evidence that binaural beats reliably entrain brain activity. Methodological variation prevented a quantitative synthesis.
+
+Heterogeneous EEG methods; only published studies; extraction by one reviewer. Entrainment is not a clinical mental-health outcome.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37205669. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Binaural beats versus comparator sound conditions; heterogeneous frequencies and exposure durations.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+14 EEG studies; five supportive, eight contradictory and one mixed regarding entrainment.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37205669
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37205669/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0286023) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10198548/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pone.0286023)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0286023)Citation details (/informatics/read/publications/youth-pmid-37205669-2acce08c.html)
+
+ The impact of sound intervention on sleep quality and stress levels in college students: a randomized controlled trial. (https://doi.org/10.3389/fpsyg.2026.1859138) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2026
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Self-reported sleep and stress improved with the audio interventions; stress reductions favoured beats plus music. Cortisol showed a time effect but no group difference. The design does not isolate beats from music or expectancy.
+
+Small sample, no music-only active control, unblinded self-reports and one daily cortisol time point.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42389090. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Pink noise plus music, binaural beats plus music, or routine; 30 minutes before bed, five nights weekly for four weeks; follow-up at week six.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+66 randomized, 22 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42389090
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Blinded; analysts: Blinded
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42389090/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2026.1859138) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13318881/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13318881/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1859138)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2026.1859138)Citation details (/informatics/read/publications/youth-pmid-42389090-66ac2bf0.html)
+
+ A parametric investigation of binaural beats for brain entrainment and enhancing sustained attention. (https://doi.org/10.1038/s41598-025-88517-z) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Scientific reports · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Some gamma-beat settings improved overall task performance and produced EEG responses, but did not reduce deterioration of vigilance over time. This is a laboratory cognition finding, not a clinical stress trial.
+
+Small factorial cells and 20% exclusion from recruited sample; multiple parameter comparisons.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-39910150. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Two visits comparing binaural beats and control tones, with randomized frequency, carrier, onset and background-noise factors.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+80 recruited; 64 analyzed after 12 missing second visits and four performance exclusions.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39910150
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+randomized-crossover
+
+Masking: participants: Beat hypothesis withheld until completion; masking success untested; providers: Not established; assessors: Not established; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39910150/) · Study source 2 ↗ (https://doi.org/10.1038/s41598-025-88517-z) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11799511/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11799511/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1038%2Fs41598-025-88517-z)
+
+ Read publication ↗ (https://doi.org/10.1038/s41598-025-88517-z)Citation details (/informatics/read/publications/youth-pmid-39910150-493ba630.html)
+
+ Music therapy for mental health in children and adolescents: a systematic review and meta-analysis of randomized trials. (https://doi.org/10.1186/s13034-026-01102-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Depression SMD −0.55 (95% CI −0.71 to −0.38); anxiety evidence only 2 trials. Self-esteem and quality-of-life signals also reported.
+
+Six of nine trials open-label; retrospective registration; sparse outcomes, heterogeneous therapies and controls. Exploratory dose/age moderators are not causal prescriptions.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42337783. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Music interventions at least 4 weeks; heterogeneous delivery and comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+9 trials; 690 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42337783
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review and meta-analysis of 9 RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42337783/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01102-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13584578/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584578/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01102-8)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01102-8)Citation details (/informatics/read/publications/youth-pmid-42337783-bde64ff9.html)
+
+ Group music therapy for the proactive management of stress and anxiety. (https://doi.org/10.1371/journal.pmen.0000312) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PLOS mental health · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Reported greater reductions in stress, state anxiety and hair cortisol; 71% of intervention respondents found it helpful.
+
+Unblinded self-report, inactive comparator, mostly female, course participation recruitment, missing hair samples and unusable HRV. No economic evaluation supports the paper's broader cost-effectiveness language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41662046. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+45-minute professionally facilitated group music therapy weekly for 6 weeks versus campus life as usual
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+168 assigned across two blocks; 148 completed (67 music, 81 control)
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41662046
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Participant/provider masking not established; no verified double blinding.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41662046/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pmen.0000312) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12798455/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798455/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pmen.0000312)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmen.0000312)Citation details (/informatics/read/publications/youth-pmid-41662046-100bba64.html)
+
+ A Systematic Review of Music-Based Interventions to Improve Treatment Engagement and Mental Health Outcomes for Adolescents and Young Adults. (https://doi.org/10.1007/s10560-022-00893-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child & adolescent social work journal : C & A · 2022
+
+ Review / synthesis
+
+ Study summary
+
+Social-emotional/internalising improvements reported in many studies; engagement rarely measured and young-adult evidence sparse.
+
+Heterogeneous designs and outcomes; includes uncontrolled studies; English-only; excludes purely receptive listening without interpersonal context. Does not establish music improves service attendance.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36407676. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Active/receptive music in interpersonal psychosocial contexts; variable comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+26 studies; experimental, quasi-experimental and single-group designs
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36407676
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Prospectively registered systematic review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36407676/) · Study source 2 ↗ (https://doi.org/10.1007/s10560-022-00893-x) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9666939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9666939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs10560-022-00893-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s10560-022-00893-x)Citation details (/informatics/read/publications/youth-pmid-36407676-b9758061.html)
+
+ Online group music therapy: proactive management of undergraduate students' stress and anxiety. (https://doi.org/10.3389/fpsyt.2023.1183311) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychiatry · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Immediate session stress/anxiety decreased; changes did not clearly differ from verbal therapy. Six-week perceived stress did not improve; cortisol rose in control but remained stable in therapy groups.
+
+Under-recruited and attrition; unusable HRV; remote COVID context. No proof of equivalence despite authors' similar-effect language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37151974. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Weekly 45-minute online active music, receptive music or verbal group therapy for 6 weeks versus no intervention; credentialed therapists
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+110 randomised; 84 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37151974
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised four-arm pilot trial
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37151974/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2023.1183311) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160410/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10160410/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2023.1183311)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2023.1183311)Citation details (/informatics/read/publications/youth-pmid-37151974-e37aaf0e.html)
+
+ Music therapy for depression. (https://doi.org/10.1002/14651858.cd004517.pub3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods-web. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+The Cochrane database of systematic reviews · 2017
+
+ Review / synthesis
+
+ Study summary
+
+Music therapy plus usual care favoured depression short term; clinician SMD −0.98 (95% CI −1.69 to −0.27). Comparisons with psychological therapy uncertain; quality-of-life benefit not established.
+
+Independent screening/extraction and risk-of-bias appraisal verified. Few heterogeneous trials, older studies and mixed ages; some missing data reconstructed; no isolated 16–24 estimate.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports music therapy as an adjunctive research component, with age and delivery transfer limits.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-29144545. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+9 studies; 421 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-29144545
+
+Supports music therapy as an adjunctive research component, with age and delivery transfer limits. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Cochrane systematic review/meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29144545/) · Study source 2 ↗ (https://doi.org/10.1002/14651858.cd004517.pub3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6486188/) · Study source 4 ↗ (https://api.crossref.org/works/10.1002%2F14651858.cd004517.pub3) · Study source 5 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6486188/)
+
+ Read publication ↗ (https://doi.org/10.1002/14651858.cd004517.pub3)Citation details (/informatics/read/publications/youth-pmid-29144545-e5528bd9.html)
+
+ Evaluating the Efficacy of a 5-Min Music Listening Intervention for State Anxiety Reduction in College Students: A Randomized Controlled Trial. (https://doi.org/10.1002/hsr2.70590) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Health science reports · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+No significant anxiety reduction between arms (p=0.622); neither arm's within-group change significant.
+
+Small single-faculty study, immediate outcomes only, baseline anxiety differences; no sound-sensitivity measurement.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Do not promise that one short standardised soundtrack reduces stress for everyone; test preference and context.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40109696. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+5-minute standardised Oriental Jazz listening versus no music before lectures
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+69; 34 music, 35 control; all completed both phases
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40109696
+
+Do not promise that one short standardised soundtrack reduces stress for everyone; test preference and context. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Randomizer codes and draw described; withheld hypothesis does not establish masking to audible intervention.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40109696/) · Study source 2 ↗ (https://doi.org/10.1002/hsr2.70590) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11919745/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11919745/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1002%2Fhsr2.70590)
+
+ Read publication ↗ (https://doi.org/10.1002/hsr2.70590)Citation details (/informatics/read/publications/youth-pmid-40109696-ae9a6768.html)
+
+ Cross-sectional and longitudinal associations between arts engagement, loneliness, and social support in adolescence. (https://doi.org/10.1007/s00127-022-02379-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Social psychiatry and psychiatric epidemiology · 2023
+
+ Observational study
+
+ Study summary
+
+Arts participation predicted higher odds of good peer support one year later, adjusted OR 1.28 (95% CI 1.03–1.59), but not lower loneliness.
+
+Observational confounding, 1990s US school activities and broad arts exposure; cannot isolate electronic music or fashion.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Creative skill groups plausibly offer social opportunities; evaluate support and loneliness separately.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36342533. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Observational study
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+11780 adolescents
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36342533
+
+Creative skill groups plausibly offer social opportunities; evaluate support and loneliness separately. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Longitudinal observational cohort analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36342533/) · Study source 2 ↗ (https://doi.org/10.1007/s00127-022-02379-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10241709/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10241709/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs00127-022-02379-8)
+
+ Read publication ↗ (https://doi.org/10.1007/s00127-022-02379-8)Citation details (/informatics/read/publications/youth-pmid-36342533-f37fdd7f.html)
+
+ An arts-literacy intervention for adolescent depression and anxiety symptoms: outcomes of a randomised controlled trial of Pre-Texts with Kenyan adolescents. (https://doi.org/10.1016/j.eclinm.2023.102288) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+EClinicalMedicine · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Depression and anxiety improved at one month, effects around d 0.5. Elevated-symptom anxiety subgroup CI crossed zero.
+
+Two schools, shorter-than-planned recruitment and changed schedule, short follow-up. Registration November 2021 follows August recruitment despite preregistration language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-38192586. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Five one-hour arts/literacy groups over one week, trained lay facilitators, versus study skills
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+235 Kenyan students
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38192586
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Active-controlled RCT
+
+Masking: Random-number assignment; masking roles not established in inspected methods.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38192586/) · Study source 2 ↗ (https://doi.org/10.1016/j.eclinm.2023.102288) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10772152/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10772152/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.eclinm.2023.102288)
+
+ Read publication ↗ (https://doi.org/10.1016/j.eclinm.2023.102288)Citation details (/informatics/read/publications/youth-pmid-38192586-fbbc0e84.html)
+
+Music listening and therapy for youth
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+7 papers
+
+7 publications in Sound; cross-listing is not additional evidence. Reported ages and source limits remain visible in each record.
+
+Chapter Trust Factor counts distinct qualifying study families. Paper crosses identify each publication’s design. Neither score establishes effectiveness; related reports and overlapping reviews are not independent replications.
+
+ The impact of sound intervention on sleep quality and stress levels in college students: a randomized controlled trial. (https://doi.org/10.3389/fpsyg.2026.1859138) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2026
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Self-reported sleep and stress improved with the audio interventions; stress reductions favoured beats plus music. Cortisol showed a time effect but no group difference. The design does not isolate beats from music or expectancy.
+
+Small sample, no music-only active control, unblinded self-reports and one daily cortisol time point.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42389090. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Pink noise plus music, binaural beats plus music, or routine; 30 minutes before bed, five nights weekly for four weeks; follow-up at week six.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+66 randomized, 22 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42389090
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Blinded; analysts: Blinded
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42389090/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2026.1859138) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13318881/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13318881/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1859138)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2026.1859138)Citation details (/informatics/read/publications/youth-pmid-42389090-66ac2bf0.html)
+
+ Music therapy for mental health in children and adolescents: a systematic review and meta-analysis of randomized trials. (https://doi.org/10.1186/s13034-026-01102-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Depression SMD −0.55 (95% CI −0.71 to −0.38); anxiety evidence only 2 trials. Self-esteem and quality-of-life signals also reported.
+
+Six of nine trials open-label; retrospective registration; sparse outcomes, heterogeneous therapies and controls. Exploratory dose/age moderators are not causal prescriptions.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42337783. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Music interventions at least 4 weeks; heterogeneous delivery and comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+9 trials; 690 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42337783
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review and meta-analysis of 9 RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42337783/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01102-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13584578/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584578/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01102-8)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01102-8)Citation details (/informatics/read/publications/youth-pmid-42337783-bde64ff9.html)
+
+ Group music therapy for the proactive management of stress and anxiety. (https://doi.org/10.1371/journal.pmen.0000312) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PLOS mental health · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Reported greater reductions in stress, state anxiety and hair cortisol; 71% of intervention respondents found it helpful.
+
+Unblinded self-report, inactive comparator, mostly female, course participation recruitment, missing hair samples and unusable HRV. No economic evaluation supports the paper's broader cost-effectiveness language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41662046. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+45-minute professionally facilitated group music therapy weekly for 6 weeks versus campus life as usual
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+168 assigned across two blocks; 148 completed (67 music, 81 control)
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41662046
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Participant/provider masking not established; no verified double blinding.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41662046/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pmen.0000312) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12798455/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798455/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pmen.0000312)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmen.0000312)Citation details (/informatics/read/publications/youth-pmid-41662046-100bba64.html)
+
+ A Systematic Review of Music-Based Interventions to Improve Treatment Engagement and Mental Health Outcomes for Adolescents and Young Adults. (https://doi.org/10.1007/s10560-022-00893-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child & adolescent social work journal : C & A · 2022
+
+ Review / synthesis
+
+ Study summary
+
+Social-emotional/internalising improvements reported in many studies; engagement rarely measured and young-adult evidence sparse.
+
+Heterogeneous designs and outcomes; includes uncontrolled studies; English-only; excludes purely receptive listening without interpersonal context. Does not establish music improves service attendance.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36407676. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Active/receptive music in interpersonal psychosocial contexts; variable comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+26 studies; experimental, quasi-experimental and single-group designs
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36407676
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Prospectively registered systematic review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36407676/) · Study source 2 ↗ (https://doi.org/10.1007/s10560-022-00893-x) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9666939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9666939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs10560-022-00893-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s10560-022-00893-x)Citation details (/informatics/read/publications/youth-pmid-36407676-b9758061.html)
+
+ Online group music therapy: proactive management of undergraduate students' stress and anxiety. (https://doi.org/10.3389/fpsyt.2023.1183311) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychiatry · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Immediate session stress/anxiety decreased; changes did not clearly differ from verbal therapy. Six-week perceived stress did not improve; cortisol rose in control but remained stable in therapy groups.
+
+Under-recruited and attrition; unusable HRV; remote COVID context. No proof of equivalence despite authors' similar-effect language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37151974. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Weekly 45-minute online active music, receptive music or verbal group therapy for 6 weeks versus no intervention; credentialed therapists
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+110 randomised; 84 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37151974
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised four-arm pilot trial
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37151974/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2023.1183311) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160410/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10160410/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2023.1183311)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2023.1183311)Citation details (/informatics/read/publications/youth-pmid-37151974-e37aaf0e.html)
+
+ Music therapy for depression. (https://doi.org/10.1002/14651858.cd004517.pub3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods-web. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+The Cochrane database of systematic reviews · 2017
+
+ Review / synthesis
+
+ Study summary
+
+Music therapy plus usual care favoured depression short term; clinician SMD −0.98 (95% CI −1.69 to −0.27). Comparisons with psychological therapy uncertain; quality-of-life benefit not established.
+
+Independent screening/extraction and risk-of-bias appraisal verified. Few heterogeneous trials, older studies and mixed ages; some missing data reconstructed; no isolated 16–24 estimate.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports music therapy as an adjunctive research component, with age and delivery transfer limits.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-29144545. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+9 studies; 421 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-29144545
+
+Supports music therapy as an adjunctive research component, with age and delivery transfer limits. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Cochrane systematic review/meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29144545/) · Study source 2 ↗ (https://doi.org/10.1002/14651858.cd004517.pub3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6486188/) · Study source 4 ↗ (https://api.crossref.org/works/10.1002%2F14651858.cd004517.pub3) · Study source 5 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6486188/)
+
+ Read publication ↗ (https://doi.org/10.1002/14651858.cd004517.pub3)Citation details (/informatics/read/publications/youth-pmid-29144545-e5528bd9.html)
+
+ Evaluating the Efficacy of a 5-Min Music Listening Intervention for State Anxiety Reduction in College Students: A Randomized Controlled Trial. (https://doi.org/10.1002/hsr2.70590) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Health science reports · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+No significant anxiety reduction between arms (p=0.622); neither arm's within-group change significant.
+
+Small single-faculty study, immediate outcomes only, baseline anxiety differences; no sound-sensitivity measurement.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Do not promise that one short standardised soundtrack reduces stress for everyone; test preference and context.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40109696. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+5-minute standardised Oriental Jazz listening versus no music before lectures
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+69; 34 music, 35 control; all completed both phases
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40109696
+
+Do not promise that one short standardised soundtrack reduces stress for everyone; test preference and context. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Randomizer codes and draw described; withheld hypothesis does not establish masking to audible intervention.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40109696/) · Study source 2 ↗ (https://doi.org/10.1002/hsr2.70590) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11919745/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11919745/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1002%2Fhsr2.70590)
+
+ Read publication ↗ (https://doi.org/10.1002/hsr2.70590)Citation details (/informatics/read/publications/youth-pmid-40109696-ae9a6768.html)
+
+Music making for youth
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+3 publications in Sound; cross-listing is not additional evidence. Reported ages and source limits remain visible in each record.
+
+Chapter Trust Factor counts distinct qualifying study families. Paper crosses identify each publication’s design. Neither score establishes effectiveness; related reports and overlapping reviews are not independent replications.
+
+These papers examine active or mixed music therapy, including facilitated group participation. They do not establish benefits of electronic music production, DJ training or fashion education. Listening-only studies are listed separately.
+
+ Group music therapy for the proactive management of stress and anxiety. (https://doi.org/10.1371/journal.pmen.0000312) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PLOS mental health · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Reported greater reductions in stress, state anxiety and hair cortisol; 71% of intervention respondents found it helpful.
+
+Unblinded self-report, inactive comparator, mostly female, course participation recruitment, missing hair samples and unusable HRV. No economic evaluation supports the paper's broader cost-effectiveness language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41662046. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+45-minute professionally facilitated group music therapy weekly for 6 weeks versus campus life as usual
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+168 assigned across two blocks; 148 completed (67 music, 81 control)
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41662046
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Participant/provider masking not established; no verified double blinding.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41662046/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pmen.0000312) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12798455/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798455/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pmen.0000312)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmen.0000312)Citation details (/informatics/read/publications/youth-pmid-41662046-100bba64.html)
+
+ A Systematic Review of Music-Based Interventions to Improve Treatment Engagement and Mental Health Outcomes for Adolescents and Young Adults. (https://doi.org/10.1007/s10560-022-00893-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child & adolescent social work journal : C & A · 2022
+
+ Review / synthesis
+
+ Study summary
+
+Social-emotional/internalising improvements reported in many studies; engagement rarely measured and young-adult evidence sparse.
+
+Heterogeneous designs and outcomes; includes uncontrolled studies; English-only; excludes purely receptive listening without interpersonal context. Does not establish music improves service attendance.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36407676. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Active/receptive music in interpersonal psychosocial contexts; variable comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+26 studies; experimental, quasi-experimental and single-group designs
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36407676
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Prospectively registered systematic review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36407676/) · Study source 2 ↗ (https://doi.org/10.1007/s10560-022-00893-x) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9666939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9666939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs10560-022-00893-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s10560-022-00893-x)Citation details (/informatics/read/publications/youth-pmid-36407676-b9758061.html)
+
+ Online group music therapy: proactive management of undergraduate students' stress and anxiety. (https://doi.org/10.3389/fpsyt.2023.1183311) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychiatry · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Immediate session stress/anxiety decreased; changes did not clearly differ from verbal therapy. Six-week perceived stress did not improve; cortisol rose in control but remained stable in therapy groups.
+
+Under-recruited and attrition; unusable HRV; remote COVID context. No proof of equivalence despite authors' similar-effect language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37151974. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Weekly 45-minute online active music, receptive music or verbal group therapy for 6 weeks versus no intervention; credentialed therapists
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+110 randomised; 84 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37151974
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised four-arm pilot trial
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37151974/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2023.1183311) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160410/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10160410/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2023.1183311)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2023.1183311)Citation details (/informatics/read/publications/youth-pmid-37151974-e37aaf0e.html)
+
+Sound and brain entrainment for youth
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+3 publications in Sound; cross-listing is not additional evidence. Reported ages and source limits remain visible in each record.
+
+Chapter Trust Factor counts distinct qualifying study families. Paper crosses identify each publication’s design. Neither score establishes effectiveness; related reports and overlapping reviews are not independent replications.
+
+Evidence for neural entrainment is inconsistent. Sound exposure, musical engagement, measured brain activity and clinical benefit are distinct outcomes.
+
+ Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. (https://doi.org/10.1371/journal.pone.0286023) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PloS one · 2023
+
+ Review / synthesis
+
+ Study summary
+
+The review found inconsistent evidence that binaural beats reliably entrain brain activity. Methodological variation prevented a quantitative synthesis.
+
+Heterogeneous EEG methods; only published studies; extraction by one reviewer. Entrainment is not a clinical mental-health outcome.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37205669. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Binaural beats versus comparator sound conditions; heterogeneous frequencies and exposure durations.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+14 EEG studies; five supportive, eight contradictory and one mixed regarding entrainment.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37205669
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37205669/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0286023) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10198548/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pone.0286023)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0286023)Citation details (/informatics/read/publications/youth-pmid-37205669-2acce08c.html)
+
+ The impact of sound intervention on sleep quality and stress levels in college students: a randomized controlled trial. (https://doi.org/10.3389/fpsyg.2026.1859138) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2026
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Self-reported sleep and stress improved with the audio interventions; stress reductions favoured beats plus music. Cortisol showed a time effect but no group difference. The design does not isolate beats from music or expectancy.
+
+Small sample, no music-only active control, unblinded self-reports and one daily cortisol time point.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42389090. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Pink noise plus music, binaural beats plus music, or routine; 30 minutes before bed, five nights weekly for four weeks; follow-up at week six.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+66 randomized, 22 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42389090
+
+Test accessible audio experiences with appropriate active comparators and immediate stress measures; avoid endocrine claims. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Blinded; analysts: Blinded
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42389090/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2026.1859138) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13318881/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13318881/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1859138)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2026.1859138)Citation details (/informatics/read/publications/youth-pmid-42389090-66ac2bf0.html)
+
+ A parametric investigation of binaural beats for brain entrainment and enhancing sustained attention. (https://doi.org/10.1038/s41598-025-88517-z) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Scientific reports · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Some gamma-beat settings improved overall task performance and produced EEG responses, but did not reduce deterioration of vigilance over time. This is a laboratory cognition finding, not a clinical stress trial.
+
+Small factorial cells and 20% exclusion from recruited sample; multiple parameter comparisons.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-39910150. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Two visits comparing binaural beats and control tones, with randomized frequency, carrier, onset and background-noise factors.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+80 recruited; 64 analyzed after 12 missing second visits and four performance exclusions.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39910150
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+randomized-crossover
+
+Masking: participants: Beat hypothesis withheld until completion; masking success untested; providers: Not established; assessors: Not established; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39910150/) · Study source 2 ↗ (https://doi.org/10.1038/s41598-025-88517-z) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11799511/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11799511/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1038%2Fs41598-025-88517-z)
+
+ Read publication ↗ (https://doi.org/10.1038/s41598-025-88517-z)Citation details (/informatics/read/publications/youth-pmid-39910150-493ba630.html)
+
+Youth access, digital support and connection
+
+2 papers
+
+2 publications in Sound; cross-listing is not additional evidence. Reported ages and source limits remain visible in each record.
+
+Chapter Trust Factor counts distinct qualifying study families. Paper crosses identify each publication’s design. Neither score establishes effectiveness; related reports and overlapping reviews are not independent replications.
+
+ Cross-sectional and longitudinal associations between arts engagement, loneliness, and social support in adolescence. (https://doi.org/10.1007/s00127-022-02379-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Social psychiatry and psychiatric epidemiology · 2023
+
+ Observational study
+
+ Study summary
+
+Arts participation predicted higher odds of good peer support one year later, adjusted OR 1.28 (95% CI 1.03–1.59), but not lower loneliness.
+
+Observational confounding, 1990s US school activities and broad arts exposure; cannot isolate electronic music or fashion.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Creative skill groups plausibly offer social opportunities; evaluate support and loneliness separately.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36342533. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Observational study
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+11780 adolescents
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36342533
+
+Creative skill groups plausibly offer social opportunities; evaluate support and loneliness separately. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Longitudinal observational cohort analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36342533/) · Study source 2 ↗ (https://doi.org/10.1007/s00127-022-02379-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10241709/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10241709/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs00127-022-02379-8)
+
+ Read publication ↗ (https://doi.org/10.1007/s00127-022-02379-8)Citation details (/informatics/read/publications/youth-pmid-36342533-f37fdd7f.html)
+
+ An arts-literacy intervention for adolescent depression and anxiety symptoms: outcomes of a randomised controlled trial of Pre-Texts with Kenyan adolescents. (https://doi.org/10.1016/j.eclinm.2023.102288) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+EClinicalMedicine · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Depression and anxiety improved at one month, effects around d 0.5. Elevated-symptom anxiety subgroup CI crossed zero.
+
+Two schools, shorter-than-planned recruitment and changed schedule, short follow-up. Registration November 2021 follows August recruitment despite preregistration language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-38192586. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Five one-hour arts/literacy groups over one week, trained lay facilitators, versus study skills
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+235 Kenyan students
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38192586
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Active-controlled RCT
+
+Masking: Random-number assignment; masking roles not established in inspected methods.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38192586/) · Study source 2 ↗ (https://doi.org/10.1016/j.eclinm.2023.102288) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10772152/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10772152/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.eclinm.2023.102288)
+
+ Read publication ↗ (https://doi.org/10.1016/j.eclinm.2023.102288)Citation details (/informatics/read/publications/youth-pmid-38192586-fbbc0e84.html)
+
+← AI Guided Recommendations (/informatics/research/?collection=sound&chapter=7)Back to contents ↑ (/informatics/research/?collection=sound)

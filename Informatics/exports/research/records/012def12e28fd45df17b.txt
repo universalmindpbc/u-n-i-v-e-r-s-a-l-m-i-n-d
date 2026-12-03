@@ -1,0 +1,31 @@
+Depression and interleukin-6 signaling: A Mendelian Randomization study.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-33631287-012def12.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Depression and interleukin-6 signaling: A Mendelian Randomization study. (https://pubmed.ncbi.nlm.nih.gov/33631287/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain, behavior, and immunity · 2021
+
+ Two-sample Mendelian-randomization study
+
+ Study summary
+
+Genetically predicted soluble IL-6 receptor was associated with depression (OR 1.023; 95% CI 1.006–1.039). Competing classical and trans-signalling interpretations remained possible.
+
+Receptor concentration is not interchangeable with circulating IL-6 or receptor blockade. Instrument validity and pathway ambiguity limit therapeutic inference. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Two-sample Mendelian-randomization study
+
+Participants
+
+UK Biobank n=89119 plus external GWAS
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33631287/)Citation details (/informatics/read/publications/pmid-33631287-012def12.html)

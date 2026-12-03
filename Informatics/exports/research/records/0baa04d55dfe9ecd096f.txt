@@ -1,0 +1,67 @@
+Non-disclosing youth: a cross sectional study to understand why young people do not disclose suicidal thoughts to their mental health professional.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34983460-0baa04d5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Non-disclosing youth: a cross sectional study to understand why young people do not disclose suicidal thoughts to their mental health professional. (https://doi.org/10.1186/s12888-021-03636-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychiatry · 2022
+
+ Observational study
+
+ Study summary
+
+39% reported never disclosing suicidal thoughts to their clinician; confidentiality concerns most commonly cited. Therapeutic alliance associated with disclosure.
+
+Selected social-media sample and self-report; associations do not show causation or population prevalence.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Explain confidentiality and its limits clearly and build trusted referral relationships; access to a clinician alone does not guarantee disclosure.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-34983460. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Observational study
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+513
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-34983460
+
+Explain confidentiality and its limits clearly and build trusted referral relationships; access to a clinician alone does not guarantee disclosure. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Cross-sectional online survey
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34983460/) · Study source 2 ↗ (https://doi.org/10.1186/s12888-021-03636-x) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8728900/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8728900/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs12888-021-03636-x)
+
+ Read publication ↗ (https://doi.org/10.1186/s12888-021-03636-x)Citation details (/informatics/read/publications/youth-pmid-34983460-0baa04d5.html)

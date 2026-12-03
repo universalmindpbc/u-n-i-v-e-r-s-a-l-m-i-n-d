@@ -1,0 +1,31 @@
+[Imaging Analyses of Oxytocin: Visualization of Oxytocin and Its Implications].
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-b89b11771190f7-440379f5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+[Imaging Analyses of Oxytocin: Visualization of Oxytocin and Its Implications]. (https://pubmed.ncbi.nlm.nih.gov/37537742/)
+
+ Brain and nerve = Shinkei kenkyu no shinpo · 2023
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Fluorescent Visualisation and Real-Time Sensing of Oxytocin.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-183
+
+NPL-183 · Metadata matchedJournal publication · Not independently appraised
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedPMID 37537742 (2023). "Imaging analyses of oxytocin: alkyne-tagging strategy for visualization of oxytocin and its implications for brain action." IGAKU-SHOIN — Alkyne-tagging chemical strategy for direct visualisation of oxytocin distribution; implications for understanding OXT brain action mechanisms
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37537742+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/37537742/)Citation details (/informatics/read/publications/hsi-b89b11771190f7-440379f5.html)

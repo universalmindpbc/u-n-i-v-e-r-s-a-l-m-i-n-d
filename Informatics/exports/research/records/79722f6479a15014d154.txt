@@ -1,0 +1,67 @@
+The Effectiveness of a Smartphone Intervention Targeting Suicidal Ideation in Young Adults: Randomized Controlled Trial Examining the Influence of Loneliness.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36995752-79722f64.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Effectiveness of a Smartphone Intervention Targeting Suicidal Ideation in Young Adults: Randomized Controlled Trial Examining the Influence of Loneliness. (https://doi.org/10.2196/44862) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+JMIR mental health · 2023
+
+ Randomized controlled trial report · verified double blind
+
+ Study summary
+
+Loneliness correlated with worse symptoms but did not significantly moderate treatment change or engagement-related benefits.
+
+Secondary nonrandomized moderator comparison cannot show loneliness is irrelevant; it does not test an intervention to reduce loneliness.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Offer digital support across loneliness levels while directly evaluating connection outcomes in the lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: lifebuoy-actrn12619001671156. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · verified double blind
+
+Intervention
+
+LifeBuoy DBT/ACT app versus attention-matched control for six weeks
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+455 randomized in parent trial
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+lifebuoy-actrn12619001671156
+
+Offer digital support across loneliness levels while directly evaluating connection outcomes in the lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Secondary moderator analysis of double-blind RCT
+
+Masking: Computer randomization; participants and investigators masked until final survey; methods verify both roles.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36995752/) · Study source 2 ↗ (https://doi.org/10.2196/44862) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10131597/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10131597/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F44862)
+
+ Read publication ↗ (https://doi.org/10.2196/44862)Citation details (/informatics/read/publications/youth-pmid-36995752-79722f64.html)

@@ -1,0 +1,29 @@
+Integration of hyperspectral imaging and transcriptomics from individual cells with SpectralSeq.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-6fe5f46314bf49-a27630d2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Integration of hyperspectral imaging and transcriptomics from individual cells with SpectralSeq. (https://pubmed.ncbi.nlm.nih.gov/40628527/)
+
+ Genome research · 2025
+
+ Journal publication
+
+ Study summary
+
+SpectralSeq combines hyperspectral autofluorescence imaging and transcriptomics from the same MCF-7 cell. The study relates optical and morphological features to gene-expression variation in this breast-cancer cell system.
+
+The evidence concerns paired laboratory assays in individual cells. Facial imaging and gene-specific inference in people remain unvalidated extensions.
+
+ Bibliography provenance · NPL-9b
+
+NPL-9b · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedXie Y, Habibalahi A, Anwer AG, Wahi K, Bailey J, Lin F, Gatt C, Johansson EMV, Chtanova T, Holst J, Goldys E, Zanini F (2025). "Integration of hyperspectral imaging and transcriptomics from individual cells with SpectralSeq." Genome Research 35(8):1809–1820 (PMC12315715) — Peer-reviewed published version of NPL-9; renamed from HyperSeq to SpectralSeq during peer review
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC12315715&format=json&resultType=core&pageSize=4)
+
+Related publication versions: NPL-9 (/informatics/read/publications/hsi-7ad76f3461e8f4-ddc25030.html) · NPL-214 (/informatics/read/publications/hsi-7ad76f3461e8f4-ddc25030.html)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40628527/)Citation details (/informatics/read/publications/hsi-6fe5f46314bf49-a27630d2.html)

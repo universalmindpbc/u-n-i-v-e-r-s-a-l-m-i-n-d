@@ -1,0 +1,37 @@
+Designing Mindfulness Practice System Based on Biofeedback in VR Environment
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-b2e87b36eea919-7df49b72.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Designing Mindfulness Practice System Based on Biofeedback in VR Environment (https://doi.org/10.1115/DETC2022-91254)
+
+ Volume 2: 42nd Computers and Information in Engineering Conference (CIE) · 2022
+
+ Design or demonstration
+
+ Study summary
+
+The design paper compares continuous breathing cues with intermittent head-orientation feedback for young beginners. Its authors and system overlap with item 5. Treat this as a related design report.
+
+The system used continuous breathing cues and intermittent head-orientation feedback. Related to the MindJourney college paper.
+
+ Study methods and measurements
+
+Evidence
+
+Design or demonstration
+
+Measurement
+
+Respiration · Movement
+
+The system used continuous breathing cues and intermittent head-orientation feedback. Related to the MindJourney college paper.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1115/DETC2022-91254)
+
+ Read publication ↗ (https://doi.org/10.1115/DETC2022-91254)Citation details (/informatics/read/publications/lab-b2e87b36eea919-7df49b72.html)

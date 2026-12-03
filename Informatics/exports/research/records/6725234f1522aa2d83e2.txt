@@ -1,0 +1,41 @@
+Hyperspectral Information Extraction With Full Resolution From Arbitrary Photographs.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-fda6f081ed5bea-6725234f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Hyperspectral Information Extraction With Full Resolution From Arbitrary Photographs. (https://pubmed.ncbi.nlm.nih.gov/40828724/)
+
+ IEEE transactions on image processing : a publication of the IEEE Signal Processing Society · 2025
+
+ Journal publication
+
+ Study summary
+
+Computational photography spectrometry combines a physical spectral colour chart with an algorithm to reconstruct visible-range spectra from RGB photographs. The study tests transmission and reflection modes.
+
+The method depends on a reference chart and its optical acquisition conditions. It does not establish unrestricted infrared recovery from an uncalibrated photograph.
+
+ Bibliography provenance · NPL-1, NPL-153
+
+NPL-1 · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Original bibliography wording · not independently appraisedKwon S, Kim YL (2025). "Hyperspectral Information Extraction From Standard Photographs With Full Resolution." IEEE Transactions on Image Processing (ieeexplore.ieee.org/document/11125864) — 1–2 nm spectral resolution from standard RGB smartphone camera via colour reference chart; same laboratory demonstrated smartphone HSI for blood haemoglobin and tissue oximetry via "hyperspectral learning" (PNAS Nexus)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1109%2FTIP.2025.3597038%22&format=json&resultType=core&pageSize=4)
+
+NPL-153 · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Original bibliography wording · not independently appraisedKwon S, Kim YL (2025). "Hyperspectral Information Extraction From Standard Photographs With Full Resolution." IEEE Transactions on Image Processing (ieeexplore.ieee.org/document/11125864) — Formal IEEE peer-reviewed publication: 1–2 nm spectral resolution from standard RGB cameras via colour reference chart; no hardware modification required
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1109%2FTIP.2025.3597038%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40828724/)Citation details (/informatics/read/publications/hsi-fda6f081ed5bea-6725234f.html)

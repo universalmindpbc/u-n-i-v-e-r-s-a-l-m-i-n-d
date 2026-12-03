@@ -1,0 +1,55 @@
+Assessment of the efficacy of a psychological treatment for women victims of violence by their intimate male partner.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-20977033-979804ef.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Assessment of the efficacy of a psychological treatment for women victims of violence by their intimate male partner. (https://doi.org/10.1017/s113874160000250x) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+The Spanish journal of psychology · 2010
+
+ Randomized controlled trial
+
+ Study summary
+
+Both treatments improved PTSD, depression and anxiety, with few differences between them.
+
+Active-treatment comparison; within-group gains do not establish superiority over no treatment.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+CBT with exposure or communication-skills components. Eight weekly group sessions.
+
+Comparison
+
+Alternative active CBT component.
+
+Participants
+
+53 participants randomized to exposure-focused CBT 28 or communication-skills CBT 25.
+
+Measurement
+
+PTSD, depression and anxiety
+
+Timing
+
+Post-treatment; 1, 3, 6 and 12 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+53 participants randomized to exposure-focused CBT 28 or communication-skills CBT 25.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20977033%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1017%2Fs113874160000250x)
+
+ Read publication ↗ (https://doi.org/10.1017/s113874160000250x)Citation details (/informatics/read/publications/dv-adult-therapy-20977033-979804ef.html)

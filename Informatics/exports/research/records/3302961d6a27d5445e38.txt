@@ -1,0 +1,41 @@
+Bacterial gene regulatory neural network as a biocomputing library of mathematical solvers
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41540-026-00733-z-3302961d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Bacterial gene regulatory neural network as a biocomputing library of mathematical solvers (https://www.nature.com/articles/s41540-026-00733-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ npj Systems Biology and Applications (Nature Portfolio) · 2026
+
+ Transcriptomic data analysis and gene-network computational modelling · 0 citations
+
+ Study summary
+
+A search procedure identifies bacterial regulatory subnetworks whose expression responses match several finite mathematical tasks. One output-gene pattern approximates Fibonacci numbers across a small set of chemically encoded conditions.
+
+Subnetworks are selected for agreement with the target pattern. The finite input set and computational stability analyses do not establish unrestricted arithmetic, natural selection for Fibonacci computation, or performance on unseen tasks.
+
+ Study methods and measurements
+
+Evidence
+
+Transcriptomic data analysis and gene-network computational modelling
+
+Measurement
+
+E. coli K-12 expression data under chemically encoded conditions; network search and perturbation models
+
+Genes measured
+
+E. coli b4056 (selected Fibonacci-task output; broader transcriptome also measured)
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Transcriptomic data analysis and gene-network computational modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41540-026-00733-z)
+
+ Read publication ↗ (https://www.nature.com/articles/s41540-026-00733-z)Citation details (/informatics/read/publications/nature-fibonacci-s41540-026-00733-z-3302961d.html)

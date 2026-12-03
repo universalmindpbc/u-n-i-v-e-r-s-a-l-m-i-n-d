@@ -1,0 +1,65 @@
+The efficacy of eye movement desensitization and reprocessing in reducing anxiety among female university students with primary dysmenorrhea.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-35241174-d0beafd5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The efficacy of eye movement desensitization and reprocessing in reducing anxiety among female university students with primary dysmenorrhea. (https://doi.org/10.1186/s40359-022-00757-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychology · 2022
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+EMDR did not produce statistically or clinically significant state/trait anxiety improvements; reported effect sizes were trivial. This null trial challenges broad claims beyond established trauma indications.
+
+Condition-specific sample, brief intervention, 10 non-completers and no isolated target-age estimate.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Do not generalise EMDR evidence into a claim that it reduces every form of anxiety.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-35241174. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Two individual approximately one-hour EMDR sessions versus comparison condition; anxiety assessed at the next menstrual period.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+88 randomized; 78 completed, 39 per group.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-35241174
+
+Do not generalise EMDR evidence into a claim that it reduces every form of anxiety. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35241174/) · Study source 2 ↗ (https://doi.org/10.1186/s40359-022-00757-0) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8896095/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8896095/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs40359-022-00757-0)
+
+ Read publication ↗ (https://doi.org/10.1186/s40359-022-00757-0)Citation details (/informatics/read/publications/youth-pmid-35241174-d0beafd5.html)

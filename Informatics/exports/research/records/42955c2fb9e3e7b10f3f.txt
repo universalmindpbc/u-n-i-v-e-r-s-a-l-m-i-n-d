@@ -1,0 +1,55 @@
+Meta-analysis and systematic review for the treatment of perpetrators of intimate partner violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-31415863-42955c2f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Meta-analysis and systematic review for the treatment of perpetrators of intimate partner violence. (https://doi.org/10.1016/j.neubiorev.2019.08.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Neuroscience and biobehavioral reviews · 2019
+
+ Systematic review and meta-analysis
+
+ Study summary
+
+The main pre/post pool showed reduced violence, while controlled comparisons were mixed.
+
+The pooled pre/post estimate is not a comparative treatment effect. Subgroup findings for trauma/substance-use components are exploratory.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review and meta-analysis
+
+Intervention
+
+Batterer intervention programmes including substance-use or trauma components Not established from accessed abstract.
+
+Comparison
+
+Pre/post change in main pool; minimal-treatment controls in three studies
+
+Participants
+
+Three controlled studies, 223 participants, analyzed separately; overall pre/post study total not established here.
+
+Measurement
+
+Violence, within-group change; Violence, controlled comparisons
+
+Timing
+
+Post versus baseline; Post-treatment
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. The pooled pre/post estimate is not a comparative treatment effect. Subgroup findings for trauma/substance-use components are exploratory.
+
+Study design and blinding
+
+Evidence synthesis; not a participant-randomized experiment.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/31415863) · Study source 2 ↗ (https://api.crossref.org/works/10.1016%2Fj.neubiorev.2019.08.006)
+
+ Read publication ↗ (https://doi.org/10.1016/j.neubiorev.2019.08.006)Citation details (/informatics/read/publications/dv-reviews-31415863-42955c2f.html)

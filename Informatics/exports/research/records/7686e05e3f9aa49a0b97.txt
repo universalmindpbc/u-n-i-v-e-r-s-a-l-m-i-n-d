@@ -1,0 +1,41 @@
+Cytokinin signalling inhibitory fields provide robustness to phyllotaxis
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-nature12791-7686e05e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Cytokinin signalling inhibitory fields provide robustness to phyllotaxis (https://www.nature.com/articles/nature12791) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2014
+
+ Plant developmental experiments and hormone-signalling model · 264 citations
+
+ Study summary
+
+The study identifies mobile AHP6-mediated inhibition of cytokinin signalling as a contributor to the timing and robustness of organ initiation, acting downstream of auxin in plant phyllotaxis.
+
+The result concerns a specific plant developmental system. It is background on the robustness of phyllotactic patterns, with no test of a numerical rule in OXTR; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Plant developmental experiments and hormone-signalling model
+
+Measurement
+
+Plant shoot apical meristems; AHP6 and cytokinin signalling
+
+Genes measured
+
+AHP6 (plant cytokinin-signalling inhibitor)
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Plant developmental experiments and hormone-signalling model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature12791)
+
+ Read publication ↗ (https://www.nature.com/articles/nature12791)Citation details (/informatics/read/publications/nature-fibonacci-nature12791-7686e05e.html)

@@ -1,0 +1,27 @@
+Oxytocin regulates gastrointestinal motility, inflammation, macromolecular permeability, and mucosal maintenance in mice
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-25147234-669001b2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin regulates gastrointestinal motility, inflammation, macromolecular permeability, and mucosal maintenance in mice (https://doi.org/10.1152/ajpgi.00176.2014) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Gastrointestinal and liver physiology · 2014
+
+ Wild-type and OXTR-knockout mouse gastrointestinal experiments
+
+ Study summary
+
+Loss of OXTR altered intestinal function and barrier measures and worsened experimental colitis. Oxytocin protected receptor-intact animals in relevant experiments, supporting a role for endogenous signalling in mucosal maintenance.
+
+Whole-body receptor deletion can alter development and baseline physiology. It does not model a selective adult human treatment, and gastrointestinal effects can differ from blood cytokine responses. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Wild-type and OXTR-knockout mouse gastrointestinal experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpgi.00176.2014)Citation details (/informatics/read/publications/pmid-25147234-669001b2.html)

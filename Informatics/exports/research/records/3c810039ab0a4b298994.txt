@@ -1,0 +1,67 @@
+Digital therapeutics in the hospital for suicide crisis - content and design recommendations from young people and hospital staff.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38362237-3c810039.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Digital therapeutics in the hospital for suicide crisis - content and design recommendations from young people and hospital staff. (https://doi.org/10.1177/20552076241230072) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Digital health · 2024
+
+ Qualitative study
+
+ Study summary
+
+Participants wanted contextual, inclusive digital support and continuity around hospital care, with useful content while awaiting in-person services.
+
+Small selected sample excluding active suicide risk; design preferences do not prove safety or benefit during a crisis.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Co-design transitions and referral support with clinical services; an academy or app must not substitute for acute care.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute · Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-38362237. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Qualitative study
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+17 young people and 12 hospital staff
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38362237
+
+Co-design transitions and referral support with clinical services; an academy or app must not substitute for acute care. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Qualitative youth and staff interviews
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38362237/) · Study source 2 ↗ (https://doi.org/10.1177/20552076241230072) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10868481/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10868481/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1177%2F20552076241230072)
+
+ Read publication ↗ (https://doi.org/10.1177/20552076241230072)Citation details (/informatics/read/publications/youth-pmid-38362237-3c810039.html)

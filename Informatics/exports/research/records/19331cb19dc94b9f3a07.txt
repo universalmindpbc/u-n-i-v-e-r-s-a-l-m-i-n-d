@@ -1,0 +1,65 @@
+Effectiveness of training programs based on mindfulness in reducing psychological distress and promoting well-being in medical students: a systematic review and meta-analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-37147732-19331cb1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of training programs based on mindfulness in reducing psychological distress and promoting well-being in medical students: a systematic review and meta-analysis. (https://doi.org/10.1186/s13643-023-02244-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Systematic reviews · 2023
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Small immediate stress effect SMD −0.29 (95% CI −0.56 to −0.02); immediate wellbeing difference not significant. Anxiety/depression/resilience certainty low.
+
+Specialised student setting, heterogeneous effects and limited active comparators; GRADE certainty differs by outcome.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Evidence for structured stress-skills research, not all-purpose efficacy across communities.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37147732. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+8 trials
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37147732
+
+Evidence for structured stress-skills research, not all-purpose efficacy across communities. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of randomised trials
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37147732/) · Study source 2 ↗ (https://doi.org/10.1186/s13643-023-02244-y) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160720/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10160720/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13643-023-02244-y)
+
+ Read publication ↗ (https://doi.org/10.1186/s13643-023-02244-y)Citation details (/informatics/read/publications/youth-pmid-37147732-19331cb1.html)

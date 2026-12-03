@@ -1,0 +1,59 @@
+Self-efficacy and doctor support as mediators of depression outcomes following counselling by family doctors for intimate partner violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-31715628-69f962d7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Self-efficacy and doctor support as mediators of depression outcomes following counselling by family doctors for intimate partner violence. (https://doi.org/10.1093/fampra/cmz067) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Family practice · 2020
+
+ Observational mediation analysis within randomized trial
+
+ Study summary
+
+Doctor support and self-efficacy were identified as possible mediators of depression; IPV inquiry was not a significant mediator.
+
+Mediators were not randomized, so mediator-outcome confounding remains. This does not constitute an independent trial.
+
+ Study methods and measurements
+
+Evidence
+
+Observational mediation analysis within randomized trial
+
+Intervention
+
+WEAVE family-doctor counselling. Offered one to six sessions in parent trial.
+
+Comparison
+
+Secondary mediation analysis of WEAVE arms.
+
+Participants
+
+Secondary analysis of 272 women in the parent trial; no new randomized sample.
+
+Measurement
+
+Depression mediators
+
+Timing
+
+Support at 6 months; depression/self-efficacy at 12 months
+
+Trial
+
+ACTRN12608000032358
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Parent trial randomized doctor clusters; mediator values were not randomly assigned.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31715628%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1093%2Ffampra%2Fcmz067)
+
+ Read publication ↗ (https://doi.org/10.1093/fampra/cmz067)Citation details (/informatics/read/publications/dv-adult-therapy-31715628-69f962d7.html)

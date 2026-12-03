@@ -1,0 +1,37 @@
+The efficacy of virtual reality-enhanced EEG biofeedback in anxiety treatment: analysis of a digital health intervention
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-a8505b36d21db2-c25160bc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The efficacy of virtual reality-enhanced EEG biofeedback in anxiety treatment: analysis of a digital health intervention (https://doi.org/10.1080/23311908.2025.2565063) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cogent Psychology · 2025
+
+ Controlled study
+
+ Study summary
+
+The study assigned 89 patients across treatment conditions. The combined format showed a self-rated anxiety advantage while clinician-rated anxiety reductions were comparable. The unusual age summaries in Table 2 limit demographic interpretation.
+
+EEG training supplied neurofeedback in the intervention. Clinical anxiety ratings were outcomes.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG
+
+EEG training supplied neurofeedback in the intervention. Clinical anxiety ratings were outcomes.
+
+Study design and blinding
+
+The publication is a peer-reviewed journal study or review. A qualifying randomised comparison was not verified in the assessed source.
+
+Study source 1 ↗ (https://doi.org/10.1080/23311908.2025.2565063)
+
+ Read publication ↗ (https://doi.org/10.1080/23311908.2025.2565063)Citation details (/informatics/read/publications/lab-a8505b36d21db2-c25160bc.html)

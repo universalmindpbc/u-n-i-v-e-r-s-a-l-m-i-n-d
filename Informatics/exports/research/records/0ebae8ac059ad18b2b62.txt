@@ -1,0 +1,49 @@
+PCC-hippocampal functional connectivity associated with stress biomarker changes after meditation training for healthy adults.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40414454-0ebae8ac.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+PCC-hippocampal functional connectivity associated with stress biomarker changes after meditation training for healthy adults. (https://pubmed.ncbi.nlm.nih.gov/40414454/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Neuroscience letters · 2025
+
+ Secondary imaging and transcriptomic analysis of a randomized trial · 1 citation
+
+ Study summary
+
+A 94-person subset of a meditation, yoga and education trial linked changes in brain connectivity with stress-related measures and inflammatory gene-regulation signals, informing hypotheses about mind-body pathways.
+
+This is a secondary analysis of NCT01308970, also represented by PMID 41020112 in the library. Associations between connectivity and molecular measures do not establish causal mediation or an independent trial replication.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Intervention
+
+Eight-week meditation, yoga or education
+
+Comparison
+
+Yoga and education arms of the same parent trial
+
+Participants
+
+94 participants in a parent-trial subset
+
+Measurement
+
+Brain connectivity and stress-related transcriptional regulation
+
+NCT01308970; parent-trial overlap with PMID 41020112
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40414454/) · Study source 2 ↗ (https://doi.org/10.1016/j.neulet.2025.138272) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12287978/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40414454/)Citation details (/informatics/read/publications/pmid-40414454-0ebae8ac.html)

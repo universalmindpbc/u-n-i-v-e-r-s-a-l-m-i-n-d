@@ -1,0 +1,55 @@
+Psychological therapies for women who experience intimate partner violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-32608505-2b2e5921.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Psychological therapies for women who experience intimate partner violence. (https://doi.org/10.1002/14651858.cd013017.pub2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+The Cochrane database of systematic reviews · 2020
+
+ Systematic review and meta-analysis
+
+ Study summary
+
+Therapies probably modestly reduced depression at medium-term follow-up; evidence for PTSD, safety planning and repeat IPV remained uncertain.
+
+Allocation concealment was adequately described in only 12 trials. Harms were poorly measured; dropout similarity is not proof of no harm.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review and meta-analysis
+
+Intervention
+
+Psychological therapies targeting cognition, motivation and behaviour Two to 50 sessions across trials
+
+Comparison
+
+Usual care, no treatment, delayed or minimal interventions
+
+Participants
+
+33 trials; 5517 women
+
+Measurement
+
+Depression; PTSD; Repeat IPV
+
+Timing
+
+Six to under12 months
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. Allocation concealment was adequately described in only 12 trials. Harms were poorly measured; dropout similarity is not proof of no harm.
+
+Study design and blinding
+
+Evidence synthesis; not a participant-randomized experiment.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/32608505) · Study source 2 ↗ (https://api.crossref.org/works/10.1002%2F14651858.cd013017.pub2)
+
+ Read publication ↗ (https://doi.org/10.1002/14651858.cd013017.pub2)Citation details (/informatics/read/publications/dv-reviews-32608505-2b2e5921.html)

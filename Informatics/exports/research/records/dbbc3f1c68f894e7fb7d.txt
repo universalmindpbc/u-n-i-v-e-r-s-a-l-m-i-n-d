@@ -1,0 +1,37 @@
+Augmented Virtual Reality Meditation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-aeddc9e62aff15-dbbc3f1c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Augmented Virtual Reality Meditation (https://doi.org/10.1145/3449358) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ ACM Transactions on Social Computing · 2021
+
+ Participant study
+
+ Study summary
+
+Pairs practised compassion meditation with live breathing and EEG visualisations. Participants reported more empathy and social presence under shared-feedback conditions. The study measured feelings during the experience.
+
+Pairs saw their respiratory synchrony and a comparison of EEG frontal asymmetry. HRV and skin conductance were also recorded for analysis.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG · Respiration · Derived score
+
+Pairs saw their respiratory synchrony and a comparison of EEG frontal asymmetry. HRV and skin conductance were also recorded for analysis.
+
+Study design and blinding
+
+The publication is a peer-reviewed journal study or review. A qualifying randomised comparison was not verified in the assessed source.
+
+Study source 1 ↗ (https://doi.org/10.1145/3449358)
+
+ Read publication ↗ (https://doi.org/10.1145/3449358)Citation details (/informatics/read/publications/lab-aeddc9e62aff15-dbbc3f1c.html)

@@ -1,0 +1,31 @@
+Changes in inflammation with treatment for bipolar II depression: Pilot trial data on differential effects of psychotherapy and medication.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-31920220-d13fc1db.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Changes in inflammation with treatment for bipolar II depression: Pilot trial data on differential effects of psychotherapy and medication. (https://pubmed.ncbi.nlm.nih.gov/31920220/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Neurology, psychiatry, and brain research · 2019
+
+ Secondary biomarker analysis of randomized trial
+
+ Study summary
+
+Both bipolar II depression treatment groups improved, yet quetiapine plus psychotherapy increased IL-6 and TNF compared with psychotherapy plus placebo. Cytokine change did not correlate with symptom change.
+
+Very small selected follow-up sample; useful counterexample to a simple model in which clinical improvement always requires lower IL-6. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary biomarker analysis of randomized trial
+
+Participants
+
+27 analysed after CRP exclusions
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31920220/)Citation details (/informatics/read/publications/pmid-31920220-d13fc1db.html)

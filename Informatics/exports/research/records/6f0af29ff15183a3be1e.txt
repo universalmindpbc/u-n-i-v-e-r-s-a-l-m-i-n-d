@@ -1,0 +1,67 @@
+An emerging framework for digital mental health design with Indigenous young people: a scoping review of the involvement of Indigenous young people in the design and evaluation of digital mental health interventions.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-37393283-6f0af29f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+An emerging framework for digital mental health design with Indigenous young people: a scoping review of the involvement of Indigenous young people in the design and evaluation of digital mental health interventions. (https://doi.org/10.1186/s13643-023-02262-w) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Systematic reviews · 2023
+
+ Review / synthesis
+
+ Study summary
+
+Indigenous governance, capacity building and local protocols were common; formal IP agreements and detailed decision-process reporting often absent.
+
+Scoping design evaluates processes, not pooled efficacy; broad eligibility and protocol amendment; four-country context does not replace local governance.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Develop local Indigenous governance and meaningful youth participation before adapting cultural content; no inferred community endorsement.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-37393283. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+24 studies describing 11 digital interventions
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37393283
+
+Develop local Indigenous governance and meaningful youth participation before adapting cultural content; no inferred community endorsement. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Scoping review with Indigenous research/design appraisal
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37393283/) · Study source 2 ↗ (https://doi.org/10.1186/s13643-023-02262-w) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10314399/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10314399/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13643-023-02262-w)
+
+ Read publication ↗ (https://doi.org/10.1186/s13643-023-02262-w)Citation details (/informatics/read/publications/youth-pmid-37393283-6f0af29f.html)

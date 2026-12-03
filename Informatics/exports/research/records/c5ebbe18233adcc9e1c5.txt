@@ -1,0 +1,17 @@
+Finding low-energy conformations of lattice protein models by quantum annealing
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-22891157-c5ebbe18.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Finding low-energy conformations of lattice protein models by quantum annealing (https://doi.org/10.1038/srep00571) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2012
+
+ 234 citations
+
+ “Lattice protein folding models are a cornerstone of computational biophysics.
+
+This first implementation of a biophysical problem paves the way towards studying optimization problems in biophysics and statistical mechanics using quantum devices.”
+
+ Read publication ↗ (https://doi.org/10.1038/srep00571)Citation details (/informatics/read/publications/pmid-22891157-c5ebbe18.html)

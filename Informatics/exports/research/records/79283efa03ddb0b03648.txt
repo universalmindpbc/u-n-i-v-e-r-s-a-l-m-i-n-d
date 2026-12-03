@@ -1,0 +1,67 @@
+Practitioner review: Co-design of digital mental health technologies with children and young people.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-32572961-79283efa.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Practitioner review: Co-design of digital mental health technologies with children and young people. (https://doi.org/10.1111/jcpp.13258) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of child psychology and psychiatry, and allied disciplines · 2020
+
+ Review / synthesis
+
+ Study summary
+
+Youth and stakeholder involvement can inform design across development and implementation; methods and reporting vary.
+
+Not a pooled effectiveness analysis; co-design itself was not randomized. Both Orygen and Black Dog author affiliations verified.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Include youth, clinicians and relevant communities in paid, ongoing design decisions rather than one-off feedback.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute · Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-32572961. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+25 articles describing 30 technologies
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-32572961
+
+Include youth, clinicians and relevant communities in paid, ongoing design decisions rather than one-off feedback. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Practitioner review with structured literature search and case examples
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32572961/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.13258) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7611975/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7611975/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Fjcpp.13258)
+
+ Read publication ↗ (https://doi.org/10.1111/jcpp.13258)Citation details (/informatics/read/publications/youth-pmid-32572961-79283efa.html)

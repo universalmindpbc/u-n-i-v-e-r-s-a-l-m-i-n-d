@@ -1,0 +1,57 @@
+Mindfulness-Based Stress Reduction training reduces loneliness and pro-inflammatory gene expression in older adults: a small randomized controlled trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-22820409-26202ec4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-Based Stress Reduction training reduces loneliness and pro-inflammatory gene expression in older adults: a small randomized controlled trial (https://doi.org/10.1016/j.bbi.2012.07.006) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2012
+
+ Randomized pilot trial; single-blind (study assessors) · 499 citations
+
+ “This work provides an initial indication that mindfulness based stress reduction may be a novel treatment approach for reducing loneliness and related pro-inflammatory gene expression in older adults”
+
+ Study summary
+
+MBSR reduced loneliness and the NF-κB-associated inflammatory gene-expression profile relative to waitlist. The C-reactive protein difference did not reach statistical significance (p=0.075).
+
+A small pilot without an active comparator. The molecular finding is a pathway-level expression profile.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+MBSR
+
+Comparison
+
+Waitlist
+
+Participants
+
+40 older adults
+
+Measurement
+
+Circulating leukocyte RNA; inflammatory biomarkers
+
+Timing
+
+8 weeks
+
+Pathways / gene sets
+
+NF-κB
+
+Study design and blinding
+
+The paper reports that blinded study staff collected post-treatment measures and blood samples.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3635809/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/22820409/) · Study source 3 ↗ (https://doi.org/10.1016/j.bbi.2012.07.006)
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2012.07.006)Citation details (/informatics/read/publications/pmid-22820409-26202ec4.html)

@@ -1,0 +1,27 @@
+Biological modulators of treatment outcome during psychiatric care: The interplay between inflammation and oxytocin
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42156189-15f9c482.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Biological modulators of treatment outcome during psychiatric care: The interplay between inflammation and oxytocin (https://doi.org/10.1016/j.psyneuen.2026.107894) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2026
+
+ Secondary analysis of a four-week randomised psychiatric inpatient trial; 72 participants
+
+ Study summary
+
+Baseline neutrophil-to-lymphocyte ratio moderated the oxytocin-associated depression outcome. Benefit was observed in the lower-inflammation subgroup, rather than the higher-inflammation subgroup, in this analysis.
+
+NLR is an indirect inflammatory index, and IL-6 change was not established here. A moderator of symptom response is not evidence that treatment reduced inflammation; subgroup results need prospective confirmation. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary analysis of a four-week randomised psychiatric inpatient trial; 72 participants
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2026.107894)Citation details (/informatics/read/publications/pmid-42156189-15f9c482.html)

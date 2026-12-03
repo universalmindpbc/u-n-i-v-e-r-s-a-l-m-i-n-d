@@ -1,0 +1,37 @@
+Hybrid threshold adaptable quantum secret sharing scheme with reverse Huffman-Fibonacci-tree coding
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-srep31350-0570d7b4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Hybrid threshold adaptable quantum secret sharing scheme with reverse Huffman-Fibonacci-tree coding (https://www.nature.com/articles/srep31350)
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Theoretical quantum secret-sharing protocol and security analysis · 15 citations
+
+ Study summary
+
+The proposed hybrid secret-sharing protocol combines generalized Fibonacci orbital-angular-momentum states, polynomial sharing, and reverse Huffman–Fibonacci tree coding to support changing participant sets.
+
+The work proposes and analyses a protocol. It does not establish deployment security, implementation resistance to side channels, or an experimentally demonstrated communication advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum secret-sharing protocol and security analysis
+
+Measurement
+
+Protocol construction and mathematical security arguments
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical quantum secret-sharing protocol and security analysis. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep31350)
+
+ Read publication ↗ (https://www.nature.com/articles/srep31350)Citation details (/informatics/read/publications/nature-fibonacci-srep31350-0570d7b4.html)

@@ -1,0 +1,59 @@
+Randomised pilot and feasibility trial of a group intervention for men who perpetrate intimate partner violence against women.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-38678198-3ed21923.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Randomised pilot and feasibility trial of a group intervention for men who perpetrate intimate partner violence against women. (https://doi.org/10.1186/s12889-024-18640-5) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+BMC public health · 2024
+
+ Randomized pilot and feasibility trial
+
+ Study summary
+
+Recruitment and follow-up were feasible in a small pilot. Three serious adverse events included one potentially trial-related event; this is not an efficacy result.
+
+Small unblinded feasibility trial; recruitment and allocation ratio changed. Low partner recruitment and safety events limit any claim of effectiveness or safety.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized pilot and feasibility trial
+
+Intervention
+
+Voluntary group perpetrator programme with partner support 23 weeks plus average three individual sessions
+
+Comparison
+
+Usual care; no active male treatment; control partners signposted to services
+
+Participants
+
+36 men randomized(22 intervention,14 usual care); 15 partners enrolled
+
+Measurement
+
+Feasibility/retention
+
+Timing
+
+Nine months
+
+Trial
+
+ISRCTN71797549
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. Small unblinded feasibility trial; recruitment and allocation ratio changed. Low partner recruitment and safety events limit any claim of effectiveness or safety.
+
+Study design and blinding
+
+Computer minimization with probabilistic component; allocation ratio changed from 1:1 to 2:1 during recruitment.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/38678198) · Study source 2 ↗ (https://api.crossref.org/works/10.1186%2Fs12889-024-18640-5) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11055266/)
+
+ Read publication ↗ (https://doi.org/10.1186/s12889-024-18640-5)Citation details (/informatics/read/publications/dv-reviews-38678198-3ed21923.html)

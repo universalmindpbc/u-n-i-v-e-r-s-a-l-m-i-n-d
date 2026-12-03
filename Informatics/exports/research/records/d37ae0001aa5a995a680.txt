@@ -1,0 +1,65 @@
+Enablers and barriers to primary health care access for Indigenous adolescents: a systematic review and meta-aggregation of studies across Australia, Canada, New Zealand, and USA.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38693527-d37ae000.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Enablers and barriers to primary health care access for Indigenous adolescents: a systematic review and meta-aggregation of studies across Australia, Canada, New Zealand, and USA. (https://doi.org/10.1186/s12913-024-10796-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC health services research · 2024
+
+ Review / synthesis
+
+ Study summary
+
+Trust, respectful relationships, appropriate services and cultural safety enabled access; shame, privacy concerns and culturally unsuitable care were barriers.
+
+Primary-healthcare scope broader than mental health; multi-country findings require local interpretation and Indigenous leadership.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Local cultural safety, privacy and relationships should be designed with communities, not inferred from a drop-down category.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-38693527. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+41 studies across Australia, Canada, New Zealand and USA
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38693527
+
+Local cultural safety, privacy and relationships should be designed with communities, not inferred from a drop-down category. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-aggregation
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38693527/) · Study source 2 ↗ (https://doi.org/10.1186/s12913-024-10796-5) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11062015/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11062015/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs12913-024-10796-5)
+
+ Read publication ↗ (https://doi.org/10.1186/s12913-024-10796-5)Citation details (/informatics/read/publications/youth-pmid-38693527-d37ae000.html)

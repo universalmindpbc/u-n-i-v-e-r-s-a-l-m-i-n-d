@@ -1,0 +1,37 @@
+Dynamically Generated Logical Qubits
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-honeycomb-hastings-haah-2021-e7c21a8f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Dynamically Generated Logical Qubits (https://quantum-journal.org/papers/q-2021-10-19-564/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Quantum · 2021
+
+ Theoretical quantum error-correcting code · 157 citations
+
+ Study summary
+
+Hastings and Haah construct a honeycomb code in which a repeating schedule of two-qubit measurements creates logical qubits. Information protection comes from the code and measurement sequence acting together on the lattice.
+
+The paper does not show that a passive hexagon alone protects information. Implementing this code requires the specified measurements and decoding; the current Aquila workflow does not implement that procedure.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum error-correcting code
+
+Measurement
+
+Dynamically generated logical qubits through scheduled two-qubit Pauli measurements.
+
+Use the measurement schedule as a separate theoretical benchmark; distinguish logical error correction from longer physical-qubit coherence.
+
+Study design and blinding
+
+Theoretical quantum error-correcting code. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://quantum-journal.org/papers/q-2021-10-19-564/) · Study source 2 ↗ (https://doi.org/10.22331/q-2021-10-19-564)
+
+ Read publication ↗ (https://quantum-journal.org/papers/q-2021-10-19-564/)Citation details (/informatics/read/publications/quantum-honeycomb-hastings-haah-2021-e7c21a8f.html)

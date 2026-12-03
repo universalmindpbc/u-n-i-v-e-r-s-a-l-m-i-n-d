@@ -1,0 +1,55 @@
+Toward evidence-based treatment: child-parent psychotherapy with preschoolers exposed to marital violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-16292115-3821230a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Toward evidence-based treatment: child-parent psychotherapy with preschoolers exposed to marital violence. (https://doi.org/10.1097/01.chi.0000181047.59702.58) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of the American Academy of Child and Adolescent Psychiatry · 2005
+
+ Randomized controlled trial
+
+ Study summary
+
+CPP produced greater improvements in child behavior problems, traumatic-stress symptoms and diagnostic status than the comparison condition.
+
+Small sample; inconsistent denominators; parent-reported outcomes; occasional assessor unmasking; maternal PTSD/general-distress differences were trends.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Child-parent psychotherapy (CPP) Weekly 60-minute sessions over 50 weeks; mean 32.09 sessions attended.
+
+Comparison
+
+Case management plus referral for individual community treatment.
+
+Participants
+
+Abstract/methods: 75 dyads. Results narrative: 76 ITT and 66 completers; Table 1 groups total 65. Discrepancy unresolved; analyzed denominator left null.
+
+Measurement
+
+Child behavior and traumatic stress; Maternal symptoms
+
+Timing
+
+End of one-year treatment; End of treatment
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Abstract explicitly reports random assignment of 75 mother-child dyads.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/16292115/) · Study source 2 ↗ (https://europepmc.org/article/MED/16292115) · Study source 3 ↗ (https://childparentpsychotherapy.com/wp-content/uploads/2016/11/lieberman-vanhorn-ghosh-2005.pdf)
+
+ Read publication ↗ (https://doi.org/10.1097/01.chi.0000181047.59702.58)Citation details (/informatics/read/publications/dv-children-16292115-3821230a.html)

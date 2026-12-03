@@ -1,0 +1,67 @@
+The effect of psychological treatment on repetitive negative thinking in youth depression and anxiety: a meta-analysis and meta-regression.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36373473-5b004fe5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effect of psychological treatment on repetitive negative thinking in youth depression and anxiety: a meta-analysis and meta-regression. (https://doi.org/10.1017/s0033291722003373) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Psychological medicine · 2023
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Small-to-moderate reductions in repetitive negative thinking, depression and anxiety; process-focused approaches appeared stronger for RNT, but RNT-specific approaches were not consistently superior overall.
+
+Heterogeneous approaches and aggregate meta-regression cannot prove that RNT change causes symptom improvement.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Mindfulness/acceptance skills may be candidate mechanisms to measure, alongside clinical pathways.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-36373473. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+28 RCTs, 17 psychological approaches
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36373473
+
+Mindfulness/acceptance skills may be candidate mechanisms to measure, alongside clinical pathways. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Meta-analysis/meta-regression of RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36373473/) · Study source 2 ↗ (https://doi.org/10.1017/s0033291722003373) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9875014/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9875014/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1017%2Fs0033291722003373)
+
+ Read publication ↗ (https://doi.org/10.1017/s0033291722003373)Citation details (/informatics/read/publications/youth-pmid-36373473-5b004fe5.html)

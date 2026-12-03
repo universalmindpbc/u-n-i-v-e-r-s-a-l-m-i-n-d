@@ -1,0 +1,45 @@
+Quantitative cellular-resolution map of the oxytocin receptor in postnatally developing mouse brains
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-32313029-e0134024.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantitative cellular-resolution map of the oxytocin receptor in postnatally developing mouse brains (https://www.nature.com/articles/s41467-020-15659-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2020
+
+ Experimental developmental brain-mapping study · 124 citations
+
+ Study summary
+
+Cellular-resolution maps show that oxytocin receptor expression changes across brain regions and postnatal development in mice. Reporter imaging and RNA measurements identify transient cortical expression and region-specific patterns, providing an anatomical reference for oxytocin research.
+
+Mouse developmental maps do not establish the corresponding receptor distribution or functional connections in the human brain.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+Postnatally developing mice
+
+Measurement
+
+Oxytocin receptor reporter imaging and in situ RNA measurements
+
+Genes measured
+
+OXTR
+
+Mouse developmental maps do not establish the corresponding receptor distribution or functional connections in the human brain.
+
+Study design and blinding
+
+Experimental developmental brain-mapping study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-020-15659-1) · Study source 2 ↗ (https://doi.org/10.1038/s41467-020-15659-1) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7171089/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/32313029/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-020-15659-1)Citation details (/informatics/read/publications/pmid-32313029-e0134024.html)

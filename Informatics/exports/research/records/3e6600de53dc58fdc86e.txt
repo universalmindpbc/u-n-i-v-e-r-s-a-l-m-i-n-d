@@ -1,0 +1,55 @@
+Psychological assessments, allostatic load and gene expression analyses in a randomized controlled trial comparing meditation, yoga, and stress education
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41020112-3e6600de.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Psychological assessments, allostatic load and gene expression analyses in a randomized controlled trial comparing meditation, yoga, and stress education (https://doi.org/10.3389/fpsyg.2025.1653242) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Frontiers in Psychology · 2025
+
+ Randomized controlled trial; registered double-blind (participants and outcome assessors) · 3 citations
+
+ Study summary
+
+The three-arm trial found no significant between-group effects on psychological, genomic or allostatic-load outcomes. Most psychological measures improved within each group. Circulating IL-6 increased slightly within the meditation group at follow-up, remaining in the normal range.
+
+Within-group improvement does not establish a treatment advantage. Participants were stressed but otherwise healthy; results may differ in clinical populations.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Meditation or yoga
+
+Comparison
+
+Stress education
+
+Participants
+
+211 chronically stressed adults: 73 meditation, 68 yoga, 70 control
+
+Measurement
+
+Blood gene-expression measures and allostatic-load biomarkers
+
+Timing
+
+8 weeks; measurements at weeks 0, 9 and 26
+
+Trial
+
+NCT01308970
+
+Study design and blinding
+
+The linked trial register specifies double masking of participants and outcome assessors. The article does not describe the masking procedure; this classification reflects the registered design.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12463968/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/41020112/) · Study source 3 ↗ (https://doi.org/10.3389/fpsyg.2025.1653242) · Trial register ↗ (https://clinicaltrials.gov/study/NCT01308970)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2025.1653242)Citation details (/informatics/read/publications/pmid-41020112-3e6600de.html)

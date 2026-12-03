@@ -1,0 +1,37 @@
+The IBM Quantum heavy hex lattice
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-ibm-heavy-hex-2021-4074975f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The IBM Quantum heavy hex lattice (https://www.ibm.com/quantum/blog/heavy-hex-lattice)
+
+ IBM Quantum technical blog · 2021
+
+ Hardware architecture explanation
+
+ Study summary
+
+IBM explains why its heavy-hex architecture uses a sparse pattern of superconducting-qubit connections. The design reduces frequency collisions and unwanted effects on neighbouring qubits while balancing connectivity and the operations required by a calculation.
+
+This is a vendor technical explanation, not a peer-reviewed Fibonacci study. Its benefits depend on superconducting hardware and control choices; the shape alone is not evidence of universal quantum stability.
+
+ Study methods and measurements
+
+Evidence
+
+Hardware architecture explanation
+
+Measurement
+
+Reduced connectivity to manage frequency collisions and spectator errors.
+
+Compare connectivity, noise and operation overhead explicitly when evaluating alternative geometries.
+
+Study design and blinding
+
+Hardware architecture explanation. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.ibm.com/quantum/blog/heavy-hex-lattice)
+
+ Read publication ↗ (https://www.ibm.com/quantum/blog/heavy-hex-lattice)Citation details (/informatics/read/publications/quantum-ibm-heavy-hex-2021-4074975f.html)

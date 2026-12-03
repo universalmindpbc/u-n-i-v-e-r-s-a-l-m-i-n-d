@@ -1,0 +1,59 @@
+Smartphone mindfulness meditation training reduces Pro-inflammatory gene expression in stressed adults: A randomized controlled trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-35427760-dabaf434.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Smartphone mindfulness meditation training reduces Pro-inflammatory gene expression in stressed adults: A randomized controlled trial (https://doi.org/10.1016/j.bbi.2022.04.003) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2022
+
+ Randomized controlled trial; registered single-blind (outcome assessors) · 27 citations
+
+ Study summary
+
+Mindfulness training reduced inferred NF-κB activity relative to the active comparison programme. Stress decreased in both groups, without a significant difference between them.
+
+The molecular result concerns an inferred transcription-control pathway. It does not establish a measured change in every NF-κB-related gene or a clinical treatment effect.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Smartphone mindfulness meditation
+
+Comparison
+
+Problem-solving programme
+
+Participants
+
+Stressed customer-service workers
+
+Measurement
+
+Immune-cell gene expression; promoter-based pathway analysis
+
+Timing
+
+30 days
+
+Pathways / gene sets
+
+NF-κB
+
+Trial
+
+NCT03803865
+
+Study design and blinding
+
+The linked trial register specifies masked outcome assessors. The experimenter setting up the apps knew the assigned condition.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35427760/) · Study source 2 ↗ (https://doi.org/10.1016/j.bbi.2022.04.003) · Trial register ↗ (https://clinicaltrials.gov/study/NCT03803865) · Study source 4 ↗ (https://www.healthandhumanperformancelab.com/_files/ugd/b30fc8_81ef3b38218542ec880d0700d6e1dec1.pdf)
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2022.04.003)Citation details (/informatics/read/publications/pmid-35427760-dabaf434.html)

@@ -1,0 +1,27 @@
+Evaluation of enzyme immunoassay and radioimmunoassay methods for the measurement of plasma oxytocin
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-21636661-f8f20bbe.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Evaluation of enzyme immunoassay and radioimmunoassay methods for the measurement of plasma oxytocin (https://doi.org/10.1097/PSY.0b013e31821df0c2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychosomatic medicine · 2011
+
+ Human plasma oxytocin immunoassay comparison
+
+ Study summary
+
+Measurements differed substantially between enzyme immunoassay and radioimmunoassay and between extraction conditions. The paper demonstrates how analytical procedure changes the reported oxytocin concentration.
+
+A plasma concentration is not direct receptor occupancy or central target engagement. Assay results require platform-specific validation rather than comparison across incompatible procedures. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human plasma oxytocin immunoassay comparison
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1097/PSY.0b013e31821df0c2)Citation details (/informatics/read/publications/pmid-21636661-f8f20bbe.html)

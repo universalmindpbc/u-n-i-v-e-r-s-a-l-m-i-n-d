@@ -1,0 +1,31 @@
+Lack of relationships between ketamine treatment and peripheral neurotrophic and inflammatory factors in a randomized controlled ketamine trial of major depressive disorder.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40188855-020ebf6b.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Lack of relationships between ketamine treatment and peripheral neurotrophic and inflammatory factors in a randomized controlled ketamine trial of major depressive disorder. (https://pubmed.ncbi.nlm.nih.gov/40188855/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2025
+
+ Secondary biomarker analysis of randomized trial
+
+ Study summary
+
+Ketamine and saline groups did not differ in inflammatory-marker trajectories or their relationship to depression change. Extensive subgroup analyses yielded only one IL-1RA exception.
+
+Peripheral null findings do not exclude central mechanisms, but they constrain claims that ketamine routinely works by lowering blood IL-6. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary biomarker analysis of randomized trial
+
+Participants
+
+133 adults
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40188855/)Citation details (/informatics/read/publications/pmid-40188855-020ebf6b.html)

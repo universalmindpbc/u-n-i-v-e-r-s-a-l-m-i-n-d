@@ -1,0 +1,29 @@
+FLIR ONE Gen 3 Thermal Camera
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-4b75613536363d-daee935f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+FLIR ONE Gen 3 Thermal Camera (http://flir.com/)
+
+ 2014
+
+ Institutional, commercial or web source
+
+ Study summary
+
+Reference associated with Hyperspectral Imaging via Smartphone.
+
+Documentary source retained; publication status and claims await appraisal.
+
+ Bibliography provenance · NPL-149
+
+NPL-149 · Documentary sourceInstitutional, commercial or web source · Not independently appraised
+
+Institutional, product or web reference; no journal-publication identity is asserted.
+
+Original bibliography wording · not independently appraisedTeledyne FLIR (2014–present). "FLIR ONE Gen 3 Thermal Camera." flir.com — 80×60 thermal resolution, LWIR 8–14 µm, MSX® multi-spectral fusion, 34×67×14 mm / 36 g smartphone attachment with open developer SDK; thermal band only (no molecular/biomarker inference)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
+
+ Read publication ↗ (http://flir.com/)Citation details (/informatics/read/publications/hsi-4b75613536363d-daee935f.html)

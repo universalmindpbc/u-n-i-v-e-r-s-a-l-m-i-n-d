@@ -1,0 +1,37 @@
+Two-dimensional Fibonacci grating for far-field super-resolution imaging
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-srep38651-27e9f55b.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Two-dimensional Fibonacci grating for far-field super-resolution imaging (https://www.nature.com/articles/srep38651) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Analytical optics and numerical simulation · 17 citations
+
+ Study summary
+
+A two-dimensional Fibonacci grating is designed to convert evanescent information into propagating light. Analytical calculations and numerical simulations predict far-field reconstruction beyond a wavelength divided by seven in the tested configuration.
+
+The reported imaging resolution is a simulated result. Fabrication tolerance, experimental noise and performance on biological specimens are not established by these calculations.
+
+ Study methods and measurements
+
+Evidence
+
+Analytical optics and numerical simulation
+
+Measurement
+
+Rigorous coupled-wave analysis and finite-difference time-domain simulation
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Analytical optics and numerical simulation. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep38651)
+
+ Read publication ↗ (https://www.nature.com/articles/srep38651)Citation details (/informatics/read/publications/nature-fibonacci-srep38651-27e9f55b.html)

@@ -1,0 +1,65 @@
+Interventions to Reduce Mental Health Stigma in Young People: A Systematic Review and Meta-Analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-39813031-0c3a3743.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Interventions to Reduce Mental Health Stigma in Young People: A Systematic Review and Meta-Analysis. (https://doi.org/10.1001/jamanetworkopen.2024.54730) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+JAMA network open · 2025
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Short-term improvements in stigma knowledge/attitudes/behaviours and small help-seeking intention/attitude effects. Social contact favoured stigma behaviour more than education.
+
+Methods also admit controlled trials with uncertain randomisation; varied outcomes and limited long-term evidence. Knowledge/intentions do not establish completed care access.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Build respectful lived-experience contact and mental-health literacy into co-design, while measuring actual access and sustained effects.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-39813031. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+97 studies, 43,852 participants; 74 meta-analysed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39813031
+
+Build respectful lived-experience contact and mental-health literacy into co-design, while measuring actual access and sustained effects. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of controlled stigma interventions
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39813031/) · Study source 2 ↗ (https://doi.org/10.1001/jamanetworkopen.2024.54730) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11736514/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11736514/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1001%2Fjamanetworkopen.2024.54730)
+
+ Read publication ↗ (https://doi.org/10.1001/jamanetworkopen.2024.54730)Citation details (/informatics/read/publications/youth-pmid-39813031-0c3a3743.html)

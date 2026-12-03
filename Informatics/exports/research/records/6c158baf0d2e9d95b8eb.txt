@@ -1,0 +1,65 @@
+Efficacy of virtual reality exposure therapy and eye movement desensitization and reprocessing therapy on symptoms of acrophobia and anxiety sensitivity in adolescent girls: A randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36186313-6c158baf.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Efficacy of virtual reality exposure therapy and eye movement desensitization and reprocessing therapy on symptoms of acrophobia and anxiety sensitivity in adolescent girls: A randomized controlled trial. (https://doi.org/10.3389/fpsyg.2022.919148) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2022
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Both active treatments reduced acrophobia and anxiety sensitivity relative to waiting. Results concern a diagnosed fear-of-heights population rather than general stress reduction.
+
+Small female-only sample, short follow-up, self-report outcomes and no active attention control.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Relevant to clinically supervised research for specific anxiety problems; not evidence that immersive media alone provides EMDR treatment.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36186313. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Six sessions of EMDR or virtual-reality exposure versus waiting; one-week post-treatment assessment.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+45 randomized, 15 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36186313
+
+Relevant to clinically supervised research for specific anxiety problems; not evidence that immersive media alone provides EMDR treatment. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Masked; analysts: Masked
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36186313/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2022.919148) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9521642/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9521642/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2022.919148)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2022.919148)Citation details (/informatics/read/publications/youth-pmid-36186313-6c158baf.html)

@@ -1,0 +1,37 @@
+The architecture of starch blocklets follows phyllotaxic rules
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-020-72218-w-c7dada06.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The architecture of starch blocklets follows phyllotaxic rules (https://www.nature.com/articles/s41598-020-72218-w) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Geometric macromolecular model with scattering comparisons · 32 citations
+
+ Study summary
+
+The authors construct golden-angle spiral ellipsoids from starch-related structural units and calculate scattering patterns. Similarities to reported blocklet features motivate a proposed amylopectin architecture.
+
+The golden-angle arrangement is imposed in the construction. Agreement with selected structural and scattering features does not uniquely identify the native architecture or establish a biosynthetic mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Geometric macromolecular model with scattering comparisons
+
+Measurement
+
+Model starch blocklets; calculated scattering and comparison with reported observations
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Geometric macromolecular model with scattering comparisons. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-72218-w)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-72218-w)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-72218-w-c7dada06.html)

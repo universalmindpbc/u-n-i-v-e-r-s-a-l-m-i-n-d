@@ -1,0 +1,65 @@
+Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study).
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42324567-01929af4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study). (https://doi.org/10.1186/s13034-026-01118-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Randomized controlled trial report · double blinding not verified · 0 citations
+
+ Study summary
+
+Both treatments reduced clinician-rated PTSD more than waiting (EMDR d=1.31; KIDNET d=0.94). EMDR had a modest advantage on clinician-rated severity over KIDNET, without consistent superiority on other outcomes. Parent-reported results differed from child/clinician reports.
+
+Younger mixed sample, treatment-versus-wait timing differences, incomplete assessor masking and short follow-up; after re-randomization dropout was 20.8% EMDR and 10.9% KIDNET.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42324567. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+EMDR or KIDNET, approximately eight weekly sessions plus parental guidance, versus wait-list.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+96 randomized initially; wait-list participants later re-randomized.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42324567
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Masked to EMDR versus KIDNET, but not reliably to active treatment versus wait-list; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42324567/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01118-0) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13576352/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13576352/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01118-0)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01118-0)Citation details (/informatics/read/publications/pmid-42324567-01929af4.html)

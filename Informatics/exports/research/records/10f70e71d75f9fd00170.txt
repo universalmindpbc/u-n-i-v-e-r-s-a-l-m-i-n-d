@@ -1,0 +1,65 @@
+Introducing a mindfulness-based intervention in school curriculum to 16-24-year-olds. A nationwide cluster-randomized trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-40789917-10f70e71.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Introducing a mindfulness-based intervention in school curriculum to 16-24-year-olds. A nationwide cluster-randomized trial. (https://doi.org/10.1038/s44184-025-00150-w) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Npj mental health research · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Primary wellbeing outcome did not improve overall at three or six months. Small female secondary-school subgroup signal at three months was not sustained.
+
+School/student attrition, self-report and subgroup multiplicity. Registration occurred during the 2019–2021 study. Teacher reports of no intervention-related events do not prove absence of harms.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Direct age-match argues against universal guaranteed benefit; test optional, tailored formats and record adverse experiences.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40789917. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Teacher training plus ten classroom mindfulness sessions versus usual teaching
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+989 students, 43 schools; follow-up from 696 students in 31 schools
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40789917
+
+Direct age-match argues against universal guaranteed benefit; test optional, tailored formats and record adverse experiences. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Nationwide cluster-randomized trial
+
+Masking: Allocator independent of recruitment; schools sorted by random number before alternate allocation. Participant/teacher masking not feasible.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40789917/) · Study source 2 ↗ (https://doi.org/10.1038/s44184-025-00150-w) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12340006/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12340006/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1038%2Fs44184-025-00150-w)
+
+ Read publication ↗ (https://doi.org/10.1038/s44184-025-00150-w)Citation details (/informatics/read/publications/youth-pmid-40789917-10f70e71.html)

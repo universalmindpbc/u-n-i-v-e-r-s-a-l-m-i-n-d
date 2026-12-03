@@ -1,0 +1,55 @@
+Randomized Clinical Trial of a Brief Alcohol Intervention as an Adjunct to Batterer Intervention for Women Arrested for Domestic Violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-37383647-52941d18.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Randomized Clinical Trial of a Brief Alcohol Intervention as an Adjunct to Batterer Intervention for Women Arrested for Domestic Violence. (https://doi.org/10.5093/pi2023a4) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Psychosocial intervention · 2023
+
+ Randomized controlled trial
+
+ Study summary
+
+The adjunct improved alcohol outcomes and reduced reported physical IPV perpetration. Injuries experienced were less frequent numerically, but the discussion says that difference was not statistically significant.
+
+Unmasked assessors, self-reported outcomes and a selected hazardous-drinking court-referred sample. The abstract and discussion differ in emphasis on injury; no confirmed injury benefit is claimed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+State-mandated batterer programme plus brief alcohol intervention 90-minute brief alcohol intervention added to the mandated programme.
+
+Comparison
+
+Batterer programme alone
+
+Participants
+
+209 women randomized; 79.9%white
+
+Measurement
+
+Alcohol consumption/abstinence; Physical IPV perpetration; Injury experienced
+
+Timing
+
+3,6,12 months; 3,6 and 12 months
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. Unmasked assessors, self-reported outcomes and a selected hazardous-drinking court-referred sample. The abstract and discussion differ in emphasis on injury; no confirmed injury benefit is claimed.
+
+Study design and blinding
+
+Urn randomization balanced relationship status and physical-violence frequency: 106 programme-only,103 adjunct intervention.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/37383647) · Study source 2 ↗ (https://api.crossref.org/works/10.5093%2Fpi2023a4) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10294462/)
+
+ Read publication ↗ (https://doi.org/10.5093/pi2023a4)Citation details (/informatics/read/publications/dv-reviews-37383647-52941d18.html)

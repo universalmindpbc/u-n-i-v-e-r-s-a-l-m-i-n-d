@@ -1,0 +1,43 @@
+Effects of preoperative binaural beats on the propofol dose for induction of general anesthesia: a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40563070-efe65cee.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effects of preoperative binaural beats on the propofol dose for induction of general anesthesia: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40563070/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Canadian journal of anaesthesia = Journal canadien d'anesthesie · 2025
+
+ Randomized controlled trial · 2 citations
+
+ Study summary
+
+Among 69 surgical patients, 20 minutes of 1 Hz binaural beats reduced the mean propofol dose needed to stop responding to verbal commands from 105 to 87 mg; the difference was -18 mg, with a 95% confidence interval of -32 to -5 mg.
+
+Anxiety and frontal EEG bands did not differ significantly. This supports an anaesthetic-dose finding within the tested clinical protocol, rather than a general claim of brainwave entrainment.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+1 Hz binaural beats, 432/431 Hz carriers
+
+Comparison
+
+Silent headphones
+
+Trial
+
+NCT05431881
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40563070/) · Study source 2 ↗ (https://doi.org/10.1007/s12630-025-02993-5)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40563070/)Citation details (/informatics/read/publications/pmid-40563070-efe65cee.html)

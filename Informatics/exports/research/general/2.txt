@@ -1,0 +1,431 @@
+Schumann resonance and electromagnetic research
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 02
+
+Schumann resonance and electromagnetic research
+
+Trust FactorChapter Trust Factor: 2 of 333 papers
+
+7.83 Hz and low-frequency electromagnetic research
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+17 papers
+
+ Inhibition of B16F10 Cancer Cell Growth by Exposure to the Square Wave with 7.83+/-0.3Hz Involves L- and T-Type Calcium Channels (https://pubmed.ncbi.nlm.nih.gov/33111597/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Electromagnetic biology and medicine · 2021
+
+ 3 citations
+
+ “exposure to square wave with 7.83±0.3 Hz (sweep step 0.1 Hz) was shown to inhibit the growth of B16F10 melanoma tumor cells.”
+
+ Bibliography provenance · NPL-101b
+
+NPL-101b · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedTang JY et al. (2020). Electromagnetic Biology and Medicine (PMID 33111597) — 7.83 Hz ELF: 26.4% melanoma cell growth inhibition via calcium channel modulation
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1080%2F15368378.2020.1839491%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33111597/)Citation details (/informatics/read/publications/pmid-33111597-77cb5c04.html)
+
+ Effects of extremely low-frequency electromagnetic fields on B16F10 cancer cells (https://pubmed.ncbi.nlm.nih.gov/30889982/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Electromagnetic biology and medicine · 2019
+
+ “The results yielded a 17% inhibition rate under 7.83 Hz compared with that of the control group.
+
+Moreover, sweep frequencies in narrow intervals (7.83 ± 0.1 Hz for the step 0.05 Hz) caused an inhibition rate of 26.4%, and inhibitory effects decreased as frequency sweep intervals increased.
+
+These results indicate that a Schumann resonance frequency of 7.83 Hz can inhibit the growth of cancer cells and that using a specific frequency type can lead to more effective growth inhibition.”
+
+ Bibliography provenance · NPL-101a
+
+NPL-101a · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedTang JY et al. (2019). "Effects of extremely low-frequency electromagnetic fields on B16F10 cancer cells." Electromagnetic Biology and Medicine (PMID 30889982) — 7.83 Hz ELF: 17% melanoma cell growth inhibition
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30889982+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/30889982/)Citation details (/informatics/read/publications/pmid-30889982-1b367477.html)
+
+ New Perspectives of Bioelectromagnetics in Biology and in Medicine: DNA Spectra for Diagnostic Purposes (https://doi.org/10.1088/1742-6596/329/1/012011)
+
+ Journal of Physics: Conference Series · 2011
+
+ 4 citations
+
+ “The method uses the Schuman frequency, or any ELF, to induce the DNA solution to emit electromagnetic signals in the range 300 - 4000 Hz that are producing spectra that result to be typical for each disease”
+
+ Read publication ↗ (https://doi.org/10.1088/1742-6596/329/1/012011)Citation details (/informatics/read/publications/src-944ec8023c08-a2ef8a34.html)
+
+ DNA waves and water (https://doi.org/10.1088/1742-6596/306/1/012007)
+
+ Journal of Physics: Conference Series · 2011
+
+ 238 citations
+
+ “DNA signalling is stimulated by 7 Hz naturally occurring waves on earth. Waves produced by the human brain are also in the range of 7 H z.”
+
+“The stimulation by the electromagnetic background of very low frequency is essential. The background is either produced from natural sources (the Schumann resonances [4] which start at 7.83 Hz) or from artificial sources”
+
+“This result shows that, upon 7 H z excitation, the transmission into pure water of the oscillation of the nanostructures initially originated from DNA has been achieved.”
+
+ Bibliography provenance · NPL-100b
+
+NPL-100b · Metadata matchedConference publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedMontagnier L, Aissa J, Del Giudice E, Lavallée C, Tedeschi A, Vitiello G (2011). "DNA waves and water." Journal of Physics: Conference Series 306:012007 (arXiv:1012.5166)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://api.crossref.org/works?query.title=DNA+waves+and+water&rows=3)
+
+ Read publication ↗ (https://doi.org/10.1088/1742-6596/306/1/012007)Citation details (/informatics/read/publications/src-5aaad2520e3b-e5c51a75.html)
+
+ Transduction of DNA information through water and electromagnetic waves (https://arxiv.org/pdf/1501.01620.pdf)
+
+ Electromagnetic Biology and Medicine
+
+ 96 citations
+
+ “In particular, it is immediately recognized the observed relevance of extremely low signal (ELS) in the phenomena under study. The stimulation caused by the electromagnetic background of very low frequency is indeed observed to be essential in order for the DNA-water system to emit the EMS. In the experiments, the background ELS is either produced from natural sources (the Schumann resonances which start at 7.83 Hz (Montagnier, A ̈ıssa, Del Giudice, et al., 2011; Nickolaenko and Hayakawa, 2002)) or from artificial sources.”
+
+ Bibliography provenance · NPL-100c
+
+NPL-100c · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedMontagnier L, Del Giudice E, Aissa J et al. (2015). "Transduction of DNA information through water and electromagnetic waves." Electromagnetic Biology and Medicine 34(2):106–112 (PMID 26098521) — 7 Hz electromagnetic stimulation required for DNA transduction; removal of Schumann resonance background abolished effect.
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26098521+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://arxiv.org/pdf/1501.01620.pdf)Citation details (/informatics/read/publications/src-d8da0823ac49-941ae120.html)
+
+ Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy (https://doi.org/10.1007/s12539-009-0059-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Interdisciplinary sciences, computational life sciences · 2009
+
+ 65 citations
+
+ “Electromagnetic signals of low frequency have been shown to be durably produced in aqueous dilutions of the Human Immunodeficiency Virus DNA.
+
+In vivo, HIV DNA signals are detected only in patients previously treated by antiretroviral therapy and having no detectable viral RNA copies in their blood.
+
+We suggest that the treatment of AIDS patients pushes the virus towards a new mode of replication implying only DNA, thus forming a reservoir insensitive to retroviral inhibitors. Implications for new approaches aimed at eradicating HIV infection are discussed.”
+
+ Read publication ↗ (https://doi.org/10.1007/s12539-009-0059-0)Citation details (/informatics/read/publications/pmid-20640802-9ebab970.html)
+
+ Analysis and Assessment of Gateway Process (https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700210016-5.pdf)
+
+ US Central Intelligence Agency (CIA)
+
+ 6 citations
+
+ “The Gateway Process is a training system for obtaining power, concentration, and consistency of the amplitude and frequency of brain waves between the left and right hemispheres to make consciousness change,”
+
+“the entire body, based on its own micromotion, functions as a tuned vibrational system which transfers energy in a range between 6.8 and 7.5 Hertz into the Earth’s ionospheric cavity, which itself resonates at about 7-7.5 Hertz.”
+
+ Read publication ↗ (https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700210016-5.pdf)Citation details (/informatics/read/publications/src-218662257ef3-d608d7a3.html)
+
+ rTMS of the left dorsolateral prefrontal cortex modulates dopamine release in the ipsilateral anterior cingulate cortex and orbitofrontal cortex (https://doi.org/10.1371/journal.pone.0006725) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2009
+
+ “This is the first study to provide evidence of extrastriatal DA D2 (DRD2 dopamine receptor) modulation following 10 Hz repetitive transcranial magnetic stimulation”
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0006725)Citation details (/informatics/read/publications/pmid-19696930-3740d272.html)
+
+ Deep TMS of the insula using the H-coil modulates dopamine release: a crossover [11C] PHNO-PET pilot trial in healthy humans (https://doi.org/10.1007/s11682-017-9800-1) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Brain imaging and behavior · 2018
+
+ “All subjects underwent 3 PHNO-PET scans preceded by rTMS (sham, 1 Hz or 10 Hz ), on 3 separate days. Low frequency rTMS (1 Hz), targeting the insular cortex, significantly decreased dopamine levels in the substantia nigra, sensorimotor striatum and associative striatum.”
+
+ Read publication ↗ (https://doi.org/10.1007/s11682-017-9800-1)Citation details (/informatics/read/publications/pmid-29170944-455b5b5c.html)
+
+ Striatal dopamine release after prefrontal repetitive transcranial magnetic stimulation in major depression: Preliminary results of a dynamic [123I] IBZM SPECT study (https://doi.org/10.1016/j.jpsychires.2005.09.001)
+
+ Journal of Psychiatric Research
+
+ “Five patients with a major depressive episode (DSM-IV) underwent an acute 10 Hz rTMS challenge with 3000 stimuli over the left dorsolateral prefrontal cortex during an IBZM-SPECT bolus and constant infusion protocol.
+
+Data of nine SPECT investigations showed a significant reduction by 9.6 ± 6.2% in IBZM binding to striatal dopamine D2 receptors after rTMS challenge compared to baseline.
+
+The reduction of IBZM binding observed after rTMS challenge is suggestive of a release in endogenous dopamine induced by prefrontal rTMS.”
+
+“dopamine modulates addiction”
+
+ Read publication ↗ (https://doi.org/10.1016/j.jpsychires.2005.09.001)Citation details (/informatics/read/publications/src-c64e6046b78d-35bc0451.html)
+
+ The effects of 10 Hz repetitive transcranial magnetic stimulation on resting EEG power spectrum in healthy subjects (https://doi.org/10.1016/j.neulet.2007.04.030) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience letters · 2007
+
+ “10 Hz rTMS applied at 2000 stimuli and 110% intensity may induce significant changes in resting EEG in healthy subjects”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neulet.2007.04.030)Citation details (/informatics/read/publications/pmid-17478041-2e22e6b0.html)
+
+ Simultaneous quantification of dopamine, serotonin, their metabolites and amino acids by LC-MS/MS in mouse brain following repetitive transcranial magnetic stimulation (https://doi.org/10.1016/j.neuint.2019.104546) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neurochemistry international · 2019
+
+ “Repetitive transcranial magnetic stimulation (rTMS) alters brain neurochemistry (dopamine, serotonin)
+
+Different rTMS parameters had selective effects on neurochemicals (dopamine, serotonin)
+
+method is a precise and sensitive tool to measure neurochemical changes”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuint.2019.104546)Citation details (/informatics/read/publications/pmid-31518601-c9f3ea1e.html)
+
+ Effects of 10 Hz repetitive transcranial magnetic stimulation (rTMS) on clinical global impression in chronic schizophrenia (https://doi.org/10.1016/j.psychres.2009.01.014) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychiatry research · 2010
+
+ “In line with earlier investigations, our results suggest a moderate — potentially clinically relevant — treatment effect of prefrontal 10 Hz rTMS stimulation in chronic patients.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psychres.2009.01.014)Citation details (/informatics/read/publications/pmid-20378181-61de8916.html)
+
+ One session of high frequency repetitive transcranial magnetic stimulation (rTMS) to the right prefrontal cortex transiently reduces cocaine craving (https://doi.org/10.1016/j.drugalcdep.2006.06.002)
+
+ Drug and Alcohol Dependence
+
+ “delivered with 10 Hz stimulation frequency”
+
+ Read publication ↗ (https://doi.org/10.1016/j.drugalcdep.2006.06.002)Citation details (/informatics/read/publications/src-1848d7eaf430-1ec432a5.html)
+
+ Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder (https://pubmed.ncbi.nlm.nih.gov/31230462/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The American Journal of Psychiatry · 2019
+
+ Double-blind randomized sham-controlled phase, followed by an open extension
+
+ “ Fifty veterans with PTSD received 10 days of sham-controlled iTBS (1,800 pulses/day), followed by 10 unblinded sessions.”
+
+“ iTBS appears to be a promising new treatment for PTSD .”
+
+ Study methods and measurements
+
+Trial
+
+NCT02769312
+
+Study design and blinding
+
+The initial two-week phase used randomized double-blind sham control. The later ten-session extension was unblinded; double blinding applies to the randomized phase.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6824981/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)Citation details (/informatics/read/publications/src-8ad1130190f0-e9c0e19c.html)
+
+ Theta burst stimulation for the acute treatment of major depressive disorder: A systematic review and meta-analysis (https://doi.org/10.1038/s41398-021-01441-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2021
+
+ “We screened 195 articles identified upon search from PubMed, EBSCO/CINAHL, and CENTRAL; 23 were retrieved for inclusion assessment. Ultimately 10 articles were included in the meta-analyses . Of these, nine were single-center trials and one was a multicenter Canadian study1. Four studies took place in Germany two in Taiwan and one each in Australia, Belgium, Canada, and Israel”
+
+“The finding of positive effects of TBS on major depressive disorder confirm prior meta-analyses, expand upon prior findings, and support the growing interest in application of TBS protocols for treating neuropsychiatric disorders such as major depressive disorder.”
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01441-4)Citation details (/informatics/read/publications/pmid-34050123-f2d20314.html)
+
+ One-year clinical outcomes following theta burst stimulation for post-traumatic stress disorder (https://doi.org/10.1038/s41386-019-0584-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuropsychopharmacology (Nature Portfolio) · 2020
+
+ “In summary, greater accumulated exposure to active iTBS demonstrated clinically meaningful improvements in the year following stimulation , and default mode connectivity could be used to predict longer-term outcomes.”
+
+ Read publication ↗ (https://doi.org/10.1038/s41386-019-0584-4)Citation details (/informatics/read/publications/pmid-31794974-5608798a.html)
+
+Schumann resonance, geomagnetic activity and physiological responses
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+14 papers
+
+ The Global Coherence Initiative - Opportunities for Scientific Research and Health Promotion (https://www.researchgate.net/figure/Evidence-of-Significant-Events-Corresponding-with-Solar-Cycles_fig3_286869493)
+
+ African Journal for Physical Activity and Health
+
+ 3 citations
+
+ “Evidence of Significant Events Corresponding with Solar Cycles”
+
+ Read publication ↗ (https://www.researchgate.net/figure/Evidence-of-Significant-Events-Corresponding-with-Solar-Cycles_fig3_286869493)Citation details (/informatics/read/publications/src-f629caf1b15c-2abe87a1.html)
+
+ Long ‐ Term Study of Heart Rate Variability Responses to Changes in the Solar and Geomagnetic Environment (https://www.heartmath.org/research/research-library/coherence/long-term-study-of-hrv-responses-to-changes-in-solar-geomagnetic-enviroment)
+
+ Scientific Reports (Nature Portfolio)
+
+ 41 citations
+
+ “energetic environmental phenomena affect psychophysical processes that can affect people in different ways depending on their sensitivity, health status and capacity for self-regulation.”
+
+“Increase in cosmic rays, solar radio flux, and Schumann resonance power was all associated with increased HRV and parasympathetic activity.”
+
+“daily autonomic nervous system activity responds to changes in geomagnetic and solar activity”
+
+ Bibliography provenance · NPL-97
+
+NPL-97 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedMcCraty R et al. (2017). "Long-Term Study of Heart Rate Variability Responses to Changes in the Solar and Geomagnetic Environment." Scientific Reports (Nature) 7:16338
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Long-Term+Study+of+Heart+Rate+Variability+Responses+to+Changes+in+the+Solar+and+Geomagnetic+Environment%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.heartmath.org/research/research-library/coherence/long-term-study-of-hrv-responses-to-changes-in-solar-geomagnetic-enviroment)Citation details (/informatics/read/publications/src-d1eaa478462e-e2b9da7f.html)
+
+ Synchronization of Human Autonomic Nervous System Rhythms with Geomagnetic Activity in Human Subjects (https://pmc.ncbi.nlm.nih.gov/articles/PMC5551208/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International journal of environmental research and public health · 2017
+
+ 50 citations
+
+ “daily autonomic nervous system activity not only responds to changes in solar and geomagnetic activity, but is synchronized with the time-varying magnetic fields associated with geomagnetic field-line resonances and Schumann resonances”
+
+ Bibliography provenance · NPL-98
+
+NPL-98 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedAlabdulgader AA et al. (2018). "Synchronization of Human Autonomic Nervous System Rhythms with Geomagnetic Activity in Human Subjects." International Journal of Environmental Research and Public Health (PMC5551208)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC5551208&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5551208/)Citation details (/informatics/read/publications/pmid-28703754-4e360936.html)
+
+ Identification of a Group’s Physiological Synchronization with Earth’s Magnetic Field (https://doi.org/10.3390/ijerph14090998)
+
+ International Journal of Environmental Research and Public Health
+
+ 17 citations
+
+ “The results of this study are consistent with other studies showing that daily autonomic nervous system activity responds to changes in geomagnetic activity”
+
+“this study also confirms the surprising degree of synchronized activity between the slow wave dynamics in heart rhythms and changes in the Earth’s time-varying magnetic field in a frequency range that includes both Schumann resonances and geomagnetic field line resonances, which have similar frequencies as the rhythms produced by human brains and hearts”
+
+ Read publication ↗ (https://doi.org/10.3390/ijerph14090998)Citation details (/informatics/read/publications/src-0bc37ec70145-974efb68.html)
+
+ The Influence of Heart Coherence on Synchronization Between Human Heart Rate Variability and Geomagnetic Activity (https://www.heartmath.org/assets/uploads/2019/01/influence-of-heart-coherence-on-synchronization-human-hrv-and-geomagnetic-activity.pdf)
+
+ Journal of Complexity in Health Sciences
+
+ 5 citations
+
+ “The results of the conducted study indicate that the applied Heart Lock-In meditation technique has a positive impact on the synchronization between the human heart rate variability and the Earth’s magnetic field. Thus, such medical techniques are shown to be valuable not only psychologically (in sustaining positive emotions), but also physiologically since high synchronization between heart rate variability and geomagnetic activity has been associated with better health conditions.”
+
+ Read publication ↗ (https://www.heartmath.org/assets/uploads/2019/01/influence-of-heart-coherence-on-synchronization-human-hrv-and-geomagnetic-activity.pdf)Citation details (/informatics/read/publications/src-a3bba47bba9b-fb988949.html)
+
+ Research on the health effects of electromagnetic radiation - Parliament of Australia (https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Completed_inquiries/1999-02/emr/report/c02)
+
+ Parliament of Australia
+
+ Read publication ↗ (https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Completed_inquiries/1999-02/emr/report/c02)Citation details (/informatics/read/publications/src-d08dbc94cf58-06a98922.html)
+
+ Schumann Resonance Frequencies Found within Quantitative Electroencephalographic Activity: Implications for Earth-Brain Interactions (https://doi.org/10.56431/p-ly2br0)
+
+ International Letters of Chemistry, Physics and Astronomy
+
+ 34 citations
+
+ Read publication ↗ (https://doi.org/10.56431/p-ly2br0)Citation details (/informatics/read/publications/src-b8f0554d49a8-20b5ec20.html)
+
+ Does Schumann resonance affect our blood pressure? (https://doi.org/10.1016/s0753-3322(05)80003-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie · 2005
+
+ 50 citations
+
+ Bibliography provenance · NPL-105
+
+NPL-105 · Metadata matchedJournal publication · Not independently appraised
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedGmitrov J, Ohkubo C (2002). "Does Schumann resonance affect our blood pressure?" Biomedicine & Pharmacotherapy (PMC2656447)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC2656447&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://doi.org/10.1016/s0753-3322(05)80003-4)Citation details (/informatics/read/publications/pmid-16275477-cbad837c.html)
+
+ Similar Spectral Power Densities Within the Schumann Resonance and a Large Population of Quantitative Electroencephalographic Profiles: Supportive Evidence for Koenig and Pobachenko (https://doi.org/10.1371/journal.pone.0146595) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2016
+
+ 21 citations
+
+ “In 1954 and 1960 Koenig and his colleagues described the remarkable similarities of spectral power density profiles and patterns between the earth-ionosphere resonance and human brain activity”
+
+“Our results confirm the measurements reported by earlier researchers that demonstrated unexpected similarities in the spectral patterns and strengths of electromagnetic fields generated by the human brain and the earth-ionospheric cavity”
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0146595)Citation details (/informatics/read/publications/pmid-26785376-9e3445c9.html)
+
+ Human Quantitative Electroencephalographic and Schumann Resonance Exhibit Real-Time Coherence of Spectral Power Densities: Implications for Interactive Information Processing (https://doi.org/10.4236/jsip.2015.62015) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Signal and Information Processing · 2015
+
+ 15 citations
+
+ “Natural and technology-based variables affecting the Schumann parameters might be reflected in human brain activity, including modifications of cognition and dream-related memory consolidation”
+
+“The results are consistent with the congruence of the frequency, magnetic field intensity, voltage gradient, and phase shifts that are shared by the human brain and the earth-ionospheric spherical wave guide”
+
+ Read publication ↗ (https://doi.org/10.4236/jsip.2015.62015)Citation details (/informatics/read/publications/doi-bbac53b23500d8b1-c7764054.html)
+
+ Physical Factors of the Historical Process by A. L. Tchijevsky (https://cyclesresearchinstitute.org/pdf/cycles-history/chizhevsky1.pdf)
+
+ Cycles
+
+ 107 citations
+
+ Read publication ↗ (https://cyclesresearchinstitute.org/pdf/cycles-history/chizhevsky1.pdf)Citation details (/informatics/read/publications/src-89d6ed0ece09-f75b5f7d.html)
+
+ Wars and increased solar-geomagnetic activity: aggression or change in intraspecies dominance? (https://pubmed.ncbi.nlm.nih.gov/10485122/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Perceptual and motor skills · 1999
+
+ 44 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/10485122/)Citation details (/informatics/read/publications/pmid-10485122-5ad026a5.html)
+
+ Effects of geomagnetic activity and atmospheric power variations on quantitative measures of brain activity: Replication of the Azerbaijani studies (https://doi.org/10.1016/j.asr.2009.12.008) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Advances in Space Research · 2010
+
+ 49 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.asr.2009.12.008)Citation details (/informatics/read/publications/doi-d40c8b9c8ed571ad-9382490b.html)
+
+ Timewave Zero - I Ching fractal map of time (http://www.fractal-timewave.com/)
+
+ Terrance McKenna, Dennis McKenna and Peter Meyer
+
+ “The principal device of the Timewave Zero theory is a fractal function (constructed using numerical values derived from the King Wen Sequence of I Ching hexagrams) which maps time onto 'novelty'.”
+
+“the "revealed" axiom that all phenomena are at root constellated by a wave form which is the hierarchical summation of its constituent parts, morphogenetic patterns related to those in DNA. ... We argue that the theory of the hyperspatial nature of superconductive bonds, and the experiment we devised to test that theory, yielded ... a modular wave-hierarchy theory of the nature of time that we have been able to construe, using a particular mathematical treatment of the I Ching, into a general theory of systems, which illuminates the nature of time and organism and provides an idea model which explains the interconnection of physical and psychological phenomena from the submolecular to the macrocosmic level.”
+
+ Read publication ↗ (http://www.fractal-timewave.com/)Citation details (/informatics/read/publications/src-d3de68b52048-7b9af04b.html)
+
+Schumann resonances in the Earth–ionosphere cavity
+
+2 papers
+
+ Schumann Resonances discovery and formula (in original German) (https://www.degruyter.com/downloadpdf/j/zna.1952.7.issue-2/zna-1952-0202/zna-1952-0202.pdf)
+
+ W.O. Schumann
+
+ Read publication ↗ (https://www.degruyter.com/downloadpdf/j/zna.1952.7.issue-2/zna-1952-0202/zna-1952-0202.pdf)Citation details (/informatics/read/publications/src-6e52fa8da5ff-0269e5bf.html)
+
+ ELF Electromagnetic Waves from Lightning: The Schumann Resonances (https://doi.org/10.3390/atmos7090116) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Atmosphere · 2016
+
+ Read publication ↗ (https://doi.org/10.3390/atmos7090116)Citation details (/informatics/read/publications/doi-4177d8a1b6597791-c72a76eb.html)
+
+← Oxytocin pathways and social connection (/informatics/research/?collection=general&chapter=1)Molecular hydrogen → (/informatics/research/?collection=general&chapter=3)

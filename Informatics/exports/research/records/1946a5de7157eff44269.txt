@@ -1,0 +1,15 @@
+A Fast Fourier Transform Analysis of Time Series Data of Heart Rate Variability During Alfa-Rhythm Stimulation in Brain Entrainment
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-be36c0b9673d-1946a5de.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A Fast Fourier Transform Analysis of Time Series Data of Heart Rate Variability During Alfa-Rhythm Stimulation in Brain Entrainment (http://www.neuroquantology.com/index.php/journal/article/view/632)
+
+ NeuroQuantology
+
+ 6 citations
+
+ “alpha brain stimulation induces a constant improvement in the total power spectral density of heart rate variability (and thus induces an increase in total heart rhythm variability) and in particular in the parasympathetic (high frequency) band spectrum of hrv”
+
+ Read publication ↗ (http://www.neuroquantology.com/index.php/journal/article/view/632)Citation details (/informatics/read/publications/src-be36c0b9673d-1946a5de.html)

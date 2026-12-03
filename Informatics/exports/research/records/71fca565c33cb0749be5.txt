@@ -1,0 +1,37 @@
+Towards an understanding of spiral patterning in the Sargassum muticum shoot apex
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-017-13767-5-71fca565.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Towards an understanding of spiral patterning in the Sargassum muticum shoot apex (https://www.nature.com/articles/s41598-017-13767-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Algal developmental observations and perturbation experiments · 18 citations
+
+ Study summary
+
+Sargassum muticum displays a mean divergence angle close to the golden angle. Organ placement is uncoupled from apical-cell division orientation, while the tested auxin and wall-softening explanations fail to account for bud position.
+
+The developmental signal remains unidentified. Similar geometry in algae and plants does not establish a shared molecular mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Algal developmental observations and perturbation experiments
+
+Measurement
+
+Sargassum shoot apices; 260 measured divergence angles
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Algal developmental observations and perturbation experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-017-13767-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-017-13767-5)Citation details (/informatics/read/publications/nature-fibonacci-s41598-017-13767-5-71fca565.html)

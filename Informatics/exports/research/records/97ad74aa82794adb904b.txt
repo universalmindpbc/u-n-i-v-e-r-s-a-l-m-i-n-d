@@ -1,0 +1,27 @@
+Soluble gp130 is the natural inhibitor of soluble interleukin-6 receptor transsignaling responses
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-11121117-97ad74aa.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Soluble gp130 is the natural inhibitor of soluble interleukin-6 receptor transsignaling responses (https://doi.org/10.1046/j.1432-1327.2001.01867.x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of biochemistry · 2001
+
+ Recombinant soluble gp130 and IL-6 receptor signalling experiments
+
+ Study summary
+
+Soluble gp130 inhibited IL-6/soluble-IL-6-receptor trans-signalling responses in the tested systems, providing a mechanistic distinction from classical membrane-receptor signalling.
+
+Selectivity depends on the experimental concentration and system. This is pathway biology, not evidence that oxytocin selectively inhibits IL-6 trans-signalling. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Recombinant soluble gp130 and IL-6 receptor signalling experiments
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1046/j.1432-1327.2001.01867.x)Citation details (/informatics/read/publications/pmid-11121117-97ad74aa.html)

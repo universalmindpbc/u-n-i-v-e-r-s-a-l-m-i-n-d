@@ -1,0 +1,49 @@
+Inflammation-related microRNAs are involved in stressful life events exposure and in trauma-focused psychotherapy in treatment-resistant depressed patients.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-35070159-5980ad59.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Inflammation-related microRNAs are involved in stressful life events exposure and in trauma-focused psychotherapy in treatment-resistant depressed patients. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8772504/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2021
+
+ Longitudinal molecular study · 36 citations
+
+ Study summary
+
+Blood microRNA was measured in 41 people with treatment-resistant depression; 21 received EMDR or trauma-focused CBT. miR-15a, miR-29a, miR-126, miR-195 and let-7f changed during treatment; baseline miR-29a was associated with response.
+
+The longitudinal group combined 12 EMDR and nine CBT participants. This cohort also informs the 2023 stress-gene paper, so the two publications are not independent replications.
+
+ Study methods and measurements
+
+Evidence
+
+Genomics & gene expression
+
+Participants
+
+41 baseline; 21 longitudinal (12 EMDR, 9 TF-CBT)
+
+Measurement
+
+Whole-blood microRNA expression
+
+Genes measured
+
+MIR15A, MIR29A, MIR126, MIR195, MIRLET7F, MIR146A
+
+Trial
+
+Brescia-TRD-21
+
+The longitudinal group combined 12 EMDR and nine CBT participants. This cohort also informs the 2023 stress-gene paper, so the two publications are not independent replications.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35070159/) · Study source 2 ↗ (https://doi.org/10.1080/20008198.2021.1987655)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8772504/)Citation details (/informatics/read/publications/pmid-35070159-5980ad59.html)

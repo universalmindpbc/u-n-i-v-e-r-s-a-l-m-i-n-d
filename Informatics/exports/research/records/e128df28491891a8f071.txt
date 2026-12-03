@@ -1,0 +1,31 @@
+Auditory neural tracking and lexical processing of speech in noise: Masker type, spatial location, and language experience
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-32752786-e128df28.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Auditory neural tracking and lexical processing of speech in noise: Masker type, spatial location, and language experience (https://pubmed.ncbi.nlm.nih.gov/32752786/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Explains why masking, listening conditions and learned language knowledge alter speech extraction.
+
+Journal of the Acoustical Society of America · 2020
+
+ EEG; speech-in-noise experiments
+
+ Study summary
+
+Masker type, spatial separation and language experience influenced neural tracking and lexical processing of attended speech.
+
+The task involved attended sentences; it does not establish full comprehension at every masking level.
+
+ Study methods and measurements
+
+Evidence
+
+EEG; speech-in-noise experiments
+
+Explains why masking, listening conditions and learned language knowledge alter speech extraction.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32752786/)Citation details (/informatics/read/publications/pmid-32752786-e128df28.html)

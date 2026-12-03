@@ -1,0 +1,55 @@
+Motivational interviewing and intimate partner violence: a randomized trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-24252714-79bbcafd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Motivational interviewing and intimate partner violence: a randomized trial. (https://doi.org/10.1016/j.annepidem.2013.10.006) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Annals of epidemiology · 2014
+
+ Randomized controlled trial
+
+ Study summary
+
+No statistically significant improvement in self-efficacy, readiness to change or depression was established. Depression showed a non-significant trend favoring motivational interviewing.
+
+Only 67% completed follow-up; modified intent-to-treat analysis of completers and lower-than-planned sample increase uncertainty.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Motivational interviewing focused on personal goals. One in-person session and telephone sessions at 1, 2 and 4 months.
+
+Comparison
+
+Referral to community resources.
+
+Participants
+
+Randomized intervention versus referral trial; sequence details unavailable in abstract.
+
+Measurement
+
+Self-efficacy and readiness to change; Depressive symptoms
+
+Timing
+
+6 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Randomized intervention versus referral trial; sequence details unavailable in abstract.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24252714%20AND%20SRC:MED&format=json&resultType=core)
+
+ Read publication ↗ (https://doi.org/10.1016/j.annepidem.2013.10.006)Citation details (/informatics/read/publications/dv-adult-therapy-24252714-79bbcafd.html)

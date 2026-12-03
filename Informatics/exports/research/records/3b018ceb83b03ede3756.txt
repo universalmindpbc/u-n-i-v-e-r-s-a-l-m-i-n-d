@@ -1,0 +1,65 @@
+Effectiveness of arts interventions to reduce mental-health-related stigma among youth: a systematic review and meta-analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34294067-3b018ceb.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of arts interventions to reduce mental-health-related stigma among youth: a systematic review and meta-analysis. (https://doi.org/10.1186/s12888-021-03350-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychiatry · 2021
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Multiple-art-form interventions showed small stigma-behaviour benefit (effect .28, 95% CI .08–.48); substantial heterogeneity for specific forms.
+
+Mixed study designs and predominantly educational/high-income settings; no reported harms does not establish safety; not evidence for stress reduction or fashion skills specifically.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Arts may provide a useful context for stigma education and contact; measure this separately from symptom outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-34294067. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+57 studies; 41,621 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-34294067
+
+Arts may provide a useful context for stigma education and contact; measure this separately from symptom outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of arts-based stigma interventions
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34294067/) · Study source 2 ↗ (https://doi.org/10.1186/s12888-021-03350-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8296649/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8296649/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs12888-021-03350-8)
+
+ Read publication ↗ (https://doi.org/10.1186/s12888-021-03350-8)Citation details (/informatics/read/publications/youth-pmid-34294067-3b018ceb.html)

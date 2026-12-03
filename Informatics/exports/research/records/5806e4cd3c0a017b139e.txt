@@ -1,0 +1,19 @@
+Shared Transcriptomic and Epigenomic Signatures Between Traumatic Brain Injury and Music Exposure: An Integrative Proof of Concept
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42615937-5806e4cd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Shared Transcriptomic and Epigenomic Signatures Between Traumatic Brain Injury and Music Exposure: An Integrative Proof of Concept (https://pmc.ncbi.nlm.nih.gov/articles/PMC13502011/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ ASN neuro · 2026
+
+ Integrative secondary-data analysis
+
+ Study summary
+
+The analysis identified overlapping molecular signatures between music-exposure datasets and traumatic-brain-injury datasets, including 154 shared differentially expressed genes.
+
+Music was not administered to the brain-injury cohorts in this comparison. Shared signatures do not demonstrate a treatment effect.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13502011/)Citation details (/informatics/read/publications/pmid-42615937-5806e4cd.html)

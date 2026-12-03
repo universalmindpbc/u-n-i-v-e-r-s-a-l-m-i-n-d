@@ -1,0 +1,19 @@
+40 Hz light flickering facilitates the glymphatic flow via adenosine signaling in mice
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39103336-bb6ae7a2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+40 Hz light flickering facilitates the glymphatic flow via adenosine signaling in mice (https://doi.org/10.1038/s41421-024-00701-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cell Discovery (Nature Portfolio) · 2024
+
+ Controlled mouse visual-stimulation experiments
+
+ Study summary
+
+40 Hz flickering light increased glymphatic influx and efflux in mice. Genetic and pharmacological tests implicated adenosine A2A receptor signalling and aquaporin-4.
+
+This measures physiological and signalling mechanisms in mice. It does not establish OXTR transcription changes or a safe, effective human visual protocol.
+
+ Read publication ↗ (https://doi.org/10.1038/s41421-024-00701-z)Citation details (/informatics/read/publications/pmid-39103336-bb6ae7a2.html)

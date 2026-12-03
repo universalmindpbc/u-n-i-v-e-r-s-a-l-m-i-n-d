@@ -1,0 +1,567 @@
+Neurotransmitters, stress and synaptic plasticity
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 08
+
+Neurotransmitters, stress and synaptic plasticity
+
+Trust FactorChapter Trust Factor: 1 of 314 papers
+
+Oxytocin, serotonin and dopamine signalling
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+8 papers
+
+ CD38 is critical for social behaviour by regulating oxytocin secretion (https://www.nature.com/articles/nature05526) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2007
+
+ Experimental mouse study · 585 citations
+
+ Study summary
+
+Mice lacking CD38 had reduced oxytocin secretion and impaired maternal and social behaviour. Oxytocin administration or restoration of CD38 rescued aspects of the behavioural changes, linking CD38-dependent calcium signalling to oxytocin release.
+
+A mechanistic animal study; it does not establish a clinical treatment effect in humans.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Participants
+
+Cd38-knockout and control mice
+
+Measurement
+
+Oxytocin secretion, calcium signalling and social behaviour
+
+A mechanistic animal study; it does not establish a clinical treatment effect in humans.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature05526) · Study source 2 ↗ (https://doi.org/10.1038/nature05526) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/17287729/)
+
+ Read publication ↗ (https://www.nature.com/articles/nature05526)Citation details (/informatics/read/publications/pmid-17287729-bcbe5c53.html)
+
+ Social reward requires coordinated activity of nucleus accumbens oxytocin and serotonin (https://www.nature.com/articles/nature12518) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2013
+
+ Experimental mouse study · 1,160 citations
+
+ Study summary
+
+In mice, social reward required coordinated oxytocin and serotonin signalling in the nucleus accumbens. Removing oxytocin receptors from dorsal raphe inputs, or blocking accumbens serotonin 5-HT1B receptors, prevented the rewarding effect of social interaction.
+
+The experiments identify a mouse neural mechanism. They do not measure SLC6A4 gene expression or test a human therapy.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Mice
+
+Measurement
+
+Receptor deletion, pharmacology, synaptic responses and social reward
+
+The experiments identify a mouse neural mechanism. They do not measure SLC6A4 gene expression or test a human therapy.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature12518) · Study source 2 ↗ (https://doi.org/10.1038/nature12518) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4091761/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/24025838/)
+
+Bibliography provenance · NPL-83
+
+NPL-83 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedDölen G, Darvishzadeh A, Huang KW, Malenka RC (2013). "Social reward requires coordinated activity of nucleus accumbens oxytocin and serotonin." Nature 501(7466):179–184
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Social+reward+requires+coordinated+activity+of+nucleus+accumbens+oxytocin+and+serotonin%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.nature.com/articles/nature12518)Citation details (/informatics/read/publications/pmid-24025838-7fa46c7f.html)
+
+ Evidence for the existence of dopamine d2-oxytocin receptor heteromers in the ventral and dorsal striatum with facilitatory receptor–receptor interactions (https://www.nature.com/articles/mp2012103) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2012
+
+ Laboratory receptor-interaction study; research letter · 149 citations
+
+ Study summary
+
+The authors report dopamine D2–oxytocin receptor complexes in the ventral and dorsal striatum, with facilitatory interactions between the receptors. The findings provide a molecular explanation to investigate alongside wider evidence linking dopamine and oxytocin to social behaviour.
+
+Receptor interactions in laboratory preparations do not establish their clinical importance or demonstrate a change in gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Participants
+
+Laboratory receptor and rat striatal preparations
+
+Measurement
+
+Receptor proximity and functional receptor interactions
+
+Receptor interactions in laboratory preparations do not establish their clinical importance or demonstrate a change in gene expression.
+
+Study design and blinding
+
+Laboratory receptor-interaction study; research letter. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/mp2012103) · Study source 2 ↗ (https://doi.org/10.1038/mp.2012.103) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/22824810/)
+
+Bibliography provenance · NPL-19
+
+NPL-19 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedRomero-Fernandez W, Borroto-Escuela DO, Agnati LF, Fuxe K (2013). "Evidence for the existence of dopamine D2-oxytocin receptor heteromers in the ventral and dorsal striatum with facilitatory receptor–receptor interactions." Molecular Psychiatry 18:849–850
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Evidence+for+the+existence+of+dopamine+D2-oxytocin+receptor+heteromers+in+the+ventral+and+dorsal+striatum+with+facilitatory+receptor%E2%80%93receptor+interactions%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.nature.com/articles/mp2012103)Citation details (/informatics/read/publications/pmid-22824810-8b101a18.html)
+
+ The neural mechanisms and circuitry of the pair bond (https://www.nature.com/articles/s41583-018-0072-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Reviews Neuroscience · 2018
+
+ Narrative review · 346 citations
+
+ Study summary
+
+This review describes how oxytocin, dopamine and vasopressin interact with reward and social-memory circuits during pair-bond formation and maintenance. It connects experimental work in prairie voles and other animals with questions about human attachment.
+
+A narrative synthesis with substantial animal evidence; it is not a pooled estimate of a human treatment effect.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Animal studies and human attachment research
+
+Measurement
+
+Review of neural circuits and receptor mechanisms
+
+A narrative synthesis with substantial animal evidence; it is not a pooled estimate of a human treatment effect.
+
+Study design and blinding
+
+Narrative review. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41583-018-0072-6) · Study source 2 ↗ (https://doi.org/10.1038/s41583-018-0072-6) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6283620/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/30301953/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41583-018-0072-6)Citation details (/informatics/read/publications/pmid-30301953-9082a3f6.html)
+
+ Oxytocin-dependent reopening of a social reward learning critical period with MDMA (https://www.nature.com/articles/s41586-019-1075-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2019
+
+ Experimental mouse study · 308 citations
+
+ Study summary
+
+In adult mice, MDMA reopened a developmental period for social-reward learning. The effect involved oxytocin-dependent plasticity in the nucleus accumbens, connecting serotonergic drug action with oxytocin signalling and social learning.
+
+An animal mechanism study. SLC6A4 is indexed for serotonin-transporter involvement, not a measured change in its gene expression. The study does not establish human treatment efficacy.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Mice
+
+Measurement
+
+Social-reward learning, pharmacology and synaptic plasticity
+
+An animal mechanism study. SLC6A4 is indexed for serotonin-transporter involvement, not a measured change in its gene expression. The study does not establish human treatment efficacy.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-019-1075-9) · Study source 2 ↗ (https://doi.org/10.1038/s41586-019-1075-9) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/30944474/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-019-1075-9)Citation details (/informatics/read/publications/pmid-30944474-c4c5302f.html)
+
+ Functional involvement of septal miR-132 in extinction and oxytocin-mediated reversal of social fear (https://www.nature.com/articles/s41380-023-02309-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2023
+
+ Experimental mouse molecular study · 14 citations
+
+ Study summary
+
+Septal miR-132 contributed to social-fear extinction and oxytocin-mediated reversal of social fear in male mice. Manipulation in oxytocin-receptor-expressing neurons linked this microRNA to behavioural responses and downstream Gdf5 regulation.
+
+The molecular and behavioural findings come from male mice; they do not establish a therapy or biomarker for human social anxiety.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+Male mice
+
+Measurement
+
+Septal microRNA expression and manipulation; social-fear behaviour
+
+Genes measured
+
+MIR132, GDF5
+
+The molecular and behavioural findings come from male mice; they do not establish a therapy or biomarker for human social anxiety.
+
+Study design and blinding
+
+Experimental mouse molecular study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41380-023-02309-3) · Study source 2 ↗ (https://doi.org/10.1038/s41380-023-02309-3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11371636/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/37938765/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41380-023-02309-3)Citation details (/informatics/read/publications/pmid-37938765-e5bf8659.html)
+
+ Effects of intranasal oxytocin on fear extinction learning (https://www.nature.com/articles/s41386-024-01996-y) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Neuropsychopharmacology (Nature Portfolio) · 2024
+
+ Double-blind randomized placebo-controlled trial · 8 citations
+
+ Study summary
+
+In 124 healthy women, intranasal oxytocin impaired fear-extinction learning relative to placebo. The result challenges the assumption that oxytocin uniformly improves extinction and highlights the importance of timing and experimental context.
+
+Healthy participants completed a laboratory conditioning task. The trial did not test a clinical PTSD treatment or measure gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+124 healthy women
+
+Measurement
+
+Fear conditioning and extinction responses
+
+Healthy participants completed a laboratory conditioning task. The trial did not test a clinical PTSD treatment or measure gene expression.
+
+Study design and blinding
+
+The article reports a randomized, double-blind, placebo-controlled human experiment. Its outcome is laboratory fear extinction.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41386-024-01996-y) · Study source 2 ↗ (https://doi.org/10.1038/s41386-024-01996-y) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11735929/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/39313675/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41386-024-01996-y)Citation details (/informatics/read/publications/pmid-39313675-bbdcaf18.html)
+
+ Interdependency between oxytocin and dopamine in trust-based learning in mice (https://www.nature.com/articles/s41598-026-38976-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2026
+
+ Experimental mouse study · 1 citation
+
+ Study summary
+
+Oxytocin and dopamine interacted during socially acquired food-preference learning in mice. Oxytocin affected updating after an aversive outcome, and dopamine depletion removed this effect, indicating dependence on intact dopaminergic signalling.
+
+“Trust” is operationalised through a mouse food-learning task. The experiment does not directly measure human trust or DRD2 gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Mice
+
+Measurement
+
+Social transmission of food preference and pharmacological manipulation
+
+“Trust” is operationalised through a mouse food-learning task. The experiment does not directly measure human trust or DRD2 gene expression.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-026-38976-9) · Study source 2 ↗ (https://doi.org/10.1038/s41598-026-38976-9) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12957489/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/41663511/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-026-38976-9)Citation details (/informatics/read/publications/pmid-41663511-9a5f8f4f.html)
+
+Oxytocin receptors and sensory experience
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+ Quantitative cellular-resolution map of the oxytocin receptor in postnatally developing mouse brains (https://www.nature.com/articles/s41467-020-15659-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2020
+
+ Experimental developmental brain-mapping study · 124 citations
+
+ Study summary
+
+Cellular-resolution maps show that oxytocin receptor expression changes across brain regions and postnatal development in mice. Reporter imaging and RNA measurements identify transient cortical expression and region-specific patterns, providing an anatomical reference for oxytocin research.
+
+Mouse developmental maps do not establish the corresponding receptor distribution or functional connections in the human brain.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+Postnatally developing mice
+
+Measurement
+
+Oxytocin receptor reporter imaging and in situ RNA measurements
+
+Genes measured
+
+OXTR
+
+Mouse developmental maps do not establish the corresponding receptor distribution or functional connections in the human brain.
+
+Study design and blinding
+
+Experimental developmental brain-mapping study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-020-15659-1) · Study source 2 ↗ (https://doi.org/10.1038/s41467-020-15659-1) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7171089/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/32313029/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-020-15659-1)Citation details (/informatics/read/publications/pmid-32313029-e0134024.html)
+
+ Oxytocin mediates early experience–dependent cross-modal plasticity in the sensory cortices (https://www.nature.com/articles/nn.3634) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2014
+
+ Experimental mouse study · 198 citations
+
+ Study summary
+
+Early sensory deprivation altered oxytocin synthesis and release and reduced excitatory synaptic transmission across sensory cortices in mice. Oxytocin treatment restored aspects of this transmission, linking early sensory experience to oxytocin-dependent cortical plasticity.
+
+Experiments in developing mice; the study does not test EMDR, music therapy or a human clinical intervention.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Developing mice exposed to sensory deprivation
+
+Measurement
+
+Oxytocin synthesis and release; cortical synaptic transmission
+
+Experiments in developing mice; the study does not test EMDR, music therapy or a human clinical intervention.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.3634) · Study source 2 ↗ (https://doi.org/10.1038/nn.3634) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/24464043/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.3634)Citation details (/informatics/read/publications/pmid-24464043-6c1ce57d.html)
+
+ Neural circuitry for maternal oxytocin release induced by infant cries (https://www.nature.com/articles/s41586-023-06540-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2023
+
+ Experimental mouse neural-circuit study · 110 citations
+
+ Study summary
+
+Pup calls activated a thalamus-to-hypothalamus pathway that promoted maternal oxytocin release in mice. Prolonged disinhibition of oxytocin neurons linked an auditory social cue to neuropeptide release.
+
+The study examines maternal responses to infant calls in mice. It does not test music, brain entrainment or human stress reduction.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Maternal mice
+
+Measurement
+
+Neural recordings, circuit manipulation and oxytocin release
+
+The study examines maternal responses to infant calls in mice. It does not test music, brain entrainment or human stress reduction.
+
+Study design and blinding
+
+Experimental mouse neural-circuit study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-023-06540-4) · Study source 2 ↗ (https://doi.org/10.1038/s41586-023-06540-4) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10639004/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/37730989/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-023-06540-4)Citation details (/informatics/read/publications/pmid-37730989-55bb6a57.html)
+
+Stress, inflammation and synaptic plasticity
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+ Epigenetic regulation of the glucocorticoid receptor in human brain associates with childhood abuse (https://www.nature.com/articles/nn.2270) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2009
+
+ Human postmortem observational study and laboratory assays · 2,913 citations
+
+ Study summary
+
+Hippocampal tissue from suicide victims with a history of childhood abuse showed altered glucocorticoid-receptor promoter methylation and lower receptor transcript levels. Laboratory promoter assays supported a potential regulatory link between methylation and transcription.
+
+Postmortem associations cannot establish that childhood adversity caused the molecular differences or that the pattern applies to every exposed person.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Participants
+
+Human postmortem hippocampal tissue
+
+Measurement
+
+NR3C1 promoter methylation and messenger RNA
+
+Genes measured
+
+NR3C1
+
+Postmortem associations cannot establish that childhood adversity caused the molecular differences or that the pattern applies to every exposed person.
+
+Study design and blinding
+
+Human postmortem observational study and laboratory assays. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.2270) · Study source 2 ↗ (https://doi.org/10.1038/nn.2270) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC2944040/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/19234457/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.2270)Citation details (/informatics/read/publications/pmid-19234457-e5df9a27.html)
+
+ Social stress induces neurovascular pathology promoting depression (https://www.nature.com/articles/s41593-017-0010-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2017
+
+ Experimental mouse study with human postmortem comparison · 971 citations
+
+ Study summary
+
+Chronic social stress reduced the tight-junction protein claudin-5 in susceptible mice, increasing blood–brain barrier permeability and allowing peripheral IL-6 into the brain. Reduced CLDN5 was also observed in postmortem tissue from people with depression.
+
+Causal manipulations were performed in mice. IL-6 infiltration is a protein-level finding; the human comparison is observational.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Participants
+
+Mice and human postmortem tissue
+
+Measurement
+
+Blood–brain barrier permeability, CLDN5 expression and IL-6 protein
+
+Genes measured
+
+CLDN5
+
+Causal manipulations were performed in mice. IL-6 infiltration is a protein-level finding; the human comparison is observational.
+
+Study design and blinding
+
+Experimental mouse study with human postmortem comparison. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41593-017-0010-3) · Study source 2 ↗ (https://doi.org/10.1038/s41593-017-0010-3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5726568/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/29184215/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41593-017-0010-3)Citation details (/informatics/read/publications/pmid-29184215-506e584f.html)
+
+ NMDA receptor trafficking in synaptic plasticity and neuropsychiatric disorders (https://www.nature.com/articles/nrn2153) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Reviews Neuroscience · 2007
+
+ Narrative review · 993 citations
+
+ Study summary
+
+This review explains how NMDA receptor trafficking and subunit composition influence synaptic plasticity, and discusses their relevance to neuropsychiatric disorders. It provides background for interpreting activity-dependent changes in excitatory signalling.
+
+NMDA denotes a receptor family. This review does not establish a direct OXTR interaction or the efficacy of a particular intervention.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Cellular, animal and neuropsychiatric literature
+
+Measurement
+
+Review of receptor trafficking and synaptic plasticity
+
+NMDA denotes a receptor family. This review does not establish a direct OXTR interaction or the efficacy of a particular intervention.
+
+Study design and blinding
+
+Narrative review. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nrn2153) · Study source 2 ↗ (https://doi.org/10.1038/nrn2153) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/17514195/)
+
+ Read publication ↗ (https://www.nature.com/articles/nrn2153)Citation details (/informatics/read/publications/pmid-17514195-5043ba43.html)
+
+← Computing, trust and economics (/informatics/research/?collection=general&chapter=7)Fibonacci mathematics in computation and biology → (/informatics/research/?collection=general&chapter=9)

@@ -1,0 +1,27 @@
+Oxytocin Alleviates Colitis and Colitis-Associated Colorectal Tumorigenesis via Noncanonical Fucosylation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38979515-edc3739c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin Alleviates Colitis and Colitis-Associated Colorectal Tumorigenesis via Noncanonical Fucosylation (https://doi.org/10.34133/research.0407) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Research (Washington, D.C.) · 2024
+
+ Intestinal epithelial OXTR experiments and mouse colitis; human tissue associations
+
+ Study summary
+
+The study links OXTR signalling to B3GNT7-dependent noncanonical fucosylation, MUC2 maturation and the mucus barrier. Experimental receptor loss and treatment effects supported a barrier-related pathway in mouse colitis and associated tumour formation.
+
+Human biopsy associations do not establish human treatment efficacy. Reduced tumour development in an inflammatory mouse model is not evidence that oxytocin treats human colorectal cancer. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Intestinal epithelial OXTR experiments and mouse colitis; human tissue associations
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.34133/research.0407)Citation details (/informatics/read/publications/pmid-38979515-edc3739c.html)

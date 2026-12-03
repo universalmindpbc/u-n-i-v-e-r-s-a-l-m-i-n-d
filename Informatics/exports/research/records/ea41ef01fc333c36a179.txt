@@ -1,0 +1,37 @@
+Mindfulness-based Stress Reduction in VR: Visualising Meditation Performance using Real-time EEG Neurofeedback
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-d011cd5d41de99-ea41ef01.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-based Stress Reduction in VR: Visualising Meditation Performance using Real-time EEG Neurofeedback (https://doi.org/10.1109/ICVR70658.2026.11672426)
+
+ 2026 12th International Conference on Virtual Reality (ICVR) · 2026
+
+ Participant study
+
+ Study summary
+
+An IEEE conference paper describes a preliminary usability evaluation of EEG-driven visual feedback. Clinical efficacy remains untested.
+
+The authors describe a preliminary evaluation in which an EEG-derived relaxation estimate drove visual feedback. The accessible abstract gives limited detail about the calculation.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG · Derived score
+
+The authors describe a preliminary evaluation in which an EEG-derived relaxation estimate drove visual feedback. The accessible abstract gives limited detail about the calculation.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1109/ICVR70658.2026.11672426)
+
+ Read publication ↗ (https://doi.org/10.1109/ICVR70658.2026.11672426)Citation details (/informatics/read/publications/lab-d011cd5d41de99-ea41ef01.html)

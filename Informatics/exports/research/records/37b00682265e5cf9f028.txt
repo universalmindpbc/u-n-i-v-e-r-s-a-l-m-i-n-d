@@ -1,0 +1,19 @@
+Gamification Use and Design in Popular Health and Fitness Mobile Applications
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-30049225-37b00682.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Gamification Use and Design in Popular Health and Fitness Mobile Applications (https://pmc.ncbi.nlm.nih.gov/articles/PMC6348030/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of health promotion : AJHP · 2019
+
+ 26 citations
+
+ “Gamification was commonly used by popular health and fitness mobile applications, but none used the specified behavioral economic principles to design rewards or points. Mobile applications could potentially improve their use if their design better leveraged principles from behavioral economic”
+
+“Use of behavioral economic principles focused on designing rewards or points using loss aversion (allocated upfront and could be lost), variable reinforcement (not allocated constantly), and probability inflation (using drawings or lottery designs).”
+
+“The top 50 rankes free health and fitness apps were downloaded from the App Store by Apple. Gamification was used by 64% of mobile applications. Most applications that included gamification (97%) targeted behaviors related to physical activity and weight loss. Applications focused on other areas such as reproductive health, meditation, and sleep used gamification less often (11%). Game elements used most commonly included goal setting (78%), social influences (78%), and challenges (63%), while less common elements included points (6%) and levels (3%). No applications incorporated behavioral economics principles specified in the study.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6348030/)Citation details (/informatics/read/publications/pmid-30049225-37b00682.html)

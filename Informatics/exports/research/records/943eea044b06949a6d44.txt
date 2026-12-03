@@ -1,0 +1,37 @@
+Quasi-periodic distributed feedback laser
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-nphoton.2009.285-943eea04.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quasi-periodic distributed feedback laser (https://www.nature.com/articles/nphoton.2009.285) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Photonics · 2010
+
+ Laser-device experiment using an aperiodic grating · 105 citations
+
+ Study summary
+
+An electrically pumped terahertz quantum-cascade laser uses a Fibonacci distributed-feedback grating. Its engineered spectrum supports multicolour operation and directional output behaviour beyond the periodic designs used for comparison.
+
+The results concern a fabricated optical resonator. They do not establish general computational acceleration or a biological mechanism; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Laser-device experiment using an aperiodic grating
+
+Measurement
+
+Terahertz quantum-cascade laser and emission measurements
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Laser-device experiment using an aperiodic grating. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nphoton.2009.285)
+
+ Read publication ↗ (https://www.nature.com/articles/nphoton.2009.285)Citation details (/informatics/read/publications/nature-fibonacci-nphoton.2009.285-943eea04.html)

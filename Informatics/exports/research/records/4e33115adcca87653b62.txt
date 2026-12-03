@@ -1,0 +1,65 @@
+A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-29422189-4e33115a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. (https://doi.org/10.1016/s2468-2667(17)30231-1) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+The Lancet. Public health · 2018
+
+ Randomized controlled trial report · single masked role verified · 230 citations
+
+ Study summary
+
+Exam-period distress lower: adjusted CORE-OM difference −0.14 (95% CI −0.22 to −0.06); 37% versus 57% above clinical threshold among respondents.
+
+No active attention control; self-selected Cambridge students, 59% attended at least half the course; mixed ages and self-reported distress.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Strong rationale for offering voluntary structured skills within a wider support system, with monitoring and referral.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-29422189. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Eight weekly 75–90-minute mindfulness groups plus usual support versus usual support
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+616 randomised; 453 (74%) examination-period responses
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-29422189
+
+Strong rationale for offering voluntary structured skills within a wider support system, with monitoring and referral. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Pragmatic randomised controlled trial
+
+Masking: Participants/management unmasked; automated assessments and statistician masked; computer random allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29422189/) · Study source 2 ↗ (https://doi.org/10.1016/s2468-2667(17)30231-1) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5813792/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5813792/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fs2468-2667%2817%2930231-1)
+
+ Read publication ↗ (https://doi.org/10.1016/s2468-2667(17)30231-1)Citation details (/informatics/read/publications/pmid-29422189-4e33115a.html)

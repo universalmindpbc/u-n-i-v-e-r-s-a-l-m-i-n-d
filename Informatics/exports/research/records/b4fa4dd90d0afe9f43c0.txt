@@ -1,0 +1,27 @@
+Using Monozygotic Twins to Dissect Common Genes in Posttraumatic Stress Disorder and Migraine
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-34239411-b4fa4dd9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Using Monozygotic Twins to Dissect Common Genes in Posttraumatic Stress Disorder and Migraine (https://doi.org/10.3389/fnins.2021.678350) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Neuroscience · 2021
+
+ Blood methylation; six identical-twin pairs discordant for PTSD
+
+ Study summary
+
+DOCK2 was among candidate genes with methylation associations surviving gene-wise Bonferroni correction. The design matches inherited sequence and many demographic factors within twin pairs. Separate migraine analyses also implicated DOCK2.
+
+Only 12 PTSD-study participants. This is support at the gene level, without confirmed replication here of cg16277944. Different CpG sites changed in different directions. Gene-wise correction is distinct from genome-wide discovery significance, and migraine overlap limits specificity. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Blood methylation; six identical-twin pairs discordant for PTSD
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3389/fnins.2021.678350)Citation details (/informatics/read/publications/pmid-34239411-b4fa4dd9.html)

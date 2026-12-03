@@ -1,0 +1,55 @@
+Effectiveness of specific factors in community-based intervention for child-witnesses of interparental violence: a randomized trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-23948313-b7491c2e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of specific factors in community-based intervention for child-witnesses of interparental violence: a randomized trial. (https://doi.org/10.1016/j.chiabu.2013.07.007) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Child abuse & neglect · 2013
+
+ Group-randomized controlled trial
+
+ Study summary
+
+The IPV-focused program did not outperform the active comparison. Both groups improved on several child-reported and parent-reported symptoms.
+
+Improvement in both active groups is not evidence that IPV-specific components add benefit; teacher-rated externalizing problems did not improve.
+
+ Study methods and measurements
+
+Evidence
+
+Group-randomized controlled trial
+
+Intervention
+
+IPV-focused child-and-parent group intervention Not established from accessed source.
+
+Comparison
+
+Active community group intervention based on nonspecific factors.
+
+Participants
+
+Reported cohort/enrollment: 155. Analysis denominator not established from abstract.
+
+Measurement
+
+Mental-health recovery; Teacher-rated externalizing problems
+
+Timing
+
+Post-treatment and follow-up; Across assessments
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Abstract explicitly states group randomization to specific-factor versus control intervention.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/23948313/) · Study source 2 ↗ (https://europepmc.org/article/MED/23948313)
+
+ Read publication ↗ (https://doi.org/10.1016/j.chiabu.2013.07.007)Citation details (/informatics/read/publications/dv-children-23948313-b7491c2e.html)

@@ -1,0 +1,37 @@
+Successful treatment of post-traumatic stress disorder reverses DNA methylation marks.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-31645664-01ccd1cc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Successful treatment of post-traumatic stress disorder reverses DNA methylation marks. (https://pubmed.ncbi.nlm.nih.gov/31645664/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2019
+
+ Longitudinal molecular cohort · 103 citations
+
+ Study summary
+
+In veterans receiving trauma-focused psychotherapy, remission was associated with changes in 12 blood DNA-methylation regions. ZFP57 also showed evidence in an independent prospective deployment cohort.
+
+Treatment included trauma-focused CBT and/or EMDR. This observational analysis does not isolate EMDR or establish altered gene expression from methylation alone.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+ZFP57, APOB, MUC4, EDN2, GPX6, AFF3, TP73
+
+Treatment included trauma-focused CBT and/or EMDR. This observational analysis does not isolate EMDR or establish altered gene expression from methylation alone.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31645664/) · Study source 2 ↗ (https://doi.org/10.1038/s41380-019-0549-3)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31645664/)Citation details (/informatics/read/publications/pmid-31645664-01ccd1cc.html)

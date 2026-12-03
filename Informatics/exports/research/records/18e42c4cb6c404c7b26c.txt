@@ -1,0 +1,55 @@
+An integrated relapse prevention and relationship safety intervention for women on methadone: testing short-term effects on intimate partner violence and substance use.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-17022356-18e42c4c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+An integrated relapse prevention and relationship safety intervention for women on methadone: testing short-term effects on intimate partner violence and substance use. (https://doi.org/10.1891/0886-6708.21.5.657) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Violence and victims · 2006
+
+ Randomized controlled trial
+
+ Study summary
+
+Reported reductions in selected minor physical/sexual and psychological IPV outcomes; drug-use reduction was not statistically significant.
+
+Small pilot; selected violence outcomes and short follow-up limit transfer.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Relapse Prevention and Relationship Safety intervention. Not established from accessed source.
+
+Comparison
+
+Single informational session.
+
+Participants
+
+Women randomly assigned to RPRS 16 or informational control 18.
+
+Measurement
+
+Selected IPV outcomes; Drug use
+
+Timing
+
+3 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Women randomly assigned to RPRS 16 or informational control 18.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17022356%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1891%2F0886-6708.21.5.657)
+
+ Read publication ↗ (https://doi.org/10.1891/0886-6708.21.5.657)Citation details (/informatics/read/publications/dv-adult-therapy-17022356-18e42c4c.html)

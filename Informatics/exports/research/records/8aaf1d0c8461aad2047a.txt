@@ -1,0 +1,37 @@
+MicroRNAs expression changes associated with trauma-focused psychotherapy efficacy in treatment-resistant depression: An exploratory study.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42519422-8aaf1d0c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+MicroRNAs expression changes associated with trauma-focused psychotherapy efficacy in treatment-resistant depression: An exploratory study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13383946/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience applied · 2026
+
+ Exploratory longitudinal microRNA study · 0 citations
+
+ Study summary
+
+In 24 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, 148 microRNAs passed quality control. The combined sample’s miR-132-3p change survived correction for multiple testing.
+
+EMDR-only subgroup changes did not survive multiple-testing correction. The result does not establish an EMDR-specific microRNA effect.
+
+ Study methods and measurements
+
+Evidence
+
+Genomics & gene expression
+
+Genes measured
+
+MIR132
+
+EMDR-only subgroup changes did not survive multiple-testing correction. The result does not establish an EMDR-specific microRNA effect.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42519422/) · Study source 2 ↗ (https://doi.org/10.1016/j.nsa.2026.107020)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13383946/)Citation details (/informatics/read/publications/pmid-42519422-8aaf1d0c.html)

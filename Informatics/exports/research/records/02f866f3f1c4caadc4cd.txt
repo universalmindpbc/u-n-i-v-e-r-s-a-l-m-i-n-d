@@ -1,0 +1,55 @@
+Mindfulness-based cognitive therapy versus treatment as usual after non-remission with NHS Talking Therapies high-intensity psychological therapy for depression: a UK-based clinical effectiveness and cost-effectiveness randomised, controlled, superiority trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40379363-02f866f3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-based cognitive therapy versus treatment as usual after non-remission with NHS Talking Therapies high-intensity psychological therapy for depression: a UK-based clinical effectiveness and cost-effectiveness randomised, controlled, superiority trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC12078190/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The lancet. Psychiatry · 2025
+
+ Randomized controlled trial; masked statistical analysis · 16 citations
+
+ Study summary
+
+In RESPOND, MBCT plus usual care reduced depression symptoms more than usual care at 34 weeks: an adjusted PHQ-9 difference of −2.49 points (95% CI −3.89 to −1.09).
+
+The control received usual care rather than a matched group intervention. The study assesses symptoms and costs; it does not test gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical outcomes
+
+Intervention
+
+MBCT plus usual care
+
+Comparison
+
+Usual care
+
+Participants
+
+234 adults with depression persisting after psychological therapy
+
+Measurement
+
+PHQ-9 depression symptoms
+
+Timing
+
+8-week course; primary endpoint at 34 weeks
+
+Trial
+
+ISRCTN17755571
+
+Study design and blinding
+
+Participants and therapists were unmasked, and follow-up outcomes were self-reported electronically. Masked statistical analysis alone is not treated as single-blind outcome assessment.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12078190/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/40379363/) · Study source 3 ↗ (https://doi.org/10.1016/s2215-0366(25)00105-1)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12078190/)Citation details (/informatics/read/publications/pmid-40379363-02f866f3.html)

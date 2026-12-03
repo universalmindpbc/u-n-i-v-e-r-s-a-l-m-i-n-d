@@ -1,0 +1,55 @@
+Effectiveness of Cognitive Behavioral Therapy and Eye Movement Desensitization and Reprocessing in Child Victims of Domestic Violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-31114620-f636aada.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of Cognitive Behavioral Therapy and Eye Movement Desensitization and Reprocessing in Child Victims of Domestic Violence. (https://doi.org/10.18502/ijps.v14i1.425) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Iranian journal of psychiatry · 2019
+
+ Randomized comparative trial with blinded assessment
+
+ Study summary
+
+CBT and EMDR improved posttraumatic symptom scores relative to controls; classroom behavior and academic performance did not show clear benefit.
+
+37/139 dropped out, with higher attrition in active arms. Analysis involved completers; alternating allocation details and baseline imbalance raise bias concerns. Follow-up was only two weeks.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized comparative trial with blinded assessment
+
+Intervention
+
+Abuse-focused CBT versus EMDR Up to 12 individual 45–60-minute sessions over 4–12 weeks; treatment-specific stopping rules.
+
+Comparison
+
+CBT, EMDR and no-treatment control; all parents received psychoeducation.
+
+Participants
+
+Reported cohort/enrollment: 139. Analyzed/interviewed: 102.
+
+Measurement
+
+Child/parent posttraumatic symptoms; Classroom behavior and school performance
+
+Timing
+
+Two weeks after treatment
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Methods describe age/sex matching and drawing names from a hat while alternating assignments; concealment is uncertain.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31114620/) · Study source 2 ↗ (https://europepmc.org/article/MED/31114620) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6505052/)
+
+ Read publication ↗ (https://doi.org/10.18502/ijps.v14i1.425)Citation details (/informatics/read/publications/dv-children-31114620-f636aada.html)

@@ -1,0 +1,65 @@
+Music therapy for mental health in children and adolescents: a systematic review and meta-analysis of randomized trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-42337783-bde64ff9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Music therapy for mental health in children and adolescents: a systematic review and meta-analysis of randomized trials. (https://doi.org/10.1186/s13034-026-01102-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Depression SMD −0.55 (95% CI −0.71 to −0.38); anxiety evidence only 2 trials. Self-esteem and quality-of-life signals also reported.
+
+Six of nine trials open-label; retrospective registration; sparse outcomes, heterogeneous therapies and controls. Exploratory dose/age moderators are not causal prescriptions.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42337783. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Music interventions at least 4 weeks; heterogeneous delivery and comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+9 trials; 690 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42337783
+
+Supports evaluating professionally delivered music therapy; does not establish effects of electronic music classes or the combined lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review and meta-analysis of 9 RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42337783/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01102-8) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13584578/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584578/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01102-8)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01102-8)Citation details (/informatics/read/publications/youth-pmid-42337783-bde64ff9.html)

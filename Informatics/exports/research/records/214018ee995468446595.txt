@@ -1,0 +1,65 @@
+Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-32504808-214018ee.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19. (https://doi.org/10.1016/j.jaac.2020.05.009) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of the American Academy of Child and Adolescent Psychiatry · 2020
+
+ Review / synthesis
+
+ Study summary
+
+Loneliness and isolation were associated with depression and sometimes anxiety; intervention evidence was sparse and mixed.
+
+Only 20% duplicate screening/extraction, high risk of bias, mostly pre-pandemic observational evidence; isolation and loneliness are not identical.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Respond to opportunities for connection while evaluating benefits rather than claiming causal protection from the review.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-32504808. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+83 reports, 80 studies; mostly observational
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-32504808
+
+Respond to opportunities for connection while evaluating benefits rather than claiming causal protection from the review. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Rapid systematic review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32504808/) · Study source 2 ↗ (https://doi.org/10.1016/j.jaac.2020.05.009) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7267797/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7267797/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.jaac.2020.05.009)
+
+ Read publication ↗ (https://doi.org/10.1016/j.jaac.2020.05.009)Citation details (/informatics/read/publications/youth-pmid-32504808-214018ee.html)

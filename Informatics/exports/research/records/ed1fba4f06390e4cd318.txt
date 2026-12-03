@@ -1,0 +1,27 @@
+Genomewide DNA methylation analysis in combat veterans reveals a novel locus for PTSD
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-28795405-ed1fba4f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Genomewide DNA methylation analysis in combat veterans reveals a novel locus for PTSD (https://pubmed.ncbi.nlm.nih.gov/28795405/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Acta psychiatrica Scandinavica · 2017
+
+ Human blood methylation and expression; 96 veterans and 115 independent replication participants
+
+ Study summary
+
+Lower methylation at DOCK2 cg16277944 was associated with greater PTSD symptom severity and replicated in a separate cohort (p = 0.0028). Post-hoc blood analyses found a modest inverse methylation–expression association (r = −0.21) and a group difference in DOCK2 expression.
+
+Cross-sectional, male samples; discovery used a 10% false-discovery-rate threshold. Association does not establish intervention responsiveness. Genetic variation also influenced methylation. The 211 participants are the total across both cohorts, not the discovery sample alone.
+
+ Study methods and measurements
+
+Evidence
+
+Human blood methylation and expression; 96 veterans and 115 independent replication participants
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28795405/)Citation details (/informatics/read/publications/pmid-28795405-ed1fba4f.html)

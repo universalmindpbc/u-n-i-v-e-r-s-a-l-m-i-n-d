@@ -1,0 +1,43 @@
+Brainwave entrainment to minimise sedative drug doses in paediatric surgery: a randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-32653082-30b63532.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Brainwave entrainment to minimise sedative drug doses in paediatric surgery: a randomised controlled trial. (https://pubmed.ncbi.nlm.nih.gov/32653082/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ British journal of anaesthesia · 2020
+
+ Randomized controlled trial · 10 citations
+
+ Study summary
+
+In 49 boys undergoing surgery with a caudal block, audiovisual brainwave entrainment reduced the median propofol infusion requirement from 4.2 to 3.0 mg/kg/hour.
+
+The intervention combined sound and visual stimulation and cannot establish an isolated binaural-beat effect. Findings concern supervised paediatric anaesthesia, not unsupervised sedation or general wellbeing.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Combined auditory and visual entrainment during surgery
+
+Comparison
+
+Standard surgical protocol without audiovisual entrainment
+
+Trial
+
+DRKS00005064
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32653082/) · Study source 2 ↗ (https://doi.org/10.1016/j.bja.2020.05.050)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32653082/)Citation details (/informatics/read/publications/pmid-32653082-30b63532.html)

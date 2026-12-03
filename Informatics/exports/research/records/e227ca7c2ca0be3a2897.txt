@@ -1,0 +1,27 @@
+Longitudinal genome-wide methylation study of PTSD treatment using prolonged exposure and hydrocortisone
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-34282125-e227ca7c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Longitudinal genome-wide methylation study of PTSD treatment using prolonged exposure and hydrocortisone (https://doi.org/10.1038/s41398-021-01513-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2021
+
+ Longitudinal molecular analysis within a randomised augmentation trial; 42 participants in the reported table
+
+ Study summary
+
+The study measured methylation before and after prolonged-exposure therapy and at follow-up, identifying candidate associations with recovery including FKBP5 and CREB–BDNF signalling.
+
+This supports the research strategy of pairing molecular change with clinical change. It does not establish a DOCK2 endpoint, EMDR-specific mechanism or an effect of Universal Mind interventions; the molecular analysis was small. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Longitudinal molecular analysis within a randomised augmentation trial; 42 participants in the reported table
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01513-5)Citation details (/informatics/read/publications/pmid-34282125-e227ca7c.html)

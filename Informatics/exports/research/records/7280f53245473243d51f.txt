@@ -1,0 +1,19 @@
+CD38 Deficiency Protects Mouse Retinal Ganglion Cells Through Activating the NAD+/Sirt1 Pathway in Ischemia-Reperfusion and Optic Nerve Crush Models
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38776115-7280f532.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+CD38 Deficiency Protects Mouse Retinal Ganglion Cells Through Activating the NAD+/Sirt1 Pathway in Ischemia-Reperfusion and Optic Nerve Crush Models (https://pmc.ncbi.nlm.nih.gov/articles/PMC11127494/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Investigative ophthalmology & visual science · 2024
+
+ Mouse retinal-injury and gene-deletion experiments
+
+ Study summary
+
+CD38 deletion reduced retinal injury and inflammatory responses, with evidence implicating the NAD+/Sirt1 pathway.
+
+Gene deletion and retinal-injury models do not establish that visual exposure regulates CD38. NAD+ is a metabolite, not a gene.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11127494/)Citation details (/informatics/read/publications/pmid-38776115-7280f532.html)

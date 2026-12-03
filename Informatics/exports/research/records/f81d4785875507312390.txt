@@ -1,0 +1,37 @@
+Realizing string-net condensation: Fibonacci anyon braiding for universal gates and sampling chromatic polynomials
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41467-025-61493-8-f81d4785.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Realizing string-net condensation: Fibonacci anyon braiding for universal gates and sampling chromatic polynomials (https://www.nature.com/articles/s41467-025-61493-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2025
+
+ Quantum-circuit design and superconducting-processor experiments · 16 citations
+
+ Study summary
+
+The authors construct Fibonacci string-net states with a dynamical preparation method, measure and braid anyons, and estimate chromatic polynomials for several graphs using quantum samples.
+
+The experiments are proof of principle with error mitigation. The authors identify noise and comparison with classical approximation algorithms as unresolved barriers to a demonstrated quantum advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Quantum-circuit design and superconducting-processor experiments
+
+Measurement
+
+Superconducting processors; anyon-charge measurements and graph sampling
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Quantum-circuit design and superconducting-processor experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-025-61493-8)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-025-61493-8)Citation details (/informatics/read/publications/nature-fibonacci-s41467-025-61493-8-f81d4785.html)

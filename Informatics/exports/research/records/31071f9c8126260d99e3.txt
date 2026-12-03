@@ -1,0 +1,27 @@
+Mechanisms of tryptophan fluorescence shifts in proteins.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-d20e21db0f73d9-31071f9c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mechanisms of tryptophan fluorescence shifts in proteins. (https://pubmed.ncbi.nlm.nih.gov/11325713/)
+
+ Biophysical journal · 2001
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Tryptophan Autofluorescence as a Primary Optical Marker of Gene Transcription.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-190
+
+NPL-190 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedVivian JT, Callis PR (2001). "Mechanisms of Tryptophan Fluorescence Shifts in Proteins." Biophysical Journal 80(5):2093–2109 (PMC 1301402) — Computational and experimental analysis of tryptophan fluorescence wavelength shifts; electrostatic interactions between indole ring π-electron system and local protein matrix; charge transfer states modulating emission
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC1301402&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11325713/)Citation details (/informatics/read/publications/hsi-d20e21db0f73d9-31071f9c.html)

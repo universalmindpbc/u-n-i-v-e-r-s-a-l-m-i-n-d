@@ -1,0 +1,59 @@
+The effect of solution-focused counseling on violence rate and quality of life of pregnant women at risk of domestic violence: a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-33743632-50738335.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effect of solution-focused counseling on violence rate and quality of life of pregnant women at risk of domestic violence: a randomized controlled trial. (https://doi.org/10.1186/s12884-021-03674-z) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+BMC pregnancy and childbirth · 2021
+
+ Randomized controlled trial
+
+ Study summary
+
+Several violence subscales and adjusted overall quality of life favored counselling; severe physical violence and several quality-of-life subscales showed no benefit.
+
+Small single-center, complete-case trial with unmasked self-report and short follow-up; baseline quality of life differed numerically.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Individual solution-focused counselling. Six weekly 90-minute sessions.
+
+Comparison
+
+No additional counselling; delayed sessions offered after follow-up.
+
+Participants
+
+See randomized and attrition fields; analyzed is model population when specified.
+
+Measurement
+
+Psychological, minor physical and sexual violence; Quality of life
+
+Timing
+
+Six weeks after the six-session course; Six weeks after treatment
+
+Trial
+
+IRCT2017040628352N4
+
+Psychological intervention with explicitly reported domestic/IPV exposure; mixed-cohort transfer is qualified where applicable. See population and limitations; not a population-wide recommendation.
+
+Study design and blinding
+
+Random-number table selected permuted blocks of four; 45 participants assigned to each arm.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/33743632) · Study source 2 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7981895/fullTextXML) · Study source 3 ↗ (https://api.crossref.org/works/10.1186/s12884-021-03674-z)
+
+ Read publication ↗ (https://doi.org/10.1186/s12884-021-03674-z)Citation details (/informatics/read/publications/dv-adult-therapy-33743632-50738335.html)

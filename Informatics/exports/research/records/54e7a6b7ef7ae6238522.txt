@@ -1,0 +1,65 @@
+Quality Social Connection as an Active Ingredient in Digital Interventions for Young People With Depression and Anxiety: Systematic Scoping Review and Meta-analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34927592-54e7a6b7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quality Social Connection as an Active Ingredient in Digital Interventions for Young People With Depression and Anxiety: Systematic Scoping Review and Meta-analysis. (https://doi.org/10.2196/26584) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2021
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Quality connection involved rapport, common identity, being valued and receiving responses; anonymity/privacy could help, while negative interactions or disconnection could hinder.
+
+Mostly uncontrolled/cross-sectional evidence and only 10% double-screening. Pooled symptom changes cannot isolate a causal social-connection effect; percentage-style abstract wording is not an individual clinical improvement rate.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Design responsive, moderated community experiences and measure their quality, including exclusion and negative interactions.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-34927592. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+42 studies, 23319 participants; ten pooled
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-34927592
+
+Design responsive, moderated community experiences and measure their quality, including exclusion and negative interactions. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic scoping review/meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34927592/) · Study source 2 ↗ (https://doi.org/10.2196/26584) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8726025/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8726025/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F26584)
+
+ Read publication ↗ (https://doi.org/10.2196/26584)Citation details (/informatics/read/publications/youth-pmid-34927592-54e7a6b7.html)

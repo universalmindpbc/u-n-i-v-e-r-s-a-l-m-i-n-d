@@ -1,0 +1,19 @@
+Sensogenomics of music and Alzheimer's disease: An interdisciplinary view from neuroscience, transcriptomics, and epigenomics
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36819725-d5eb81d6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sensogenomics of music and Alzheimer's disease: An interdisciplinary view from neuroscience, transcriptomics, and epigenomics (https://doi.org/10.3389/fnagi.2023.1063536) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Aging Neuroscience · 2023
+
+ Literature synthesis and secondary omics analysis
+
+ Study summary
+
+The authors compared music-related genes with Alzheimer disease datasets and identified overlapping pathways and candidate genes, including SLC6A4.
+
+This is an integrative analysis of earlier evidence. It does not show that music directly changes SLC6A4 expression in a clinical experiment.
+
+ Read publication ↗ (https://doi.org/10.3389/fnagi.2023.1063536)Citation details (/informatics/read/publications/pmid-36819725-d5eb81d6.html)

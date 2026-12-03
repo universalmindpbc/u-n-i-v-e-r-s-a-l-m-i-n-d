@@ -1,0 +1,37 @@
+The photoreceptor mosaic
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/vision-photoreceptor-mosaic-1998-4472eda0.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The photoreceptor mosaic (https://www.nature.com/articles/eye1998142) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Eye (Nature Portfolio) · 1998
+
+ Anatomical review of the human retinal photoreceptor mosaic · 79 citations
+
+ Study summary
+
+Ahnelt describes how human rods and cones are distributed across the retina. Cone packing is especially dense near the fovea; different cone populations have different arrangements. This provides biological context for exploring local packing and sampling geometry in Vision Atlas.
+
+The review does not demonstrate a universal perfect hexagonal retina, tetrahedral visual processing, or a Fibonacci mechanism. It is anatomical evidence, not an EMDR treatment trial or a quantum-stability experiment.
+
+ Study methods and measurements
+
+Evidence
+
+Anatomical review of the human retinal photoreceptor mosaic
+
+Measurement
+
+Spatial sampling by retinal photoreceptor populations.
+
+Compare the Atlas geometry with measured local packing, density and irregularity; retain the differences between retinal regions.
+
+Study design and blinding
+
+Anatomical review of the human retinal photoreceptor mosaic. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/eye1998142) · Study source 2 ↗ (https://doi.org/10.1038/eye.1998.142) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/9775214/)
+
+ Read publication ↗ (https://www.nature.com/articles/eye1998142)Citation details (/informatics/read/publications/vision-photoreceptor-mosaic-1998-4472eda0.html)

@@ -1,0 +1,1557 @@
+EMDR: PTSD and mental health
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 01
+
+EMDR: PTSD and mental health
+
+Trust FactorChapter Trust Factor: 2 of 353 papers
+
+EMDR for PTSD and related mental-health outcomes
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+27 papers
+
+Clinical studies of PTSD symptoms, depression, anxiety and emotional responses following EMDR.
+
+ Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6397860/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2019
+
+ Peer-reviewed research · 4 citations
+
+ Study methods and measurements
+
+Participants
+
+Single-episode PTSD patients; not a military-specific sample
+
+Measurement
+
+Clinical outcomes and brain connectivity
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30858808/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2019.00129)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6397860/)Citation details (/informatics/read/publications/pmid-30858808-a348eacb.html)
+
+ Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6113947/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychology · 2018
+
+ Randomized controlled trial · 7 citations
+
+ “Given the predicted worldwide increase of depression and the limited success of Treatment as Usual, it is important to develop adjunctive therapy strategies. The present randomized study examined whether EMDR therapy produces a positive effect in the treatment of depression beyond TAU.”
+
+“the present study thus suggests that EMDR may improve treatment outcomes when added to Treatment as Usual”
+
+ Study methods and measurements
+
+Participants
+
+People with depression; not a veteran-specific sample
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30186192/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2018.01384)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6113947/)Citation details (/informatics/read/publications/pmid-30186192-2f0d4817.html)
+
+ How Does Eye Movement Desensitization and Reprocessing Therapy Work? A Systematic Review on Suggested Mechanisms of Action. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6106867/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2018
+
+ Systematic review · 24 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30166975/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2018.01395)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6106867/)Citation details (/informatics/read/publications/pmid-30166975-353f7ec3.html)
+
+ Comparison of eye movement desensitization and reprocessing therapy, cognitive behavioral writing therapy, and wait-list in pediatric posttraumatic stress disorder following single-incident trauma: a multicenter randomized clinical trial. (https://pubmed.ncbi.nlm.nih.gov/28660669/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of child psychology and psychiatry, and allied disciplines · 2017
+
+ Randomized controlled trial · single-blind (assessor) · 33 citations
+
+ “EMDR and CBWT are brief, trauma-focused treatments that yielded equally large remission rates for PTSD and reductions in the severity of PTSD and comorbid difficulties in children and adolescents seeking treatment for PTSD tied to a single event.”
+
+ Study methods and measurements
+
+Trial
+
+de-roos-2017
+
+Study design and blinding
+
+The primary article identifies a single-blind, three-arm randomized trial in 103 young people aged 8–18.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/28660669/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.12768)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28660669/)Citation details (/informatics/read/publications/pmid-28660669-114cbca7.html)
+
+ Trauma-focused cognitive behavioral therapy or eye movement desensitization and reprocessing: what works in children with posttraumatic stress symptoms? A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/24965797/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European child & adolescent psychiatry · 2014
+
+ Randomized controlled trial · single-blind (assessor) · 148 citations
+
+ “Trauma focused CBT and EMDR are effective and efficient in reducing Post Traumatic Stress Symptoms in children.”
+
+ Study methods and measurements
+
+Trial
+
+NTR1814
+
+Study design and blinding
+
+The methods describe a prospective randomized open-label blinded-endpoint trial. Psychologists assessing outcomes were blinded to treatment allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24965797/) · Study source 2 ↗ (https://doi.org/10.1007/s00787-014-0572-5) · Study source 3 ↗ (https://www.vkjp.nl/media/files/De%20praktijk/Diehle%20et%20al%202014%20Trauma%281%29.pdf)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24965797/)Citation details (/informatics/read/publications/pmid-24965797-5fe7e5f6.html)
+
+ Efficacy of eye-movement desensitization and reprocessing for patients with posttraumatic-stress disorder: a meta-analysis of randomized controlled trials. (https://pmc.ncbi.nlm.nih.gov/articles/PMC4125321/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2014
+
+ Systematic review and meta-analysis · 135 citations
+
+ “This study confirmed that EMDR therapy significantly reduces the symptoms of PTSD, depression, anxiety, and subjective distress in PTSD patients. The subgroup analysis indicated that a treatment duration of more than 60 min per session was a major contributing factor in the amelioration of anxiety and depression, and that a therapist with experience in conducting PTSD group therapy was a major contributing factor in the reduction of PTSD symptoms.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25101684/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0103676)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4125321/)Citation details (/informatics/read/publications/pmid-25101684-086a3d06.html)
+
+ The role of eye movement desensitization and reprocessing (EMDR) therapy in medicine: addressing the psychological and physical symptoms stemming from adverse life experiences. (https://pmc.ncbi.nlm.nih.gov/articles/PMC3951033/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Permanente journal · 2014
+
+ Review · 217 citations
+
+ “EMDR therapy provides physicians and other clinicians with an efficient approach to address psychological and physiologic symptoms stemming from adverse life experiences.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24626074/) · Study source 2 ↗ (https://doi.org/10.7812/tpp/13-098)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3951033/)Citation details (/informatics/read/publications/pmid-24626074-f9a7b548.html)
+
+ A multi-site single blind clinical study to compare the effects of prolonged exposure, eye movement desensitization and reprocessing and waiting list on patients with a current diagnosis of psychosis and co morbid post traumatic stress disorder: study protocol for the randomized controlled trial Treating Trauma in Psychosis. (https://pmc.ncbi.nlm.nih.gov/articles/PMC3667059/)
+
+ Trials · 2013
+
+ Randomized trial protocol · 54 citations
+
+ “The results from the post treatment measurement can be considered strong empirical indicators of the safety and effectiveness of prolonged exposure and EMDR. The six-month and twelve-month follow-up data have the potential of reliably providing documentation of the long-term effects of both treatments on the various outcome variables”
+
+ This publication describes the trial protocol. The completed trial is listed separately below; the quoted prospective interpretation is not a completed-trial result.
+
+Study design and blinding
+
+Protocol describes a planned single-blind trial. It is not counted as a completed RCT.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/23702050/) · Study source 2 ↗ (https://doi.org/10.1186/1745-6215-14-151)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3667059/)Citation details (/informatics/read/publications/pmid-23702050-567ad091.html)
+
+ A randomized clinical trial of eye movement desensitization and reprocessing (EMDR), fluoxetine, and pill placebo in the treatment of posttraumatic stress disorder: treatment effects and long-term maintenance. (https://pubmed.ncbi.nlm.nih.gov/17284128/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Journal of clinical psychiatry · 2007
+
+ Randomized controlled trial · 501 citations
+
+ “This study supports the efficacy of brief EMDR treatment to produce substantial and sustained reduction of PTSD and depression in most victims of adult-onset trauma.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/17284128/) · Study source 2 ↗ (https://doi.org/10.4088/jcp.v68n0105)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/17284128/)Citation details (/informatics/read/publications/pmid-17284128-391ad86e.html)
+
+ Eye movement desensitization and reprocessing for posttraumatic stress disorder: a pilot blinded, randomized study of stimulation type. (https://pubmed.ncbi.nlm.nih.gov/16899965/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychotherapy and psychosomatics · 2006
+
+ Randomized controlled trial · 84 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/16899965/) · Study source 2 ↗ (https://doi.org/10.1159/000093950)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16899965/)Citation details (/informatics/read/publications/pmid-16899965-720a984f.html)
+
+ EMDR randomized trials: literature search (https://scholar.google.com.au/scholar?start=0&q=emdr+randomised+control+trial&hl=en&as_sdt=0,5)
+
+ Research search
+
+ “EMDR has been clinically validated by more than 30 randomized, controlled studies (the gold standard for clinical studies).”
+
+ Study summary
+
+A research-search reference; it is not counted as an individual trial in the topic trust score.
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://scholar.google.com.au/scholar?start=0&q=emdr+randomised+control+trial&hl=en&as_sdt=0,5)
+
+ Read publication ↗ (https://scholar.google.com.au/scholar?start=0&q=emdr+randomised+control+trial&hl=en&as_sdt=0,5)Citation details (/informatics/read/publications/src-dc93723ec7c8-3c5902f6.html)
+
+ Prolonged exposure vs eye movement desensitization and reprocessing vs waiting list for posttraumatic stress disorder in patients with a psychotic disorder: a randomized clinical trial. (https://pubmed.ncbi.nlm.nih.gov/25607833/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JAMA psychiatry · 2015
+
+ Randomized controlled trial · single-blind (assessor) · 212 citations
+
+ Study methods and measurements
+
+Trial
+
+ISRCTN79584912
+
+Study design and blinding
+
+The completed trial reports a single-blind randomized comparison of prolonged exposure, EMDR and waiting list.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25607833/) · Study source 2 ↗ (https://doi.org/10.1001/jamapsychiatry.2014.2637)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25607833/)Citation details (/informatics/read/publications/pmid-25607833-080d523c.html)
+
+ The immediate and follow-up effects of EMDR therapy for adults with post-traumatic stress disorder: a meta-analysis of randomized controlled trials. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13599145/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BMC psychology · 2026
+
+ Systematic review and meta-analysis · 0 citations
+
+ Study summary
+
+Sixty-five studies with 3,342 participants include immediate and follow-up PTSD outcomes.
+
+Comparator and trauma type influence results; overlapping trials in earlier reviews are not new independent evidence.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42773467/) · Study source 2 ↗ (https://doi.org/10.1186/s40359-026-05349-w)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13599145/)Citation details (/informatics/read/publications/pmid-42773467-53ac4478.html)
+
+ Efficacy of eye movement desensitization and reprocessing for anxiety: An umbrella review and meta-meta-analysis of randomized controlled trials. (https://pubmed.ncbi.nlm.nih.gov/42880055/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of anxiety disorders · 2026
+
+ Systematic review and meta-analysis · 0 citations
+
+ Study summary
+
+Eleven meta-analyses report an average anxiety reduction, with a smaller advantage against active psychological treatments.
+
+Most comparisons involve PTSD, nine reviews were rated low or critically low quality, and heterogeneity was substantial.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42880055/) · Study source 2 ↗ (https://doi.org/10.1016/j.janxdis.2026.103243)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42880055/)Citation details (/informatics/read/publications/pmid-42880055-bf05fd30.html)
+
+ The effect of eye movement desensitization on neurocognitive functioning compared to retrieval-only in PTSD patients: a randomized controlled trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11673372/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ BMC psychiatry · 2024
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+Ninety-one patients received eye movement desensitisation or retrieval alone; no additional neurocognitive benefit from eye movements was found.
+
+The tested neurocognitive endpoints and component intervention do not represent every outcome or the full clinical protocol.
+
+ Study methods and measurements
+
+Trial
+
+ISRCTN55239132
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39731040/) · Study source 2 ↗ (https://doi.org/10.1186/s12888-024-06420-9)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11673372/)Citation details (/informatics/read/publications/pmid-39731040-c2b71a83.html)
+
+ Treatment of traumatic birth experience with postpartum early eye movement desensitization and reprocessing therapy: a randomized clinical trial. (https://pubmed.ncbi.nlm.nih.gov/40769315/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ American journal of obstetrics and gynecology · 2025
+
+ Randomized controlled trial · 1 citation
+
+ Study summary
+
+Of 151 women randomised after a traumatic birth, 143 entered the reported intention-to-treat analysis. Two early postpartum EMDR sessions reduced self-reported and clinician-rated PTSD symptom severity compared with two telephone contacts; the reported raw symptom differences were 8.7 and 3.8 points respectively.
+
+Clinician-diagnosed PTSD rates did not differ significantly. The abstract contains an inconsistent confidence-interval entry, so that interval is not reproduced here; follow-up was nine weeks postpartum.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Two telephone contacts
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40769315/) · Study source 2 ↗ (https://doi.org/10.1016/j.ajog.2025.07.051)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40769315/)Citation details (/informatics/read/publications/pmid-40769315-5d83300f.html)
+
+ The Effectiveness of Eye Movement Desensitization and Reprocessing Therapy on Post-Traumatic Stress Disorder Symptoms and Diagnostic Status in Patients with a Personality Disorder: A Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/40716437/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychotherapy and psychosomatics · 2025
+
+ Randomized controlled trial · 2 citations
+
+ Study summary
+
+In 159 people with personality disorders, EMDR reduced PTSD symptoms more than a waitlist. Among participants with PTSD receiving EMDR, 65.5% no longer met the diagnosis after treatment and 73.1% at follow-up.
+
+A waitlist does not control for therapeutic attention. The remission percentages describe the treated subgroup; they are not an absolute treatment effect or a general remission guarantee.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40716437/) · Study source 2 ↗ (https://doi.org/10.1159/000547622) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12503563/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40716437/)Citation details (/informatics/read/publications/pmid-40716437-381b11b8.html)
+
+ Eye movement desensitization and reprocessing (EMDR) therapy compared to usual treatment for posttraumatic stress disorder in adults with psychosis in forensic settings: Randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/38227442/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychological trauma : theory, research, practice and policy · 2024
+
+ Single-blind randomized controlled trial · 12 citations
+
+ Study summary
+
+In 24 forensic patients with psychosis and PTSD, blinded assessments favoured EMDR over routine-care waitlist for clinician-rated PTSD symptoms. The estimated difference averaged across follow-ups was 11.4 points, with a 95% confidence interval of 1.3 to 21.4.
+
+Recruitment was curtailed by pandemic restrictions, leaving a small sample. Psychotic symptoms and adverse events did not differ significantly, so effectiveness claims remain specific to the measured PTSD outcomes.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Routine-care waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38227442/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001643)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38227442/)Citation details (/informatics/read/publications/pmid-38227442-6ac1efec.html)
+
+ Eye Movement Desensitization and Reprocessing: Efficacy in Improving Clinical, Neuropsychological, and Quality of Life in Women Victims of Violence. (https://pubmed.ncbi.nlm.nih.gov/39758524/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Women's health reports (New Rochelle, N.Y.) · 2024
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 120 women exposed to violence, ten sessions of EMDR produced greater reported improvements in post-traumatic symptoms, anxiety, depression, quality of life and selected cognitive tests than narrative exposure therapy.
+
+The abstract supplies significance levels without effect-size confidence intervals. Masking, multiple comparisons and durability require further appraisal before a high-confidence comparative claim.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Narrative exposure therapy
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39758524/) · Study source 2 ↗ (https://doi.org/10.1089/whr.2023.0110) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11693959/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39758524/)Citation details (/informatics/read/publications/pmid-39758524-fb79596a.html)
+
+ Eye movement desensitisation and reprocessing for post-traumatic stress in survivors of critical illness (EMERALD): a mixed-methods, randomised, single-blind, parallel group-controlled, feasibility trial. (https://pubmed.ncbi.nlm.nih.gov/42518933/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ EClinicalMedicine · 2026
+
+ Single-blind randomized feasibility trial · 1 citation
+
+ Study summary
+
+The 40-person EMERALD trial in critical-illness survivors achieved 98% clinician-rated follow-up at 12 months. Exploratory PTSD symptom change favoured EMDR plus usual care by 14.1 points, with a 95% confidence interval of 6.2 to 22.0 points.
+
+Feasibility, acceptability and safety were the primary objectives. The symptom estimate is hypothesis-generating and does not establish definitive treatment effectiveness.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Treatment as usual
+
+Trial
+
+NCT05591625
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42518933/) · Study source 2 ↗ (https://doi.org/10.1016/j.eclinm.2026.104082) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13382324/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42518933/)Citation details (/informatics/read/publications/pmid-42518933-bcccdc60.html)
+
+ A Pilot Randomized Controlled Trial of Eye Movement Desensitization and Reprocessing Therapy for Adults With Binge-Eating Disorder. (https://pubmed.ncbi.nlm.nih.gov/41655996/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The International journal of eating disorders · 2026
+
+ Single-blind randomized controlled pilot trial · 1 citation
+
+ Study summary
+
+A 38-person pilot found greater reductions in binge-eating symptoms, days and frequency with an adapted ten-session EMDR protocol than waitlist, alongside improvements in selected anxiety and sleep outcomes.
+
+Treatment completion was 68.8%, and several other outcomes did not improve. The small pilot and immediate post-treatment assessment support a larger trial rather than a settled treatment recommendation.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Waitlist
+
+Trial
+
+ACTRN12614000894695
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41655996/) · Study source 2 ↗ (https://doi.org/10.1002/eat.70056) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13147140/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41655996/)Citation details (/informatics/read/publications/pmid-41655996-1e5d0916.html)
+
+ Trauma-focused therapy in early psychosis: results of a feasibility randomized controlled trial of EMDR for psychosis (EMDRp) in early intervention settings. (https://pubmed.ncbi.nlm.nih.gov/37882058/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychological medicine · 2024
+
+ Single-blind randomized feasibility trial · 17 citations
+
+ Study summary
+
+In 60 early-psychosis service users, a 16-session EMDR adaptation met trial feasibility targets and showed promising clinical signals at six months. PTSD symptoms and general-health signals remained evident at 12 months.
+
+The study was designed to establish feasibility. Follow-up completion was 70% at 12 months, and the efficacy signals require confirmation in a larger trial.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Treatment as usual
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37882058/) · Study source 2 ↗ (https://doi.org/10.1017/s0033291723002532)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/37882058/)Citation details (/informatics/read/publications/pmid-37882058-a29ef0d5.html)
+
+ Clinical efficacy of trauma-focused psychotherapies in treatment-resistant depression (TRD) in-patients: A randomized, controlled pilot-study. (https://pubmed.ncbi.nlm.nih.gov/30711853/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychiatry research · 2019
+
+ Single-blind randomized controlled pilot trial · 28 citations
+
+ Study summary
+
+In 22 treatment-resistant depression inpatients, both EMDR and trauma-focused CBT improved depressive symptoms; a post-hoc comparison favoured EMDR at the 12-week follow-up.
+
+The small pilot and post-hoc nature of the comparison limit confidence in superiority. Benefits were only partly maintained at 24 weeks.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Trauma-focused CBT
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30711853/) · Study source 2 ↗ (https://doi.org/10.1016/j.psychres.2019.01.070)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/30711853/)Citation details (/informatics/read/publications/pmid-30711853-c4b925d1.html)
+
+ Eye movement desensitization and reprocessing therapy in subsyndromal bipolar patients with a history of traumatic events: a randomized, controlled pilot-study. (https://pubmed.ncbi.nlm.nih.gov/24880581/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychiatry research · 2014
+
+ Single-blind randomized controlled pilot trial · 44 citations
+
+ Study summary
+
+In 20 people with bipolar disorder and trauma histories, EMDR improved depressive, hypomanic and trauma symptoms relative to usual care after treatment, using blinded outcome ratings.
+
+The trial was small, with unequal dropout between groups. Most differences were not sustained at the 24-week assessment; this is an adjunctive pilot rather than evidence for replacing established bipolar treatment.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Treatment as usual
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24880581/) · Study source 2 ↗ (https://doi.org/10.1016/j.psychres.2014.05.012)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24880581/)Citation details (/informatics/read/publications/pmid-24880581-0343b0a2.html)
+
+ Imagery rescripting and eye movement desensitisation and reprocessing as treatment for adults with post-traumatic stress disorder from childhood trauma: randomised clinical trial. (https://pubmed.ncbi.nlm.nih.gov/32892758/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The British journal of psychiatry : the journal of mental science · 2020
+
+ Single-blind randomized controlled trial (outcome assessors blinded) · 70 citations
+
+ Study summary
+
+A 155-person international trial found substantial PTSD improvement after either EMDR or imagery rescripting for childhood-related trauma, with a 7.7% dropout rate.
+
+The active treatments did not differ significantly. This supports EMDR as a promising structured treatment in this population, without establishing superiority to imagery rescripting.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Imagery rescripting
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32892758/) · Study source 2 ↗ (https://doi.org/10.1192/bjp.2020.158)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32892758/)Citation details (/informatics/read/publications/pmid-32892758-3f12c413.html)
+
+ Brief eclectic psychotherapy v. eye movement desensitisation and reprocessing therapy for post-traumatic stress disorder: randomised controlled trial. (https://pubmed.ncbi.nlm.nih.gov/22322458/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The British journal of psychiatry : the journal of mental science · 2012
+
+ Randomized controlled trial · 76 citations
+
+ Study summary
+
+In 140 people with PTSD, EMDR and brief eclectic psychotherapy produced similar final improvements; EMDR achieved improvement more rapidly during treatment.
+
+Dropout was substantial in both groups, approximately 29% and 36%. Faster improvement does not establish superior final outcomes or effectiveness of an automated EMDR-derived intervention.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Brief eclectic psychotherapy
+
+Trial
+
+ISRCTN64872147
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/22322458/) · Study source 2 ↗ (https://doi.org/10.1192/bjp.bp.111.099234)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22322458/)Citation details (/informatics/read/publications/pmid-22322458-60c9ffbd.html)
+
+ Imagery Rescripting (ImRs) and Eye Movement Desensitization and Reprocessing (EMDR) as treatment of childhood-trauma related post-traumatic stress disorder (Ch-PTSD) in adults: effects on Schema Modes. (https://pubmed.ncbi.nlm.nih.gov/39916551/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of psychotraumatology · 2025
+
+ Secondary analysis of a randomized controlled trial · 1 citation
+
+ Study summary
+
+Among 114 participants in the IREM childhood-trauma trial, both EMDR and imagery rescripting improved adaptive and maladaptive schema-mode measures, with gains maintained to one year.
+
+This is a secondary publication from the same trial as PMID 32892758, not an independent replication. The two treatments did not differ significantly on these outcomes.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Therapist-delivered EMDR
+
+Comparison
+
+Imagery rescripting
+
+IREM; parent publication PMID 32892758
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39916551/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2025.2454191) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11809175/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39916551/)Citation details (/informatics/read/publications/pmid-39916551-c5ab9e95.html)
+
+EMDR for PTSD in veterans and military personnel
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+6 papers
+
+Military and veteran studies, with individual in-person and telehealth delivery identified separately.
+
+ Effective Treatment of Veterans With PTSD: Comparison Between Intensive Daily and Weekly EMDR Approaches. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6117416/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2018
+
+ Peer-reviewed research · 14 citations
+
+ “The intensive daily format and the weekly treatment approach both offer benefits for participating veterans.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30197612/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2018.01458)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6117416/)Citation details (/informatics/read/publications/pmid-30197612-6d176f03.html)
+
+ Outcomes from eye movement desensitization and reprocessing in active-duty service members with posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/26963955/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological trauma : theory, research, practice and policy · 2016
+
+ Peer-reviewed research · 10 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/26963955/) · Study source 2 ↗ (https://doi.org/10.1037/tra0000120)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/26963955/)Citation details (/informatics/read/publications/pmid-26963955-4fa33689.html)
+
+ Eye movement desensitization and reprocessing (EMDR) in the treatment of war veterans. (https://pubmed.ncbi.nlm.nih.gov/18612994/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of clinical psychology · 2008
+
+ Review · 88 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/18612994/) · Study source 2 ↗ (https://doi.org/10.1002/jclp.20510)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/18612994/)Citation details (/informatics/read/publications/pmid-18612994-4fc223fc.html)
+
+ Eye movement desensitization and reprocessing (EDMR) treatment for combat-related posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/9479673/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of traumatic stress · 1998
+
+ Randomized controlled trial · 452 citations
+
+ “Compared with the other conditions, significant treatment effects in the EMDR condition were obtained at post treatment on a number of self-report, psychometric, and standardized interview measures. Relative to the other treatment group, these effects were generally maintained at 3-month follow-up”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/9479673/) · Study source 2 ↗ (https://doi.org/10.1023/a:1024448814268)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/9479673/)Citation details (/informatics/read/publications/pmid-9479673-3533a432.html)
+
+ Responding to an identified need: A joint department of defense/department of veterans affairs training program in eye movement desensitization and reprocessing (EMDR) for clinicians providing trauma services. (https://doi.org/10.1037/1072-5245.14.1.61) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International Journal of Stress Management · 2007
+
+ Peer-reviewed research · 49 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1037/1072-5245.14.1.61)
+
+ Read publication ↗ (https://doi.org/10.1037/1072-5245.14.1.61)Citation details (/informatics/read/publications/src-757129132fdc-226e52bc.html)
+
+ A multisite retrospective review exploring the delivery of eye movement desensitization and reprocessing (EMDR) therapy to veterans via telehealth (TH) versus in person (IP). (https://pubmed.ncbi.nlm.nih.gov/40424141/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological trauma : theory, research, practice and policy · 2025
+
+ Multisite retrospective review · 2 citations
+
+ Study summary
+
+Across 256 veterans, both delivery groups improved. Completion, reliable change and clinically significant change did not differ, although the in-person symptom reduction was larger.
+
+Treatment format was chosen rather than randomised. This supports individual telehealth delivery; it does not test online group EMDR.
+
+ Study methods and measurements
+
+Evidence
+
+Retrospective clinical comparison
+
+Participants
+
+VA clinician update: 256 veterans (130 telehealth, 126 in person). Current article abstract: 279 eligible veterans (140 telehealth, 139 in person).
+
+The published summaries use different denominators. The approved finding follows the VA update; an identical analytic denominator has not been established.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40424141/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001917)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40424141/)Citation details (/informatics/read/publications/portal-7c6d9225444d-bb1d1f3d.html)
+
+EMDR for PTSD in refugees and asylum seekers
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+8 papers
+
+Individual and group protocols involving displaced adults, children and adolescents.
+
+ An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6005903/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychology · 2018
+
+ Randomized controlled trial · reported single-blind · 21 citations
+
+ “This study indicated that EMDR G-TEP effectively reduced PTSD symptoms among refugees living in a camp, after two treatment sessions conducted over a period of 3 days.”
+
+ Study methods and measurements
+
+Trial
+
+Yurtsever-GTEP-2018
+
+Study design and blinding
+
+The methods call this a single-blind randomized study, but do not sufficiently identify the masked role or maintenance of masking. It remains counted as peer-reviewed evidence without a verified masked-trial contribution.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29946275/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2018.00493)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6005903/)Citation details (/informatics/read/publications/pmid-29946275-685785cb.html)
+
+ Evaluating the EMDR Group Traumatic Episode Protocol With Refugees: A Field Study (https://doi.org/10.1891/1933-3196.11.3.129) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2017
+
+ Peer-reviewed research · 17 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/1933-3196.11.3.129)
+
+ Read publication ↗ (https://doi.org/10.1891/1933-3196.11.3.129)Citation details (/informatics/read/publications/doi-648f6da34833f786-21d8c784.html)
+
+ The efficacy of eye movement desensitization and reprocessing for post-traumatic stress disorder and depression among Syrian refugees: results of a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/27353367/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychological medicine · 2016
+
+ Randomized controlled trial · single-blind (assessor) · 84 citations
+
+ “EMDR may be effective in reducing PTSD and depression symptoms among Syrian refugees with PTSD located in a refugee camp”
+
+ Study methods and measurements
+
+Trial
+
+acarturk-2016
+
+Study design and blinding
+
+The primary report identifies a single-blind randomized trial comparing EMDR and waitlist in Syrian refugees.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/27353367/) · Study source 2 ↗ (https://doi.org/10.1017/s0033291716001070)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/27353367/)Citation details (/informatics/read/publications/pmid-27353367-b7a19c61.html)
+
+ EMDR for Syrian refugees with posttraumatic stress disorder symptoms: results of a pilot randomized controlled trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC4438099/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of psychotraumatology · 2015
+
+ Randomized controlled trial · single-blind (assessor) · 117 citations
+
+ “The pilot RCT indicated that EMDR may be effective in reducing PTSD and depression symptoms among Syrian refugees located in a camp.”
+
+ Study methods and measurements
+
+Trial
+
+Acarturk-2015-pilot
+
+Study design and blinding
+
+The methods identify a single-blind, parallel-group randomized trial. Participants and therapists knew allocation; outcome assessors were kept blind. Self-report scales were administered verbally by a blinded assistant when assistance was required.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25989952/) · Study source 2 ↗ (https://doi.org/10.3402/ejpt.v6.27414)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4438099/)Citation details (/informatics/read/publications/pmid-25989952-2b55fee8.html)
+
+ EMDR With Traumatized Refugees: From Experience-Based to Evidence-Based Practice (https://doi.org/10.1891/1933-3196.8.3.147) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2014
+
+ Peer-reviewed research · 12 citations
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/1933-3196.8.3.147)
+
+ Read publication ↗ (https://doi.org/10.1891/1933-3196.8.3.147)Citation details (/informatics/read/publications/doi-4e5b48cad9b6436d-dba14e64.html)
+
+ EMDR versus stabilisation in traumatised asylum seekers and refugees: results of a pilot study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC3402110/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of psychotraumatology · 2011
+
+ Randomized controlled pilot trial · single-blind (assessor) · 56 citations
+
+ Study methods and measurements
+
+Trial
+
+ter-Heide-2011-pilot
+
+Study design and blinding
+
+The randomized pilot used trained blinded diagnostic assessors. Blinding was maintained in 33 of 44 assessments (70%), a stated limitation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/22893808/) · Study source 2 ↗ (https://doi.org/10.3402/ejpt.v2i0.5881)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3402110/)Citation details (/informatics/read/publications/pmid-22893808-c7240bc9.html)
+
+ Light in the Heart of Darkness: EMDR and the Treatment of War and Terrorism Survivors (https://doi.org/10.1176/appi.psychotherapy.2003.57.1.148)
+
+ American Journal of Psychotherapy · 2003
+
+ Book review · 1 citation
+
+ Study design and blinding
+
+A journal book review, not an intervention study.
+
+Study source 1 ↗ (https://doi.org/10.1176/appi.psychotherapy.2003.57.1.148)
+
+ Read publication ↗ (https://doi.org/10.1176/appi.psychotherapy.2003.57.1.148)Citation details (/informatics/read/publications/src-688f56d0a555-3d74b60c.html)
+
+ Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study). (https://doi.org/10.1186/s13034-026-01118-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Randomized controlled trial report · double blinding not verified · 0 citations
+
+ Study summary
+
+Both treatments reduced clinician-rated PTSD more than waiting (EMDR d=1.31; KIDNET d=0.94). EMDR had a modest advantage on clinician-rated severity over KIDNET, without consistent superiority on other outcomes. Parent-reported results differed from child/clinician reports.
+
+Younger mixed sample, treatment-versus-wait timing differences, incomplete assessor masking and short follow-up; after re-randomization dropout was 20.8% EMDR and 10.9% KIDNET.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42324567. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+EMDR or KIDNET, approximately eight weekly sessions plus parental guidance, versus wait-list.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+96 randomized initially; wait-list participants later re-randomized.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42324567
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Masked to EMDR versus KIDNET, but not reliably to active treatment versus wait-list; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42324567/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01118-0) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13576352/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13576352/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01118-0)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01118-0)Citation details (/informatics/read/publications/pmid-42324567-01929af4.html)
+
+Trauma-focused therapies for Aboriginal and Torres Strait Islander children and young people
+
+2 papers
+
+The LINKS programme includes EMDR and other culturally adapted therapies in out-of-home care. Its observational comparisons do not isolate the effects of a single therapy.
+
+ The efficacy of trauma-based therapies for Aboriginal children and young people in out-of-home care: a journey through LINKS (https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/facsiar/research-seminars/past-seminars/2022/Debbie-Haynesv2-.pdf)
+
+ NSW Department of Communities and Justice · 2022
+
+ Programme evaluation presentation
+
+ Study summary
+
+The presentation reports 159 assessment completers from October 2017 to August 2020: 77 Aboriginal and 82 non-Aboriginal children aged 3–16. Referrals were voluntary through caseworkers for children experiencing placement instability, increased respite needs or repeated placement changes.
+
+Treatment allocation was not randomized. Different starting scores and participant characteristics limit comparisons across therapies and clinician groups.
+
+ Trauma symptom changes across treatments in the LINKS programme. Aboriginal children and young people; TSCYC/TSCC outcomes.Trauma symptom changes by clinician cultural background in the LINKS programme. A: Aboriginal clinician; NA: non-Aboriginal clinician.Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://www.facs.nsw.gov.au/__data/assets/pdf_file/0005/835457/Debbie-Haynesv2-.pdf)
+
+ Read publication ↗ (https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/facsiar/research-seminars/past-seminars/2022/Debbie-Haynesv2-.pdf)Citation details (/informatics/read/publications/src-3d07e41dbe7a-e6b426cf.html)
+
+ The effectiveness of trauma-based therapies for Aboriginal and non-Aboriginal children and adolescents in out-of-home care (https://doi.org/10.1016/j.fnhli.2025.100070) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ First Nations Health and Wellbeing - The Lowitja Journal · 2025
+
+ Peer-reviewed research · 1 citation
+
+ Study summary
+
+Analysis of 144 children and adolescents in the LINKS programme reports reduced difficulties and trauma symptoms, with positive findings for EMDR and parent–child interaction therapy.
+
+No randomised treatment assignment or untreated control; the programme includes multiple therapies and cultural adaptations.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1016/j.fnhli.2025.100070)
+
+ Read publication ↗ (https://doi.org/10.1016/j.fnhli.2025.100070)Citation details (/informatics/read/publications/doi-37881ae999c094e1-6a3316ec.html)
+
+EMDR for children and adolescents
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+8 papers
+
+Trials and reviews involving children and adolescents, with the actual age range and clinical setting retained for each study.
+
+ Comparison of eye movement desensitization and reprocessing therapy, cognitive behavioral writing therapy, and wait-list in pediatric posttraumatic stress disorder following single-incident trauma: a multicenter randomized clinical trial. (https://pubmed.ncbi.nlm.nih.gov/28660669/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of child psychology and psychiatry, and allied disciplines · 2017
+
+ Randomized controlled trial · single-blind (assessor) · 33 citations
+
+ “EMDR and CBWT are brief, trauma-focused treatments that yielded equally large remission rates for PTSD and reductions in the severity of PTSD and comorbid difficulties in children and adolescents seeking treatment for PTSD tied to a single event.”
+
+ Study methods and measurements
+
+Trial
+
+de-roos-2017
+
+Study design and blinding
+
+The primary article identifies a single-blind, three-arm randomized trial in 103 young people aged 8–18.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/28660669/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.12768)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28660669/)Citation details (/informatics/read/publications/pmid-28660669-114cbca7.html)
+
+ Trauma-focused cognitive behavioral therapy or eye movement desensitization and reprocessing: what works in children with posttraumatic stress symptoms? A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/24965797/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European child & adolescent psychiatry · 2014
+
+ Randomized controlled trial · single-blind (assessor) · 148 citations
+
+ “Trauma focused CBT and EMDR are effective and efficient in reducing Post Traumatic Stress Symptoms in children.”
+
+ Study methods and measurements
+
+Trial
+
+NTR1814
+
+Study design and blinding
+
+The methods describe a prospective randomized open-label blinded-endpoint trial. Psychologists assessing outcomes were blinded to treatment allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24965797/) · Study source 2 ↗ (https://doi.org/10.1007/s00787-014-0572-5) · Study source 3 ↗ (https://www.vkjp.nl/media/files/De%20praktijk/Diehle%20et%20al%202014%20Trauma%281%29.pdf)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24965797/)Citation details (/informatics/read/publications/pmid-24965797-5fe7e5f6.html)
+
+ Clinical and Cost-Effectiveness of Eye Movement Desensitisation and Reprocessing for Post-Traumatic Stress Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. (https://doi.org/10.1002/cpp.70186) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Clinical psychology & psychotherapy · 2025
+
+ Systematic review / meta-analysis · 1 citation
+
+ Study summary
+
+Pooled PTSD symptom effects favoured EMDR over waiting/usual care (SMD 1.57, 95% credible interval 0.07–3.21). Two direct comparisons did not establish superiority over trauma-focused CBT. Economic evidence was sparse.
+
+All clinical studies were judged moderate or high risk of bias; wide uncertainty and little long-term evidence. Reviews and their included trials are not independent corroborating samples.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports access to established trauma-focused clinical options and an explicit evidence-gap agenda, not a guaranteed lab outcome.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41340540. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+EMDR for pediatric PTSD versus inactive or active comparators; six database searches through September 2023.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+Eight clinical RCTs, 794 participants, and one economic study.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41340540
+
+Supports access to established trauma-focused clinical options and an explicit evidence-gap agenda, not a guaranteed lab outcome. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review-meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41340540/) · Study source 2 ↗ (https://doi.org/10.1002/cpp.70186) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12676259/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12676259/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1002%2Fcpp.70186)
+
+ Read publication ↗ (https://doi.org/10.1002/cpp.70186)Citation details (/informatics/read/publications/pmid-41340540-2aebfe07.html)
+
+ Psychological Interventions for Pediatric Posttraumatic Stress Disorder: A Systematic Review and Network Meta-Analysis. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11618582/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ JAMA psychiatry · 2025
+
+ Systematic review and network meta-analysis · 18 citations
+
+ Study summary
+
+Across 70 pediatric PTSD trials involving 5,528 participants, EMDR reduced symptoms relative to passive controls at treatment end (g = 0.86). Trauma-focused CBT had the most consistent evidence across time points.
+
+The 70 trials cover several therapies, not EMDR alone. Longer-term EMDR data remain limited; included ages extend to 19.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+The 70 trials cover several therapies, not EMDR alone. Longer-term EMDR data remain limited; included ages extend to 19.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39630422/) · Study source 2 ↗ (https://doi.org/10.1001/jamapsychiatry.2024.3908)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11618582/)Citation details (/informatics/read/publications/pmid-39630422-41e15c9d.html)
+
+ Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study). (https://doi.org/10.1186/s13034-026-01118-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2026
+
+ Randomized controlled trial report · double blinding not verified · 0 citations
+
+ Study summary
+
+Both treatments reduced clinician-rated PTSD more than waiting (EMDR d=1.31; KIDNET d=0.94). EMDR had a modest advantage on clinician-rated severity over KIDNET, without consistent superiority on other outcomes. Parent-reported results differed from child/clinician reports.
+
+Younger mixed sample, treatment-versus-wait timing differences, incomplete assessor masking and short follow-up; after re-randomization dropout was 20.8% EMDR and 10.9% KIDNET.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-42324567. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+EMDR or KIDNET, approximately eight weekly sessions plus parental guidance, versus wait-list.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+96 randomized initially; wait-list participants later re-randomized.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-42324567
+
+Outreach locations, language support and culturally informed engagement provide a concrete access model; therapy requires its clinical delivery and cannot be equated with an audiovisual experience. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Unblinded; providers: Unblinded; assessors: Masked to EMDR versus KIDNET, but not reliably to active treatment versus wait-list; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42324567/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-026-01118-0) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13576352/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13576352/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-026-01118-0)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-026-01118-0)Citation details (/informatics/read/publications/pmid-42324567-01929af4.html)
+
+ Long-term effectiveness of eye movement desensitization and reprocessing in children and adolescents with medically related subthreshold post-traumatic stress disorder: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/33709117/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of cardiovascular nursing · 2021
+
+ Randomized controlled trial · 12 citations
+
+ Study summary
+
+Among 74 previously hospitalized children aged 4–15 with subthreshold PTSD, EMDR did not outperform care as usual on the primary PTSD outcome through eight months. Parent-reported blood-injection-injury phobia improved more with EMDR.
+
+Subthreshold medically related PTSD differs from diagnosed PTSD after other trauma. Keep this neutral primary result alongside positive trials.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Subthreshold medically related PTSD differs from diagnosed PTSD after other trauma. Keep this neutral primary result alongside positive trials.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33709117/) · Study source 2 ↗ (https://doi.org/10.1093/eurjcn/zvaa006)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33709117/)Citation details (/informatics/read/publications/pmid-33709117-7ce868e0.html)
+
+ Effects of eye movement desensitisation and reprocessing on depressive symptoms, stress and rumination in adolescents with depression: a randomised controlled trial. (https://doi.org/10.1080/20008066.2025.2488558) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+European journal of psychotraumatology · 2025
+
+ Randomized controlled trial report · double blinding not verified · 7 citations
+
+ Study summary
+
+The add-on EMDR arm improved more on depression, event-related distress and rumination over time. This tests EMDR with medication and hospital care, not stand-alone treatment or a community wellbeing activity.
+
+Small sample, short follow-up, no attention-matched psychotherapy control and unclear assessor masking.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports a clinically governed referral/treatment research question; does not validate generic EMDR-like stimulation.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40243164. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Six 60-minute EMDR sessions across two weeks added to an SSRI versus SSRI alone; assessments through four weeks.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+30 randomized and completed; 15 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40243164
+
+Supports a clinically governed referral/treatment research question; does not validate generic EMDR-like stimulation. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Intervention distinguishable; providers: Unblinded; assessors: Independent of treatment; group masking not established; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40243164/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2025.2488558) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12006939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12006939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1080%2F20008066.2025.2488558)
+
+ Read publication ↗ (https://doi.org/10.1080/20008066.2025.2488558)Citation details (/informatics/read/publications/pmid-40243164-13a606b4.html)
+
+ Efficacy of the Adapted Integrative Group EMDR Therapy Protocol for Ongoing Traumatic Stress in Adolescents after a Traumatic Event. (https://pubmed.ncbi.nlm.nih.gov/42703195/)
+
+ Journal of child & adolescent trauma · 2026
+
+ Uncontrolled before-and-after study · 0 citations
+
+ Study summary
+
+Eleven school students meeting PTSD criteria received psychoeducation and psychologist-led group EMDR. PTSD symptoms fell following the programme.
+
+Only 11 of 235 screened students entered treatment. No control group isolates treatment effects.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Only 11 of 235 screened students entered treatment. No control group isolates treatment effects.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42703195/) · Study source 2 ↗ (https://doi.org/10.1007/s40653-025-00808-9)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42703195/)Citation details (/informatics/read/publications/pmid-42703195-feba796c.html)
+
+EMDR and related interventions for young adults
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 papers
+
+Research including young adults aged 18–24. Several studies span adolescence or extend to age 25; these broader samples are identified explicitly.
+
+ Coronavirus Disease 2019 Emergency and Remote Eye Movement Desensitization and Reprocessing Group Therapy With Adolescents and Young Adults: Overcoming Lockdown With the Butterfly Hug. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2021
+
+ Uncontrolled clinical cohort · 21 citations
+
+ Study summary
+
+A remote clinician-led EMDR group intervention during COVID-19 was associated with reduced traumatic stress and anxiety in participants aged 13–24 who were already receiving mental-health care.
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34512458/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2021.701381)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/)Citation details (/informatics/read/publications/pmid-34512458-29fb3812.html)
+
+ Effectiveness of an intensive outpatient treatment programme combining prolonged exposure and EMDR therapy for adolescents and young adults with PTSD in a naturalistic setting. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11753006/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2025
+
+ Naturalistic treatment cohort · 9 citations
+
+ Study summary
+
+A six-day programme combining prolonged exposure, EMDR, physical activity and support from relatives or friends included 74 people aged 12–25. At one month, 65% no longer met PTSD criteria; dropout was 4%.
+
+Intensive clinician-delivered, multimodal treatment with no randomized comparator. The sample included 36 people aged 12–17 and 38 aged 18–25; it does not establish a gentle entertainment effect.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Intensive clinician-delivered, multimodal treatment with no randomized comparator. The sample included 36 people aged 12–17 and 38 aged 18–25; it does not establish a gentle entertainment effect.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39835632/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2025.2451478)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11753006/)Citation details (/informatics/read/publications/pmid-39835632-02b1a8e4.html)
+
+ The effect of eye movement desensitization and reprocessing-based online group counseling for university students: Psychological need satisfaction, psychological resilience, psychological well-being, and small 't' trauma. (https://pubmed.ncbi.nlm.nih.gov/38032626/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological trauma : theory, research, practice and policy · 2023
+
+ Controlled experimental study · 6 citations
+
+ Study summary
+
+EMDR-based online group counselling for university students reported improvements in psychological need satisfaction, resilience, wellbeing and several small-t trauma measures across repeated assessments.
+
+University enrolment does not establish an exclusively 18–24 sample. The abstract does not provide sufficient age or masking detail; body-sense effects were not significant.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+University enrolment does not establish an exclusively 18–24 sample. The abstract does not provide sufficient age or masking detail; body-sense effects were not significant.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38032626/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001629)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38032626/)Citation details (/informatics/read/publications/pmid-38032626-6fdc986e.html)
+
+ Peer-delivered combined EMD and imagery rescripting for traumatized Chinese university students: a RCT. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13347840/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of psychotraumatology · 2026
+
+ Randomized controlled trial · open-label · 0 citations
+
+ Study summary
+
+Ninety-five university students were randomized to peer-delivered EMD plus imagery rescripting, imagery rescripting alone or care as usual. Four supervised sessions produced similar changes in depression and anxiety across groups; the combined intervention better maintained resilience gains at follow-up.
+
+Trained peers received clinical supervision. The trial tested a combined intervention, with no significant group-by-time effects for depression, anxiety or self-efficacy.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Trial
+
+ChiCTR2400090611
+
+Trained peers received clinical supervision. The trial tested a combined intervention, with no significant group-by-time effects for depression, anxiety or self-efficacy.
+
+Study design and blinding
+
+The study describes an open-label randomized design. Participants reported their own outcomes; hypothesis masking and blinded analysis do not establish masked outcome collection.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42411718/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2026.2686577)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13347840/)Citation details (/informatics/read/publications/pmid-42411718-b1a89591.html)
+
+ Brief psychological intervention with traumatized young women: the efficacy of eye movement desensitization and reprocessing. (https://pubmed.ncbi.nlm.nih.gov/9479674/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of traumatic stress · 1998
+
+ Randomized controlled trial · 134 citations
+
+ Study summary
+
+Sixty women aged 16–25 received two sessions of EMDR or active listening. Both groups improved, with larger immediate changes in the EMDR group.
+
+A small, early trial with a mixed adolescent/young-adult sample. Immediate outcomes do not establish durable effects or an exclusively 18–24 result.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+A small, early trial with a mixed adolescent/young-adult sample. Immediate outcomes do not establish durable effects or an exclusively 18–24 result.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/9479674/) · Study source 2 ↗ (https://doi.org/10.1023/a:1024400931106)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/9479674/)Citation details (/informatics/read/publications/pmid-9479674-614bf028.html)
+
+← Contents (/informatics/research/?collection=vision)Clinical guidance on EMDR for PTSD → (/informatics/research/?collection=vision&chapter=2)

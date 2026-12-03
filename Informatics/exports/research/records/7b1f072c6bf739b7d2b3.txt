@@ -1,0 +1,31 @@
+Acute Music-Frequency Exposure Modulates Salivary Stress and Neurotrophic Markers in Young Adults: A Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-bozok2026-7b1f072c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Acute Music-Frequency Exposure Modulates Salivary Stress and Neurotrophic Markers in Young Adults: A Randomized Controlled Trial (https://doi.org/10.1002/brb3.71452) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain and Behavior · 2026
+
+ Randomized controlled trial; 162 students; three parallel groups
+
+ Study summary
+
+After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.
+
+Exploratory salivary measures do not establish brain neuroplasticity, neuroprotection or experienced stress relief. Audio calibration and masking are insufficiently described. The abstract/table disagreement and inconsistent baseline-sampling description reduce confidence.
+
+ Study methods and measurements
+
+Trial
+
+10.1002/brb3.71452
+
+Study design and blinding
+
+The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.
+
+Study source 1 ↗ (https://doi.org/10.1002/brb3.71452)
+
+ Read publication ↗ (https://doi.org/10.1002/brb3.71452)Citation details (/informatics/read/publications/sound528-bozok2026-7b1f072c.html)

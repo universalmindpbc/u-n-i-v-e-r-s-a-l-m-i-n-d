@@ -1,0 +1,45 @@
+Preliminary indications of the effect of a brief yoga intervention on markers of inflammation and DNA methylation in chronically stressed women
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-27898068-eccf6d96.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Preliminary indications of the effect of a brief yoga intervention on markers of inflammation and DNA methylation in chronically stressed women (https://www.nature.com/articles/tp2016234) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2016
+
+ Exploratory molecular substudy of a yoga trial · 75 citations
+
+ Study summary
+
+An exploratory substudy in chronically stressed women reported lower methylation in a TNF region following a brief yoga intervention. Comparable regional changes were not found for IL6 or CRP, and a reduction in circulating inflammatory markers was not established.
+
+The molecular sample contained 28 women. Its retrospective and uncontrolled longitudinal components limit causal interpretation, despite recruitment from a larger randomized trial.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Participants
+
+28 chronically stressed women from a larger trial
+
+Measurement
+
+Targeted DNA methylation and inflammatory proteins
+
+Genes measured
+
+TNF, IL6, CRP
+
+The molecular sample contained 28 women. Its retrospective and uncontrolled longitudinal components limit causal interpretation, despite recruitment from a larger randomized trial.
+
+Study design and blinding
+
+Exploratory molecular substudy of a yoga trial. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/tp2016234) · Study source 2 ↗ (https://doi.org/10.1038/tp.2016.234) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5290356/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/27898068/)
+
+ Read publication ↗ (https://www.nature.com/articles/tp2016234)Citation details (/informatics/read/publications/pmid-27898068-eccf6d96.html)

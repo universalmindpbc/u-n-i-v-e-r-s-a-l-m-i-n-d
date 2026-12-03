@@ -1,0 +1,31 @@
+Subliminal speech priming
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-16102064-e0c44605.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Subliminal speech priming (https://pubmed.ncbi.nlm.nih.gov/16102064/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Establishes a behavioural route from a masked acoustic signal to word-level representations.
+
+Psychological Science · 2005
+
+ Controlled experiments with compressed and masked speech
+
+ Study summary
+
+Masked speech produced repetition priming, including effects across different voices. Evidence for semantic overlap was more limited.
+
+Word identity, phonological processing and sentence meaning are distinct levels of processing.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled experiments with compressed and masked speech
+
+Establishes a behavioural route from a masked acoustic signal to word-level representations.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16102064/)Citation details (/informatics/read/publications/pmid-16102064-e0c44605.html)

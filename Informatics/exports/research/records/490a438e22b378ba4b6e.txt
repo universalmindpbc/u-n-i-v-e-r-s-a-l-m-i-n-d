@@ -1,0 +1,15 @@
+Quantum Computing-Applications in Bioinformatics
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-ba204cd2f0e1-490a438e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantum Computing-Applications in Bioinformatics (https://www.ijcaonline.org/archives/volume177/number12/baiskhiyar-2019-ijca-919527.pdf)
+
+ International Journal of Computer Applications
+
+ “Quantum computing equipped with features such as superposition, entanglement, parallelism possesses the potential capability to tackle many problems that are classical computing unable to solve.
+
+Although quantum computing is yet in a nascent phase, it paves the way towards a new era of power computing which will enable to solve complicated problems including genome assembly, discovering protein- DNA binding interaction, disease detection and many more.”
+
+ Read publication ↗ (https://www.ijcaonline.org/archives/volume177/number12/baiskhiyar-2019-ijca-919527.pdf)Citation details (/informatics/read/publications/src-ba204cd2f0e1-490a438e.html)

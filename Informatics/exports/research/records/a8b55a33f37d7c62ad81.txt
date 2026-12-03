@@ -1,0 +1,65 @@
+Effects of the Transcendental Meditation Program on Substance Use among University Students.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-21559213-a8b55a33.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effects of the Transcendental Meditation Program on Substance Use among University Students. (https://doi.org/10.4061/2011/537101) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Cardiology research and practice · 2011
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Smoking and illicit drug use did not differ. An alcohol-use interaction favoured men receiving TM, not women.
+
+Self-report, waitlist, 25% attrition and sex subgroup finding; not a general substance-use benefit. Same Washington university recruitment, dates and criteria as the BP report; treat as overlapping cohort.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Optional meditation research can measure coping, but should not advertise substance-use prevention from these findings.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: american-university-tm-2006. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+TM about 20 minutes twice daily for three months versus waitlist
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+295 randomized with pretest; 292 substance-use dataset; 218 posttest
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+american-university-tm-2006
+
+Optional meditation research can measure coping, but should not advertise substance-use prevention from these findings. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+RCT secondary substance-use report
+
+Masking: Assessment staff masked; participants knew training allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/21559213/) · Study source 2 ↗ (https://doi.org/10.4061/2011/537101) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3087968/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3087968/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.4061%2F2011%2F537101)
+
+ Read publication ↗ (https://doi.org/10.4061/2011/537101)Citation details (/informatics/read/publications/youth-pmid-21559213-a8b55a33.html)

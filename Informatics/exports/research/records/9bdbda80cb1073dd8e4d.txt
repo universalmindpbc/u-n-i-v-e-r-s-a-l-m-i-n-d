@@ -1,0 +1,67 @@
+The effects of a sleep-focused smartphone application on insomnia and depressive symptoms: a randomised controlled trial and mediation analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36991537-9bdbda80.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effects of a sleep-focused smartphone application on insomnia and depressive symptoms: a randomised controlled trial and mediation analysis. (https://doi.org/10.1111/jcpp.13795) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of child psychology and psychiatry, and allied disciplines · 2023
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Insomnia improved at 6 and 14 weeks (d=.41/.39); depression improved at 6 weeks (d=.28), not sustained at 14 weeks.
+
+Younger sample, self-report, no isolated mindfulness component and app uptake requirements.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Specific sleep-focused digital care may complement pathways; not evidence for generic sound or meditation treating depression.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-36991537. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Six brief CBT-insomnia app lessons versus weekly sleep-tip texts; 6/14-week outcomes
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+264; 131 Sleep Ninja, 133 sleep-tip control
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36991537
+
+Specific sleep-focused digital care may complement pathways; not evidence for generic sound or meditation treating depression. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Single-blind randomised active-controlled trial
+
+Masking: Automated randomisation; investigators except trial manager masked; independent online self-report.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36991537/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.13795) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10952387/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10952387/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Fjcpp.13795)
+
+ Read publication ↗ (https://doi.org/10.1111/jcpp.13795)Citation details (/informatics/read/publications/youth-pmid-36991537-9bdbda80.html)

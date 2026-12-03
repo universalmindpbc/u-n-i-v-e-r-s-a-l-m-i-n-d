@@ -1,0 +1,61 @@
+Psychological intervention in women victims of childhood sexual abuse: a randomized controlled clinical trial comparing EMDR psychotherapy and trauma-focused cognitive behavioral therapy.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-vision-38868491-3889e875.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Psychological intervention in women victims of childhood sexual abuse: a randomized controlled clinical trial comparing EMDR psychotherapy and trauma-focused cognitive behavioral therapy. (https://doi.org/10.3389/fpsyt.2024.1360388) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+Frontiers in Psychiatry · 2024
+
+ Randomized active-comparator trial
+
+ Study summary
+
+No significant between-group differences were found; within-group changes varied by symptom.
+
+Small completer analysis and no long-term follow-up; nonsignificant differences do not prove equivalence.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized active-comparator trial
+
+Intervention
+
+EMDR group traumatic-episode protocol via Zoom Eight weekly approximately 60-minute sessions; groups of 2–4.
+
+Comparison
+
+Online group trauma-focused CBT.
+
+Participants
+
+19 women in first-phase analysis; later report identifies 31 eligible recruits.
+
+Measurement
+
+PTSD, dissociation, psychopathology and quality-of-life measures
+
+Timing
+
+immediately after treatment
+
+Trial
+
+NCT04813224
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Family/partner perpetration is not established for the whole sample; do not label this an adult IPV trial.
+
+Study design and blinding
+
+Permuted blocks generated with Randomizer.org; assignment followed enrollment order.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38868491/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2024.1360388) · Study source 3 ↗ (https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1360388/full) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11167727/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2024.1360388)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2024.1360388)Citation details (/informatics/read/publications/dv-vision-38868491-3889e875.html)

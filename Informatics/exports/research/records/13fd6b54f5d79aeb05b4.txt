@@ -1,0 +1,61 @@
+Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: randomised clinical trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-vision-426ce6386119-13fd6b54.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: randomised clinical trial (https://doi.org/10.1192/bjo.2021.1057) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+BJPsych Open · 2021
+
+ Single-blind randomized controlled trial
+
+ Study summary
+
+PTSD symptoms improved in both treatment groups, with no significant between-group difference at post-treatment or follow-up. This supports the clinical rationale for investigating biological correlates of improvement during established EMDR therapy.
+
+Both groups received clinician-delivered EMDR. The trial did not measure DOCK2 or establish OXTR mediation. Its efficacy findings cannot be transferred automatically to isolated eye movements, audio, visual stimuli or Universal Mind components. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Single-blind randomized controlled trial
+
+Intervention
+
+Immediate EMDR versus STAIR followed by EMDR 16 EMDR sessions; comparator adds eight STAIR sessions; twice-weekly 90-minute sessions.
+
+Comparison
+
+Eight STAIR sessions followed by the same 16-session EMDR course.
+
+Participants
+
+57 STAIR–EMDR and 64 EMDR; 11 discontinued before treatment.
+
+Measurement
+
+PTSD and complex-PTSD symptoms; PTSD diagnostic status
+
+Timing
+
+post-treatment, three and six months; post-treatment
+
+Trial
+
+NTR5991
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Eligibility included caretaker/authority abuse; not all perpetrators necessarily relatives. Ongoing physical/sexual abuse was excluded, so do not generalize to ongoing IPV.
+
+Study design and blinding
+
+Outcome report states random assignment; linked protocol specifies computer-generated blocks of six/eight by site, generated independently and assigned in envelope order.
+
+Study source 1 ↗ (https://doi.org/10.1192/bjo.2021.1057) · Study source 2 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8612023/fullTextXML) · Study source 3 ↗ (https://api.crossref.org/works/10.1192%2Fbjo.2021.1057) · Study source 4 ↗ (https://link.springer.com/article/10.1186/s13063-018-2508-8)
+
+ Read publication ↗ (https://doi.org/10.1192/bjo.2021.1057)Citation details (/informatics/read/publications/dv-vision-426ce6386119-13fd6b54.html)

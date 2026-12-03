@@ -1,0 +1,19 @@
+Activation of oxytocin receptors in mouse GABAergic amacrine cells modulates retinal dopaminergic signaling
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36127701-5e2460dc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Activation of oxytocin receptors in mouse GABAergic amacrine cells modulates retinal dopaminergic signaling (https://doi.org/10.1186/s12915-022-01405-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BMC biology · 2022
+
+ Mouse retinal molecular and physiological experiments
+
+ Study summary
+
+Oxtr mRNA and receptor protein were detected in retinal amacrine cells. Applying oxytocin activated dopaminergic cells and altered retinal responses through receptor-dependent signalling.
+
+This establishes a retinal signalling context. It does not show that a visual pattern changes OXTR transcription in humans.
+
+ Read publication ↗ (https://doi.org/10.1186/s12915-022-01405-0)Citation details (/informatics/read/publications/pmid-36127701-5e2460dc.html)

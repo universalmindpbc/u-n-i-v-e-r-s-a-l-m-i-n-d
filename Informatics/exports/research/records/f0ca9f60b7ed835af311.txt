@@ -1,0 +1,67 @@
+The Horyzons project: a randomized controlled trial of a novel online social therapy to maintain treatment effects from specialist first-episode psychosis services.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34002511-f0ca9f60.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Horyzons project: a randomized controlled trial of a novel online social therapy to maintain treatment effects from specialist first-episode psychosis services. (https://doi.org/10.1002/wps.20858) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods-web. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+World psychiatry : official journal of the World Psychiatric Association (WPA) · 2021
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Primary social functioning null: difference −0.29 (95% CI −4.20 to 3.63). Employment/education secondary odds favoured Horyzons (OR 5.55, wide CI 1.09–28.23); emergency visits lower; hospitalisation difference not significant.
+
+Primary social-function outcome null; secondary vocational result imprecise. Dose associations are not randomised effects; specialist remission sample may have ceiling effects.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Relevant model for continuity, peer and vocational support; preserve primary null result and specialist population limit.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: horyzons-actrn12614000009617. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+18-month moderated online therapy/social network with clinician, peer and vocational support after specialist psychosis care
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+170; 86 Horyzons, 84 usual care
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+horyzons-actrn12614000009617
+
+Relevant model for continuity, peer and vocational support; preserve primary null result and specialist population limit. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Reported single-blind randomised controlled trial
+
+Masking: External statistician computer permuted blocks; secure concealed allocation; assessors and statisticians masked, replacement assessor if unblinded; participants know access.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34002511/) · Study source 2 ↗ (https://doi.org/10.1002/wps.20858) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8129860/) · Study source 4 ↗ (https://api.crossref.org/works/10.1002%2Fwps.20858) · Study source 5 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8129860/)
+
+ Read publication ↗ (https://doi.org/10.1002/wps.20858)Citation details (/informatics/read/publications/youth-pmid-34002511-f0ca9f60.html)

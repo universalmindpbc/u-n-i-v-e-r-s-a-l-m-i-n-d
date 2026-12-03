@@ -1,0 +1,27 @@
+Oxytocin does not attenuate the ex vivo production of inflammatory cytokines by lipopolysaccharide-activated monocytes and macrophages from healthy male and female donors
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-23899661-bbd961df.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin does not attenuate the ex vivo production of inflammatory cytokines by lipopolysaccharide-activated monocytes and macrophages from healthy male and female donors (https://doi.org/10.1159/000351610) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroimmunomodulation · 2013
+
+ Ex vivo human donor monocyte and macrophage experiments
+
+ Study summary
+
+Oxytocin did not attenuate LPS-induced inflammatory cytokine production across the tested conditions. The investigators examined donor sex, cell preparation, doses and pre-incubation as potential explanations for differences from earlier work.
+
+This is a meaningful negative result in human-derived cells. Cell source, differentiation, receptor availability and challenge conditions may change the response; a universal direct macrophage effect is not established. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Ex vivo human donor monocyte and macrophage experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1159/000351610)Citation details (/informatics/read/publications/pmid-23899661-bbd961df.html)

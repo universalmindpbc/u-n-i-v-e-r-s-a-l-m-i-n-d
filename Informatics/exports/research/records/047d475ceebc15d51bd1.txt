@@ -1,0 +1,61 @@
+Skills training followed by either EMDR or narrative therapy for posttraumatic stress disorder in adult survivors of childhood abuse: a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-vision-38629403-047d475c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Skills training followed by either EMDR or narrative therapy for posttraumatic stress disorder in adult survivors of childhood abuse: a randomized controlled trial. (https://doi.org/10.1080/20008066.2024.2332104) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+European Journal of Psychotraumatology · 2024
+
+ Assessor-blinded randomized controlled trial
+
+ Study summary
+
+Both phase-based treatments improved symptoms; no significant between-treatment differences were found.
+
+Substantial late missingness and limited power mean no detected difference does not establish equivalence.
+
+ Study methods and measurements
+
+Evidence
+
+Assessor-blinded randomized controlled trial
+
+Intervention
+
+STAIR followed by EMDR Eight weekly 60-minute STAIR sessions, then 8–12 weekly 90-minute EMDR sessions.
+
+Comparison
+
+Same STAIR phase followed by narrative therapy.
+
+Participants
+
+68 randomized; intention-to-treat mixed models.
+
+Measurement
+
+Clinician/self-rated PTSD; Depression, anxiety, regulation, dissociation, interpersonal functioning
+
+Timing
+
+post-treatment, three and twelve months; post-treatment and follow-up
+
+Trial
+
+NCT01443182
+
+Childhood interpersonal abuse may overlap family violence and informs adult trauma treatment. Family/partner perpetration is not established for the whole sample; do not label this an adult IPV trial.
+
+Study design and blinding
+
+Independent researcher performed permuted-block randomization.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38629403/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2024.2332104) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11025408/fullTextXML) · Study source 4 ↗ (https://api.crossref.org/works/10.1080%2F20008066.2024.2332104)
+
+ Read publication ↗ (https://doi.org/10.1080/20008066.2024.2332104)Citation details (/informatics/read/publications/dv-vision-38629403-047d475c.html)

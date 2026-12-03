@@ -1,0 +1,57 @@
+Transcendental Meditation practitioners show reduced expression of the Conserved Transcriptional Response to Adversity
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37560036-e5315654.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Transcendental Meditation practitioners show reduced expression of the Conserved Transcriptional Response to Adversity (https://doi.org/10.1016/j.bbih.2023.100672) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain, behavior, & immunity - health · 2023
+
+ Observational comparison; secondary analysis · 12 citations
+
+ Study summary
+
+Long-term TM practitioners had lower expression of the prespecified CTRA gene set, with inferred reductions in NF-κB and AP-1 activity and higher interferon-response activity.
+
+A very small observational comparison and secondary analysis of existing data. It cannot establish causation or separate meditation from long-term lifestyle differences.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Long-term Transcendental Meditation
+
+Comparison
+
+Matched non-meditating controls
+
+Participants
+
+12 participants; approximately 38 years of practice in the meditation group
+
+Measurement
+
+Peripheral blood mononuclear cells; RNA profiles
+
+Timing
+
+Cross-sectional comparison
+
+Pathways / gene sets
+
+CTRA, NF-κB, AP-1, IRF
+
+Secondary analysis of previously published long-term TM transcription data; do not count as an independent cohort.
+
+Study design and blinding
+
+A nonrandomized comparison of long-term practitioners and controls; the analysis does not meet the blinded randomized-trial categories.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10407892/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/37560036/) · Study source 3 ↗ (https://doi.org/10.1016/j.bbih.2023.100672)
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbih.2023.100672)Citation details (/informatics/read/publications/pmid-37560036-e5315654.html)

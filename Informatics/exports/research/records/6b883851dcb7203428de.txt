@@ -1,0 +1,55 @@
+Rapid changes in histone deacetylases and inflammatory gene expression in expert meditators
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-24485481-6b883851.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Rapid changes in histone deacetylases and inflammatory gene expression in expert meditators (https://doi.org/10.1016/j.psyneuen.2013.11.004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2014
+
+ Nonrandomized controlled study · 256 citations
+
+ Study summary
+
+After practice, meditators showed lower expression of HDAC2, HDAC3, HDAC9, RIPK2 and PTGS2 (COX-2), alongside changes in histone modification. RIPK2 and HDAC2 expression were associated with faster cortisol recovery.
+
+Groups differed in prior meditation experience and were not randomized. Peripheral blood findings do not establish equivalent changes in brain tissue.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+One day of intensive mindfulness in experienced practitioners
+
+Comparison
+
+Leisure activities in people without meditation experience
+
+Participants
+
+19 meditators and 21 controls
+
+Measurement
+
+Peripheral blood mononuclear cells; qPCR and histone measures
+
+Timing
+
+8 hours
+
+Genes measured
+
+HDAC2, HDAC3, HDAC9, RIPK2, PTGS2
+
+Study design and blinding
+
+Expert meditators and controls were compared without random allocation.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4039194/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/24485481/) · Study source 3 ↗ (https://doi.org/10.1016/j.psyneuen.2013.11.004)
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2013.11.004)Citation details (/informatics/read/publications/pmid-24485481-6b883851.html)

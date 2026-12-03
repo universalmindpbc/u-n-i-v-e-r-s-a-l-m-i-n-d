@@ -1,0 +1,55 @@
+Psychological treatments for depression among women experiencing intimate partner violence: findings from a randomized controlled trial for behavioral activation in Goa, India.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-31363925-22a272c5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Psychological treatments for depression among women experiencing intimate partner violence: findings from a randomized controlled trial for behavioral activation in Goa, India. (https://doi.org/10.1007/s00737-019-00992-2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Archives of women's mental health · 2019
+
+ Observational secondary analysis within randomized trial
+
+ Study summary
+
+IPV predicted more depressive symptoms. Behavioral activation was associated with lower later depression in the intervention arm regardless of IPV.
+
+IPV and activation were not randomized; this subgroup/moderation analysis does not independently prove comparative treatment effectiveness for IPV survivors.
+
+ Study methods and measurements
+
+Evidence
+
+Observational secondary analysis within randomized trial
+
+Intervention
+
+Healthy Activity Program behavioral activation. Not established from accessed source.
+
+Comparison
+
+Usual-care arm of parent depression trial.
+
+Participants
+
+Parent intervention randomized; this report analyzes nonrandomized IPV exposure and activation.
+
+Measurement
+
+Depression and activation
+
+Timing
+
+12 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Parent intervention randomized; this report analyzes nonrandomized IPV exposure and activation.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31363925%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1007%2Fs00737-019-00992-2)
+
+ Read publication ↗ (https://doi.org/10.1007/s00737-019-00992-2)Citation details (/informatics/read/publications/dv-adult-therapy-31363925-22a272c5.html)

@@ -1,0 +1,59 @@
+Effectiveness of Father-Focused Interventions to Prevent or Reduce Intimate Partner Violence During Pregnancy and Early Parenthood: A Systematic Review.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-cont-39302822-06852f39.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of Father-Focused Interventions to Prevent or Reduce Intimate Partner Violence During Pregnancy and Early Parenthood: A Systematic Review. (https://doi.org/10.1177/15248380241277270) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Trauma, violence & abuse · 2025
+
+ Systematic review
+
+ Study summary
+
+Only three of twelve publications with comparison groups reported more robust adjusted evidence of reduced IPV; all three were in lower- or middle-income settings. Other controlled findings were null, limited to particular outcomes, or no longer evident at later follow-up.
+
+Poor-to-moderate reporting/method quality; English peer-reviewed literature only, search completed May 2021 despite later publication, mixed prevention populations and incompatible outcomes prevented meta-analysis.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review
+
+Intervention
+
+Father-focused or parent-focused programmes addressing IPV, parenting, relationships or gender norms. Varied; review median follow-up 7 months and maximum up to 9 years.
+
+Comparison
+
+Other interventions, untreated/usual-care comparisons or pre-intervention scores.
+
+Participants
+
+15 publications reporting at least 10,816 participants. Twelve reported intervention and comparison groups; three reported single-group repeated measures. Publication totals are not independently verified unique cohorts.
+
+Measurement
+
+Adult IPV perpetration/victimization; Persistence of benefit
+
+Timing
+
+Immediate to 9 years; median 7 months; Study-specific
+
+Trial
+
+PROSPERO CRD42021228822
+
+Clarifies the limited controlled evidence for father-focused prevention and distinguishes primary prevention from treatment in families with established IPV. Poor-to-moderate reporting/method quality; English peer-reviewed literature only, search completed May 2021 despite later publication, mixed prevention populations and incompatible outcomes prevented meta-analysis.
+
+Study design and blinding
+
+Evidence synthesis or secondary meta-regression; this publication does not randomize participants. Included-study design labels do not confer trial crosses.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11558938/) · Study source 2 ↗ (https://api.crossref.org/works/10.1177%2F15248380241277270)
+
+ Read publication ↗ (https://doi.org/10.1177/15248380241277270)Citation details (/informatics/read/publications/dv-reviews-cont-39302822-06852f39.html)

@@ -1,0 +1,27 @@
+Oxytocin receptor (OXTR) and serotonin transporter (5-HTT) genes associated with observed parenting.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-28e5e7fe09245a-0a517152.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin receptor (OXTR) and serotonin transporter (5-HTT) genes associated with observed parenting. (https://pubmed.ncbi.nlm.nih.gov/19015103/)
+
+ Social cognitive and affective neuroscience · 2008
+
+ Journal publication
+
+ Study summary
+
+Reference associated with OXTR Modulation of DRD2/SLC6A4.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-22
+
+NPL-22 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedBakermans-Kranenburg MJ, van Ijzendoorn MH (2008). "Oxytocin receptor (OXTR) and serotonin transporter (5-HTT) genes associated with observed parenting." Social Cognitive and Affective Neuroscience 3(2):128–134
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Oxytocin+receptor+%28OXTR%29+and+serotonin+transporter+%285-HTT%29+genes+associated+with+observed+parenting%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19015103/)Citation details (/informatics/read/publications/hsi-28e5e7fe09245a-0a517152.html)

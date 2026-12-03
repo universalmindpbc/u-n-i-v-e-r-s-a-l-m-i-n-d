@@ -7,7 +7,7 @@ import {researchCorpus} from './research-corpus.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),site=path.join(root,'Informatics');
 const corpus=researchCorpus(),origin='https://universalmind.tv',base='/informatics/';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const write=(rel,content)=>{const dest=path.join(site,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,content);};
+const write=(rel,content)=>{const dest=path.join(site,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,/\.(html|txt)$/.test(rel)?content.replace(/[ \t]+$/gm,''):content);};
 const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const clean=r=>{const {_search,soundEntries,...rest}=r;return JSON.parse(JSON.stringify(rest));};
 const records=corpus.records.map(clean),byId=new Map();

@@ -1,0 +1,23 @@
+Transduction of DNA information through water and electromagnetic waves
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-d8da0823ac49-941ae120.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Transduction of DNA information through water and electromagnetic waves (https://arxiv.org/pdf/1501.01620.pdf)
+
+ Electromagnetic Biology and Medicine
+
+ 96 citations
+
+ “In particular, it is immediately recognized the observed relevance of extremely low signal (ELS) in the phenomena under study. The stimulation caused by the electromagnetic background of very low frequency is indeed observed to be essential in order for the DNA-water system to emit the EMS. In the experiments, the background ELS is either produced from natural sources (the Schumann resonances which start at 7.83 Hz (Montagnier, A ̈ıssa, Del Giudice, et al., 2011; Nickolaenko and Hayakawa, 2002)) or from artificial sources.”
+
+ Bibliography provenance · NPL-100c
+
+NPL-100c · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedMontagnier L, Del Giudice E, Aissa J et al. (2015). "Transduction of DNA information through water and electromagnetic waves." Electromagnetic Biology and Medicine 34(2):106–112 (PMID 26098521) — 7 Hz electromagnetic stimulation required for DNA transduction; removal of Schumann resonance background abolished effect.
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26098521+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://arxiv.org/pdf/1501.01620.pdf)Citation details (/informatics/read/publications/src-d8da0823ac49-941ae120.html)

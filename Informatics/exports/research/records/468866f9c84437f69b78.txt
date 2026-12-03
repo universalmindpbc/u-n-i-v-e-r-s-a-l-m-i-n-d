@@ -1,0 +1,23 @@
+Neural Coding of High-Frequency Tones
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-aecb8b44badd-468866f9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Neural Coding of High-Frequency Tones (https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf)
+
+ NASA
+
+ Auditory coding reference; not a stress-reduction trial · 2 citations
+
+ “Central Nervous System, high frequencies, psychological effects”
+
+‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’
+
+ Study summary
+
+This archival auditory-coding paper uses a 528 Hz reference in a pitch-comparison context.
+
+Retained as auditory-science background. It supplies no evidence of therapeutic stress reduction at 528 Hz.
+
+ Read publication ↗ (https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf)Citation details (/informatics/read/publications/src-aecb8b44badd-468866f9.html)

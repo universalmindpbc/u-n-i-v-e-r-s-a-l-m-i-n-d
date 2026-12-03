@@ -1,0 +1,31 @@
+Enhanced neural speech tracking through noise indicates stochastic resonance in humans
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/masked-language-herrmann2025-c23a506d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Enhanced neural speech tracking through noise indicates stochastic resonance in humans (https://elifesciences.org/articles/100830) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Converging experimental evidence
+
+Function in the rationale: Identifies a testable mechanism through which some noise conditions enhance early speech tracking.
+
+eLife · 2025
+
+ Five EEG experiments; peer-reviewed version of record
+
+ Study summary
+
+Minimal background noise enhanced neural tracking of speech amplitude onsets across a series of experiments.
+
+Speech remained intelligible and louder than the added noise. The result depends on signal-to-noise conditions and does not establish a universal mixing level.
+
+ Study methods and measurements
+
+Evidence
+
+Five EEG experiments; peer-reviewed version of record
+
+Identifies a testable mechanism through which some noise conditions enhance early speech tracking.
+
+ Read publication ↗ (https://elifesciences.org/articles/100830)Citation details (/informatics/read/publications/masked-language-herrmann2025-c23a506d.html)

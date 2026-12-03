@@ -1,0 +1,29 @@
+Specificity of oxytocin and vasopressin immunofluorescence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-4d0943da705896-4f89fc82.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Specificity of oxytocin and vasopressin immunofluorescence. (https://pubmed.ncbi.nlm.nih.gov/1100756/)
+
+ The Journal of endocrinology · 1975
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Fluorescent Visualisation and Real-Time Sensing of Oxytocin.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-185
+
+NPL-185 · Metadata matchedJournal publication · Not independently appraised
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedPMID 1100756 (1976). "Specificity of oxytocin and vasopressin immunofluorescence." — Classic study on immunofluorescence specificity for OXT and AVP using CNBr-activated agarose beads and quantitative fluorescence measurement; demonstrated antibody purification for specific OXT/AVP visualisation including validation in Brattleboro rats (vasopressin-deficient model)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A1100756+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/1100756/)Citation details (/informatics/read/publications/hsi-4d0943da705896-4f89fc82.html)

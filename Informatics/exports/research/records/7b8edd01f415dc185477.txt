@@ -1,0 +1,55 @@
+The promotion of well-being among children exposed to intimate partner violence: A systematic review of interventions.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-cont-37131508-7b8edd01.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The promotion of well-being among children exposed to intimate partner violence: A systematic review of interventions. (https://doi.org/10.1002/cl2.1049) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Campbell systematic reviews · 2019
+
+ Systematic review with limited meta-analysis
+
+ Study summary
+
+Two intensive home-based parenting studies supported reduced child externalizing problems immediately after treatment and at eight months, but not four months. Most other outcomes could not be pooled and overall effectiveness remains uncertain.
+
+Only eight eligible trials; heterogeneity prevented most meta-analyses. Restriction to low/moderate-risk studies was a protocol deviation. Most studies inferred child exposure from parental IPV reports; one study tracked adverse events.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review with limited meta-analysis
+
+Intervention
+
+Psychosocial interventions including parenting support, child-parent psychotherapy, CBT and case management directed at children, nonoffending parents or families. Varied by intervention; no common dose.
+
+Comparison
+
+Attention/inactive controls in three trials; five compared active interventions.
+
+Participants
+
+Eight independent RCTs represented in 15 publications, totaling 924 participants as reported by the review. These pooled trials are not separately assessed or counted here.
+
+Measurement
+
+Child externalizing behaviour; Child externalizing behaviour; Child externalizing behaviour; PTSD, internalizing and other child outcomes
+
+Timing
+
+Immediately post-treatment; 4 months; 8 months; Variable
+
+Adds a child-focused comparative synthesis that separates eight study families from fifteen reports and retains the null intermediate follow-up result. Only eight eligible trials; heterogeneity prevented most meta-analyses. Restriction to low/moderate-risk studies was a protocol deviation. Most studies inferred child exposure from parental IPV reports; one study tracked adverse events.
+
+Study design and blinding
+
+Evidence synthesis or secondary meta-regression; this publication does not randomize participants. Included-study design labels do not confer trial crosses.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8356495/) · Study source 2 ↗ (https://api.crossref.org/works/10.1002%2Fcl2.1049)
+
+ Read publication ↗ (https://doi.org/10.1002/cl2.1049)Citation details (/informatics/read/publications/dv-reviews-cont-37131508-7b8edd01.html)

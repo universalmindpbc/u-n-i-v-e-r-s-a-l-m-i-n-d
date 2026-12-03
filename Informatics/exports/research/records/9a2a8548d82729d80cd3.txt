@@ -1,0 +1,29 @@
+Variation in the oxytocin receptor gene is associated with behavioral and neural correlates of empathic accuracy.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-6b1d2def31c0db-9a2a8548.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Variation in the oxytocin receptor gene is associated with behavioral and neural correlates of empathic accuracy. (https://pubmed.ncbi.nlm.nih.gov/25538588/)
+
+ Frontiers in behavioral neuroscience · 2014
+
+ Journal publication
+
+ Study summary
+
+Reference associated with OXTR Modulation of DRD2/SLC6A4.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-24
+
+NPL-24 · Metadata matchedJournal publication · Not independently appraised
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedTong WH et al. (2014). "Variation in the oxytocin receptor gene is associated with behavioral and neural correlates of empathic accuracy." Frontiers in Behavioral Neuroscience 8:423
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Variation+in+the+oxytocin+receptor+gene+is+associated+with+behavioral+and+neural+correlates+of+empathic+accuracy%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25538588/)Citation details (/informatics/read/publications/hsi-6b1d2def31c0db-9a2a8548.html)

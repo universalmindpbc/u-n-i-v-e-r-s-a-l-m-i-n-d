@@ -1,0 +1,27 @@
+The Molecular Motor KIF21B Mediates Synaptic Plasticity and Fear Extinction by Terminating Rac1 Activation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-29949770-4f65702e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Molecular Motor KIF21B Mediates Synaptic Plasticity and Fear Extinction by Terminating Rac1 Activation (https://doi.org/10.1016/j.celrep.2018.05.089) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cell Reports · 2018
+
+ Preclinical mouse and cellular fear-extinction experiments
+
+ Study summary
+
+The experiments connect KIF21B, Rac1/ELMO1/Dock signalling and fear extinction, supplying adjacent mechanistic context.
+
+The work concerns a Dock signalling complex including Dock180/DOCK1. It is not a human DOCK2 methylation or expression validation study; inhibitor-related DOCK2 citations do not establish DOCK2-specific treatment efficacy. Access: Publisher abstract and publicly available author manuscript passages reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Preclinical mouse and cellular fear-extinction experiments
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/j.celrep.2018.05.089)Citation details (/informatics/read/publications/pmid-29949770-4f65702e.html)

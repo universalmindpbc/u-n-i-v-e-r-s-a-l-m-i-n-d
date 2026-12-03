@@ -1,0 +1,29 @@
+Chainlink: A Decentralized Oracle Network
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-f8d72d4059c326-7c537428.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Chainlink: A Decentralized Oracle Network (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
+
+ 2017
+
+ Bibliographic source
+
+ Study summary
+
+Reference associated with Sovereign Guarantees, MMT, and Oracle Architecture.
+
+Documentary source retained; publication status and claims await appraisal.
+
+ Bibliography provenance · NPL-134
+
+NPL-134 · Documentary sourceBibliographic source · Not independently appraised
+
+Institutional, product or web reference; no journal-publication identity is asserted.
+
+Original bibliography wording · not independently appraisedNazarov S, Ellis A (2017). "Chainlink: A Decentralized Oracle Network." Chainlink Whitepaper — Decentralised oracle architecture for smart contract external data
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
+
+ Read publication ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)Citation details (/informatics/read/publications/hsi-f8d72d4059c326-7c537428.html)

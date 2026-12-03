@@ -1,0 +1,379 @@
+EMDR and molecular research
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 04
+
+EMDR and molecular research
+
+Trust FactorChapter Trust Factor: 1 of 310 papers
+
+EMDR and trauma-focused psychotherapy: gene expression
+
+3 papers
+
+Direct measurements of messenger RNA and microRNA. The studies combine EMDR with trauma-focused CBT cohorts; they do not establish a molecular effect caused specifically by eye movements.
+
+ Transcriptional Modulation of Stress-Related Genes in Association with Early Life Stress Exposure and Trauma-Focused Psychotherapy in Treatment-Resistant Depression Patients (https://doi.org/10.1891/emdr-2023-0019) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2023
+
+ Longitudinal gene-expression study · 4 citations
+
+ Study summary
+
+In 21 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, whole-blood NR3C1, FKBP5 and SGK1 expression varied over time. FKBP5 and SGK1 fell significantly at eight weeks; transcript levels rebounded during follow-up.
+
+EMDR and CBT participants were analysed together, alongside medication. The 2021 microRNA paper uses the same underlying cohort; this is not an independent replication or evidence of an isolated eye-movement effect.
+
+ Study methods and measurements
+
+Evidence
+
+Direct RNA expression
+
+Intervention
+
+24 sessions of EMDR or trauma-focused CBT alongside usual medication
+
+Participants
+
+41 baseline; 21 longitudinal (12 EMDR, 9 TF-CBT)
+
+Measurement
+
+Whole-blood mRNA using RT-qPCR
+
+Timing
+
+Baseline, weeks 4, 8 and 12
+
+Genes measured
+
+NR3C1, FKBP5, SGK1
+
+Trial
+
+Brescia-TRD-21
+
+Combined therapy cohort; no untreated molecular comparator.
+
+Study design and blinding
+
+Longitudinal observational molecular analysis of a combined EMDR/TF-CBT cohort. No randomized masked molecular comparison.
+
+Study source 1 ↗ (https://spj.science.org/doi/10.1891/EMDR-2023-0019)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-2023-0019)Citation details (/informatics/read/publications/doi-14a5c17359f1dfcb-22d2e173.html)
+
+ Inflammation-related microRNAs are involved in stressful life events exposure and in trauma-focused psychotherapy in treatment-resistant depressed patients. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8772504/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2021
+
+ Longitudinal molecular study · 36 citations
+
+ Study summary
+
+Blood microRNA was measured in 41 people with treatment-resistant depression; 21 received EMDR or trauma-focused CBT. miR-15a, miR-29a, miR-126, miR-195 and let-7f changed during treatment; baseline miR-29a was associated with response.
+
+The longitudinal group combined 12 EMDR and nine CBT participants. This cohort also informs the 2023 stress-gene paper, so the two publications are not independent replications.
+
+ Study methods and measurements
+
+Evidence
+
+Genomics & gene expression
+
+Participants
+
+41 baseline; 21 longitudinal (12 EMDR, 9 TF-CBT)
+
+Measurement
+
+Whole-blood microRNA expression
+
+Genes measured
+
+MIR15A, MIR29A, MIR126, MIR195, MIRLET7F, MIR146A
+
+Trial
+
+Brescia-TRD-21
+
+The longitudinal group combined 12 EMDR and nine CBT participants. This cohort also informs the 2023 stress-gene paper, so the two publications are not independent replications.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35070159/) · Study source 2 ↗ (https://doi.org/10.1080/20008198.2021.1987655)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8772504/)Citation details (/informatics/read/publications/pmid-35070159-5980ad59.html)
+
+ MicroRNAs expression changes associated with trauma-focused psychotherapy efficacy in treatment-resistant depression: An exploratory study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13383946/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience applied · 2026
+
+ Exploratory longitudinal microRNA study · 0 citations
+
+ Study summary
+
+In 24 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, 148 microRNAs passed quality control. The combined sample’s miR-132-3p change survived correction for multiple testing.
+
+EMDR-only subgroup changes did not survive multiple-testing correction. The result does not establish an EMDR-specific microRNA effect.
+
+ Study methods and measurements
+
+Evidence
+
+Genomics & gene expression
+
+Genes measured
+
+MIR132
+
+EMDR-only subgroup changes did not survive multiple-testing correction. The result does not establish an EMDR-specific microRNA effect.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42519422/) · Study source 2 ↗ (https://doi.org/10.1016/j.nsa.2026.107020)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13383946/)Citation details (/informatics/read/publications/pmid-42519422-8aaf1d0c.html)
+
+EMDR and trauma-focused psychotherapy: DNA methylation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 papers
+
+Blood and saliva methylation studies, including youth and combined treatment programmes. DNA methylation and RNA expression are different measurements.
+
+ DNA methylation changes in association with trauma-focused psychotherapy efficacy in treatment-resistant depression patients: a prospective longitudinal study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC10878335/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2024
+
+ Exploratory DNA-methylation study · 26 citations
+
+ Study summary
+
+Blood DNA methylation was studied in 30 people with treatment-resistant depression receiving EMDR (18) or trauma-focused CBT (12). Differentially methylated regions included inflammation-related genes and pathways.
+
+Small treatment groups and concurrent usual care limit attribution. DNA methylation is a separate measurement from RNA expression.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+LTA, GFI1, S100A8, TNF
+
+Small treatment groups and concurrent usual care limit attribution. DNA methylation is a separate measurement from RNA expression.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38362742/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2024.2314913)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10878335/)Citation details (/informatics/read/publications/pmid-38362742-3a9e3d46.html)
+
+ Distinct saliva DNA methylation profiles in relation to treatment outcome in youth with posttraumatic stress disorder. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11282249/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2024
+
+ Longitudinal DNA-methylation study · 7 citations
+
+ Study summary
+
+The study included 46 young people with PTSD and 41 trauma-exposed controls, aged 8–18. Saliva DNA-methylation differences associated with treatment response included C18orf63 and the stress-related CRHR2 locus.
+
+Treatment combined evidence from EMDR and trauma-focused CBT. Saliva findings do not establish a brain-tissue effect or isolate eye movements.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+C18orf63, CRHR2, NUP35
+
+Treatment combined evidence from EMDR and trauma-focused CBT. Saliva findings do not establish a brain-tissue effect or isolate eye movements.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39060246/) · Study source 2 ↗ (https://doi.org/10.1038/s41398-024-02892-1)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11282249/)Citation details (/informatics/read/publications/pmid-39060246-a3224667.html)
+
+ Epigenetic impact of a 1-week intensive multimodal group program for adolescents with multiple adverse childhood experiences. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9585146/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Scientific Reports (Nature Portfolio) · 2022
+
+ Randomized trial · molecular analysis · 24 citations
+
+ Study summary
+
+A one-week programme combining mindfulness, artistic expression and EMDR group therapy studied 44 adolescent girls with multiple adverse experiences. Forty-nine DNA-methylation loci differed with intervention; SIRT5 and TRAPPC2L changes correlated with trauma measures.
+
+The programme has several components. Saliva methylation findings do not isolate EMDR; the study detected no intervention effect on intrinsic epigenetic age acceleration.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+SIRT5, TRAPPC2L
+
+The programme has several components. Saliva methylation findings do not isolate EMDR; the study detected no intervention effect on intrinsic epigenetic age acceleration.
+
+Study design and blinding
+
+The methods report random-number allocation for 44 girls. Post-allocation participant or assessor masking is not established. The intervention combines mindfulness, art and group EMDR.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36266402/) · Study source 2 ↗ (https://doi.org/10.1038/s41598-022-21246-9)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9585146/)Citation details (/informatics/read/publications/pmid-36266402-f1d6b487.html)
+
+ Successful treatment of post-traumatic stress disorder reverses DNA methylation marks. (https://pubmed.ncbi.nlm.nih.gov/31645664/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2019
+
+ Longitudinal molecular cohort · 103 citations
+
+ Study summary
+
+In veterans receiving trauma-focused psychotherapy, remission was associated with changes in 12 blood DNA-methylation regions. ZFP57 also showed evidence in an independent prospective deployment cohort.
+
+Treatment included trauma-focused CBT and/or EMDR. This observational analysis does not isolate EMDR or establish altered gene expression from methylation alone.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+ZFP57, APOB, MUC4, EDN2, GPX6, AFF3, TP73
+
+Treatment included trauma-focused CBT and/or EMDR. This observational analysis does not isolate EMDR or establish altered gene expression from methylation alone.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31645664/) · Study source 2 ↗ (https://doi.org/10.1038/s41380-019-0549-3)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31645664/)Citation details (/informatics/read/publications/pmid-31645664-01ccd1cc.html)
+
+EMDR, cortisol and molecular biomarkers
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+Cortisol and endocannabinoid measurements alongside clinical or physiological outcomes. These are distinct from gene-expression findings.
+
+ Pretreatment cortisol predicts trauma-focused psychotherapy response in youth with (partial) posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/31352130/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2019
+
+ Prospective biomarker study · 23 citations
+
+ Study summary
+
+Among 53 young people aged 8–18 treated with EMDR or trauma-focused CBT, higher pretreatment basal salivary cortisol was associated with greater subsequent symptom improvement.
+
+The trauma script rarely produced a cortisol stress response. The predictive contribution was limited and insufficient for clinical application; this is not a gene-expression measurement.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+The trauma script rarely produced a cortisol stress response. The predictive contribution was limited and insufficient for clinical application; this is not a gene-expression measurement.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31352130/) · Study source 2 ↗ (https://doi.org/10.1016/j.psyneuen.2019.104380)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31352130/)Citation details (/informatics/read/publications/pmid-31352130-d03817ff.html)
+
+ The Role of the Endocannabinoids 2-AG and Anandamide in Clinical Symptoms and Treatment Outcome in Veterans with PTSD. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9190205/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Chronic stress (Thousand Oaks, Calif.) · 2022
+
+ Longitudinal biomarker cohort · 17 citations
+
+ Study summary
+
+Plasma anandamide and 2-AG were measured in 54 veterans with PTSD and 26 combat controls. Pretreatment levels did not predict symptom reduction following trauma-focused therapy; cortisol decreased over time.
+
+Treatments included CBT with exposure or EMDR. Exploratory correlations require replication; endocannabinoid concentrations are distinct from gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Treatments included CBT with exposure or EMDR. Exploratory correlations require replication; endocannabinoid concentrations are distinct from gene expression.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35707677/) · Study source 2 ↗ (https://doi.org/10.1177/24705470221107290)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9190205/)Citation details (/informatics/read/publications/pmid-35707677-294aed5d.html)
+
+ Stress and stress reactivity in posttraumatic stress disorder (PTSD) following eye movement desensitization (EMD): A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40706348/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of behavior therapy and experimental psychiatry · 2025
+
+ Randomized controlled component trial · 1 citation
+
+ Study summary
+
+Ninety-one adults with PTSD received eye-movement desensitization or memory retrieval alone. Both groups showed reduced stress reactivity; the study found no specific overall benefit of eye movements and inconsistent cortisol differences.
+
+Saliva timing depended on participant adherence. This is the same registered component trial as the 2024 neurocognitive report, not an independent replication.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular biomarkers
+
+Trial
+
+ISRCTN55239132
+
+Saliva timing depended on participant adherence. This is the same registered component trial as the 2024 neurocognitive report, not an independent replication.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40706348/) · Study source 2 ↗ (https://doi.org/10.1016/j.jbtep.2025.102052)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40706348/)Citation details (/informatics/read/publications/pmid-40706348-630ed3f4.html)
+
+← Group, online and EMDR-derived self-help interventions (/informatics/research/?collection=vision&chapter=3)Bilateral stimulation and neural mechanisms → (/informatics/research/?collection=vision&chapter=5)

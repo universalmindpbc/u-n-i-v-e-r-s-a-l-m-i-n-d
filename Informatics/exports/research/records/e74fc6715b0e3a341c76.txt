@@ -1,0 +1,55 @@
+The effectiveness of parent-child interaction therapy for victims of interparental violence.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-20712147-e74fc671.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effectiveness of parent-child interaction therapy for victims of interparental violence. (https://doi.org/10.1891/0886-6708.25.4.486) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Violence and victims · 2010
+
+ Nonrandomized comparative treatment cohort
+
+ Study summary
+
+Child behavior problems and caregivers’ psychological distress decreased during PCIT in both exposure groups. The separate parental-distress measure did not significantly decrease. Improvement did not differ significantly by IPV exposure.
+
+Both groups received PCIT and there was no randomized treatment or untreated comparison. Changes cannot be attributed causally to PCIT; psychological distress and parental distress are distinct measures.
+
+ Study methods and measurements
+
+Evidence
+
+Nonrandomized comparative treatment cohort
+
+Intervention
+
+Parent-child interaction therapy (PCIT) Not established from accessed source.
+
+Comparison
+
+67 similarly maltreated children without reported IPV exposure; all received PCIT.
+
+Participants
+
+Analyzed/interviewed: 129.
+
+Measurement
+
+Child behavior problems and caregiver psychological distress; Parental distress (separate measure)
+
+Timing
+
+Treatment period
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+No random allocation established; groups differ by IPV-exposure history.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/20712147/) · Study source 2 ↗ (https://europepmc.org/article/MED/20712147)
+
+ Read publication ↗ (https://doi.org/10.1891/0886-6708.25.4.486)Citation details (/informatics/read/publications/dv-children-20712147-e74fc671.html)

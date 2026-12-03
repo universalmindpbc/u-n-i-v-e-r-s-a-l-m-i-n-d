@@ -1,0 +1,21 @@
+Repetitive transcranial magnetic stimulation versus electroconvulsive therapy for major depression: preliminary results of a randomized trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-11955466-0417e5ec.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Repetitive transcranial magnetic stimulation versus electroconvulsive therapy for major depression: preliminary results of a randomized trial (https://doi.org/10.1016/s0006-3223(01)01354-3) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Biological psychiatry · 2002
+
+ Randomized controlled trial; blinding not confirmed · 278 citations
+
+ “A 2–4 week randomized, prospective trial comparing rTMS at 10hz to ECT produced comparable therapeutic effects in severely depressed patients”
+
+ Study design and blinding
+
+The primary abstract describes random assignment to rTMS or ECT. Blinding is not established in the abstract.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/11955466/)
+
+ Read publication ↗ (https://doi.org/10.1016/s0006-3223(01)01354-3)Citation details (/informatics/read/publications/pmid-11955466-0417e5ec.html)

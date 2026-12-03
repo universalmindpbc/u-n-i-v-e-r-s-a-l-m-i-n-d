@@ -1,0 +1,61 @@
+Mindfulness meditation for younger breast cancer survivors: A randomized controlled trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-25537522-3e3bf63c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness meditation for younger breast cancer survivors: A randomized controlled trial (https://pubmed.ncbi.nlm.nih.gov/25537522/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cancer · 2015
+
+ Randomized controlled trial; blinding not reported · 351 citations
+
+ “A brief, mindfulness‐based intervention demonstrated preliminary short‐term efficacy in reducing stress, behavioral symptoms, and proinflammatory signaling in younger breast cancer survivors”
+
+“women in the mindfulness group who practiced more frequently did evidence lower levels of IL‐6 at the post‐treatment assessment”
+
+“our trial indicates that the benefits of mindfulness may extend to genomic markers of inflammation, including reductions in proinflammatory gene expression and activity of the proinflammatory transcription factor NF‐ κ B”
+
+ Study summary
+
+Meditation reduced perceived stress and proinflammatory gene expression after treatment. Depression improvement was not statistically significant. Most psychological and behavioural benefits were not maintained at three months.
+
+A preliminary waitlist-controlled trial in a specific survivor population. Molecular changes do not establish a reduction in cancer recurrence or progression.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Mindful Awareness Practices
+
+Comparison
+
+Waitlist
+
+Participants
+
+71 younger breast-cancer survivors: 39 meditation, 32 control
+
+Measurement
+
+Blood; inflammatory gene expression and circulating markers
+
+Timing
+
+6 weeks; questionnaires at 3 months
+
+Pathways / gene sets
+
+Inflammatory signalling
+
+Study design and blinding
+
+The published methods describe randomization to mindfulness or waitlist but do not report masked outcome assessment.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4393338/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/25537522/) · Study source 3 ↗ (https://doi.org/10.1002/cncr.29194)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25537522/)Citation details (/informatics/read/publications/pmid-25537522-3e3bf63c.html)

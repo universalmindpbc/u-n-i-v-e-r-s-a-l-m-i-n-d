@@ -1,0 +1,59 @@
+Intimate Partner Violence and Electronic Health Interventions: Systematic Review and Meta-Analysis of Randomized Trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-33306030-8b210a43.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Intimate Partner Violence and Electronic Health Interventions: Systematic Review and Meta-Analysis of Randomized Trials. (https://doi.org/10.2196/22361) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of medical Internet research · 2020
+
+ Systematic review and meta-analysis
+
+ Study summary
+
+Pooled randomized evidence showed no clear benefit for overall IPV, depression or PTSD.
+
+Only two published trials were judged overall low risk of bias. Digital safety/support interventions are broader than psychotherapy; findings cannot be attributed to talking therapy alone.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review and meta-analysis
+
+Intervention
+
+Electronic health interventions addressing IPV and health consequences Not established from accessed abstract.
+
+Comparison
+
+Standard care
+
+Participants
+
+14 trials identified: eight published, three unpublished and three ongoing; seven published trials contributed to meta-analyses.
+
+Measurement
+
+Overall IPV; Depression; PTSD
+
+Timing
+
+Trial-specific
+
+Trial
+
+PROSPERO CRD42019130124
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. Only two published trials were judged overall low risk of bias. Digital safety/support interventions are broader than psychotherapy; findings cannot be attributed to talking therapy alone.
+
+Study design and blinding
+
+Evidence synthesis; not a participant-randomized experiment.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/33306030) · Study source 2 ↗ (https://api.crossref.org/works/10.2196%2F22361)
+
+ Read publication ↗ (https://doi.org/10.2196/22361)Citation details (/informatics/read/publications/dv-reviews-33306030-8b210a43.html)

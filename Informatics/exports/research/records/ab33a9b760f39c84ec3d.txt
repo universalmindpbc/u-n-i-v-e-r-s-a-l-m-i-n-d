@@ -1,0 +1,27 @@
+Regulation of the macrophage oxytocin receptor in response to inflammation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-28049625-ab33a9b7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Regulation of the macrophage oxytocin receptor in response to inflammation (https://doi.org/10.1152/ajpendo.00346.2016) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Endocrinology and metabolism · 2017
+
+ THP-1 and primary human macrophage experiments with inflammatory stimulation
+
+ Study summary
+
+Inflammatory stimulation markedly increased OXTR expression in human macrophages. NF-κB inhibition prevented this induction; oxytocin activated ERK signalling and reduced IL-6 secretion in activated cells. The study supports a possible feedback response to inflammation.
+
+Inflammation itself can increase OXTR expression, so a higher receptor transcript is not intrinsically a recovery marker. The reported response differed in mouse macrophages. Expression, receptor protein and signalling require separate measurements. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+THP-1 and primary human macrophage experiments with inflammatory stimulation
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.00346.2016)Citation details (/informatics/read/publications/pmid-28049625-ab33a9b7.html)

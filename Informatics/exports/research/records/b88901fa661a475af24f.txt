@@ -1,0 +1,37 @@
+Mindful Garden: Supporting Reflection on Biosignals in a Co-Located Augmented Reality Mindfulness Experience
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-2dde14fee628e5-b88901fa.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindful Garden: Supporting Reflection on Biosignals in a Co-Located Augmented Reality Mindfulness Experience (https://doi.org/10.1145/3500868.3559708)
+
+ Companion Publication of the 2022 Conference on Computer Supported Cooperative Work and Social Computing · 2022
+
+ Design or demonstration
+
+ Study summary
+
+Two people share an AR garden. One guides meditation and the other person’s biosignals shape the flowers. This is a demonstration using smart glasses and a headband.
+
+The headband-based demonstration converted EEG into a flower display for a pair. This entry refers to the smart-glasses version.
+
+ Study methods and measurements
+
+Evidence
+
+Design or demonstration
+
+Measurement
+
+EEG
+
+The headband-based demonstration converted EEG into a flower display for a pair. This entry refers to the smart-glasses version.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1145/3500868.3559708)
+
+ Read publication ↗ (https://doi.org/10.1145/3500868.3559708)Citation details (/informatics/read/publications/lab-2dde14fee628e5-b88901fa.html)

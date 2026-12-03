@@ -1,0 +1,27 @@
+OXTR oxytocin receptor
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/oxtr-il6-oxtr-gene-86bdc68e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+OXTR oxytocin receptor (https://www.ncbi.nlm.nih.gov/gene/5021)
+
+ NCBI Gene
+
+ Official human gene reference
+
+ Study summary
+
+OXTR encodes the oxytocin G-protein-coupled receptor on chromosome 3.
+
+A gene annotation establishes molecular identity, not anti-inflammatory efficacy or intervention target engagement. Access: Official gene annotation reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Official human gene reference
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://www.ncbi.nlm.nih.gov/gene/5021)Citation details (/informatics/read/publications/oxtr-il6-oxtr-gene-86bdc68e.html)

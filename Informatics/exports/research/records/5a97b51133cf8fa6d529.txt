@@ -1,0 +1,67 @@
+Encouraging help-seeking and engagement in a mental health app: What young people want.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36620186-5a97b511.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Encouraging help-seeking and engagement in a mental health app: What young people want. (https://doi.org/10.3389/fdgth.2022.1045765) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in digital health · 2022
+
+ Qualitative study
+
+ Study summary
+
+Themes: privacy, user empowerment, and engagement rather than achievement; participants wanted choice about seeking professional help.
+
+Small purposive sample, stated preferences rather than measured app retention or clinical effects; higher-risk young people excluded.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Use discreet participation, clear privacy explanations and non-judgmental invitations; reward exploration rather than mental-health performance.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: moodytunes-development. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Qualitative study
+
+Intervention
+
+Workshops on MoodyTunes privacy, social features, language and motivation
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+24 in four groups; one screened person excluded/referred
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+moodytunes-development
+
+Use discreet participation, clear privacy explanations and non-judgmental invitations; reward exploration rather than mental-health performance. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Qualitative co-design focus groups
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36620186/) · Study source 2 ↗ (https://doi.org/10.3389/fdgth.2022.1045765) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9810815/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9810815/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffdgth.2022.1045765)
+
+ Read publication ↗ (https://doi.org/10.3389/fdgth.2022.1045765)Citation details (/informatics/read/publications/youth-pmid-36620186-5a97b511.html)

@@ -1,0 +1,37 @@
+Surface code scaling on heavy-hex superconducting quantum processors
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-heavy-hex-scaling-2026-ddbc1d2e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Surface code scaling on heavy-hex superconducting quantum processors (https://www.nature.com/articles/s41467-026-76090-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2026
+
+ Superconducting quantum-processor experiment and modelling · 2 citations
+
+ Study summary
+
+The authors combine surface-code layouts and pulse control on IBM heavy-hex processors. Increasing code size along one direction improves protection of particular logical states. Their analysis shows why both state directions and coherent noise matter when assessing error suppression.
+
+Directional improvements do not establish general below-threshold scaling. The paper identifies further noise reduction needed for balanced scaling. It does not test Fibonacci or M9 P24 sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Superconducting quantum-processor experiment and modelling
+
+Measurement
+
+Code embedding, SWAP operations and dynamical decoupling on a constrained hardware graph.
+
+Evaluate several initial states and an information-preservation metric; avoid declaring success from one favourable response or direction.
+
+Study design and blinding
+
+Superconducting quantum-processor experiment and modelling. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-026-76090-6) · Study source 2 ↗ (https://doi.org/10.1038/s41467-026-76090-6) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/42660895/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13522603/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-026-76090-6)Citation details (/informatics/read/publications/quantum-heavy-hex-scaling-2026-ddbc1d2e.html)

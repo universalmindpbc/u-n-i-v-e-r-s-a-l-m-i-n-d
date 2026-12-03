@@ -1,0 +1,31 @@
+Neural markers of speech processing during inattentional deafness
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41253014-2d03e1aa.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Neural markers of speech processing during inattentional deafness (https://pubmed.ncbi.nlm.nih.gov/41253014/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated lexical mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Supports lexical processing outside focal attention and motivates tests during music listening.
+
+Cortex · 2025
+
+ Two preregistered EEG experiments; 67 participants
+
+ Study summary
+
+Neural differences between words and pseudowords remained measurable when attention was occupied and participants failed to notice the speech.
+
+Inattention and acoustic masking are different routes to reduced awareness. Task relevance affected processing.
+
+ Study methods and measurements
+
+Evidence
+
+Two preregistered EEG experiments; 67 participants
+
+Supports lexical processing outside focal attention and motivates tests during music listening.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41253014/)Citation details (/informatics/read/publications/pmid-41253014-2d03e1aa.html)

@@ -1,0 +1,67 @@
+A multicomponent digital intervention to promote help-seeking for mental health problems and suicide in sexual and gender diverse young adults: A randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36877740-b902486d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A multicomponent digital intervention to promote help-seeking for mental health problems and suicide in sexual and gender diverse young adults: A randomized controlled trial. (https://doi.org/10.1371/journal.pmed.1004197) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PLoS medicine · 2023
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Help-seeking intentions and literacy improved; actual help seeking, self-stigma, depression and anxiety did not significantly improve.
+
+Selected internet-connected population, short follow-up and cultural setting; intentions are not behaviour.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Tailored inclusive information can support readiness, but assess completed referrals and actual access.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-36877740. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Videos, facilitated group discussion and brochure about help seeking versus general mental-health information
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+144 randomised; 137 completed three-month follow-up
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36877740
+
+Tailored inclusive information can support readiness, but assess completed referrals and actual access. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Single-blind randomised active-controlled trial
+
+Masking: Independent random-number table; participants masked, facilitators unmasked.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36877740/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pmed.1004197) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10027204/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10027204/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pmed.1004197)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmed.1004197)Citation details (/informatics/read/publications/youth-pmid-36877740-b902486d.html)

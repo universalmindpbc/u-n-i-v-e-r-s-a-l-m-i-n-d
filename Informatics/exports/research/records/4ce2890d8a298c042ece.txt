@@ -1,0 +1,37 @@
+Regulation of phyllotaxis by polar auxin transport
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-nature02081-4ce2890d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Regulation of phyllotaxis by polar auxin transport (https://www.nature.com/articles/nature02081) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2003
+
+ Plant developmental experiments and mechanistic model · 1,350 citations
+
+ Study summary
+
+Experiments link polar auxin transport to the positions of new plant organs. Existing primordia act as auxin sinks, helping define the spacing and stability of phyllotactic patterns.
+
+This is mechanistic context for plant pattern formation. It does not establish a universal Fibonacci mechanism across organisms or molecular systems; appraisal here is limited to the abstract and publisher metadata.
+
+ Study methods and measurements
+
+Evidence
+
+Plant developmental experiments and mechanistic model
+
+Measurement
+
+Plant shoot apical meristems; auxin transport and organ initiation
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Plant developmental experiments and mechanistic model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature02081)
+
+ Read publication ↗ (https://www.nature.com/articles/nature02081)Citation details (/informatics/read/publications/nature-fibonacci-nature02081-4ce2890d.html)

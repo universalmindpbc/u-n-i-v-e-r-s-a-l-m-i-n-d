@@ -1,0 +1,55 @@
+Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36350591-ddbc6cb7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JAMA psychiatry · 2023
+
+ Randomized controlled trial; single-blind (clinical assessors) · 184 citations
+
+ Study summary
+
+MBSR met the prespecified noninferiority criterion against escitalopram for anxiety severity at eight weeks. Mean CGI-S improvement was 1.35 points with MBSR and 1.43 with escitalopram.
+
+This result applies to a structured, teacher-led MBSR course and the trial’s noninferiority margin. It is not a test of an app or gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical outcomes
+
+Intervention
+
+MBSR
+
+Comparison
+
+Escitalopram
+
+Participants
+
+276 adults randomized; 208 in the primary per-protocol analysis
+
+Measurement
+
+Clinician-rated anxiety severity
+
+Timing
+
+8-week primary endpoint; follow-up to 24 weeks
+
+Trial
+
+NCT03522844
+
+Study design and blinding
+
+The article identifies a single-blind trial: independent clinical evaluators were masked, while participants and providers knew the treatment.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/36350591/) · Study source 3 ↗ (https://doi.org/10.1001/jamapsychiatry.2022.3679) · Trial register ↗ (https://clinicaltrials.gov/study/NCT03522844)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/)Citation details (/informatics/read/publications/pmid-36350591-ddbc6cb7.html)

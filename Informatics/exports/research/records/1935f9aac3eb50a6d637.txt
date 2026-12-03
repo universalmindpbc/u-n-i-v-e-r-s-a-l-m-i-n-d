@@ -1,0 +1,43 @@
+Digital Meditation to Target Employee Stress: A Randomized Clinical Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39808431-1935f9aa.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Digital Meditation to Target Employee Stress: A Randomized Clinical Trial. (https://pubmed.ncbi.nlm.nih.gov/39808431/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JAMA network open · 2025
+
+ Randomized controlled trial · 5 citations
+
+ Study summary
+
+In 1,458 employees, an eight-week digital meditation programme improved perceived stress relative to waitlist, with an effect size of 0.85 at eight weeks and 0.71 at four months.
+
+Participants volunteered, most were women, and the comparator did not match attention. Greater use correlated with improvement but was not itself randomised.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Digital meditation, ten minutes daily for eight weeks
+
+Comparison
+
+Waitlist
+
+Trial
+
+NCT03527303
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39808431/) · Study source 2 ↗ (https://doi.org/10.1001/jamanetworkopen.2024.54435) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11733700/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39808431/)Citation details (/informatics/read/publications/pmid-39808431-1935f9aa.html)

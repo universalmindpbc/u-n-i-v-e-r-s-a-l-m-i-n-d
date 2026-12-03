@@ -1,0 +1,55 @@
+Dynamic Methylation Changes in Alzheimer’s Disease-Related Genes During Mindfulness Practice – a Proof-of-Concept Study
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/doi-10.1007-s12671-026-02877-9-95841740.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Dynamic Methylation Changes in Alzheimer’s Disease-Related Genes During Mindfulness Practice – a Proof-of-Concept Study (https://link.springer.com/article/10.1007/s12671-026-02877-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Mindfulness · 2026
+
+ Nonrandomized controlled pre/post study · 0 citations
+
+ Study summary
+
+In 17 long-term meditators and 17 matched controls, researchers examined methylation at 19 CpG sites across seven genes. A month-long retreat was associated with changes at selected sites, including ABCA7 and HOXA3; some ADAM10 differences separated meditators from controls.
+
+A small, nonrandomized blood-methylation study. It did not measure brain RNA or establish prevention or treatment of Alzheimer’s disease. Baseline average ADAM10 methylation did not remain significant after multiple-testing correction.
+
+ Study methods and measurements
+
+Evidence
+
+DNA methylation
+
+Intervention
+
+One-month Vipassana retreat in long-term practitioners
+
+Comparison
+
+Matched non-meditating controls
+
+Participants
+
+17 meditators and 17 controls
+
+Measurement
+
+Peripheral blood leukocyte DNA; targeted CpG methylation
+
+Timing
+
+Before and after one month
+
+Genes measured
+
+ABCA7, ADAM10, APOE, HOXA3, NXN, TREM2, TREML2
+
+Study design and blinding
+
+Experienced meditators and matched controls were compared without random allocation.
+
+Study source 1 ↗ (https://link.springer.com/article/10.1007/s12671-026-02877-9)
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s12671-026-02877-9)Citation details (/informatics/read/publications/doi-10.1007-s12671-026-02877-9-95841740.html)

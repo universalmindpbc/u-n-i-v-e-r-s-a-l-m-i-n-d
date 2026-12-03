@@ -1,0 +1,119 @@
+Clinical guidance on EMDR for PTSD
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 02
+
+Clinical guidance on EMDR for PTSD
+
+5 papers
+
+Australian clinical guidance on EMDR for PTSD
+
+2 papers
+
+Australian recommendations and supporting evidence, including veteran care.
+
+ Australian Guidelines for PTSD (https://www.phoenixaustralia.org/australian-guidelines-for-ptsd)
+
+ Australian Government National Research and Medical Council with Phoenix Australia
+
+ Clinical guidance
+
+ “Psychological interventions for adults with PTSD. Strong recommendation FOR EMDR For adults with PTSD, we recommend eye movement desensitisation and reprocessing (EMDR).”
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://www.phoenixaustralia.org/australian-guidelines-for-ptsd)
+
+ Read publication ↗ (https://www.phoenixaustralia.org/australian-guidelines-for-ptsd)Citation details (/informatics/read/publications/src-35cb6bd28036-e2412497.html)
+
+ Open Arms Mental Health FAQs (https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf)
+
+ Australian Government Department of Veteran Affairs
+
+ Clinical guidance
+
+ “Trauma-focussed cognitive behavioural therapy (TF-CBT), including exposure components and eye movement desensitisation and reprocessing (EMDR), is the most effective treatment for veterans with PTSD.”
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf)
+
+ Read publication ↗ (https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf)Citation details (/informatics/read/publications/src-75491f6f55b4-86bf4233.html)
+
+WHO and UNHCR guidance on EMDR for PTSD
+
+1 paper
+
+EMDR recommendations for PTSD are distinct from immediate psychosocial support after trauma.
+
+ Assessment and Management of Conditions Specifically related to Stress (https://www.who.int/publications/i/item/mhgap-module-assessment-management-of-conditions-specifically-related-to-stress)
+
+ World Health Organisation and UNHCR
+
+ Clinical guidance
+
+ “EMDR is an advanced psychological intervention for stress and PTSD.
+
+Like CBT-T, EMDR aims to reduce subjective distress and strengthen adaptive beliefs related to the traumatic event. Unlike CBT-T, EMDR does not involve (a) detailed descriptions of the event, (b) direct challenging of beliefs, (c) extended exposure or (d) homework.”
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://apps.who.int/iris/bitstream/handle/10665/85623/9789241505932_eng.pdf)
+
+ Read publication ↗ (https://www.who.int/publications/i/item/mhgap-module-assessment-management-of-conditions-specifically-related-to-stress)Citation details (/informatics/read/publications/src-4d549c318fe9-bab1b297.html)
+
+US VA/DoD clinical guidance on EMDR for PTSD
+
+2 papers
+
+US clinical guidance and patient information, including the 2023 practice guideline.
+
+ Eye Movement Desensitization and Reprocessing (EMDR) for PTSD (https://www.ptsd.va.gov/understand_tx/emdr.asp)
+
+ National Center for PTSD, US Department of Veteran Affairs
+
+ Clinical guidance
+
+ “trauma-focused psychotherapy (including Eye Movement Desensitization and Reprocessing) is one of the most effective types of treatment for PTSD.”
+
+“EMDR can help you process upsetting memories, thoughts, and feelings related to the trauma. By processing these experiences, you can get relief from PTSD symptoms.”
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://www.ptsd.va.gov/understand_tx/emdr.asp)
+
+ Read publication ↗ (https://www.ptsd.va.gov/understand_tx/emdr.asp)Citation details (/informatics/read/publications/src-d173f7852495-cf0fd5ba.html)
+
+ VA/DoD Clinical Practice Guideline for the Management of PTSD (https://www.ptsd.va.gov/professional/treat/txessentials/cpg_ptsd_management.asp)
+
+ U.S. VA / Department of Defense · 2023
+
+ Clinical practice guideline
+
+ Study summary
+
+The current U.S. military and veterans guideline places EMDR among the individual trauma-focused psychotherapies with the strongest recommendation for PTSD.
+
+A clinical guideline for qualified care; it does not validate an entertainment-platform adaptation.
+
+ Study design and blinding
+
+Clinical practice guideline; not an individual RCT.
+
+Study source 1 ↗ (https://www.ptsd.va.gov/professional/treat/txessentials/cpg_ptsd_management.asp)
+
+ Read publication ↗ (https://www.ptsd.va.gov/professional/treat/txessentials/cpg_ptsd_management.asp)Citation details (/informatics/read/publications/portal-937934d6d2dd-f5d1a690.html)
+
+← EMDR: PTSD and mental health (/informatics/research/?collection=vision&chapter=1)Group, online and EMDR-derived self-help interventions → (/informatics/research/?collection=vision&chapter=3)

@@ -1,0 +1,65 @@
+Does regular engagement with arts and creative activities improve adolescent mental health and wellbeing? A systematic review and assessment of causality.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-40761439-15c8cc45.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Does regular engagement with arts and creative activities improve adolescent mental health and wellbeing? A systematic review and assessment of causality. (https://doi.org/10.1016/j.ssmph.2025.101845) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+SSM - population health · 2025
+
+ Review / synthesis
+
+ Study summary
+
+Mostly positive associations between regular creative engagement and wellbeing; weakest support concerned experimental evidence and dose response.
+
+Selection, confounding and reverse causality remain; Bradford Hill assessment does not turn observational association into proven intervention efficacy.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Strongly relevant rationale for studying routine creative participation, with the lab itself evaluated prospectively.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40761439. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+28 included studies, mainly observational; very limited experiments
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40761439
+
+Strongly relevant rationale for studying routine creative participation, with the lab itself evaluated prospectively. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review and causality assessment
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40761439/) · Study source 2 ↗ (https://doi.org/10.1016/j.ssmph.2025.101845) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12319337/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12319337/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.ssmph.2025.101845)
+
+ Read publication ↗ (https://doi.org/10.1016/j.ssmph.2025.101845)Citation details (/informatics/read/publications/youth-pmid-40761439-15c8cc45.html)

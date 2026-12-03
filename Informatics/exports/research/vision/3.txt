@@ -1,0 +1,641 @@
+Group, online and EMDR-derived self-help interventions
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 03
+
+Group, online and EMDR-derived self-help interventions
+
+Trust FactorChapter Trust Factor: 2 of 326 papers
+
+Group EMDR
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+14 papers
+
+Therapist-led group protocols, including programmes delivered online.
+
+ Effects of EMDR Group Traumatic Episode Protocol on Burnout Within IAPT Healthcare Professionals: A Feasibility and Acceptability Study (https://doi.org/10.1891/emdr-2022-0029) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2022
+
+ Peer-reviewed research · 4 citations
+
+ “A statistically significant reduction was observed on total burnout, and personal and work-related subscales; and a significant improvement in subjective units of distress. EMDR G-TEP has the potential to offer a novel method to improve staff wellbeing within mental health settings.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/emdr-2022-0029)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-2022-0029)Citation details (/informatics/read/publications/doi-67fa7275f4f4ba77-5a536e57.html)
+
+ An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6005903/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychology · 2018
+
+ Randomized controlled trial · reported single-blind · 64 citations
+
+ “This study indicated that EMDR G-TEP effectively reduced PTSD symptoms among refugees living in a camp, after two treatment sessions conducted over a period of 3 days”
+
+ Study methods and measurements
+
+Trial
+
+Yurtsever-GTEP-2018
+
+Study design and blinding
+
+The methods call this a single-blind randomized study, but do not sufficiently identify the masked role or maintenance of masking. It remains counted as peer-reviewed evidence without a verified masked-trial contribution.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29946275/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2018.00493)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6005903/)Citation details (/informatics/read/publications/pmid-29946275-685785cb.html)
+
+ Evaluating the EMDR Group Traumatic Episode Protocol With Refugees: A Field Study (https://doi.org/10.1891/1933-3196.11.3.129) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2017
+
+ Peer-reviewed research · 49 citations
+
+ “These results provide preliminary evidence that it might be effective to treat groups of traumatized refugees with EMDR G-TEP.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/1933-3196.11.3.129)
+
+ Read publication ↗ (https://doi.org/10.1891/1933-3196.11.3.129)Citation details (/informatics/read/publications/doi-648f6da34833f786-21d8c784.html)
+
+ Early EMDR Interventions with Syrian Refugees in Turkey R-TEP and G-TEP (https://www.ifemdr.fr/wp-content/uploads/2014/10/asena-yurtsever.pdf)
+
+ EMDR Europe Conference
+
+ Conference presentation · 9 citations
+
+ “The results show that EMDR G-TEP is effective on depression (BDI) and PTSD symptoms (MINI & IES-R)”
+
+ Study design and blinding
+
+Guidance, presentation or research-search context; not an individual peer-reviewed trial.
+
+Study source 1 ↗ (https://www.ifemdr.fr/wp-content/uploads/2014/10/asena-yurtsever.pdf)
+
+ Read publication ↗ (https://www.ifemdr.fr/wp-content/uploads/2014/10/asena-yurtsever.pdf)Citation details (/informatics/read/publications/src-e9a450b442d3-656dc80e.html)
+
+ The Effects of the EMDR Group Traumatic Episode Protocol With Cancer Survivors (https://doi.org/10.1891/1933-3196.12.3.105) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research
+
+ Peer-reviewed research · 15 citations
+
+ “Repeated measures comparisons of PTSD symptoms, anxiety, and depression revealed significant differences between pretest and posttest, with most results maintained at follow-up.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/1933-3196.12.3.105)
+
+ Read publication ↗ (https://doi.org/10.1891/1933-3196.12.3.105)Citation details (/informatics/read/publications/src-1a2a9900c208-780c48d9.html)
+
+ Group eye movement desensitization and reprocessing interventions in adults and children: A systematic review of randomized and nonrandomized trials. (https://pubmed.ncbi.nlm.nih.gov/33415797/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical psychology & psychotherapy · 2021
+
+ Systematic review · 8 citations
+
+ “Overall, group EMDR interventions significantly reduce PTSD, depression and anxiety symptoms at posttreatment compared with pretreatment or control groups.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33415797/) · Study source 2 ↗ (https://doi.org/10.1002/cpp.2549)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33415797/)Citation details (/informatics/read/publications/pmid-33415797-cbc4a8fd.html)
+
+ Is the Group Traumatic Episode Protocol (G-TEP) Effective for Post-Traumatic Stress Disorder? A Meta-Analysis. (https://pubmed.ncbi.nlm.nih.gov/42129972/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical psychology & psychotherapy · 2026
+
+ Systematic review + meta-analysis · 1 citation
+
+ Study summary
+
+Twelve G-TEP studies produced a large pooled reduction in PTSD symptoms (Hedges' g=1.28), supporting a feasible group option particularly after collective trauma.
+
+The synthesis covers G-TEP generally, not online delivery alone or a veterans-only population, and the included methods and samples differed.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42129972/) · Study source 2 ↗ (https://doi.org/10.1002/cpp.70283)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42129972/)Citation details (/informatics/read/publications/portal-66ebe89ad390-7ff59a0a.html)
+
+ Group early intervention eye movement desensitization and reprocessing therapy as a video-conference psychotherapy with frontline/emergency workers in response to the COVID-19 pandemic in the treatment of post-traumatic stress disorder and moral injury-An RCT study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC10100089/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychology · 2023
+
+ Randomised controlled trial · 22 citations
+
+ Study summary
+
+Eighty-five participants completed a remotely delivered intensive group protocol; PTSD, anxiety and depression measures improved through six-month follow-up.
+
+The authors call the findings tentative, and no treatment effect was found for moral injury.
+
+ Study design and blinding
+
+Randomized delayed-treatment study. The article describes therapists and participants as blinded, but the masking target and allocation masking are not sufficiently specified to establish a double-blind treatment comparison. Trauma non-disclosure to the therapist is a different issue.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37063579/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2023.1129912)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10100089/)Citation details (/informatics/read/publications/portal-1542d1de36c9-4fd18ad2.html)
+
+ The use of the "group traumatic episode protocol (G-TEP) " in an outpatient randomized and hospital setting: Implementation and effects in heterogeneous patient samples. (https://pubmed.ncbi.nlm.nih.gov/39023949/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychological trauma : theory, research, practice and policy · 2024
+
+ Randomized controlled trial · 2 citations
+
+ Study summary
+
+A 44-person outpatient study and a 23-person hospital study extend evidence on group implementation.
+
+The hospital component is distinct from the randomised outpatient component. Verify exact session structure and masking before grading.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39023949/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001711)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39023949/)Citation details (/informatics/read/publications/pmid-39023949-f0767363.html)
+
+ The effectiveness of online Eye Movement Desensitization and Reprocessing 2.0 Group Protocol on post-traumatic stress disorders symptoms, depression, anxiety, and stress in individuals who have experienced a traffic accident: a randomized-controlled study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC12101063/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychiatry · 2025
+
+ Randomized controlled trial · 4 citations
+
+ Study summary
+
+Online EMDR 2.0 group delivery after traffic accidents produced advantages on several anxiety, stress and trauma measures.
+
+A small non-clinical sample and one-month follow-up; between-group differences were not significant for depression or intrusion.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40417270/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2025.1452206)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12101063/)Citation details (/informatics/read/publications/pmid-40417270-cff66228.html)
+
+ Coronavirus Disease 2019 Emergency and Remote Eye Movement Desensitization and Reprocessing Group Therapy With Adolescents and Young Adults: Overcoming Lockdown With the Butterfly Hug. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2021
+
+ Uncontrolled clinical cohort · 21 citations
+
+ Study summary
+
+A remote clinician-led EMDR group intervention during COVID-19 was associated with reduced traumatic stress and anxiety in participants aged 13–24 who were already receiving mental-health care.
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34512458/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2021.701381)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/)Citation details (/informatics/read/publications/pmid-34512458-29fb3812.html)
+
+ Efficacy of the Adapted Integrative Group EMDR Therapy Protocol for Ongoing Traumatic Stress in Adolescents after a Traumatic Event. (https://pubmed.ncbi.nlm.nih.gov/42703195/)
+
+ Journal of child & adolescent trauma · 2026
+
+ Uncontrolled before-and-after study · 0 citations
+
+ Study summary
+
+Eleven school students meeting PTSD criteria received psychoeducation and psychologist-led group EMDR. PTSD symptoms fell following the programme.
+
+Only 11 of 235 screened students entered treatment. No control group isolates treatment effects.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Only 11 of 235 screened students entered treatment. No control group isolates treatment effects.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42703195/) · Study source 2 ↗ (https://doi.org/10.1007/s40653-025-00808-9)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42703195/)Citation details (/informatics/read/publications/pmid-42703195-feba796c.html)
+
+ “Online delivery gave me privacy and distance from others”: feasibility trial and qualitative evaluation of an online intervention for refugees and asylum seekers; <scp>LTP</scp> + <scp>EMDR G‐TEP</scp> (https://doi.org/10.1002/capr.12580) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Counselling and Psychotherapy Research · 2022
+
+ Peer-reviewed research · 10 citations
+
+ “Participants showed improvements in all outcome measures, an increase in parental self-esteem and a reduction in mental health symptoms. Findings also suggest that remote interventions are promising as a scalable approach for displaced families.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1002/capr.12580)
+
+ Read publication ↗ (https://doi.org/10.1002/capr.12580)Citation details (/informatics/read/publications/doi-2a203fb071ddfe54-ece40813.html)
+
+ Early intervention for residential out-of-home care staff using eye movement desensitization and reprocessing (EMDR). (https://doi.org/10.1037/tra0001418) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological Trauma: Theory, Research, Practice, and Policy · 2023
+
+ Peer-reviewed research · 5 citations
+
+ “Face to face, online and group EMDR sessions - this study provides evidence for the efficacy of EMDR in reducing traumatic stress symptom severity for residential OoHC staff.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1037/tra0001418)
+
+ Read publication ↗ (https://doi.org/10.1037/tra0001418)Citation details (/informatics/read/publications/src-d5959fcb69bc-93d4d54b.html)
+
+Online EMDR
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+13 papers
+
+Remote individual and group treatment, including pandemic-era studies.
+
+ The effect of the online eye movement desensitization and reprocessing early intervention protocol (EMDR R-TEP) for the risk groups with post-traumatic stress symptoms during the COVID-19 pandemic. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9559741/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2022
+
+ Peer-reviewed research · 20 citations
+
+ “Analyses showed that online EMDR therapy was effective in reducing the PTSD level in all groups.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36248508/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2022.935782)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9559741/)Citation details (/informatics/read/publications/pmid-36248508-7898fd1e.html)
+
+ “Online delivery gave me privacy and distance from others”: feasibility trial and qualitative evaluation of an online intervention for refugees and asylum seekers; <scp>LTP</scp> + <scp>EMDR G‐TEP</scp> (https://doi.org/10.1002/capr.12580) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Counselling and Psychotherapy Research · 2022
+
+ Peer-reviewed research · 10 citations
+
+ “Participants showed improvements in all outcome measures, an increase in parental self-esteem and a reduction in mental health symptoms. Findings also suggest that remote interventions are promising as a scalable approach for displaced families.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1002/capr.12580)
+
+ Read publication ↗ (https://doi.org/10.1002/capr.12580)Citation details (/informatics/read/publications/doi-2a203fb071ddfe54-ece40813.html)
+
+ An evaluation of eye movement desensitization and reprocessing therapy delivered remotely during the Covid-19 pandemic. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8581955/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BMC psychiatry · 2021
+
+ Peer-reviewed research · 8 citations
+
+ “EMDR delivered via the internet can be an effective treatment for clients experiencing mental health issues.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34763697/) · Study source 2 ↗ (https://doi.org/10.1186/s12888-021-03571-x)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8581955/)Citation details (/informatics/read/publications/pmid-34763697-b6d69c0f.html)
+
+ Safety and effectiveness of intensive treatment for complex PTSD delivered via home-based telehealth. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8128126/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2021
+
+ Peer-reviewed research · 8 citations
+
+ “Testing EMDR, the results suggest that intensive, trauma-focused treatment of severe or Complex PTSD delivered via home-based telehealth is feasible, safe and effective, and can be a viable alternative to face-to-face delivered intensive trauma-focused treatment.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34025912/) · Study source 2 ↗ (https://doi.org/10.1080/20008198.2020.1860346)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8128126/)Citation details (/informatics/read/publications/pmid-34025912-f9652065.html)
+
+ COVID-19, Isolation, Quarantine: On the Efficacy of Internet-Based Eye Movement Desensitization and Reprocessing (EMDR) and Cognitive-Behavioral Therapy (CBT) for Ongoing Trauma (https://doi.org/10.3390/brainsci11050579) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain Sciences · 2021
+
+ Peer-reviewed research · 15 citations
+
+ “Results revealed that both treatments reduced anxiety by 30%, and traumatic and depressive symptoms by 55%. Present findings indicate the internet-based EMDR and CBT as equally effective brief treatments.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.3390/brainsci11050579)
+
+ Read publication ↗ (https://doi.org/10.3390/brainsci11050579)Citation details (/informatics/read/publications/src-05fee8b7d126-813c1cc8.html)
+
+ Early intervention for residential out-of-home care staff using eye movement desensitization and reprocessing (EMDR). (https://doi.org/10.1037/tra0001418) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological Trauma: Theory, Research, Practice, and Policy · 2023
+
+ Peer-reviewed research · 5 citations
+
+ “Face to face, online and group EMDR sessions - this study provides evidence for the efficacy of EMDR in reducing traumatic stress symptom severity for residential OoHC staff.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1037/tra0001418)
+
+ Read publication ↗ (https://doi.org/10.1037/tra0001418)Citation details (/informatics/read/publications/src-d5959fcb69bc-93d4d54b.html)
+
+ Addressing mental health need after COVID-19: a systematic review of remote EMDR therapy studies as an emerging option. (https://pmc.ncbi.nlm.nih.gov/articles/PMC10799678/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychiatry · 2024
+
+ Systematic review · 7 citations
+
+ Study summary
+
+Sixteen articles with 1,231 participants cover remote individual, group and computerised interventions.
+
+Heterogeneous designs include uncontrolled studies; this is not a randomised comparison of delivery methods.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38250261/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2023.1336569)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10799678/)Citation details (/informatics/read/publications/pmid-38250261-2eead690.html)
+
+ Remote EMDR versus CBT for PTSD after the Kahramanmaraş earthquakes: a randomized trial. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13236641/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychiatry · 2026
+
+ Randomized controlled trial · open-label · 0 citations
+
+ Study summary
+
+In 89 randomized earthquake survivors, remote EMDR and CBT reduced PTSD, depression and anxiety scores relative to waitlist across 12 sessions.
+
+Outcomes were self-reported. Therapists and participants knew allocation; assessor/analyst masking does not blind the people reporting symptoms. Direct superiority comparisons were not the trial’s primary power target.
+
+ Study design and blinding
+
+The methods describe open-label therapy and self-reported outcomes, with an independent blinded assistant and blinded analysis. No blinded clinical endpoint establishes a single-blind outcome comparison.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42254728/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2026.1779057)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13236641/)Citation details (/informatics/read/publications/pmid-42254728-146a1e0d.html)
+
+ Group early intervention eye movement desensitization and reprocessing therapy as a video-conference psychotherapy with frontline/emergency workers in response to the COVID-19 pandemic in the treatment of post-traumatic stress disorder and moral injury-An RCT study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC10100089/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychology · 2023
+
+ Randomised controlled trial · 22 citations
+
+ Study summary
+
+Eighty-five participants completed a remotely delivered intensive group protocol; PTSD, anxiety and depression measures improved through six-month follow-up.
+
+The authors call the findings tentative, and no treatment effect was found for moral injury.
+
+ Study design and blinding
+
+Randomized delayed-treatment study. The article describes therapists and participants as blinded, but the masking target and allocation masking are not sufficiently specified to establish a double-blind treatment comparison. Trauma non-disclosure to the therapist is a different issue.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37063579/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2023.1129912)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10100089/)Citation details (/informatics/read/publications/portal-1542d1de36c9-4fd18ad2.html)
+
+ The effectiveness of online Eye Movement Desensitization and Reprocessing 2.0 Group Protocol on post-traumatic stress disorders symptoms, depression, anxiety, and stress in individuals who have experienced a traffic accident: a randomized-controlled study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC12101063/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Psychiatry · 2025
+
+ Randomized controlled trial · 4 citations
+
+ Study summary
+
+Online EMDR 2.0 group delivery after traffic accidents produced advantages on several anxiety, stress and trauma measures.
+
+A small non-clinical sample and one-month follow-up; between-group differences were not significant for depression or intrusion.
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40417270/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2025.1452206)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12101063/)Citation details (/informatics/read/publications/pmid-40417270-cff66228.html)
+
+ A multisite retrospective review exploring the delivery of eye movement desensitization and reprocessing (EMDR) therapy to veterans via telehealth (TH) versus in person (IP). (https://pubmed.ncbi.nlm.nih.gov/40424141/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological trauma : theory, research, practice and policy · 2025
+
+ Multisite retrospective review · 2 citations
+
+ Study summary
+
+Across 256 veterans, both delivery groups improved. Completion, reliable change and clinically significant change did not differ, although the in-person symptom reduction was larger.
+
+Treatment format was chosen rather than randomised. This supports individual telehealth delivery; it does not test online group EMDR.
+
+ Study methods and measurements
+
+Evidence
+
+Retrospective clinical comparison
+
+Participants
+
+VA clinician update: 256 veterans (130 telehealth, 126 in person). Current article abstract: 279 eligible veterans (140 telehealth, 139 in person).
+
+The published summaries use different denominators. The approved finding follows the VA update; an identical analytic denominator has not been established.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40424141/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001917)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40424141/)Citation details (/informatics/read/publications/portal-7c6d9225444d-bb1d1f3d.html)
+
+ Coronavirus Disease 2019 Emergency and Remote Eye Movement Desensitization and Reprocessing Group Therapy With Adolescents and Young Adults: Overcoming Lockdown With the Butterfly Hug. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2021
+
+ Uncontrolled clinical cohort · 21 citations
+
+ Study summary
+
+A remote clinician-led EMDR group intervention during COVID-19 was associated with reduced traumatic stress and anxiety in participants aged 13–24 who were already receiving mental-health care.
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34512458/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2021.701381)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/)Citation details (/informatics/read/publications/pmid-34512458-29fb3812.html)
+
+ The effect of eye movement desensitization and reprocessing-based online group counseling for university students: Psychological need satisfaction, psychological resilience, psychological well-being, and small 't' trauma. (https://pubmed.ncbi.nlm.nih.gov/38032626/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological trauma : theory, research, practice and policy · 2023
+
+ Controlled experimental study · 6 citations
+
+ Study summary
+
+EMDR-based online group counselling for university students reported improvements in psychological need satisfaction, resilience, wellbeing and several small-t trauma measures across repeated assessments.
+
+University enrolment does not establish an exclusively 18–24 sample. The abstract does not provide sufficient age or masking detail; body-sense effects were not significant.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical & self-report
+
+University enrolment does not establish an exclusively 18–24 sample. The abstract does not provide sufficient age or masking detail; body-sense effects were not significant.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38032626/) · Study source 2 ↗ (https://doi.org/10.1037/tra0001629)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38032626/)Citation details (/informatics/read/publications/pmid-38032626-6fdc986e.html)
+
+EMDR-derived self-help interventions
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 papers
+
+Recorded, parent-supported and low-intensity approaches. The level of screening, guidance and clinical support varies across these studies.
+
+ Low-Intensity Interventions and EMDR Therapy (https://doi.org/10.1891/emdr-d-21-00009) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2021
+
+ Review and commentary · 7 citations
+
+ “it offers an excellent template for the future development of efficacious low-intensity EMDR interventions. Developing safe, easy-to-use, affordable, and readily available low-intensity interventions will make effective EMDR treatment available to many millions of people around the world.”
+
+ Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/emdr-d-21-00009)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-d-21-00009)Citation details (/informatics/read/publications/doi-b4b0af603557eafe-e4678768.html)
+
+ Randomized Controlled Trial: Self-Care Traumatic Episode Protocol, Computerized EMDR Treatment of COVID-19-Related Stress (https://doi.org/10.1891/emdr-d-20-00047) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of EMDR Practice and Research · 2021
+
+ Randomized controlled trial · 10 citations
+
+ “The randomized controlled trial (RCT) indicated that STEP may be effective in increasing general self-efficacy and reducing symptoms of depression, anxiety, and stress among Mental Health clinicians in the context of COVID-19.”
+
+ STEP tested 34 mental-health clinicians using a recorded session with worksheets, clinical screening and access to support. This population and protocol differ from general unguided entertainment use.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/emdr-d-20-00047)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-d-20-00047)Citation details (/informatics/read/publications/doi-37bd65a31f48ce93-d1eaf3a4.html)
+
+ Use of EMDR-Derived Self-Help Intervention in Children in the Period of COVID-19: A Randomized-Controlled Study (https://doi.org/10.1891/emdr-d-20-00054)
+
+ Journal of EMDR Practice and Research · 2021
+
+ Randomized controlled trial · 10 citations
+
+ “The intervention group had significant pre–post improvement on all but one subscale, while the waitlist group showed significant increase in state anxiety on the STAIC. In conclusion, posttraumatic stress was found to be high in children during the COVID-19 outbreak period, and EMDR-derived self-help intervention appeared to be an effective psychosocial intervention tool.”
+
+ Parent-supported story-based intervention during COVID-19. This is not a test of unsupervised trauma processing or a complete clinical EMDR protocol.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1891/emdr-d-20-00054)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-d-20-00054)Citation details (/informatics/read/publications/src-796cb6656464-ebd09155.html)
+
+ Self-administered EMDR therapy: potential solution for expanding the availability of psychotherapy for PTSD or unregulated recipe for disaster? (https://doi.org/10.1192/bjo.2020.92) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BJPsych Open · 2020
+
+ Review · 8 citations
+
+ “The results indicated significantly reduced symptoms of PTSD, depression, anxiety, distress and disability between pre-treatment and 3 month follow-up.”
+
+ The quoted improvement describes an earlier feasibility study combining internet CBT and EMDR with clinician contact. It is not a result from a new randomized trial of unguided self-help.
+
+Study design and blinding
+
+Publication identity and reported study design checked. Outcome blinding is not established in the material reviewed; no single- or double-blind RCT classification is assigned.
+
+Study source 1 ↗ (https://doi.org/10.1192/bjo.2020.92)
+
+ Read publication ↗ (https://doi.org/10.1192/bjo.2020.92)Citation details (/informatics/read/publications/src-4981a8e87964-c99898f2.html)
+
+← Clinical guidance on EMDR for PTSD (/informatics/research/?collection=vision&chapter=2)EMDR and molecular research → (/informatics/research/?collection=vision&chapter=4)

@@ -1,0 +1,65 @@
+Effectiveness of an 8-Week Web-Based Mindfulness Virtual Community Intervention for University Students on Symptoms of Stress, Anxiety, and Depression: Randomized Controlled Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-32554380-4a7383ca.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness of an 8-Week Web-Based Mindfulness Virtual Community Intervention for University Students on Symptoms of Stress, Anxiety, and Depression: Randomized Controlled Trial. (https://doi.org/10.2196/18595) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+JMIR mental health · 2020
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Depression (β −2.21) and anxiety (β −4.82) improved; perceived stress did not (p=.48).
+
+Mostly female, self-report, inactive control and assumed digital access; multiple components prevent isolating mindfulness.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Relevant hybrid community design, with specific rather than universal outcome claims.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: mindfulness-virtual-community-programme. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Eight-week guided online mindfulness/CBT community with videos, peer discussion and short professional video sessions versus waitlist
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+160 randomised; 159 demographic baseline participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+mindfulness-virtual-community-programme
+
+Relevant hybrid community design, with specific rather than universal outcome claims. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Off-site computer blocks and opaque envelopes; concealment before allocation, not double blinding.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32554380/) · Study source 2 ↗ (https://doi.org/10.2196/18595) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7395254/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7395254/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F18595)
+
+ Read publication ↗ (https://doi.org/10.2196/18595)Citation details (/informatics/read/publications/youth-pmid-32554380-4a7383ca.html)

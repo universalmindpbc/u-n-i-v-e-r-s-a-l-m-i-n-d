@@ -1,0 +1,41 @@
+Neural circuits underlying a psychotherapeutic regimen for fear disorders
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-30760920-936fc047.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Neural circuits underlying a psychotherapeutic regimen for fear disorders (https://www.nature.com/articles/s41586-019-0931-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2019
+
+ Experimental mouse neural-circuit study · 136 citations
+
+ Study summary
+
+Alternating bilateral visual stimulation during fear extinction recruited a superior-colliculus–thalamus–amygdala circuit in mice and reduced the return of conditioned fear. The experiments identify a possible neural mechanism relevant to eye-movement-based approaches.
+
+A mouse model inspired by a psychotherapeutic component; it is not a trial of clinical EMDR or a self-administered treatment in humans.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Mice
+
+Measurement
+
+Circuit manipulation, neural activity and conditioned fear
+
+A mouse model inspired by a psychotherapeutic component; it is not a trial of clinical EMDR or a self-administered treatment in humans.
+
+Study design and blinding
+
+Experimental mouse neural-circuit study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-019-0931-y) · Study source 2 ↗ (https://doi.org/10.1038/s41586-019-0931-y) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/30760920/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-019-0931-y)Citation details (/informatics/read/publications/pmid-30760920-936fc047.html)

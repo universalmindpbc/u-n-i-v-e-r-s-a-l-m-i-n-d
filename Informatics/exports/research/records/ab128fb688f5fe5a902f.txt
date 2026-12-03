@@ -1,0 +1,31 @@
+Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-khalisha2026-ab128fb6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection (https://doi.org/10.1109/ABC68169.2026.11567273)
+
+ IEEE International Conference on Activity and Behavior Computing · 2026
+
+ Conference publication; study design awaiting full-text verification
+
+ Study summary
+
+The publication identity is verified through publisher-deposited Crossref metadata. The title concerns board-game and sound interventions with facial-emotion and stress detection.
+
+Full methods were inaccessible during this review. Sample size, random allocation, delivered frequencies and treatment findings remain unverified. Retained as a research lead; no RCT or efficacy claim is assigned.
+
+ Study methods and measurements
+
+Trial
+
+10.1109/ABC68169.2026.11567273
+
+Study design and blinding
+
+Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.
+
+Study source 1 ↗ (https://doi.org/10.1109/ABC68169.2026.11567273) · Study source 2 ↗ (https://ieeexplore.ieee.org/abstract/document/11567273)
+
+ Read publication ↗ (https://doi.org/10.1109/ABC68169.2026.11567273)Citation details (/informatics/read/publications/sound528-khalisha2026-ab128fb6.html)

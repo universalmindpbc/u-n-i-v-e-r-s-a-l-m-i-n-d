@@ -1,0 +1,19 @@
+Dopamine receptor signaling regulates fibrotic activation of retinal pigmented epithelial cells
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-35544697-b4b574c9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Dopamine receptor signaling regulates fibrotic activation of retinal pigmented epithelial cells (https://pubmed.ncbi.nlm.nih.gov/35544697/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Cell physiology · 2022
+
+ Human retinal pigment epithelial cell-line experiment
+
+ Study summary
+
+DRD2 and DRD5 were prominent receptors in ARPE-19 cells. Dopamine-receptor manipulation altered profibrotic gene expression and cellular fibrosis measures.
+
+Pharmacological receptor manipulation provides ocular pathway context. It is not a test of light or visual-stimulation effects on DRD2 expression.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35544697/)Citation details (/informatics/read/publications/pmid-35544697-b4b574c9.html)

@@ -1,0 +1,65 @@
+Engaging Children and Young People in Digital Mental Health Interventions: Systematic Review of Modes of Delivery, Facilitators, and Barriers.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-32442160-6a6f6953.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Engaging Children and Young People in Digital Mental Health Interventions: Systematic Review of Modes of Delivery, Facilitators, and Barriers. (https://doi.org/10.2196/16317) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2020
+
+ Review / synthesis
+
+ Study summary
+
+Engagement depended on usability, relevance, personalisation, motivation, capability and opportunity; youth often preferred video, limited text and connection options.
+
+Different engagement/retention definitions and selected research samples; 79% average study retention is not guaranteed real-world app use.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Design accessible content and social/human options with young people, then distinguish study follow-up from actual portal engagement.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-32442160. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+83 articles; 71 digital interventions
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-32442160
+
+Design accessible content and social/human options with young people, then distinguish study follow-up from actual portal engagement. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic mixed-methods review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32442160/) · Study source 2 ↗ (https://doi.org/10.2196/16317) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7381028/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7381028/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F16317)
+
+ Read publication ↗ (https://doi.org/10.2196/16317)Citation details (/informatics/read/publications/youth-pmid-32442160-6a6f6953.html)

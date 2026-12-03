@@ -1,0 +1,55 @@
+Suicidal, abused African American women's response to a culturally informed intervention.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-20658802-cf4eed91.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Suicidal, abused African American women's response to a culturally informed intervention. (https://doi.org/10.1037/a0019692) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of consulting and clinical psychology · 2010
+
+ Randomized controlled trial
+
+ Study summary
+
+Depression and distress declined more quickly initially; depression differences persisted, and suicidal-ideation severity under subsequent IPV was lower.
+
+Findings concern symptoms, not demonstrated prevention of suicide deaths or attempts; transfer beyond this selected population is uncertain.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Nia: culturally informed empowerment psychoeducation. Not established from accessed source.
+
+Comparison
+
+Treatment as usual.
+
+Participants
+
+208 women randomly assigned to intervention or usual care.
+
+Measurement
+
+Depression and distress; Suicidal ideation with subsequent IPV
+
+Timing
+
+Post-treatment, 6 and 12 months; Follow-up
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+208 women randomly assigned to intervention or usual care.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20658802%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1037%2Fa0019692)
+
+ Read publication ↗ (https://doi.org/10.1037/a0019692)Citation details (/informatics/read/publications/dv-adult-therapy-20658802-cf4eed91.html)

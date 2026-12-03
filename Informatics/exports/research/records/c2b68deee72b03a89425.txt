@@ -1,0 +1,37 @@
+Optimal hash arrangement of tentacles in jellyfish
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-srep27347-c2b68dee.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Optimal hash arrangement of tentacles in jellyfish (https://www.nature.com/articles/srep27347) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Biological observations with a mathematical optimality model · 2 citations
+
+ Study summary
+
+The authors relate previously reported jellyfish tentacle arrangements to Fibonacci hashing and derive an angular-spacing model that distributes a changing number of organs uniformly.
+
+The biological observations come from earlier studies. Constant-angle development and a fitness advantage for uniform spacing are model assumptions; a controlled evolutionary test is absent.
+
+ Study methods and measurements
+
+Evidence
+
+Biological observations with a mathematical optimality model
+
+Measurement
+
+Prior observations of hydromedusan tentacles; mathematical spacing theorem
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Biological observations with a mathematical optimality model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep27347)
+
+ Read publication ↗ (https://www.nature.com/articles/srep27347)Citation details (/informatics/read/publications/nature-fibonacci-srep27347-c2b68dee.html)

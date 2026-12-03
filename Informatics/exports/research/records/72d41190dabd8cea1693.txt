@@ -1,0 +1,37 @@
+Hexadirectional coding of visual space in human entorhinal cortex
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/vision-hexadirectional-2018-72d41190.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Hexadirectional coding of visual space in human entorhinal cortex (https://www.nature.com/articles/s41593-017-0050-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2018
+
+ Human fMRI during controlled visual tracking · 196 citations
+
+ Study summary
+
+Nau and colleagues found a sixfold directional pattern in human entorhinal-cortex activity during a visual tracking task. The result supports a grid-like representation of visual space and gives Vision Atlas a measured example of sixfold organisation in brain activity.
+
+An fMRI population signal is not a direct image of individual grid cells or proof of a tetrahedral eye mechanism. This study does not test Fibonacci sequences, EMDR outcomes, or quantum error correction.
+
+ Study methods and measurements
+
+Evidence
+
+Human fMRI during controlled visual tracking
+
+Measurement
+
+Sixfold rotational modulation of a population-level neural signal with gaze direction.
+
+Use explicit rotational-symmetry tests with competing periodicities and independent data, rather than judging a pattern by visual resemblance.
+
+Study design and blinding
+
+Human fMRI during controlled visual tracking. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41593-017-0050-8) · Study source 2 ↗ (https://doi.org/10.1038/s41593-017-0050-8) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/29311746/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41593-017-0050-8)Citation details (/informatics/read/publications/vision-hexadirectional-2018-72d41190.html)

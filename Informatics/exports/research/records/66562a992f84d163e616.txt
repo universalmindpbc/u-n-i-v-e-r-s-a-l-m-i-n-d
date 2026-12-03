@@ -1,0 +1,19 @@
+Oxytocin expression and function in the posterior retina: a novel signaling pathway
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-25593022-66562a99.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin expression and function in the posterior retina: a novel signaling pathway (https://pmc.ncbi.nlm.nih.gov/articles/PMC4554231/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Investigative ophthalmology & visual science · 2015
+
+ Human and rhesus tissue; cultured human retinal cells
+
+ Study summary
+
+The study identified OXT/OXTR signalling components in posterior retinal tissues and a calcium response to oxytocin in cultured retinal pigment epithelial cells.
+
+This is a foundational 2015 study, added for context. Receptor presence and activation do not demonstrate visual-exposure-induced gene expression.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4554231/)Citation details (/informatics/read/publications/pmid-25593022-66562a99.html)

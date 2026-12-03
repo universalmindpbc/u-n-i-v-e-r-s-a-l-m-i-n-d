@@ -1,0 +1,27 @@
+Effect of Induction Therapy With Olamkicept vs Placebo on Clinical Response in Patients With Active Ulcerative Colitis: A Randomized Clinical Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36881032-e18c41ec.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effect of Induction Therapy With Olamkicept vs Placebo on Clinical Response in Patients With Active Ulcerative Colitis: A Randomized Clinical Trial (https://doi.org/10.1001/jama.2023.1084) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ JAMA · 2023
+
+ Phase 2 randomised trial of olamkicept in 91 adults with active ulcerative colitis
+
+ Study summary
+
+The higher olamkicept dose improved clinical response relative to placebo, supporting the clinical relevance of targeting IL-6 trans-signalling in this disease context. The lower-dose comparison was not significant.
+
+Olamkicept is a soluble-gp130-based agent, not oxytocin. Its efficacy cannot be transferred to OXTR interventions or interpreted as proof of an OXTR–IL-6 mechanism. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Phase 2 randomised trial of olamkicept in 91 adults with active ulcerative colitis
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1001/jama.2023.1084)Citation details (/informatics/read/publications/pmid-36881032-e18c41ec.html)

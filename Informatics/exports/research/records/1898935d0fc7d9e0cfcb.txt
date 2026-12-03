@@ -1,0 +1,31 @@
+Cytokine alterations in bipolar disorder: a meta-analysis of 30 studies.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-23419545-1898935d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Cytokine alterations in bipolar disorder: a meta-analysis of 30 studies. (https://pubmed.ncbi.nlm.nih.gov/23419545/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biological psychiatry · 2013
+
+ Meta-analysis
+
+ Study summary
+
+Several inflammatory and regulatory markers, including soluble IL-6 receptor, were elevated. The abstract gives IL-6 p=0.073 while also placing it in an elevated-marker list.
+
+Internal wording inconsistency: IL-6 is treated here as a nonsignificant trend at the conventional threshold, not a confirmed positive pooled result. Receptor and ligand results remain separate. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Meta-analysis
+
+Participants
+
+30 studies; 2599 participants
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23419545/)Citation details (/informatics/read/publications/pmid-23419545-1898935d.html)

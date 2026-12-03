@@ -1,0 +1,37 @@
+A molecular overlayer with the Fibonacci square grid structure
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41467-018-05950-7-3f7f0430.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A molecular overlayer with the Fibonacci square grid structure (https://www.nature.com/articles/s41467-018-05950-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2018
+
+ Surface-materials experiment with structural analysis · 23 citations
+
+ Study summary
+
+Scanning tunnelling microscopy shows fullerene molecules arranged in a Fibonacci square grid on an Al–Pd–Mn quasicrystal surface. Selective adsorption links the overlayer geometry to substrate sites.
+
+This is a specific engineered material system. It does not demonstrate Fibonacci organisation of living cells or general molecular recognition.
+
+ Study methods and measurements
+
+Evidence
+
+Surface-materials experiment with structural analysis
+
+Measurement
+
+C60 molecular overlayer; scanning tunnelling microscopy and Fourier analysis
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Surface-materials experiment with structural analysis. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-018-05950-7)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-018-05950-7)Citation details (/informatics/read/publications/nature-fibonacci-s41467-018-05950-7-3f7f0430.html)

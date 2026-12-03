@@ -1,0 +1,37 @@
+Retinal origin of orientation maps in visual cortex
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/vision-retinal-orientation-2011-d0c75d5c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Retinal origin of orientation maps in visual cortex (https://www.nature.com/articles/nn.2824) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2011
+
+ Computational model with comparative visual-cortex observations · 151 citations
+
+ Study summary
+
+Paik and Ringach propose that interference between regularly spaced ON- and OFF-centre retinal ganglion-cell mosaics helps form orientation maps in visual cortex. Their model predicts hexagonal organisation of orientation-domain centres, with supporting patterns reported in four mammalian species.
+
+This is a proposed developmental mechanism with supporting observations. It does not establish that all visual cortex follows this model, that humans prefer hexagons, or that retinal geometry stabilises quantum information.
+
+ Study methods and measurements
+
+Evidence
+
+Computational model with comparative visual-cortex observations
+
+Measurement
+
+Moiré interference between two spatial mosaics.
+
+Test whether similar interference mathematics generates useful candidate patterns in the Atlas, then evaluate each physical system separately.
+
+Study design and blinding
+
+Computational model with comparative visual-cortex observations. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.2824) · Study source 2 ↗ (https://doi.org/10.1038/nn.2824) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/21623365/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3196663/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.2824)Citation details (/informatics/read/publications/vision-retinal-orientation-2011-d0c75d5c.html)

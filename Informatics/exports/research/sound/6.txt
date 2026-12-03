@@ -1,0 +1,495 @@
+OXTR, human connection and psychological resources
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 06
+
+OXTR, human connection and psychological resources
+
+Trust FactorChapter Trust Factor: 3 of 345 papers
+
+Oxytocin pathways, dopamine and serotonin
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+12 papers
+
+ Maternal DRD2, SLC6A3, and OXTR genotypes as potential moderators of the relation between maternal history of care and maternal cortisol secretion in the context of mother-infant separation (https://doi.org/10.1016/j.biopsycho.2017.09.004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biological psychology · 2017
+
+ 5 citations
+
+ “Multilevel models revealed that history of care had a greater influence on maternal baseline cortisol (but not cortisol trajectory) for mothers with more plasticity alleles of SLC6A3 (10R) and OXTR (G), relative to mothers with fewer or no plasticity alleles.”
+
+“OXTR moderates between maternal history of care and cortisol during infant stress.”
+
+“SLC6A3 moderates between maternal history of care and cortisol during infant stress.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsycho.2017.09.004)Citation details (/informatics/read/publications/pmid-28890000-ccde9c39.html)
+
+ Oxytocin modulates dopamine-mediated reward in the rat subthalamic nucleus (https://doi.org/10.1016/j.yhbeh.2012.12.003)
+
+ Hormones and Behavior
+
+ 44 citations
+
+ “The neuropeptide oxytocin acts within the STh to reduce the rewarding effects of the psychostimulant methamphetamine, through a proposed interaction with dopamine.”
+
+“Preference to dopamine treatment was blocked by the activation of local oxytocin receptors.”
+
+“These data suggest that dopamine neurotransmission in the STh produces rewarding effects that can be reduced by activation of local oxytocin receptors.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.yhbeh.2012.12.003)Citation details (/informatics/read/publications/src-ed35d20b36c4-6a32a8c0.html)
+
+ Oxytocin receptor gene rs53576 polymorphism modulates oxytocin–dopamine interaction and neuroticism traits—A SPECT study (https://doi.org/10.1016/j.psyneuen.2014.05.020) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2014
+
+ 50 citations
+
+ “The results indicated that the OXTR rs53576 is connected with the striatal dopamine transporter DAT availability in vivo and modulates the interactions between the oxytocinergic and dopaminergic systems.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2014.05.020)Citation details (/informatics/read/publications/pmid-25001970-aab01d6c.html)
+
+ Biased Oxytocinergic Modulation of Midbrain Dopamine Systems (https://doi.org/10.1016/j.neuron.2017.06.003) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuron · 2017
+
+ 96 citations
+
+ “Oxytocin release decreases the activity of SNc DA dopamine neurons via inhibitory circuits”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuron.2017.06.003)Citation details (/informatics/read/publications/pmid-28669546-8af87b58.html)
+
+ Oxytocin Influences Processing of Socially Relevant Cues in the Ventral Tegmental Area of the Human Brain (https://doi.org/10.1016/j.biopsych.2012.12.023)
+
+ Biological Psychiatry
+
+ 187 citations
+
+ “Our data provide evidence that the VTA is the human brain site where oxytocin attaches salience to socially relevant cues. This mechanism might play an important role in triggering motivation to react at the prospect of social reward or punishment.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsych.2012.12.023)Citation details (/informatics/read/publications/src-e74337ebcb41-95df76a2.html)
+
+ The role of oxytocin-dopamine interactions in cocaine-induced locomotor hyperactivity (https://doi.org/10.1016/0028-3908(90)90095-9)
+
+ Neuropharmacology
+
+ 128 citations
+
+ “Oxytocin, a neurohypophyseal neuropeptide, also partially antagonized cocaine-induced motor hyperactivity.
+
+Moreover, oxytocin antagonized the increased utilization of dopamine, elicited by cocaine in the nucleus accumbens.”
+
+“The data suggest that oxytocin may influence the behavioural effects of cocaine by affecting dopaminergic neurotransmission in some regions of the brain.”
+
+ Read publication ↗ (https://doi.org/10.1016/0028-3908(90)90095-9)Citation details (/informatics/read/publications/src-19dff8a8bbe5-4e001f70.html)
+
+ Dopamine and Oxytocin Interactions Underlying Behaviors: Potential Contributions to Behavioral Disorders (https://pmc.ncbi.nlm.nih.gov/articles/PMC6493805/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ CNS neuroscience & therapeutics · 2010
+
+ 315 citations
+
+ “In addition to psychosocial improvement, oxytocin has recently been implicated in mediating mesolimbic dopamine pathways during drug addiction and withdrawal. Central oxytocin pathways may serve as a potential therapeutic target to improve mood and socio‐affiliative behaviors in patients with profound social deficits and/or drug addiction.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6493805/)Citation details (/informatics/read/publications/pmid-20557568-abb0d53e.html)
+
+ Oxytocin and Addiction - A Review (https://doi.org/10.1016/s0306-4530(98)00064-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 1998
+
+ 265 citations
+
+ “OXT receptors in the CNS—mainly those located in limbic and basal forebrain structures—are responsible for mediating various effects of OXT in the opiate- and cocaine-addicted organism.”
+
+“Tolerance to ethanol (e.g. hypothermia-inducing effect of ethanol) also was inhibited by OXT.”
+
+“In relation to cocaine abuse, OXT dose-dependently decreased cocaine-induced hyperlocomotion and stereotyped grooming behavior.”
+
+ Read publication ↗ (https://doi.org/10.1016/s0306-4530(98)00064-x)Citation details (/informatics/read/publications/pmid-9924746-f0bfaedd.html)
+
+ Signaling in dopamine D2 receptor-oxytocin receptor heterocomplexes and its relevance for the anxiolytic effects of dopamine and oxytocin interactions in the amygdala of the rat (https://doi.org/10.1016/j.bbadis.2016.07.004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biochimica et biophysica acta · 2016
+
+ 30 citations
+
+ “Dopamine D2 receptor (D2R)–oxytocin receptor (OTR) interactions exist within heterocomplexes with facilitatory effects on D2R recognition and Gi/o coupling.”
+
+“Based on the current findings, the blockade of the anxiolytic effects of oxytocin by the simultaneous intra-CeA administration of raclopride can be explained by a lack of facilitatory protomer interactions in D2R-OTR heterocomplexes.”
+
+“Dysfunction and/or disruption of such interactions in the central amygdala may lead to anxiety development. Restoration of such interactions may represent a new strategy for development of novel anxiolytic drugs.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbadis.2016.07.004)Citation details (/informatics/read/publications/pmid-27425032-b194e351.html)
+
+ Oxytocin Mobilizes Midbrain Dopamine toward Sociality (https://doi.org/10.1016/j.neuron.2017.07.002) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuron · 2017
+
+ 13 citations
+
+ “Oxytocin and dopamine possess significant overlap in the modulation of life-essential behaviors. Here, Xiao et al. (2017) show that the activity of dopamine neurons of the ventral tegmental area and the substantia nigra is finely tuned by axonal release of oxytocin.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuron.2017.07.002)Citation details (/informatics/read/publications/pmid-28728017-78ff6e1b.html)
+
+ Oxytocin pathway gene networks in the human brain (https://www.nature.com/articles/s41467-019-08503-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2019
+
+ 76 citations
+
+ “Three oxytocin signaling genes have been frequently implicated in human social behavior: OXT (structural gene for oxytocin), OXTR (oxytocin receptor), and CD38 (oxytocin secretion).”
+
+“Expression of the three selected oxytocin pathway genes was enriched in subcortical and olfactory regions and there was high co-expression with several dopaminergic and muscarinic acetylcholine genes, reflecting an anatomical basis for critical gene pathway interactions.”
+
+“The oxytocin signaling system may interact with dopaminergic and muscarinic acetylcholine signaling to modulate cognitive state processes involved in complex human behaviors.”
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-019-08503-8)Citation details (/informatics/read/publications/pmid-30737392-cb9ee6a7.html)
+
+ Peripheral oxytocin treatment modulates central dopamine transmission in the mouse limbic structures (https://doi.org/10.1016/0197-0186(86)90138-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neurochemistry international · 1986
+
+ 30 citations
+
+ “The data indicate that peripheral oxytocin treatment is capable of modifying dopaminergic neurotransmission in mouse basal forebrain regions.”
+
+ Read publication ↗ (https://doi.org/10.1016/0197-0186(86)90138-5)Citation details (/informatics/read/publications/pmid-20493150-4ecaec5e.html)
+
+OXTR variation and psychological resources
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+22 papers
+
+ Oxytocin receptor gene (OXTR) is related to psychological resources (https://pmc.ncbi.nlm.nih.gov/articles/PMC3174632/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the National Academy of Sciences of the United States of America · 2011
+
+ 277 citations
+
+ “Psychological resources—optimism, mastery, and self-esteem—buffer the deleterious effects of stress and are predictors of neurophysiological and psychological health-related outcomes. These resources have been shown to be highly heritable, yet the genetic basis for this heritability remains unknown.”
+
+“Here, we report a link between the oxytocin receptor (OXTR) SNP rs53576 and psychological resources, such that carriers of the “A” allele have lower levels of optimism, mastery, and self-esteem, relative to G/G homozygotes.”
+
+“OXTR was also associated with depressive symptomatology. Mediation analysis indicates that the effects of OXTR on depressive symptoms may be largely mediated by the influence of OXTR on psychological resources.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3174632/)Citation details (/informatics/read/publications/pmid-21896752-a2aae3b1.html)
+
+ Nucleotide Frequencies in Human Genome and Fibonacci Numbers (https://link.springer.com/article/10.1007/s11538-007-9261-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Bulletin of mathematical biology · 2008
+
+ 188 citations
+
+ “This work presents a mathematical model that establishes an interesting connection between nucleotide frequencies in human single-stranded DNA and the famous Fibonacci ’s numbers.
+
+“Under these two hypotheses, it is possible to predict the human nucleotide frequencies with accuracy .”
+
+“This result may be used as evidence to the Fibonacci string model that was proposed to the sequence growth of DNA repetitive sequences.”
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s11538-007-9261-6)Citation details (/informatics/read/publications/pmid-17994268-93d643f1.html)
+
+ The association between 2D:4D ratio and cognitive empathy is contingent on a common polymorphism in the oxytocin receptor gene (OXTR rs53576) (https://doi.org/10.1016/j.psyneuen.2015.04.007) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2015
+
+ 67 citations
+
+ “The current findings show that OXTR rs53576 interacts with 2D:4D to shape one's cognitive empathy aptitude.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2015.04.007)Citation details (/informatics/read/publications/pmid-25935637-dd434ba2.html)
+
+ Oxytocin receptor gene polymorphism modulates the effects of social support on heart rate variability (https://doi.org/10.1016/j.biopsycho.2016.02.007) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biological psychology · 2016
+
+ 23 citations
+
+ “Oxytocin receptor gene polymorphism modulates effects of social support in the context of stress.”
+
+“Social support increases HRV only in carriers of at least one G allele of rs53576.”
+
+“Social support influences HRV specifically during direct social interaction.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsycho.2016.02.007)Citation details (/informatics/read/publications/pmid-26903384-af14efd8.html)
+
+ The OXTR Single-Nucleotide Polymorphism rs53576 Moderates the Impact of Childhood Maltreatment on Empathy for Social Pain in Female Participants: Evidence for Differential Susceptibility (https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00359/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychiatry · 2018
+
+ 16 citations
+
+ “homozygous carriers of the G-allele of the single nucleotide polymorphism rs53576 have been reported to display more trust, empathy, and prosocial behavior and were less sensitive toward stress and maltreatment during childhood when compared to A-allele carriers.”
+
+“In A-allele carriers of rs53576, childhood trauma was differentially associated with empathy for psychological pain, which was not apparent in GG carriers.”
+
+“the present study demonstrates an association of childhood maltreatment and empathy for psychological pain which was mediated by rs53576 genotype, suggesting that the A-allele may convey genetic plasticity to environmental factors”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00359/full)Citation details (/informatics/read/publications/pmid-30135663-80373955.html)
+
+ The association of single-nucleotide polymorphisms in the oxytocin receptor and G protein–coupled receptor kinase 6 (GRK6) genes with oxytocin dosing requirements and labor outcomes (https://doi.org/10.1016/j.ajog.2017.05.023) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of obstetrics and gynecology · 2017
+
+ 10 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.ajog.2017.05.023)Citation details (/informatics/read/publications/pmid-28526450-93104c0d.html)
+
+ Oxytocin receptor gene polymorphism (rs53576) and digit ratio associates with aggression: comparison in seven ethnic groups (https://jphysiolanthropol.biomedcentral.com/articles/10.1186/s40101-020-00232-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of physiological anthropology · 2020
+
+ 1 citation
+
+ “Our data suggest that both oxytocin (OXTR gene polymorphism) and fetal testosterone (2D:4D) may significantly affect emotional (anger) and cognitive (hostility) aggression in humans, given the leveling the role of culture.”
+
+ Read publication ↗ (https://jphysiolanthropol.biomedcentral.com/articles/10.1186/s40101-020-00232-y)Citation details (/informatics/read/publications/pmid-32795360-2507f172.html)
+
+ Common oxytocin receptor gene (OXTR) polymorphism and social support interact to reduce stress in humans (https://pmc.ncbi.nlm.nih.gov/articles/PMC3250137/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the National Academy of Sciences of the United States of America · 2011
+
+ 279 citations
+
+ “Differential stress responses between the genotype groups were observed depending on the presence or absence of social support.”
+
+“Only individuals with one or two copies of the G allele of rs53576 showed lower cortisol responses to stress after social support, compared with individuals with the same genotype receiving no social support.”
+
+“These results indicate that genetic variation of the oxytocin system modulates the effectiveness of positive social interaction as a protective buffer against a stressful experience.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3250137/)Citation details (/informatics/read/publications/pmid-22123970-fdd2db79.html)
+
+ Oxytocin Receptor Polymorphisms are Differentially Associated with Social Abilities across Neurodevelopmental Disorders (https://www.nature.com/articles/s41598-017-10821-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ 24 citations
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-017-10821-0)Citation details (/informatics/read/publications/pmid-28912494-5636a8e4.html)
+
+ Interaction effect of oxytocin receptor (OXTR) rs53576 genotype and maternal postpartum depression on child behavioural problems (https://www.nature.com/articles/s41598-019-44175-6)
+
+ Scientific Reports (Nature Portfolio)
+
+ 7 citations
+
+ “The results revealed a significant effect in the interaction between OXTR rs53576 genotype and maternal postpartum depression on externalising problems in children with AA genotype ( β = 0.136, 95% CI 0.032 to 0.240), but not in those with GG/GA genotype.”
+
+“This indicates that an interaction of vulnerable genotypes (i.e., A allele of OXTR rs53576) with an environmental burden (i.e. maternal postpartum depression) may be one of the potential elements that predisposes the infant to developing behavioural problems early in life.”
+
+“Hence, special attention needs to be paid to children exposed to environmental risks such as maternal postpartum depression, to facilitate the provision of appropriate care.”
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-019-44175-6)Citation details (/informatics/read/publications/src-f509442c9ca1-c701062f.html)
+
+ A common variant in OXTR rs53576 impacts topological patterns of brain functional networks (https://link.springer.com/article/10.1007/s00787-019-01414-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European child & adolescent psychiatry · 2020
+
+ 3 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s00787-019-01414-5)Citation details (/informatics/read/publications/pmid-31587084-6fecc6b1.html)
+
+ A common oxytocin receptor gene (OXTR)polymorphism modulates intranasal oxytocin effects on the neural response to social cooperation in humans (https://pmc.ncbi.nlm.nih.gov/articles/PMC4560652/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Genes, brain, and behavior · 2015
+
+ 84 citations
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4560652/)Citation details (/informatics/read/publications/pmid-26178189-3bc193ed.html)
+
+ Polymorphisms of two loci at the oxytocin receptor gene in populations of Africa, Asia and South Europe (https://pmc.ncbi.nlm.nih.gov/articles/PMC4704389/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BMC genetics · 2016
+
+ 26 citations
+
+ “It is hypothesized on the base of spatial distribution of the evolutionary novel A alleles of the both OXTR gene loci, that the spread of alleles of rs22542298 and rs53376 SNPs may be associated to some extant with manipulation of parental investment in humans.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4704389/)Citation details (/informatics/read/publications/pmid-26738630-d19ea958.html)
+
+ Association of Oxytocin Receptor Gene (OXTR) rs53576 Polymorphism with Sociality: A Meta-Analysis (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0131820) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2015
+
+ Meta-Analysis · 138 citations
+
+ “In conclusion, genetic variation in the rs53576 influences general sociality, which further implies that it is worthy to systematically examine whether the rs53576 is a valid genetic marker for socially related psychiatric disorders.”
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0131820)Citation details (/informatics/read/publications/pmid-26121678-ba07dc11.html)
+
+ OXTR rs53576 polymorphism impacts interpersonal adaptability: Dispositional forgiveness as a mediator (https://doi.org/10.1016/j.psyneuen.2018.12.240) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2019
+
+ 4 citations
+
+ “The findings highlight the influences of the OXTR gene on adaptive interpersonal interactions, especially when individuals face changing social situations.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2018.12.240)Citation details (/informatics/read/publications/pmid-30605805-f91d13fa.html)
+
+ Examining the link between emotional childhood abuse and social relationships in midlife: The moderating role of the oxytocin receptor gene (https://doi.org/10.1016/j.chiabu.2019.104151) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Child abuse & neglect · 2019
+
+ 5 citations
+
+ “Overall, genetic variations of OXTR rs53576 may be an important candidate in understanding the development of social functioning within the context of emotional childhood abuse.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.chiabu.2019.104151)Citation details (/informatics/read/publications/pmid-31521905-c17563f1.html)
+
+ rs1042778 (https://web.archive.org/web/20210923024331/https://selfdecode.com/snp/rs1042778/)
+
+ Self Decode
+
+ Read archived publication ↗ (https://web.archive.org/web/20210923024331/https://selfdecode.com/snp/rs1042778/)Citation details (/informatics/read/publications/src-e1a6ed6a974c-48f8d366.html)
+
+ rs2254298 (https://selfdecode.com/en/snp/rs2254298/)
+
+ Self Decode
+
+ Read publication ↗ (https://selfdecode.com/en/snp/rs2254298/)Citation details (/informatics/read/publications/src-312a65e2c0be-1836cbaf.html)
+
+ rs53576 (https://selfdecode.com/en/snp/rs53576/)
+
+ Self Decode
+
+ Read publication ↗ (https://selfdecode.com/en/snp/rs53576/)Citation details (/informatics/read/publications/src-d4f0ad936eca-22a02638.html)
+
+ rs53576 (https://web.archive.org/web/20261010170906/https://www.snpedia.com/index.php/Rs53576)
+
+ SNPedia
+
+ Read archived publication ↗ (https://web.archive.org/web/20261010170906/https://www.snpedia.com/index.php/Rs53576)Citation details (/informatics/read/publications/src-6524a07918e6-5a698146.html)
+
+ rs2254298 (https://bots.snpedia.com/index.php/Rs2254298)
+
+ SNPedia
+
+ Read publication ↗ (https://bots.snpedia.com/index.php/Rs2254298)Citation details (/informatics/read/publications/src-70737632f875-55491fd5.html)
+
+ rs1042778 (https://bots.snpedia.com/index.php/Rs1042778)
+
+ SNPedia
+
+ Read publication ↗ (https://bots.snpedia.com/index.php/Rs1042778)Citation details (/informatics/read/publications/src-2e5b03d555b3-2f15eb78.html)
+
+Oxytocin, empathy and intergroup relationships
+
+Trust FactorSubchapter Trust Factor: 3 of 3
+
+11 papers
+
+ Oxytocin Enhances Amygdala-Dependent, Socially Reinforced Learning and Emotional Empathy in Humans (https://doi.org/10.1523/jneurosci.5538-09.2010) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The Journal of Neuroscience
+
+ randomised controlled trial, double blind · 832 citations
+
+ “Overall these findings provide the first demonstration that OT can facilitate amygdala-dependent, socially reinforced learning and emotional empathy in men.’
+
+ Read publication ↗ (https://doi.org/10.1523/jneurosci.5538-09.2010)Citation details (/informatics/read/publications/src-ef07290a540d-61a8d776.html)
+
+ Does intranasal oxytocin promote prosocial behavior to an excluded fellow player? A randomized-controlled trial with Cyberball (https://doi.org/10.1016/j.psyneuen.2012.12.023) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Psychoneuroendocrinology · 2013
+
+ randomized-controlled trial with Cyberball · 115 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2012.12.023)Citation details (/informatics/read/publications/pmid-23352229-0ecea9e0.html)
+
+ Genetic modulation of oxytocin sensitivity: a pharmacogenetic approach (https://www.nature.com/articles/tp2015163) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Translational Psychiatry (Nature Portfolio)
+
+ randomised controlled trial, double blind · 67 citations
+
+ Read publication ↗ (https://www.nature.com/articles/tp2015163)Citation details (/informatics/read/publications/src-d5dc29829a02-9fcc8726.html)
+
+ Giving peace a chance: Oxytocin increases empathy to pain in the context of the Israeli–Palestinian conflict (https://doi.org/10.1016/j.psyneuen.2013.09.015) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Psychoneuroendocrinology · 2013
+
+ randomised controlled trial, double blind · 105 citations
+
+ “Israeli Jewish participants were asked to report their empathy to the pain of in-group (Jewish), neutral out-group (European), and adversary out-group (Palestinian) members.
+
+“Oxytocin remarkably increased empathy to the pain of Palestinians, attenuating the effect of in-group empathy bias observed under the placebo condition.”
+
+“This effect, we argue, is driven by the general role of oxytocin in increasing the salience of social agents which, in turn, may interfere with processes pertaining to derogation of out-group members during intractable conflicts.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2013.09.015)Citation details (/informatics/read/publications/pmid-24099859-8e5d1925.html)
+
+ Effects of intranasal oxytocin administration on empathy and approach motivation in women with borderline personality disorder: a randomized controlled trial (https://www.nature.com/articles/s41398-019-0658-4) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Translational Psychiatry (Nature Portfolio)
+
+ randomised controlled trial · 10 citations
+
+ “The present study demonstrates for the first time that a single dose of OT given intranasally improves affective empathy and approach motivation in women with BPD.”
+
+ Read publication ↗ (https://www.nature.com/articles/s41398-019-0658-4)Citation details (/informatics/read/publications/src-ebacdf327973-e957eb57.html)
+
+ Intranasal Oxytocin to Prevent Posttraumatic Stress Disorder Symptoms: A Randomized Controlled Trial in Emergency Department Patients (https://doi.org/10.1016/j.biopsych.2016.11.012) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Biological psychiatry · 2017
+
+ randomised controlled trial · 86 citations
+
+ “participants with high acute clinician-rated PTSD symptom severity did show beneficial effects of oxytocin. Although replication is warranted, these findings suggest that oxytocin administration is a promising preventive intervention for PTSD for individuals with high acute PTSD symptoms.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsych.2016.11.012)Citation details (/informatics/read/publications/pmid-28087128-12236ddf.html)
+
+ A pilot six-week randomized controlled trial of oxytocin on social cognition and social skills in schizophrenia (https://doi.org/10.1016/j.schres.2014.04.009) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Schizophrenia research · 2014
+
+ randomised controlled trial · 82 citations
+
+ “Results showed within group improvements in fear recognition, perspective taking, and a reduction in negative symptoms in the oxytocin group. These preliminary findings indicate oxytocin treatment may help improve certain components of functioning in schizophrenia.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.schres.2014.04.009)Citation details (/informatics/read/publications/pmid-24799299-ba396c5a.html)
+
+ Oxytocin Conditions Intergroup Relations Through Upregulated In-Group Empathy, Cooperation, Conformity, and Defense (https://doi.org/10.1016/j.biopsych.2015.03.020)
+
+ Biological Psychiatry
+
+ 224 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsych.2015.03.020)Citation details (/informatics/read/publications/src-867f6d0519f0-fe09a6aa.html)
+
+ Oxytocin Enhancement of Emotional Empathy: Generalization Across Cultures and Effects on Amygdala Activity (https://www.frontiersin.org/articles/10.3389/fnins.2018.00512/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Neuroscience · 2018
+
+ 33 citations
+
+ “Overall, our findings provide further support for the role of OXT in facilitating emotional empathy and demonstrate that effects are independent of culture and sex and involve modulatory effects on the amygdala and its interactions with other key empathy regions.”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fnins.2018.00512/full)Citation details (/informatics/read/publications/pmid-30108475-fff058c7.html)
+
+ Oxytocin increases attention to the eyes and selectively enhances self-reported affective empathy for fear (https://doi.org/10.1016/j.neuropsychologia.2017.10.019) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Neuropsychologia · 2017
+
+ 23 citations
+
+ “OXT selectively enhanced affective empathy for fear”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuropsychologia.2017.10.019)Citation details (/informatics/read/publications/pmid-29055680-4ed2dfe0.html)
+
+ Oxytocin Increases Generosity in Humans (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001128) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2007
+
+ 1,036 citations
+
+ “We have shown that OT raised generosity in the UG by 80% over placebo”
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001128)Citation details (/informatics/read/publications/pmid-17987115-c9d45a8b.html)
+
+← Brain entrainment, music and mental health in at-risk communities (/informatics/research/?collection=sound&chapter=5)AI Guided Recommendations → (/informatics/research/?collection=sound&chapter=7)

@@ -1,0 +1,61 @@
+A pilot study of the feasibility and preliminary outcomes of sequential TF-CBT and EMDR online group therapy for adult women with histories of childhood sexual abuse.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-vision-42529059-ed030cb6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A pilot study of the feasibility and preliminary outcomes of sequential TF-CBT and EMDR online group therapy for adult women with histories of childhood sexual abuse. (https://doi.org/10.3389/fpsyg.2026.1872104) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Related trauma population · transfer to domestic and family violence populations is not established.
+
+Frontiers in Psychology · 2026
+
+ Pilot randomized sequence study; completer analysis
+
+ Study summary
+
+Most statistical tests were nonsignificant; descriptive gains among nine completers do not establish efficacy.
+
+71% attrition, tiny sequence groups and no long-term follow-up; not independent replication of the 2024 report.
+
+ Study methods and measurements
+
+Evidence
+
+Pilot randomized sequence study; completer analysis
+
+Intervention
+
+Sequential EMDR G-TEP and TF-CBT Sixteen sessions across two eight-week phases.
+
+Comparison
+
+Reverse treatment sequence; no untreated control.
+
+Participants
+
+9 of 31 eligible recruits completed both phases (5 EMDR→CBT, 4 CBT→EMDR).
+
+Measurement
+
+Feasibility/retention; Symptoms and life satisfaction
+
+Timing
+
+end of sixteen-week sequence; end of sequence
+
+Trial
+
+NCT04813224
+
+Related adult childhood-abuse evidence with explicit family-violence exposure in part of the cohort. Family violence is documented for part of the cohort, but not a whole-sample adult-IPV effect; no ongoing-violence outcome.
+
+Study design and blinding
+
+Full text reports randomized sequence assignment; same family as the 2024 trial.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42529059/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2026.1872104) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416442/fullTextXML) · Study source 4 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1872104)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2026.1872104)Citation details (/informatics/read/publications/dv-vision-42529059-ed030cb6.html)

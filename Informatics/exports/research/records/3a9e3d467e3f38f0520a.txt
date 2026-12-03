@@ -1,0 +1,37 @@
+DNA methylation changes in association with trauma-focused psychotherapy efficacy in treatment-resistant depression patients: a prospective longitudinal study.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38362742-3a9e3d46.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+DNA methylation changes in association with trauma-focused psychotherapy efficacy in treatment-resistant depression patients: a prospective longitudinal study. (https://pmc.ncbi.nlm.nih.gov/articles/PMC10878335/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of psychotraumatology · 2024
+
+ Exploratory DNA-methylation study · 26 citations
+
+ Study summary
+
+Blood DNA methylation was studied in 30 people with treatment-resistant depression receiving EMDR (18) or trauma-focused CBT (12). Differentially methylated regions included inflammation-related genes and pathways.
+
+Small treatment groups and concurrent usual care limit attribution. DNA methylation is a separate measurement from RNA expression.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+LTA, GFI1, S100A8, TNF
+
+Small treatment groups and concurrent usual care limit attribution. DNA methylation is a separate measurement from RNA expression.
+
+Study design and blinding
+
+Molecular or biomarker analysis with combined trauma-focused treatment exposure. No independently verified single- or double-blind randomized molecular comparison is assigned.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38362742/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2024.2314913)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10878335/)Citation details (/informatics/read/publications/pmid-38362742-3a9e3d46.html)

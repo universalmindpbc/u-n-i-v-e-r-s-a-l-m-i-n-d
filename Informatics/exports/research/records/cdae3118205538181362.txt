@@ -1,0 +1,27 @@
+Genome-wide differentially methylated genes associated with posttraumatic stress disorder and longitudinal change in methylation in rape survivors
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dock2-nothling2021-cdae3118.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Genome-wide differentially methylated genes associated with posttraumatic stress disorder and longitudinal change in methylation in rape survivors (https://doi.org/10.1038/s41398-021-01608-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2021
+
+ Discovery EWAS in 48 women; targeted longitudinal analyses in 96 participants
+
+ Study summary
+
+This study extends PTSD methylation research to rape survivors and evaluates longitudinal changes in BRSK2 and ADCYAP1.
+
+The highlighted findings concern other genes. This supplies population and longitudinal-method context, not a new DOCK2 result. Several targeted associations did not remain significant in adjusted models. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Discovery EWAS in 48 women; targeted longitudinal analyses in 96 participants
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01608-z)Citation details (/informatics/read/publications/dock2-nothling2021-cdae3118.html)

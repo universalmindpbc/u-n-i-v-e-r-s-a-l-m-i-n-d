@@ -1,0 +1,37 @@
+Heart Rate Variability and Cognitive Bias Feedback Interventions to Prevent Post-deployment PTSD: Results from a Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-30020511-3750d26f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Heart Rate Variability and Cognitive Bias Feedback Interventions to Prevent Post-deployment PTSD: Results from a Randomized Controlled Trial (https://doi.org/10.1093/milmed/usy171) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Military Medicine · 2018
+
+ Randomised controlled study
+
+ Study summary
+
+A cluster-randomised National Guard study followed 342 soldiers. HRV feedback did not reduce post-deployment PTSD symptoms across the whole sample. The age-related signal favoured older participants.
+
+The on-site emWave games responded to HRV. The home prompt provided separate paced-breathing practice.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart-rate variability · Derived score · Proprietary score
+
+The on-site emWave games responded to HRV. The home prompt provided separate paced-breathing practice.
+
+Study design and blinding
+
+A cluster-randomised National Guard study followed 342 soldiers. HRV feedback did not reduce post-deployment PTSD symptoms across the whole sample. The age-related signal favoured older participants.
+
+Study source 1 ↗ (https://doi.org/10.1093/milmed/usy171)
+
+ Read publication ↗ (https://doi.org/10.1093/milmed/usy171)Citation details (/informatics/read/publications/pmid-30020511-3750d26f.html)

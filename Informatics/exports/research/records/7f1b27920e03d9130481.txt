@@ -1,0 +1,67 @@
+Adherence and efficacy outcomes in young Australians with suicidal ideation using a self-management app and digital engagement strategy compared with a sham app: a three-arm randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-39720610-7f1b2792.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Adherence and efficacy outcomes in young Australians with suicidal ideation using a self-management app and digital engagement strategy compared with a sham app: a three-arm randomised controlled trial. (https://doi.org/10.1016/j.eclinm.2024.102963) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+EClinicalMedicine · 2025
+
+ Randomized controlled trial report · verified double blind
+
+ Study summary
+
+Combined active arms reduced suicidal-ideation severity at 60 days (d=.48) and 120 days (d=.29), not 30 days. Extra engagement resources did not improve module completion or efficacy.
+
+Specific clinical app and selected English-speaking smartphone users; ideation reduction does not establish prevention of suicide or whole-lab benefit; engagement comparison may be distinguishable.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Strong age-specific evidence for a particular supported self-management tool and careful safety monitoring; informs referral-linked design rather than validating the lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute · Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-39720610. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · verified double blind
+
+Intervention
+
+Third-wave CBT skills app with/without digital engagement resources versus attention-matched sham; 30/60/120-day assessments
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+692; 230 LifeBuoy, 229 LifeBuoy plus engagement, 233 sham app
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+lifebuoy-replication-2024
+
+Strong age-specific evidence for a particular supported self-management tool and careful safety monitoring; informs referral-linked design rather than validating the lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Double-blind three-arm randomised controlled trial
+
+Masking: Computer blocks; both apps labelled LifeBuoy; participants unaware condition, all investigators including analyst masked. Verified participant and investigator masking for active-app versus sham comparison.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39720610/) · Study source 2 ↗ (https://doi.org/10.1016/j.eclinm.2024.102963) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11665678/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11665678/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.eclinm.2024.102963)
+
+ Read publication ↗ (https://doi.org/10.1016/j.eclinm.2024.102963)Citation details (/informatics/read/publications/youth-pmid-39720610-7f1b2792.html)

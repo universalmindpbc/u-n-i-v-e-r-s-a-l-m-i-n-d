@@ -1,0 +1,55 @@
+Randomized Controlled Trial: Cognitive-Narrative Therapy for IPV Victims.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-32755265-0d3b0f71.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Randomized Controlled Trial: Cognitive-Narrative Therapy for IPV Victims. (https://doi.org/10.1177/0886260520943719) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of interpersonal violence · 2022
+
+ Randomized controlled trial
+
+ Study summary
+
+No statistically significant between-group effects were found. Small favorable estimates on some symptoms coexist with an unfavorable total-CPTSD estimate.
+
+Only19 participants, abstract-only methods and unclear precision. The authors’ positive efficacy conclusion exceeds the reported nonsignificant comparisons.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Manualized cognitive-narrative therapy. Four sessions.
+
+Comparison
+
+Control condition; content unspecified in abstract.
+
+Participants
+
+See randomized and attrition fields; analyzed is model population when specified.
+
+Measurement
+
+Depression, PTSD, borderline and CPTSD dimensions; Total CPTSD
+
+Timing
+
+Follow-up timing not stated in abstract; Follow-up
+
+Psychological intervention with explicitly reported domestic/IPV exposure; mixed-cohort transfer is qualified where applicable. See population and limitations; not a population-wide recommendation.
+
+Study design and blinding
+
+Abstract describes19 women allocated between treatment and control in a randomized trial; sequence and concealment are unreported.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/32755265) · Study source 2 ↗ (https://api.crossref.org/works/10.1177/0886260520943719)
+
+ Read publication ↗ (https://doi.org/10.1177/0886260520943719)Citation details (/informatics/read/publications/dv-adult-therapy-32755265-0d3b0f71.html)

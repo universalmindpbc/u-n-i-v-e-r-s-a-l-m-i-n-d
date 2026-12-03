@@ -1,0 +1,59 @@
+Long-Term Effectiveness of Trauma-Focused Therapy for Intimate Partner Violence Against Women: Effects on Posttraumatic Symptoms and Revictimization.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-41065656-51b398eb.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Long-Term Effectiveness of Trauma-Focused Therapy for Intimate Partner Violence Against Women: Effects on Posttraumatic Symptoms and Revictimization. (https://doi.org/10.1177/08862605251372567) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of interpersonal violence · 2025
+
+ Randomized controlled trial
+
+ Study summary
+
+Symptoms and reported violence decreased over follow-up in both groups, with no significant group or time-by-group effects.
+
+45.05% dropout and no untreated long-term comparator; within-group reductions in revictimization do not establish a comparative preventive effect.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Trauma-focused CBT with or without positive-memory evocation. Not established from accessed source.
+
+Comparison
+
+Active CBT variant.
+
+Participants
+
+Follow-up of 91 randomized participants: CBT 41 and CBT-M+ 50; initial waitlist and later active-arm denominators differ.
+
+Measurement
+
+PTSD, anxiety, depression, self-esteem and impairment; Revictimization
+
+Timing
+
+3, 6 and 12 months; 12 months
+
+Trial
+
+ISRCTN73702156
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Follow-up of 91 randomized participants: CBT 41 and CBT-M+ 50; initial waitlist and later active-arm denominators differ.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41065656%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1177%2F08862605251372567)
+
+ Read publication ↗ (https://doi.org/10.1177/08862605251372567)Citation details (/informatics/read/publications/dv-adult-therapy-41065656-51b398eb.html)

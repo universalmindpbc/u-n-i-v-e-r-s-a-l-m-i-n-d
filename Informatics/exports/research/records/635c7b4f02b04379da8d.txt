@@ -1,0 +1,19 @@
+Quantum annealing versus classical machine learning applied to a simplified computational biology problem
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-32ff0961cd36-635c7b4f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantum annealing versus classical machine learning applied to a simplified computational biology problem (https://www.nature.com/articles/s41534-018-0060-8)
+
+ npj Quantum Information (Nature Portfolio)
+
+ 50 citations
+
+ “Transcription factors regulate gene expression, but how these proteins recognize and specifically bind to their DNA targets is still debated. Machine learning models are effective means to reveal interaction mechanisms. Here we studied the ability of a quantum machine learning approach to classify and rank binding affinities.”
+
+“Despite technological limitations, we find a slight advantage in classification performance and nearly equal ranking performance using the quantum annealer for these fairly small training data sets.”
+
+“Thus, we propose that quantum annealing might be an effective method to implement machine learning for certain computational biology problems.
+
+ Read publication ↗ (https://www.nature.com/articles/s41534-018-0060-8)Citation details (/informatics/read/publications/src-32ff0961cd36-635c7b4f.html)

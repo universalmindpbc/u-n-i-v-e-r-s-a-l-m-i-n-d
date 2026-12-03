@@ -1,0 +1,39 @@
+Effects on Mood and EEG States After Meditation in Augmented Reality With and Without Adjunctive Neurofeedback
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-a39047f11e858a-126d6fa8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effects on Mood and EEG States After Meditation in Augmented Reality With and Without Adjunctive Neurofeedback (https://doi.org/10.3389/frvir.2021.618381) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Frontiers in Virtual Reality · 2021
+
+ Randomised controlled study
+
+ Study summary
+
+Mood improved after both versions. Participants reported greater engagement with neurofeedback. The groups showed comparable mood and resting EEG changes.
+
+Frontal gamma asymmetry moved a glowing ball and determined when the AR story progressed.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG
+
+Frontal gamma asymmetry moved a glowing ball and determined when the AR story progressed.
+
+Study design and blinding
+
+Mood improved after both versions. Participants reported greater engagement with neurofeedback. The groups showed comparable mood and resting EEG changes.
+
+Masking: Participants were blinded to assignment to the two AR meditation conditions.
+
+Study source 1 ↗ (https://doi.org/10.3389/frvir.2021.618381)
+
+ Read publication ↗ (https://doi.org/10.3389/frvir.2021.618381)Citation details (/informatics/read/publications/lab-a39047f11e858a-126d6fa8.html)

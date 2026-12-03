@@ -1,0 +1,45 @@
+The effect of music performance on the transcriptome of professional musicians
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-25806429-04a1420a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effect of music performance on the transcriptome of professional musicians (https://www.nature.com/articles/srep09506) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2015
+
+ Controlled, non-randomized transcriptome study · 49 citations
+
+ Study summary
+
+Whole-blood gene expression changed after a two-hour concert performed by professional musicians. Genes including SNCA, FOS and DUSP1 contributed to the reported response, with enrichment of pathways related to neuronal activity and plasticity.
+
+Ten performers were compared with ten music-free controls. Blood transcription does not directly measure gene expression in the brain, and allocation was not randomized.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+10 professional performers and 10 controls
+
+Measurement
+
+Whole-blood transcriptome before and after two hours
+
+Genes measured
+
+SNCA, FOS, DUSP1
+
+Ten performers were compared with ten music-free controls. Blood transcription does not directly measure gene expression in the brain, and allocation was not randomized.
+
+Study design and blinding
+
+Controlled, non-randomized transcriptome study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep09506) · Study source 2 ↗ (https://doi.org/10.1038/srep09506) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5380155/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/25806429/)
+
+ Read publication ↗ (https://www.nature.com/articles/srep09506)Citation details (/informatics/read/publications/pmid-25806429-04a1420a.html)

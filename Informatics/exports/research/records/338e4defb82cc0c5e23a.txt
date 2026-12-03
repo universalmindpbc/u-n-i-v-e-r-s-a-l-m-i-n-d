@@ -1,0 +1,31 @@
+Interleukin 6 as a Treatment Target for Depression: A Proof-of-Concept Randomized Clinical Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42160062-338e4def.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Interleukin 6 as a Treatment Target for Depression: A Proof-of-Concept Randomized Clinical Trial. (https://pubmed.ncbi.nlm.nih.gov/42160062/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ JAMA psychiatry · 2026
+
+ Randomized placebo-controlled trial
+
+ Study summary
+
+A single tocilizumab infusion produced no statistically significant improvement in the primary day-14 somatic depression outcome (adjusted difference −0.12; 95% CI −2.51 to 2.28). Later symptom trends favouring treatment are hypothesis-generating. Baseline CRP, not IL-6, tracked improvement.
+
+Small inflammation-enriched proof-of-concept trial; four-week follow-up. Descriptive response and remission rates do not establish efficacy. Access: Abstract and selected full-text passages reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized placebo-controlled trial
+
+Participants
+
+30 randomized; 29 infused and followed
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42160062/)Citation details (/informatics/read/publications/pmid-42160062-338e4def.html)

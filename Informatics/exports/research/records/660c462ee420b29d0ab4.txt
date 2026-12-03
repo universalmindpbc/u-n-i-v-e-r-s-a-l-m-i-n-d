@@ -1,0 +1,27 @@
+System for simultaneously assessing psychological safety in real time and associated methods
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-patent-us20230128051a1-660c462e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+System for simultaneously assessing psychological safety in real time and associated methods (https://patents.google.com/patent/US20230128051A1/en)
+
+ Patent document
+
+ Study summary
+
+Public patent identifier resolved; the bibliography description and assignee require comparison with the patent record.
+
+A patent citation is an engineering or invention disclosure. Its inclusion does not establish experimental performance, clinical validity or current legal status.
+
+ Bibliography provenance · PAT-3
+
+PAT-3 · Patent identifier resolvedPatent document · No legal-status, novelty or claim-scope opinion
+
+The public record lists Immersion Neuroscience Inc as original assignee. The bibliography attribution also names Zak and DARPA; those labels are retained as source wording, not formal assignee metadata.
+
+Original bibliography wording · not independently appraisedUS20230128051A1 · Zak / DARPA / Immersion · Oxytocin inference via heart rate
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://patents.google.com/patent/US20230128051A1/en)
+
+ Read publication ↗ (https://patents.google.com/patent/US20230128051A1/en)Citation details (/informatics/read/publications/hsi-patent-us20230128051a1-660c462e.html)

@@ -1,0 +1,115 @@
+Geometry of vision
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/vision/6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vision · CHAPTER 06
+
+Geometry of vision
+
+Trust FactorChapter Trust Factor: 1 of 33 papers
+
+Retinal mosaics, cortical maps and visual space
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+ The photoreceptor mosaic (https://www.nature.com/articles/eye1998142) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Eye (Nature Portfolio) · 1998
+
+ Anatomical review of the human retinal photoreceptor mosaic · 79 citations
+
+ Study summary
+
+Ahnelt describes how human rods and cones are distributed across the retina. Cone packing is especially dense near the fovea; different cone populations have different arrangements. This provides biological context for exploring local packing and sampling geometry in Vision Atlas.
+
+The review does not demonstrate a universal perfect hexagonal retina, tetrahedral visual processing, or a Fibonacci mechanism. It is anatomical evidence, not an EMDR treatment trial or a quantum-stability experiment.
+
+ Study methods and measurements
+
+Evidence
+
+Anatomical review of the human retinal photoreceptor mosaic
+
+Measurement
+
+Spatial sampling by retinal photoreceptor populations.
+
+Compare the Atlas geometry with measured local packing, density and irregularity; retain the differences between retinal regions.
+
+Study design and blinding
+
+Anatomical review of the human retinal photoreceptor mosaic. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/eye1998142) · Study source 2 ↗ (https://doi.org/10.1038/eye.1998.142) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/9775214/)
+
+ Read publication ↗ (https://www.nature.com/articles/eye1998142)Citation details (/informatics/read/publications/vision-photoreceptor-mosaic-1998-4472eda0.html)
+
+ Retinal origin of orientation maps in visual cortex (https://www.nature.com/articles/nn.2824) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2011
+
+ Computational model with comparative visual-cortex observations · 151 citations
+
+ Study summary
+
+Paik and Ringach propose that interference between regularly spaced ON- and OFF-centre retinal ganglion-cell mosaics helps form orientation maps in visual cortex. Their model predicts hexagonal organisation of orientation-domain centres, with supporting patterns reported in four mammalian species.
+
+This is a proposed developmental mechanism with supporting observations. It does not establish that all visual cortex follows this model, that humans prefer hexagons, or that retinal geometry stabilises quantum information.
+
+ Study methods and measurements
+
+Evidence
+
+Computational model with comparative visual-cortex observations
+
+Measurement
+
+Moiré interference between two spatial mosaics.
+
+Test whether similar interference mathematics generates useful candidate patterns in the Atlas, then evaluate each physical system separately.
+
+Study design and blinding
+
+Computational model with comparative visual-cortex observations. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.2824) · Study source 2 ↗ (https://doi.org/10.1038/nn.2824) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/21623365/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3196663/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.2824)Citation details (/informatics/read/publications/vision-retinal-orientation-2011-d0c75d5c.html)
+
+ Hexadirectional coding of visual space in human entorhinal cortex (https://www.nature.com/articles/s41593-017-0050-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2018
+
+ Human fMRI during controlled visual tracking · 196 citations
+
+ Study summary
+
+Nau and colleagues found a sixfold directional pattern in human entorhinal-cortex activity during a visual tracking task. The result supports a grid-like representation of visual space and gives Vision Atlas a measured example of sixfold organisation in brain activity.
+
+An fMRI population signal is not a direct image of individual grid cells or proof of a tetrahedral eye mechanism. This study does not test Fibonacci sequences, EMDR outcomes, or quantum error correction.
+
+ Study methods and measurements
+
+Evidence
+
+Human fMRI during controlled visual tracking
+
+Measurement
+
+Sixfold rotational modulation of a population-level neural signal with gaze direction.
+
+Use explicit rotational-symmetry tests with competing periodicities and independent data, rather than judging a pattern by visual resemblance.
+
+Study design and blinding
+
+Human fMRI during controlled visual tracking. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41593-017-0050-8) · Study source 2 ↗ (https://doi.org/10.1038/s41593-017-0050-8) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/29311746/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41593-017-0050-8)Citation details (/informatics/read/publications/vision-hexadirectional-2018-72d41190.html)
+
+← Bilateral stimulation and neural mechanisms (/informatics/research/?collection=vision&chapter=5)AI Guided Recommendations → (/informatics/research/?collection=vision&chapter=7)

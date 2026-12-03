@@ -1,0 +1,29 @@
+Intracellular coenzymes as natural biomarkers for metabolic activities and mitochondrial anomalies.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-d472a890e03c1b-9cef558d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Intracellular coenzymes as natural biomarkers for metabolic activities and mitochondrial anomalies. (https://pubmed.ncbi.nlm.nih.gov/20406068/)
+
+ Biomarkers in medicine · 2010
+
+ Review
+
+ Study summary
+
+Reference associated with Systems Biology Framework for Fractal Autofluorescence.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-169
+
+NPL-169 · Metadata matchedReview · Not independently appraised
+
+A supplied identifier resolved to another title; the accepted record was matched separately by title.
+
+Original bibliography wording · not independently appraisedHeikal AA (2010). "Intracellular coenzymes as natural biomarkers for metabolic activities and mitochondrial anomalies." Biomarkers in Medicine 4(2):241–263 (PMC 2924670) — NADPH autofluorescence as "bellwether" of intracellular redox states; directly couples metabolic activity to optical emission intensity
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Intracellular+coenzymes+as+natural+biomarkers+for+metabolic+activities+and+mitochondrial+anomalies%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20406068/)Citation details (/informatics/read/publications/hsi-d472a890e03c1b-9cef558d.html)

@@ -1,0 +1,37 @@
+Designing and Utilizing Biofeedback Games for Emotion Regulation
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-ed18aa841e540e-8e7f6f12.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Designing and Utilizing Biofeedback Games for Emotion Regulation (https://doi.org/10.1145/2851581.2892521)
+
+ Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems · 2016
+
+ Participant study
+
+ Study summary
+
+Forty-seven participants aged 18–24 played Nevermind, which estimated arousal from beat-to-beat variability. This observational study documents use in the target age band. Therapeutic efficacy remains open.
+
+In Nevermind, the game estimated arousal from beat-to-beat variability. The report also illustrates heart-rate recordings separately.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart-rate variability · Derived score
+
+In Nevermind, the game estimated arousal from beat-to-beat variability. The report also illustrates heart-rate recordings separately.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1145/2851581.2892521)
+
+ Read publication ↗ (https://doi.org/10.1145/2851581.2892521)Citation details (/informatics/read/publications/lab-ed18aa841e540e-8e7f6f12.html)

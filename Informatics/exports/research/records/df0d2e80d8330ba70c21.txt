@@ -1,0 +1,37 @@
+Integrating Cognitive Behavioral Therapy and Heart Rate Variability Biofeedback in Virtual Reality, Augmented Reality, and Mixed Reality as a Mental Health Intervention
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-20e62d6bf5f3f4-df0d2e80.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Integrating Cognitive Behavioral Therapy and Heart Rate Variability Biofeedback in Virtual Reality, Augmented Reality, and Mixed Reality as a Mental Health Intervention (https://doi.org/10.1109/VRW62533.2024.00394)
+
+ 2024 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW) · 2024
+
+ Methods verification incomplete
+
+ Study summary
+
+A workshop demonstration combines CBT and simulated HRV feedback in VR, AR and mixed reality. Controlled outcomes were proposed for evaluation.
+
+The workshop abstract describes simulated HRV feedback and a planned comparison. Live sensing in participants is unverified.
+
+ Study methods and measurements
+
+Evidence
+
+Signal or implementation unclear
+
+Measurement
+
+Signal or implementation unclear
+
+The workshop abstract describes simulated HRV feedback and a planned comparison. Live sensing in participants is unverified.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1109/VRW62533.2024.00394)
+
+ Read publication ↗ (https://doi.org/10.1109/VRW62533.2024.00394)Citation details (/informatics/read/publications/lab-20e62d6bf5f3f4-df0d2e80.html)

@@ -1,0 +1,25 @@
+Oxytocin pathway gene networks in the human brain
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-30737392-cb9ee6a7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin pathway gene networks in the human brain (https://www.nature.com/articles/s41467-019-08503-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2019
+
+ Human post-mortem expression mapping and co-expression analysis · 76 citations
+
+ “Three oxytocin signaling genes have been frequently implicated in human social behavior: OXT (structural gene for oxytocin), OXTR (oxytocin receptor), and CD38 (oxytocin secretion).”
+
+“Expression of the three selected oxytocin pathway genes was enriched in subcortical and olfactory regions and there was high co-expression with several dopaminergic and muscarinic acetylcholine genes, reflecting an anatomical basis for critical gene pathway interactions.”
+
+“The oxytocin signaling system may interact with dopaminergic and muscarinic acetylcholine signaling to modulate cognitive state processes involved in complex human behaviors.”
+
+ Study summary
+
+Human brain expression maps showed regional enrichment of oxytocin-pathway transcripts and co-expression with dopaminergic and muscarinic acetylcholine genes. The study provides anatomical context for an OXTR-centred research programme.
+
+Spatial co-expression is an association. This study did not test sound, vision or language interventions, Fibonacci-derived features, or causal interactions across the proposed target network.
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-019-08503-8)Citation details (/informatics/read/publications/pmid-30737392-cb9ee6a7.html)

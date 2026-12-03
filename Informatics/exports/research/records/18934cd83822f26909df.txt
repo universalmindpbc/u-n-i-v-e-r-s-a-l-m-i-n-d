@@ -1,0 +1,31 @@
+Role of inflammation in depression and anxiety: Tests for disorder specificity, linearity and potential causality of association in the UK Biobank.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-34505025-18934cd8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Role of inflammation in depression and anxiety: Tests for disorder specificity, linearity and potential causality of association in the UK Biobank. (https://pubmed.ncbi.nlm.nih.gov/34505025/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ EClinicalMedicine · 2021
+
+ Cohort and Mendelian-randomization analysis
+
+ Study summary
+
+Observed inflammation associations were stronger for depression than anxiety. Genetic analyses supported higher IL-6 pathway activity as a depression risk factor, with a divergent CRP direction.
+
+Genetic instruments represent lifelong pathway differences, not short-term drug effects. Pleiotropy, ancestry and instrument interpretation constrain causal claims. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Cohort and Mendelian-randomization analysis
+
+Participants
+
+Up to 144890 UK Biobank participants
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/34505025/)Citation details (/informatics/read/publications/pmid-34505025-18934cd8.html)

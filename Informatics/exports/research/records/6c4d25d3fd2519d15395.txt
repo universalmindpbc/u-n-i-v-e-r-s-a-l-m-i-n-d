@@ -1,0 +1,55 @@
+Comparison of Adding Treatment of PTSD During and After Shelter Stay to Standard Care in Residents of Battered Women's Shelters: Results of a Randomized Clinical Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-27459503-6c4d25d3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Comparison of Adding Treatment of PTSD During and After Shelter Stay to Standard Care in Residents of Battered Women's Shelters: Results of a Randomized Clinical Trial. (https://doi.org/10.1002/jts.22117) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of traumatic stress · 2016
+
+ Randomized controlled trial
+
+ Study summary
+
+HOPE improved PTSD trajectories, but did not reduce future IPV relative to standard services. Depression p=.052 is not treated as statistically significant.
+
+Small Phase I trial; no attention-matched comparator and restricted eligibility limit transfer. This is a separate 60-person trial from the earlier 70-person shelter-only study.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Expanded HOPE plus standard shelter services. Up to 16 sessions continuing for three months after shelter.
+
+Comparison
+
+Standard shelter services alone.
+
+Participants
+
+Urn randomization assigned 30 participants per arm; methods describe stratification.
+
+Measurement
+
+PTSD; Future IPV
+
+Timing
+
+1 week, 3 and 6 months after treatment; Across follow-up
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Urn randomization assigned 30 participants per arm; methods describe stratification.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27459503%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1002%2Fjts.22117) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5012294/)
+
+ Read publication ↗ (https://doi.org/10.1002/jts.22117)Citation details (/informatics/read/publications/dv-adult-therapy-27459503-6c4d25d3.html)

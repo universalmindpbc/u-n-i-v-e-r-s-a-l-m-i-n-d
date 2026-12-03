@@ -1,0 +1,31 @@
+Study On Impact of Sound Frequency on Human Well Being Using Randomized Block Design
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-unhale2023-af4ea401.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Study On Impact of Sound Frequency on Human Well Being Using Randomized Block Design (https://doi.org/10.53555/jaz.v44iS8.3467) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Advanced Zoology · 2023
+
+ Reported randomized block experiment; RCT eligibility unresolved
+
+ Study summary
+
+The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.
+
+The allocation and repeated-exposure structure are unclear; group sizes, sequence concealment and frequency-specific heart-rate comparisons are not adequately reported. A pooled change cannot identify the effect of 528 Hz. Randomized block design is a randomization method, but the reporting is insufficient to confirm a qualifying controlled trial here.
+
+ Study methods and measurements
+
+Trial
+
+10.53555/jaz.v44iS8.3467
+
+Study design and blinding
+
+The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.
+
+Study source 1 ↗ (https://doi.org/10.53555/jaz.v44iS8.3467) · Study source 2 ↗ (https://jazindia.com/index.php/jaz/article/download/3467/2917/5261)
+
+ Read publication ↗ (https://doi.org/10.53555/jaz.v44iS8.3467)Citation details (/informatics/read/publications/sound528-unhale2023-af4ea401.html)

@@ -1,0 +1,19 @@
+Photobiomodulation at 660 nm promotes collagen synthesis via downregulation of HIF-1α expression without photodamage in human scleral fibroblasts in vitro in a hypoxic environment
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37074407-adff2a18.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Photobiomodulation at 660 nm promotes collagen synthesis via downregulation of HIF-1α expression without photodamage in human scleral fibroblasts in vitro in a hypoxic environment (https://doi.org/10.1007/s00417-023-06066-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie · 2023
+
+ Human scleral fibroblast experiment in vitro
+
+ Study summary
+
+In hypoxic human scleral fibroblasts, 660 nm photobiomodulation increased collagen and reduced HIF-1α protein. HIF-1α overexpression attenuated the response.
+
+The reported assays concern protein and cellular responses, not clinical myopia outcomes or direct COL1A1 RNA quantification.
+
+ Read publication ↗ (https://doi.org/10.1007/s00417-023-06066-5)Citation details (/informatics/read/publications/pmid-37074407-adff2a18.html)

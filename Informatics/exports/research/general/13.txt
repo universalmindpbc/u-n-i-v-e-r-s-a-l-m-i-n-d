@@ -1,0 +1,1171 @@
+Oxytocin, OXTR and IL-6
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/13.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 13
+
+Oxytocin, OXTR and IL-6
+
+Trust FactorChapter Trust Factor: 3 of 342 sources
+
+Oxytocin acts through OXTR, the oxytocin receptor. This chapter examines how that signalling pathway affects interleukin-6 (IL-6) and other inflammation markers, from cell experiments to animal models and human studies.
+
+The 42-source review includes positive, null and opposite-direction results. Effects vary by tissue, dose and experimental setting. Human findings are emerging and mixed; a lasting anti-inflammatory treatment benefit is not established.
+
+How oxytocin and OXTR affect IL-6: what the studies show
+
+The three summaries below all concern oxytocin or its receptor, OXTR, and their effects on inflammation. They describe different kinds of experiments, not three stages of a proven treatment.
+
+Laboratory cell studies
+
+Oxytocin reduced IL-6 release and other inflammation signals in some cell experiments. Several studies tested whether these effects depended on OXTR or related signalling pathways.
+
+Other experiments found no reduction. Responses also differed by tissue: pregnancy-related tissues sometimes showed increased inflammation.
+
+Animal studies
+
+Oxytocin or OXTR-related interventions reduced inflammatory signals and improved some tissue or behavioural outcomes in several animal models.
+
+Animal disease models, doses and biology differ from human conditions. These results do not establish a treatment benefit in people.
+
+Human studies
+
+Human studies report some short-term inflammation effects, alongside null findings and increases in IL-6. The findings are promising, but mixed.
+
+The evidence does not yet establish a lasting anti-inflammatory treatment effect or show that an OXTR-based intervention improves mental illness by lowering IL-6.
+
+The detailed studies and their limitations follow below.
+
+Complete source register · JSON (/informatics/library-data/oxtr-il6-research-register.json)Source index · CSV (/informatics/library-data/oxtr-il6-research-register.csv)Read or print the complete chapter (/informatics/read/oxtr-il6/index.html)
+
+Related chapter: IL-6 and mental health (/informatics/research/?collection=general&chapter=14)
+
+In a dish: strong mechanisms, defined boundaries
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+Human-derived cells provide direct mechanistic evidence, but results depend on cell type and experimental conditions.
+
+The clearest early result is direct suppression of IL-6 release in selected macrophage and vascular-cell systems. Follow-up work places OXTR inside an inflammation-sensitive feedback loop: inflammatory activation can increase receptor availability, after which oxytocin can alter the response. This is biologically persuasive within those systems; it is not evidence that every human immune cell responds in the same way.Szeto A 2008 (/informatics/read/publications/pmid-18940936-dceccd14.html) · Szeto A 2017 (/informatics/read/publications/pmid-28049625-ab33a9b7.html)
+
+The negative donor-cell study is essential to the interpretation. A result in THP-1-derived macrophages does not automatically reproduce in freshly isolated monocytes or differently prepared macrophages. Receptor abundance, differentiation state, donor characteristics, challenge strength, pretreatment and sampling time can all matter. Independent replication across donors and laboratories is more informative than counting several outputs from one cell line as separate confirmations.Ross KM 2013 (/informatics/read/publications/pmid-23899661-bbd961df.html) · Szeto A 2017 (/informatics/read/publications/pmid-28049625-ab33a9b7.html)
+
+Oxytocin is not a universal suppressor of NF-κB or ERK. NF-κB helps induce OXTR in activated macrophages, while ERK participates in oxytocin signalling and fibroblast protection. In gestational tissues, oxytocin can instead promote inflammatory pathways associated with labour. The direction of a pathway response depends on the tissue and its physiological task.Szeto A 2017 (/informatics/read/publications/pmid-28049625-ab33a9b7.html) · Cho SY 2019 (/informatics/read/publications/pmid-30801661-ce0b6b51.html) · Kim SH 2015 (/informatics/read/publications/pmid-25451977-1eaa6a1d.html)
+
+Mechanistic confidence rises when a result survives selective receptor perturbation, a dose-response analysis and independent replication. A fall in IL6 messenger RNA alone remains several steps from lower secreted IL-6, reduced inflammatory injury and improved human health. The chapter keeps those measurements separate.Hwang W 2026 (/informatics/read/publications/pmid-41598260-700796db.html) · Ross KM 2013 (/informatics/read/publications/pmid-23899661-bbd961df.html)
+
+ Oxytocin attenuates NADPH-dependent superoxide activity and IL-6 secretion in macrophages and vascular cells (https://doi.org/10.1152/ajpendo.90718.2008) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Endocrinology and metabolism · 2008
+
+ Cultured human macrophage and vascular-cell experiments
+
+ Study summary
+
+Oxytocin reduced stimulated IL-6 release by 56% in macrophages and 26% in endothelial cells in the reported experiments, alongside lower NADPH-dependent superoxide activity. The cells expressed OXTR, connecting an inflammatory readout with a plausible receptor pathway.
+
+These are laboratory effects in selected cell systems. They are not treatment-effect estimates in people and do not establish that ordinary changes in circulating oxytocin produce equivalent exposure. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Cultured human macrophage and vascular-cell experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.90718.2008)Citation details (/informatics/read/publications/pmid-18940936-dceccd14.html)
+
+ Regulation of the macrophage oxytocin receptor in response to inflammation (https://doi.org/10.1152/ajpendo.00346.2016) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Endocrinology and metabolism · 2017
+
+ THP-1 and primary human macrophage experiments with inflammatory stimulation
+
+ Study summary
+
+Inflammatory stimulation markedly increased OXTR expression in human macrophages. NF-κB inhibition prevented this induction; oxytocin activated ERK signalling and reduced IL-6 secretion in activated cells. The study supports a possible feedback response to inflammation.
+
+Inflammation itself can increase OXTR expression, so a higher receptor transcript is not intrinsically a recovery marker. The reported response differed in mouse macrophages. Expression, receptor protein and signalling require separate measurements. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+THP-1 and primary human macrophage experiments with inflammatory stimulation
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.00346.2016)Citation details (/informatics/read/publications/pmid-28049625-ab33a9b7.html)
+
+ Oxytocin does not attenuate the ex vivo production of inflammatory cytokines by lipopolysaccharide-activated monocytes and macrophages from healthy male and female donors (https://doi.org/10.1159/000351610) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroimmunomodulation · 2013
+
+ Ex vivo human donor monocyte and macrophage experiments
+
+ Study summary
+
+Oxytocin did not attenuate LPS-induced inflammatory cytokine production across the tested conditions. The investigators examined donor sex, cell preparation, doses and pre-incubation as potential explanations for differences from earlier work.
+
+This is a meaningful negative result in human-derived cells. Cell source, differentiation, receptor availability and challenge conditions may change the response; a universal direct macrophage effect is not established. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Ex vivo human donor monocyte and macrophage experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1159/000351610)Citation details (/informatics/read/publications/pmid-23899661-bbd961df.html)
+
+ Oxytocin activates NF-κB-mediated inflammatory pathways in human gestational tissues (https://doi.org/10.1016/j.mce.2014.11.008) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular and cellular endocrinology · 2015
+
+ Human gestational-tissue cell experiments
+
+ Study summary
+
+Oxytocin activated NF-κB and MAPK signalling and increased inflammatory and prostaglandin-related responses in human myometrial and amnion cells. This fits the inflammatory physiology of labour.
+
+Gestational tissue has specialised biology. The result demonstrates tissue specificity; it does not establish that oxytocin causes general systemic inflammation in other populations. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human gestational-tissue cell experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.mce.2014.11.008)Citation details (/informatics/read/publications/pmid-25451977-1eaa6a1d.html)
+
+ Oxytocin alleviates cellular senescence through oxytocin receptor-mediated extracellular signal-regulated kinase/Nrf2 signalling (https://doi.org/10.1111/bjd.17824) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The British journal of dermatology · 2019
+
+ Human dermal fibroblast senescence experiments
+
+ Study summary
+
+Oxytocin reduced cellular senescence-related changes through OXTR-associated ERK/Nrf2 signalling. Receptor expression and the response varied with donor age and OXTR methylation.
+
+A human-derived cell culture remains preclinical evidence. Senescence markers are not interchangeable with circulating IL-6 or a demonstrated clinical anti-inflammatory benefit. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human dermal fibroblast senescence experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1111/bjd.17824)Citation details (/informatics/read/publications/pmid-30801661-ce0b6b51.html)
+
+Microglia and neuroinflammation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+Several preclinical routes converge on inflammatory regulation; they do not establish one universal signalling cascade.
+
+Microglia provide complementary examples. One study found reduced ERK/p38 responses, another implicated eIF2α–ATF4 without comparable NF-κB/p38 changes at the measured times, and recent transcriptomics identified IL-17-linked expression patterns. These are model-specific mechanisms. They cannot be combined into a single proven linear sequence from OXTR to every inflammatory pathway.Yuan L 2016 (/informatics/read/publications/pmid-27075756-8c9bb6d3.html) · Inoue T 2019 (/informatics/read/publications/pmid-31159306-15b5d0a2.html) · Hwang W 2026 (/informatics/read/publications/pmid-41598260-700796db.html)
+
+The 2026 IL-6/COX-2 paper adds a useful molecular lead. Its key endpoint is gene expression in a mouse microglial line. IL-17 pathway enrichment describes a statistical pattern in the transcriptome; it does not demonstrate selective IL-17 inhibition, lower IL-6 protein in human blood, or clinical neuroprotection.Hwang W 2026 (/informatics/read/publications/pmid-41598260-700796db.html)
+
+Animal work extends beyond molecular changes to myelination, connectivity, behaviour and memory. Those functional outcomes strengthen the preclinical rationale. Yet perinatal injury, acute LPS challenge and chronic human neurological disease differ in timing, immune state and drug exposure. Carbetocin and oxytocin also require separate pharmacological interpretation.Mairesse J 2019 (/informatics/read/publications/pmid-30506969-d1755a1b.html) · Gong H 2026 (/informatics/read/publications/pmid-42049099-d19958c5.html)
+
+Peripheral and central measurements answer different questions. A blood cytokine result cannot by itself demonstrate altered microglial activity. Receptor antagonism adds evidence, but imperfect drug selectivity and the timing of administration remain relevant. A human study needs to state whether it is testing peripheral inflammation, symptoms, or a specifically measured central mechanism.Gong H 2026 (/informatics/read/publications/pmid-42049099-d19958c5.html) · Yuan L 2016 (/informatics/read/publications/pmid-27075756-8c9bb6d3.html)
+
+ Oxytocin inhibits lipopolysaccharide-induced inflammation in microglial cells and attenuates microglial activation in lipopolysaccharide-treated mice (https://doi.org/10.1186/s12974-016-0541-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of neuroinflammation · 2016
+
+ BV-2 and primary microglia; LPS-challenged male mice
+
+ Study summary
+
+Oxytocin pretreatment reduced inflammatory responses in microglial systems and microglial activation in mice. ERK and p38 responses were reduced under the tested conditions, while JNK did not show the same pattern.
+
+Pretreatment of an acute endotoxin model differs from treating established human neuroinflammatory disease. Concentrations, route and timing constrain translation; peripheral cytokines do not directly measure brain inflammation. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+BV-2 and primary microglia; LPS-challenged male mice
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1186/s12974-016-0541-7)Citation details (/informatics/read/publications/pmid-27075756-8c9bb6d3.html)
+
+ Oxytocin Suppresses Inflammatory Responses Induced by Lipopolysaccharide through Inhibition of the eIF-2-ATF4 Pathway in Mouse Microglia (https://doi.org/10.3390/cells8060527) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cells · 2019
+
+ Mouse MG6 microglial cell experiments
+
+ Study summary
+
+Oxytocin reduced LPS-associated IL-6, TNF and IL-1β responses and inhibited the eIF2α–ATF4 stress pathway. An oxytocin-receptor antagonist reversed the suppression in the tested model.
+
+The study used a mouse cell line and small numbers of independent experiments. NF-κB p65 and p38 were not notably altered at the assessed time points, illustrating that one signalling account does not fit every model. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Mouse MG6 microglial cell experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.3390/cells8060527)Citation details (/informatics/read/publications/pmid-31159306-15b5d0a2.html)
+
+ Oxytocin Modulates Microglial IL-17-Linked Inflammatory Pathways Through the IL-6/COX-2 (https://doi.org/10.3390/life16010105) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Life (Basel, Switzerland) · 2026
+
+ BV-2 mouse microglial RNA sequencing and gene-expression experiments
+
+ Study summary
+
+Oxytocin pretreatment reduced IL6 and COX2 transcripts after LPS challenge. Transcriptomic enrichment implicated IL-17-linked inflammatory pathways; TNF and IBA1 transcript changes were not significant in the reported targeted comparison.
+
+Pathway enrichment is not direct evidence of IL-17 blockade. This cell study does not establish reduced secreted IL-6, human brain exposure or clinical benefit; receptor-specific causality was not established by a knockout or antagonist experiment. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+BV-2 mouse microglial RNA sequencing and gene-expression experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.3390/life16010105)Citation details (/informatics/read/publications/pmid-41598260-700796db.html)
+
+ Oxytocin receptor agonist reduces perinatal brain damage by targeting microglia (https://doi.org/10.1002/glia.23546) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Glia · 2019
+
+ Perinatal brain-injury models in rats, zebrafish and microglia
+
+ Study summary
+
+The OXTR agonist carbetocin reduced microglial inflammatory responses and improved aspects of myelination, brain connectivity and later behaviour in experimental perinatal injury.
+
+Carbetocin is a related pharmacological agonist, with its own exposure and receptor profile. Developmental animal injury models do not establish efficacy or safety for human infants or equivalence to a behavioural intervention. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Perinatal brain-injury models in rats, zebrafish and microglia
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1002/glia.23546)Citation details (/informatics/read/publications/pmid-30506969-d1755a1b.html)
+
+ Oxytocin alleviates the cognitive and memory dysfunction caused by neuroinflammation through blocking the TLR4/NLRP3/NF-κB signaling pathway (https://doi.org/10.1016/j.brainresbull.2026.111904) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain research bulletin · 2026
+
+ LPS neuroinflammation and memory experiments in adult male mice
+
+ Study summary
+
+Oxytocin improved cognitive and synaptic measures and reduced inflammatory markers including IL-6 in the reported mouse model. Atosiban reversed effects; NLRP3 inhibition mimicked benefits and inflammasome activation counteracted them.
+
+Assessment here relies on the indexed abstract. Atosiban has vasopressin-receptor activity as well as OXTR antagonism, so reversal alone does not isolate OXTR with perfect specificity. Acute male-mouse results require independent translation. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+LPS neuroinflammation and memory experiments in adult male mice
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.brainresbull.2026.111904)Citation details (/informatics/read/publications/pmid-42049099-d19958c5.html)
+
+Gut inflammation, immune cells and the mucus barrier
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 sources
+
+Receptor deletion and cell-specific experiments provide some of the strongest causal evidence in animals.
+
+The intestinal literature tests more than an association between oxytocin and a cytokine. Whole-body and cell-specific OXTR perturbations alter experimental colitis, providing evidence that the receptor participates in immune and barrier regulation. Macrophage and dendritic-cell studies connect signalling with inflammatory-cell states and tolerance.Welch MG 2014 (/informatics/read/publications/pmid-25147234-669001b2.html) · Tang Y 2019 (/informatics/read/publications/pmid-31519790-e309fdfa.html) · Dou D 2021 (/informatics/read/publications/pmid-33564880-cee0dcbd.html)
+
+A newer epithelial mechanism links OXTR to mucus maturation and fucosylation. A stronger barrier may reduce inflammatory exposure upstream of cytokine production. This complements direct immune-cell mechanisms and explains why measuring only circulating IL-6 can miss an important local response.Wang X 2024 (/informatics/read/publications/pmid-38979515-edc3739c.html)
+
+Human biopsy findings increase biological relevance but remain observational. Mouse colitis, cell transfer and receptor deletion do not establish an effective human oxytocin treatment for ulcerative colitis or cancer. Developmental consequences of whole-body knockout and the acute injury caused by DSS are material model limitations.Welch MG 2014 (/informatics/read/publications/pmid-25147234-669001b2.html) · Dou D 2021 (/informatics/read/publications/pmid-33564880-cee0dcbd.html) · Wang X 2024 (/informatics/read/publications/pmid-38979515-edc3739c.html)
+
+ Oxytocin regulates gastrointestinal motility, inflammation, macromolecular permeability, and mucosal maintenance in mice (https://doi.org/10.1152/ajpgi.00176.2014) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Gastrointestinal and liver physiology · 2014
+
+ Wild-type and OXTR-knockout mouse gastrointestinal experiments
+
+ Study summary
+
+Loss of OXTR altered intestinal function and barrier measures and worsened experimental colitis. Oxytocin protected receptor-intact animals in relevant experiments, supporting a role for endogenous signalling in mucosal maintenance.
+
+Whole-body receptor deletion can alter development and baseline physiology. It does not model a selective adult human treatment, and gastrointestinal effects can differ from blood cytokine responses. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Wild-type and OXTR-knockout mouse gastrointestinal experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpgi.00176.2014)Citation details (/informatics/read/publications/pmid-25147234-669001b2.html)
+
+ Oxytocin system alleviates intestinal inflammation by regulating macrophages polarization in experimental colitis (https://doi.org/10.1042/CS20190756) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical science (London, England : 1979) · 2019
+
+ Experimental mouse colitis and macrophage OXTR perturbation
+
+ Study summary
+
+Oxytocin reduced inflammatory mediators including IL-6 and favoured IL-4-responsive macrophage features. Myeloid OXTR deficiency worsened colitis; β-arrestin-2, NF-κB and STAT6 experiments provided mechanistic support.
+
+M1/M2 labels simplify a continuum of macrophage states. Mouse Arg1, CD206 and Chil3 responses are not validated human recovery endpoints; barrier injury and cytokines remain model-specific. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Experimental mouse colitis and macrophage OXTR perturbation
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1042/CS20190756)Citation details (/informatics/read/publications/pmid-31519790-e309fdfa.html)
+
+ Oxytocin signalling in dendritic cells regulates immune tolerance in the intestine and alleviates DSS-induced colitis (https://doi.org/10.1042/CS20201438) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical science (London, England : 1979) · 2021
+
+ Mouse dendritic-cell OXTR deletion and transfer experiments; human observational component
+
+ Study summary
+
+OXTR signalling restrained dendritic-cell maturation and intestinal inflammatory responses, with PI3K/AKT involvement. Cell-specific receptor deletion worsened DSS colitis, while transfer of oxytocin-pretreated dendritic cells was protective.
+
+Human ulcerative-colitis observations in the paper do not constitute a treatment trial. Cell transfer and mouse receptor deletion test mechanisms that differ substantially from intranasal or psychosocial interventions. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Mouse dendritic-cell OXTR deletion and transfer experiments; human observational component
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1042/CS20201438)Citation details (/informatics/read/publications/pmid-33564880-cee0dcbd.html)
+
+ Oxytocin Alleviates Colitis and Colitis-Associated Colorectal Tumorigenesis via Noncanonical Fucosylation (https://doi.org/10.34133/research.0407) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Research (Washington, D.C.) · 2024
+
+ Intestinal epithelial OXTR experiments and mouse colitis; human tissue associations
+
+ Study summary
+
+The study links OXTR signalling to B3GNT7-dependent noncanonical fucosylation, MUC2 maturation and the mucus barrier. Experimental receptor loss and treatment effects supported a barrier-related pathway in mouse colitis and associated tumour formation.
+
+Human biopsy associations do not establish human treatment efficacy. Reduced tumour development in an inflammatory mouse model is not evidence that oxytocin treats human colorectal cancer. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Intestinal epithelial OXTR experiments and mouse colitis; human tissue associations
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.34133/research.0407)Citation details (/informatics/read/publications/pmid-38979515-edc3739c.html)
+
+Systemic inflammation and regulatory markers
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 sources
+
+Lower inflammatory signalling and stronger regulatory responses can occur together, but each marker needs a biological context.
+
+The obese-mouse study is useful because it separates tissue and blood endpoints: lower adipose IL6/TNF expression, lower circulating serum amyloid A and higher adiponectin occurred without parallel improvements in weight or glycaemia. Biomarker movement is therefore not interchangeable with broad clinical or metabolic improvement.Szeto A 2020 (/informatics/read/publications/pmid-32819381-6e110013.html)
+
+Periodontal and chronic-stress models extend the evidence to different tissues and immune settings. In the stress model, oxytocin-related pathways favoured regulatory immune features and suppressed some effector responses. Describing this as improved immune balance is more precise than asserting that oxytocin boosts all immunity.Dmytrenko G 2024 (/informatics/read/publications/pmid-38226427-03c77852.html) · Zhang YS 2025 (/informatics/read/publications/pmid-40285614-affff8f0.html)
+
+IL-10 and IL-1 receptor antagonist can be informative regulatory markers. Adiponectin may be useful in metabolic questions. IL-4, IL-13 and TGF-β have context-dependent roles, including repair and potentially unwanted remodelling. No marker is a universal wellness score, and a larger regulatory-cytokine response can simply reflect a larger inflammatory challenge.Zhang YS 2025 (/informatics/read/publications/pmid-40285614-affff8f0.html) · Szeto A 2020 (/informatics/read/publications/pmid-32819381-6e110013.html) · Clodi M 2008 (/informatics/read/publications/pmid-18593851-99a1b206.html)
+
+ Oxytocin reduces adipose tissue inflammation in obese mice (https://doi.org/10.1186/s12944-020-01364-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Lipids in health and disease · 2020
+
+ Eight-week oxytocin infusion in obese diabetic db/db mice
+
+ Study summary
+
+Oxytocin reduced adipose inflammatory-cell infiltration and IL6/TNF expression, increased adiponectin, and lowered circulating serum amyloid A. Body weight and glycaemic outcomes did not improve in parallel.
+
+The groups were small (vehicle 8; oxytocin 10), with fewer samples for some assays. Tissue RNA, circulating proteins and metabolic outcomes are distinct; these findings do not establish a human obesity treatment. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Eight-week oxytocin infusion in obese diabetic db/db mice
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1186/s12944-020-01364-x)Citation details (/informatics/read/publications/pmid-32819381-6e110013.html)
+
+ Oxytocin alleviates periodontitis in adult rats (https://doi.org/10.1111/jre.13212) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of periodontal research · 2024
+
+ Ligature-induced periodontitis in adult male rats
+
+ Study summary
+
+Systemic oxytocin attenuated gingival inflammatory mediators including IL-6, IL-1β and TNF and reduced bone loss in the experimental periodontitis model.
+
+This assessment uses the abstract. Local gingival effects in male rats do not establish reduced human blood IL-6 or clinical periodontal efficacy. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Ligature-induced periodontitis in adult male rats
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1111/jre.13212)Citation details (/informatics/read/publications/pmid-38226427-03c77852.html)
+
+ Oxytocin-Mediate Modulation of Splenic Immunosuppression in Chronic Social Stress Through Neuroendocrine Pathways (https://doi.org/10.1002/advs.202500849) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Advanced science (Weinheim, Baden-Wurttemberg, Germany) · 2025
+
+ Chronic social-stress and splenic immune experiments in male mice
+
+ Study summary
+
+Oxytocin-related signalling was associated with a shift toward regulatory T cells and M2-like macrophages, lower IL-6 and other inflammatory mediators, and higher IL-10, IL-4 and TGF-β. Denervation and receptor blockade disrupted this adaptive response.
+
+The study concerns stress-associated immunosuppression and survival, not a general increase in immunity. Reduced effector-cell activity can be protective in one context and undesirable in another. Male-mouse findings do not establish a human intervention pathway. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Chronic social-stress and splenic immune experiments in male mice
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1002/advs.202500849)Citation details (/informatics/read/publications/pmid-40285614-affff8f0.html)
+
+Human experiments: emerging, promising and mixed
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+4 sources
+
+There is direct human evidence, including an acute IL-6 signal, alongside important null and opposite-direction findings.
+
+The 2008 endotoxin experiment is a proof-of-mechanism lead: intravenous oxytocin attenuated the acute inflammatory and stress response in ten healthy men. It is a small, highly controlled challenge study. It does not establish that intranasal oxytocin or a non-drug intervention lowers persistent IL-6 in a clinical population.Clodi M 2008 (/informatics/read/publications/pmid-18593851-99a1b206.html)
+
+The wound studies make the human story more nuanced. In women, oxytocin combined with a positive couple interaction was linked to higher local wound IL-6 and lower IL-1β. That pattern can coexist with repair. Wound-fluid cytokines and resting blood cytokines answer different questions; labelling every IL-6 increase as harm or every decrease as benefit loses that distinction.Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+The later wound-healing publication analyses the same 80 couples. It adds a different outcome, not a second independent trial. Its combined-intervention signal weakened in sensitivity analysis, and it does not establish that IL-6 mediated healing. The source register links both papers to the same study family.Schneider E 2026 (/informatics/read/publications/pmid-41222549-6f203d02.html) · Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+The autism datasets also resist a simple suppression model: selected cytokines increased after a particular intranasal formulation and dose. Plasma immune changes, social outcomes and central inflammation remain distinct endpoints. Together, the human studies support further testing of context-dependent immunomodulation; sustained clinical anti-inflammatory efficacy remains unestablished.Wakuda T 2024 (/informatics/read/publications/pmid-38461957-671195d2.html) · Clodi M 2008 (/informatics/read/publications/pmid-18593851-99a1b206.html) · Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+ Oxytocin alleviates the neuroendocrine and cytokine response to bacterial endotoxin in healthy men (https://doi.org/10.1152/ajpendo.90263.2008) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ American journal of physiology. Endocrinology and metabolism · 2008
+
+ Randomised placebo-controlled crossover endotoxin challenge in 10 healthy men
+
+ Study summary
+
+Intravenous oxytocin attenuated the acute endotoxin-induced IL-6, TNF and stress-hormone response. Several regulatory mediators, including IL-1 receptor antagonist and IL-4, also decreased. Parallel human monocyte/PBMC experiments did not reproduce direct cytokine suppression.
+
+Ten healthy men under acute experimental inflammation cannot establish sustained benefit in chronic disease, other sexes or intranasal delivery. An indirect neuroendocrine or autonomic mechanism remains a possibility rather than a demonstrated causal chain. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomised placebo-controlled crossover endotoxin challenge in 10 healthy men
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.90263.2008)Citation details (/informatics/read/publications/pmid-18593851-99a1b206.html)
+
+ Effects of intranasal oxytocin and positive couple interaction on immune factors in skin wounds (https://doi.org/10.1016/j.bbi.2022.08.011) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Brain, behavior, and immunity · 2023
+
+ Randomised 2 × 2 intranasal oxytocin and couple-interaction study; 80 couples
+
+ Study summary
+
+Wound-fluid cytokines depended on sex and interaction context. Among women, oxytocin combined with a positive couple interaction was associated with lower IL-1β and higher IL-6; TNF did not show the same assignment effect.
+
+Local wound IL-6 can participate in repair and is not equivalent to systemic inflammatory burden. Many early IL-6 measurements were below detection. This is the same trial population later analysed for wound healing by Schneider and colleagues. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomised 2 × 2 intranasal oxytocin and couple-interaction study; 80 couples
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2022.08.011)Citation details (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+ Intranasal Oxytocin and Physical Intimacy for Dermatological Wound Healing and Neuroendocrine Stress: A Randomized Clinical Trial (https://doi.org/10.1001/jamapsychiatry.2025.3705) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ JAMA psychiatry · 2026
+
+ Randomised couple-interaction trial; wound-healing analysis of the same 80 couples
+
+ Study summary
+
+The combined oxytocin and positive-interaction condition showed a modest wound-healing association (p = 0.048), which weakened in a sensitivity analysis (p = 0.10). The findings emphasise interpersonal context.
+
+This is not an independent replication of the Ditzen cytokine study and does not establish IL-6 mediation. There was no general oxytocin main effect. The corrected publication record was used. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomised couple-interaction trial; wound-healing analysis of the same 80 couples
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1001/jamapsychiatry.2025.3705)Citation details (/informatics/read/publications/pmid-41222549-6f203d02.html)
+
+ Oxytocin-induced increases in cytokines and clinical effect on the core social features of autism: Analyses of RCT datasets (https://doi.org/10.1016/j.bbi.2024.03.013) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Brain, behavior, and immunity · 2024
+
+ Cytokine analyses of two randomised-trial datasets; 207 adult men with autism
+
+ Study summary
+
+A four-week intranasal formulation analysis found increases in IL-7, IL-9 and MIP-1β at a particular dose, with an inverted-U response pattern. These immune changes accompanied analyses of social outcomes.
+
+The result does not demonstrate IL-6 lowering or reduced brain inflammation. It involves formulation- and dose-specific findings in men; a within-dataset confirmation is not a new independent trial. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Cytokine analyses of two randomised-trial datasets; 207 adult men with autism
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2024.03.013)Citation details (/informatics/read/publications/pmid-38461957-671195d2.html)
+
+New human findings and meaningful negative results
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 sources
+
+Proteomics, baseline inflammation and epigenetics help refine the question; none supplies a validated OXTR–IL-6 treatment biomarker.
+
+Acute plasma proteomics shows that intranasal oxytocin can be accompanied by broad biological changes. This is useful pharmacodynamic exploration, but pathway enrichment and differential proteins require independent, targeted validation before they become a clinical anti-inflammatory claim.Breithaupt L 2026 (/informatics/read/publications/pmid-41806102-cf830754.html)
+
+The obesity conference abstract supplies a relevant counterweight: inflammatory-proteome differences did not survive multiple-testing correction. Its preliminary publication format limits appraisal, yet the null finding belongs in the evidence map. It does not establish a reliable chronic anti-inflammatory effect, and nominal individual signals cannot override the corrected result.Boutin R and colleagues 2025 (/informatics/read/publications/oxtr-il6-boutin2025-94d964fd.html)
+
+Baseline inflammation may modify response in unexpected directions. In the psychiatric secondary analysis, symptom benefit was associated with lower baseline NLR. This is a response-moderation result, not demonstrated reduction of inflammation, and it cautions against assuming that the most inflamed group necessarily benefits most.Sedoff O 2026 (/informatics/read/publications/pmid-42156189-15f9c482.html)
+
+OXTR methylation provides a further human association, involving stress and TNF in older adults. A CpG-specific peripheral association is not receptor activation, does not imply the same effect in brain tissue, and cannot establish an intervention pathway. Methylation, expression, protein abundance and function need separate labels.Wright KA 2026 (/informatics/read/publications/pmid-41239825-6caf73a8.html)
+
+ Identification of intranasal oxytocin plasma proteome signatures (https://doi.org/10.1007/s12020-025-04529-9) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Endocrine · 2026
+
+ Double-blind randomised crossover study in 25 men; proteomics in 19
+
+ Study summary
+
+A single intranasal oxytocin dose altered a plasma proteomic signature over approximately one hour. Analyses covered 4,725 proteins and identified 198 differential proteins, including immune-related pathways.
+
+Exploratory proteomic changes do not identify a validated anti-inflammatory clinical response. Small acute male-only sampling, assay multiplicity and the need for independent targeted replication limit translation. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Double-blind randomised crossover study in 25 men; proteomics in 19
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1007/s12020-025-04529-9)Citation details (/informatics/read/publications/pmid-41806102-cf830754.html)
+
+ SAT-059 Randomized Controlled Trial Examining Effects of 8 weeks of Intranasal Oxytocin on the Circulating Inflammatory Proteome in Adults with Obesity (https://doi.org/10.1210/jendso/bvaf149.1541)
+
+ Journal of the Endocrine Society · 2025
+
+ Conference abstract: eight-week placebo-controlled trial in 61 adults with obesity
+
+ Study summary
+
+The inflammatory proteome analysis reported no treatment effects that survived Benjamini–Hochberg correction. Some nominal findings pointed toward increased inflammatory proteins rather than a consistent reduction.
+
+This is a conference abstract, with limited methodological detail, rather than a complete peer-reviewed clinical report. The corrected null result remains relevant and does not prove exact equivalence or absence of every possible effect. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Conference abstract: eight-week placebo-controlled trial in 61 adults with obesity
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1210/jendso/bvaf149.1541)Citation details (/informatics/read/publications/oxtr-il6-boutin2025-94d964fd.html)
+
+ Biological modulators of treatment outcome during psychiatric care: The interplay between inflammation and oxytocin (https://doi.org/10.1016/j.psyneuen.2026.107894) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2026
+
+ Secondary analysis of a four-week randomised psychiatric inpatient trial; 72 participants
+
+ Study summary
+
+Baseline neutrophil-to-lymphocyte ratio moderated the oxytocin-associated depression outcome. Benefit was observed in the lower-inflammation subgroup, rather than the higher-inflammation subgroup, in this analysis.
+
+NLR is an indirect inflammatory index, and IL-6 change was not established here. A moderator of symptom response is not evidence that treatment reduced inflammation; subgroup results need prospective confirmation. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary analysis of a four-week randomised psychiatric inpatient trial; 72 participants
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2026.107894)Citation details (/informatics/read/publications/pmid-42156189-15f9c482.html)
+
+ Unraveling the impact of oxytocin receptor gene methylation on stress and inflammation in older adults (https://doi.org/10.1111/jne.70113) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of neuroendocrinology · 2026
+
+ Observational OXTR methylation, stress and TNF study; 116 older adults
+
+ Study summary
+
+OXTR methylation at a specific CpG site interacted with perceived stress in relation to TNF. The study links a peripheral epigenetic measure with inflammatory variation in older adults.
+
+The association does not establish IL-6 reduction, OXTR activation or treatment response. Methylation effects depend on site and tissue. Published online in 2025 and assigned to the 2026 journal volume. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Observational OXTR methylation, stress and TNF study; 116 older adults
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1111/jne.70113)Citation details (/informatics/read/publications/pmid-41239825-6caf73a8.html)
+
+Why IL-6 needs a deeper interpretation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 sources
+
+IL-6 has inflammatory, protective and repair-related functions. Its source, duration and receptor route matter.
+
+An acute IL-6 response can recruit regulatory mediators. Human IL-6 infusion increased IL-10 and IL-1RA, illustrating why IL-6 is not simply a toxin to eliminate. Persistent elevation, acute exercise-related signalling and local wound repair are different biological situations. A study needs to define the situation it intends to change.Steensberg A 2003 (/informatics/read/publications/pmid-12857678-9f221bf9.html) · Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+In classical signalling, IL-6 binds membrane IL-6 receptor and recruits gp130. In trans-signalling, IL-6 binds soluble IL-6 receptor and can stimulate gp130-expressing cells without their own membrane IL-6 receptor. The routes have different cellular reach; a classical-good/trans-bad label is an incomplete account of biology. Soluble gp130 can inhibit the trans-signalling complex in defined systems.Jostock T 2001 (/informatics/read/publications/pmid-11121117-97ad74aa.html)
+
+A phase 2 olamkicept trial illustrates that targeting this pathway can have clinical relevance in ulcerative colitis. It is evidence about a different drug. The studies assembled here do not demonstrate that oxytocin selectively blocks IL-6 trans-signalling. Measuring sIL-6R and sgp130 can add context, but concentrations alone cannot prove pathway inhibition.Zhang S 2023 (/informatics/read/publications/pmid-36881032-e18c41ec.html) · Jostock T 2001 (/informatics/read/publications/pmid-11121117-97ad74aa.html)
+
+A useful biomarker panel separates the primary question from supporting measurements. Preselect one main IL-6 endpoint if IL-6 is the biological focus; use regulatory cytokines and downstream markers to interpret it. Label this as a proposed research panel, not a validated diagnostic or treatment-response test.Clodi M 2008 (/informatics/read/publications/pmid-18593851-99a1b206.html) · Steensberg A 2003 (/informatics/read/publications/pmid-12857678-9f221bf9.html) · Szeto A 2020 (/informatics/read/publications/pmid-32819381-6e110013.html)
+
+Proposed biomarker guide
+
+IL-6 protein
+
+Candidate primary inflammatory outcomeSpecify blood or tissue, baseline or challenge response, timing and assay sensitivity. A lower value is not automatically beneficial in every setting.
+
+IL6 messenger RNA
+
+Cellular expression outcomeReflects transcription in the sampled cells. It is not interchangeable with secreted protein or circulating IL-6.
+
+IL-10 and IL-1RA
+
+Regulatory cytokine panelMeasure alongside inflammatory burden. Values may decline when the provoking inflammatory response declines.
+
+hs-CRP, TNF and IL-1β
+
+Complementary inflammatory contextCRP integrates a downstream acute-phase response; TNF and IL-1β have distinct kinetics. These are not anti-inflammatory markers.
+
+Adiponectin; serum amyloid A
+
+Metabolic and acute-phase contextAdiponectin can support a metabolic mechanism; SAA is an inflammatory acute-phase marker. The oxytocin evidence here is principally preclinical.
+
+sIL-6R and soluble gp130
+
+Exploratory IL-6 pathway contextConcentrations alone do not establish functional trans-signalling. Cell-response assays can test a specific pathway hypothesis.
+
+IL-4, IL-13 and TGF-β
+
+Context-dependent regulation and repairAvoid a universally beneficial direction. Interpret with tissue remodelling, immune state and the study question.
+
+OXTR RNA, protein and methylation
+
+Exploratory receptor-related measuresSpecify cell type, CpG site and assay. Expression or methylation is not receptor occupancy, activation or central target engagement.
+
+Plasma oxytocin
+
+Exploratory hormone measurementValidate the complete analytical method. A concentration is not proof that the intervention acted through OXTR.
+
+Blood counts and NLR
+
+Covariate or prespecified moderatorCell composition can affect molecular assays. NLR is an indirect index and is not a substitute for IL-6.
+
+ IL-6 enhances plasma IL-1ra, IL-10, and cortisol in humans (https://doi.org/10.1152/ajpendo.00074.2003) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Endocrinology and metabolism · 2003
+
+ Experimental recombinant IL-6 infusion in humans
+
+ Study summary
+
+IL-6 infusion increased circulating IL-10, IL-1 receptor antagonist and cortisol without inducing a parallel TNF response. This illustrates a regulatory role for IL-6 under a defined acute exposure.
+
+This was an IL-6 experiment, not an oxytocin trial. It does not establish that persistent IL-6 elevation is beneficial or that oxytocin reproduces the same response. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Experimental recombinant IL-6 infusion in humans
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.00074.2003)Citation details (/informatics/read/publications/pmid-12857678-9f221bf9.html)
+
+ Soluble gp130 is the natural inhibitor of soluble interleukin-6 receptor transsignaling responses (https://doi.org/10.1046/j.1432-1327.2001.01867.x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European journal of biochemistry · 2001
+
+ Recombinant soluble gp130 and IL-6 receptor signalling experiments
+
+ Study summary
+
+Soluble gp130 inhibited IL-6/soluble-IL-6-receptor trans-signalling responses in the tested systems, providing a mechanistic distinction from classical membrane-receptor signalling.
+
+Selectivity depends on the experimental concentration and system. This is pathway biology, not evidence that oxytocin selectively inhibits IL-6 trans-signalling. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Recombinant soluble gp130 and IL-6 receptor signalling experiments
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1046/j.1432-1327.2001.01867.x)Citation details (/informatics/read/publications/pmid-11121117-97ad74aa.html)
+
+ Effect of Induction Therapy With Olamkicept vs Placebo on Clinical Response in Patients With Active Ulcerative Colitis: A Randomized Clinical Trial (https://doi.org/10.1001/jama.2023.1084) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ JAMA · 2023
+
+ Phase 2 randomised trial of olamkicept in 91 adults with active ulcerative colitis
+
+ Study summary
+
+The higher olamkicept dose improved clinical response relative to placebo, supporting the clinical relevance of targeting IL-6 trans-signalling in this disease context. The lower-dose comparison was not significant.
+
+Olamkicept is a soluble-gp130-based agent, not oxytocin. Its efficacy cannot be transferred to OXTR interventions or interpreted as proof of an OXTR–IL-6 mechanism. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Phase 2 randomised trial of olamkicept in 91 adults with active ulcerative colitis
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1001/jama.2023.1084)Citation details (/informatics/read/publications/pmid-36881032-e18c41ec.html)
+
+A testable research direction for Universal Mind
+
+4 sources
+
+The opportunity is a carefully specified human study of intervention response, with receptor-related mechanisms treated as hypotheses.
+
+Universal Mind can investigate whether a defined intervention is associated with changes in IL-6, regulatory immune markers and wellbeing, and whether OXTR-related measures help explain those changes. Existing literature already connects oxytocin with human cytokine responses. The useful contribution is a new, well-controlled intervention–population–measurement combination; this review does not establish first-ever priority for the general relationship.Clodi M 2008 (/informatics/read/publications/pmid-18593851-99a1b206.html) · Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html)
+
+OXT and OXTR are different genes: OXT encodes the hormone precursor, while OXTR encodes its receptor. Exogenous oxytocin, a related receptor agonist, and a behavioural or sensory intervention are different exposures. For Universal Mind’s non-drug approaches, “developed around an OXTR-related hypothesis” is accurate until receptor mediation is demonstrated. Clinical improvement alone cannot establish that mechanism.National Center for Biotechnology Information reference (/informatics/read/publications/oxtr-il6-oxt-gene-05f41920.html) · National Center for Biotechnology Information reference (/informatics/read/publications/oxtr-il6-oxtr-gene-86bdc68e.html)
+
+Proposed design: randomise participants to the defined intervention and a credible active comparison matched for time, attention, expectation and relevant social contact. Prespecify one primary biological endpoint, its collection window and its analysis. Keep a clinical or wellbeing endpoint distinct. Use blinded laboratory analysis and balance study groups across assay batches. Determine sample size from the expected variability and a scientifically meaningful effect; use an initial pilot to estimate feasibility and variance rather than claim definitive efficacy.
+
+Choose between two different questions. An acute study tests a time course or prespecified area under the curve after a session or challenge. A longitudinal study tests a sustained change across weeks, ideally using repeated baseline and follow-up measurements. Combining both is possible, but their hypotheses and multiplicity plan need to remain explicit. Recent infection, vaccination, exercise, sleep, adiposity, medication, hormonal context and collection time can change inflammatory measurements.
+
+For the primary assay, specify plasma or serum, sample processing, storage, lower limit of quantification and a plan for censored values. Saliva is a different matrix. Prespecify transformation or a suitable skewed-outcome model, intention-to-treat analysis, missing-data handling and correction for secondary cytokine comparisons. Record blood counts and cell composition when interpreting transcriptomic or methylation data. Baseline-inflammation subgroup analyses need prospective specification.
+
+A practical exploratory panel can pair IL-6 with IL-10, IL-1RA, hs-CRP and selected inflammatory cytokines. Add sIL-6R/sgp130, receptor expression or site-specific methylation only when each answers a clear question. An ex vivo blood-cell experiment with an appropriate selective antagonist, viability controls and matched stimulation may test receptor dependence outside the participant; it does not prove the intervention engaged brain OXTR.
+
+Oxytocin assays require special care. Extraction can remove interfering material but can also lose analyte; non-extracted assays require their own validation. Select a validated complete method and document specificity, recovery, dilution behaviour, precision and matrix effects. A plasma oxytocin change is an exploratory measure, not a direct readout of receptor activation.Szeto A 2011 (/informatics/read/publications/pmid-21636661-f8f20bbe.html) · Gan HW 2023 (/informatics/read/publications/pmid-37360277-fa42c998.html)
+
+The causal question has several links: intervention exposure, a receptor-related response, inflammatory change, and a meaningful human outcome. Correlated change across those links does not prove mediation. Temporal ordering, randomisation, prespecified mediation analysis and an independent receptor-function experiment can strengthen the inference. If wellbeing improves without IL-6 changing, that remains informative. If IL-6 changes without clinical benefit, it remains a biological result rather than demonstrated therapeutic success.
+
+The positioning is therefore positive and testable: strong preclinical mechanisms justify focused human investigation; mixed human findings define the gap. Universal Mind can contribute by measuring that gap carefully and publishing beneficial, null and unexpected-direction results with equal clarity.
+
+ Evaluation of enzyme immunoassay and radioimmunoassay methods for the measurement of plasma oxytocin (https://doi.org/10.1097/PSY.0b013e31821df0c2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychosomatic medicine · 2011
+
+ Human plasma oxytocin immunoassay comparison
+
+ Study summary
+
+Measurements differed substantially between enzyme immunoassay and radioimmunoassay and between extraction conditions. The paper demonstrates how analytical procedure changes the reported oxytocin concentration.
+
+A plasma concentration is not direct receptor occupancy or central target engagement. Assay results require platform-specific validation rather than comparison across incompatible procedures. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human plasma oxytocin immunoassay comparison
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1097/PSY.0b013e31821df0c2)Citation details (/informatics/read/publications/pmid-21636661-f8f20bbe.html)
+
+ Inaccuracies in plasma oxytocin extraction and enzyme immunoassay techniques (https://doi.org/10.1016/j.cpnec.2023.100188) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Comprehensive psychoneuroendocrinology · 2023
+
+ Oxytocin extraction and enzyme-immunoassay validation experiments
+
+ Study summary
+
+Extraction procedures produced substantial and variable analyte loss. The investigators evaluated a particular non-extracted assay approach, illustrating that analytical validity depends on the complete method.
+
+The result does not validate all commercial assays or justify a universal extraction rule. Recovery, specificity, dilution behaviour, precision and matrix effects need evaluation for the selected platform. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Oxytocin extraction and enzyme-immunoassay validation experiments
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1016/j.cpnec.2023.100188)Citation details (/informatics/read/publications/pmid-37360277-fa42c998.html)
+
+ OXT oxytocin/neurophysin I prepropeptide (https://www.ncbi.nlm.nih.gov/gene/5020)
+
+ NCBI Gene
+
+ Official human gene reference
+
+ Study summary
+
+OXT encodes the oxytocin/neurophysin I precursor on chromosome 20.
+
+A gene annotation establishes molecular identity, not anti-inflammatory efficacy or intervention target engagement. Access: Official gene annotation reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Official human gene reference
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://www.ncbi.nlm.nih.gov/gene/5020)Citation details (/informatics/read/publications/oxtr-il6-oxt-gene-05f41920.html)
+
+ OXTR oxytocin receptor (https://www.ncbi.nlm.nih.gov/gene/5021)
+
+ NCBI Gene
+
+ Official human gene reference
+
+ Study summary
+
+OXTR encodes the oxytocin G-protein-coupled receptor on chromosome 3.
+
+A gene annotation establishes molecular identity, not anti-inflammatory efficacy or intervention target engagement. Access: Official gene annotation reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Official human gene reference
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://www.ncbi.nlm.nih.gov/gene/5021)Citation details (/informatics/read/publications/oxtr-il6-oxtr-gene-86bdc68e.html)
+
+Computational leads and the COVID-era proposals
+
+3 sources
+
+Hypothesis-generating papers and trial registrations remain visible, with their actual evidential status.
+
+A computational expression-signature match can identify a mechanism worth testing. It cannot demonstrate the same effect in a person, and a carbetocin signature is not automatically a behavioural intervention signature. The COVID-era transcriptomic paper belongs in the hypothesis layer of the evidence map.Imami AS 2020 (/informatics/read/publications/pmid-32809918-ed7e8c19.html)
+
+The proposed intravenous COVID-19 trial was withdrawn with zero enrolment. The registry records lack of regulatory approval as the reason. It supplies no efficacy results and cannot be cited as a successful clinical trial. This distinction prevents a proposal, a registration and a completed experiment from being counted as three pieces of treatment evidence.Buemann B 2021 (/informatics/read/publications/pmid-32914674-34e96434.html) · Azienda Ospedaliero-Universitaria di Parma 2020 (/informatics/read/publications/oxtr-il6-oscovid19-f5802408.html)
+
+ Oxytocin's anti-inflammatory and proimmune functions in COVID-19: a transcriptomic signature-based approach (https://doi.org/10.1152/physiolgenomics.00095.2020) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Physiological genomics · 2020
+
+ Computational comparison of perturbational transcriptomic signatures
+
+ Study summary
+
+The analysis found overlap between a carbetocin-related expression signature and inflammatory-gene perturbations, including IL1B and IL6 knockdown signatures. It generated a hypothesis about immune effects relevant to COVID-19.
+
+Signature similarity does not establish receptor engagement, cytokine reduction or patient benefit. The paper contains no completed oxytocin efficacy trial in COVID-19. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Computational comparison of perturbational transcriptomic signatures
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1152/physiolgenomics.00095.2020)Citation details (/informatics/read/publications/pmid-32809918-ed7e8c19.html)
+
+ Can intravenous oxytocin infusion counteract hyperinflammation in COVID-19 infected patients? (https://doi.org/10.1080/15622975.2020.1814408) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry · 2021
+
+ Mechanistic review and intravenous oxytocin treatment proposal
+
+ Study summary
+
+The authors proposed oxytocin as a candidate response to hyperinflammation in COVID-19, drawing on neuroendocrine and preclinical literature.
+
+A treatment proposal is not an intervention result. Published online in 2020, with a 2021 journal issue; the separately registered OsCOVID19 trial was withdrawn before enrolment. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Mechanistic review and intravenous oxytocin treatment proposal
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1080/15622975.2020.1814408)Citation details (/informatics/read/publications/pmid-32914674-34e96434.html)
+
+ Phase II, Multicenter, Open-label, Rct With an Adaptive Design, to Assess Efficacy of Intravenous Administration of Oxytocin in Hospitalized Patients Affected by COVID-19 (https://clinicaltrials.gov/study/NCT04386447)
+
+ ClinicalTrials.gov · 2020
+
+ Withdrawn clinical trial registration; no enrolled participants
+
+ Study summary
+
+OsCOVID19 (NCT04386447) was registered to test intravenous oxytocin in hospitalised COVID-19 patients. The registry records withdrawal because the Italian Medicines Agency did not approve the study; actual enrolment is zero.
+
+A withdrawn registration supplies no efficacy or safety results. Registry last update: 14 January 2021; status checked 24 November 2026. Access: Official ClinicalTrials.gov API record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Withdrawn clinical trial registration; no enrolled participants
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://clinicaltrials.gov/study/NCT04386447)Citation details (/informatics/read/publications/oxtr-il6-oscovid19-f5802408.html)
+
+Source appraisal and limits of this review
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+7 sources
+
+A targeted narrative evidence map, expanded from the supplied Scholar collection and checked on 24 November 2026.
+
+The supplied PDF contained 19 distinct scholarly sources after deduplication. This chapter retains all 19 and adds primary human experiments, negative studies, receptor-mechanism papers, assay research and official reference records. The resulting 42 sources include reviews, a thesis, a conference abstract, gene records and a withdrawn trial registration; 42 sources does not mean 42 independent experiments.
+
+Searches covered oxytocin/OXTR with IL-6, inflammatory cytokines, microglia, macrophages, colitis, human randomised trials, endotoxin, wound healing, proteomics, methylation and assay validation. PubMed/Europe PMC, publisher pages, accessible full text, university repositories and ClinicalTrials.gov were checked. Source records state whether full text, an abstract or a registry was available. This is a deep narrative analysis, not a preregistered systematic review, exhaustive search or meta-analysis.
+
+No pooled effect size is presented because populations, species, tissues, routes, doses, timing and outcomes differ substantially. Formal risk-of-bias and GRADE assessments were not performed. The overview uses qualitative judgments about mechanistic support and human translation; publication design icons are not certainty grades. Publication bias and selective reporting remain possible, particularly across small preclinical experiments.
+
+Reviews help locate original studies but do not add independent experimental replication. The master’s thesis and later macrophage publication share a research lineage; full-text access was insufficient to resolve exact data overlap. The two couple studies explicitly share a trial family. These relationships are recorded so source volume does not inflate confidence.Ni Sun-Suslow 2015 (/informatics/read/publications/oxtr-il6-sun2015-f3a13140.html) · Szeto A 2017 (/informatics/read/publications/pmid-28049625-ab33a9b7.html) · Ditzen B 2023 (/informatics/read/publications/pmid-36058418-1950f5e7.html) · Schneider E 2026 (/informatics/read/publications/pmid-41222549-6f203d02.html)
+
+Source checking also identified a gene-identity error in one supplied review. The chapter retains that paper for provenance, flags the error and uses official gene annotations for the hormone–receptor distinction. Claims about tissue-specific effects, negative results and human uncertainty are retained even when they complicate the therapeutic narrative.Naeem MY 2026 (/informatics/read/publications/oxtr-il6-naeem2026-38dd3f84.html) · National Center for Biotechnology Information reference (/informatics/read/publications/oxtr-il6-oxt-gene-05f41920.html) · National Center for Biotechnology Information reference (/informatics/read/publications/oxtr-il6-oxtr-gene-86bdc68e.html)
+
+ Targeting the Oxytocinergic System: A Possible Pharmacological Strategy for the Treatment of Inflammation Occurring in Different Chronic Diseases (https://doi.org/10.3390/ijms221910250) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International journal of molecular sciences · 2021
+
+ Narrative review of oxytocinergic signalling across chronic-disease models
+
+ Study summary
+
+Maps anti-inflammatory mechanisms and potential disease applications across cell and animal studies, providing a useful route to primary research.
+
+The review is not an independent replication of the studies it cites. Broad therapeutic conclusions need evaluation against the human trials and counterexamples in this chapter. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review of oxytocinergic signalling across chronic-disease models
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.3390/ijms221910250)Citation details (/informatics/read/publications/pmid-34638587-c61b5797.html)
+
+ Oxytocin and microglia in the development of social behaviour (https://doi.org/10.1098/rstb.2021.0059) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Philosophical transactions of the Royal Society of London. Series B, Biological sciences · 2022
+
+ Review of oxytocin, microglia and social development
+
+ Study summary
+
+Connects oxytocin signalling with microglial development and social-behaviour research, highlighting interactions between neural and immune systems.
+
+Developmental mechanisms and animal behaviour do not establish adult human IL-6 lowering or efficacy of a social intervention. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of oxytocin, microglia and social development
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1098/rstb.2021.0059)Citation details (/informatics/read/publications/pmid-35858111-66396731.html)
+
+ Oxytocin and Related Peptide Hormones: Candidate Anti-Inflammatory Therapy in Early Stages of Sepsis (https://doi.org/10.3389/fimmu.2022.864007) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in immunology · 2022
+
+ Review of oxytocin and related peptide candidates in early sepsis
+
+ Study summary
+
+Integrates preclinical anti-inflammatory findings and proposes potential therapeutic roles for oxytocin and related peptides in early sepsis.
+
+Candidate status is not clinical validation. Sepsis involves changing immune states, and suppression of an inflammatory marker alone is not evidence of improved survival. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of oxytocin and related peptide candidates in early sepsis
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.3389/fimmu.2022.864007)Citation details (/informatics/read/publications/pmid-35572539-f443b55c.html)
+
+ Hypothalamic Neuropeptide Brain Protection: Focus on Oxytocin (https://doi.org/10.3390/jcm9051534) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of clinical medicine · 2020
+
+ Review of hypothalamic oxytocin and brain-protection mechanisms
+
+ Study summary
+
+Surveys proposed neuroprotective pathways, including interactions with microglia, oxidative stress and inflammatory signalling.
+
+The reviewed mechanisms do not establish that peripheral oxytocin concentrations measure brain exposure or that clinical neuroprotection has been demonstrated. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of hypothalamic oxytocin and brain-protection mechanisms
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.3390/jcm9051534)Citation details (/informatics/read/publications/pmid-32438751-1ae15623.html)
+
+ The Role of Oxytocin in Abnormal Brain Development: Effect on Glial Cells and Neuroinflammation (https://doi.org/10.3390/cells11233899) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cells · 2022
+
+ Review of glia, neuroinflammation and abnormal brain development
+
+ Study summary
+
+Summarises developmental glial mechanisms that connect oxytocin-related signalling with inflammation and brain injury models.
+
+Developmental animal and cell evidence remains distinct from a human therapeutic trial. Several underlying studies overlap with other reviews in the supplied collection. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of glia, neuroinflammation and abnormal brain development
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.3390/cells11233899)Citation details (/informatics/read/publications/pmid-36497156-159465eb.html)
+
+ Current Research on the Relationships Between Oxytocin and the Immune System: An Updated Study (https://archrazi.areeo.ac.ir/article_134161.html) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Archives of Razi Institute · 2026
+
+ Narrative review; source appraisal
+
+ Study summary
+
+A broad review from the supplied search collection maps proposed relationships between oxytocin and immunity. It is retained as a reading lead and provenance record.
+
+Section 3.2 incorrectly describes OXTR as encoding oxytocin. OXT encodes the hormone precursor; OXTR encodes its receptor. This chapter uses the official gene records for that distinction and does not rely on this review for gene identity. Access: Publisher text reviewed; DOI not retrieved in Europe PMC.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review; source appraisal
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://archrazi.areeo.ac.ir/article_134161.html)Citation details (/informatics/read/publications/oxtr-il6-naeem2026-38dd3f84.html)
+
+ The Oxytocin Receptor as an Acute Phase Protein and its Signaling Pathways in Response to Inflammation (https://scholarship.miami.edu/esploro/outputs/graduate/The-Oxytocin-Receptor-as-an-Acute/991031447797402976)
+
+ University of Miami thesis repository · 2015
+
+ University of Miami master’s thesis; repository abstract
+
+ Study summary
+
+The abstract reports inflammatory induction of OXTR in THP-1 cells and investigates NF-κB-associated regulation. IL-6 alone did not reproduce the LPS-related receptor increase in the reported experiment.
+
+Full text was restricted at review. This work comes from the research lineage of the later Szeto macrophage paper; it is not counted as an independent replication. The exact dataset overlap remains unresolved. Access: Repository abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+University of Miami master’s thesis; repository abstract
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://scholarship.miami.edu/esploro/outputs/graduate/The-Oxytocin-Receptor-as-an-Acute/991031447797402976)Citation details (/informatics/read/publications/oxtr-il6-sun2015-f3a13140.html)
+
+← DOCK2, trauma and PTSD: DNA methylation and gene expression (/informatics/research/?collection=general&chapter=12)IL-6 and mental health → (/informatics/research/?collection=general&chapter=14)

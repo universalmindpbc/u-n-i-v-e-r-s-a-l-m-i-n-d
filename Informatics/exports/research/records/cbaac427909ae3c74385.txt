@@ -1,0 +1,41 @@
+Direct Observation
+of the Zigzag Edge States of a
+Supramolecular Diatomic Kagome Lattice
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-kagome-edge-states-2026-cbaac427.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Direct Observation
+of the Zigzag Edge States of a
+Supramolecular Diatomic Kagome Lattice (https://doi.org/10.1021/acs.nanolett.6c03195) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nano Letters · 2026
+
+ Molecular-lattice microscopy and tight-binding calculations · 0 citations
+
+ Study summary
+
+The authors assembled a molecular diatomic kagome lattice and observed electronic states along its zigzag edges. Microscopy and calculations connect these states to the lattice's electronic structure and topology.
+
+This is a quantum-materials result, not a demonstration of a longer-lived qubit or an error-correcting computer. It provides an example of geometry changing electronic behaviour, without establishing a Fibonacci mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular-lattice microscopy and tight-binding calculations
+
+Measurement
+
+Topological electronic edge states in a molecular lattice.
+
+Compare edge and bulk observables in an explicitly defined Hamiltonian; treat this as a materials analogy until a quantum-information observable is tested.
+
+Study design and blinding
+
+Molecular-lattice microscopy and tight-binding calculations. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://doi.org/10.1021/acs.nanolett.6c03195) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/42915366/)
+
+ Read publication ↗ (https://doi.org/10.1021/acs.nanolett.6c03195)Citation details (/informatics/read/publications/quantum-kagome-edge-states-2026-cbaac427.html)

@@ -1,0 +1,67 @@
+A randomised controlled trial of a relationship-focussed mobile phone application for improving adolescents' mental health.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-32683737-98ab7056.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A randomised controlled trial of a relationship-focussed mobile phone application for improving adolescents' mental health. (https://doi.org/10.1111/jcpp.13294) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of child psychology and psychiatry, and allied disciplines · 2020
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Primary depression outcome did not differ. Wellbeing and help-seeking intentions improved; anxiety, social efficacy and social support did not.
+
+Mostly girls, younger than target, self-report, inactive comparator; intentions are not actual help-seeking.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Include social and referral outcomes directly rather than assume a relationship app improves connection.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-32683737. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Four weeks WeClick relationship/problem-solving app
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+193 adolescents
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-32683737
+
+Include social and referral outcomes directly rather than assume a relationship app improves connection. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomized waitlist trial
+
+Masking: Automatic blocked allocation; participants and researchers explicitly unblinded.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32683737/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.13294) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7496128/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7496128/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Fjcpp.13294)
+
+ Read publication ↗ (https://doi.org/10.1111/jcpp.13294)Citation details (/informatics/read/publications/youth-pmid-32683737-98ab7056.html)

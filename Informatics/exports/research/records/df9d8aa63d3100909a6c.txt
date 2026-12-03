@@ -1,0 +1,55 @@
+Mindfulness-Based Stress Reduction for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-26241597-df9d8aa6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-Based Stress Reduction for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial (https://pubmed.ncbi.nlm.nih.gov/26241597/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JAMA · 2015
+
+ Randomized controlled trial; single-blind (clinical assessors) · 280 citations
+
+ Study summary
+
+MBSR produced greater improvement in self-reported PTSD symptoms than present-centred therapy. More participants achieved clinically significant symptom improvement, but loss of PTSD diagnosis did not differ significantly.
+
+The mean advantage was modest, and treatment-session duration differed between groups. This study did not measure gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical outcomes
+
+Intervention
+
+MBSR
+
+Comparison
+
+Present-centred group therapy
+
+Participants
+
+116 veterans with PTSD
+
+Measurement
+
+Self-reported PTSD symptoms; clinician assessments
+
+Timing
+
+9 sessions; follow-up at 2 months
+
+Trial
+
+NCT01548742
+
+Study design and blinding
+
+The publication and authors’ follow-up confirm blinded clinical interviews. Participants knew their treatment. The register labels investigators and assessors as double masked; this classification follows the confirmed assessor blinding in the published study.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/26241597/) · Study source 2 ↗ (https://doi.org/10.1001/jama.2015.8361) · Trial register ↗ (https://clinicaltrials.gov/study/NCT01548742) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10688415/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/26241597/)Citation details (/informatics/read/publications/pmid-26241597-df9d8aa6.html)

@@ -1,0 +1,1723 @@
+Mantra, mindfulness and molecular biology
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/language/1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Language · CHAPTER 01
+
+Mantra, mindfulness and molecular biology
+
+Trust FactorChapter Trust Factor: 3 of 394 papers
+
+Mantra meditation: cognition, creativity, mental health and cardiovascular outcomes
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+27 papers
+
+ Effects of a Randomized Controlled Trial of Transcendental Meditation on Components of the Metabolic Syndrome in Subjects With Coronary Heart Disease (https://pubmed.ncbi.nlm.nih.gov/16772250/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Archives of internal medicine · 2006
+
+ randomised controlled trial, single blind · 307 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16772250/)Citation details (/informatics/read/publications/pmid-16772250-c82608b1.html)
+
+ Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks (https://pubmed.ncbi.nlm.nih.gov/23149426/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Circulation. Cardiovascular quality and outcomes · 2012
+
+ randomised controlled trial, single blind · 222 citations
+
+ “This randomized, controlled trial found that a selected mind–body, stress reduction intervention, the TM program, significantly reduced risk for mortality, MI, and stroke in black men and women with coronary heart disease.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23149426/)Citation details (/informatics/read/publications/pmid-23149426-d501eef7.html)
+
+ A randomized controlled trial on effects of the Transcendental Meditation program on blood pressure, psychological distress, and coping in young adults. (https://doi.org/10.1038/ajh.2009.184) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+American Journal of Hypertension · 2009
+
+ Randomized controlled trial report · single masked role verified · 197 citations
+
+ Study summary
+
+Overall blood-pressure differences were not statistically significant. The hypertension-risk subgroup had larger reductions, alongside reported improvements in distress and coping. Subgroup cardiovascular findings do not demonstrate a general youth mental-health effect.
+
+About 30% missing posttests, inactive control, three-month duration and mixed-age student sample. Overall BP differences were nonsignificant; subgroup BP finding is not universal hypertension prevention.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Consider voluntary meditation as a component to evaluate; do not claim the lab prevents hypertension.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: american-university-tm-2006. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+TM versus wait-list; three months.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+298 randomized; 207 completed BP testing; 159 high-risk subgroup with 112 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+american-university-tm-2006
+
+Consider voluntary meditation as a component to evaluate; do not claim the lab prevents hypertension. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: Outcome assessors masked; participants knew TM versus waitlist.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/19798037/) · Study source 2 ↗ (https://doi.org/10.1038/ajh.2009.184) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3128829/) · Study source 4 ↗ (https://api.crossref.org/works/10.1038%2Fajh.2009.184) · Study source 5 ↗ (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3128829&retmode=xml)
+
+ Read publication ↗ (https://doi.org/10.1038/ajh.2009.184)Citation details (/informatics/read/publications/src-56e515aacddb-e418b3c8.html)
+
+ Effectiveness of Transcendental Meditation on Functional Capacity and Quality of Life of African Americans with Congestive Heart Failure: A Randomized Control Study (https://pmc.ncbi.nlm.nih.gov/articles/PMC2048830/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Ethnicity & disease · 2007
+
+ randomised controlled trial, single blind · 142 citations
+
+ “Results indicate that TM can be effective in improving the quality of life and functional capacity of African American congestive heart failure patients.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC2048830/)Citation details (/informatics/read/publications/pmid-17274213-8f47e47e.html)
+
+ Effects of the Transcendental Meditation Technique on Trait Anxiety: A Meta-Analysis of Randomized Controlled Trials (https://pubmed.ncbi.nlm.nih.gov/24107199/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2014
+
+ Randomized Controlled Trials · 139 citations
+
+ “Overall, TM practice is more effective than treatment as usual and most alternative treatments, with greatest effects observed in individuals with high anxiety.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24107199/)Citation details (/informatics/read/publications/pmid-24107199-65885515.html)
+
+ A Randomized Controlled Trial of the Effects of Transcendental Meditation on Quality of Life in Older Breast Cancer Patients (https://pubmed.ncbi.nlm.nih.gov/19815592/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Integrative cancer therapies · 2009
+
+ randomised controlled trial, single blind · 73 citations
+
+ “Results indicate that the Transcendental Meditation technique improves the quality of life of older breast cancer patients.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19815592/)Citation details (/informatics/read/publications/pmid-19815592-d0442276.html)
+
+ Effect of Transcendental Meditation on Employee Stress, Depression, and Burnout: A Randomized Controlled Study (https://pmc.ncbi.nlm.nih.gov/articles/PMC3951026/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Permanente journal · 2014
+
+ Randomized Controlled Study · 100 citations
+
+ “The results of this randomized controlled study indicate that the TM program was effective at four-month follow-up in reducing psychological distress and burnout in employees working in a therapeutic school for students with behavioral problems.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3951026/)Citation details (/informatics/read/publications/pmid-24626068-2a8a594d.html)
+
+ The cumulative effects of Transcendental Meditation on cognitive function — a systematic review of randomised controlled trials (https://doi.org/10.1007/bf03040500) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Wiener klinische Wochenschrift · 2003
+
+ randomised controlled trial · 95 citations
+
+ Read publication ↗ (https://doi.org/10.1007/bf03040500)Citation details (/informatics/read/publications/pmid-14743579-f1acbffd.html)
+
+ mantra meditation research via David Lynch Foundation (https://www.davidlynchfoundation.org/research.html)
+
+ Research bibliography
+
+ Research bibliography
+
+David Lynch Foundation research bibliography
+
+Education
+
+1. 21% increase in high school graduation rate, Education 133 (4): 495-500, 2013
+
+2. 10% improvement in test scores and GPA, Education 131: 556–565, 2011
+
+3. Increased attendance and decreased suspensions for high school students, Health and Quality of Life Outcomes 1:10, 2003
+
+4. Reduced ADHD symptoms and symptoms of other learning disorders, Mind & Brain: The Journal of Psychiatry 2 (1): 73-81, 2011
+
+5. Increased intelligence and creativity, Intelligence 29: 419-440, 2001
+
+6. 40% reduction in psychological distress, including stress, anxiety and depression, American Journal of Hypertension 22(12): 1326-1331, 2009
+
+7. Reduction in teacher burnout and perceived stress, Permanante Journal 18 (1): 19-23, 2014
+
+Brain Functioning
+
+1. Human Physiology 25 (1999) 171-180.
+
+2. Psychophysiology 31 Abstract (1994) S67.
+
+3. Psychophysiology 27 Supplement (1990) 4A.
+
+4. Psychophysiology 26 (1989) 529.
+
+5. International Journal of Neuroscience 15 (1981) 151-157.
+
+6. International Journal of Neuroscience 14: (1981) 147–151.
+
+7. International Journal of Neuroscience 13: (1981) 211-217.
+
+8. Psychosomatic Medicine 46: (1984) 267–276.
+
+Blood Flow to the Brain
+
+1. Physiology & Behavior, 59(3) (1996): 399-402 .
+
+2. American Journal of Physiology 235(1)(1978): R89–R92.
+
+3. Psychophysiology 13 (1976): 168.
+
+4. The Physiologist 21 (1978): 60.
+
+Flexibility of Brain Functioning
+
+1. Biological Psychology, 55 (2000): 41-55.
+
+2. Psychophysiology 14 (1977): 293–296.
+
+Efficiency of Information Transfer in the Brain
+
+1. Motivation, Motor and Sensory Processes of the Brain, Progress in Brain Research 54 (1980): 447–453.
+
+2. International Journal of Neuroscience 10 (1980): 165–170.
+
+3. Psychophysiology 26 (1989): 529.
+
+Mobilization of the Latent Reserves of the Brain
+
+1. Proceedings of the International Symposium: Physiological and Biochemical Basis of Brain Activity, St. Petersburg, Russia, (June 22–24, 1994).
+
+Intelligence in Secondary and College Students
+
+1. Intelligence 29/5 (2001): 419-440.
+
+2. Journal of Personality and Individual Differences 12 (1991): 1105–1116.
+
+3. Perceptual and Motor Skills 62 (1986): 731–738.
+
+4. College Student Journal 15 (1981): 140–146.
+
+5. Journal of Clinical Psychology 42 (1986): 161–164.
+
+6. Gedrag: Tijdschrift voor Psychologie [Behavior: Journal of Psychology] 3 (1975): 167–182.
+
+7. Dissertation Abstracts International 38(7) (1978): 3372B–3373B.
+
+8. Higher Education Research and Development 15 (1995): 73–82.
+
+Creativity
+
+1. Journal of Personality and Social Psychology 57 (1989) 950-964.
+
+2. The Journal of Creative Behavior 19 (1985) 270-275.
+
+3. Dissertation Abstracts International 38(7): 3372B–3373B, 1978.
+
+Memory
+
+1. Memory and Cognition 10 (1982): 207–215.
+
+Academic Performance
+
+1. Education 107 (1986): 49–54.
+
+2. Education 109 (1989): 302–304.
+
+3. British Journal of Educational Psychology 55 (1985): 164–166.
+
+Special Education
+
+1. Journal of Clinical Psychiatry 42 (1981) 35-36.
+
+2. Journal of Biomedicine 1 (1980) 73-88.
+
+Integration of Personality
+
+Self-Confidence and Self-Actualization
+
+1. Journal of Social Behavior and Personality 6 (1991): 189–247.
+
+2. Higher Stages of Human Development: Perspectives on Adult Growth (New York: Oxford University Press, 1990), 286–341.
+
+3. British Journal of Psychology 73 (1982) 57-68.
+
+4. College Student Journal 15 (1981): 140–146.
+
+5. Journal of Counseling Psychology 20 (1973): 565-566.
+
+6. Journal of Counseling Psychology 19 (1972): 184–187.
+
+Perception
+
+1. Perceptual and Motor Skills 49 (1979): 270.
+
+2. Perceptual and Motor Skills 64 (1987): 1003–1012.
+
+Efficiency of Perception and Memory
+
+1. Memory and Cognition 10 (1982): 207–215.
+
+Orientation Towards Positive Values
+
+1. Perceptual and Motor Skills 64 (1987): 1003–1012.
+
+Problem-Solving Ability
+
+1. Personality and Individual Differences 12 (1991): 1105–1116.
+
+2. Dissertation Abstracts International 38(7): 3372B–3373B, 1978.
+
+Hostility
+
+1. Criminal Justice and Behavior 5 (1978): 3–20.
+
+2. Criminal Justice and Behavior 6 (1979): 13–21.
+
+Left Hemispheric Functioning—Improved Verbal and Analytical Thinking
+
+1. The Journal of Creative Behavior 13 (1979): 169–180.
+
+2. The Journal of Creative Behavior 19 (1985): 270–275.
+
+3. Perceptual and Motor Skills 62 (1986): 731–738.
+
+Right Hemispheric Functioning—Improved Synthetic and Holistic Thinking
+
+1. The Journal of Creative Behavior 13 (1979): 169–180.
+
+2. Journal of Clinical Psychology 42 (1986): 161–164.
+
+3. Biofeedback and Self-Regulation 2 (1977): 407–415.
+
+Field Independence—Increased Resistance to Distraction and Social Pressure
+
+1. Perceptual and Motor Skills 39 (1974): 1031–1034.
+
+2. Perceptual and Motor Skills 65 (1987): 613–614.
+
+3. Perceptual and Motor Skills 59 (1984): 999-1000.
+
+4. Dissertation Abstracts International 38(7) (1978): 3372B–3373B.
+
+Anxiety
+
+1. Journal of Clinical Psychology 45 (1989) 957-974.
+
+2. Anxiety, Stress and Coping: An International Journal 6 (1993) 245-262.
+
+3. Journal of Clinical Psychology 33 (1977) 1076-1078.
+
+4. Dissertation Abstracts International 38(7) (1978): 3372B–3373B.
+
+5. Hospital & Community Psychiatry 26 (1975): 156–159.
+
+Depression
+
+1. Journal of Counseling and Development 64 (1986): 212–215.
+
+2. Journal of Humanistic Psychology 16(3)(1976): 51–60.
+
+3. Gedrag: Tijdschrift voor Psychologie [Behavior: Journal of Psychology] 4 (1976): 206–218.
+
+School-Related Behavior
+
+Reduction of Anger, Absenteeism, Disciplinary Infractions and Suspensions
+
+1. Annals of Behavioral Medicine 23 (2001) S100.
+
+2. Health and Quality of Life Outcomes 1 (2003): 10.
+
+Tolerance
+
+1. The Journal of Psychology 99 (1978): 121-127.
+
+2. International Journal of the Addictions 26 (1991): 293-325.
+
+3. Dissertation Abstracts International 38(7) (1978): 3372B–3373B.
+
+Substance Abuse
+
+1. Alcoholism Treatment Quarterly 11 (1994) 1-524.
+
+2. Bulletin of the Society of Psychologists in Addictive Behaviors 2 (1983) 28-33.
+
+3. The International Journal of the Addictions 12 (1977) 729-754.
+
+4. Journal of Offender Rehabilitation 36 (2003): 127–160.
+
+5. American Journal of Psychiatry 132 (1975): 942–945.
+
+6. American Journal of Psychiatry 131 (1974): 60–63.
+
+Cognitive Development in Children
+
+1. Perceptual and Motor Skills 65 (1987): 613–614
+
+2. Journal of Social Behavior and Personality 17 (2005): 65–91.
+
+3. Journal of Social Behavior and Personality 17 (2005): 47–64.
+
+Interest in Academic Activities
+
+1. Western Psychologist 4 (1974): 104–111.
+
+Health
+
+Physiological Rest
+
+1. American Physiologist 42 (1987) 879-881.
+
+2. Science 167 (1970) 1751-1754.
+
+3. American Journal of Physiology 221 (1971) 795-799.
+
+Muscle Relaxation
+
+1. Electroencephalography and Clinical Neurophysiology 35 (1973): 143–151.
+
+2. Psychopathométrié 4 (1978): 437–438.
+
+Reactions
+
+1. Personality and Individual Differences 12 (1991): 1106–1116.
+
+2. Perceptual and Motor Skills 38 (1974): 1263–1268.
+
+3. Perceptual and Motor Skills 46 (1978): 726.
+
+4. Motivation, Motor and Sensory Processes of the Brain, Progress in Brain Research 54 (1980): 447–453.
+
+5. L’Encéphale [The Brain] 10 (1984): 139–144.
+
+Stress Hormone (Plasma Cortisol)
+
+1. Hormones and Behavior 10(1)(1978): 54–60.
+
+2. Journal of Biomedicine 1 (1980): 73–88.
+
+3. Clinical and Experimental Pharmacology and Physiology 7 (1980): 75–76.
+
+4. Experientia 34 (1978): 618–619.
+
+Stability of the Autonomic Nervous System
+
+1. Psychosomatic Medicine 35 (1973): 341–349.
+
+2. Psychosomatic Medicine 44 (1982): 133–153.
+
+Response to Stress
+
+1. Psychosomatic Medicine 35 (1973): 341–349.
+
+2. Journal of Counseling and Development 64 (1986): 212–215.
+
+3. Psychosomatic Medicine 49 (1987): 212–213.
+
+4. Journal of Psychosomatic Research 33 (1989): 29–33.
+
+5. Psychosomatic Medicine 44 (1982): 133-153.
+
+6. International Journal of Neuroscience 46 (1989): 77-86.
+
+Blood Pressure in Adolescents
+
+1. Annals of Behavioral Medicine 22 (2000) S133.
+
+2. American Journal of Hypertension (2004).
+
+Blood Pressure in Hypertensive Subjects
+
+1. Hypertension 26 (1995): 820-827.
+
+2. Journal of Personality and Social Psychology 57 (1989): 950–964.
+
+Insomnia
+
+1. The New Zealand Family Physician 9 (1982): 62–65.
+
+2. Journal of Counseling and Development 64 (1986): 212–215.
+
+3. Japanese Journal of Public Health 37 (1990): 729.
+
+Family Life
+
+1. Psychological Reports 51 (1982): 887–890.
+
+2. Journal of Counseling and Development 64 (1986): 212–215
+
+Health Insurance Utilization Rates
+
+1. Psychosomatic Medicine 49 (1987) 493-507.
+
+2. American Journal of Health Promotion 10 (1996) 208-216.
+
+Mind-Body Coordination
+
+1. Journal of Clinical Psychology 42 (1986) 161-164.
+
+2. Perceptual and Motor Skills 46 (1978) 726.
+
+3. Perceptual and Motor Skills 38 (1974) 1263-1268.
+
+ Read publication ↗ (https://www.davidlynchfoundation.org/research.html)Citation details (/informatics/read/publications/src-2c770034898e-fa7e2cb1.html)
+
+ Mantram repetition and psychological distress: A systematic review and meta-analysis (https://pubmed.ncbi.nlm.nih.gov/36427257/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of psychiatric and mental health nursing · 2023
+
+ Systematic review + meta-analysis
+
+ Study summary
+
+Across the eligible comparison studies, mantram repetition produced a small pooled reduction in psychological distress.
+
+Only four of 12 retrieved studies measured distress with comparison groups.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/36427257/)Citation details (/informatics/read/publications/pmid-36427257-471771c8.html)
+
+ Randomized controlled trials of mind-body interventions for posttraumatic stress disorder: a systematic review (https://doi.org/10.3389/fpsyg.2023.1219296) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2023
+
+ Systematic review of RCTs
+
+ Study summary
+
+Meditation- and mantra-based interventions had moderate strength of evidence versus passive controls in the PTSD trial record reviewed by VA-affiliated researchers.
+
+Comparator quality, heterogeneous measures and limited objective outcomes constrain interpretation.
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2023.1219296)Citation details (/informatics/read/publications/pmid-38327501-50b34cb0.html)
+
+ Effectiveness of Mantra-Based Meditation on Mental Health: A Systematic Review and Meta-Analysis (https://pubmed.ncbi.nlm.nih.gov/35329068/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International journal of environmental research and public health · 2022
+
+ Systematic review + meta-analysis
+
+ Study summary
+
+RCT evidence showed small-to-moderate reductions in anxiety, depression, stress and post-traumatic stress for mantra-based meditation.
+
+The review found risk of bias and too few psychiatric samples or long-term follow-ups.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35329068/)Citation details (/informatics/read/publications/pmid-35329068-dba8b26c.html)
+
+ Transcendental Meditation versus exposure therapy in veterans with PTSD (https://doi.org/10.1016/S2215-0366(18)30384-5) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Lancet Psychiatry / U.S. DoD funded · 2018
+
+ Anchor randomised controlled trial
+
+ Study summary
+
+In 203 veterans, Transcendental Meditation was non-inferior to prolonged exposure therapy for change in clinician-assessed PTSD symptoms at three months.
+
+One trial of a structured 12-session practice; it does not test passive or sub-audible mantra delivery.
+
+ Read publication ↗ (https://doi.org/10.1016/S2215-0366(18)30384-5)Citation details (/informatics/read/publications/portal-b171bb6d1a29-c219357a.html)
+
+ Individual Treatment of Posttraumatic Stress Disorder Using Mantram Repetition: A Randomized Clinical Trial. (https://pubmed.ncbi.nlm.nih.gov/29921143/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The American journal of psychiatry · 2018
+
+ Single-blind randomized controlled trial (outcome assessors blinded) · 45 citations
+
+ Study summary
+
+A two-site trial in 173 veterans found greater clinician-rated PTSD improvement with an eight-week mantram programme than present-centred therapy; the between-group CAPS difference was approximately ten points. Insomnia also improved.
+
+Participants knew the intervention received. Not every responder measure differed, and results apply to taught mantram practice rather than passive or sub-audible delivery.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Present-centred therapy
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29921143/) · Study source 2 ↗ (https://doi.org/10.1176/appi.ajp.2018.17060611)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29921143/)Citation details (/informatics/read/publications/pmid-29921143-0bb7e4a4.html)
+
+ Effects of spiritual mantram repetition on HIV outcomes: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/16847590/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of behavioral medicine · 2006
+
+ Randomized controlled trial · 64 citations
+
+ Study summary
+
+Among 93 adults living with HIV, mantram repetition improved trait anger and selected spiritual-wellbeing measures relative to an attention-control programme.
+
+Benefits were outcome-specific. Associations between practice frequency and improvement are observational within the trial and do not establish a dose-response effect or an HIV disease-modifying benefit.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Attention control
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/16847590/) · Study source 2 ↗ (https://doi.org/10.1007/s10865-006-9063-6)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16847590/)Citation details (/informatics/read/publications/pmid-16847590-a82e2a80.html)
+
+ A spiritually based group intervention for combat veterans with posttraumatic stress disorder: feasibility study. (https://pubmed.ncbi.nlm.nih.gov/18356284/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of holistic nursing : official journal of the American Holistic Nurses' Association · 2008
+
+ Randomized feasibility trial · 50 citations
+
+ Study summary
+
+A small mantram study in combat veterans reported promising effects on PTSD symptoms, distress and quality of life, with 29 of 33 enrolled participants completing the study.
+
+This feasibility study used a delayed-treatment comparison and imprecise small-sample estimates. It provides a development signal rather than definitive clinical effectiveness evidence.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Delayed treatment
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/18356284/) · Study source 2 ↗ (https://doi.org/10.1177/0898010107311276) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4083747/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/18356284/)Citation details (/informatics/read/publications/pmid-18356284-731f4f0e.html)
+
+ Mindful attention increases and mediates psychological outcomes following mantram repetition practice in veterans with posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/25397817/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Medical care · 2014
+
+ Secondary analysis of a randomized controlled trial · 43 citations
+
+ Study summary
+
+In a 146-veteran trial, adding mantram repetition to usual care increased mindful attention; changes in mindful attention statistically mediated improvements in PTSD symptoms, depression and wellbeing.
+
+This is a secondary mechanistic analysis of the underlying trial. Statistical mediation does not prove the causal mechanism, and the comparison did not isolate attention or expectancy effects.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Treatment as usual
+
+Secondary publication from the 146-veteran mantram trial
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25397817/) · Study source 2 ↗ (https://doi.org/10.1097/mlr.0000000000000200)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25397817/)Citation details (/informatics/read/publications/pmid-25397817-3a1af3de.html)
+
+ Targeting hyperarousal: Mantram Repetition Program for PTSD in US veterans. (https://pubmed.ncbi.nlm.nih.gov/31632617/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European journal of psychotraumatology · 2019
+
+ Secondary analysis of a randomized controlled trial · 17 citations
+
+ Study summary
+
+In the 173-veteran mantram trial, hyperarousal improved more than with nonspecific psychotherapy, with effect sizes of 0.57 after treatment and 0.52 at follow-up.
+
+This reuses the cohort reported in PMID 29921143 and is not an independent replication. Mediation analyses support a hypothesis about hyperarousal, not proof of an exclusive mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Nonspecific psychotherapy
+
+Parent publication PMID 29921143
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/31632617/) · Study source 2 ↗ (https://doi.org/10.1080/20008198.2019.1665768) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6781252/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31632617/)Citation details (/informatics/read/publications/pmid-31632617-af64072d.html)
+
+ An Internet Mantram Repetition Program to Promote Well-being in Breast Cancer Survivors: A Feasibility Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/39427264/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Integrative cancer therapies · 2024
+
+ Randomized feasibility trial · 1 citation
+
+ Study summary
+
+A 26-person internet mantram pilot in breast-cancer survivors established delivery feasibility and reported exploratory changes in stress, spiritual wellbeing and selected serum cytokines.
+
+Clinical and cytokine outcomes were secondary. Pooled pre/post stress changes do not establish a randomised between-group effect; the small cytokine subset requires replication and measured proteins rather than gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39427264/) · Study source 2 ↗ (https://doi.org/10.1177/15347354241290504) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11494668/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39427264/)Citation details (/informatics/read/publications/pmid-39427264-8db92563.html)
+
+ A randomised controlled trial of stress reduction for hypertension in older African Americans. (https://pubmed.ncbi.nlm.nih.gov/7591024/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Hypertension (Dallas, Tex. : 1979) · 1995
+
+ Single-blind randomized controlled trial (outcome assessors blinded) · 183 citations
+
+ Study summary
+
+A trial enrolling 127 older Black adults with hypertension found greater three-month blood-pressure reductions with Transcendental Meditation than progressive muscle relaxation or health education, using blinded blood-pressure observers.
+
+Sixteen participants were lost to follow-up. The older, short-duration trial does not establish sustained cardiovascular-event reduction or replacement of antihypertensive care.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Progressive muscle relaxation and health education
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/7591024/) · Study source 2 ↗ (https://doi.org/10.1161/01.hyp.26.5.820)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/7591024/)Citation details (/informatics/read/publications/pmid-7591024-7cdd398a.html)
+
+ A Pilot Randomized Controlled Trial of Transcendental Meditation as Treatment for Posttraumatic Stress Disorder in Veterans. (https://pubmed.ncbi.nlm.nih.gov/33734493/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of traumatic stress · 2022
+
+ Single-blind randomized controlled pilot trial · 15 citations
+
+ Study summary
+
+In 40 veterans with PTSD, Transcendental Meditation reduced clinician-rated symptoms more than usual care over 12 weeks. Half of the meditation group no longer met PTSD criteria, compared with 10% of controls.
+
+A small pilot with usual-care comparison. Anger and quality of life did not differ significantly; this does not establish equivalence to trauma-focused psychotherapy.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Treatment as usual
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33734493/) · Study source 2 ↗ (https://doi.org/10.1002/jts.22665)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33734493/)Citation details (/informatics/read/publications/pmid-33734493-1789114b.html)
+
+ Reduced Trauma Symptoms and Perceived Stress in Male Prison Inmates through the Transcendental Meditation Program: A Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/27723444/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Permanente journal · 2016
+
+ Randomized controlled trial · 19 citations
+
+ Study summary
+
+In 181 male prisoners, Transcendental Meditation reduced self-reported trauma symptoms and perceived stress relative to usual care after four months.
+
+The control did not match instructor attention. Self-reported trauma symptoms are distinct from independently confirmed PTSD remission, and findings do not establish an effect on reoffending.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Usual care
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/27723444/) · Study source 2 ↗ (https://doi.org/10.7812/tpp/16-007) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5101089/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/27723444/)Citation details (/informatics/read/publications/pmid-27723444-d36a2202.html)
+
+ Randomized controlled trial of stress reduction with meditation and health education in black men and women with high normal and normal blood pressure. (https://pubmed.ncbi.nlm.nih.gov/34729544/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ American journal of preventive cardiology · 2021
+
+ Randomized controlled trial · 11 citations
+
+ Study summary
+
+Among 304 Black adults stratified by baseline blood pressure, meditation reduced systolic pressure by approximately 3.3 mmHg relative to health education in the high-normal-pressure group.
+
+The benefit did not extend to the normal-pressure group or diastolic pressure. Hypertension-event differences were not significant, so the result is subgroup- and endpoint-specific.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Health education
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34729544/) · Study source 2 ↗ (https://doi.org/10.1016/j.ajpc.2021.100279) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8546372/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/34729544/)Citation details (/informatics/read/publications/pmid-34729544-58a2e32b.html)
+
+ Clinical Nurse Well-being Improved Through Transcendental Meditation: A Multimethod Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/38078959/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Journal of nursing administration · 2024
+
+ Randomized controlled trial · 9 citations
+
+ Study summary
+
+A 104-nurse trial across three hospitals reported improved wellbeing and lower burnout, anxiety and PTSD symptoms after Transcendental Meditation compared with delayed instruction.
+
+The waitlist comparison leaves attention and expectancy effects unresolved. Outcomes were self-reported over three months; effects on patient care were not established.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Delayed instruction
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38078959/) · Study source 2 ↗ (https://doi.org/10.1097/nna.0000000000001372)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38078959/)Citation details (/informatics/read/publications/pmid-38078959-e629f0a9.html)
+
+ The impact of Transcendental Meditation on psychological distress and coping in the lives of women in Uganda: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/41642087/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Health care for women international · 2026
+
+ Randomized controlled trial · 1 citation
+
+ Study summary
+
+In 199 women living in poverty in Uganda, three months of Transcendental Meditation reduced perceived stress, anger and fatigue and improved self-efficacy and sleep quality relative to waitlist.
+
+The trial relied on self-report and a waitlist comparator. Later reports of improved relationships or responses to domestic violence are not evidence that meditation prevents violence.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41642087/) · Study source 2 ↗ (https://doi.org/10.1080/07399332.2025.2611927)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41642087/)Citation details (/informatics/read/publications/pmid-41642087-c4fe3720.html)
+
+ Improving happiness, resilience, and self-efficacy while reducing stress for rural Lebanese women using the Transcendental Meditation practice: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/42640862/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Women's health (London, England) · 2026
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 114 rural Lebanese women, three months of Transcendental Meditation improved stress, happiness, resilience and self-efficacy relative to the comparison group.
+
+Short follow-up and self-reported outcomes limit generalisation. Replication with longer follow-up and appraisal of investigator affiliations are important for assessing confidence.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Comparison group described as active waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42640862/) · Study source 2 ↗ (https://doi.org/10.1177/17455057261479602) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13519192/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42640862/)Citation details (/informatics/read/publications/pmid-42640862-3a7b9e28.html)
+
+ Effect of meditation on psychological distress and brain functioning: A randomized controlled study. (https://pubmed.ncbi.nlm.nih.gov/29936408/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain and cognition · 2018
+
+ Randomized controlled trial · 24 citations
+
+ Study summary
+
+In 96 school-district staff, Transcendental Meditation improved mood and distress relative to waitlist over four months. An EEG subset of 79 participants also showed changes in the study's Brain Integration Scale.
+
+The EEG composite is a study-specific measure, not proof of globally improved brain function. A waitlist does not isolate practice-specific effects from support and expectancy.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Mantram repetition programme
+
+Comparison
+
+Waitlist
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29936408/) · Study source 2 ↗ (https://doi.org/10.1016/j.bandc.2018.03.011)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29936408/)Citation details (/informatics/read/publications/pmid-29936408-aa4beaa9.html)
+
+Meditation, mindfulness and related practices: gene expression and epigenetics
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+22 papers
+
+ Mindfulness‐based cancer recovery and supportive‐expressive therapy maintain telomere length relative to controls in distressed breast cancer survivors Cancer, Wiley Periodicals (https://pubmed.ncbi.nlm.nih.gov/25367403/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Cancer · 2015
+
+ randomised controlled trial, double blind · 160 citations
+
+ “Psychosocial interventions providing stress reduction and emotional support resulted in trends toward telomere length maintenance in distressed breast cancer survivors, compared with decreases in usual care”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25367403/)Citation details (/informatics/read/publications/pmid-25367403-0f389baa.html)
+
+ Regular Yoga Practice Improves Antioxidant Status, Immune Function, and Stress Hormone Releases in Young Healthy People: A Randomized, Double Blind, Controlled Pilot Study (https://pubmed.ncbi.nlm.nih.gov/26181573/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2015
+
+ randomised controlled trial, double blind · 57 citations
+
+ “Regular yoga practice remarkably attenuated oxidative stress and improved antioxidant levels of the body.”
+
+“Yoga practice also significantly increased immune-related cytokines, such as interleukin-12”
+
+“Moreover, yoga beneficially affected stress hormone releases as well as partially improved immune function”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/26181573/)Citation details (/informatics/read/publications/pmid-26181573-299f9f43.html)
+
+ Epigenetic Changes Associated With Two Different Conceptualisations of Meditation- A Randomised Trial (https://ses.library.usyd.edu.au/handle/2123/16649) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Sydney Medical School The University of Sydney
+
+ Randomised Trial
+
+ “it is shown that two different definitions of meditation are able to change the expression of genes in distinct ways and that the mental silence definition of meditation may exert its biological effects by altering the expression of genes related to the immune system/inflammation, cancer and cell structure and function”
+
+ Read publication ↗ (https://ses.library.usyd.edu.au/handle/2123/16649)Citation details (/informatics/read/publications/src-c4163b9ea6af-57d14f6c.html)
+
+ Mindfulness-Based Stress Reduction training reduces loneliness and pro-inflammatory gene expression in older adults: a small randomized controlled trial (https://doi.org/10.1016/j.bbi.2012.07.006) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2012
+
+ randomised controlled trial, single blind · 458 citations
+
+ “This work provides an initial indication that mindfulness based stress reduction may be a novel treatment approach for reducing loneliness and related pro-inflammatory gene expression in older adults”
+
+ Study design and blinding
+
+The paper reports that blinded study staff collected post-treatment measures and blood samples.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3635809/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/22820409/) · Study source 3 ↗ (https://doi.org/10.1016/j.bbi.2012.07.006)
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2012.07.006)Citation details (/informatics/read/publications/pmid-22820409-26202ec4.html)
+
+ Pilot Study on Epigenetic Response to A Mind-Body Treatment (https://pmc.ncbi.nlm.nih.gov/articles/PMC6067070/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational medicine @ UniSa · 2017
+
+ Uncontrolled pre/post pilot study · 9 citations
+
+ “DNA epigenetic status of the subjects was affected by the MBT-T mind-body therapeutic protocol treatment.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6067070/)Citation details (/informatics/read/publications/pmid-30083522-0e39b836.html)
+
+ What Is the Molecular Signature of Mind–Body Interventions? A Systematic Review of Gene Expression Changes Induced by Meditation and Related Practices (https://doi.org/10.3389/fimmu.2017.00670) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Immunology · 2017
+
+ randomised controlled trial · 121 citations
+
+ “The results of 18 studies that used gene expression analysis in research on meditation and related MBIs have overall found downregulation of NF- κ B-targeted genes, which can be understood as the reversal of the molecular signature of the effects of chronic stress”
+
+ Read publication ↗ (https://doi.org/10.3389/fimmu.2017.00670)Citation details (/informatics/read/publications/pmid-28670311-6579a48f.html)
+
+ Yogic meditation reverses NF- κ B and IRF-related transcriptome dynamics in leukocytes of family dementia caregivers in a randomized controlled trial (https://doi.org/10.1016/j.psyneuen.2012.06.011) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology
+
+ randomised controlled trial · 219 citations
+
+ “A brief daily yogic meditation intervention may reverse the pattern of increased NF- κ B-related transcription of pro-inflammatory cytokines and decreased IRF1-related transcription of innate antiviral response genes previously observed in healthy individuals confronting a significant life stressor”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2012.06.011)Citation details (/informatics/read/publications/src-e9b23a765f28-9f5266bf.html)
+
+ Yoga reduces inflammatory signaling in fatigued breast cancer survivors: A randomized controlled trial (https://doi.org/10.1016/j.psyneuen.2014.01.019) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2014
+
+ randomised controlled trial · 181 citations
+
+ “A 12-week restorative Iyengar yoga intervention reduced inflammation-related gene expression in breast cancer survivors with persistent fatigue. These findings suggest that a targeted yoga program may have beneficial effects on inflammatory activity in this patient population, with potential relevance for behavioral and physical health.”
+
+“the yoga group showed reduced activity of the pro-inflammatory transcription factor nuclear factor kappa B (NF- κ B)”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2014.01.019)Citation details (/informatics/read/publications/pmid-24703167-cbbd1105.html)
+
+ Impact of mindfulness based stress reduction on sperm DNA damage (https://doi.org/10.1016/j.jasi.2018.07.003) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of the Anatomical Society of India · 2018
+
+ randomised controlled trial · 6 citations
+
+ “A 4-week mindfulness based stress reduction resulted in significant improvement in sperm DNA integrity and regulation of oxidative stress may affect the sperm epigenome”
+
+ Read publication ↗ (https://doi.org/10.1016/j.jasi.2018.07.003)Citation details (/informatics/read/publications/doi-0bf0e1873d286226-109b6845.html)
+
+ Genomic profiling of neutrophil transcripts in Asian Qigong practitioners: a pilot study in gene regulation by mind-body interaction (https://pubmed.ncbi.nlm.nih.gov/15750361/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2005
+
+ 66 citations
+
+ “Qigong practice may regulate immunity, metabolic rate, and cell death, possibly at the transcriptional level. Our pilot study provides the first evidence that Qigong practice may exert transcriptional regulation at a genomic level”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/15750361/)Citation details (/informatics/read/publications/pmid-15750361-99786339.html)
+
+ The Effects of Stress and Meditation on the Immune System, Human Microbiota, & Epigenetics (https://pubmed.ncbi.nlm.nih.gov/29306937/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Advances in mind-body medicine · 2017
+
+ 32 citations
+
+ “Meditation helps regulate the stress response, thereby suppressing chronic inflammation states and maintaining a healthy gut-barrier function. Conclusions The current research team recommends the integration of meditation into conventional health care and wellness models”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29306937/)Citation details (/informatics/read/publications/pmid-29306937-fc4a8cdf.html)
+
+ The impact of psychological distress during pregnancy on the developing fetus: biological mechanisms and the potential benefits of mindfulness interventions (https://doi.org/10.1515/jpm-2016-0189)
+
+ Journal of Perinatal Medicine
+
+ 29 citations
+
+ Read publication ↗ (https://doi.org/10.1515/jpm-2016-0189)Citation details (/informatics/read/publications/src-be597886099b-17f33854.html)
+
+ The bioinformatics of psychosocial genomics in alternative and complementary medicine (https://pubmed.ncbi.nlm.nih.gov/12853721/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Forschende Komplementarmedizin und klassische Naturheilkunde = Research in complementary and natural classical medicine · 2003
+
+ 12 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/12853721/)Citation details (/informatics/read/publications/pmid-12853721-4e1876bb.html)
+
+ Rapid gene expression changes in peripheral blood lymphocytes upon practice of a comprehensive yoga program (https://doi.org/10.1371/journal.pone.0061910) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2013
+
+ 99 citations
+
+ “there are rapid (within 2 hours of start of practice) and significant gene expression changes in PBMCs peripheral blood mononuclear cells of practitioners during a comprehensive yoga program. These data suggest that previously reported effects of yoga practices have an integral physiological component at the molecular level which is initiated immediately during practice and may form the basis for the long term stable effects”
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0061910)Citation details (/informatics/read/publications/pmid-23613970-d3854e62.html)
+
+ Genomic counter-stress changes induced by the relaxation response (https://pmc.ncbi.nlm.nih.gov/articles/PMC2432467/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2008
+
+ Gene-expression study; nonrandomized comparisons · 355 citations
+
+ “This study provides the first compelling evidence that the RR relaxation response elicits specific gene expression changes in short-term and long-term practitioners. Our results suggest consistent and constitutive changes in gene expression resulting from RR may relate to long term physiological effects.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC2432467/)Citation details (/informatics/read/publications/pmid-18596974-53faafe2.html)
+
+ Regulation of gene expression by yoga, meditation & related practices: a review of recent studies (https://doi.org/10.1016/j.ajp.2012.10.002) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Asian journal of psychiatry · 2013
+
+ 76 citations
+
+ “Three recent studies started to provide some of this information through gene expression profiling in circulating immune cells, which support the hypothesis that yogic/meditative practices have a measurable effect at the molecular level”
+
+ Read publication ↗ (https://doi.org/10.1016/j.ajp.2012.10.002)Citation details (/informatics/read/publications/pmid-23380323-2a3362c5.html)
+
+ Rapid changes in histone deacetylases and inflammatory gene expression in expert meditators (https://doi.org/10.1016/j.psyneuen.2013.11.004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2014
+
+ 256 citations
+
+ Study design and blinding
+
+Expert meditators and controls were compared without random allocation.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4039194/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/24485481/) · Study source 3 ↗ (https://doi.org/10.1016/j.psyneuen.2013.11.004)
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2013.11.004)Citation details (/informatics/read/publications/pmid-24485481-6b883851.html)
+
+ Genome-wide expression changes in a higher state of consciousness (https://doi.org/10.1016/j.concog.2012.06.003) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Consciousness and cognition · 2012
+
+ 17 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.concog.2012.06.003)Citation details (/informatics/read/publications/pmid-22742996-3f7c2c12.html)
+
+ Social regulation of gene expression in human leukocytes (https://doi.org/10.1186/gb-2007-8-9-r189) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Genome biology · 2007
+
+ 711 citations
+
+ Bibliography provenance · NPL-13
+
+NPL-13 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedCole SW et al. (2007). "Social regulation of gene expression in human leukocytes." Genome Biology 8(9):R189
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Social+regulation+of+gene+expression+in+human+leukocytes%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://doi.org/10.1186/gb-2007-8-9-r189)Citation details (/informatics/read/publications/pmid-17854483-0523bd5c.html)
+
+ Psychosocial genomics: gene expression, neurogenesis, and human experience in mind-body medicine (https://pubmed.ncbi.nlm.nih.gov/12629875/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Advances in mind-body medicine · 2002
+
+ 43 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/12629875/)Citation details (/informatics/read/publications/pmid-12629875-f36e4612.html)
+
+ Epigenetic changes in response to tai chi practice: a pilot investigation of DNA methylation marks (https://pubmed.ncbi.nlm.nih.gov/22719790/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Evidence-based complementary and alternative medicine : eCAM · 2012
+
+ 36 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22719790/)Citation details (/informatics/read/publications/pmid-22719790-359ee562.html)
+
+ Mind-controlled transgene expression by a wireless-powered optogenetic designer cell implant (https://doi.org/10.1038/ncomms6392) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2014
+
+ 95 citations
+
+ Read publication ↗ (https://doi.org/10.1038/ncomms6392)Citation details (/informatics/read/publications/pmid-25386727-50531483.html)
+
+Oxytocin, OXTR variation and responses to meditation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 papers
+
+ Effects of oxytocin administration on spirituality and emotional responses to meditation (https://pmc.ncbi.nlm.nih.gov/articles/PMC5040919/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Social cognitive and affective neuroscience · 2016
+
+ 44 citations
+
+ “the effect of oxytocin on spirituality was moderated by oxytocin-related genotypes.”
+
+“participants were also genotyped for polymorphisms in two genes critical for oxytocin signaling, the oxytocin receptor gene ( OXTR rs53576) and CD38 (rs6449182 and rs3796863).”
+
+“These results provide the first experimental evidence that spirituality, endorsed by millions worldwide, appears to be supported by oxytocin.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5040919/)Citation details (/informatics/read/publications/pmid-27317929-39d4dbd1.html)
+
+ Common variant in OXTR predicts growth in positive emotions from loving-kindness training (https://doi.org/10.1016/j.psyneuen.2016.08.010) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychoneuroendocrinology · 2016
+
+ 27 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2016.08.010)Citation details (/informatics/read/publications/pmid-27543885-c1ac5832.html)
+
+ Neurogenetic Mechanisms of Self-Compassionate Mindfulness: the Role of Oxytocin-Receptor Genes (https://link.springer.com/article/10.1007/s12671-019-01141-7)
+
+ Mindfulness
+
+ 3 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s12671-019-01141-7)Citation details (/informatics/read/publications/src-6b8b9506be26-dff87ba4.html)
+
+ Oxytocin receptor gene (OXTR) is related to psychological resources (https://pmc.ncbi.nlm.nih.gov/articles/PMC3174632/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the National Academy of Sciences of the United States of America · 2011
+
+ 273 citations
+
+ “Psychological resources of optimism, mastery, and self-esteem have been found to be significant predictors of effective stress management, neurophysiological responses to stress, and physical and psychological health-related outcomes in previous research. The present results suggest that OXTR is one gene that is linked to these resources”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3174632/)Citation details (/informatics/read/publications/pmid-21896752-a2aae3b1.html)
+
+Mindfulness and related practices: IL-6, inflammation and mental health
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+16 papers
+
+ Depression following open‐heart surgery: A path model involving interleukin‐6, spiritual struggle, and hope under preoperative distress (https://pubmed.ncbi.nlm.nih.gov/20593431/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of clinical psychology · 2010
+
+ 40 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20593431/)Citation details (/informatics/read/publications/pmid-20593431-69336762.html)
+
+ Tai chi, cellular inflammation, and transcriptome dynamics in breast cancer survivors with insomnia: a randomized controlled trial (https://pubmed.ncbi.nlm.nih.gov/25749595/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of the National Cancer Institute. Monographs · 2014
+
+ randomised controlled trial · 93 citations
+
+ “Among breast cancer survivors with insomnia, 3 months of Tai Chi reduced cellular inflammatory responses, and reduced expression of genes encoding proinflammatory mediators. Given the link between inflammation and cancer, these findings provide an evidence-based molecular framework to understand the potential salutary effects of Tai Chi on cancer survivorship”
+
+“Levels of toll-like receptor-4-activated monocyte production of IL-6 showed an overall reduction in Tai Chi”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25749595/)Citation details (/informatics/read/publications/pmid-25749595-d27e033d.html)
+
+ Openness and conscientiousness predict 34-SSweek patterns of Interleukin-6 in older persons (https://doi.org/10.1016/j.bbi.2011.01.003) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2011
+
+ 57 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2011.01.003)Citation details (/informatics/read/publications/pmid-21241793-029ebc6e.html)
+
+ Trait mindfulness is associated with blood pressure and interleukin-6: exploring interactions among subscales of the Five Facet Mindfulness Questionnaire to better understand relationships between mindfulness and health (https://doi.org/10.1007/s10865-014-9575-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of behavioral medicine · 2015
+
+ 71 citations
+
+ Read publication ↗ (https://doi.org/10.1007/s10865-014-9575-4)Citation details (/informatics/read/publications/pmid-24888477-6804408a.html)
+
+ A Pilot Study Evaluating the Effect of Mindfulness-Based Stress Reduction on Psychological Status, Physical Status, Salivary Cortisol, and Interleukin-6 Among Advanced-Stage Cancer Patients and Their Caregivers (https://pubmed.ncbi.nlm.nih.gov/22442202/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of holistic nursing : official journal of the American Holistic Nurses' Association · 2012
+
+ 150 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22442202/)Citation details (/informatics/read/publications/pmid-22442202-c0c1cad4.html)
+
+ Mindfulness meditation and the immune system: a systematic review of randomized controlled trials (https://pmc.ncbi.nlm.nih.gov/articles/PMC4940234/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Annals of the New York Academy of Sciences · 2016
+
+ randomised controlled trial · 310 citations
+
+ “The findings suggest possible effects of mindfulness meditation on specific markers of inflammation, cell‐mediated immunity, and biological aging”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4940234/)Citation details (/informatics/read/publications/pmid-26799456-ac949175.html)
+
+ Yoga, Meditation and Mind-Body Health: Increased BDNF, Cortisol Awakening Response, and Altered Inflammatory Marker Expression after a 3-Month Yoga and Meditation Retreat (https://doi.org/10.3389/fnhum.2017.00315) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Human Neuroscience · 2017
+
+ 86 citations
+
+ “The results of this 3-month pre-post study indicate that participation in this yoga and meditation retreat was associated with alterations in psychological functioning, neurotrophic pathways, HPA axis activity, and inflammatory pathway signaling suggesting enhanced stress resilience and well-being”
+
+“As a group, participants showed significant improvements in depression, anxiety, somatic complaints, increases in mindfulness scores, and a small but significant decrease in BMI”
+
+ Read publication ↗ (https://doi.org/10.3389/fnhum.2017.00315)Citation details (/informatics/read/publications/pmid-28694775-c454f825.html)
+
+ Mindfulness meditation for younger breast cancer survivors: A randomized controlled trial (https://pubmed.ncbi.nlm.nih.gov/25537522/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cancer · 2015
+
+ randomised controlled trial · 194 citations
+
+ “A brief, mindfulness‐based intervention demonstrated preliminary short‐term efficacy in reducing stress, behavioral symptoms, and proinflammatory signaling in younger breast cancer survivors”
+
+“women in the mindfulness group who practiced more frequently did evidence lower levels of IL‐6 at the post‐treatment assessment”
+
+“our trial indicates that the benefits of mindfulness may extend to genomic markers of inflammation, including reductions in proinflammatory gene expression and activity of the proinflammatory transcription factor NF‐ κ B”
+
+ Study design and blinding
+
+The published methods describe randomization to mindfulness or waitlist but do not report masked outcome assessment.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4393338/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/25537522/) · Study source 3 ↗ (https://doi.org/10.1002/cncr.29194)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25537522/)Citation details (/informatics/read/publications/pmid-25537522-3e3bf63c.html)
+
+ Alterations in Resting-State Functional Connectivity Link Mindfulness Meditation With Reduced Interleukin-6: A Randomized Controlled Trial (https://doi.org/10.1016/j.biopsych.2016.01.008) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Biological psychiatry · 2016
+
+ randomised controlled trial · 218 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.biopsych.2016.01.008)Citation details (/informatics/read/publications/pmid-27021514-85c61f84.html)
+
+ Effect of compassion meditation on neuroendocrine, innate immune and behavioral responses to psychosocial stress (https://doi.org/10.1016/j.psyneuen.2008.08.011)
+
+ Psychoneuroendocrinology
+
+ 825 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2008.08.011)Citation details (/informatics/read/publications/src-7e2f0ecca8d8-85cd9ff9.html)
+
+ Innate immune, neuroendocrine and behavioral responses to psychosocial stress do not predict subsequent compassion meditation practice time (https://doi.org/10.1016/j.psyneuen.2009.06.008)
+
+ Psychoneuroendocrinology
+
+ 119 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2009.06.008)Citation details (/informatics/read/publications/src-5fad89c454d7-16b36379.html)
+
+ Mindfulness Meditation for Alcohol Relapse Prevention: A Feasibility Pilot Study (https://doi.org/10.1097/adm.0b013e31816f8546) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of addiction medicine · 2008
+
+ 146 citations
+
+ Read publication ↗ (https://doi.org/10.1097/adm.0b013e31816f8546)Citation details (/informatics/read/publications/pmid-21768988-ab970057.html)
+
+ Loving-kindness and compassion meditation: Potential for psychological interventions (https://pmc.ncbi.nlm.nih.gov/articles/PMC3176989/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical psychology review · 2011
+
+ Review · 880 citations
+
+ “Neuroendocrine studies suggest that compassion meditation reduces subjective distress and immune response to stress”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3176989/)Citation details (/informatics/read/publications/pmid-21840289-d747e6eb.html)
+
+ Effects of Buddhism Walking Meditation on Depression, Functional Fitness, and Endothelium-Dependent Vasodilation in Depressed Elderly (https://pubmed.ncbi.nlm.nih.gov/24372522/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2014
+
+ 71 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24372522/)Citation details (/informatics/read/publications/pmid-24372522-0ceca332.html)
+
+ Self-compassion as a predictor of interleukin-6 response to acute psychosocial stress (https://doi.org/10.1016/j.bbi.2013.11.006)
+
+ Brain, Behavior, and Immunity
+
+ 175 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2013.11.006)Citation details (/informatics/read/publications/src-560b5106d25b-5917be5d.html)
+
+ Comparison of cognitive behavioral and mindfulness meditation interventions on adaptation to rheumatoid arthritis for patients with and without history of recurrent depression (https://psycnet.apa.org/record/2008-06469-005)
+
+ Journal of Consulting and Clinical Psychology
+
+ 472 citations
+
+ Read publication ↗ (https://psycnet.apa.org/record/2008-06469-005)Citation details (/informatics/read/publications/src-915d4f585947-f78ef83f.html)
+
+Meditation, telomeres, telomerase and epigenetic ageing
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+6 papers
+
+ Changes in stress, eating, and metabolic factors are related to changes in telomerase activity in a randomized mindfulness intervention pilot study (https://doi.org/10.1016/j.psyneuen.2011.10.008) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2012
+
+ randomised controlled trial · 194 citations
+
+ “telomerase activity may be in part regulated by levels of both psychological and metabolic stress”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2011.10.008)Citation details (/informatics/read/publications/pmid-22169588-44c29031.html)
+
+ Epigenetic clock analysis in long-term meditators (https://doi.org/10.1016/j.psyneuen.2017.08.016) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2017
+
+ randomised controlled trial · 31 citations
+
+ “integrating meditation practice into daily routine may have a protecting effect in terms of epigenetic aging in the long run”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2017.08.016)Citation details (/informatics/read/publications/pmid-28889075-0d7074df.html)
+
+ Loving-Kindness Meditation practice associated with longer telomeres in women (https://doi.org/10.1016/j.bbi.2013.04.005) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain, behavior, and immunity · 2013
+
+ 116 citations
+
+ “Relative telomere length was longer in Loving-Kindness (metta) meditators vs. controls, suggesting that this practice may alter a biomarker associated with longevity”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2013.04.005)Citation details (/informatics/read/publications/pmid-23602876-ac1edfd8.html)
+
+ Telomerase Activity and Cellular Aging Might Be Positively Modified by a Yoga-Based Lifestyle Intervention (https://pubmed.ncbi.nlm.nih.gov/25964984/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2015
+
+ 45 citations
+
+ “Adopting yoga/meditation-based lifestyle modification causes reversal of markers of aging, mainly oxidative stress, telomerase activity, and oxidative DNA damage.”
+
+“This may not only delay aging and prolong a youthful healthy life but also delay or prevent onset of several lifestyle-related diseases, of which oxidative stress and inflammation are the chief cause.”
+
+“This report suggests this simple lifestyle intervention may be therapeutic for oxidative DNA damage and oxidative stress.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25964984/)Citation details (/informatics/read/publications/pmid-25964984-75c3deff.html)
+
+ Zen meditation, Length of Telomeres, and the Role of Experiential Avoidance and Compassion (https://doi.org/10.1007/s12671-016-0500-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Mindfulness · 2016
+
+ 52 citations
+
+ “the absence of experiential avoidance of negative emotions and thoughts is integral to the connection between meditation and telomeres”
+
+ Read publication ↗ (https://doi.org/10.1007/s12671-016-0500-5)Citation details (/informatics/read/publications/pmid-27217844-d847522c.html)
+
+ Intensive meditation training, immune cell telomerase activity, and psychological mediators (https://doi.org/10.1016/j.psyneuen.2010.09.010) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychoneuroendocrinology · 2011
+
+ 557 citations
+
+ “Purpose in Life is influenced by meditative practice and directly affects both perceived control and negative emotionality, affecting telomerase activity directly as well as indirectly”
+
+“This is the first study to link meditation and positive psychological change with telomerase activity”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psyneuen.2010.09.010)Citation details (/informatics/read/publications/pmid-21035949-0fea127e.html)
+
+Molecular hydrogen: inflammation, cognition and gene expression
+
+Trust FactorSubchapter Trust Factor: 3 of 3
+
+19 papers
+
+ Therapeutic efficacy of infused molecular hydrogen in saline on rheumatoid arthritis: A randomized, double-blind, placebo-controlled pilot study (https://doi.org/10.1016/j.intimp.2014.06.001) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ International immunopharmacology · 2014
+
+ randomized, double-blind, placebo-controlled pilot study · 47 citations
+
+ “we have demonstrated that intravenous infusion of H2 is effective in treating RA. This method could be useful not only for controlling RA but also for preventing age-related inflammatory diseases”
+
+ Read publication ↗ (https://doi.org/10.1016/j.intimp.2014.06.001)Citation details (/informatics/read/publications/pmid-24929023-2aac5d7f.html)
+
+ Pilot study of H2 therapy in Parkinson's disease: A randomized double‐blind placebo‐controlled trial (https://pubmed.ncbi.nlm.nih.gov/23400965/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Movement disorders : official journal of the Movement Disorder Society · 2013
+
+ randomised controlled trial, double blind · 108 citations
+
+ “drinking hydrogen (H2) water for 48 weeks significantly improved the total Unified Parkinson’s Disease Rating Scale (UPDRS) score of Parkinson’s disease (PD) patients treated with levodopa”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23400965/)Citation details (/informatics/read/publications/pmid-23400965-e7640a5b.html)
+
+ Therapeutic efficacy of infused molecular hydrogen in saline on rheumatoid arthritis: a randomized, double-blind, placebo-controlled pilot study (https://doi.org/10.1016/j.intimp.2014.06.001) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ International immunopharmacology · 2014
+
+ randomized, double-blind, placebo-controlled pilot study · 47 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.intimp.2014.06.001)Citation details (/informatics/read/publications/pmid-24929023-2aac5d7f.html)
+
+ Open-label trial and randomized, double-blind, placebo-controlled, crossover trial of hydrogen-enriched water for mitochondrial and inflammatory myopathies (https://doi.org/10.1186/2045-9912-1-24) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Medical gas research · 2011
+
+ randomised controlled trial, double blind · 70 citations
+
+ “Hydrogen-enriched water improves mitochondrial dysfunction in MM and inflammatory processes in PM/DM polymyositis/dermatomyositis”
+
+ Read publication ↗ (https://doi.org/10.1186/2045-9912-1-24)Citation details (/informatics/read/publications/pmid-22146674-a8a7603b.html)
+
+ Hydrogen Activates ATP-Binding Cassette Transporter A1-Dependent Efflux Ex Vivo and Improves High-Density Lipoprotein Function in Patients With Hypercholesterolemia: A Double-Blinded, Randomized, and Placebo-Controlled Trial (https://pubmed.ncbi.nlm.nih.gov/25978109/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The Journal of clinical endocrinology and metabolism · 2015
+
+ randomised controlled trial, double blind · 30 citations
+
+ “The present findings highlight the potential role of H2 in the regression of hypercholesterolemia and atherosclerosis.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25978109/)Citation details (/informatics/read/publications/pmid-25978109-01fea415.html)
+
+ Effects of Molecular Hydrogen Assessed by an Animal Model and a Randomized Clinical Study on Mild Cognitive Impairment (https://doi.org/10.2174/1567205014666171106145017) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Current Alzheimer research · 2018
+
+ randomised controlled trial · 38 citations
+
+ “H2-water may have a potential for suppressing dementia in an oxidative stress model”
+
+ Read publication ↗ (https://doi.org/10.2174/1567205014666171106145017)Citation details (/informatics/read/publications/pmid-29110615-6a731ebb.html)
+
+ Hydrogen Gas Inhalation Treatment in Acute Cerebral Infarction: A Randomized Controlled Clinical Study on Safety and Neuroprotection (https://doi.org/10.1016/j.jstrokecerebrovasdis.2017.06.012) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of stroke and cerebrovascular diseases : the official journal of National Stroke Association · 2017
+
+ randomised controlled trial · 59 citations
+
+ “H2 treatment was safe and effective in patients with acute cerebral infarction. These results suggested a potential for widespread and general application of H2 gas.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.jstrokecerebrovasdis.2017.06.012)Citation details (/informatics/read/publications/pmid-28669654-881c5172.html)
+
+ Molecular hydrogen: an overview of its neurobiological effects and therapeutic potential for bipolar disorder and schizophrenia (https://doi.org/10.1186/2045-9912-3-11) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical gas research · 2013
+
+ 21 citations
+
+ “it is hypothesized that administration of hydrogen molecule may have potential as a novel therapy for bipolar disorder, schizophrenia, and other concurrent disorders characterized by oxidative, inflammatory and apoptotic dysregulation.”
+
+ Read publication ↗ (https://doi.org/10.1186/2045-9912-3-11)Citation details (/informatics/read/publications/pmid-23742229-029e2805.html)
+
+ Suppression of Oxidative Stress-Induced Apoptosis of Neuronal Cells by Electrolyzed-Reduced Water (https://doi.org/10.1007/1-4020-3103-3_50)
+
+ Animal Cell Technology Meets Genomics
+
+ 3 citations
+
+ “These results suggested the effectiveness of ERW electrolyzed reduced water for prevention of various brain diseases caused by oxidative stress.”
+
+ Read publication ↗ (https://doi.org/10.1007/1-4020-3103-3_50)Citation details (/informatics/read/publications/doi-5bb0d2cb9d5aa958-73c1e384.html)
+
+ Hydrogen-rich saline attenuates anxiety-like behaviors in morphine-withdrawn mice (https://doi.org/10.1016/j.neuropharm.2017.03.029) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuropharmacology · 2017
+
+ 15 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuropharm.2017.03.029)Citation details (/informatics/read/publications/pmid-28359771-931c9643.html)
+
+ Hydrogen-rich water for improvements of mood, anxiety, and autonomic nerve function in daily life (https://doi.org/10.4103/2045-9912.222448) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical gas research · 2017
+
+ 24 citations
+
+ Read publication ↗ (https://doi.org/10.4103/2045-9912.222448)Citation details (/informatics/read/publications/pmid-29497485-4d453219.html)
+
+ Molecular Hydrogen Prevents Social Deficits and Depression-Like Behaviors Induced by Low-Intensity Blast in Mice (https://pubmed.ncbi.nlm.nih.gov/30053086/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of neuropathology and experimental neurology · 2018
+
+ 7 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/30053086/)Citation details (/informatics/read/publications/pmid-30053086-a1856e77.html)
+
+ Hydrogen-rich water improves cognitive impairment gender-dependently in APP/PS1 mice without affecting A β clearance (https://pubmed.ncbi.nlm.nih.gov/29683360/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Free radical research · 2018
+
+ 10 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29683360/)Citation details (/informatics/read/publications/pmid-29683360-61338950.html)
+
+ Hydrogen-rich saline attenuates isoflurane-induced caspase-3 activation and cognitive impairment via inhibition of isoflurane-induced oxidative stress, mitochondrial dysfunction, and reduction in ATP levels (https://pmc.ncbi.nlm.nih.gov/articles/PMC5376007/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of translational research · 2017
+
+ 17 citations
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5376007/)Citation details (/informatics/read/publications/pmid-28386342-e455fe58.html)
+
+ Hydrogen-rich saline reverses oxidative stress, cognitive impairment, and mortality in rats submitted to sepsis by cecal ligation and puncture (https://doi.org/10.1016/j.jss.2012.01.041) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Journal of surgical research · 2012
+
+ 52 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.jss.2012.01.041)Citation details (/informatics/read/publications/pmid-22482765-7196c2f6.html)
+
+ Hydrogen-rich saline protects against oxidative damage and cognitive deficits after mild traumatic brain injury (https://doi.org/10.1016/j.brainresbull.2012.06.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Brain research bulletin · 2012
+
+ 59 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.brainresbull.2012.06.006)Citation details (/informatics/read/publications/pmid-22742936-4b760c80.html)
+
+ Drinking Hydrogen Water Ameliorated Cognitive Impairment in Senescence-Accelerated Mice (https://doi.org/10.3164/jcbn.10-19) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of clinical biochemistry and nutrition · 2010
+
+ 58 citations
+
+ Read publication ↗ (https://doi.org/10.3164/jcbn.10-19)Citation details (/informatics/read/publications/pmid-20490324-6011d132.html)
+
+ Molecular hydrogen stimulates the gene expression of transcriptional coactivator PGC-1 α to enhance fatty acid metabolism (https://doi.org/10.1038/npjamd.2016.8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ npj Aging and Mechanisms of Disease (Nature Portfolio) · 2016
+
+ 33 citations
+
+ Read publication ↗ (https://doi.org/10.1038/npjamd.2016.8)Citation details (/informatics/read/publications/pmid-28721265-dd7d57ec.html)
+
+ Molecular hydrogen regulates gene expression by modifying the free radical chain reaction-dependent generation of oxidized phospholipid mediators (https://www.nature.com/articles/srep18971)
+
+ Scientific Reports (Nature Portfolio)
+
+ 72 citations
+
+ “Our data provided important insights into one of the mechanisms by which H2 regulates signal transduction and gene expression; however, H2 might contribute to other types of signaling pathways as well because H2 regulates many genes belonging to various signaling pathways.”
+
+ Read publication ↗ (https://www.nature.com/articles/srep18971)Citation details (/informatics/read/publications/src-073eaac7c1c6-dd90b4d2.html)
+
+ Molecular hydrogen modulates gene expression via histone modification and induces the mitochondrial unfolded protein response (https://doi.org/10.1016/j.bbrc.2017.09.024) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biochemical and biophysical research communications · 2017
+
+ 16 citations
+
+ “our study suggests that H2 can induce beneficial effects through mtUPR activation via epigenetic histone modification and by modification of gene expression”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbrc.2017.09.024)Citation details (/informatics/read/publications/pmid-28890349-0bc2d14a.html)
+
+← Contents (/informatics/research/?collection=language)Mindfulness, physiology and mental health → (/informatics/research/?collection=language&chapter=2)

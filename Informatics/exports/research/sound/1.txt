@@ -1,0 +1,1645 @@
+Brain entrainment, sound and gene expression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 01
+
+Brain entrainment, sound and gene expression
+
+Trust FactorChapter Trust Factor: 3 of 379 sources
+
+Brain entrainment, pain, anxiety and heart-rate variability
+
+Trust FactorSubchapter Trust Factor: 3 of 3
+
+50 papers
+
+ The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Postdeployment Stress (https://pubmed.ncbi.nlm.nih.gov/28544507/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Journal of nursing scholarship : an official publication of Sigma Theta Tau International Honor Society of Nursing · 2017
+
+ Double-blind randomized controlled trial · 11 citations
+
+ “The use of binaural beat technology in the theta brainwave frequency embedded into music decreases physical and psychological indications of stress. Binaural beat technology embedded with beta and delta frequencies may improve cognitive functioning and sleep quality, respectively.”
+
+ Study methods and measurements
+
+Trial
+
+NCT02328690
+
+Study design and blinding
+
+The conference abstract and journal report describe the same 74-person military trial, with music plus or minus binaural beats over four weeks. The Sound Mind Warrior register records randomization and participant/investigator masking. These reports count as one trial.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/28544507/) · Trial register ↗ (https://clinicaltrials.gov/study/NCT02328690)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28544507/)Citation details (/informatics/read/publications/pmid-28544507-a859cff2.html)
+
+ Auditory driving of the autonomic nervous system: Listening to theta-frequency binaural beats post-exercise increases parasympathetic activation and sympathetic withdrawal (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01248/full) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Frontiers in Psychology · 2014
+
+ randomised controlled trial, double blind · 37 citations
+
+ “Acute exposure to theta-frequency binaural beats in a young, healthy sample of college students resulted in increased parasympathetic activation, increased sympathetic withdrawal, and increased self-reported relaxation post-exercise.”
+
+“Binaural-beat-associated HRV appeared to be more tightly coupled with self-reported relaxation than placebo-associated HRV.”
+
+“These findings support the putative clinical effectiveness of binaural beats in their own right, the effects of which may be synergistically enhanced through combination with other therapeutic factors such as verbal guidance and music.”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01248/full)Citation details (/informatics/read/publications/pmid-25452734-5ca92c88.html)
+
+ Psychophysiological reactivity to auditory Binaural Beats stimulation in the alpha and theta EEG brain-wave frequency bands: A randomized, double–blind and placebo–controlled study in human healthy young adult subjects (https://dialnet.unirioja.es/servlet/tesis?codigo=45360) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Independent University of Madrid, Department of Biological and Health Psychology
+
+ randomised controlled trial, double blind · 3 citations
+
+ “Significant change over time in the parasympathetic parameter HRV–HF power derived from ECG was only found under binaural beats”
+
+“Pre– vs. post saliva samples revealed significant increases only under Placebo in stress–related biomarkers (Cortisol, α –Amylase and Salivary Secretory Immunoglobulin A, SIgA), but not under binaural beats”
+
+“The ability of the binaural beat stimulus to decrease arousal levels and induce/boost altered states of consciousness (ASCs) implies applications in several practical–clinical contexts and calls for further field studies.”
+
+ Read publication ↗ (https://dialnet.unirioja.es/servlet/tesis?codigo=45360)Citation details (/informatics/read/publications/src-e3b0fd44d504-a4ecf24d.html)
+
+ The Sound Mind Warrior Study: Using Sound Technology to Combat Stress in Military Service Members (https://www.sigmarepository.org/inrc/2016/presentations_2016/143/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Sigma Global Nursing
+
+ Double-blind randomized controlled trial; conference report
+
+ “When placed under an acute stressor after using music embedded with BBT, participants showed a decrease in sympathetic response and an increased in parasympathetic response. Those who used music alone had the opposite effect. In other words, those who did not use the technology exhibited more cardiovascular signs of chronic stress exposure.”
+
+ Study methods and measurements
+
+Trial
+
+NCT02328690
+
+Study design and blinding
+
+The conference abstract and journal report describe the same 74-person military trial, with music plus or minus binaural beats over four weeks. The Sound Mind Warrior register records randomization and participant/investigator masking. These reports count as one trial.
+
+Study source 1 ↗ (https://stti.confex.com/stti/congrs16/webprogram/Paper78473.html) · Trial register ↗ (https://clinicaltrials.gov/study/NCT02328690)
+
+ Read publication ↗ (https://www.sigmarepository.org/inrc/2016/presentations_2016/143/)Citation details (/informatics/read/publications/src-6d277422d0a0-05936889.html)
+
+ Short-Term Effects of Binaural Beats on EEG Power, Functional Connectivity, Cognition, Gait and Anxiety in Parkinson’s Disease (https://pubmed.ncbi.nlm.nih.gov/29297265/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ International journal of neural systems · 2018
+
+ randomised controlled trial, double blind · 22 citations
+
+ “The use of binaural-rhythm stimulation for Parkinson’s Disease, as designed in this study, seems to be an effective, portable, inexpensive and noninvasive method to modulate brain activity”
+
+“It resulted in a normalization of EEG power (altered in Parkinson’s Disease), normalization of brain FC (also altered in Parkinson’s Disease) and working memory improvement (a normalizing effect)”
+
+“We consider that sound, particularly binaural-rhythmic sound, may be a co-assistant tool in the treatment of Parkinson’s Disease”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29297265/)Citation details (/informatics/read/publications/pmid-29297265-462d4848.html)
+
+ Hemispheric‐synchronisation during anaesthesia: a double‐blind randomised trial using audiotapes for intra‐operative nociception control (https://doi.org/10.1046/j.1365-2044.1999.00958.x) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Anaesthesia
+
+ randomised controlled trial, double blind · 66 citations
+
+ “In conclusion, our findings demonstrate that patients using intra‐operative Hemi‐Sync tapes whilst undergoing a range of different surgical procedures under standardised general anaesthesia with a laryngeal mask require substantially less fentanyl when compared with controls”
+
+“It is possible that the Hemi‐Sync tapes, used intra‐operatively or with the addition of pre‐ and postoperative tapes, could have longer‐term effects on postoperative recovery, and may even result in cost savings through reduced analgesic requirement and shorter hospital stay.”
+
+“In our study, we found that patients exposed to a Hemi‐Sync audio tape whilst undergoing surgery under ‘light’ general anaesthesia required significantly less analgesia with fentanyl when compared with patients listening to a blank tape or to classical music.”
+
+ Read publication ↗ (https://doi.org/10.1046/j.1365-2044.1999.00958.x)Citation details (/informatics/read/publications/src-d2427f4063b3-13b9015e.html)
+
+ Pilot Feasibility Study of Binaural Auditory Beats for Reducing Symptoms of Inattention in Children and Adolescents with Attention-Deficit/Hyperactivity Disorder (https://doi.org/10.1016/j.pedn.2008.06.010) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Journal of pediatric nursing · 2010
+
+ randomised controlled trial, double blind · 42 citations
+
+ “parents and adolescents stated that homework problems due to inattention improved during the 3-week study. Parents and participants stated that the modality was easy to use and helpful. Therefore, this modality should be studied over a longer time frame in a larger sample to further its effectiveness to reduce the symptom of inattention in those diagnosed with attention-deficit/hyperactivity disorder”
+
+ Read publication ↗ (https://doi.org/10.1016/j.pedn.2008.06.010)Citation details (/informatics/read/publications/pmid-20117669-e5a3ddf2.html)
+
+ A prospective, randomised, controlled study examining binaural beat audio and pre‐operative anxiety in patients undergoing general anaesthesia for day case surgery (https://pubmed.ncbi.nlm.nih.gov/16115248/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Anaesthesia · 2005
+
+ randomised controlled trial, double blind · 191 citations
+
+ “offering binaural beat audio before day case procedures might serve to bring about anxiolysis in the majority of patients without impacting adversely on postoperative functioning”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16115248/)Citation details (/informatics/read/publications/pmid-16115248-00e5f9e7.html)
+
+ Original sound compositions reduce anxiety in emergency department patients: a randomised controlled trial (https://pubmed.ncbi.nlm.nih.gov/22171868/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The Medical journal of Australia · 2011
+
+ randomised controlled trial · 39 citations
+
+ “In moderately anxious emergency department patients, state anxiety was reduced by 10%–15% following exposure to purpose‐designed sound interventions.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22171868/)Citation details (/informatics/read/publications/pmid-22171868-d5dfc16c.html)
+
+ The effect of music with and without binaural beat audio on operative anxiety in patients undergoing cataract surgery: a randomized controlled trial (https://www.nature.com/articles/eye2016160) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Eye (Nature Portfolio)
+
+ randomised controlled trial · 26 citations
+
+ “Music, both with and without binaural beat, was proven to decrease anxiety level and lower systolic blood pressure.”
+
+“Patients who received binaural beat audio showed additional decrease in heart rate.”
+
+“Binaural beat embedded musical intervention may have benefit over musical intervention alone in decreasing operative anxiety.”
+
+ Read publication ↗ (https://www.nature.com/articles/eye2016160)Citation details (/informatics/read/publications/src-1023e40a3842-e4010956.html)
+
+ Effects of music in combination with vibration in acupuncture points on the treatment of fibromyalgia (https://pubmed.ncbi.nlm.nih.gov/25635925/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2015
+
+ randomised controlled trial · 15 citations
+
+ “complete group had the greatest reduction in both Fibromyalgia Impact Questionnaire and Health Assessment Questionnaire, with a significant improvement in Health Assessment Questionnaire, suggesting that the combined use of music, binaural beats and vibration exerts a greater effect on Fibromyalgia symptoms”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25635925/)Citation details (/informatics/read/publications/pmid-25635925-9e1f5a84.html)
+
+ Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis (https://link.springer.com/article/10.1007/s00426-018-1066-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological research · 2019
+
+ 14 citations
+
+ “the findings suggest that binaural-beat exposure before, and before and during the task produces superior results than exposure during the task”
+
+“Time under exposure contributed significantly to the model indicating that longer periods are advisable to ensure maximum effectiveness”
+
+“binaural-beat exposure is an effective way to affect cognition over and above reducing anxiety levels and the perception of pain without prior training, and that the direction and the magnitude of the effect depends upon the frequency used, time under exposure, and the moment in which the exposure takes place”
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s00426-018-1066-8)Citation details (/informatics/read/publications/pmid-30073406-1e6c3211.html)
+
+ Cumulative effects of theta binaural beats on brain power and functional connectivity (https://doi.org/10.1016/j.bspc.2018.01.022) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biomedical Signal Processing and Control · 2018
+
+ 12 citations
+
+ “Binaural beats are capable of entraining the brain.”
+
+“7 Hz binaural beats increase relative power of theta band in parietal and temporal lobes.”
+
+“6 min of stimulation is enough to significantly change the relative power.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bspc.2018.01.022)Citation details (/informatics/read/publications/doi-98d676644dd46a51-482e9cea.html)
+
+ Alpha-rhythm stimulation using brain entrainment enhances heart rate variability in subjects with reduced HRV (https://www.scirp.org/journal/paperinforcitation?paperid=36722)
+
+ World Journal of Neuroscience
+
+ 17 citations
+
+ “Alpha rhythm during brain wave entrainment interacts with the brain stem control in the different HRV bands taken in consideration.”
+
+“we measured an increase in low frequency power heart rate variability ranging from 16% to 74%”
+
+“and an increase in high frequency heart rate variability power ranging from 38% to 73%. These are very promising results.”
+
+ Read publication ↗ (https://www.scirp.org/journal/paperinforcitation?paperid=36722)Citation details (/informatics/read/publications/src-48e0742b692c-086f7070.html)
+
+ Binaural beats increase interhemispheric alpha-band coherence between auditory cortices (https://doi.org/10.1016/j.heares.2015.09.011) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Hearing research · 2016
+
+ 18 citations
+
+ “BBs enhance alpha-band oscillation synchrony between the auditory cortices during auditory stimulation”
+
+“Increased coherence selectively concerns the alpha band whatever the binaural beat frequency is.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.heares.2015.09.011)Citation details (/informatics/read/publications/pmid-26541421-a86b370e.html)
+
+ Intracranial electroencephalography power and phase synchronization changes during monaural and binaural beat stimulation (https://pubmed.ncbi.nlm.nih.gov/25345689/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The European journal of neuroscience · 2015
+
+ 50 citations
+
+ “Our results suggest that beat stimulation offers a non‐invasive approach for the modulation of intracranial EEG characteristics.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25345689/)Citation details (/informatics/read/publications/pmid-25345689-6d7330b9.html)
+
+ A comprehensive review of the psychological effects of brainwave entrainment (https://www.ncbi.nlm.nih.gov/books/NBK75019)
+
+ Database of Abstracts of Reviews of Effects (DARE): Quality-assessed Reviews
+
+ 188 citations
+
+ “Preliminary evidence suggested that brain wave entrainment is an effective therapeutic tool”
+
+ Read publication ↗ (https://www.ncbi.nlm.nih.gov/books/NBK75019)Citation details (/informatics/read/publications/src-4658f2126f07-7c081912.html)
+
+ More attentional focusing through binaural beats: evidence from the global–local task (https://link.springer.com/article/10.1007/s00426-015-0727-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological research · 2017
+
+ 27 citations
+
+ “high-frequency gamma binaural beats did have a significant impact on the global precedence effect: the precedence effect became smaller, suggesting that visual attention became more focused than in the control condition.”
+
+“this is the first study to demonstrate that binaural beats induce an individual processing style that modulates visual attention.”
+
+“As we have argued, beats in the gamma range achieve this effect by increasing attentional focusing rather than by suppressing currently irrelevant tasks and task-related information.”
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s00426-015-0727-0)Citation details (/informatics/read/publications/pmid-26612201-f8a7a3fd.html)
+
+ Effectiveness of binaural beats in reducing preoperative dental anxiety (https://doi.org/10.1016/j.bjoms.2017.02.014)
+
+ British Journal of Oral and Maxillofacial Surgery
+
+ 17 citations
+
+ “We conclude that binaural beats may be useful in reducing preoperative anxiety in dentistry.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bjoms.2017.02.014)Citation details (/informatics/read/publications/src-595a254107ad-c6f2167c.html)
+
+ Exploratory Evidence for Correlations between Entrained Mental Coherence and Random Physical Systems (https://journalofscientificexploration.org/index.php/jse/article/view/93/31)
+
+ Journal of Scientific Exploration
+
+ 12 citations
+
+ Read publication ↗ (https://journalofscientificexploration.org/index.php/jse/article/view/93/31)Citation details (/informatics/read/publications/src-fee7457e290f-d2b56e13.html)
+
+ Efficacy of Guided Imagery With Theta Music for Advanced Cancer Patients With Dyspnea: A Pilot Study (https://pubmed.ncbi.nlm.nih.gov/20453018/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biological research for nursing · 2010
+
+ 29 citations
+
+ “This study demonstrates that guided imagery with theta music is a useful intervention for palliative care of patients with dyspnea.”
+
+“theta music alone was demonstrated to be effective, while soothing non-theta music was not effective.”
+
+“Guided imagery with theta music was more effective than theta music alone.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20453018/)Citation details (/informatics/read/publications/pmid-20453018-53c00359.html)
+
+ Binaural Beat Technology in Humans: A Pilot Study To Assess Psychologic and Physiologic Effects (https://pubmed.ncbi.nlm.nih.gov/17309374/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of alternative and complementary medicine (New York, N.Y.) · 2007
+
+ 121 citations
+
+ “Binaural beat technology may exhibit positive effect on self-reported psychologic measures, especially anxiety”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/17309374/)Citation details (/informatics/read/publications/pmid-17309374-73b3849c.html)
+
+ Binaural Auditory Beats Affect Vigilance Performance and Mood (https://doi.org/10.1016/s0031-9384(97)00436-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Physiology & behavior · 1998
+
+ 245 citations
+
+ “the beta-frequency beats were associated with less negative mood.”
+
+“Results suggest that the presentation of binaural auditory beats can affect psychomotor performance and mood.”
+
+“This technology may have applications for the control of attention and arousal and the enhancement of human performance.”
+
+ Read publication ↗ (https://doi.org/10.1016/s0031-9384(97)00436-8)Citation details (/informatics/read/publications/pmid-9423966-05bf208c.html)
+
+ A Fast Fourier Transform Analysis of Time Series Data of Heart Rate Variability During Alfa-Rhythm Stimulation in Brain Entrainment (http://www.neuroquantology.com/index.php/journal/article/view/632)
+
+ NeuroQuantology
+
+ 6 citations
+
+ “alpha brain stimulation induces a constant improvement in the total power spectral density of heart rate variability (and thus induces an increase in total heart rhythm variability) and in particular in the parasympathetic (high frequency) band spectrum of hrv”
+
+ Read publication ↗ (http://www.neuroquantology.com/index.php/journal/article/view/632)Citation details (/informatics/read/publications/src-be36c0b9673d-1946a5de.html)
+
+ Isochronic Tones in the Schumann Resonance Frequency for the Treatment of Anxiety: A Descriptive Exploratory Study (https://search.proquest.com/openview/4ff918413d437dd05406e7c667256d5c/1?pq-origsite=gscholar&cbl=18750&diss=y)
+
+ Faculty of Saybrook University
+
+ Read publication ↗ (https://search.proquest.com/openview/4ff918413d437dd05406e7c667256d5c/1?pq-origsite=gscholar&cbl=18750&diss=y)Citation details (/informatics/read/publications/src-e9a8e7396e01-8239676a.html)
+
+ Use of binaural beat tapes for treatment of anxiety: a pilot study of tape preference and outcomes (https://pubmed.ncbi.nlm.nih.gov/11191043/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Alternative therapies in health and medicine · 2001
+
+ 108 citations
+
+ “Listening to binaural beat tapes in the delta/theta electroencephalogram range may be beneficial in reducing mild anxiety.”
+
+“Future studies should account for music preference among participants and include age as a factor in outcomes, incentives to foster tape listening, and a physiologic measure of anxiety reduction.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11191043/)Citation details (/informatics/read/publications/pmid-11191043-981d77bb.html)
+
+ An Alpha-wave-based binaural beat sound control system using fuzzy logic and autoregressive forecasting model (https://doi.org/10.1109/sice.2008.4654631)
+
+ IEEE
+
+ 12 citations
+
+ Read publication ↗ (https://doi.org/10.1109/sice.2008.4654631)Citation details (/informatics/read/publications/src-c29b6e4e773f-3928eed0.html)
+
+ Cortical Steady-State Responses to Central and Peripheral Auditory Beats (https://pubmed.ncbi.nlm.nih.gov/17827173/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cerebral cortex (New York, N.Y. : 1991) · 2008
+
+ 86 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/17827173/)Citation details (/informatics/read/publications/pmid-17827173-23d30ffc.html)
+
+ Theta binaural beats for pain, cognition and anxiety (https://doi.org/10.1016/j.explore.2026.103471)
+
+ EXPLORE · 2026
+
+ Systematic review + meta-analysis of RCTs
+
+ Study summary
+
+Across 13 RCTs, theta (4-8 Hz) binaural beats reduced pain, showed anxiety benefit mainly in procedural and chronic-pain settings, and improved episodic memory—supporting focused testing in Universal Mind's 5-8 Hz range.
+
+Overall pain evidence was low certainty, outcomes varied, and the review does not establish PTSD efficacy or validate a complete sound layer.
+
+ Read publication ↗ (https://doi.org/10.1016/j.explore.2026.103471)Citation details (/informatics/read/publications/portal-e25cb1d2bb79-d087151a.html)
+
+ Brain wave modulation and EEG power changes during auditory beats stimulation (https://doi.org/10.1016/j.neuroscience.2024.07.014) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience · 2024
+
+ Comparative EEG study
+
+ Study summary
+
+In 28 healthy participants, four minutes of isochronic-derived stimulation produced greater gamma-band EEG power changes than gamma binaural beats and white noise, alongside a distinct time-related alpha response.
+
+The stimulus alternated audible frequencies rather than using a conventional fixed-carrier isochronic tone and did not test Universal Mind's exact protocol. It measured short-term EEG responses, not a clinical outcome.
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuroscience.2024.07.014)Citation details (/informatics/read/publications/pmid-39004412-2c7f7ca1.html)
+
+ Effectiveness of binaural beats in alleviating anxiety during periodontal flap surgery: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/41450809/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of Indian Society of Periodontology · 2025
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 50 periodontal surgery patients, binaural-beat exposure was associated with lower postoperative anxiety and physiological stress measures than no auditory intervention. Mean anxiety scores in the intervention arm fell from 49.0 to 38.7.
+
+The comparison did not control for music, headphones or attention. A small surgical study does not establish a general clinical effect of binaural beats.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural beats around periodontal surgery
+
+Comparison
+
+No auditory intervention
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41450809/) · Study source 2 ↗ (https://doi.org/10.4103/jisp.jisp_73_25) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41450809/)Citation details (/informatics/read/publications/pmid-41450809-f7fb121c.html)
+
+ Preoperative binaural beats reduce remimazolam dosage and enhance safety in anesthesia induction: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/41911215/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ PloS one · 2026
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 72 surgical patients, 30 minutes of 1 Hz binaural beats reduced the mean remimazolam dose required for loss of consciousness from 17.7 to 15.0 mg; hypotension occurred in 6% versus 28% of participants.
+
+A single-centre anaesthesia study with no auditory intervention in the comparison arm. EEG differences were not significant, so the proposed entrainment mechanism remains unconfirmed.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+1 Hz binaural beats before anaesthesia
+
+Comparison
+
+No binaural intervention
+
+Trial
+
+NCT06099977
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41911215/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0345960) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41911215/)Citation details (/informatics/read/publications/pmid-41911215-4c282353.html)
+
+ Binaural beat stimulation as a tool to reduce preoperative anxiety in patients undergoing elective surgery and general anesthesia - results from a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40795897/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Biomedical physics & engineering express · 2025
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+Preoperative binaural-beat stimulation produced a greater reduction in reported state anxiety than the control condition. The reported difference in relative anxiety change was approximately six percentage points.
+
+The authors identified music and relaxation as plausible contributors. Alpha power did not differ between groups; the trial does not isolate a beat-specific mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural-beat music before surgery
+
+Comparison
+
+Control without binaural stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40795897/) · Study source 2 ↗ (https://doi.org/10.1088/2057-1976/adfa9d)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40795897/)Citation details (/informatics/read/publications/pmid-40795897-5099f9d7.html)
+
+ Effects of preoperative binaural beats on the propofol dose for induction of general anesthesia: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40563070/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Canadian journal of anaesthesia = Journal canadien d'anesthesie · 2025
+
+ Randomized controlled trial · 2 citations
+
+ Study summary
+
+Among 69 surgical patients, 20 minutes of 1 Hz binaural beats reduced the mean propofol dose needed to stop responding to verbal commands from 105 to 87 mg; the difference was -18 mg, with a 95% confidence interval of -32 to -5 mg.
+
+Anxiety and frontal EEG bands did not differ significantly. This supports an anaesthetic-dose finding within the tested clinical protocol, rather than a general claim of brainwave entrainment.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+1 Hz binaural beats, 432/431 Hz carriers
+
+Comparison
+
+Silent headphones
+
+Trial
+
+NCT05431881
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40563070/) · Study source 2 ↗ (https://doi.org/10.1007/s12630-025-02993-5)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40563070/)Citation details (/informatics/read/publications/pmid-40563070-efe65cee.html)
+
+ Immediate effects of binaural beat stimulation on prefrontal cortical activation after cycling exercise: an electroencephalography-based study. (https://pubmed.ncbi.nlm.nih.gov/42671585/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Experimental brain research · 2026
+
+ Randomized crossover experiment · 0 citations
+
+ Study summary
+
+In 52 completers, theta-range binaural stimulation with pink noise after cycling increased prefrontal theta and alpha EEG power relative to sham stimulation.
+
+This was an immediate physiological experiment in healthy adults. It did not establish improved recovery, cognition or a clinical treatment effect; 60 people were recruited.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+5.5–8.5 Hz binaural beats with pink noise after cycling
+
+Comparison
+
+Sham stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42671585/) · Study source 2 ↗ (https://doi.org/10.1007/s00221-026-07387-7)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42671585/)Citation details (/informatics/read/publications/pmid-42671585-77ff8b0b.html)
+
+ Effects of binaural beats on acute stress recovery and autonomic regulation in multiple sclerosis: a pilot double-blind randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/42307797/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology · 2026
+
+ Double-blind randomized controlled pilot trial · 0 citations
+
+ Study summary
+
+A pilot involving 30 people with multiple sclerosis and 30 healthy participants reported lower salivary cortisol after 4 Hz binaural stimulation than sham following an experimental stress challenge, alongside autonomic and EEG changes.
+
+Small, mixed participant groups and acute follow-up limit generalisation. Cortisol is a hormonal biomarker; this study did not measure gene expression or demonstrate long-term clinical benefit.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+4 Hz binaural beats after a stress challenge
+
+Comparison
+
+Matched-frequency sham stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42307797/) · Study source 2 ↗ (https://doi.org/10.1007/s10072-026-09164-4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42307797/)Citation details (/informatics/read/publications/pmid-42307797-efa8908c.html)
+
+ Effect of Binaural Beats on Anxiety and Tolerance in Patients Undergoing Upper Gastrointestinal Endoscopy Without Sedation: A Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/39088370/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of integrative and complementary medicine · 2024
+
+ Randomized controlled trial · 6 citations
+
+ Study summary
+
+In 96 patients undergoing unsedated upper gastrointestinal endoscopy, binaural-beat music was associated with improved anxiety, procedure tolerance and satisfaction compared with no intervention.
+
+The trial did not include an otherwise identical music control, so the contribution of the beats is unresolved. Blood pressure and heart rate did not differ significantly.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural-beat music during endoscopy
+
+Comparison
+
+No auditory intervention
+
+Trial
+
+NCT06114524
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39088370/) · Study source 2 ↗ (https://doi.org/10.1089/jicm.2023.0804) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11659431/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39088370/)Citation details (/informatics/read/publications/pmid-39088370-1c31d90f.html)
+
+ Brainwave entrainment to minimise sedative drug doses in paediatric surgery: a randomised controlled trial. (https://pubmed.ncbi.nlm.nih.gov/32653082/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ British journal of anaesthesia · 2020
+
+ Randomized controlled trial · 10 citations
+
+ Study summary
+
+In 49 boys undergoing surgery with a caudal block, audiovisual brainwave entrainment reduced the median propofol infusion requirement from 4.2 to 3.0 mg/kg/hour.
+
+The intervention combined sound and visual stimulation and cannot establish an isolated binaural-beat effect. Findings concern supervised paediatric anaesthesia, not unsupervised sedation or general wellbeing.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Combined auditory and visual entrainment during surgery
+
+Comparison
+
+Standard surgical protocol without audiovisual entrainment
+
+Trial
+
+DRKS00005064
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32653082/) · Study source 2 ↗ (https://doi.org/10.1016/j.bja.2020.05.050)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32653082/)Citation details (/informatics/read/publications/pmid-32653082-30b63532.html)
+
+ The Effect of Binaural Beat Audio on Operative Pain and Anxiety in Cataract Surgery under Topical Anaesthesia: A Randomized Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/36011825/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ International journal of environmental research and public health · 2022
+
+ Randomized controlled trial · 24 citations
+
+ Study summary
+
+A 61-person cataract-surgery trial reported lower operative pain, anxiety and heart rate with binaural-beat audio than with silent headphones.
+
+A small procedure-specific study with a silence comparator. It does not separate beat effects from the effects of hearing calming audio.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural-beat audio during cataract surgery
+
+Comparison
+
+Silent headphones
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36011825/) · Study source 2 ↗ (https://doi.org/10.3390/ijerph191610194) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/36011825/)Citation details (/informatics/read/publications/pmid-36011825-5cdf1c37.html)
+
+ Examining the effects of binaural beat music on sleep quality, heart rate variability, and depression in older people with poor sleep quality in a long-term care institution: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/38319068/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Geriatrics & gerontology international · 2024
+
+ Single-blind randomized controlled trial · 10 citations
+
+ Study summary
+
+Among 64 older adults with poor sleep in long-term care, binaural beats embedded in familiar music improved sleep measures and selected autonomic measures relative to the same music without beats over 14 days.
+
+The short intervention and single institutional setting limit inference about durable sleep improvement. Physiological changes do not establish a molecular mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural beats embedded in familiar music
+
+Comparison
+
+The same music without binaural beats
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38319068/) · Study source 2 ↗ (https://doi.org/10.1111/ggi.14827)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38319068/)Citation details (/informatics/read/publications/pmid-38319068-a8f11d65.html)
+
+ Reduced pain and analgesic use after acoustic binaural beats therapy in chronic pain - A double-blind randomized control cross-over trial. (https://pubmed.ncbi.nlm.nih.gov/32564499/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ European journal of pain (London, England) · 2020
+
+ Double-blind randomized crossover trial · 19 citations
+
+ Study summary
+
+A sham-controlled crossover study reported lower pain ratings and analgesic use after 5 Hz binaural stimulation in people with chronic pain, together with increased EEG power at the stimulation frequency.
+
+Sample size and participant flow require full-text appraisal. The short treatment periods and crossover design limit conclusions about sustained benefit or wider patient populations.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+5 Hz binaural beats for chronic pain
+
+Comparison
+
+Sham stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32564499/) · Study source 2 ↗ (https://doi.org/10.1002/ejp.1615)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32564499/)Citation details (/informatics/read/publications/pmid-32564499-652228c3.html)
+
+ Effects of Listening to Binaural Beats on Anxiety Levels and Pain Scores in Male Patients Undergoing Cystoscopy and Ureteral Stent Removal: A Randomized Placebo-Controlled Trial. (https://pubmed.ncbi.nlm.nih.gov/33107329/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of endourology · 2021
+
+ Randomized controlled trial · 23 citations
+
+ Study summary
+
+In men undergoing cystoscopy or ureteral stent removal, binaural beats reduced pain compared with classical music and silent headphones; both sound interventions improved anxiety relative to silence.
+
+The analysed procedure groups totalled 352 participants after exclusions. Procedure tolerance was less favourable with binaural beats, and results are specific to these urological settings.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural beats during cystoscopy or stent removal
+
+Comparison
+
+Classical music and silent headphones
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33107329/) · Study source 2 ↗ (https://doi.org/10.1089/end.2020.0353)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33107329/)Citation details (/informatics/read/publications/pmid-33107329-2c406df6.html)
+
+ Binaural Beats Reduce Postoperative Morphine Consumption in Older adults After Total Knee Replacement Surgery. (https://pubmed.ncbi.nlm.nih.gov/32412916/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Alternative therapies in health and medicine · 2021
+
+ Randomized controlled trial · 9 citations
+
+ Study summary
+
+In 40 older adults undergoing knee replacement, preoperative 4 Hz binaural beats reduced first-day self-administered morphine from 11.85 to 5.75 mg compared with matched tones presented at the same frequency to both ears.
+
+Pain ratings did not differ between groups. This small, single-centre trial supports an opioid-consumption finding in a specific surgical protocol, with broader effectiveness still requiring replication.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+4 Hz binaural beats, 256/260 Hz carriers
+
+Comparison
+
+256 Hz tones in both ears
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/32412916/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32412916/)Citation details (/informatics/read/publications/pmid-32412916-854458d5.html)
+
+ Comparing binaural beats and 432 Hz music for reduction of preoperative anxiety in root canal patients: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40269359/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ JPMA. The Journal of the Pakistan Medical Association · 2025
+
+ Double-blind randomized controlled trial · 1 citation
+
+ Study summary
+
+In 99 root-canal patients, binaural beats and 432 Hz music each reduced preoperative anxiety relative to white noise. Participants and outcome assessors were described as blinded.
+
+The two active audio conditions did not differ significantly. The trial does not demonstrate a unique therapeutic property of 432 Hz or superiority of binaural beats over music.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural beats or 432 Hz music
+
+Comparison
+
+White noise and the other active audio condition
+
+Trial
+
+NCT06349200
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40269359/) · Study source 2 ↗ (https://doi.org/10.47391/jpma.21023)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40269359/)Citation details (/informatics/read/publications/pmid-40269359-3fca0751.html)
+
+ The effect of alpha binaural beat music on orthodontic pain after initial archwire placement: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/36790246/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Dental press journal of orthodontics · 2023
+
+ Randomized controlled trial · 4 citations
+
+ Study summary
+
+In 60 orthodontic patients, alpha binaural-beat music reduced several pain measures late in the first week after appliance placement relative to no music.
+
+Pain did not differ between binaural-beat music and otherwise similar music without beats. The successful audio experience does not establish an additional beat-specific benefit.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Alpha binaural-beat music after orthodontic appliance placement
+
+Comparison
+
+Music without binaural beats and no music
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36790246/) · Study source 2 ↗ (https://doi.org/10.1590/2177-6709.27.6.e2221150.oar)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/36790246/)Citation details (/informatics/read/publications/pmid-36790246-b956ecc8.html)
+
+ The effect of binaural beat audio on anxiety in patients undergoing fiberoptic bronchoscopy: A prospective randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/35713444/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Medicine · 2022
+
+ Randomized controlled trial · 16 citations
+
+ Study summary
+
+Among 112 bronchoscopy patients, the binaural-music arm showed a larger numerical reduction in state anxiety than plain music or no music, with reductions in blood pressure.
+
+The abstract mainly reports within-group changes, so those numbers alone do not establish superiority over plain music. The trial was retrospectively registered.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural-beat music around bronchoscopy
+
+Comparison
+
+Plain music and no music
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35713444/) · Study source 2 ↗ (https://doi.org/10.1097/md.0000000000029392) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35713444/)Citation details (/informatics/read/publications/pmid-35713444-2ede4791.html)
+
+ Effectiveness of brainwave entrainment on pre-operative fear and anxiety in pediatric dental patients: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/38982009/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ European archives of paediatric dentistry : official journal of the European Academy of Paediatric Dentistry · 2024
+
+ Randomized controlled trial · 6 citations
+
+ Study summary
+
+A 252-child dental trial reported reduced preoperative fear, anxiety and physiological arousal with device-based brainwave entrainment compared with standard behaviour management.
+
+The device combines stimulation components. The abstract does not establish a binaural-beat-only effect, and masking, allocation and registration timing require full-text appraisal.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Device-based audiovisual brainwave entrainment
+
+Comparison
+
+Standard behaviour management
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38982009/) · Study source 2 ↗ (https://doi.org/10.1007/s40368-024-00921-7)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38982009/)Citation details (/informatics/read/publications/pmid-38982009-cc10df61.html)
+
+ The effects of neuromodulation through brainwave entrainment on pain in women with fibromyalgia: a randomized controlled clinical trial with follow-up. (https://pubmed.ncbi.nlm.nih.gov/42116620/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Pain medicine (Malden, Mass.) · 2026
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 84 women with fibromyalgia, eight weeks of headset-based brainwave entrainment produced improvements in pain and anxiety, with changes in quality of life, oxidative stress and circulating BDNF also examined.
+
+Music therapy improved several outcomes as well. The abstract does not provide a consistent set of between-group effect estimates; the mixed headset intervention and protein measurements do not establish a gene-expression mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+BrainTap headset-based brainwave entrainment
+
+Comparison
+
+Music therapy
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42116620/) · Study source 2 ↗ (https://doi.org/10.1093/pm/pnag064)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42116620/)Citation details (/informatics/read/publications/pmid-42116620-8b95c3ad.html)
+
+ Effects of Auditory Frequency Stimulation on Balance and Rehabilitation Outcomes in Patients With Stroke: A Randomized Case-Control Study. (https://pubmed.ncbi.nlm.nih.gov/40621706/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain and behavior · 2025
+
+ Randomized controlled pilot study · 1 citation
+
+ Study summary
+
+Among 27 stroke rehabilitation completers, the binaural-stimulation group improved daily-living and depression scores more than the music comparison group. Balance measures improved in both groups.
+
+The small sample and combined rehabilitation context limit causal attribution to the beats. Correlations between functional measures do not prove a brain mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural auditory stimulation during stroke rehabilitation
+
+Comparison
+
+Music during rehabilitation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40621706/) · Study source 2 ↗ (https://doi.org/10.1002/brb3.70671) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12230630/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40621706/)Citation details (/informatics/read/publications/pmid-40621706-d094acb6.html)
+
+ Effects of the Alpha, Beta, and Gamma Binaural Beat Brain Stimulation and Short-Term Training on Simultaneously Assessed Visuospatial and Verbal Working Memories, Signal Detection Measures, Response Times, and Intrasubject Response Time Variabilities: A Within-Subject Randomized Placebo-Controlled Clinical Trial. (https://pubmed.ncbi.nlm.nih.gov/35655482/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ BioMed research international · 2022
+
+ Randomized placebo-controlled crossover experiment · 13 citations
+
+ Study summary
+
+In 31 healthy participants, brief 10 Hz binaural stimulation improved selected visuospatial response-speed and stability measures during a working-memory task.
+
+Effects were small and differed across sensory modalities; auditory-verbal measures did not show the same pattern. There were 155 condition sessions, not 155 independent participants, and no clinical outcome was tested.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+10, 16 and 40 Hz binaural stimulation during a cognitive task
+
+Comparison
+
+Pure tone and silence
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35655482/) · Study source 2 ↗ (https://doi.org/10.1155/2022/8588272) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9153928/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35655482/)Citation details (/informatics/read/publications/pmid-35655482-865228d4.html)
+
+528 Hz sound and tuning: human trials, biomarkers and preclinical research
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+12 sources
+
+A small, active research field with promising findings for short-term stress and anxiety.
+
+Oxytocin almost doubled within five minutes of listening to 528 Hz music in the 2018 study; the increase with 440 Hz music was not statistically significant. Other studies report reductions in anxiety, cortisol and blood pressure.Akimoto 2018 (/informatics/read/publications/src-ae3dc0d94fef-3efc2979.html) · Ravikumar 2026 (/informatics/read/publications/sound528-ravikumar2026-4df7110f.html) · Bhoot 2025 (/informatics/read/publications/hsi-c2e2e55e945231-13abd639.html)
+
+Four randomized controlled trials with 48–162 participants now complement the earlier research, including one reporting blinded outcome assessment. This strengthens the evidence base for promising short-term stress and anxiety effects and potential increased felt connection through oxytocin pathways. The connection benefit remains a hypothesis. Findings remain preliminary: study quality varies, follow-up is limited, and some outcomes show no significant change.
+
+ Acute Music-Frequency Exposure Modulates Salivary Stress and Neurotrophic Markers in Young Adults: A Randomized Controlled Trial (https://doi.org/10.1002/brb3.71452) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain and Behavior · 2026
+
+ Randomized controlled trial; 162 students; three parallel groups
+
+ Study summary
+
+After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.
+
+Exploratory salivary measures do not establish brain neuroplasticity, neuroprotection or experienced stress relief. Audio calibration and masking are insufficiently described. The abstract/table disagreement and inconsistent baseline-sampling description reduce confidence.
+
+ Study methods and measurements
+
+Trial
+
+10.1002/brb3.71452
+
+Study design and blinding
+
+The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.
+
+Study source 1 ↗ (https://doi.org/10.1002/brb3.71452)
+
+ Read publication ↗ (https://doi.org/10.1002/brb3.71452)Citation details (/informatics/read/publications/sound528-bozok2026-7b1f072c.html)
+
+ Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension: A Randomised Controlled Trial (https://doi.org/10.1177/09727531251390261) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Annals of Neurosciences · 2025
+
+ Randomized controlled trial; 60 patients; 55 completed four weeks
+
+ Study summary
+
+Fifteen minutes of daily listening to 528 Hz OM chanting plus standard care produced promising blood-pressure and perceived-stress results against standard care. Pulse and systolic-pressure time-by-group interactions were significant; SDNN and RMSSD interactions were not. Between-group sleep and total wellbeing differences were not significant.
+
+The study evaluates a chanting-and-listening practice. There is no matched recording at another tuning, and five participants were lost to follow-up. Multiple outcomes and differing statistical results limit a broad claim of improved autonomic function or sleep.
+
+ Study methods and measurements
+
+Trial
+
+10.1177/09727531251390261
+
+Study design and blinding
+
+WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.
+
+Study source 1 ↗ (https://doi.org/10.1177/09727531251390261) · Study source 2 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/)
+
+Bibliography provenance · NPL-108
+
+NPL-108 · Metadata matchedJournal publication · Not independently appraised
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedOM Chanting 528 Hz RCT (2024). "Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension." PMC (PMC12700779)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC12700779&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://doi.org/10.1177/09727531251390261)Citation details (/informatics/read/publications/hsi-c2e2e55e945231-13abd639.html)
+
+ 528Hz: The Sound Of Tranquillity And Its Effect On Anxiety (https://doi.org/10.69980/redvet.v25i1S.787) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Revista Electrónica de Veterinaria · 2024
+
+ Reported randomized controlled experiment; 48 analysed; single session
+
+ Study summary
+
+A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.
+
+Random sequence generation and concealment are unspecified. Participant-flow arithmetic, outlier handling, STAI descriptions and statistical reporting contain inconsistencies. No biomarkers or sustained outcomes were measured. Treat this as a low-confidence preliminary result.
+
+ Study methods and measurements
+
+Trial
+
+10.69980/redvet.v25i1S.787
+
+Study design and blinding
+
+The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.
+
+Study source 1 ↗ (https://doi.org/10.69980/redvet.v25i1S.787) · Study source 2 ↗ (https://veterinaria.org/index.php/REDVET/article/download/787/500/) · Study source 3 ↗ (https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729)
+
+ Read publication ↗ (https://doi.org/10.69980/redvet.v25i1S.787)Citation details (/informatics/read/publications/sound528-heti2024-d1e87ac4.html)
+
+ Effects of a Sound-Based Meditative Intervention on Anxiety, Depression, Salivary Cortisol Levels, and Blood Pressure: A Randomized Controlled Trial (https://doi.org/10.7759/cureus.115693) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cureus · 2026
+
+ Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors
+
+ Study summary
+
+Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).
+
+In-person group meditation, instruments, equipment and extra home practice differed from the online control. Their contributions cannot be separated. Follow-up ended at four weeks, acoustic calibration was incomplete, and the registered POMS-SF outcome was omitted.
+
+ Study methods and measurements
+
+Trial
+
+CTRI/2025/01/078996
+
+Study design and blinding
+
+Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.
+
+Masking: participants: Reported blinded; implementation unclear because delivery settings differed; blood-pressure assessors: Blinded to group allocation; cortisol laboratory personnel: Blinded to group allocation
+
+Study source 1 ↗ (https://doi.org/10.7759/cureus.115693) · Study source 2 ↗ (https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf)
+
+ Read publication ↗ (https://doi.org/10.7759/cureus.115693)Citation details (/informatics/read/publications/sound528-ravikumar2026-4df7110f.html)
+
+ Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System (https://www.scirp.org/pdf/Health_2018090514214117.pdf) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Health · 2018
+
+ Small participant-masked crossover study · 4 citations
+
+ Study summary
+
+Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant. Mean saliva levels rose from 37.57 to 73.58 pg/mL in the 528 Hz condition (p < 0.038). Cortisol also fell later after 528 Hz music.
+
+Nine healthy adults took part. These short-term saliva findings need independent replication in larger samples.
+
+ Read publication ↗ (https://www.scirp.org/pdf/Health_2018090514214117.pdf)Citation details (/informatics/read/publications/src-ae3dc0d94fef-3efc2979.html)
+
+ Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s brain and analysis of behavioral changes (https://link.springer.com/article/10.1007/s13258-018-0753-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Genes & genomics · 2019
+
+ Preclinical rat experiment
+
+ “sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by enhancing StAR and SF-1 and reducing P450 aromatase gene expression.”
+
+“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”
+
+“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The results reveal that reduced anxiety is related to increased concentration of testosterone in brain. This study may lead to ascertain a possible therapy in which sounds may be utilized to reduce anxiety in individual.”
+
+ Study summary
+
+Rat-brain and behavioural research examines 528 Hz exposure at different sound intensities.
+
+Animal tissue and behavioural findings provide mechanistic context; they do not establish human treatment effects. The reported 100 dB condition is not a recommended human listening level.
+
+ Bibliography provenance · NPL-107
+
+NPL-107 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedBabayi Daylari M et al. (2019). "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat's brain and analysis of behavioral changes." Genes & Genomics (Springer)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Influence+of+various+intensities+of+528+Hz+sound-wave+in+production+of+testosterone+in+rat%27s+brain+and+analysis+of+behavioral+changes%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s13258-018-0753-6)Citation details (/informatics/read/publications/pmid-30414050-3b697a06.html)
+
+ The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol (https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771)
+
+ Journal of Addiction Research & Therapy
+
+ In-vitro astrocyte experiment · 2 citations
+
+ “The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability about 20% and the level of ROS production has been reduced up to 100%.”
+
+“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave was studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound wave showed that the ethanol damages reduced by the sound wave and therefore it can be useful for alcohol addicted peoples.”
+
+“The neural changes induced by alcohol consumption may be related to the disorder of signaling pathways such as protein expression and gene transcription at the cellular level. Therefore, the use of these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells culture.”
+
+ Study summary
+
+Cell-culture research examines viability and oxidative-stress measures after ethanol and 528 Hz sound exposure.
+
+Cultured-cell outcomes do not establish treatment efficacy for alcohol dependence or regeneration of the human brain.
+
+ Bibliography provenance · NPL-106
+
+NPL-106 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedBabayi G, Riazi GH (2017). "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol." Journal of Addiction Research & Therapy
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://api.crossref.org/works?query.title=The+Effects+of+528+Hz+Sound+Wave+to+Reduce+Cell+Death+in+Human+Astrocyte+Primary+Cell+Culture+Treated+with+Ethanol&rows=3)
+
+ Read publication ↗ (https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771)Citation details (/informatics/read/publications/src-76124b78a2d9-f8cb6f6e.html)
+
+ Neural Coding of High-Frequency Tones (https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf)
+
+ NASA
+
+ Auditory coding reference; not a stress-reduction trial · 2 citations
+
+ “Central Nervous System, high frequencies, psychological effects”
+
+‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’
+
+ Study summary
+
+This archival auditory-coding paper uses a 528 Hz reference in a pitch-comparison context.
+
+Retained as auditory-science background. It supplies no evidence of therapeutic stress reduction at 528 Hz.
+
+ Read publication ↗ (https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf)Citation details (/informatics/read/publications/src-aecb8b44badd-468866f9.html)
+
+ Study On Impact of Sound Frequency on Human Well Being Using Randomized Block Design (https://doi.org/10.53555/jaz.v44iS8.3467) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Advanced Zoology · 2023
+
+ Reported randomized block experiment; RCT eligibility unresolved
+
+ Study summary
+
+The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.
+
+The allocation and repeated-exposure structure are unclear; group sizes, sequence concealment and frequency-specific heart-rate comparisons are not adequately reported. A pooled change cannot identify the effect of 528 Hz. Randomized block design is a randomization method, but the reporting is insufficient to confirm a qualifying controlled trial here.
+
+ Study methods and measurements
+
+Trial
+
+10.53555/jaz.v44iS8.3467
+
+Study design and blinding
+
+The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.
+
+Study source 1 ↗ (https://doi.org/10.53555/jaz.v44iS8.3467) · Study source 2 ↗ (https://jazindia.com/index.php/jaz/article/download/3467/2917/5261)
+
+ Read publication ↗ (https://doi.org/10.53555/jaz.v44iS8.3467)Citation details (/informatics/read/publications/sound528-unhale2023-af4ea401.html)
+
+ Instruments for sound therapy vs. music therapy for teenager's emotional development (https://doi.org/10.1145/3634848.3634863) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Proceedings of ICSIE 2023 · ACM · 2023
+
+ Author-reported randomized controlled conference study; 28 adolescents
+
+ Study summary
+
+The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.
+
+Only eight participants received the sound device. The described frequencies are 240–500 Hz with a 410–450 Hz base; 528 Hz appears in the conceptual Solfeggio mapping, rather than as a verified delivered tone. This is related frequency-family context with uncertain transfer to 528 Hz listening.
+
+ Study methods and measurements
+
+Trial
+
+10.1145/3634848.3634863
+
+Study design and blinding
+
+The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.
+
+Study source 1 ↗ (https://doi.org/10.1145/3634848.3634863) · Study source 2 ↗ (https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development)
+
+ Read publication ↗ (https://doi.org/10.1145/3634848.3634863)Citation details (/informatics/read/publications/sound528-pomazan2023-ee1076b1.html)
+
+ Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection (https://doi.org/10.1109/ABC68169.2026.11567273)
+
+ IEEE International Conference on Activity and Behavior Computing · 2026
+
+ Conference publication; study design awaiting full-text verification
+
+ Study summary
+
+The publication identity is verified through publisher-deposited Crossref metadata. The title concerns board-game and sound interventions with facial-emotion and stress detection.
+
+Full methods were inaccessible during this review. Sample size, random allocation, delivered frequencies and treatment findings remain unverified. Retained as a research lead; no RCT or efficacy claim is assigned.
+
+ Study methods and measurements
+
+Trial
+
+10.1109/ABC68169.2026.11567273
+
+Study design and blinding
+
+Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.
+
+Study source 1 ↗ (https://doi.org/10.1109/ABC68169.2026.11567273) · Study source 2 ↗ (https://ieeexplore.ieee.org/abstract/document/11567273)
+
+ Read publication ↗ (https://doi.org/10.1109/ABC68169.2026.11567273)Citation details (/informatics/read/publications/sound528-khalisha2026-ab128fb6.html)
+
+ Efficacy, Treatment Characteristics, and Biopsychological Mechanisms of Music-Listening Interventions in Reducing Pain (MINTREP): Study Protocol of a Three-Armed Pilot Randomized Controlled Trial (https://doi.org/10.3389/fpsyt.2020.518316) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychiatry · 2020
+
+ Randomized controlled trial protocol; no outcome results in this publication
+
+ Study summary
+
+This protocol plans 90 participants and ten listening sessions comparing frequency-filtered, unmodified and self-selected music. It cites the earlier 444 Hz-tuned piano study and offers useful methods for examining music, stress and pain.
+
+The proposed filtering spans 50–4,000 Hz. This publication supplies no completed outcome evidence and does not specify a 528 Hz treatment arm. Its planned randomization cannot be counted as a completed 528 Hz RCT.
+
+ Study methods and measurements
+
+Trial
+
+10.3389/fpsyt.2020.518316
+
+Study design and blinding
+
+Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.
+
+Study source 1 ↗ (https://doi.org/10.3389/fpsyt.2020.518316)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2020.518316)Citation details (/informatics/read/publications/sound528-feneberg2020-6fadd0da.html)
+
+7.83 Hz and low-frequency electromagnetic research
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+17 papers
+
+ Inhibition of B16F10 Cancer Cell Growth by Exposure to the Square Wave with 7.83+/-0.3Hz Involves L- and T-Type Calcium Channels (https://pubmed.ncbi.nlm.nih.gov/33111597/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Electromagnetic biology and medicine · 2021
+
+ 3 citations
+
+ “exposure to square wave with 7.83±0.3 Hz (sweep step 0.1 Hz) was shown to inhibit the growth of B16F10 melanoma tumor cells.”
+
+ Bibliography provenance · NPL-101b
+
+NPL-101b · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedTang JY et al. (2020). Electromagnetic Biology and Medicine (PMID 33111597) — 7.83 Hz ELF: 26.4% melanoma cell growth inhibition via calcium channel modulation
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1080%2F15368378.2020.1839491%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/33111597/)Citation details (/informatics/read/publications/pmid-33111597-77cb5c04.html)
+
+ Effects of extremely low-frequency electromagnetic fields on B16F10 cancer cells (https://pubmed.ncbi.nlm.nih.gov/30889982/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Electromagnetic biology and medicine · 2019
+
+ “The results yielded a 17% inhibition rate under 7.83 Hz compared with that of the control group.
+
+Moreover, sweep frequencies in narrow intervals (7.83 ± 0.1 Hz for the step 0.05 Hz) caused an inhibition rate of 26.4%, and inhibitory effects decreased as frequency sweep intervals increased.
+
+These results indicate that a Schumann resonance frequency of 7.83 Hz can inhibit the growth of cancer cells and that using a specific frequency type can lead to more effective growth inhibition.”
+
+ Bibliography provenance · NPL-101a
+
+NPL-101a · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedTang JY et al. (2019). "Effects of extremely low-frequency electromagnetic fields on B16F10 cancer cells." Electromagnetic Biology and Medicine (PMID 30889982) — 7.83 Hz ELF: 17% melanoma cell growth inhibition
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30889982+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/30889982/)Citation details (/informatics/read/publications/pmid-30889982-1b367477.html)
+
+ New Perspectives of Bioelectromagnetics in Biology and in Medicine: DNA Spectra for Diagnostic Purposes (https://doi.org/10.1088/1742-6596/329/1/012011)
+
+ Journal of Physics: Conference Series · 2011
+
+ 4 citations
+
+ “The method uses the Schuman frequency, or any ELF, to induce the DNA solution to emit electromagnetic signals in the range 300 - 4000 Hz that are producing spectra that result to be typical for each disease”
+
+ Read publication ↗ (https://doi.org/10.1088/1742-6596/329/1/012011)Citation details (/informatics/read/publications/src-944ec8023c08-a2ef8a34.html)
+
+ DNA waves and water (https://doi.org/10.1088/1742-6596/306/1/012007)
+
+ Journal of Physics: Conference Series · 2011
+
+ 238 citations
+
+ “DNA signalling is stimulated by 7 Hz naturally occurring waves on earth. Waves produced by the human brain are also in the range of 7 H z.”
+
+“The stimulation by the electromagnetic background of very low frequency is essential. The background is either produced from natural sources (the Schumann resonances [4] which start at 7.83 Hz) or from artificial sources”
+
+“This result shows that, upon 7 H z excitation, the transmission into pure water of the oscillation of the nanostructures initially originated from DNA has been achieved.”
+
+ Bibliography provenance · NPL-100b
+
+NPL-100b · Metadata matchedConference publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedMontagnier L, Aissa J, Del Giudice E, Lavallée C, Tedeschi A, Vitiello G (2011). "DNA waves and water." Journal of Physics: Conference Series 306:012007 (arXiv:1012.5166)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://api.crossref.org/works?query.title=DNA+waves+and+water&rows=3)
+
+ Read publication ↗ (https://doi.org/10.1088/1742-6596/306/1/012007)Citation details (/informatics/read/publications/src-5aaad2520e3b-e5c51a75.html)
+
+ Transduction of DNA information through water and electromagnetic waves (https://arxiv.org/pdf/1501.01620.pdf)
+
+ Electromagnetic Biology and Medicine
+
+ 96 citations
+
+ “In particular, it is immediately recognized the observed relevance of extremely low signal (ELS) in the phenomena under study. The stimulation caused by the electromagnetic background of very low frequency is indeed observed to be essential in order for the DNA-water system to emit the EMS. In the experiments, the background ELS is either produced from natural sources (the Schumann resonances which start at 7.83 Hz (Montagnier, A ̈ıssa, Del Giudice, et al., 2011; Nickolaenko and Hayakawa, 2002)) or from artificial sources.”
+
+ Bibliography provenance · NPL-100c
+
+NPL-100c · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedMontagnier L, Del Giudice E, Aissa J et al. (2015). "Transduction of DNA information through water and electromagnetic waves." Electromagnetic Biology and Medicine 34(2):106–112 (PMID 26098521) — 7 Hz electromagnetic stimulation required for DNA transduction; removal of Schumann resonance background abolished effect.
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26098521+AND+SRC%3AMED&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://arxiv.org/pdf/1501.01620.pdf)Citation details (/informatics/read/publications/src-d8da0823ac49-941ae120.html)
+
+ Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy (https://doi.org/10.1007/s12539-009-0059-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Interdisciplinary sciences, computational life sciences · 2009
+
+ 65 citations
+
+ “Electromagnetic signals of low frequency have been shown to be durably produced in aqueous dilutions of the Human Immunodeficiency Virus DNA.
+
+In vivo, HIV DNA signals are detected only in patients previously treated by antiretroviral therapy and having no detectable viral RNA copies in their blood.
+
+We suggest that the treatment of AIDS patients pushes the virus towards a new mode of replication implying only DNA, thus forming a reservoir insensitive to retroviral inhibitors. Implications for new approaches aimed at eradicating HIV infection are discussed.”
+
+ Read publication ↗ (https://doi.org/10.1007/s12539-009-0059-0)Citation details (/informatics/read/publications/pmid-20640802-9ebab970.html)
+
+ Analysis and Assessment of Gateway Process (https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700210016-5.pdf)
+
+ US Central Intelligence Agency (CIA)
+
+ 6 citations
+
+ “The Gateway Process is a training system for obtaining power, concentration, and consistency of the amplitude and frequency of brain waves between the left and right hemispheres to make consciousness change,”
+
+“the entire body, based on its own micromotion, functions as a tuned vibrational system which transfers energy in a range between 6.8 and 7.5 Hertz into the Earth’s ionospheric cavity, which itself resonates at about 7-7.5 Hertz.”
+
+ Read publication ↗ (https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700210016-5.pdf)Citation details (/informatics/read/publications/src-218662257ef3-d608d7a3.html)
+
+ rTMS of the left dorsolateral prefrontal cortex modulates dopamine release in the ipsilateral anterior cingulate cortex and orbitofrontal cortex (https://doi.org/10.1371/journal.pone.0006725) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2009
+
+ “This is the first study to provide evidence of extrastriatal DA D2 (DRD2 dopamine receptor) modulation following 10 Hz repetitive transcranial magnetic stimulation”
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0006725)Citation details (/informatics/read/publications/pmid-19696930-3740d272.html)
+
+ Deep TMS of the insula using the H-coil modulates dopamine release: a crossover [11C] PHNO-PET pilot trial in healthy humans (https://doi.org/10.1007/s11682-017-9800-1) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Brain imaging and behavior · 2018
+
+ “All subjects underwent 3 PHNO-PET scans preceded by rTMS (sham, 1 Hz or 10 Hz ), on 3 separate days. Low frequency rTMS (1 Hz), targeting the insular cortex, significantly decreased dopamine levels in the substantia nigra, sensorimotor striatum and associative striatum.”
+
+ Read publication ↗ (https://doi.org/10.1007/s11682-017-9800-1)Citation details (/informatics/read/publications/pmid-29170944-455b5b5c.html)
+
+ Striatal dopamine release after prefrontal repetitive transcranial magnetic stimulation in major depression: Preliminary results of a dynamic [123I] IBZM SPECT study (https://doi.org/10.1016/j.jpsychires.2005.09.001)
+
+ Journal of Psychiatric Research
+
+ “Five patients with a major depressive episode (DSM-IV) underwent an acute 10 Hz rTMS challenge with 3000 stimuli over the left dorsolateral prefrontal cortex during an IBZM-SPECT bolus and constant infusion protocol.
+
+Data of nine SPECT investigations showed a significant reduction by 9.6 ± 6.2% in IBZM binding to striatal dopamine D2 receptors after rTMS challenge compared to baseline.
+
+The reduction of IBZM binding observed after rTMS challenge is suggestive of a release in endogenous dopamine induced by prefrontal rTMS.”
+
+“dopamine modulates addiction”
+
+ Read publication ↗ (https://doi.org/10.1016/j.jpsychires.2005.09.001)Citation details (/informatics/read/publications/src-c64e6046b78d-35bc0451.html)
+
+ The effects of 10 Hz repetitive transcranial magnetic stimulation on resting EEG power spectrum in healthy subjects (https://doi.org/10.1016/j.neulet.2007.04.030) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience letters · 2007
+
+ “10 Hz rTMS applied at 2000 stimuli and 110% intensity may induce significant changes in resting EEG in healthy subjects”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neulet.2007.04.030)Citation details (/informatics/read/publications/pmid-17478041-2e22e6b0.html)
+
+ Simultaneous quantification of dopamine, serotonin, their metabolites and amino acids by LC-MS/MS in mouse brain following repetitive transcranial magnetic stimulation (https://doi.org/10.1016/j.neuint.2019.104546) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neurochemistry international · 2019
+
+ “Repetitive transcranial magnetic stimulation (rTMS) alters brain neurochemistry (dopamine, serotonin)
+
+Different rTMS parameters had selective effects on neurochemicals (dopamine, serotonin)
+
+method is a precise and sensitive tool to measure neurochemical changes”
+
+ Read publication ↗ (https://doi.org/10.1016/j.neuint.2019.104546)Citation details (/informatics/read/publications/pmid-31518601-c9f3ea1e.html)
+
+ Effects of 10 Hz repetitive transcranial magnetic stimulation (rTMS) on clinical global impression in chronic schizophrenia (https://doi.org/10.1016/j.psychres.2009.01.014) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychiatry research · 2010
+
+ “In line with earlier investigations, our results suggest a moderate — potentially clinically relevant — treatment effect of prefrontal 10 Hz rTMS stimulation in chronic patients.”
+
+ Read publication ↗ (https://doi.org/10.1016/j.psychres.2009.01.014)Citation details (/informatics/read/publications/pmid-20378181-61de8916.html)
+
+ One session of high frequency repetitive transcranial magnetic stimulation (rTMS) to the right prefrontal cortex transiently reduces cocaine craving (https://doi.org/10.1016/j.drugalcdep.2006.06.002)
+
+ Drug and Alcohol Dependence
+
+ “delivered with 10 Hz stimulation frequency”
+
+ Read publication ↗ (https://doi.org/10.1016/j.drugalcdep.2006.06.002)Citation details (/informatics/read/publications/src-1848d7eaf430-1ec432a5.html)
+
+ Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder (https://pubmed.ncbi.nlm.nih.gov/31230462/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The American Journal of Psychiatry · 2019
+
+ Double-blind randomized sham-controlled phase, followed by an open extension
+
+ “ Fifty veterans with PTSD received 10 days of sham-controlled iTBS (1,800 pulses/day), followed by 10 unblinded sessions.”
+
+“ iTBS appears to be a promising new treatment for PTSD .”
+
+ Study methods and measurements
+
+Trial
+
+NCT02769312
+
+Study design and blinding
+
+The initial two-week phase used randomized double-blind sham control. The later ten-session extension was unblinded; double blinding applies to the randomized phase.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6824981/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)Citation details (/informatics/read/publications/src-8ad1130190f0-e9c0e19c.html)
+
+ Theta burst stimulation for the acute treatment of major depressive disorder: A systematic review and meta-analysis (https://doi.org/10.1038/s41398-021-01441-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2021
+
+ “We screened 195 articles identified upon search from PubMed, EBSCO/CINAHL, and CENTRAL; 23 were retrieved for inclusion assessment. Ultimately 10 articles were included in the meta-analyses . Of these, nine were single-center trials and one was a multicenter Canadian study1. Four studies took place in Germany two in Taiwan and one each in Australia, Belgium, Canada, and Israel”
+
+“The finding of positive effects of TBS on major depressive disorder confirm prior meta-analyses, expand upon prior findings, and support the growing interest in application of TBS protocols for treating neuropsychiatric disorders such as major depressive disorder.”
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01441-4)Citation details (/informatics/read/publications/pmid-34050123-f2d20314.html)
+
+ One-year clinical outcomes following theta burst stimulation for post-traumatic stress disorder (https://doi.org/10.1038/s41386-019-0584-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuropsychopharmacology (Nature Portfolio) · 2020
+
+ “In summary, greater accumulated exposure to active iTBS demonstrated clinically meaningful improvements in the year following stimulation , and default mode connectivity could be used to predict longer-term outcomes.”
+
+ Read publication ↗ (https://doi.org/10.1038/s41386-019-0584-4)Citation details (/informatics/read/publications/pmid-31794974-5608798a.html)
+
+← Contents (/informatics/research/?collection=sound)Music, heart-rate variability and autonomic regulation → (/informatics/research/?collection=sound&chapter=2)

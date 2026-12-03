@@ -1,0 +1,19 @@
+Baroreflex and oscillation of heart period at 0.1 Hz studied by α ‐blockade and cross‐spectral analysis in healthy humans
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-11179406-7412867e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Baroreflex and oscillation of heart period at 0.1 Hz studied by α ‐blockade and cross‐spectral analysis in healthy humans (https://pubmed.ncbi.nlm.nih.gov/11179406/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Journal of physiology · 2001
+
+ 169 citations
+
+ “Here we address the question as to whether the low frequency variability ( ∼ 0.1 Hz) of the heart period may depend on a baroreflex‐mediated response to blood pressure oscillations, induced by the α ‐sympathetic drive on the peripheral resistance.”
+
+“We conclude that in supine rest conditions, the oscillation of RR at low frequency is almost entirely accounted for by a baroreflex mechanism, since it is not produced in the absence of a 0.1 Hz pressure oscillation.”
+
+“The results provide physiological support for the use of non‐invasive estimates of the closed‐loop baroreflex gain from cross‐spectral analysis of blood pressure and heart period variability in the 0.1 Hz range.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/11179406/)Citation details (/informatics/read/publications/pmid-11179406-7412867e.html)

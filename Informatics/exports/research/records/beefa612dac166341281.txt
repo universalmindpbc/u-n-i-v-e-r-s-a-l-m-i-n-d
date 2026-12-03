@@ -1,0 +1,37 @@
+Local stabilizer codes in three dimensions without string logical operators
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-haah-fractal-code-2011-beefa612.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Local stabilizer codes in three dimensions without string logical operators (https://doi.org/10.1103/PhysRevA.83.042330) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Physical Review A · 2011
+
+ Theoretical three-dimensional stabilizer codes · 591 citations
+
+ Study summary
+
+Haah constructs local stabilizer codes in three dimensions without string-like logical operators. The work introduces a different geometric organisation of information and errors, associated with the fractal structure of logical operations in the cubic-code family.
+
+This is code theory, not evidence that any fractal pattern stabilises a physical quantum computer. It does not demonstrate a Fibonacci connection or a complete self-correcting memory operating at finite temperature.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical three-dimensional stabilizer codes
+
+Measurement
+
+Three-dimensional local constraints and non-string logical operators.
+
+Compare exact code properties and noise response before drawing connections between fractal appearance and information protection.
+
+Study design and blinding
+
+Theoretical three-dimensional stabilizer codes. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://doi.org/10.1103/PhysRevA.83.042330)
+
+ Read publication ↗ (https://doi.org/10.1103/PhysRevA.83.042330)Citation details (/informatics/read/publications/quantum-haah-fractal-code-2011-beefa612.html)

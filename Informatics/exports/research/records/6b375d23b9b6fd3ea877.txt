@@ -1,0 +1,51 @@
+Changes in the expression of inflammatory and epigenetic-modulatory genes after an intensive meditation retreat.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-35818436-6b375d23.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Changes in the expression of inflammatory and epigenetic-modulatory genes after an intensive meditation retreat. (https://pubmed.ncbi.nlm.nih.gov/35818436/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Comprehensive psychoneuroendocrinology · 2022
+
+ Nonrandomized controlled transcriptomic study · 15 citations
+
+ Study summary
+
+A three-week retreat study comparing 28 experienced meditators with 34 community-based practitioners reported changes in TNF and chromatin-related blood gene-expression patterns.
+
+Retreat participation was not randomised. Lifestyle, setting and participant selection remain plausible explanations; molecular changes do not demonstrate improved disease outcomes.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Intervention
+
+Three-week meditation retreat
+
+Comparison
+
+Experienced practitioners remaining in the community
+
+Participants
+
+28 retreat participants and 34 community controls
+
+Measurement
+
+Blood gene expression, including inflammatory and chromatin-related signals
+
+Genes measured
+
+TNF
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35818436/) · Study source 2 ↗ (https://doi.org/10.1016/j.cpnec.2022.100152) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9270205/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35818436/)Citation details (/informatics/read/publications/pmid-35818436-6b375d23.html)

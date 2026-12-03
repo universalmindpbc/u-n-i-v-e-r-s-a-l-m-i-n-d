@@ -1,0 +1,31 @@
+Association of inflammation with depression and anxiety: evidence for symptom-specificity and potential causality from UK Biobank and NESDA cohorts.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-34135474-de8882d7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Association of inflammation with depression and anxiety: evidence for symptom-specificity and potential causality from UK Biobank and NESDA cohorts. (https://pubmed.ncbi.nlm.nih.gov/34135474/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular psychiatry · 2021
+
+ Cohort and Mendelian-randomization analysis
+
+ Study summary
+
+Inflammation related particularly to selected depressive and neurovegetative symptoms. IL-6 genetic analyses supported fatigue and sleep associations; anxiety findings were less consistent.
+
+Overlapping cohorts with other genetic reports; symptom specificity, metabolic confounding and instrument assumptions matter. No validated treatment-selection rule. Linked correction notice identified; its full content remains unresolved in this appraisal. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Cohort and Mendelian-randomization analysis
+
+Participants
+
+147478 UK Biobank; 2905 NESDA participants
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/34135474/)Citation details (/informatics/read/publications/pmid-34135474-de8882d7.html)

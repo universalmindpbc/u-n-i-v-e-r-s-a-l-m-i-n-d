@@ -1,0 +1,29 @@
+Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-8ad1130190f0-e9c0e19c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder (https://pubmed.ncbi.nlm.nih.gov/31230462/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The American Journal of Psychiatry · 2019
+
+ Double-blind randomized sham-controlled phase, followed by an open extension
+
+ “ Fifty veterans with PTSD received 10 days of sham-controlled iTBS (1,800 pulses/day), followed by 10 unblinded sessions.”
+
+“ iTBS appears to be a promising new treatment for PTSD .”
+
+ Study methods and measurements
+
+Trial
+
+NCT02769312
+
+Study design and blinding
+
+The initial two-week phase used randomized double-blind sham control. The later ten-session extension was unblinded; double blinding applies to the randomized phase.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6824981/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)Citation details (/informatics/read/publications/src-8ad1130190f0-e9c0e19c.html)

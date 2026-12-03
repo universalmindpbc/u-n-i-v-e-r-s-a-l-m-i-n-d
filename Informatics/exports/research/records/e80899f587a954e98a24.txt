@@ -1,0 +1,15 @@
+Heart rate variability – a historical perspective
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-22144961-e80899f5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Heart rate variability – a historical perspective (https://www.frontiersin.org/articles/10.3389/fphys.2011.00086/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2011
+
+ 646 citations
+
+ “The most common methods evaluate fractal-like properties of the heart rate time series. For example, the heart rate frequency (f) spectrum exhibits an inverse power law relationship”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2011.00086/full)Citation details (/informatics/read/publications/pmid-22144961-e80899f5.html)

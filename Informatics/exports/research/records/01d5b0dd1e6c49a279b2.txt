@@ -1,0 +1,27 @@
+Rapid chiral assembly of rigid DNA building blocks for molecular nanofabrication.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-62d3aa9212928c-01d5b0dd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Rapid chiral assembly of rigid DNA building blocks for molecular nanofabrication. (https://pubmed.ncbi.nlm.nih.gov/16339440/)
+
+ Science (New York, N.Y.) · 2005
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Platonic Geometries / DNA Tetrahedrons.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-57
+
+NPL-57 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedGoodman RP, Schaap IAT, Tardin CF et al. (2005). "Rapid chiral assembly of rigid DNA building blocks for molecular nanofabrication." Science 310(5754):1661–1665 — Landmark: Turberfield's original single-step DNA tetrahedron self-assembly
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Rapid+chiral+assembly+of+rigid+DNA+building+blocks+for+molecular+nanofabrication%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16339440/)Citation details (/informatics/read/publications/hsi-62d3aa9212928c-01d5b0dd.html)

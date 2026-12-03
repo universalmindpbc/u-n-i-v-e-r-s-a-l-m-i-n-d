@@ -1,0 +1,55 @@
+Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): a randomised controlled trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-25907157-9ef88499.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): a randomised controlled trial (https://pubmed.ncbi.nlm.nih.gov/25907157/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Lancet (London, England) · 2015
+
+ Randomized controlled trial; single-blind (research assessors) · 445 citations
+
+ Study summary
+
+PREVENT found no evidence that MBCT with taper support was superior to maintenance antidepressants for preventing relapse over two years (HR 0.89; 95% CI 0.67–1.18).
+
+This was a superiority trial. Absence of a significant difference does not establish equivalence or noninferiority. Medication changes were supported within the trial.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical outcomes
+
+Intervention
+
+Mindfulness-based cognitive therapy with medication-taper support
+
+Comparison
+
+Maintenance antidepressants
+
+Participants
+
+424 adults with recurrent depression
+
+Measurement
+
+Time to depressive relapse or recurrence
+
+Timing
+
+24 months
+
+Trial
+
+ISRCTN26666654
+
+Study design and blinding
+
+The abstract explicitly identifies a single-blind trial: participants knew allocation and research assessors were masked.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25907157/) · Study source 2 ↗ (https://doi.org/10.1016/s0140-6736(14)62222-4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25907157/)Citation details (/informatics/read/publications/pmid-25907157-9ef88499.html)

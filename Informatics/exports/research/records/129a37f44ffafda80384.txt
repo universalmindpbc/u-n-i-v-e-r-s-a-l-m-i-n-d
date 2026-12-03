@@ -1,0 +1,65 @@
+Perceived barriers and facilitators to mental health help-seeking in young people: a systematic review.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-21192795-129a37f4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Perceived barriers and facilitators to mental health help-seeking in young people: a systematic review. (https://doi.org/10.1186/1471-244x-10-113) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychiatry · 2010
+
+ Review / synthesis
+
+ Study summary
+
+Stigma/embarrassment, limited symptom recognition and self-reliance commonly obstructed help seeking; positive past contact and encouragement facilitated it.
+
+Older three-database search, heterogeneous perceived barriers and under-studied facilitators; does not test an intervention.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Offer a welcoming skills/community entry point, clear information and optional supported pathways; test whether this improves real access.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-21192795. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+22 studies; 15 qualitative and 7 quantitative
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-21192795
+
+Offer a welcoming skills/community entry point, clear information and optional supported pathways; test whether this improves real access. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review of qualitative and survey studies
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/21192795/) · Study source 2 ↗ (https://doi.org/10.1186/1471-244x-10-113) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3022639/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3022639/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2F1471-244x-10-113)
+
+ Read publication ↗ (https://doi.org/10.1186/1471-244x-10-113)Citation details (/informatics/read/publications/youth-pmid-21192795-129a37f4.html)

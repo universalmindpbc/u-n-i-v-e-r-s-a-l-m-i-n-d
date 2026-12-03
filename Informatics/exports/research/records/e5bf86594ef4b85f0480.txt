@@ -1,0 +1,45 @@
+Functional involvement of septal miR-132 in extinction and oxytocin-mediated reversal of social fear
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37938765-e5bf8659.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Functional involvement of septal miR-132 in extinction and oxytocin-mediated reversal of social fear (https://www.nature.com/articles/s41380-023-02309-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2023
+
+ Experimental mouse molecular study · 14 citations
+
+ Study summary
+
+Septal miR-132 contributed to social-fear extinction and oxytocin-mediated reversal of social fear in male mice. Manipulation in oxytocin-receptor-expressing neurons linked this microRNA to behavioural responses and downstream Gdf5 regulation.
+
+The molecular and behavioural findings come from male mice; they do not establish a therapy or biomarker for human social anxiety.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+Male mice
+
+Measurement
+
+Septal microRNA expression and manipulation; social-fear behaviour
+
+Genes measured
+
+MIR132, GDF5
+
+The molecular and behavioural findings come from male mice; they do not establish a therapy or biomarker for human social anxiety.
+
+Study design and blinding
+
+Experimental mouse molecular study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41380-023-02309-3) · Study source 2 ↗ (https://doi.org/10.1038/s41380-023-02309-3) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11371636/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/37938765/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41380-023-02309-3)Citation details (/informatics/read/publications/pmid-37938765-e5bf8659.html)

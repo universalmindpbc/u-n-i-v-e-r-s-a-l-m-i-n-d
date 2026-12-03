@@ -1,0 +1,37 @@
+Explosive Fibonacci-sequence growth into unusual sector-face morphology in poly(l-lactic acid) crystallized with polymeric diluents
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-020-67567-5-3affd014.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Explosive Fibonacci-sequence growth into unusual sector-face morphology in poly(l-lactic acid) crystallized with polymeric diluents (https://www.nature.com/articles/s41598-020-67567-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Polymer-crystallization microscopy and scattering experiments · 14 citations
+
+ Study summary
+
+In diluted poly(l-lactic acid) crystals, microscopy reveals branching lamellar sectors whose branch counts grow approximately along a Fibonacci sequence. Thermal and scattering measurements characterize the resulting structures.
+
+The authors describe approximate counts and acknowledge difficulty distinguishing branches. The polymers and crystallization conditions are specific; this is not evidence for a universal exact growth law.
+
+ Study methods and measurements
+
+Evidence
+
+Polymer-crystallization microscopy and scattering experiments
+
+Measurement
+
+PLLA with polymeric diluents; microscopy, calorimetry and scattering
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Polymer-crystallization microscopy and scattering experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-67567-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-67567-5)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-67567-5-3affd014.html)

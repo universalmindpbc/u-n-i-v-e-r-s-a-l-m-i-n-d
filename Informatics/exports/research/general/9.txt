@@ -1,0 +1,817 @@
+Fibonacci mathematics in computation and biology
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 09
+
+Fibonacci mathematics in computation and biology
+
+Trust FactorChapter Trust Factor: 1 of 324 papers
+
+Biological patterns and developmental mechanisms
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+7 papers
+
+ Optimal hash arrangement of tentacles in jellyfish (https://www.nature.com/articles/srep27347) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Biological observations with a mathematical optimality model · 2 citations
+
+ Study summary
+
+The authors relate previously reported jellyfish tentacle arrangements to Fibonacci hashing and derive an angular-spacing model that distributes a changing number of organs uniformly.
+
+The biological observations come from earlier studies. Constant-angle development and a fitness advantage for uniform spacing are model assumptions; a controlled evolutionary test is absent.
+
+ Study methods and measurements
+
+Evidence
+
+Biological observations with a mathematical optimality model
+
+Measurement
+
+Prior observations of hydromedusan tentacles; mathematical spacing theorem
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Biological observations with a mathematical optimality model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep27347)
+
+ Read publication ↗ (https://www.nature.com/articles/srep27347)Citation details (/informatics/read/publications/nature-fibonacci-srep27347-c2b68dee.html)
+
+ Biophysical optimality of the golden angle in phyllotaxis (https://www.nature.com/articles/srep15358) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2015
+
+ Mathematical and numerical model of plant development · 31 citations
+
+ Study summary
+
+An energy-cost model identifies the golden angle as an optimum for transitions between phyllotactic fractions and reproduces several common and less common leaf-arrangement sequences.
+
+The proposed evolutionary explanation depends on the chosen transition-cost model. Agreement with known patterns does not measure the assumed energy costs or establish the genetic mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Mathematical and numerical model of plant development
+
+Measurement
+
+Phyllotactic fractions and divergence-angle cost function
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Mathematical and numerical model of plant development. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep15358)
+
+ Read publication ↗ (https://www.nature.com/articles/srep15358)Citation details (/informatics/read/publications/nature-fibonacci-srep15358-f9fb21a6.html)
+
+ Golden ratio in venation patterns of dragonfly wings (https://www.nature.com/articles/s41598-023-34880-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2023
+
+ Observational morphology with a geometric model · 6 citations
+
+ Study summary
+
+Measurements from 50 dragonfly wings reveal preferred intervein angles. A golden-angle and golden-ratio partition model describes selected features of the angle distributions.
+
+Geometric agreement is observational. The analysis does not experimentally establish a developmental cause or prove that this arrangement optimizes wing performance.
+
+ Study methods and measurements
+
+Evidence
+
+Observational morphology with a geometric model
+
+Measurement
+
+Angular distributions from 50 dragonfly wings
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Observational morphology with a geometric model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-023-34880-8)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-023-34880-8)Citation details (/informatics/read/publications/nature-fibonacci-s41598-023-34880-8-4608963f.html)
+
+ Regulation of phyllotaxis by polar auxin transport (https://www.nature.com/articles/nature02081) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2003
+
+ Plant developmental experiments and mechanistic model · 1,350 citations
+
+ Study summary
+
+Experiments link polar auxin transport to the positions of new plant organs. Existing primordia act as auxin sinks, helping define the spacing and stability of phyllotactic patterns.
+
+This is mechanistic context for plant pattern formation. It does not establish a universal Fibonacci mechanism across organisms or molecular systems; appraisal here is limited to the abstract and publisher metadata.
+
+ Study methods and measurements
+
+Evidence
+
+Plant developmental experiments and mechanistic model
+
+Measurement
+
+Plant shoot apical meristems; auxin transport and organ initiation
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Plant developmental experiments and mechanistic model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature02081)
+
+ Read publication ↗ (https://www.nature.com/articles/nature02081)Citation details (/informatics/read/publications/nature-fibonacci-nature02081-4ce2890d.html)
+
+ Cytokinin signalling inhibitory fields provide robustness to phyllotaxis (https://www.nature.com/articles/nature12791) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2014
+
+ Plant developmental experiments and hormone-signalling model · 264 citations
+
+ Study summary
+
+The study identifies mobile AHP6-mediated inhibition of cytokinin signalling as a contributor to the timing and robustness of organ initiation, acting downstream of auxin in plant phyllotaxis.
+
+The result concerns a specific plant developmental system. It is background on the robustness of phyllotactic patterns, with no test of a numerical rule in OXTR; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Plant developmental experiments and hormone-signalling model
+
+Measurement
+
+Plant shoot apical meristems; AHP6 and cytokinin signalling
+
+Genes measured
+
+AHP6 (plant cytokinin-signalling inhibitor)
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Plant developmental experiments and hormone-signalling model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nature12791)
+
+ Read publication ↗ (https://www.nature.com/articles/nature12791)Citation details (/informatics/read/publications/nature-fibonacci-nature12791-7686e05e.html)
+
+ Discovery of spatial pattern of prickles on stem of Rosa hybrida ‘Red Queen’ and mathematical model of the pattern (https://www.nature.com/articles/s41598-021-93133-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2021
+
+ Plant morphology measurements and mathematical model · 4 citations
+
+ Study summary
+
+Rose stems show a non-random distribution of prickles relative to spiral leaf phyllotaxis. A diffusion-based inhibition model reproduces the measured pattern and selected patterns in other plants.
+
+The primary measurements cover nine shoots of one rose cultivar. The model assumes a patterning process; the responsible inhibitory factors and broader applicability remain unresolved.
+
+ Study methods and measurements
+
+Evidence
+
+Plant morphology measurements and mathematical model
+
+Measurement
+
+Nine measured rose shoots; angular and height distributions
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Plant morphology measurements and mathematical model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-021-93133-8)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-021-93133-8)Citation details (/informatics/read/publications/nature-fibonacci-s41598-021-93133-8-75a595a0.html)
+
+ Towards an understanding of spiral patterning in the Sargassum muticum shoot apex (https://www.nature.com/articles/s41598-017-13767-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Algal developmental observations and perturbation experiments · 18 citations
+
+ Study summary
+
+Sargassum muticum displays a mean divergence angle close to the golden angle. Organ placement is uncoupled from apical-cell division orientation, while the tested auxin and wall-softening explanations fail to account for bud position.
+
+The developmental signal remains unidentified. Similar geometry in algae and plants does not establish a shared molecular mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Algal developmental observations and perturbation experiments
+
+Measurement
+
+Sargassum shoot apices; 260 measured divergence angles
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Algal developmental observations and perturbation experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-017-13767-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-017-13767-5)Citation details (/informatics/read/publications/nature-fibonacci-s41598-017-13767-5-71fca565.html)
+
+Molecular enumeration and biological computation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+ Use of Fibonacci numbers in lipidomics – Enumerating various classes of fatty acids (https://www.nature.com/articles/srep39821) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Combinatorial proof and chemical enumeration · 10 citations
+
+ Study summary
+
+The paper derives Fibonacci counts for a defined class of unbranched fatty-acid structures when cis/trans isomers are not distinguished. Modified assumptions produce generalized recurrences, including Pell-number cases.
+
+The result counts chemically specified possibilities. It does not show that living organisms produce all counted structures, that measured lipid abundances follow the sequence, or that the rule applies to arbitrary molecules.
+
+ Study methods and measurements
+
+Evidence
+
+Combinatorial proof and chemical enumeration
+
+Measurement
+
+Specified fatty-acid classes and recursive enumeration
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Combinatorial proof and chemical enumeration. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep39821)
+
+ Read publication ↗ (https://www.nature.com/articles/srep39821)Citation details (/informatics/read/publications/nature-fibonacci-srep39821-25dc253b.html)
+
+ Bacterial gene regulatory neural network as a biocomputing library of mathematical solvers (https://www.nature.com/articles/s41540-026-00733-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ npj Systems Biology and Applications (Nature Portfolio) · 2026
+
+ Transcriptomic data analysis and gene-network computational modelling · 0 citations
+
+ Study summary
+
+A search procedure identifies bacterial regulatory subnetworks whose expression responses match several finite mathematical tasks. One output-gene pattern approximates Fibonacci numbers across a small set of chemically encoded conditions.
+
+Subnetworks are selected for agreement with the target pattern. The finite input set and computational stability analyses do not establish unrestricted arithmetic, natural selection for Fibonacci computation, or performance on unseen tasks.
+
+ Study methods and measurements
+
+Evidence
+
+Transcriptomic data analysis and gene-network computational modelling
+
+Measurement
+
+E. coli K-12 expression data under chemically encoded conditions; network search and perturbation models
+
+Genes measured
+
+E. coli b4056 (selected Fibonacci-task output; broader transcriptome also measured)
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Transcriptomic data analysis and gene-network computational modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41540-026-00733-z)
+
+ Read publication ↗ (https://www.nature.com/articles/s41540-026-00733-z)Citation details (/informatics/read/publications/nature-fibonacci-s41540-026-00733-z-3302961d.html)
+
+ Heat-rechargeable computation in DNA logic circuits and neural networks (https://www.nature.com/articles/s41586-025-09570-2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2025
+
+ Engineered DNA-circuit experiments with simulations · 24 citations
+
+ Study summary
+
+Heat resets engineered DNA circuits for repeated computation. A feedforward logic circuit returns the first 16 Fibonacci-word elements from index inputs and maintains performance across 16 computation rounds with 15 resets.
+
+The Fibonacci circuit uses a designed truth table and finite inputs. It does not autonomously generate an unbounded sequence or reveal a naturally occurring genomic computation.
+
+ Study methods and measurements
+
+Evidence
+
+Engineered DNA-circuit experiments with simulations
+
+Measurement
+
+Engineered DNA strands; fluorescence kinetics; 16 Fibonacci-word queries
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Engineered DNA-circuit experiments with simulations. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-025-09570-2)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-025-09570-2)Citation details (/informatics/read/publications/nature-fibonacci-s41586-025-09570-2-526f838f.html)
+
+Algorithms and optimization
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 papers
+
+ A promising approach using Fibonacci sequence-based optimization algorithms and advanced computing (https://www.nature.com/articles/s41598-023-28367-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2023
+
+ Numerical optimization and structural-model case study · 19 citations
+
+ Study summary
+
+A Fibonacci-based modification of the Salp Swarm Algorithm is evaluated for structural-health monitoring of a railway bridge, alongside parallel computation and vectorization intended to reduce computational cost.
+
+The reported performance is specific to the tested algorithms and bridge-model setting. The study does not isolate a general superiority of Fibonacci methods or validate broad biological claims mentioned in its background.
+
+ Study methods and measurements
+
+Evidence
+
+Numerical optimization and structural-model case study
+
+Measurement
+
+Optimization benchmarks and bridge finite-element model updating
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Numerical optimization and structural-model case study. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-023-28367-9)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-023-28367-9)Citation details (/informatics/read/publications/nature-fibonacci-s41598-023-28367-9-c258de07.html)
+
+ The new exponential Fibonacci neighborhood as QUBO generated on a D-Wave quantum computing environment for the permutational scheduling problem (https://www.nature.com/articles/s41598-026-66284-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2026
+
+ Combinatorial construction and quantum-annealing computational experiment · 0 citations
+
+ Study summary
+
+The authors construct a permutation neighbourhood with Fibonacci-number cardinality and encode it using a binary sequence of length n−1. They test a related QUBO formulation on a D-Wave system for a single-machine scheduling problem.
+
+A compact encoding and tested scheduling results do not prove a general quantum speedup. Performance depends on the neighbourhood restriction, instance selection and hardware; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Combinatorial construction and quantum-annealing computational experiment
+
+Measurement
+
+Permutation encodings, QUBO and D-Wave scheduling experiments
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Combinatorial construction and quantum-annealing computational experiment. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-026-66284-9)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-026-66284-9)Citation details (/informatics/read/publications/nature-fibonacci-s41598-026-66284-9-91bda959.html)
+
+ Enhancing image security via chaotic maps, Fibonacci, Tribonacci transformations, and DWT diffusion: a robust data encryption approach (https://www.nature.com/articles/s41598-024-62260-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2024
+
+ Image-encryption algorithm with numerical tests · 26 citations
+
+ Study summary
+
+The proposed grayscale-image encryption pipeline combines chaotic keys, Fibonacci pixel permutation, Tribonacci transformations, bit-plane operations and wavelet-based diffusion. The paper reports statistical and timing tests.
+
+Entropy, pixel correlation and timing tests do not alone establish cryptographic security. The multi-component pipeline also prevents attributing its reported performance solely to Fibonacci transforms.
+
+ Study methods and measurements
+
+Evidence
+
+Image-encryption algorithm with numerical tests
+
+Measurement
+
+Grayscale-image encryption benchmarks
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Image-encryption algorithm with numerical tests. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-024-62260-3)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-024-62260-3)Citation details (/informatics/read/publications/nature-fibonacci-s41598-024-62260-3-692117d6.html)
+
+Aperiodic structures and wave computation
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+10 papers
+
+ Quantum Walks in Periodic and Quasiperiodic Fibonacci Fibers (https://www.nature.com/articles/s41598-020-64065-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Optical-fibre experiments and wave-propagation simulation · 11 citations
+
+ Study summary
+
+Periodic and Fibonacci-arranged multicore ring fibres produce distinct propagation and localization patterns consistent with the numerical model. The authors present these fibres as a platform for quantum-walk analogues.
+
+The measured classical coherent-wave behaviour models single-particle quantum walks. It does not by itself demonstrate entangled quantum computation or computational advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Optical-fibre experiments and wave-propagation simulation
+
+Measurement
+
+Fabricated multicore fibres; optical intensity distributions and simulations
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Optical-fibre experiments and wave-propagation simulation. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-64065-6)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-64065-6)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-64065-6-9327f6cd.html)
+
+ Emergence of criticality through a cascade of delocalization transitions in quasiperiodic chains (https://www.nature.com/articles/s41567-020-0908-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Physics · 2020
+
+ Theoretical modelling and cavity-polariton experiment · 139 citations
+
+ Study summary
+
+Interpolating between Aubry–André and Fibonacci chains produces a predicted cascade of band-dependent delocalization transitions. Cavity-polariton measurements detect the first transition and clarify its microscopic origin.
+
+The experimental evidence covers the first transition in a specific platform. The complete cascade and wider device applications require further investigation.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical modelling and cavity-polariton experiment
+
+Measurement
+
+Quasiperiodic-chain models and cavity-polariton devices
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical modelling and cavity-polariton experiment. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41567-020-0908-7)
+
+ Read publication ↗ (https://www.nature.com/articles/s41567-020-0908-7)Citation details (/informatics/read/publications/nature-fibonacci-s41567-020-0908-7-de857a78.html)
+
+ Universality and quantum criticality in quasiperiodic spin chains (https://www.nature.com/articles/s41467-020-15760-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2020
+
+ Renormalization-group theory and numerical modelling · 50 citations
+
+ Study summary
+
+Real-space renormalization maps broad classes of quasiperiodic spin-chain modulations to discrete self-similar sequences. The Heisenberg-chain fixed-point sequence follows Fibonacci deflation rules.
+
+The conclusions depend on the studied one-dimensional models and renormalization assumptions. They do not constitute experimental evidence for an arbitrary material or biological system.
+
+ Study methods and measurements
+
+Evidence
+
+Renormalization-group theory and numerical modelling
+
+Measurement
+
+Heisenberg, Ising and Potts chains; phenomenological localization model
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Renormalization-group theory and numerical modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-020-15760-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-020-15760-5)Citation details (/informatics/read/publications/nature-fibonacci-s41467-020-15760-5-e43c1c0a.html)
+
+ Two-dimensional Fibonacci grating for far-field super-resolution imaging (https://www.nature.com/articles/srep38651) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Analytical optics and numerical simulation · 17 citations
+
+ Study summary
+
+A two-dimensional Fibonacci grating is designed to convert evanescent information into propagating light. Analytical calculations and numerical simulations predict far-field reconstruction beyond a wavelength divided by seven in the tested configuration.
+
+The reported imaging resolution is a simulated result. Fabrication tolerance, experimental noise and performance on biological specimens are not established by these calculations.
+
+ Study methods and measurements
+
+Evidence
+
+Analytical optics and numerical simulation
+
+Measurement
+
+Rigorous coupled-wave analysis and finite-difference time-domain simulation
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Analytical optics and numerical simulation. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep38651)
+
+ Read publication ↗ (https://www.nature.com/articles/srep38651)Citation details (/informatics/read/publications/nature-fibonacci-srep38651-27e9f55b.html)
+
+ A molecular overlayer with the Fibonacci square grid structure (https://www.nature.com/articles/s41467-018-05950-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2018
+
+ Surface-materials experiment with structural analysis · 23 citations
+
+ Study summary
+
+Scanning tunnelling microscopy shows fullerene molecules arranged in a Fibonacci square grid on an Al–Pd–Mn quasicrystal surface. Selective adsorption links the overlayer geometry to substrate sites.
+
+This is a specific engineered material system. It does not demonstrate Fibonacci organisation of living cells or general molecular recognition.
+
+ Study methods and measurements
+
+Evidence
+
+Surface-materials experiment with structural analysis
+
+Measurement
+
+C60 molecular overlayer; scanning tunnelling microscopy and Fourier analysis
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Surface-materials experiment with structural analysis. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-018-05950-7)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-018-05950-7)Citation details (/informatics/read/publications/nature-fibonacci-s41467-018-05950-7-3f7f0430.html)
+
+ Explosive Fibonacci-sequence growth into unusual sector-face morphology in poly(l-lactic acid) crystallized with polymeric diluents (https://www.nature.com/articles/s41598-020-67567-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Polymer-crystallization microscopy and scattering experiments · 14 citations
+
+ Study summary
+
+In diluted poly(l-lactic acid) crystals, microscopy reveals branching lamellar sectors whose branch counts grow approximately along a Fibonacci sequence. Thermal and scattering measurements characterize the resulting structures.
+
+The authors describe approximate counts and acknowledge difficulty distinguishing branches. The polymers and crystallization conditions are specific; this is not evidence for a universal exact growth law.
+
+ Study methods and measurements
+
+Evidence
+
+Polymer-crystallization microscopy and scattering experiments
+
+Measurement
+
+PLLA with polymeric diluents; microscopy, calorimetry and scattering
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Polymer-crystallization microscopy and scattering experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-67567-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-67567-5)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-67567-5-3affd014.html)
+
+ Fractional Transport of Photons in Deterministic Aperiodic Structures (https://www.nature.com/articles/s41598-017-02170-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Numerical wave transport and analytical fractional-dynamics modelling · 23 citations
+
+ Study summary
+
+Transfer-matrix simulations compare photon propagation in deterministic aperiodic structures. Fibonacci and Thue–Morse stacks exhibit anomalous power-law transport, while Rudin–Shapiro structures exhibit a distinct logarithmic regime.
+
+These are modelled transport regimes under specified optical assumptions. The logarithmic result is associated with Rudin–Shapiro structures, not a finding unique to Fibonacci sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Numerical wave transport and analytical fractional-dynamics modelling
+
+Measurement
+
+Time-domain transfer matrices and fractional transport models
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Numerical wave transport and analytical fractional-dynamics modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-017-02170-9)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-017-02170-9)Citation details (/informatics/read/publications/nature-fibonacci-s41598-017-02170-9-003a02fd.html)
+
+ Quasi-periodic distributed feedback laser (https://www.nature.com/articles/nphoton.2009.285) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Photonics · 2010
+
+ Laser-device experiment using an aperiodic grating · 105 citations
+
+ Study summary
+
+An electrically pumped terahertz quantum-cascade laser uses a Fibonacci distributed-feedback grating. Its engineered spectrum supports multicolour operation and directional output behaviour beyond the periodic designs used for comparison.
+
+The results concern a fabricated optical resonator. They do not establish general computational acceleration or a biological mechanism; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Laser-device experiment using an aperiodic grating
+
+Measurement
+
+Terahertz quantum-cascade laser and emission measurements
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Laser-device experiment using an aperiodic grating. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nphoton.2009.285)
+
+ Read publication ↗ (https://www.nature.com/articles/nphoton.2009.285)Citation details (/informatics/read/publications/nature-fibonacci-nphoton.2009.285-943eea04.html)
+
+ Fibonacci-modulation-induced multiple topological Anderson insulators (https://www.nature.com/articles/s42005-025-02264-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Communications Physics (Nature Portfolio) · 2025
+
+ Theoretical and numerical topological-chain model · 7 citations
+
+ Study summary
+
+A one-dimensional spin-orbit-coupled chain with Fibonacci modulation exhibits multiple modelled topological Anderson-insulator phases and multifractal wave functions as parameters vary.
+
+The paper proposes a cold-atom realization; the modelled phases are not reported as an experimental observation. The result remains specific to the chosen Hamiltonian and modulation.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical and numerical topological-chain model
+
+Measurement
+
+One-dimensional chain; topological invariants and wave functions
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical and numerical topological-chain model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s42005-025-02264-1)
+
+ Read publication ↗ (https://www.nature.com/articles/s42005-025-02264-1)Citation details (/informatics/read/publications/nature-fibonacci-s42005-025-02264-1-8065d289.html)
+
+ Focusing performance of Fibonacci tiling-based zone plates (https://www.nature.com/articles/s41598-026-40652-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2026
+
+ Diffractive-optics simulations and experimental measurements · 0 citations
+
+ Study summary
+
+Rectangular transparent and opaque elements generated from two-dimensional Fibonacci substitution rules form zone plates. Simulations and optical measurements characterize their axial focusing and transverse diffraction patterns.
+
+The findings apply to the tested optical designs and measurements. They do not establish a general imaging advantage across biological samples or applications; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Diffractive-optics simulations and experimental measurements
+
+Measurement
+
+Fibonacci tiling-based zone plates; axial and transverse intensity patterns
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Diffractive-optics simulations and experimental measurements. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-026-40652-x)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-026-40652-x)Citation details (/informatics/read/publications/nature-fibonacci-s41598-026-40652-x-f6f7c40f.html)
+
+Proposed structural models in biology
+
+1 paper
+
+ The architecture of starch blocklets follows phyllotaxic rules (https://www.nature.com/articles/s41598-020-72218-w) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Geometric macromolecular model with scattering comparisons · 32 citations
+
+ Study summary
+
+The authors construct golden-angle spiral ellipsoids from starch-related structural units and calculate scattering patterns. Similarities to reported blocklet features motivate a proposed amylopectin architecture.
+
+The golden-angle arrangement is imposed in the construction. Agreement with selected structural and scattering features does not uniquely identify the native architecture or establish a biosynthetic mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Geometric macromolecular model with scattering comparisons
+
+Measurement
+
+Model starch blocklets; calculated scattering and comparison with reported observations
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Geometric macromolecular model with scattering comparisons. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-72218-w)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-72218-w)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-72218-w-c7dada06.html)
+
+← Neurotransmitters, stress and synaptic plasticity (/informatics/research/?collection=general&chapter=8)Quantum Computing: geometry, stability and error correction → (/informatics/research/?collection=general&chapter=10)

@@ -1,0 +1,37 @@
+Heat-rechargeable computation in DNA logic circuits and neural networks
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41586-025-09570-2-526f838f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Heat-rechargeable computation in DNA logic circuits and neural networks (https://www.nature.com/articles/s41586-025-09570-2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2025
+
+ Engineered DNA-circuit experiments with simulations · 24 citations
+
+ Study summary
+
+Heat resets engineered DNA circuits for repeated computation. A feedforward logic circuit returns the first 16 Fibonacci-word elements from index inputs and maintains performance across 16 computation rounds with 15 resets.
+
+The Fibonacci circuit uses a designed truth table and finite inputs. It does not autonomously generate an unbounded sequence or reveal a naturally occurring genomic computation.
+
+ Study methods and measurements
+
+Evidence
+
+Engineered DNA-circuit experiments with simulations
+
+Measurement
+
+Engineered DNA strands; fluorescence kinetics; 16 Fibonacci-word queries
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Engineered DNA-circuit experiments with simulations. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-025-09570-2)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-025-09570-2)Citation details (/informatics/read/publications/nature-fibonacci-s41586-025-09570-2-526f838f.html)

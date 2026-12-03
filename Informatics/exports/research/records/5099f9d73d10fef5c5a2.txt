@@ -1,0 +1,39 @@
+Binaural beat stimulation as a tool to reduce preoperative anxiety in patients undergoing elective surgery and general anesthesia - results from a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40795897-5099f9d7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Binaural beat stimulation as a tool to reduce preoperative anxiety in patients undergoing elective surgery and general anesthesia - results from a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/40795897/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Biomedical physics & engineering express · 2025
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+Preoperative binaural-beat stimulation produced a greater reduction in reported state anxiety than the control condition. The reported difference in relative anxiety change was approximately six percentage points.
+
+The authors identified music and relaxation as plausible contributors. Alpha power did not differ between groups; the trial does not isolate a beat-specific mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Binaural-beat music before surgery
+
+Comparison
+
+Control without binaural stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40795897/) · Study source 2 ↗ (https://doi.org/10.1088/2057-1976/adfa9d)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40795897/)Citation details (/informatics/read/publications/pmid-40795897-5099f9d7.html)

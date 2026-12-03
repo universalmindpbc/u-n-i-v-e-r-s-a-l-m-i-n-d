@@ -1,0 +1,27 @@
+Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40533550-d7136044.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD (https://doi.org/10.1038/s41586-025-09083-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2025
+
+ Single-nucleus brain transcriptomic and chromatin analysis; 111 postmortem donors
+
+ Study summary
+
+The study identifies cell-specific PTSD-associated molecular changes, including neuronal and immune-related pathways. It illustrates why tissue and cell type matter when interpreting a blood-based candidate.
+
+The main text does not establish DOCK2 as an intervention-response marker. This is broader mechanistic context, not a clinical trial or a DOCK2 replication. Access: Main article and DOCK2 relevance screened.
+
+ Study methods and measurements
+
+Evidence
+
+Single-nucleus brain transcriptomic and chromatin analysis; 111 postmortem donors
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41586-025-09083-y)Citation details (/informatics/read/publications/pmid-40533550-d7136044.html)

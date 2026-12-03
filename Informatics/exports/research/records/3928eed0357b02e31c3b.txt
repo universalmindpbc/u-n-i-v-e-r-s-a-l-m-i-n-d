@@ -1,0 +1,13 @@
+An Alpha-wave-based binaural beat sound control system using fuzzy logic and autoregressive forecasting model
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-c29b6e4e773f-3928eed0.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+An Alpha-wave-based binaural beat sound control system using fuzzy logic and autoregressive forecasting model (https://doi.org/10.1109/sice.2008.4654631)
+
+ IEEE
+
+ 12 citations
+
+ Read publication ↗ (https://doi.org/10.1109/sice.2008.4654631)Citation details (/informatics/read/publications/src-c29b6e4e773f-3928eed0.html)

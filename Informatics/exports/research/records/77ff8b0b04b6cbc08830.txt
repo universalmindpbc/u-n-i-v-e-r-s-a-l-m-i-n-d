@@ -1,0 +1,39 @@
+Immediate effects of binaural beat stimulation on prefrontal cortical activation after cycling exercise: an electroencephalography-based study.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42671585-77ff8b0b.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Immediate effects of binaural beat stimulation on prefrontal cortical activation after cycling exercise: an electroencephalography-based study. (https://pubmed.ncbi.nlm.nih.gov/42671585/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Experimental brain research · 2026
+
+ Randomized crossover experiment · 0 citations
+
+ Study summary
+
+In 52 completers, theta-range binaural stimulation with pink noise after cycling increased prefrontal theta and alpha EEG power relative to sham stimulation.
+
+This was an immediate physiological experiment in healthy adults. It did not establish improved recovery, cognition or a clinical treatment effect; 60 people were recruited.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+5.5–8.5 Hz binaural beats with pink noise after cycling
+
+Comparison
+
+Sham stimulation
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42671585/) · Study source 2 ↗ (https://doi.org/10.1007/s00221-026-07387-7)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42671585/)Citation details (/informatics/read/publications/pmid-42671585-77ff8b0b.html)

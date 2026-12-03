@@ -1,0 +1,65 @@
+Web-Based Formal Versus Informal Mindfulness Programs for University Students With and Those Without Recent Self-Injury: Randomized Controlled Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-41313154-620e978c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Web-Based Formal Versus Informal Mindfulness Programs for University Students With and Those Without Recent Self-Injury: Randomized Controlled Trial. (https://doi.org/10.2196/70011) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Both programmes improved mindfulness, wellbeing and need satisfaction through one month; stress, emotion regulation and academic engagement did not improve. Findings did not differ by NSSI history.
+
+22.5% attrition favoured control, predominantly women, inactive comparator and no evidence of reduced self-injury. Trained facilitators and harm-reduction procedures matter.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Offer brief informal options alongside formal practice and assess comfort, choice and safety individually.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41313154. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Four weekly one-hour online formal or informal mindfulness groups versus inactive control
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+293 eligible/invited; 227 analysed, 127 with recent NSSI
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41313154
+
+Offer brief informal options alongside formal practice and assess comfort, choice and safety individually. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Three-arm randomized trial
+
+Masking: Allocator and participants unblinded; random-number allocation with ratio changed after differential attrition.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41313154/) · Study source 2 ↗ (https://doi.org/10.2196/70011) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12661606/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12661606/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F70011)
+
+ Read publication ↗ (https://doi.org/10.2196/70011)Citation details (/informatics/read/publications/youth-pmid-41313154-620e978c.html)

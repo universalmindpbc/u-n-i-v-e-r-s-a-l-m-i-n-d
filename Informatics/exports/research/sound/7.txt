@@ -1,0 +1,427 @@
+AI Guided Recommendations
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 07
+
+AI Guided Recommendations
+
+8 papers
+
+Domestic & Family Violence
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+8 papers
+
+Sound includes 8 publications: 0 randomized trial reports, 0 reviews or meta-analyses, and 8 other studies. Primary collection labels describe the research approach, not established effectiveness.
+
+This approved research collection contains 117 publications: 51 randomized controlled trial reports, 25 reviews or meta-analyses, and 41 other studies. These are publication counts, not independent trials or participants. Selected approaches include 10 EMDR publications, 9 on mindfulness or meditation, and 8 on music-based approaches; these groups overlap and do not cover every approach.
+
+AI assessed; human approved for publication. These are research summaries, not personal treatment recommendations. Evidence was assessed from 74 abstracts, 22 selected-methods sources and 21 retained full-text appraisals. No double-blind trial is verified. Benefits, null results, harms-reporting gaps and population limits remain attached to each paper.
+
+Trust Factor describes the study designs represented in this subchapter. One cross means at least three peer-reviewed studies are represented. Linked reports of the same trial count once. The crosses do not establish that every approach is effective or suitable for every person; read each paper’s findings and limitations.
+
+ "Everyone's in it with me": Sing&Grow program fosters parent connection, wellbeing and responsiveness. (https://doi.org/10.1080/17533015.2026.2688145) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Arts & health · 2026
+
+ Interviews with narrative analysis
+
+ Study summary
+
+Parents described connection, responsive parenting and confidence using music.
+
+Mixed trauma cohort; DV-specific subgroup results unavailable.
+
+ Study methods and measurements
+
+Evidence
+
+Interviews with narrative analysis
+
+Intervention
+
+Sing&Grow parent-child music programme. not established from accessed source
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+Eight parents; number of children not established from accessed source.
+
+Measurement
+
+Reported experiences
+
+Timing
+
+not established from accessed source
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/42298885) · Study source 2 ↗ (https://api.crossref.org/works/10.1080/17533015.2026.2688145)
+
+ Read publication ↗ (https://doi.org/10.1080/17533015.2026.2688145)Citation details (/informatics/read/publications/dv-sound-42298885-a8c6d5b8.html)
+
+ Music, Emotions, and Relationships: Professionals’ Experiences of the Feasibility of a Music Group Intervention for Children in Shelters After Exposure to Domestic Violence (https://doi.org/10.1007/s10896-026-01179-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of Family Violence · 2026
+
+ Professional interviews; reflexive thematic analysis
+
+ Study summary
+
+Professionals considered delivery feasible given safety, collaboration and adequate resources.
+
+No direct child clinical outcome assessment.
+
+ Study methods and measurements
+
+Evidence
+
+Professional interviews; reflexive thematic analysis
+
+Intervention
+
+Singing, instruments and movement with creative activities. Six 90-minute sessions including 45 minutes of music.
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+Fourteen professionals; approximately 50 children attended, not an outcome sample.
+
+Measurement
+
+Implementation feasibility
+
+Timing
+
+not established from accessed source
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://link.springer.com/article/10.1007/s10896-026-01179-x) · Study source 2 ↗ (https://api.crossref.org/works/10.1007/s10896-026-01179-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s10896-026-01179-x)Citation details (/informatics/read/publications/dv-sound-efa9f1420011-add3815b.html)
+
+ Evaluation of Integrative Community Therapy with Domestic Violence Survivors in Quito, Ecuador. (https://doi.org/10.3390/ijerph20085492) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+International journal of environmental research and public health · 2023
+
+ Self-selected pre/post comparison-group study
+
+ Study summary
+
+Health, social support and self-esteem improved more in intervention; resilience and dating-violence-attitude interactions were nonsignificant.
+
+Self-selection, baseline imbalances, attrition and unequal incentives limit causal inference.
+
+ Study methods and measurements
+
+Evidence
+
+Self-selected pre/post comparison-group study
+
+Intervention
+
+One thematic music workshop plus five integrative community-therapy circles. Six weekly 90-minute online meetings.
+
+Comparison
+
+No-contact comparison between pre/post assessments; services available.
+
+Participants
+
+130 recruited (75/55); 87 completed (49/38); focus group 21.
+
+Measurement
+
+General health; Social support; Self-esteem; Resilience; Dating-violence attitudes
+
+Timing
+
+Six weeks
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+Authors explicitly state allocation was not randomized; participants selected by availability/interest and capacity.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10138899/) · Study source 2 ↗ (https://api.crossref.org/works/10.3390/ijerph20085492)
+
+ Read publication ↗ (https://doi.org/10.3390/ijerph20085492)Citation details (/informatics/read/publications/dv-sound-37107774-c20d3c4b.html)
+
+ Understanding Children's Resources in the Context of Family Violence through a Collaborative Songwriting Method (https://doi.org/10.1017/cha.2018.45) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Children Australia · 2018
+
+ Participatory arts-based research
+
+ Study summary
+
+Children identified personal and social resources and needs for safety, care and agency.
+
+Songwriting was a research method; treatment benefit was not tested.
+
+ Study methods and measurements
+
+Evidence
+
+Participatory arts-based research
+
+Intervention
+
+Collaborative songwriting to investigate children’s resources. not established from accessed source
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+10 participants reported; outcome-specific denominators not established from accessed source.
+
+Measurement
+
+Children’s accounts of resources
+
+Timing
+
+not established from accessed source
+
+Relevant to participatory design and children’s perspectives. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://www.childrenaustralia.org.au/journal/article/2145/) · Study source 2 ↗ (https://api.crossref.org/works/10.1017/cha.2018.45)
+
+ Read publication ↗ (https://doi.org/10.1017/cha.2018.45)Citation details (/informatics/read/publications/dv-sound-3c0015edd5fa-cf78588c.html)
+
+ Exploring the Meaning of a Performance in Music Therapy for Children and Their Families Experiencing Homelessness and Family Violence (https://doi.org/10.1093/mtp/miw004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Music Therapy Perspectives · 2017
+
+ Interview study with interpretative phenomenological analysis
+
+ Study summary
+
+Participants described mixed emotions, family connections and audience involvement.
+
+Experience study; no clinical outcome comparison.
+
+ Study methods and measurements
+
+Evidence
+
+Interview study with interpretative phenomenological analysis
+
+Intervention
+
+Supported group performance concluding music therapy. not established from accessed source
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+Three girls and four parent respondents.
+
+Measurement
+
+Reported experiences
+
+Timing
+
+not established from accessed source
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://academic.oup.com/mtp/article-abstract/35/1/36/2631812) · Study source 2 ↗ (https://api.crossref.org/works/10.1093/mtp/miw004)
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/miw004)Citation details (/informatics/read/publications/src-47a527b4dc03-d3194c22.html)
+
+ MAMBRA's impact on IPV symptoms of incarcerated and formerly incarcerated women. (https://doi.org/10.3109/01612840.2013.868962) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Issues in mental health nursing · 2014
+
+ Descriptive repeated-measures study
+
+ Study summary
+
+Positive within-group signal; efficacy remains unestablished.
+
+Abstract gives no outcome-specific estimates or comparison group.
+
+ Study methods and measurements
+
+Evidence
+
+Descriptive repeated-measures study
+
+Intervention
+
+Music and Account-Making for Behavioral-Related Adaptation (MAMBRA); group psychoeducation. Four sessions in five groups.
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+41 participants reported; outcome-specific denominators not established from accessed source.
+
+Measurement
+
+Depression, anxiety, self-esteem, loneliness and spouse-abuse measures
+
+Timing
+
+Across four sessions
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/24766169) · Study source 2 ↗ (https://api.crossref.org/works/10.3109/01612840.2013.868962)
+
+ Read publication ↗ (https://doi.org/10.3109/01612840.2013.868962)Citation details (/informatics/read/publications/dv-sound-24766169-ceb162f4.html)
+
+ Group Music Therapy with Women who have Experienced Intimate Partner Violence (https://doi.org/10.1093/mtp/24.2.80) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Music Therapy Perspectives · 2006
+
+ Repeated-measures study
+
+ Study summary
+
+Mixed signal with a retained self-esteem null finding.
+
+Seven participants and no controlled causal estimate.
+
+ Study methods and measurements
+
+Evidence
+
+Repeated-measures study
+
+Intervention
+
+Group music therapy combined with creative arts. not established from accessed source
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+7 participants reported; outcome-specific denominators not established from accessed source.
+
+Measurement
+
+Depression, anxiety and self-esteem
+
+Timing
+
+Post-intervention and three-week follow-up
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://academic.oup.com/mtp/article-abstract/24/2/80/1125111) · Study source 2 ↗ (https://api.crossref.org/works/10.1093/mtp/24.2.80)
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/24.2.80)Citation details (/informatics/read/publications/dv-sound-1be40a54cbc1-2469149d.html)
+
+ Effect of music therapy on the anxiety levels and sleep patterns of abused women in shelters. (https://doi.org/10.1093/jmt/42.2.140) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of music therapy · 2005
+
+ Controlled pre/post study; allocation unverified
+
+ Study summary
+
+Anxiety improvement reported; sleep changed within the intervention group but not controls.
+
+Abstract does not establish a between-group sleep effect.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled pre/post study; allocation unverified
+
+Intervention
+
+Participant-selected music with progressive muscle relaxation. Five daily half-hour meetings; recording 20 minutes.
+
+Comparison
+
+Control group; treatment content not established from accessed source
+
+Participants
+
+28 participants reported; outcome-specific denominators not established from accessed source.
+
+Measurement
+
+Anxiety and sleep; Correlations
+
+Timing
+
+Five days
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/15913391)
+
+ Read publication ↗ (https://doi.org/10.1093/jmt/42.2.140)Citation details (/informatics/read/publications/pmid-15913391-3c919d2a.html)
+
+← OXTR, human connection and psychological resources (/informatics/research/?collection=sound&chapter=6)AI Guided Youth Research → (/informatics/research/?collection=sound&chapter=8)

@@ -1,0 +1,27 @@
+Identification of intranasal oxytocin plasma proteome signatures
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41806102-cf830754.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Identification of intranasal oxytocin plasma proteome signatures (https://doi.org/10.1007/s12020-025-04529-9) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Endocrine · 2026
+
+ Double-blind randomised crossover study in 25 men; proteomics in 19
+
+ Study summary
+
+A single intranasal oxytocin dose altered a plasma proteomic signature over approximately one hour. Analyses covered 4,725 proteins and identified 198 differential proteins, including immune-related pathways.
+
+Exploratory proteomic changes do not identify a validated anti-inflammatory clinical response. Small acute male-only sampling, assay multiplicity and the need for independent targeted replication limit translation. Access: Indexed abstract and bibliographic record reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Double-blind randomised crossover study in 25 men; proteomics in 19
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1007/s12020-025-04529-9)Citation details (/informatics/read/publications/pmid-41806102-cf830754.html)

@@ -1,0 +1,67 @@
+A cluster randomised controlled trial of a web-based youth mental health service in Australian schools.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34527971-f74b5982.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A cluster randomised controlled trial of a web-based youth mental health service in Australian schools. (https://doi.org/10.1016/j.lanwpc.2021.100178) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+The Lancet regional health. Western Pacific · 2021
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Help-seeking-intention effect small (0.10; 95% CI −0.02 to 0.21), with interval including no effect; fewer students needing support without seeking help. No other universal effects.
+
+Low motivation, time, forgetfulness and perceived need limited use. Intentions are not service use; some model tests and effect CI differ in significance.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Build explicit referral follow-through and measure unmet need, uptake and actual access separately.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: smooth-sailing-actrn12618001539224. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+12-week Smooth Sailing screening, stepped digital support and school-counsellor pathways versus school as usual
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+1,841 students; 22 NSW schools
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+smooth-sailing-actrn12618001539224
+
+Build explicit referral follow-through and measure unmet need, uptake and actual access separately. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+School cluster-randomised controlled trial
+
+Masking: External minimisation assignment; schools/researchers unmasked, students not informed.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34527971/) · Study source 2 ↗ (https://doi.org/10.1016/j.lanwpc.2021.100178) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8356132/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8356132/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.lanwpc.2021.100178)
+
+ Read publication ↗ (https://doi.org/10.1016/j.lanwpc.2021.100178)Citation details (/informatics/read/publications/youth-pmid-34527971-f74b5982.html)

@@ -1,0 +1,65 @@
+A randomized controlled trial on effects of the Transcendental Meditation program on blood pressure, psychological distress, and coping in young adults.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-56e515aacddb-e418b3c8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A randomized controlled trial on effects of the Transcendental Meditation program on blood pressure, psychological distress, and coping in young adults. (https://doi.org/10.1038/ajh.2009.184) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+American Journal of Hypertension · 2009
+
+ Randomized controlled trial report · single masked role verified · 197 citations
+
+ Study summary
+
+Overall blood-pressure differences were not statistically significant. The hypertension-risk subgroup had larger reductions, alongside reported improvements in distress and coping. Subgroup cardiovascular findings do not demonstrate a general youth mental-health effect.
+
+About 30% missing posttests, inactive control, three-month duration and mixed-age student sample. Overall BP differences were nonsignificant; subgroup BP finding is not universal hypertension prevention.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Consider voluntary meditation as a component to evaluate; do not claim the lab prevents hypertension.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: american-university-tm-2006. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+TM versus wait-list; three months.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+298 randomized; 207 completed BP testing; 159 high-risk subgroup with 112 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+american-university-tm-2006
+
+Consider voluntary meditation as a component to evaluate; do not claim the lab prevents hypertension. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: Outcome assessors masked; participants knew TM versus waitlist.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/19798037/) · Study source 2 ↗ (https://doi.org/10.1038/ajh.2009.184) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3128829/) · Study source 4 ↗ (https://api.crossref.org/works/10.1038%2Fajh.2009.184) · Study source 5 ↗ (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3128829&retmode=xml)
+
+ Read publication ↗ (https://doi.org/10.1038/ajh.2009.184)Citation details (/informatics/read/publications/src-56e515aacddb-e418b3c8.html)

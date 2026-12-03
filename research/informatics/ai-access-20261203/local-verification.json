@@ -1,0 +1,23 @@
+{
+  "scope": "All Informatics research collections and public AI access guides",
+  "baseline": "8f33c852e13a6eb4f84c328c29ae59cb66061e73",
+  "chapters": 37,
+  "publications": 1621,
+  "completed_local_checks": [
+    "Shared rendering preserves all 1933 chapter publication entries",
+    "All 37 PHP chapter responses match generated content",
+    "PHP filter comparisons against the interactive reader",
+    "JSON, CSV and text exports",
+    "270 crawler policy decisions",
+    "2685 readable HTML pages",
+    "36617 local links",
+    "Existing complete exports unchanged and verified"
+  ],
+  "consumer_baseline": {
+    "google_search_ai_mode": "Tested in a hidden ordinary consumer session. It returned general scorecard text and reported the full research did not load.",
+    "claude": "Sign-in required in available isolated browser; no authenticated consumer session available.",
+    "grok": "Guest page explicitly requires agreement to terms before messaging; no existing authenticated session available.",
+    "gemini": "Consumer request completed. It reported using search snippets and indexed metadata, and was unable to establish the blue and white cross legend from the retrieved text."
+  },
+  "production_modified": false
+}

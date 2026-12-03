@@ -1,0 +1,37 @@
+Topology-driven quantum phase transitions in time-reversal-invariant anyonic quantum liquids
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-nphys1396-88b4d763.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Topology-driven quantum phase transitions in time-reversal-invariant anyonic quantum liquids (https://www.nature.com/articles/nphys1396) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Physics · 2009
+
+ Analytical and numerical theory of interacting anyons · 65 citations
+
+ Study summary
+
+An interacting-anyon model connects topological quantum phases through topology-driven transitions. Fibonacci-anyon theory provides a concrete setting, including an exactly solvable linear geometry.
+
+This is theoretical work rather than a device demonstration. Applicability to a physical implementation requires separate evidence; the present review uses the abstract and accessible figure descriptions.
+
+ Study methods and measurements
+
+Evidence
+
+Analytical and numerical theory of interacting anyons
+
+Measurement
+
+Microscopic anyon model; exact solution and numerical spectra
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Analytical and numerical theory of interacting anyons. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nphys1396)
+
+ Read publication ↗ (https://www.nature.com/articles/nphys1396)Citation details (/informatics/read/publications/nature-fibonacci-nphys1396-88b4d763.html)

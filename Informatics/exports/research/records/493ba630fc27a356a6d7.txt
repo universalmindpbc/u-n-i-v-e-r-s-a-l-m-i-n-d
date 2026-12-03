@@ -1,0 +1,65 @@
+A parametric investigation of binaural beats for brain entrainment and enhancing sustained attention.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-39910150-493ba630.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A parametric investigation of binaural beats for brain entrainment and enhancing sustained attention. (https://doi.org/10.1038/s41598-025-88517-z) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Scientific reports · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Some gamma-beat settings improved overall task performance and produced EEG responses, but did not reduce deterioration of vigilance over time. This is a laboratory cognition finding, not a clinical stress trial.
+
+Small factorial cells and 20% exclusion from recruited sample; multiple parameter comparisons.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-39910150. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Two visits comparing binaural beats and control tones, with randomized frequency, carrier, onset and background-noise factors.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+80 recruited; 64 analyzed after 12 missing second visits and four performance exclusions.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39910150
+
+Can inform experimental sound parameters and attention tasks; does not justify a wellbeing promise. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+randomized-crossover
+
+Masking: participants: Beat hypothesis withheld until completion; masking success untested; providers: Not established; assessors: Not established; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39910150/) · Study source 2 ↗ (https://doi.org/10.1038/s41598-025-88517-z) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11799511/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11799511/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1038%2Fs41598-025-88517-z)
+
+ Read publication ↗ (https://doi.org/10.1038/s41598-025-88517-z)Citation details (/informatics/read/publications/youth-pmid-39910150-493ba630.html)

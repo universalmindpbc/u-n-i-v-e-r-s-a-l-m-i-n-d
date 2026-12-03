@@ -1,0 +1,37 @@
+Fibonacci-modulation-induced multiple topological Anderson insulators
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s42005-025-02264-1-8065d289.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Fibonacci-modulation-induced multiple topological Anderson insulators (https://www.nature.com/articles/s42005-025-02264-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Communications Physics (Nature Portfolio) · 2025
+
+ Theoretical and numerical topological-chain model · 7 citations
+
+ Study summary
+
+A one-dimensional spin-orbit-coupled chain with Fibonacci modulation exhibits multiple modelled topological Anderson-insulator phases and multifractal wave functions as parameters vary.
+
+The paper proposes a cold-atom realization; the modelled phases are not reported as an experimental observation. The result remains specific to the chosen Hamiltonian and modulation.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical and numerical topological-chain model
+
+Measurement
+
+One-dimensional chain; topological invariants and wave functions
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical and numerical topological-chain model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s42005-025-02264-1)
+
+ Read publication ↗ (https://www.nature.com/articles/s42005-025-02264-1)Citation details (/informatics/read/publications/nature-fibonacci-s42005-025-02264-1-8065d289.html)

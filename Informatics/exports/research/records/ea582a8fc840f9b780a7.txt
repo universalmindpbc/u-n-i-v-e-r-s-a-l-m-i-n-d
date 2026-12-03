@@ -1,0 +1,57 @@
+The Moderating Role of Genetics on the Effectiveness of the Mindfulness-Based Stress Reduction for Breast Cancer (MBSR(BC)) Program on Cognitive Impairment.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39413359-ea582a8f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Moderating Role of Genetics on the Effectiveness of the Mindfulness-Based Stress Reduction for Breast Cancer (MBSR(BC)) Program on Cognitive Impairment. (https://pubmed.ncbi.nlm.nih.gov/39413359/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Biological research for nursing · 2025
+
+ Exploratory genetic analysis of a randomized trial · 4 citations
+
+ Study summary
+
+In 128 breast-cancer survivors randomised to MBSR or education/support, variants including DRD2 rs6277 were associated with differences in cognitive response to the intervention.
+
+This was a small exploratory moderator analysis across multiple variants. It measured genotype, not altered gene expression, and is not a validated genetic predictor of treatment response.
+
+ Study methods and measurements
+
+Evidence
+
+Genetics & genomics
+
+Intervention
+
+MBSR
+
+Comparison
+
+Education/support
+
+Participants
+
+128 breast-cancer survivors
+
+Measurement
+
+Genotype moderation of cognitive response; not gene expression
+
+Genes measured
+
+DRD2, COMT, ANKK1
+
+Trial
+
+NCT02786797
+
+NCT02786797; exploratory genetic moderator analysis
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39413359/) · Study source 2 ↗ (https://doi.org/10.1177/10998004241289629)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/39413359/)Citation details (/informatics/read/publications/pmid-39413359-ea582a8f.html)

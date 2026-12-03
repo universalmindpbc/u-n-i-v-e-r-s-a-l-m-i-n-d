@@ -1,0 +1,39 @@
+A randomised controlled trial of stress reduction for hypertension in older African Americans.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-7591024-7cdd398a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A randomised controlled trial of stress reduction for hypertension in older African Americans. (https://pubmed.ncbi.nlm.nih.gov/7591024/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Hypertension (Dallas, Tex. : 1979) · 1995
+
+ Single-blind randomized controlled trial (outcome assessors blinded) · 183 citations
+
+ Study summary
+
+A trial enrolling 127 older Black adults with hypertension found greater three-month blood-pressure reductions with Transcendental Meditation than progressive muscle relaxation or health education, using blinded blood-pressure observers.
+
+Sixteen participants were lost to follow-up. The older, short-duration trial does not establish sustained cardiovascular-event reduction or replacement of antihypertensive care.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Transcendental Meditation
+
+Comparison
+
+Progressive muscle relaxation and health education
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/7591024/) · Study source 2 ↗ (https://doi.org/10.1161/01.hyp.26.5.820)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/7591024/)Citation details (/informatics/read/publications/pmid-7591024-7cdd398a.html)

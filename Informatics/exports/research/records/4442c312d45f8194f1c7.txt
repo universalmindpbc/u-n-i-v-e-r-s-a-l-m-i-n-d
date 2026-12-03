@@ -1,0 +1,55 @@
+Cognitive trauma therapy for battered women with PTSD: preliminary findings.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-12602656-4442c312.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Cognitive trauma therapy for battered women with PTSD: preliminary findings. (https://doi.org/10.1023/a:1022019629803) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of traumatic stress · 2003
+
+ Controlled preliminary treatment study; randomization not established
+
+ Study summary
+
+Thirty of 32 treatment completers no longer met PTSD criteria, with gains maintained three months later.
+
+Random assignment is not established in the accessed abstract. Completer remission lacks a comparative estimate and cannot establish treatment causality.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled preliminary treatment study; randomization not established
+
+Intervention
+
+Preliminary cognitive trauma therapy for battered women. Not established from accessed source.
+
+Comparison
+
+Immediate versus delayed treatment assignment.
+
+Participants
+
+37 entered;32 completed therapy.
+
+Measurement
+
+PTSD remission
+
+Timing
+
+Post-treatment and 3 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Abstract states assigned to immediate or delayed treatment but does not establish randomization.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12602656%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1023%2Fa%3A1022019629803)
+
+ Read publication ↗ (https://doi.org/10.1023/a:1022019629803)Citation details (/informatics/read/publications/dv-adult-therapy-12602656-4442c312.html)

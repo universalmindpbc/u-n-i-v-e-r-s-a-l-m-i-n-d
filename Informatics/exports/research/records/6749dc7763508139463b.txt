@@ -1,0 +1,37 @@
+The Penrose Tiling is a Quantum Error-Correcting Code
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-penrose-fibonacci-code-2024-6749dc77.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Penrose Tiling is a Quantum Error-Correcting Code (https://arxiv.org/abs/2311.13040v2)
+
+ arXiv · 2024
+
+ Theoretical preprint; version 2
+
+ Study summary
+
+Li and Boyle construct quantum error-correcting codes from Penrose tilings and variants based on Ammann–Beenker and Fibonacci tilings. Their construction connects nonperiodic geometric structure with the ability to recover information after local errors or erasures.
+
+This is a mathematical construction in a preprint, not an experimental demonstration on Aquila. Its Fibonacci tilings are different from the Atlas M9 P24 sequences. A physical implementation and its resource requirements remain separate questions.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical preprint; version 2
+
+Measurement
+
+Quantum information stored in a tiling-based code with local indistinguishability and recoverability.
+
+Study the explicit Fibonacci-tiling code and compare its mathematical requirements with our sequence representations before proposing a hardware mapping.
+
+Study design and blinding
+
+Theoretical preprint; version 2. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://arxiv.org/abs/2311.13040v2) · Study source 2 ↗ (https://doi.org/10.48550/arXiv.2311.13040)
+
+ Read publication ↗ (https://arxiv.org/abs/2311.13040v2)Citation details (/informatics/read/publications/quantum-penrose-fibonacci-code-2024-6749dc77.html)

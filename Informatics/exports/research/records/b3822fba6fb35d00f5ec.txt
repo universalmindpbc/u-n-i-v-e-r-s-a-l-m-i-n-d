@@ -1,0 +1,37 @@
+Findings from the Tushirikiane-4-MH (supporting each other for mental health) mobile health–supported virtual reality randomized controlled trial among urban refugee youth in Kampala, Uganda
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39935733-b3822fba.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Findings from the Tushirikiane-4-MH (supporting each other for mental health) mobile health–supported virtual reality randomized controlled trial among urban refugee youth in Kampala, Uganda (https://doi.org/10.1017/gmh.2025.3) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cambridge Prisms: Global Mental Health · 2025
+
+ Randomised controlled study
+
+ Study summary
+
+In a trial with 335 urban refugee youth aged 16–25 in Kampala, the two VR-containing programmes improved self-compassion at 16 weeks. Adding a group intervention also improved mental-health literacy. Neither programme showed a depression advantage over the control. The VR programme did not use wearable feedback.
+
+The Kampala trial tested VR and group support for refugee youth.
+
+ Study methods and measurements
+
+Evidence
+
+No live signal established
+
+Measurement
+
+No live signal established
+
+The Kampala trial tested VR and group support for refugee youth.
+
+Study design and blinding
+
+In a trial with 335 urban refugee youth aged 16–25 in Kampala, the two VR-containing programmes improved self-compassion at 16 weeks. Adding a group intervention also improved mental-health literacy. Neither programme showed a depression advantage over the control. The VR programme did not use wearable feedback.
+
+Study source 1 ↗ (https://doi.org/10.1017/gmh.2025.3)
+
+ Read publication ↗ (https://doi.org/10.1017/gmh.2025.3)Citation details (/informatics/read/publications/pmid-39935733-b3822fba.html)

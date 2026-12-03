@@ -1,0 +1,45 @@
+Epigenetic regulation of the glucocorticoid receptor in human brain associates with childhood abuse
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-19234457-e5df9a27.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Epigenetic regulation of the glucocorticoid receptor in human brain associates with childhood abuse (https://www.nature.com/articles/nn.2270) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2009
+
+ Human postmortem observational study and laboratory assays · 2,913 citations
+
+ Study summary
+
+Hippocampal tissue from suicide victims with a history of childhood abuse showed altered glucocorticoid-receptor promoter methylation and lower receptor transcript levels. Laboratory promoter assays supported a potential regulatory link between methylation and transcription.
+
+Postmortem associations cannot establish that childhood adversity caused the molecular differences or that the pattern applies to every exposed person.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Participants
+
+Human postmortem hippocampal tissue
+
+Measurement
+
+NR3C1 promoter methylation and messenger RNA
+
+Genes measured
+
+NR3C1
+
+Postmortem associations cannot establish that childhood adversity caused the molecular differences or that the pattern applies to every exposed person.
+
+Study design and blinding
+
+Human postmortem observational study and laboratory assays. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nn.2270) · Study source 2 ↗ (https://doi.org/10.1038/nn.2270) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC2944040/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/19234457/)
+
+ Read publication ↗ (https://www.nature.com/articles/nn.2270)Citation details (/informatics/read/publications/pmid-19234457-e5df9a27.html)

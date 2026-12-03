@@ -1,0 +1,27 @@
+Myeloid differentiation architecture of leukocyte transcriptome dynamics in perceived social isolation.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-80a547fe5cffcd-374951c3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Myeloid differentiation architecture of leukocyte transcriptome dynamics in perceived social isolation. (https://pubmed.ncbi.nlm.nih.gov/26598672/)
+
+ Proceedings of the National Academy of Sciences of the United States of America · 2015
+
+ Journal publication
+
+ Study summary
+
+Reference associated with TeLIS Framework.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-11
+
+NPL-11 · Metadata matchedJournal publication · Not independently appraised
+
+Original bibliography wording · not independently appraisedCole SW et al. (2015). "Myeloid differentiation architecture of leukocyte transcriptome dynamics in perceived social isolation." PNAS 112(49):15142–15147
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Myeloid+differentiation+architecture+of+leukocyte+transcriptome+dynamics+in+perceived+social+isolation%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/26598672/)Citation details (/informatics/read/publications/hsi-80a547fe5cffcd-374951c3.html)

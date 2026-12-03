@@ -1,0 +1,29 @@
+Scyllarus: Hyperspectral Image Processing Platform
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-852a0ba2dbf56c-9d0be7ac.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Scyllarus: Hyperspectral Image Processing Platform (http://scyllarus.data61.csiro.au/)
+
+ 2016
+
+ Institutional, commercial or web source
+
+ Study summary
+
+Reference associated with Hyperspectral Imaging via Smartphone.
+
+Documentary source retained; publication status and claims await appraisal.
+
+ Bibliography provenance · NPL-154
+
+NPL-154 · Documentary sourceInstitutional, commercial or web source · Not independently appraised
+
+Institutional, product or web reference; no journal-publication identity is asserted.
+
+Original bibliography wording · not independently appraisedCSIRO Data61 (2016–present). "Scyllarus: Hyperspectral Image Processing Platform." scyllarus.data61.csiro.au — Obtains hyperspectral data from standard IoT cameras including smartphone cameras via computer vision and machine learning; C++ API, MATLAB toolbox, Scyven viewer; deployed for agricultural disease inference and forensic analysis
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
+
+ Read publication ↗ (http://scyllarus.data61.csiro.au/)Citation details (/informatics/read/publications/hsi-852a0ba2dbf56c-9d0be7ac.html)

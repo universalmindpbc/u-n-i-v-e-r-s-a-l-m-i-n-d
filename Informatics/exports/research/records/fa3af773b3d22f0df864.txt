@@ -1,0 +1,59 @@
+Evocation of positive memories as complement to trauma-focused cognitive-behavioural therapy for intimate partner violence against women.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-39529598-fa3af773.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Evocation of positive memories as complement to trauma-focused cognitive-behavioural therapy for intimate partner violence against women. (https://doi.org/10.1080/20008066.2024.2419699) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+European journal of psychotraumatology · 2024
+
+ Therapy-group randomized active comparison with nonrandomized waitlist
+
+ Study summary
+
+Both active treatments improved several outcomes; direct comparisons did not establish superiority of adding positive memories.
+
+Waitlist assignment was by availability; only active therapy groups randomized. High dropout and per-protocol emphasis limit inference; clustering adjustment not established.
+
+ Study methods and measurements
+
+Evidence
+
+Therapy-group randomized active comparison with nonrandomized waitlist
+
+Intervention
+
+Trauma-focused CBT with or without positive-memory evocation. Eight weekly group sessions lasting 100–145 minutes.
+
+Comparison
+
+CBT without positive-memory evocation and initial waitlist.
+
+Participants
+
+91 enrolled: 79 in randomized active therapy groups, 12 in a nonrandomized waitlist.
+
+Measurement
+
+PTSD and functioning; Emotional regulation
+
+Timing
+
+Post-treatment
+
+Trial
+
+ISRCTN73702156
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Therapy modality randomized by software for 13 therapy groups (79 women); 12 waitlisted women were assigned by scheduling availability.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39529598%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1080%2F20008066.2024.2419699) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11559032/fullTextXML)
+
+ Read publication ↗ (https://doi.org/10.1080/20008066.2024.2419699)Citation details (/informatics/read/publications/dv-adult-therapy-39529598-fa3af773.html)

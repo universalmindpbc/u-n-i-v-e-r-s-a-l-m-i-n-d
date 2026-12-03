@@ -1,0 +1,55 @@
+Community-based intervention for children exposed to intimate partner violence: an efficacy trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-17469878-1bf30282.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Community-based intervention for children exposed to intimate partner violence: an efficacy trial. (https://doi.org/10.1037/0022-006x.75.2.199) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of consulting and clinical psychology · 2007
+
+ Sequentially assigned three-arm controlled study
+
+ Study summary
+
+Combined child-and-mother intervention showed the strongest improvement in externalizing problems and attitudes toward violence.
+
+Sequential allocation can introduce selection bias. Reported 79%/77% reductions are within the combined-treatment group, not comparative effect estimates.
+
+ Study methods and measurements
+
+Evidence
+
+Sequentially assigned three-arm controlled study
+
+Intervention
+
+Kids’ Club with or without mothers’ intervention Post-intervention and eight-month follow-up; session dose not established in abstract.
+
+Comparison
+
+Child-only intervention and waitlist.
+
+Participants
+
+Reported cohort/enrollment: 181. Analysis denominator not established from abstract.
+
+Measurement
+
+Externalizing behavior and attitudes toward violence; Clinical-range symptoms
+
+Timing
+
+Post-treatment through eight months; Baseline to eight-month follow-up
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Abstract reports sequential assignment, not verified random allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/17469878/) · Study source 2 ↗ (https://europepmc.org/article/MED/17469878)
+
+ Read publication ↗ (https://doi.org/10.1037/0022-006x.75.2.199)Citation details (/informatics/read/publications/dv-children-17469878-1bf30282.html)

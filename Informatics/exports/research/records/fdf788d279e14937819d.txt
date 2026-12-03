@@ -1,0 +1,59 @@
+Community treatment of posttraumatic stress disorder for children exposed to intimate partner violence: a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-21199975-fdf788d2.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Community treatment of posttraumatic stress disorder for children exposed to intimate partner violence: a randomized controlled trial. (https://doi.org/10.1001/archpediatrics.2010.247) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Archives of pediatrics & adolescent medicine · 2011
+
+ Randomized controlled trial with blinded outcome evaluators
+
+ Study summary
+
+TF-CBT improved PTSD and anxiety more than child-centered therapy; benefits did not extend clearly to depression or general behavior problems.
+
+Only 75 of 124 completed treatment; missing outcomes required imputation. Siblings shared allocation. No long-term outcome is established here.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial with blinded outcome evaluators
+
+Intervention
+
+Trauma-focused cognitive behavioral therapy (TF-CBT) Eight weekly sessions: 45 minutes each for child and mother, with joint portions in two sessions.
+
+Comparison
+
+Child-centered therapy, the usual community treatment.
+
+Participants
+
+Reported cohort/enrollment: 124. Analyzed/interviewed: 124.
+
+Measurement
+
+Interview-rated total PTSD symptoms; Depression and total behavior problems
+
+Timing
+
+After eight-session treatment; Post-treatment
+
+Trial
+
+NCT00183326
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Computer-generated random numbers; 24 sibling sets shared the first sibling’s allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/21199975/) · Study source 2 ↗ (https://europepmc.org/article/MED/21199975) · Study source 3 ↗ (https://jamanetwork.com/journals/jamapediatrics/fullarticle/384142)
+
+ Read publication ↗ (https://doi.org/10.1001/archpediatrics.2010.247)Citation details (/informatics/read/publications/dv-children-21199975-fdf788d2.html)

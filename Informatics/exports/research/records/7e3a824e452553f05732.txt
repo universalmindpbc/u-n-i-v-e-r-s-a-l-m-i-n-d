@@ -1,0 +1,31 @@
+Perceptual restoration of masked speech in human cortex
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/masked-language-leonard2016-7e3a824e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Perceptual restoration of masked speech in human cortex (https://www.nature.com/articles/ncomms13619) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Demonstrates reconstruction of missing speech information using surviving acoustic cues and expectations.
+
+Nature Communications · 2016
+
+ Intracranial cortical recordings; five participants
+
+ Study summary
+
+Neural responses reflected the speech sounds listeners perceived when noise replaced parts of words. Context and prior neural activity helped explain restoration.
+
+The experiment replaced parts of speech; it did not remove all acoustic information from an entire message.
+
+ Study methods and measurements
+
+Evidence
+
+Intracranial cortical recordings; five participants
+
+Demonstrates reconstruction of missing speech information using surviving acoustic cues and expectations.
+
+ Read publication ↗ (https://www.nature.com/articles/ncomms13619)Citation details (/informatics/read/publications/masked-language-leonard2016-7e3a824e.html)

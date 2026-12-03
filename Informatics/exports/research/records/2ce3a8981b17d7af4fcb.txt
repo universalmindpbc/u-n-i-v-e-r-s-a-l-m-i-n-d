@@ -1,0 +1,55 @@
+The relative effectiveness of EMDR versus relaxation training with battered women prisoners.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-vision-11036736-2ce3a898.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The relative effectiveness of EMDR versus relaxation training with battered women prisoners. (https://doi.org/10.1177/0145445500245006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Behavior Modification · 2000
+
+ Repeated-measures case series
+
+ Study summary
+
+Four of five women showed no additional improvement after EMDR; one improved in anxiety and intrusive thoughts.
+
+Five cases and fixed treatment order cannot establish comparative efficacy or general ineffectiveness.
+
+ Study methods and measurements
+
+Evidence
+
+Repeated-measures case series
+
+Intervention
+
+Clinical EMDR Relaxation phase followed by EMDR; session count not established.
+
+Comparison
+
+Earlier relaxation-training phase in the same participants; no randomized concurrent control.
+
+Participants
+
+Five women; single-case A–B–C sequence.
+
+Measurement
+
+Anxiety, avoidance and intrusive thoughts
+
+Timing
+
+post-treatment
+
+Directly relevant clinical EMDR evidence for the target population. Results do not establish effects on ongoing violence, safety or children.
+
+Study design and blinding
+
+Sequential assessment, relaxation and EMDR phases; no random allocation described.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/11036736/) · Study source 2 ↗ (https://doi.org/10.1177/0145445500245006) · Study source 3 ↗ (https://api.crossref.org/works/10.1177%2F0145445500245006)
+
+ Read publication ↗ (https://doi.org/10.1177/0145445500245006)Citation details (/informatics/read/publications/dv-vision-11036736-2ce3a898.html)

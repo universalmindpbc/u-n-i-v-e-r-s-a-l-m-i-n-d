@@ -1,0 +1,37 @@
+Focusing performance of Fibonacci tiling-based zone plates
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-026-40652-x-f6f7c40f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Focusing performance of Fibonacci tiling-based zone plates (https://www.nature.com/articles/s41598-026-40652-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2026
+
+ Diffractive-optics simulations and experimental measurements · 0 citations
+
+ Study summary
+
+Rectangular transparent and opaque elements generated from two-dimensional Fibonacci substitution rules form zone plates. Simulations and optical measurements characterize their axial focusing and transverse diffraction patterns.
+
+The findings apply to the tested optical designs and measurements. They do not establish a general imaging advantage across biological samples or applications; appraisal here is abstract-level.
+
+ Study methods and measurements
+
+Evidence
+
+Diffractive-optics simulations and experimental measurements
+
+Measurement
+
+Fibonacci tiling-based zone plates; axial and transverse intensity patterns
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Diffractive-optics simulations and experimental measurements. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-026-40652-x)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-026-40652-x)Citation details (/informatics/read/publications/nature-fibonacci-s41598-026-40652-x-f6f7c40f.html)

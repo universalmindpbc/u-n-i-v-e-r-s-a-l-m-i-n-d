@@ -1,0 +1,37 @@
+ZenG
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-a01e7058461d2e-023c3714.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+ZenG (https://doi.org/10.1145/3325480.3326584)
+
+ Proceedings of the 2019 on Creativity and Cognition · 2019
+
+ Participant study
+
+ Study summary
+
+A proof-of-concept garden combines a Magic Leap display, EEG sensing and physical gestures. It is an interaction design precedent.
+
+Relative alpha-band EEG changed the tree colour. Twelve adults took part in informal prototype testing.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG
+
+Relative alpha-band EEG changed the tree colour. Twelve adults took part in informal prototype testing.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1145/3325480.3326584)
+
+ Read publication ↗ (https://doi.org/10.1145/3325480.3326584)Citation details (/informatics/read/publications/lab-a01e7058461d2e-023c3714.html)

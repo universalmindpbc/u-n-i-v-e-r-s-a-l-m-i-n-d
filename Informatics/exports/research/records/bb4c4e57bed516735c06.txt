@@ -1,0 +1,29 @@
+MEMS Fabry-Pérot interferometer-based hyperspectral mobile device
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-e5ce75d3c77c19-bb4c4e57.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+MEMS Fabry-Pérot interferometer-based hyperspectral mobile device (http://optics.org/)
+
+ 2016
+
+ Institutional, commercial or web source
+
+ Study summary
+
+Reference associated with Hyperspectral Imaging via Smartphone.
+
+Documentary source retained; publication status and claims await appraisal.
+
+ Bibliography provenance · NPL-145
+
+NPL-145 · Documentary sourceInstitutional, commercial or web source · Not independently appraised
+
+Institutional, product or web reference; no journal-publication identity is asserted.
+
+Original bibliography wording · not independently appraisedRissanen A et al. / VTT Technical Research Centre of Finland (2016). "MEMS Fabry-Pérot interferometer-based hyperspectral mobile device." optics.org (November 2016) — First hyperspectral mobile device via MEMS FPI filter integrated into iPhone camera lens module; health applications identified as target domain
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
+
+ Read publication ↗ (http://optics.org/)Citation details (/informatics/read/publications/hsi-e5ce75d3c77c19-bb4c4e57.html)

@@ -1,0 +1,31 @@
+Plasticity and language in the anaesthetized human hippocampus
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/masked-language-katlowitz2026-a2b37cee.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Plasticity and language in the anaesthetized human hippocampus (https://www.nature.com/articles/s41586-026-10448-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated language mechanism · Direct human neuronal recordings; small sample
+
+Function in the rationale: Adds direct human neuronal evidence that language-related processing can persist during an unconscious state.
+
+Nature · 2026
+
+ Human hippocampal single-unit recordings during anaesthesia
+
+ Study summary
+
+Hippocampal recordings during propofol anaesthesia showed responses to language features and learning-related patterns. Natural-speech analyses included four participants and 375 units.
+
+Small neurosurgical sample; intact speech under anaesthesia is distinct from speech masked beneath music.
+
+ Study methods and measurements
+
+Evidence
+
+Human hippocampal single-unit recordings during anaesthesia
+
+Adds direct human neuronal evidence that language-related processing can persist during an unconscious state.
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-026-10448-0)Citation details (/informatics/read/publications/masked-language-katlowitz2026-a2b37cee.html)

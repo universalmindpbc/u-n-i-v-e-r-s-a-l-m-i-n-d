@@ -1,0 +1,59 @@
+Two-year follow up of a cluster randomised controlled trial for women experiencing intimate partner violence: effect of screening and family doctor-delivered counselling on quality of life, mental and physical health and abuse exposure.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-33303427-c7f47c5c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Two-year follow up of a cluster randomised controlled trial for women experiencing intimate partner violence: effect of screening and family doctor-delivered counselling on quality of life, mental and physical health and abuse exposure. (https://doi.org/10.1136/bmjopen-2019-034295) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+BMJ open · 2020
+
+ Cluster randomized trial follow-up
+
+ Study summary
+
+At 24 months the WEAVE counselling offer did not improve primary or secondary outcomes versus usual care. The 12-month secondary depression finding did not persist; these reports are one cohort.
+
+Only 166/272 responded at 24 months and 49% of women offered counselling attended any (mostlyone session). Self-reported outcomes were unmasked. The absence of statistical benefit is not equivalence; within-group improvement does not establish counselling efficacy.
+
+ Study methods and measurements
+
+Evidence
+
+Cluster randomized trial follow-up
+
+Intervention
+
+Woman-centered family-doctor counselling using active listening, motivational interviewing and problem solving, supporting the woman’s readiness and decisions. Offered 1–6 free sessions over 6 months. 67/137 (49%)attended any; most attended one. Doctor training 6 hours distance learning plus 1 hour practice visit.
+
+Comparison
+
+Usual primary care; both groups’ doctors received basic IPV information and women received resource lists.
+
+Participants
+
+Same 52 doctor-cluster cohort as 2013; 24-month respondents 81/137 intervention and 85/135 control. Longitudinal models used available data for all baseline participants, so 166 is final time point count, not a new trial.
+
+Measurement
+
+SF-12 mental health and quality of life; Depression, anxiety, PTSD and IPV caseness; Physical health; Participant-reported benefit/harm
+
+Timing
+
+24months
+
+Trial
+
+ACTRN12608000032358
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Same WEAVE cohort: 52 doctor/practice clusters (25 intervention/27 control), 272 women (137/135). Independent statistician generated Stata 12 sequence with location-stratified blocks 2/4 after baseline; nonrecruiting coordinator kept allocation key. Source for these shared methods is the full 24-month primary report.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33303427%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1136%2Fbmjopen-2019-034295) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7733186/fullTextXML) · Study source 4 ↗ (https://pureportal.coventry.ac.uk/en/publications/sometimes-cathartic-sometimes-quite-raw-benefit-and-harm-in-an-in-2/)
+
+ Read publication ↗ (https://doi.org/10.1136/bmjopen-2019-034295)Citation details (/informatics/read/publications/dv-adult-therapy-33303427-c7f47c5c.html)

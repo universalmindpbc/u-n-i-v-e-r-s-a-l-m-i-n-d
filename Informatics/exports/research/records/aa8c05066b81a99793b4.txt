@@ -1,0 +1,65 @@
+"StudiCare Mindfulness": effects of an online mindfulness-based intervention on mindfulness, stress, and interoception in university students - a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-42057149-aa8c0506.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+"StudiCare Mindfulness": effects of an online mindfulness-based intervention on mindfulness, stress, and interoception in university students - a randomized controlled trial. (https://doi.org/10.1186/s40359-026-04631-1) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychology · 2026
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Mindfulness and perceived stress improved; hair cortisol and interoceptive outcomes did not.
+
+Waitlist comparison, psychobiological follow-up attrition and selected low-mindfulness students; perceived stress does not establish physiological stress reduction.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Separate self-reported stress from biological mechanisms in the PhD outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: studicare-ulm-drks00014701. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Eight-week guided StudiCare mindfulness versus waitlist; six-month follow-up
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+121 randomized
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+studicare-ulm-drks00014701
+
+Separate self-reported stress from biological mechanisms in the PhD outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Waitlist RCT
+
+Masking: Participant masking not feasible; assessor/analyst roles not established.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42057149/) · Study source 2 ↗ (https://doi.org/10.1186/s40359-026-04631-1) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13173877/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13173877/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs40359-026-04631-1)
+
+ Read publication ↗ (https://doi.org/10.1186/s40359-026-04631-1)Citation details (/informatics/read/publications/youth-pmid-42057149-aa8c0506.html)

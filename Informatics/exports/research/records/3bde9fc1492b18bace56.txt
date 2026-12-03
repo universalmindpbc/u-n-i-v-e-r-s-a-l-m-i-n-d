@@ -1,0 +1,19 @@
+Decoding the peripheral transcriptomic and meta-genomic response to music in autism spectrum disorder via saliva-based RNA sequencing
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41367385-3bde9fc1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Decoding the peripheral transcriptomic and meta-genomic response to music in autism spectrum disorder via saliva-based RNA sequencing (https://doi.org/10.3389/fmolb.2025.1696704) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Molecular Biosciences · 2025
+
+ Exploratory human pilot
+
+ Study summary
+
+The pilot detected exploratory RNA and microbial changes after music exposure, including signals involving HERC6, TSPAN5 and REM2.
+
+Five participants and exploratory integration of sequencing methods limit inference. This is not evidence of a clinical treatment effect.
+
+ Read publication ↗ (https://doi.org/10.3389/fmolb.2025.1696704)Citation details (/informatics/read/publications/pmid-41367385-3bde9fc1.html)

@@ -1,0 +1,67 @@
+Appropriate Use and Operationalization of Adherence to Digital Cognitive Behavioral Therapy for Depression and Anxiety in Youth: Systematic Review.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-35976180-5277d0bc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Appropriate Use and Operationalization of Adherence to Digital Cognitive Behavioral Therapy for Depression and Anxiety in Youth: Systematic Review. (https://doi.org/10.2196/37640) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+JMIR mental health · 2022
+
+ Review / synthesis
+
+ Study summary
+
+Instructions for appropriate use were poorly standardized, and greater usage was not consistently associated with better outcomes.
+
+Heterogeneous adherence definitions and limited studies testing outcome associations; CBT-specific evidence does not validate any digital product.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Define meaningful use clearly and measure benefit, not just log-ins or completion badges.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-35976180. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+32 manuscripts representing 28 studies, 16578 youth
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-35976180
+
+Define meaningful use clearly and measure benefit, not just log-ins or completion badges. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review of digital CBT adherence
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35976180/) · Study source 2 ↗ (https://doi.org/10.2196/37640) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9434387/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9434387/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F37640)
+
+ Read publication ↗ (https://doi.org/10.2196/37640)Citation details (/informatics/read/publications/youth-pmid-35976180-5277d0bc.html)

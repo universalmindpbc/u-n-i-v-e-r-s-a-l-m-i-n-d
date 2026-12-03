@@ -1,0 +1,55 @@
+Children Exposed to Intimate Partner Violence: Conduct Problems, Interventions, and Partner Contact With the Child.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-children-27359091-31fb6622.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Children Exposed to Intimate Partner Violence: Conduct Problems, Interventions, and Partner Contact With the Child. (https://doi.org/10.1080/15374416.2016.1163706) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of clinical child and adolescent psychology : the official journal for the Society of Clinical Child and Adolescent Psychology, American Psychological Association, Division 53 · 2018
+
+ Secondary analysis of a randomized trial
+
+ Study summary
+
+Project Support reduced partner-child contact. Changes in contact tracked girls’ conduct problems, and contact was associated with further IPV and aggression toward children.
+
+Contact and mediation associations are observational despite the randomized intervention; sex-specific results and the 66-family sample limit generalization.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary analysis of a randomized trial
+
+Intervention
+
+Project Support Up to 8 months; mean 20 home sessions plus brief telephone contacts.
+
+Comparison
+
+Referral/support contacts (mean 3.7 over 8 months), mostly telephone; unrestricted outside services.
+
+Participants
+
+Secondary cohort:66 families, originally randomized 32/34. Multilevel models use available data; visit-specific missingness not extracted.
+
+Measurement
+
+Partner-child contact; Contact and child conduct
+
+Timing
+
+Over 20 months
+
+Direct study of a therapeutic intervention, its follow-up, or service engagement in children/families affected by domestic or interparental violence. Population and setting are specific; no inference of effectiveness for all survivors, ages or violence contexts.
+
+Study design and blinding
+
+Original trial randomized 32/34 after baseline; partner-child contact itself was observational.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/27359091/) · Study source 2 ↗ (https://europepmc.org/article/MED/27359091) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6815933/)
+
+ Read publication ↗ (https://doi.org/10.1080/15374416.2016.1163706)Citation details (/informatics/read/publications/dv-children-27359091-31fb6622.html)

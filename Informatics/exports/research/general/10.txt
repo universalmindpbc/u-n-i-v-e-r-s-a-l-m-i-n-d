@@ -1,0 +1,453 @@
+Quantum Computing: geometry, stability and error correction
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/10.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 10
+
+Quantum Computing: geometry, stability and error correction
+
+Trust FactorChapter Trust Factor: 1 of 313 papers
+
+Quantum information and Fibonacci dynamics
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+6 papers
+
+ Non-Abelian braiding of Fibonacci anyons with a superconducting processor (https://www.nature.com/articles/s41567-024-02529-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Physics · 2024
+
+ Superconducting-processor quantum simulation experiment · 62 citations
+
+ Study summary
+
+A 27-qubit superconducting processor prepares Fibonacci string-net states and probes their topological properties. Created excitations exhibit fusion and braiding signatures consistent with Fibonacci anyons.
+
+The demonstration uses digitally prepared states on a noisy processor. It does not establish a scalable fault-tolerant computer or a biological role for Fibonacci mathematics.
+
+ Study methods and measurements
+
+Evidence
+
+Superconducting-processor quantum simulation experiment
+
+Measurement
+
+27 superconducting qubits; entanglement, fusion and braiding measurements
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Superconducting-processor quantum simulation experiment. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41567-024-02529-6)
+
+ Read publication ↗ (https://www.nature.com/articles/s41567-024-02529-6)Citation details (/informatics/read/publications/nature-fibonacci-s41567-024-02529-6-f4c61e16.html)
+
+ Realizing string-net condensation: Fibonacci anyon braiding for universal gates and sampling chromatic polynomials (https://www.nature.com/articles/s41467-025-61493-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2025
+
+ Quantum-circuit design and superconducting-processor experiments · 16 citations
+
+ Study summary
+
+The authors construct Fibonacci string-net states with a dynamical preparation method, measure and braid anyons, and estimate chromatic polynomials for several graphs using quantum samples.
+
+The experiments are proof of principle with error mitigation. The authors identify noise and comparison with classical approximation algorithms as unresolved barriers to a demonstrated quantum advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Quantum-circuit design and superconducting-processor experiments
+
+Measurement
+
+Superconducting processors; anyon-charge measurements and graph sampling
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Quantum-circuit design and superconducting-processor experiments. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-025-61493-8)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-025-61493-8)Citation details (/informatics/read/publications/nature-fibonacci-s41467-025-61493-8-f81d4785.html)
+
+ Dynamical topological phase realized in a trapped-ion quantum simulator (https://www.nature.com/articles/s41586-022-04853-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2022
+
+ Trapped-ion quantum-simulation experiment · 72 citations
+
+ Study summary
+
+A quasiperiodic Fibonacci drive creates a dynamical topological phase in a ten-qubit trapped-ion chain. Edge-qubit behaviour exhibits protection against specified control imperfections relative to a periodic-drive comparison.
+
+The result concerns a finite quantum simulator and particular dynamics. It does not demonstrate general-purpose fault tolerance; the present appraisal covers the abstract and accessible extended-data descriptions.
+
+ Study methods and measurements
+
+Evidence
+
+Trapped-ion quantum-simulation experiment
+
+Measurement
+
+Ten ytterbium-ion qubits; edge and bulk dynamics
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Trapped-ion quantum-simulation experiment. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41586-022-04853-4)
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-022-04853-4)Citation details (/informatics/read/publications/nature-fibonacci-s41586-022-04853-4-de8bc785.html)
+
+ Topology-driven quantum phase transitions in time-reversal-invariant anyonic quantum liquids (https://www.nature.com/articles/nphys1396) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Physics · 2009
+
+ Analytical and numerical theory of interacting anyons · 65 citations
+
+ Study summary
+
+An interacting-anyon model connects topological quantum phases through topology-driven transitions. Fibonacci-anyon theory provides a concrete setting, including an exactly solvable linear geometry.
+
+This is theoretical work rather than a device demonstration. Applicability to a physical implementation requires separate evidence; the present review uses the abstract and accessible figure descriptions.
+
+ Study methods and measurements
+
+Evidence
+
+Analytical and numerical theory of interacting anyons
+
+Measurement
+
+Microscopic anyon model; exact solution and numerical spectra
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Analytical and numerical theory of interacting anyons. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/nphys1396)
+
+ Read publication ↗ (https://www.nature.com/articles/nphys1396)Citation details (/informatics/read/publications/nature-fibonacci-nphys1396-88b4d763.html)
+
+ Hybrid threshold adaptable quantum secret sharing scheme with reverse Huffman-Fibonacci-tree coding (https://www.nature.com/articles/srep31350)
+
+ Scientific Reports (Nature Portfolio) · 2016
+
+ Theoretical quantum secret-sharing protocol and security analysis · 15 citations
+
+ Study summary
+
+The proposed hybrid secret-sharing protocol combines generalized Fibonacci orbital-angular-momentum states, polynomial sharing, and reverse Huffman–Fibonacci tree coding to support changing participant sets.
+
+The work proposes and analyses a protocol. It does not establish deployment security, implementation resistance to side channels, or an experimentally demonstrated communication advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum secret-sharing protocol and security analysis
+
+Measurement
+
+Protocol construction and mathematical security arguments
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical quantum secret-sharing protocol and security analysis. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep31350)
+
+ Read publication ↗ (https://www.nature.com/articles/srep31350)Citation details (/informatics/read/publications/nature-fibonacci-srep31350-0570d7b4.html)
+
+ Fast and simple high-capacity quantum cryptography with error detection (https://www.nature.com/articles/srep46302) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Theoretical quantum-cryptography algorithm · 4 citations
+
+ Study summary
+
+Fibonacci- and Lucas-valued orbital-angular-momentum states supply inputs to recursive matrix-based coding. The paper proposes matrix operations for high-capacity key use and error detection.
+
+Claims depend on the stated protocol assumptions. A proposal and analytical examples do not establish a production-ready cryptosystem, end-to-end hardware performance, or independent cryptanalytic validation.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum-cryptography algorithm
+
+Measurement
+
+Recursive Fibonacci and Lucas matrices; protocol analysis
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical quantum-cryptography algorithm. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep46302)
+
+ Read publication ↗ (https://www.nature.com/articles/srep46302)Citation details (/informatics/read/publications/nature-fibonacci-srep46302-cdd2887a.html)
+
+Quasicrystals and Fibonacci tilings
+
+1 paper
+
+ The Penrose Tiling is a Quantum Error-Correcting Code (https://arxiv.org/abs/2311.13040v2)
+
+ arXiv · 2024
+
+ Theoretical preprint; version 2
+
+ Study summary
+
+Li and Boyle construct quantum error-correcting codes from Penrose tilings and variants based on Ammann–Beenker and Fibonacci tilings. Their construction connects nonperiodic geometric structure with the ability to recover information after local errors or erasures.
+
+This is a mathematical construction in a preprint, not an experimental demonstration on Aquila. Its Fibonacci tilings are different from the Atlas M9 P24 sequences. A physical implementation and its resource requirements remain separate questions.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical preprint; version 2
+
+Measurement
+
+Quantum information stored in a tiling-based code with local indistinguishability and recoverability.
+
+Study the explicit Fibonacci-tiling code and compare its mathematical requirements with our sequence representations before proposing a hardware mapping.
+
+Study design and blinding
+
+Theoretical preprint; version 2. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://arxiv.org/abs/2311.13040v2) · Study source 2 ↗ (https://doi.org/10.48550/arXiv.2311.13040)
+
+ Read publication ↗ (https://arxiv.org/abs/2311.13040v2)Citation details (/informatics/read/publications/quantum-penrose-fibonacci-code-2024-6749dc77.html)
+
+Honeycomb codes and heavy-hex hardware
+
+3 papers
+
+ Dynamically Generated Logical Qubits (https://quantum-journal.org/papers/q-2021-10-19-564/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Quantum · 2021
+
+ Theoretical quantum error-correcting code · 157 citations
+
+ Study summary
+
+Hastings and Haah construct a honeycomb code in which a repeating schedule of two-qubit measurements creates logical qubits. Information protection comes from the code and measurement sequence acting together on the lattice.
+
+The paper does not show that a passive hexagon alone protects information. Implementing this code requires the specified measurements and decoding; the current Aquila workflow does not implement that procedure.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum error-correcting code
+
+Measurement
+
+Dynamically generated logical qubits through scheduled two-qubit Pauli measurements.
+
+Use the measurement schedule as a separate theoretical benchmark; distinguish logical error correction from longer physical-qubit coherence.
+
+Study design and blinding
+
+Theoretical quantum error-correcting code. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://quantum-journal.org/papers/q-2021-10-19-564/) · Study source 2 ↗ (https://doi.org/10.22331/q-2021-10-19-564)
+
+ Read publication ↗ (https://quantum-journal.org/papers/q-2021-10-19-564/)Citation details (/informatics/read/publications/quantum-honeycomb-hastings-haah-2021-e7c21a8f.html)
+
+ The IBM Quantum heavy hex lattice (https://www.ibm.com/quantum/blog/heavy-hex-lattice)
+
+ IBM Quantum technical blog · 2021
+
+ Hardware architecture explanation
+
+ Study summary
+
+IBM explains why its heavy-hex architecture uses a sparse pattern of superconducting-qubit connections. The design reduces frequency collisions and unwanted effects on neighbouring qubits while balancing connectivity and the operations required by a calculation.
+
+This is a vendor technical explanation, not a peer-reviewed Fibonacci study. Its benefits depend on superconducting hardware and control choices; the shape alone is not evidence of universal quantum stability.
+
+ Study methods and measurements
+
+Evidence
+
+Hardware architecture explanation
+
+Measurement
+
+Reduced connectivity to manage frequency collisions and spectator errors.
+
+Compare connectivity, noise and operation overhead explicitly when evaluating alternative geometries.
+
+Study design and blinding
+
+Hardware architecture explanation. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.ibm.com/quantum/blog/heavy-hex-lattice)
+
+ Read publication ↗ (https://www.ibm.com/quantum/blog/heavy-hex-lattice)Citation details (/informatics/read/publications/quantum-ibm-heavy-hex-2021-4074975f.html)
+
+ Surface code scaling on heavy-hex superconducting quantum processors (https://www.nature.com/articles/s41467-026-76090-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2026
+
+ Superconducting quantum-processor experiment and modelling · 2 citations
+
+ Study summary
+
+The authors combine surface-code layouts and pulse control on IBM heavy-hex processors. Increasing code size along one direction improves protection of particular logical states. Their analysis shows why both state directions and coherent noise matter when assessing error suppression.
+
+Directional improvements do not establish general below-threshold scaling. The paper identifies further noise reduction needed for balanced scaling. It does not test Fibonacci or M9 P24 sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Superconducting quantum-processor experiment and modelling
+
+Measurement
+
+Code embedding, SWAP operations and dynamical decoupling on a constrained hardware graph.
+
+Evaluate several initial states and an information-preservation metric; avoid declaring success from one favourable response or direction.
+
+Study design and blinding
+
+Superconducting quantum-processor experiment and modelling. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-026-76090-6) · Study source 2 ↗ (https://doi.org/10.1038/s41467-026-76090-6) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/42660895/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13522603/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-026-76090-6)Citation details (/informatics/read/publications/quantum-heavy-hex-scaling-2026-ddbc1d2e.html)
+
+Neutral atoms and geometric quantum materials
+
+2 papers
+
+ Direct Observation
+of the Zigzag Edge States of a
+Supramolecular Diatomic Kagome Lattice (https://doi.org/10.1021/acs.nanolett.6c03195) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nano Letters · 2026
+
+ Molecular-lattice microscopy and tight-binding calculations · 0 citations
+
+ Study summary
+
+The authors assembled a molecular diatomic kagome lattice and observed electronic states along its zigzag edges. Microscopy and calculations connect these states to the lattice's electronic structure and topology.
+
+This is a quantum-materials result, not a demonstration of a longer-lived qubit or an error-correcting computer. It provides an example of geometry changing electronic behaviour, without establishing a Fibonacci mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Molecular-lattice microscopy and tight-binding calculations
+
+Measurement
+
+Topological electronic edge states in a molecular lattice.
+
+Compare edge and bulk observables in an explicitly defined Hamiltonian; treat this as a materials analogy until a quantum-information observable is tested.
+
+Study design and blinding
+
+Molecular-lattice microscopy and tight-binding calculations. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://doi.org/10.1021/acs.nanolett.6c03195) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/42915366/)
+
+ Read publication ↗ (https://doi.org/10.1021/acs.nanolett.6c03195)Citation details (/informatics/read/publications/quantum-kagome-edge-states-2026-cbaac427.html)
+
+ Enhancing detection of topological order by local error correction (https://www.nature.com/articles/s41467-024-45584-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2024
+
+ Numerical modelling and analysis of Rydberg-atom measurements · 25 citations
+
+ Study summary
+
+Cong and colleagues use local error-correction ideas to identify topological order despite noise. They test the method numerically and apply it to measurements from a Rydberg-atom quantum spin liquid, making it directly relevant to analysing neutral-atom experiments.
+
+The method improves the diagnosis of a prepared state. It is not a demonstration that Aquila stores arbitrary information fault-tolerantly, and it does not test M9 P24 sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Numerical modelling and analysis of Rydberg-atom measurements
+
+Measurement
+
+Locally error-corrected decoration of measured correlations to identify topological order.
+
+Investigate whether the required correlation measurements and state preparation are available in our neutral-atom model before adopting the diagnostic.
+
+Study design and blinding
+
+Numerical modelling and analysis of Rydberg-atom measurements. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-024-45584-6) · Study source 2 ↗ (https://doi.org/10.1038/s41467-024-45584-6) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/38378727/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10879205/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-024-45584-6)Citation details (/informatics/read/publications/quantum-rydberg-local-error-correction-2024-6320eebd.html)
+
+Fractal structure and information protection
+
+1 paper
+
+ Local stabilizer codes in three dimensions without string logical operators (https://doi.org/10.1103/PhysRevA.83.042330) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Physical Review A · 2011
+
+ Theoretical three-dimensional stabilizer codes · 591 citations
+
+ Study summary
+
+Haah constructs local stabilizer codes in three dimensions without string-like logical operators. The work introduces a different geometric organisation of information and errors, associated with the fractal structure of logical operations in the cubic-code family.
+
+This is code theory, not evidence that any fractal pattern stabilises a physical quantum computer. It does not demonstrate a Fibonacci connection or a complete self-correcting memory operating at finite temperature.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical three-dimensional stabilizer codes
+
+Measurement
+
+Three-dimensional local constraints and non-string logical operators.
+
+Compare exact code properties and noise response before drawing connections between fractal appearance and information protection.
+
+Study design and blinding
+
+Theoretical three-dimensional stabilizer codes. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://doi.org/10.1103/PhysRevA.83.042330)
+
+ Read publication ↗ (https://doi.org/10.1103/PhysRevA.83.042330)Citation details (/informatics/read/publications/quantum-haah-fractal-code-2011-beefa612.html)
+
+← Fibonacci mathematics in computation and biology (/informatics/research/?collection=general&chapter=9)Hyperspectral Imaging → (/informatics/research/?collection=general&chapter=11)

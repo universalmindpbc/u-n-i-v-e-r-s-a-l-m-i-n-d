@@ -1,0 +1,57 @@
+Transcriptional Modulation of Stress-Related Genes in Association with Early Life Stress Exposure and Trauma-Focused Psychotherapy in Treatment-Resistant Depression Patients
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/doi-14a5c17359f1dfcb-22d2e173.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Transcriptional Modulation of Stress-Related Genes in Association with Early Life Stress Exposure and Trauma-Focused Psychotherapy in Treatment-Resistant Depression Patients (https://doi.org/10.1891/emdr-2023-0019) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of EMDR Practice and Research · 2023
+
+ Longitudinal gene-expression study · 4 citations
+
+ Study summary
+
+In 21 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, whole-blood NR3C1, FKBP5 and SGK1 expression varied over time. FKBP5 and SGK1 fell significantly at eight weeks; transcript levels rebounded during follow-up.
+
+EMDR and CBT participants were analysed together, alongside medication. The 2021 microRNA paper uses the same underlying cohort; this is not an independent replication or evidence of an isolated eye-movement effect.
+
+ Study methods and measurements
+
+Evidence
+
+Direct RNA expression
+
+Intervention
+
+24 sessions of EMDR or trauma-focused CBT alongside usual medication
+
+Participants
+
+41 baseline; 21 longitudinal (12 EMDR, 9 TF-CBT)
+
+Measurement
+
+Whole-blood mRNA using RT-qPCR
+
+Timing
+
+Baseline, weeks 4, 8 and 12
+
+Genes measured
+
+NR3C1, FKBP5, SGK1
+
+Trial
+
+Brescia-TRD-21
+
+Combined therapy cohort; no untreated molecular comparator.
+
+Study design and blinding
+
+Longitudinal observational molecular analysis of a combined EMDR/TF-CBT cohort. No randomized masked molecular comparison.
+
+Study source 1 ↗ (https://spj.science.org/doi/10.1891/EMDR-2023-0019)
+
+ Read publication ↗ (https://doi.org/10.1891/emdr-2023-0019)Citation details (/informatics/read/publications/doi-14a5c17359f1dfcb-22d2e173.html)

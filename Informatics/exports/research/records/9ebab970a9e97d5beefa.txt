@@ -1,0 +1,19 @@
+Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-20640802-9ebab970.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy (https://doi.org/10.1007/s12539-009-0059-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Interdisciplinary sciences, computational life sciences · 2009
+
+ 65 citations
+
+ “Electromagnetic signals of low frequency have been shown to be durably produced in aqueous dilutions of the Human Immunodeficiency Virus DNA.
+
+In vivo, HIV DNA signals are detected only in patients previously treated by antiretroviral therapy and having no detectable viral RNA copies in their blood.
+
+We suggest that the treatment of AIDS patients pushes the virus towards a new mode of replication implying only DNA, thus forming a reservoir insensitive to retroviral inhibitors. Implications for new approaches aimed at eradicating HIV infection are discussed.”
+
+ Read publication ↗ (https://doi.org/10.1007/s12539-009-0059-0)Citation details (/informatics/read/publications/pmid-20640802-9ebab970.html)

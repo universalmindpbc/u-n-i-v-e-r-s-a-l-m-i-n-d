@@ -1,0 +1,59 @@
+Neural mechanisms of mindfulness: reduced neural reactivity to social-evaluative threat accounts for mindfulness intervention effects on inflammatory gene expression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41534731-3d1f7c57.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Neural mechanisms of mindfulness: reduced neural reactivity to social-evaluative threat accounts for mindfulness intervention effects on inflammatory gene expression (https://pubmed.ncbi.nlm.nih.gov/41534731/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2026
+
+ Randomized controlled trial; registered single-blind (outcome assessors) · 1 citation
+
+ Study summary
+
+After six weeks, the meditation group showed lower neural responses to social-evaluative threat and lower inferred NF-κB activity. The gene-regulation difference lost statistical significance after adjustment for the neural-response change.
+
+A small waitlist-controlled trial. Promoter analysis estimates transcription-factor activity; the analysis does not establish a causal neural mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Mindful Awareness Practices
+
+Comparison
+
+Waitlist
+
+Participants
+
+49 young adults; 26 meditation, 23 control
+
+Measurement
+
+Blood leukocytes; genome-wide RNA and fMRI
+
+Timing
+
+6 weeks
+
+Pathways / gene sets
+
+NF-κB
+
+Trial
+
+NCT05304052
+
+Study design and blinding
+
+The linked trial register specifies masked outcome assessors; participants knew their allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41534731/) · Study source 2 ↗ (https://doi.org/10.1016/j.bbi.2026.106284) · Trial register ↗ (https://clinicaltrials.gov/study/NCT05304052)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41534731/)Citation details (/informatics/read/publications/pmid-41534731-3d1f7c57.html)

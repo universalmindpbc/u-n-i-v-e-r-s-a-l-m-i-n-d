@@ -1,0 +1,59 @@
+Effect of a Web-Based Heartfulness Program on the Mental Well-Being, Biomarkers, and Gene Expression Profile of Health Care Students: Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39680432-886f1753.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effect of a Web-Based Heartfulness Program on the Mental Well-Being, Biomarkers, and Gene Expression Profile of Health Care Students: Randomized Controlled Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC11686021/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JMIR bioinformatics and biotechnology · 2024
+
+ Randomized controlled trial; blinding not reported · 4 citations
+
+ Study summary
+
+At 12 weeks, RNA sequencing identified 292 upregulated and 1,180 downregulated genes in the meditation group relative to controls. Reported stress and distress improved. IL-6 protein fell in both groups, with a larger reduction in controls.
+
+An exploratory trial with an inactive comparator and exclusion of participants missing follow-up. Enrichment analysis does not establish changes in every gene belonging to a pathway.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Web-based Heartfulness meditation
+
+Comparison
+
+Usual routine
+
+Participants
+
+78 health-care students randomized; completer analysis
+
+Measurement
+
+Whole blood; mRNA sequencing; circulating IL-6 and DHEA-S
+
+Timing
+
+12 weeks
+
+Pathways / gene sets
+
+Serotonergic signalling, Circadian entrainment, IL-17 signalling
+
+Trial
+
+ISRCTN82860715
+
+Study design and blinding
+
+The article and ISRCTN record describe random allocation but do not report blinding. Blinding is not established by these sources.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11686021/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/39680432/) · Study source 3 ↗ (https://doi.org/10.2196/65506) · Trial register ↗ (https://www.isrctn.com/ISRCTN82860715)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11686021/)Citation details (/informatics/read/publications/pmid-39680432-886f1753.html)

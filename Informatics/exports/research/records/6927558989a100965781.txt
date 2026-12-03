@@ -1,0 +1,67 @@
+Optimising the implementation of a universal web-based mental health service for Australian secondary schools: a cluster randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-41454356-69275589.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Optimising the implementation of a universal web-based mental health service for Australian secondary schools: a cluster randomised controlled trial. (https://doi.org/10.1186/s13034-025-00975-5) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child and adolescent psychiatry and mental health · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Neither extra class time nor incentives significantly improved modules accessed (p=.14), uptake or retention.
+
+Pandemic disruption, limited fidelity data and selected schools; intervention completed in 2020, registration identifier dated 2021 requires retrospective-registration caveat.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Test participation barriers locally; incentives or scheduled time alone are not proven engagement solutions.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute · Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: smooth-sailing-implementation-actrn12621000225819. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Standard Smooth Sailing versus added class time or financial incentives over 12 weeks
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+1,295 students; 20 schools
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+smooth-sailing-implementation-actrn12621000225819
+
+Test participation barriers locally; incentives or scheduled time alone are not proven engagement solutions. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Three-arm cluster-randomised implementation trial
+
+Masking: External minimisation; staff eventually aware; incentive recipients informed at week 6; not double-blind.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41454356/) · Study source 2 ↗ (https://doi.org/10.1186/s13034-025-00975-5) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12771962/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12771962/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs13034-025-00975-5)
+
+ Read publication ↗ (https://doi.org/10.1186/s13034-025-00975-5)Citation details (/informatics/read/publications/youth-pmid-41454356-69275589.html)

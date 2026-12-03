@@ -1,0 +1,55 @@
+A group intervention to reduce intimate partner violence among female drug users. Results from a randomized controlled pilot trial in a community substance-abuse center.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-26437311-4d2a8bbc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A group intervention to reduce intimate partner violence among female drug users. Results from a randomized controlled pilot trial in a community substance-abuse center. (https://doi.org/10.20882/adicciones.703) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Adicciones · 2015
+
+ Randomized controlled trial
+
+ Study summary
+
+No significant reduction in any IPV, depression, quality of life or self-rated health; selected maltreatment, assertiveness and drinking outcomes showed moderate short-term effects.
+
+Very small feasibility pilot; selected intermediate outcomes cannot establish broad violence reduction.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+IPaViT-CBT: adapted Women’s Wellness group treatment. Ten sessions.
+
+Comparison
+
+Treatment as usual.
+
+Participants
+
+Participants randomly assigned to ten-session CBT or usual care.
+
+Measurement
+
+Any IPV, depression, quality of life and health; Selected relationship and drinking outcomes
+
+Timing
+
+Up to 12 months; Up to 3 months
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Participants randomly assigned to ten-session CBT or usual care.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26437311%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.20882%2Fadicciones.703)
+
+ Read publication ↗ (https://doi.org/10.20882/adicciones.703)Citation details (/informatics/read/publications/dv-adult-therapy-26437311-4d2a8bbc.html)

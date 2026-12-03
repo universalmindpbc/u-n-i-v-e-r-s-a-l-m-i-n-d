@@ -1,0 +1,39 @@
+Mindfulness Development via Biofeedback for Anxiety in Hospitalized Patients: A Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-42512522-7e158443.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness Development via Biofeedback for Anxiety in Hospitalized Patients: A Randomized Controlled Trial (https://doi.org/10.3390/brainsci16070748) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain Sciences · 2026
+
+ Randomised controlled study
+
+ Study summary
+
+A randomised study of 188 inpatients compared biofeedback, medication and their combination. Anxiety improved more in the biofeedback arms than with medication alone in the per-protocol analysis. Registration was retrospective and the setting was inpatient care.
+
+Auditory feedback followed EEG alpha power. A separate training stage varied audiovisual feedback with current heart rate. A psychiatrist masked to allocation rated anxiety.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+EEG · Heart rate / heartbeat
+
+Auditory feedback followed EEG alpha power. A separate training stage varied audiovisual feedback with current heart rate. A psychiatrist masked to allocation rated anxiety.
+
+Study design and blinding
+
+A randomised study of 188 inpatients compared biofeedback, medication and their combination. Anxiety improved more in the biofeedback arms than with medication alone in the per-protocol analysis. Registration was retrospective and the setting was inpatient care.
+
+Masking: The independent psychiatrist assessing anxiety was masked. Participants and treating therapists knew the assigned intervention.
+
+Study source 1 ↗ (https://doi.org/10.3390/brainsci16070748)
+
+ Read publication ↗ (https://doi.org/10.3390/brainsci16070748)Citation details (/informatics/read/publications/pmid-42512522-7e158443.html)

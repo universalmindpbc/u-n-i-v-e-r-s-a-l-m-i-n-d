@@ -1,0 +1,33 @@
+Effects of a Sound-Based Meditative Intervention on Anxiety, Depression, Salivary Cortisol Levels, and Blood Pressure: A Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-ravikumar2026-4df7110f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effects of a Sound-Based Meditative Intervention on Anxiety, Depression, Salivary Cortisol Levels, and Blood Pressure: A Randomized Controlled Trial (https://doi.org/10.7759/cureus.115693) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cureus · 2026
+
+ Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors
+
+ Study summary
+
+Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).
+
+In-person group meditation, instruments, equipment and extra home practice differed from the online control. Their contributions cannot be separated. Follow-up ended at four weeks, acoustic calibration was incomplete, and the registered POMS-SF outcome was omitted.
+
+ Study methods and measurements
+
+Trial
+
+CTRI/2025/01/078996
+
+Study design and blinding
+
+Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.
+
+Masking: participants: Reported blinded; implementation unclear because delivery settings differed; blood-pressure assessors: Blinded to group allocation; cortisol laboratory personnel: Blinded to group allocation
+
+Study source 1 ↗ (https://doi.org/10.7759/cureus.115693) · Study source 2 ↗ (https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf)
+
+ Read publication ↗ (https://doi.org/10.7759/cureus.115693)Citation details (/informatics/read/publications/sound528-ravikumar2026-4df7110f.html)

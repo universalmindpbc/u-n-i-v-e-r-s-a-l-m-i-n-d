@@ -1,0 +1,43 @@
+Preoperative binaural beats reduce remimazolam dosage and enhance safety in anesthesia induction: A randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41911215-4c282353.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Preoperative binaural beats reduce remimazolam dosage and enhance safety in anesthesia induction: A randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/41911215/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ PloS one · 2026
+
+ Randomized controlled trial · 0 citations
+
+ Study summary
+
+In 72 surgical patients, 30 minutes of 1 Hz binaural beats reduced the mean remimazolam dose required for loss of consciousness from 17.7 to 15.0 mg; hypotension occurred in 6% versus 28% of participants.
+
+A single-centre anaesthesia study with no auditory intervention in the comparison arm. EEG differences were not significant, so the proposed entrainment mechanism remains unconfirmed.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+1 Hz binaural beats before anaesthesia
+
+Comparison
+
+No binaural intervention
+
+Trial
+
+NCT06099977
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41911215/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0345960) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41911215/)Citation details (/informatics/read/publications/pmid-41911215-4c282353.html)

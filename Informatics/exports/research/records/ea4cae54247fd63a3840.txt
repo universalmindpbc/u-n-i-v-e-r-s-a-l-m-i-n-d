@@ -1,0 +1,65 @@
+The effect of online mindfulness training on connectedness to oneself, to others and to nature in students.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-41806311-ea4cae54.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effect of online mindfulness training on connectedness to oneself, to others and to nature in students. (https://doi.org/10.1111/aphw.70137) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Applied psychology. Health and well-being · 2026
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Mindfulness, self-compassion and nature connection improved; perceived stress, flourishing and prosociality did not differ between groups.
+
+Inactive control, adherence-selected main analysis and predominantly women. Within-person prediction of stress is not a randomized stress effect.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Do not promise social connection or stress reduction from mindfulness scores alone.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41806311. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Eight-week online mindfulness; rerandomization balanced baseline variables
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+204 initially randomized; final analytic denominators 172/173 vary by measure
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41806311
+
+Do not promise social connection or stress reduction from mindfulness scores alone. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomized waitlist trial
+
+Masking: Participant masking not feasible; assessor/analyst roles not established.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41806311/) · Study source 2 ↗ (https://doi.org/10.1111/aphw.70137) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12974555/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12974555/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Faphw.70137)
+
+ Read publication ↗ (https://doi.org/10.1111/aphw.70137)Citation details (/informatics/read/publications/youth-pmid-41806311-ea4cae54.html)

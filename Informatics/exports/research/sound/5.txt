@@ -1,0 +1,765 @@
+Brain entrainment, music and mental health in at-risk communities
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 05
+
+Brain entrainment, music and mental health in at-risk communities
+
+Trust FactorChapter Trust Factor: 2 of 367 papers
+
+Brain entrainment, pain, anxiety and heart-rate variability in at-risk communities
+
+4 papers
+
+ The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Post Deployment Stress (https://pubmed.ncbi.nlm.nih.gov/28544507/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Journal of nursing scholarship : an official publication of Sigma Theta Tau International Honor Society of Nursing · 2017
+
+ Double-blind randomized controlled trial · 11 citations
+
+ “The use of binaural beat technology in the theta brainwave frequency embedded into music decreases physical and psychological indications of stress. Binaural beat technology embedded with beta and delta frequencies may improve cognitive functioning and sleep quality, respectively.”
+
+ Study methods and measurements
+
+Trial
+
+NCT02328690
+
+Study design and blinding
+
+The conference abstract and journal report describe the same 74-person military trial, with music plus or minus binaural beats over four weeks. The Sound Mind Warrior register records randomization and participant/investigator masking. These reports count as one trial.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/28544507/) · Trial register ↗ (https://clinicaltrials.gov/study/NCT02328690)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28544507/)Citation details (/informatics/read/publications/pmid-28544507-a859cff2.html)
+
+ The Sound Mind Warrior Study: Using Sound Technology to Combat Stress in Military Service Members (https://www.sigmarepository.org/inrc/2016/presentations_2016/143/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Sigma Global Nursing
+
+ Double-blind randomized controlled trial; conference report
+
+ “When placed under an acute stressor after using music embedded with binaural beat , participants showed a decrease in sympathetic response and an increased in parasympathetic response. Those who used music alone had the opposite effect. In other words, those who did not use the technology exhibited more cardiovascular signs of chronic stress exposure.”
+
+ Study methods and measurements
+
+Trial
+
+NCT02328690
+
+Study design and blinding
+
+The conference abstract and journal report describe the same 74-person military trial, with music plus or minus binaural beats over four weeks. The Sound Mind Warrior register records randomization and participant/investigator masking. These reports count as one trial.
+
+Study source 1 ↗ (https://stti.confex.com/stti/congrs16/webprogram/Paper78473.html) · Trial register ↗ (https://clinicaltrials.gov/study/NCT02328690)
+
+ Read publication ↗ (https://www.sigmarepository.org/inrc/2016/presentations_2016/143/)Citation details (/informatics/read/publications/src-6d277422d0a0-05936889.html)
+
+ Group Therapy for severely traumatized refugees with a focus on sleep disorders (https://www.monroeinstitute.org/article/2724)
+
+ Hemi-Sync Journal, The Monroe Institute
+
+ 1 citation
+
+ Read publication ↗ (https://www.monroeinstitute.org/article/2724)Citation details (/informatics/read/publications/src-f7e11cf61952-3dc7f41e.html)
+
+ Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder (https://pubmed.ncbi.nlm.nih.gov/31230462/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ The American Journal of Psychiatry · 2019
+
+ Double-blind randomized sham-controlled phase, followed by an open extension
+
+ “ Fifty veterans with PTSD received 10 days of sham-controlled iTBS (1,800 pulses/day), followed by 10 unblinded sessions.”
+
+“ iTBS appears to be a promising new treatment for PTSD .”
+
+ Study methods and measurements
+
+Trial
+
+NCT02769312
+
+Study design and blinding
+
+The initial two-week phase used randomized double-blind sham control. The later ten-session extension was unblinded; double blinding applies to the randomized phase.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6824981/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/31230462/)Citation details (/informatics/read/publications/src-8ad1130190f0-e9c0e19c.html)
+
+Music and mental health among people experiencing homelessness and refugees
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+48 papers
+
+ Effect of music therapy on the anxiety levels and sleep patterns of abused women in shelters. (https://doi.org/10.1093/jmt/42.2.140) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of music therapy · 2005
+
+ Controlled pre/post study; allocation unverified
+
+ Study summary
+
+Anxiety improvement reported; sleep changed within the intervention group but not controls.
+
+Abstract does not establish a between-group sleep effect.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled pre/post study; allocation unverified
+
+Intervention
+
+Participant-selected music with progressive muscle relaxation. Five daily half-hour meetings; recording 20 minutes.
+
+Comparison
+
+Control group; treatment content not established from accessed source
+
+Participants
+
+28 participants reported; outcome-specific denominators not established from accessed source.
+
+Measurement
+
+Anxiety and sleep; Correlations
+
+Timing
+
+Five days
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/15913391)
+
+ Read publication ↗ (https://doi.org/10.1093/jmt/42.2.140)Citation details (/informatics/read/publications/pmid-15913391-3c919d2a.html)
+
+ Hip Hop Therapy: An Exploratory Study of a Rap Music Intervention with At-Risk and Delinquent Youth (https://link.springer.com/article/10.1023/A:1019795911358)
+
+ Journal of Poetry Therapy
+
+ 193 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1023/A:1019795911358)Citation details (/informatics/read/publications/src-d6a462d1d122-48464279.html)
+
+ Needs of Children Experiencing Homelessness who are Living in Shelters: A Qualitative Investigation of Perceptions of Care Workers to Inform Music Therapy Clinical Practice (https://doi.org/10.15845/voices.v16i3.887) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2016
+
+ 6 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v16i3.887)Citation details (/informatics/read/publications/doi-bfab13a657ed2d81-fbb689df.html)
+
+ A Music/Nonmusic Intervention with Homeless Children (https://doi.org/10.1093/jmt/30.4.236) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Music Therapy · 1993
+
+ 26 citations
+
+ Read publication ↗ (https://doi.org/10.1093/jmt/30.4.236)Citation details (/informatics/read/publications/doi-dd7b3c097a436b46-62b91a52.html)
+
+ Singing for Healing and Hope: Music Therapy Methods that Use the Voice with Individuals Who Are Homeless and Mentally Ill (https://doi.org/10.1093/mtp/29.1.14) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Music Therapy Perspectives · 2011
+
+ 21 citations
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/29.1.14)Citation details (/informatics/read/publications/doi-07f639404ec1fc0d-71a2c1d6.html)
+
+ Exploring the Meaning of a Performance in Music Therapy for Children and Their Families Experiencing Homelessness and Family Violence (https://doi.org/10.1093/mtp/miw004) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Music Therapy Perspectives · 2017
+
+ Interview study with interpretative phenomenological analysis
+
+ Study summary
+
+Participants described mixed emotions, family connections and audience involvement.
+
+Experience study; no clinical outcome comparison.
+
+ Study methods and measurements
+
+Evidence
+
+Interview study with interpretative phenomenological analysis
+
+Intervention
+
+Supported group performance concluding music therapy. not established from accessed source
+
+Comparison
+
+No concurrent untreated comparator established.
+
+Participants
+
+Three girls and four parent respondents.
+
+Measurement
+
+Reported experiences
+
+Timing
+
+not established from accessed source
+
+Directly relevant population and sound-based intervention or participatory music research. Findings do not establish general clinical efficacy or replacement of survivor services.
+
+Study design and blinding
+
+No random allocation established.
+
+Study source 1 ↗ (https://academic.oup.com/mtp/article-abstract/35/1/36/2631812) · Study source 2 ↗ (https://api.crossref.org/works/10.1093/mtp/miw004)
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/miw004)Citation details (/informatics/read/publications/src-47a527b4dc03-d3194c22.html)
+
+ Music: Making the Connection with Persons who are Homeless (https://doi.org/10.3928/0279-3695-19930701-07)
+
+ Journal of Psychosocial Nursing and Mental Health Services
+
+ 8 citations
+
+ Read publication ↗ (https://doi.org/10.3928/0279-3695-19930701-07)Citation details (/informatics/read/publications/src-c0253fb7755c-9353e26f.html)
+
+ Evaluation of a school-based creative arts therapy program for adolescents from refugee backgrounds (https://doi.org/10.1016/j.aip.2015.09.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2016
+
+ 55 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2015.09.006)Citation details (/informatics/read/publications/doi-61628ddd002899ff-dec1b745.html)
+
+ Neo-colonialism In Music Therapy: A Critical Interpretive Synthesis of the Literature Concerning Music Therapy Practice With Refugees (https://doi.org/10.15845/voices.v16i3.865)
+
+ Voices: A World Forum for Music Therapy
+
+ 20 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v16i3.865)Citation details (/informatics/read/publications/src-14af5866007b-60ad5545.html)
+
+ “The beat will make you be courage”: The role of a secondary school music program in supporting young refugees and newly arrived immigrants in Australia (https://doi.org/10.1177/1321103x12466138) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Research Studies in Music Education · 2012
+
+ 91 citations
+
+ Read publication ↗ (https://doi.org/10.1177/1321103x12466138)Citation details (/informatics/read/publications/doi-a5e4ecfa6a07bf01-4eab9b84.html)
+
+ A Pilot Analysis of the Psychological Themes Found During the CARING at Columbia—Music Therapy Program with Refugee Adolescents from North Korea (https://pubmed.ncbi.nlm.nih.gov/21488604/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of music therapy · 2010
+
+ 44 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/21488604/)Citation details (/informatics/read/publications/pmid-21488604-a7e056a2.html)
+
+ Traumatised refugees: An integrated dance and verbal therapy approach (https://doi.org/10.1016/j.aip.2009.07.002)
+
+ The Arts in Psychotherapy
+
+ 85 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2009.07.002)Citation details (/informatics/read/publications/src-91f34e20ce39-c3ad2986.html)
+
+ Music Therapy with Traumatized Refugees in a Clinical Setting (https://doi.org/10.15845/voices.v5i2.227) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2005
+
+ 59 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v5i2.227)Citation details (/informatics/read/publications/doi-ee4dbad2ce729f10-882ac84b.html)
+
+ Holding a Steady Beat: The Effects of a Music Therapy Program on Stabilising Behaviours of Newly Arrived Refugee Students (https://doi.org/10.1177/135945750501900205)
+
+ British Journal of Music Therapy
+
+ 26 citations
+
+ Read publication ↗ (https://doi.org/10.1177/135945750501900205)Citation details (/informatics/read/publications/src-3f9a5ebd9493-3fcc0ebb.html)
+
+ From healing rituals to music therapy: bridging the cultural divide between therapist and young Sudanese refugees (https://doi.org/10.1016/s0197-4556(04)00024-3)
+
+ The Arts in Psychotherapy
+
+ 84 citations
+
+ Read publication ↗ (https://doi.org/10.1016/s0197-4556(04)00024-3)Citation details (/informatics/read/publications/src-96965bda66df-5fb2c9de.html)
+
+ The effect of music therapy services on classroom behaviours of newly arrived refugee students in Australia—a pilot study (https://doi.org/10.1080/13632750601022170) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Emotional and Behavioural Difficulties · 2006
+
+ 89 citations
+
+ Read publication ↗ (https://doi.org/10.1080/13632750601022170)Citation details (/informatics/read/publications/doi-e5864f2618900cc4-4dda4930.html)
+
+ Action Research and Music Therapy: Group Music Therapy with Young Refugees in a School Community (https://doi.org/10.15845/voices.v5i2.223) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2005
+
+ 53 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v5i2.223)Citation details (/informatics/read/publications/doi-733bb2dac57b6cc9-0088b230.html)
+
+ Sounds of Trauma: An Introduction to Methodology in Music Therapy With Traumatized Refugees in Clinical and Outpatient Settings (https://psycnet.apa.org/record/2004-19247-017)
+
+ APA Psychiatry · 2004
+
+ 31 citations
+
+ Read publication ↗ (https://psycnet.apa.org/record/2004-19247-017)Citation details (/informatics/read/publications/doi-29b8d72b63cf67cb-d62aeaea.html)
+
+ Introduction: Music and Migration (https://doi.org/10.1080/13691830500487266)
+
+ Journal of Ethnic and Migration Studies
+
+ 179 citations
+
+ Read publication ↗ (https://doi.org/10.1080/13691830500487266)Citation details (/informatics/read/publications/src-87eb83ef302f-18b83801.html)
+
+ Reporting on Music Therapy in Kenya (https://doi.org/10.15845/voices.v1i1.45) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2001
+
+ 23 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v1i1.45)Citation details (/informatics/read/publications/doi-a11edc2c0d807446-84123489.html)
+
+ How Bidibidi, a refugee camp in Uganda, is becoming a city (https://www.nationalgeographic.com/magazine/article/how-bidibidi-uganda-refugee-camp-became-city)
+
+ National Geographic
+
+ “A disc jockey plays music from the top of a truck. Festivals, fashion shows, and even a Miss Bidibidi pageant have been held in the settlement”
+
+“The world’s second largest refugee camp is slowly but surely transforming into a permanent city.”
+
+“He envisions a world-class city emerging from the forest. “I say the sky’s the limit.”
+
+ Read publication ↗ (https://www.nationalgeographic.com/magazine/article/how-bidibidi-uganda-refugee-camp-became-city)Citation details (/informatics/read/publications/src-6959a598f179-a663bf79.html)
+
+ Inside the world’s largest refugee camp (https://www.theguardian.com/world/2018/may/19/inside-world-largest-refugee-camp-uganda-south-sudan-civil-war)
+
+ The Guardian
+
+ “The next evening, the apprehensive Atilio morphs into “Lil Ton”, a local musician who captivates audiences with his soulful voice.”
+
+“The theatre is Yuga’s compound, now swept and decorated with flowers he worked for weeks at a restaurant to be able to buy. Wani is Lil Ton’s “mentor”. He tells him over and over again that he must earn money. And music might be the key to the magic future he is looking for.”
+
+“We want a peace. We want a peace. Peace in South Sudan,” sings “Fabulous”, Atilio’s brother with whom, off stage, they share a name. Together, the three young men form the group Super Talent, who made it to the semi-finals of the last “Bidi Bidi’s Got Talent” show.”
+
+ Read publication ↗ (https://www.theguardian.com/world/2018/may/19/inside-world-largest-refugee-camp-uganda-south-sudan-civil-war)Citation details (/informatics/read/publications/src-d42ef0deb972-b44ea3cc.html)
+
+ WATCH DJ SNAKE AS HE VISITS BANGLADESH TO RAISE AWARENESS FOR THE ROHINGYA REFUGEE CRISIS (https://web.archive.org/web/20260119090351/https://mixmag.asia/read/watch-dj-snake-as-he-visits-bangladesh-to-raise-awareness-for-the-rohingya-refugee-crisis-local)
+
+ Mixmag
+
+ “DJ Snake, went live from Bangladesh yesterday in a plight to raise netizen’s attention to the over one million Rohingya refugees from Myanmar”
+
+“The French DJ and producer is currently there walking among the Rohingya refugees in their camps and posted a video encouraging his fans to help raise resources for the stateless minority that would help improve living conditions by providing food, education, medicine, clothing, shelter and more.”
+
+“Together with activist network Love Army, founded by Jérôme Jarre who believes the everyone with an online audience has a voice, yesterday they went live and met with refugees, talked to them about their experiences and learned about their needs.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20260119090351/https://mixmag.asia/read/watch-dj-snake-as-he-visits-bangladesh-to-raise-awareness-for-the-rohingya-refugee-crisis-local)Citation details (/informatics/read/publications/src-d36d191de4e3-b1bd561e.html)
+
+ DJ Snake & Love Army for Rohingya - $2,258,710 raised (https://www.gofundme.com/f/love-army-for-rohingya)
+
+ Gofundme
+
+ Read publication ↗ (https://www.gofundme.com/f/love-army-for-rohingya)Citation details (/informatics/read/publications/src-0d9b2343d896-cdecec8c.html)
+
+ Hip-hop workshops for refugees in Jordan (https://amp.thenationalnews.com/arts-culture/music/hip-hop-workshops-for-refugees-in-jordan-1.558121)
+
+ The National News
+
+ “An informal programme of hip-hop workshops in the region's Palestinian refugee camps offers a valuable lesson in how cultural development initiatives should be run.”
+
+“You can use big terms if you want - empowerment, conflict prevention - but for me it's enough that we come here and give people the chance to do something that makes them feel good.”
+
+“he has been taking hip-hop workshops to refugee camps on and off for the last two years.”
+
+ Read publication ↗ (https://amp.thenationalnews.com/arts-culture/music/hip-hop-workshops-for-refugees-in-jordan-1.558121)Citation details (/informatics/read/publications/src-dd30f16f4a95-e8a7afb0.html)
+
+ 45 Days in a Greek Refugee Camp (https://blogs.unicef.org/blog/45-days-in-a-greek-refugee-camp)
+
+ UNICEF
+
+ “She explained her mother had met the Iraqi DJ just as he came out of the boat. “I wasn’t in the camp at the time but later, every volunteer was talking about how amazing this man was. He came the whole way from Turkey listening to his music on his huge headphones and, while he was at Platanos, he showed the songs to some volunteers.”
+
+“Some seven days later, on the night of New Year’s Eve, Gabriela made her way to the registration camp. “While we were doing some work there, the DJ from Iraq stopped my mom because he remembered her. I was in the middle of Moria and this man put his headphones on my ears.”
+
+“I started listening to an absolutely amazing remix of “Hello” by Adele, that he made. I couldn’t stop smiling and I almost started crying. Now, I think a lot about how I would like to hear that again.”
+
+ Read publication ↗ (https://blogs.unicef.org/blog/45-days-in-a-greek-refugee-camp)Citation details (/informatics/read/publications/src-d7ea864fa789-1b788e34.html)
+
+ This refugee DJ is a voice for change (https://medium.com/world-food-programme-insight/this-refugee-dj-is-a-voice-of-change-68a4f5339dda)
+
+ Medium
+
+ “he devotes his time to informing and educating the community by radio.”
+
+“The messages have had a positive impact on the daily life of the people that is in here.”
+
+“I am a link between the UN organizations and the refugees.”
+
+ Read publication ↗ (https://medium.com/world-food-programme-insight/this-refugee-dj-is-a-voice-of-change-68a4f5339dda)Citation details (/informatics/read/publications/src-ffc7240d28cd-2bae8b34.html)
+
+ Meet the stranded refugees making music in the Malian heat (https://www.dazeddigital.com/art-photography/article/36833/1/jean-marc-caimi-the-stranded-refugees-making-music-in-the-malian-heat)
+
+ Dazed
+
+ “a rich musical culture flourishes against all odds”
+
+“The Sound of Refugees”, the series focuses on a camp situated in the Islamic Republic of Mauritania, just miles away from war-torn Mali and hosts 50,000 refugees. Despite having lost their homes, Tuareg and Arab musicians inhabiting the camp are determined not to lose hope. Even in the shade, temperatures reach 45 degrees, but undeterred by the merciless heat, the community play on.”
+
+“I am where the desert is/I ask my soul to hold on living” – Tuareg refugee song”
+
+ Read publication ↗ (https://www.dazeddigital.com/art-photography/article/36833/1/jean-marc-caimi-the-stranded-refugees-making-music-in-the-malian-heat)Citation details (/informatics/read/publications/src-050c5805ca1d-1363f02a.html)
+
+ Refugee camps are surprising hot spots of innovation (https://web.archive.org/web/20210429140305/https://www.pri.org/stories/2014-10-22/refugee-camps-are-surprising-hot-spots-innovation)
+
+ PRI
+
+ “In a Congolese refugee camp, a DJ launched his own radio state for the camp, taking old electronic parts and fashioning them into an improvised transmitter.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20210429140305/https://www.pri.org/stories/2014-10-22/refugee-camps-are-surprising-hot-spots-innovation)Citation details (/informatics/read/publications/src-a69e8c785c65-b4104cfa.html)
+
+ Art project helps transform lives of Syrian refugee children (https://www.bbc.com/news/av/world-middle-east-23441902)
+
+ BBC
+
+ Read publication ↗ (https://www.bbc.com/news/av/world-middle-east-23441902)Citation details (/informatics/read/publications/src-dc1db9b682c7-73d99f76.html)
+
+ Using music and dance to improve health in a Tanzania refugee camp (https://web.archive.org/web/20251013034043/https://communityengagementhub.org/resource/using-music-and-dance-to-improve-health-in-a-tanzania-refugee-camp/)
+
+ Community Engagement Hub
+
+ “Red Cross staff use music, dance and house-to-house visits to share critical health information”
+
+ Read archived publication ↗ (https://web.archive.org/web/20251013034043/https://communityengagementhub.org/resource/using-music-and-dance-to-improve-health-in-a-tanzania-refugee-camp/)Citation details (/informatics/read/publications/src-baad390b21ad-f4b67469.html)
+
+ Music as a Strategy of Youth Resilience in Dadaab Refugee Camp Kenya (https://www.iiste.org/Journals/index.php/RHSS/article/view/14853)
+
+ Research on Humanities and Social Sciences
+
+ “Music and dance also helps to enhance a message of hope, while providing useful education.”
+
+ Read publication ↗ (https://www.iiste.org/Journals/index.php/RHSS/article/view/14853)Citation details (/informatics/read/publications/src-bd646690e96a-4b0ee3d0.html)
+
+ Young refugees of Kakuma turn to music to forget their troubles (https://www.irishtimes.com/news/world/africa/young-refugees-of-kakuma-turn-to-music-to-forget-their-troubles-1.3090923?mode=amp)
+
+ The Irish Times
+
+ “In his song Sorry, rapper STIB pleads for forgiveness from the girlfriend he was forced to leave behind in Burundi, while another act explains how God’s will guided him through the Congolese jungle to safety after his village was burned and family separated.”
+
+ Read publication ↗ (https://www.irishtimes.com/news/world/africa/young-refugees-of-kakuma-turn-to-music-to-forget-their-troubles-1.3090923?mode=amp)Citation details (/informatics/read/publications/src-971440fee334-6ad6e0c3.html)
+
+ Music, Dancing and Mobilizing for Health (https://www.redcross.org/about-us/news-and-events/news/Music-Dancing-and-Mobilizing-for-Health.html)
+
+ American Red Cross
+
+ “Tanzania Red Cross Society’s Health Information Team (HIT), a group of nearly 170 Burundian refugees who use music, dance, and door-to-door social mobilization to share critical health information.”
+
+ Read publication ↗ (https://www.redcross.org/about-us/news-and-events/news/Music-Dancing-and-Mobilizing-for-Health.html)Citation details (/informatics/read/publications/src-1aac841dc116-3bc5721a.html)
+
+ Congo dance project helps refugees take steps towards rebuilding lives (https://www.unhcr.org/en-au/news/stories/2018/3/5aa666c14/congo-dance-project-helps-refugees-steps-towards-rebuilding-lives.html)
+
+ UNHCR
+
+ “Congolese choreographer Fabrice Don de Dieu Bwabulamutima believes in the healing power of dance.”
+
+“He travels with his drama and dance company to refugee camps across the Democratic Republic of the Congo, teaching people who have experienced war and violence how to overcome trauma, rebuild their self-confidence and learn to live with other people again through the medium of dance.”
+
+“Dance touches everybody, regardless of your position of power, your age or your race,” says the 40-year-old instructor who has put his own dance career on hold. His company, Kongo Drama, has been conducting a four-month dance, drama and music programme entitled ‘Refugees on the Move’ in Inke camp, in Nord-Ubangi province, which hosts more than 16,000 refugees from the Central African Republic.”
+
+ Read publication ↗ (https://www.unhcr.org/en-au/news/stories/2018/3/5aa666c14/congo-dance-project-helps-refugees-steps-towards-rebuilding-lives.html)Citation details (/informatics/read/publications/src-43951cc0f671-aeb41021.html)
+
+ Hope and Recognition. A Music Project among Youth in a Palestinian Refugee Camp (https://doi.org/10.15845/voices.v10i1.158) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2010
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v10i1.158)Citation details (/informatics/read/publications/doi-fb45fb2373911e26-31c4682b.html)
+
+ Music and dance to improve health in a Burundian refugee camp (https://web.archive.org/web/20211109174903/https://ec.europa.eu/echo/field-blogs/videos/music-and-dance-improve-health-burundian-refugee-camp_en)
+
+ European Union
+
+ “Music, dance and drumming are omnipresent in the countries of Africa’s Great Lakes region. In the Nyarugusu refugee camp in western Tanzania, volunteers with the Tanzania Red Cross Society are using music and dance to share critical health information.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20211109174903/https://ec.europa.eu/echo/field-blogs/videos/music-and-dance-improve-health-burundian-refugee-camp_en)Citation details (/informatics/read/publications/src-6190b32a0999-6a279e50.html)
+
+ UNHCR and UNESCO help create "living museum" in Mozambique camp (https://www.unhcr.org/news/stories/unhcr-and-unesco-help-create-living-museum-mozambique-camp)
+
+ MDG Fund
+
+ “The goal is to create a living museum, where the various cultures living within the camp can come together to share music, dance, art and handicrafts with each other and with the local community, as well as visitors to the camp”
+
+“it soon resembled an African version of the universal "Got Talent" series or a combined dance and music copy of "American Idol." Watching frenzied dancers kick up dust in an impromptu contest between Congolese and Burundian troupes, the camp residents cheered and clapped. "It is wonderful to see them using this forum as positive energy to celebrate their differences," said Botelho.”
+
+“Almost everyone was determined to take part. Even a group of elderly Congolese women got up and danced to the songs of their youth, much to the delight of the younger set.”
+
+ Read publication ↗ (https://www.unhcr.org/news/stories/unhcr-and-unesco-help-create-living-museum-mozambique-camp)Citation details (/informatics/read/publications/src-e3e7571cee79-659ad4f8.html)
+
+ Music as an opportunity for social inclusion of refugees: El Sistema Greece (https://www.getclosetoopera.eu/music-as-an-opportunity-for-social-inclusion-of-refugees-el-sistema-greece)
+
+ Get Close To Opera
+
+ “Music education has been proven to be an incredibly effective medium for achieving long-term social change for both the children involved and their families worldwide.”
+
+“El Sistema Greece’s ultimate goal is to promote the social inclusion of children refugees in Greek / European society through music that becomes a platform for dialogue and unity among different communities.”
+
+“El Sistema Greece provides daily musical activities led by Greek and foreign teachers who volunteer in refugee camps, professional musicians and internationally renowned artists.”
+
+ Read publication ↗ (https://www.getclosetoopera.eu/music-as-an-opportunity-for-social-inclusion-of-refugees-el-sistema-greece)Citation details (/informatics/read/publications/src-48a653d354ac-19c0315b.html)
+
+ Music & Refugees: Improving Lives In Uncertain Times (https://www.hypebot.com/hypebot/2019/07/music-refugees-improving-lives-in-uncertain-times.html)
+
+ Hyperbot
+
+ “Every other Saturday, LHI would put on a festival of events and activities, headlined by a Yazidi talent show. Every time, there were at least two or three musical performances, mainstays of a tradition that brought together culture and community to fill the void created by daily refugee life.”
+
+“It’s amazing to see the difference between those who do and don’t have access to those kinds of classes,” Katelyn says. “They feel like they accomplished something...it’s almost therapeutic [for them] to even have a schedule.”
+
+“For many refugees, the classes are far more than just a creative outlet. Most asylum seekers are fleeing from some sort of war or conflict. Many of them have lost family members and loved ones. As victims of ethnic genocide, many of the Yazidis in Serres experienced unimaginable trauma. And unfortunately, as Katelyn tells me, the traumatic events do not always stop with the arrival at a refugee camp.”
+
+ Read publication ↗ (https://www.hypebot.com/hypebot/2019/07/music-refugees-improving-lives-in-uncertain-times.html)Citation details (/informatics/read/publications/src-8058966ee2bb-388a86f1.html)
+
+ Music as a Strategy of Youth Resilience in Dadaab Refugee Camp Kenya (https://www.iiste.org/Journals/index.php/RHSS/article/view/14853)
+
+ Research on Humanities and Social Sciences
+
+ “music and dance provides an important opportunity for the sharing of knowledge networks. The elders sing not only to provide entertainment, but also to entrench cultural values in their societies through music and dance.”
+
+“ On the other hand, the youth hopes and ambitions are carried through their songs and dances.”
+
+“Their determination to keep track of hip hop, rap and reggae music, as well as their mode of dressing demonstrates that youth have a common identity with youths well beyond the refugee camps. Music and dance also helps to enhance a message of hope, while providing useful education.”
+
+ Read publication ↗ (https://www.iiste.org/Journals/index.php/RHSS/article/view/14853)Citation details (/informatics/read/publications/src-bd646690e96a-4b0ee3d0.html)
+
+ Helping Syria's child refugees with music (https://www.bbc.com/news/av/world-middle-east-35449400)
+
+ BBC
+
+ “A British composer is taking music to refugee camps in Lebanon, so that children can try to deal with what has happened to them by taking part in performances.”
+
+ Read publication ↗ (https://www.bbc.com/news/av/world-middle-east-35449400)Citation details (/informatics/read/publications/src-e968a647d935-18c338c6.html)
+
+ Aida Refugee Camp Library (https://web.archive.org/web/20220925040523/https://www.serajlibraries.org/aida-refugee-camp.html)
+
+ Seraj Library
+
+ “this library also offers opportunities for children in the camp to learn drama, music, media production and dance.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20220925040523/https://www.serajlibraries.org/aida-refugee-camp.html)Citation details (/informatics/read/publications/src-5ca96c09ff7a-976bb3bc.html)
+
+ Aida Music School (https://web.archive.org/web/20220928005027/http://www.aidacenter.org/project/key-of-return/)
+
+ Aida Center
+
+ “Aida music school | established in 2019, to be the first music school in the camp that embrace children and youth provide them with tools, practice, and knowledge. The school work with participants on many several levels of performance, analyzing, creation, and the relation between music and science, assuming our responsibilities to improve our society as a creative environment for knowledge and Progressive.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20220928005027/http://www.aidacenter.org/project/key-of-return/)Citation details (/informatics/read/publications/src-5f67f487758b-fd94e34a.html)
+
+ The Dance Crew’s of Dzaleka Refugee Camp (https://trippin.world/feature/the-dance-crews-of-dzaleka-refugee-camp)
+
+ Trippin
+
+ “In the face of adversity, comes creativity; the community of Dzaleka are using dance as a vehicle for change, redrawing the parameters of what it means to be a refugee.”
+
+ Read publication ↗ (https://trippin.world/feature/the-dance-crews-of-dzaleka-refugee-camp)Citation details (/informatics/read/publications/src-61be16f9220b-bad58cb6.html)
+
+ These refugees making music in Australia are using their platforms to change minds (https://www.abc.net.au/triplej/news/musicnews/refugees-making-music-australia-dyspora-p-unique-arig/11200432)
+
+ Triple J, ABC
+
+ “Declan Byrne chats to three refugees making music in Australia. Despite the struggles of identity, they are spreading messages of positivity”
+
+“Once settled in Australia, refugees can add immense value to our society, including telling their stories through music.”
+
+“Music is so powerful," says P-UniQue, "I realised that I have the ability to voice my opinions and what I’m feeling and what’s affecting me and the people around me. People will bob their heads, but there is a message behind it. They’ll go home bobbing to my music but it’s drilled within their heads what I’m trying to say.”
+
+ Read publication ↗ (https://www.abc.net.au/triplej/news/musicnews/refugees-making-music-australia-dyspora-p-unique-arig/11200432)Citation details (/informatics/read/publications/src-1617cb359767-e10167bc.html)
+
+ Refugees’ Stories Through Song: No Borders Music (https://web.archive.org/web/20221115142525/https://musicaustralia.org.au/2019/04/refugees-stories-through-song-no-borders-music/)
+
+ Music Australia
+
+ “Elijah Gentle, a Melbourne-based advocate for displaced people, believes that music is an ideal vehicle for raising awareness and has established a project that documents the experiences of refugees in Eastern Europe through their own songs.”
+
+“The name of this project is No Borders Music, and in it Gentle has recorded the music-making he encountered in refugee camps that he visited in Bosnia, Serbia, Macedonia, Greece and Lebanon. His aim it to combine these recordings with instrumentation prepared back in Australia, and thereby create a cross-cultural synthesis that embraces hip-hop, traditional Arabic music, Sufi, and East-West fusions.”
+
+“Along with an audio album that will be released later this year, a documentary filmed by a Danish film maker is being made. A GoFundMe campaign to raise funds to cover costs is underway”
+
+ Read archived publication ↗ (https://web.archive.org/web/20221115142525/https://musicaustralia.org.au/2019/04/refugees-stories-through-song-no-borders-music/)Citation details (/informatics/read/publications/src-efa5d96ad24f-d21e0ce7.html)
+
+ Kenya's second largest refugee camp becomes melting pot for artistic talent and integration (http://www.xinhuanet.com/english/2018-12/08/c_137659915.htm)
+
+ Xinhuanet
+
+ “We compose lyrics that seek to inspire young refugees to dream amid setbacks that hover around their lives”
+
+“My desire is to let the entire world discover that refugees are endowed with talents that can be harnessed to transform humanity. I have performed in refugee camps and other formal settings and the audience has been very receptive to my songs”
+
+“So far, more than 700 young people living in Kakuma refugee camp have undergone auditions for various genres of performing arts including music, modelling, photography and dancing.”
+
+ Read publication ↗ (http://www.xinhuanet.com/english/2018-12/08/c_137659915.htm)Citation details (/informatics/read/publications/src-91ee644ba04e-f4e9dbbd.html)
+
+ Dancing with Refugees - Expressing Feelings and Experiences (https://www.goethe.de/en/m/kul/tut/gen/tan/20710799.html)
+
+ Goethe Institut
+
+ “Through dance, I can express experiences that I would not be able to verbalize in any other way. The possibility of using dance to say something about oneself, one’s own feelings and views is not to be found in traditional dance, which was what I learnt first. Rather, it is contemporary dance that makes that possible.”
+
+“But in the workshops I feel it is important to start with tradition in order to show the participants that dance has something to do with them. It is part of their culture and can also become a means through which they can express themselves.”
+
+“Dancing together brings them into the present, it creates a specific moment. That may be the starting point for actively shaping the future. Through reviving the culture the refugees feel they have lost, we lead them to a new way of dealing with it. It is as if we were opening up the possibility of a retrospective view, but one that focuses on what was beautiful and not on the suffering.”
+
+ Read publication ↗ (https://www.goethe.de/en/m/kul/tut/gen/tan/20710799.html)Citation details (/informatics/read/publications/src-d642e3ff68d3-58f76292.html)
+
+Music and mental health among Indigenous youth
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 papers
+
+ Music Therapy to Manage Asthma Symptoms in Young Indigenous People in an Urban Setting (https://search.informit.com.au/documentSummary;dn=999889170996022;res=IELFSC)
+
+ Aboriginal and Islander Health Work Journal
+
+ 5 citations
+
+ Read publication ↗ (https://search.informit.com.au/documentSummary;dn=999889170996022;res=IELFSC)Citation details (/informatics/read/publications/src-7e41f0e25b55-0e2b8242.html)
+
+ Attitudes towards Cross-Cultural Empathy in Music Therapy (https://doi.org/10.1093/mtp/24.2.108) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Music Therapy Perspectives · 2006
+
+ 31 citations
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/24.2.108)Citation details (/informatics/read/publications/doi-82aafc04d055ceed-be4959f9.html)
+
+ The Roots of Music Therapy: Towards an Indigenous Research Paradigm (https://philpapers.org/rec/AIGTRO)
+
+ New York University
+
+ 97 citations
+
+ Read publication ↗ (https://philpapers.org/rec/AIGTRO)Citation details (/informatics/read/publications/src-453f6cf677d9-20b4bdda.html)
+
+ Indigenous music therapy theory building through grounded theory research: The developing indigenous theory framework (https://doi.org/10.1016/j.aip.2008.06.005) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2008
+
+ 39 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2008.06.005)Citation details (/informatics/read/publications/doi-53aa4106dfd35960-df90f8c4.html)
+
+ Reflections on Music Therapy with Indigenous Families: Cultural Learning put into Practice (https://doi.org/10.15845/voices.v8i1.452) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2008
+
+ 27 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v8i1.452)Citation details (/informatics/read/publications/doi-7bca5becd0049aeb-9b1ed5f8.html)
+
+Music and mental health among military personnel and veterans
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+10 papers
+
+ A Virtual Hope Box Smartphone App as an Accessory to Therapy: Proof‐of‐Concept in a Clinical Sample of Veterans (https://pubmed.ncbi.nlm.nih.gov/24828126/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Suicide & life-threatening behavior · 2015
+
+ 66 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24828126/)Citation details (/informatics/read/publications/pmid-24828126-c6f838b7.html)
+
+ A Historical Review of Music Therapy and the Department of Veterans Affairs (https://digitalcommons.molloy.edu/cgi/viewcontent.cgi?referer=https://scholar.google.com.au/scholar?start=10&q=music+therapy+veterans+soldiers&hl=en&as_sdt=0,5&httpsredir=1&article=1011&context=etd)
+
+ Molloy College
+
+ 4 citations
+
+ Read publication ↗ (https://digitalcommons.molloy.edu/cgi/viewcontent.cgi?referer=https://scholar.google.com.au/scholar?start=10&q=music+therapy+veterans+soldiers&hl=en&as_sdt=0,5&httpsredir=1&article=1011&context=etd)Citation details (/informatics/read/publications/src-b2288e258f96-7879381e.html)
+
+ Soldier Attitudes about Technology-Based Approaches to Mental Health Care (https://pubmed.ncbi.nlm.nih.gov/18991533/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cyberpsychology & behavior : the impact of the Internet, multimedia and virtual reality on behavior and society · 2008
+
+ 136 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/18991533/)Citation details (/informatics/read/publications/pmid-18991533-928a8749.html)
+
+ Music for the Injured Soldier: A Contribution of American Women's Military Bands During World War II (https://doi.org/10.1093/jmt/44.3.282)
+
+ Journal of Music Therapy
+
+ 35 citations
+
+ Read publication ↗ (https://doi.org/10.1093/jmt/44.3.282)Citation details (/informatics/read/publications/src-d2816a086d96-47560273.html)
+
+ Drumming through trauma: Music therapy with post-traumatic soldiers (https://doi.org/10.1016/j.aip.2007.09.002) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2008
+
+ 206 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2007.09.002)Citation details (/informatics/read/publications/doi-2f7b8dd67e1c8bbb-e7fa140c.html)
+
+ A pendulum between trauma and life: Group music therapy with post-traumatized soldiers (https://doi.org/10.1016/j.aip.2012.03.005) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Arts in Psychotherapy · 2012
+
+ 55 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.aip.2012.03.005)Citation details (/informatics/read/publications/doi-0017e1c8036baaa5-8e23700e.html)
+
+ Music Therapy, War Trauma, and Peace: A Singaporean Perspective (https://doi.org/10.15845/voices.v5i3.231) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Voices: A World Forum for Music Therapy · 2005
+
+ 29 citations
+
+ Read publication ↗ (https://doi.org/10.15845/voices.v5i3.231)Citation details (/informatics/read/publications/doi-890fefc8f3be30c0-42acc5d8.html)
+
+ Re-entry: online virtual worlds as a healing space for veterans (https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7238/72380C/Re-entry--online-virtual-worlds-as-a-healing-space/10.1117/12.806121.short?SSO=1)
+
+ The Engineering Reality of Virtual Reality
+
+ 11 citations
+
+ Read publication ↗ (https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7238/72380C/Re-entry--online-virtual-worlds-as-a-healing-space/10.1117/12.806121.short?SSO=1)Citation details (/informatics/read/publications/src-bf0334ee2411-c536fefd.html)
+
+ Distant Thunder: Drumming with Vietnam Veterans (https://doi.org/10.1093/mtp/13.2.110) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Music Therapy Perspectives · 1995
+
+ 28 citations
+
+ Read publication ↗ (https://doi.org/10.1093/mtp/13.2.110)Citation details (/informatics/read/publications/doi-206bca1736dab071-50f1ca61.html)
+
+ Participatory choral music as a means of engagement in a veterans' mental health and addiction treatment setting (https://doi.org/10.1080/17533015.2014.999246) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Arts & Health · 2015
+
+ 13 citations
+
+ Read publication ↗ (https://doi.org/10.1080/17533015.2014.999246)Citation details (/informatics/read/publications/doi-b1734615d2614781-8912de06.html)
+
+← Electromagnetic stimulation and Schumann resonance (/informatics/research/?collection=sound&chapter=4)OXTR, human connection and psychological resources → (/informatics/research/?collection=sound&chapter=6)

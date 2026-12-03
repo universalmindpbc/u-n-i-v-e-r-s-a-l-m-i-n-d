@@ -1,0 +1,37 @@
+Enhancing image security via chaotic maps, Fibonacci, Tribonacci transformations, and DWT diffusion: a robust data encryption approach
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-024-62260-3-692117d6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Enhancing image security via chaotic maps, Fibonacci, Tribonacci transformations, and DWT diffusion: a robust data encryption approach (https://www.nature.com/articles/s41598-024-62260-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2024
+
+ Image-encryption algorithm with numerical tests · 26 citations
+
+ Study summary
+
+The proposed grayscale-image encryption pipeline combines chaotic keys, Fibonacci pixel permutation, Tribonacci transformations, bit-plane operations and wavelet-based diffusion. The paper reports statistical and timing tests.
+
+Entropy, pixel correlation and timing tests do not alone establish cryptographic security. The multi-component pipeline also prevents attributing its reported performance solely to Fibonacci transforms.
+
+ Study methods and measurements
+
+Evidence
+
+Image-encryption algorithm with numerical tests
+
+Measurement
+
+Grayscale-image encryption benchmarks
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Image-encryption algorithm with numerical tests. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-024-62260-3)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-024-62260-3)Citation details (/informatics/read/publications/nature-fibonacci-s41598-024-62260-3-692117d6.html)

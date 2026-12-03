@@ -1,0 +1,65 @@
+A randomized controlled trial of Koru: a mindfulness program for college students and other emerging adults.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-24499130-b02ba181.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A randomized controlled trial of Koru: a mindfulness program for college students and other emerging adults. (https://doi.org/10.1080/07448481.2014.887571) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of American college health : J of ACH · 2014
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Stress d=0.45, sleep problems d=0.52 and self-compassion d=0.75 favoured Koru.
+
+Mostly graduate students, broad age range, inactive comparator and short follow-up.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+A short skills-course format is relevant to academy design, but this is not a direct 16–24-only sample.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-24499130. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Four Koru mindfulness classes versus waitlist
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+90 randomised; 74 post-survey respondents
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-24499130
+
+A short skills-course format is relevant to academy design, but this is not a direct 16–24-only sample. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised waitlist-controlled trial
+
+Masking: Blocked computer randomisation; analysts masked, participants/instructors know allocation.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24499130/) · Study source 2 ↗ (https://doi.org/10.1080/07448481.2014.887571) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4016159/) · Study source 4 ↗ (https://api.crossref.org/works/10.1080%2F07448481.2014.887571) · Study source 5 ↗ (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4016159&retmode=xml)
+
+ Read publication ↗ (https://doi.org/10.1080/07448481.2014.887571)Citation details (/informatics/read/publications/youth-pmid-24499130-b02ba181.html)

@@ -1,0 +1,67 @@
+Future Proofing Study: a cluster randomised controlled trial evaluating the effectiveness of a universal school-based cognitive-behavioural programme for adolescent depression.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-40086808-909c7a45.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Future Proofing Study: a cluster randomised controlled trial evaluating the effectiveness of a universal school-based cognitive-behavioural programme for adolescent depression. (https://doi.org/10.1136/bmjment-2024-301426) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMJ mental health · 2025
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+No depression difference at 12 months: −0.05 (95% CI −0.36 to 0.23); no secondary anxiety/distress/insomnia benefit. Completion 22%.
+
+Implementation and engagement variable; pandemic school withdrawals; younger age. Null effectiveness is still relevant when planning scale-up.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Demonstrate implementation and actual benefit before expanding a digital programme; availability is not effectiveness.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-40086808. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+School-delivered SPARX digital CBT; 12-month primary endpoint
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+6,388 baseline students; 134 participating schools
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40086808
+
+Demonstrate implementation and actual benefit before expanding a digital programme; availability is not effectiveness. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Large single-blind cluster-randomised controlled trial
+
+Masking: Stratified computer school allocation; investigators/statistician masked, schools could infer condition.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40086808/) · Study source 2 ↗ (https://doi.org/10.1136/bmjment-2024-301426) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11927416/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11927416/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1136%2Fbmjment-2024-301426)
+
+ Read publication ↗ (https://doi.org/10.1136/bmjment-2024-301426)Citation details (/informatics/read/publications/youth-pmid-40086808-909c7a45.html)

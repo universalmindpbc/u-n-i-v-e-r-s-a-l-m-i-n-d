@@ -1,0 +1,65 @@
+Clinical and Cost-Effectiveness of Eye Movement Desensitisation and Reprocessing for Post-Traumatic Stress Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41340540-2aebfe07.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Clinical and Cost-Effectiveness of Eye Movement Desensitisation and Reprocessing for Post-Traumatic Stress Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. (https://doi.org/10.1002/cpp.70186) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Clinical psychology & psychotherapy · 2025
+
+ Systematic review / meta-analysis · 1 citation
+
+ Study summary
+
+Pooled PTSD symptom effects favoured EMDR over waiting/usual care (SMD 1.57, 95% credible interval 0.07–3.21). Two direct comparisons did not establish superiority over trauma-focused CBT. Economic evidence was sparse.
+
+All clinical studies were judged moderate or high risk of bias; wide uncertainty and little long-term evidence. Reviews and their included trials are not independent corroborating samples.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports access to established trauma-focused clinical options and an explicit evidence-gap agenda, not a guaranteed lab outcome.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41340540. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+EMDR for pediatric PTSD versus inactive or active comparators; six database searches through September 2023.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+Eight clinical RCTs, 794 participants, and one economic study.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41340540
+
+Supports access to established trauma-focused clinical options and an explicit evidence-gap agenda, not a guaranteed lab outcome. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review-meta-analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41340540/) · Study source 2 ↗ (https://doi.org/10.1002/cpp.70186) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12676259/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12676259/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1002%2Fcpp.70186)
+
+ Read publication ↗ (https://doi.org/10.1002/cpp.70186)Citation details (/informatics/read/publications/pmid-41340540-2aebfe07.html)

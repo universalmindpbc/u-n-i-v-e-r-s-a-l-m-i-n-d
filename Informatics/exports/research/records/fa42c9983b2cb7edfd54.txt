@@ -1,0 +1,27 @@
+Inaccuracies in plasma oxytocin extraction and enzyme immunoassay techniques
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37360277-fa42c998.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Inaccuracies in plasma oxytocin extraction and enzyme immunoassay techniques (https://doi.org/10.1016/j.cpnec.2023.100188) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Comprehensive psychoneuroendocrinology · 2023
+
+ Oxytocin extraction and enzyme-immunoassay validation experiments
+
+ Study summary
+
+Extraction procedures produced substantial and variable analyte loss. The investigators evaluated a particular non-extracted assay approach, illustrating that analytical validity depends on the complete method.
+
+The result does not validate all commercial assays or justify a universal extraction rule. Recovery, specificity, dilution behaviour, precision and matrix effects need evaluation for the selected platform. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Oxytocin extraction and enzyme-immunoassay validation experiments
+
+Context or methods; not direct OXTR anti-inflammatory efficacy evidence
+
+ Read publication ↗ (https://doi.org/10.1016/j.cpnec.2023.100188)Citation details (/informatics/read/publications/pmid-37360277-fa42c998.html)

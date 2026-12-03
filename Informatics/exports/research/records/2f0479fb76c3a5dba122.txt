@@ -1,0 +1,65 @@
+The use of co-design with young people for digital mental health support development: A systematic review.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-40521225-2f0479fb.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The use of co-design with young people for digital mental health support development: A systematic review. (https://doi.org/10.1016/j.invent.2025.100835) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Internet interventions · 2025
+
+ Review / synthesis
+
+ Study summary
+
+Youth involvement and terminology varied; power dynamics and reporting were often inadequate.
+
+Methods/reporting synthesis rather than an effectiveness trial; no paper met all ten reporting criteria.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Give young people defined decision rights, accessible participation and feedback on how their input changes the lab and portal.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40521225. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+30 papers
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40521225
+
+Give young people defined decision rights, accessible participation and feedback on how their input changes the lab and portal. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review of co-design methods
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40521225/) · Study source 2 ↗ (https://doi.org/10.1016/j.invent.2025.100835) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12163163/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12163163/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.invent.2025.100835)
+
+ Read publication ↗ (https://doi.org/10.1016/j.invent.2025.100835)Citation details (/informatics/read/publications/youth-pmid-40521225-2f0479fb.html)

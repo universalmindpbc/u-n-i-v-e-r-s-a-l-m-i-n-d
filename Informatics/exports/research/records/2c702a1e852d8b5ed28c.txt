@@ -1,0 +1,59 @@
+Evaluation of an integrated intervention to reduce psychological distress and intimate partner violence in refugees: Results from the Nguvu cluster randomized feasibility trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-34143803-2c702a1e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Evaluation of an integrated intervention to reduce psychological distress and intimate partner violence in refugees: Results from the Nguvu cluster randomized feasibility trial. (https://doi.org/10.1371/journal.pone.0252982) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+PloS one · 2021
+
+ Cluster randomized feasibility trial with recruitment after cluster allocation
+
+ Study summary
+
+Nguvu was feasible for some refugee women, but the adjusted randomized comparison does not clearly establish psychological or IPV benefit. Severe IPV predicted lower completion; an exploratory subgroup showed higher subsequent IPV. No long-term durability was tested.
+
+Under-recruitment, baseline imbalances, recruitment after cluster assignment, unmasked self-report, vulnerable assessor masking, complete-case analysis and severity-related intervention dropout limit causal inference. Table 1 reverses the narrative cluster-arm counts; all 43 clusters and individual 158/153 totals are retained.
+
+ Study methods and measurements
+
+Evidence
+
+Cluster randomized feasibility trial with recruitment after cluster allocation
+
+Intervention
+
+Nguvu integrates shortened cognitive processing therapy with advocacy counselling, adapted for refugee women. One individual plus seven weekly group sessions; groups 6–13, facilitated in pairs. Mean 5.4/8 attended; 92/158 (58.2%)completed≥6, 47/158 all 8, 13/158 none.
+
+Comparison
+
+Information about existing protection/mental-health services and usual humanitarian case management/referrals; Nguvu participants could also access these services.
+
+Participants
+
+43 groups randomized before individual recruitment; 311 enrolled women assigned 158 Nguvu/153 usual care. Follow-up 275 (143/132); adjusted main model 272 and completer analysis 219. Target 400 was not achieved. Narrative and Table 1 reverse cluster-arm counts; retain 43 total and flag discrepancy.
+
+Measurement
+
+Psychological distress: depression, anxiety, PTSD; Psychological, physical and sexual IPV frequency; Functional impairment; Exploratory high-baseline-IPV subgroup; PTSD among intervention completers
+
+Timing
+
+Nine weeks after enrollment, approximately one week after intervention; Nine weeks
+
+Trial
+
+ISRCTN65771265
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Independent investigator used unrestricted Stata 14 random sequence to allocate all 43 women’s groups simultaneously, then recruited individual women by cluster assignment. Narrative says 21 Nguvu/22 usual-care clusters; Table 1 labels the reverse. Individual allocations 158/153 are consistent.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34143803%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pone.0252982) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8213126/fullTextXML)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0252982)Citation details (/informatics/read/publications/dv-adult-therapy-34143803-2c702a1e.html)

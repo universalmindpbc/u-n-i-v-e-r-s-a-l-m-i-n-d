@@ -1,0 +1,37 @@
+Universality and quantum criticality in quasiperiodic spin chains
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41467-020-15760-5-e43c1c0a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Universality and quantum criticality in quasiperiodic spin chains (https://www.nature.com/articles/s41467-020-15760-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2020
+
+ Renormalization-group theory and numerical modelling · 50 citations
+
+ Study summary
+
+Real-space renormalization maps broad classes of quasiperiodic spin-chain modulations to discrete self-similar sequences. The Heisenberg-chain fixed-point sequence follows Fibonacci deflation rules.
+
+The conclusions depend on the studied one-dimensional models and renormalization assumptions. They do not constitute experimental evidence for an arbitrary material or biological system.
+
+ Study methods and measurements
+
+Evidence
+
+Renormalization-group theory and numerical modelling
+
+Measurement
+
+Heisenberg, Ising and Potts chains; phenomenological localization model
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Renormalization-group theory and numerical modelling. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-020-15760-5)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-020-15760-5)Citation details (/informatics/read/publications/nature-fibonacci-s41467-020-15760-5-e43c1c0a.html)

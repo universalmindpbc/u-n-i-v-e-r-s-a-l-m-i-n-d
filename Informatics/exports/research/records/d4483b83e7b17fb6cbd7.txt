@@ -1,0 +1,55 @@
+Randomized clinical trial examining the incremental efficacy of a 90-minute motivational alcohol intervention as an adjunct to standard batterer intervention for men.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-23414253-d4483b83.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Randomized clinical trial examining the incremental efficacy of a 90-minute motivational alcohol intervention as an adjunct to standard batterer intervention for men. (https://doi.org/10.1111/add.12142) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Addiction (Abingdon, England) · 2013
+
+ Randomized controlled trial
+
+ Study summary
+
+The primary physical-IPV outcome did not differ. Early alcohol and some secondary violence benefits faded by 12 months.
+
+Secondary short-term findings should not replace the null primary physical-IPV result. Follow-up fell from 95% at three months to 82% at 12 months.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Standard batterer programme plus brief motivational alcohol intervention 40-hour standard programme plus 90-minute alcohol intervention
+
+Comparison
+
+40-hour standard batterer programme alone
+
+Participants
+
+252 men randomized
+
+Measurement
+
+Any physical IPV frequency; Drinks per drinking day
+
+Timing
+
+3, 6 and 12 months; 3 months
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. Secondary short-term findings should not replace the null primary physical-IPV result. Follow-up fell from 95% at three months to 82% at 12 months.
+
+Study design and blinding
+
+Methods state 252 men randomized to standard programme alone or programme plus brief alcohol intervention.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/23414253) · Study source 2 ↗ (https://api.crossref.org/works/10.1111%2Fadd.12142)
+
+ Read publication ↗ (https://doi.org/10.1111/add.12142)Citation details (/informatics/read/publications/dv-reviews-23414253-d4483b83.html)

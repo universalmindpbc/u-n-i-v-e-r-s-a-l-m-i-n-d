@@ -1,0 +1,19 @@
+Developmental light deprivation transiently reduces the expression of vGluT2 and GluN2B in the rat ventral suprachiasmatic nucleus
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36085433-3d33c302.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Developmental light deprivation transiently reduces the expression of vGluT2 and GluN2B in the rat ventral suprachiasmatic nucleus (https://pubmed.ncbi.nlm.nih.gov/36085433/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Synapse (New York, N.Y.) · 2023
+
+ Developmental light-deprivation experiment in rats
+
+ Study summary
+
+Constant-darkness rearing transiently reduced vGluT2 and GluN2B expression in the ventral suprachiasmatic nucleus; the differences were compensated at later stages.
+
+Developmental protein expression in rats is not direct evidence of human GRIN2B transcription or an adult visual therapy effect.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/36085433/)Citation details (/informatics/read/publications/pmid-36085433-3d33c302.html)

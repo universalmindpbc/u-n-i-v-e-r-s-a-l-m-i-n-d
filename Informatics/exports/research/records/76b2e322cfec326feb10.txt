@@ -1,0 +1,67 @@
+A national evaluation of a multi-modal, blended, digital intervention integrated within Australian youth mental health services.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-39260824-76b2e322.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A national evaluation of a multi-modal, blended, digital intervention integrated within Australian youth mental health services. (https://doi.org/10.1111/acps.13751) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Acta psychiatrica Scandinavica · 2025
+
+ Observational study
+
+ Study summary
+
+Pre/post depression/anxiety improvement d=.41; 40.1% used platform for at least 12 weeks; 93% of satisfaction respondents recommended it.
+
+No control and 51% missing follow-up among baseline respondents; cannot attribute change to MOST. Referral, user and responder denominators differ; sample discrepancy retained.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Bridge waiting, active care and discharge while monitoring reach and retention; clinical/peer/vocational workforce is integral.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen · headspace services. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-39260824. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Observational study
+
+Intervention
+
+MOST integrated with youth services over first 32 months; 12-week outcomes
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+13,792 referred; body reports 5,709 users with research consent, abstract 5,702; 262 clinics
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39260824
+
+Bridge waiting, active care and discharge while monitoring reach and retention; clinical/peer/vocational workforce is integral. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Uncontrolled national real-world service evaluation
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39260824/) · Study source 2 ↗ (https://doi.org/10.1111/acps.13751) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11787918/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11787918/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Facps.13751)
+
+ Read publication ↗ (https://doi.org/10.1111/acps.13751)Citation details (/informatics/read/publications/youth-pmid-39260824-76b2e322.html)

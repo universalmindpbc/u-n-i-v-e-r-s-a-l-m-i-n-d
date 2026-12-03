@@ -1,0 +1,37 @@
+Using biofeedback while immersed in a stressful videogame increases the effectiveness of stress management skills in soldiers
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-22558370-160d8a0f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Using biofeedback while immersed in a stressful videogame increases the effectiveness of stress management skills in soldiers (https://doi.org/10.1371/journal.pone.0036169) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ PLoS ONE · 2012
+
+ Randomised controlled study
+
+ Study summary
+
+Forty-one soldiers underwent a stress simulation with or without extra tactical-breathing practice in a biofeedback game. Stereoscopic screen training was associated with lower stress during a later simulated ambush.
+
+The soldiers’ game combined heart rate and skin conductance. The coach adjusted each signal’s weight in the stress feedback.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart rate / heartbeat · Skin conductance · Derived score
+
+The soldiers’ game combined heart rate and skin conductance. The coach adjusted each signal’s weight in the stress feedback.
+
+Study design and blinding
+
+The 41 soldiers were randomly assigned to refresher training alone or additional practice in an immersive game with biofeedback.
+
+Study source 1 ↗ (https://doi.org/10.1371/journal.pone.0036169)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0036169)Citation details (/informatics/read/publications/pmid-22558370-160d8a0f.html)

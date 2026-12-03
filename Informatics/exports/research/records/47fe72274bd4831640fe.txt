@@ -1,0 +1,65 @@
+Digital Mental Health Interventions for the Prevention and Treatment of Social Anxiety Disorder in Children, Adolescents, and Young Adults: Systematic Review and Meta-Analysis of Randomized Controlled Trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-40504611-47fe7227.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Digital Mental Health Interventions for the Prevention and Treatment of Social Anxiety Disorder in Children, Adolescents, and Young Adults: Systematic Review and Meta-Analysis of Randomized Controlled Trials. (https://doi.org/10.2196/67067) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2025
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Digital social-anxiety interventions showed a moderate pooled effect, especially versus waitlist; guided and disorder-specific subgroups had larger estimates.
+
+Only three studies rated low risk of bias, heterogeneity and variable adherence. Cross-study guidance comparisons are not randomized proof that guidance causes superior outcomes.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Offer accessible, supported routes into evidence-based treatment; general lab participation is not social-anxiety therapy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40504611. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+22 studies, 21 pooled
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40504611
+
+Offer accessible, supported routes into evidence-based treatment; general lab participation is not social-anxiety therapy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40504611/) · Study source 2 ↗ (https://doi.org/10.2196/67067) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12203032/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12203032/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F67067)
+
+ Read publication ↗ (https://doi.org/10.2196/67067)Citation details (/informatics/read/publications/youth-pmid-40504611-47fe7227.html)

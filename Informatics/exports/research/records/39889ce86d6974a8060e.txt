@@ -1,0 +1,59 @@
+Interpersonal psychotherapy delivered by nonspecialists for depression and posttraumatic stress disorder among Kenyan HIV-positive women affected by gender-based violence: Randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-33428625-39889ce8.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Interpersonal psychotherapy delivered by nonspecialists for depression and posttraumatic stress disorder among Kenyan HIV-positive women affected by gender-based violence: Randomized controlled trial. (https://doi.org/10.1371/journal.pmed.1003468) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+PLoS medicine · 2021
+
+ Randomized controlled trial
+
+ Study summary
+
+At three months, IPT reduced odds of major depression and PTSD in the mixed-GBV cohort. Partnered-subgroup IPV findings were exploratory and vulnerable to attrition/relationship-status changes.
+
+Sequence visible to coordinator; differential attrition and mixed GBV exposure. Later follow-up lacks an untreated comparison and cannot establish persistent comparative benefit.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Interpersonal psychotherapy integrated with HIV care. Twelve weekly individual sessions of approximately one hour.
+
+Comparison
+
+Waitlist plus usual clinic/social resources; waitlist received IPT after the three-month comparison.
+
+Participants
+
+256 randomized and included in longitudinal models; partnered baseline subgroup105 (56 IPT,49 control), with changing denominators later.
+
+Measurement
+
+Major depression diagnosis; PTSD diagnosis; Physical IPV among partnered participants; Absenteeism
+
+Timing
+
+Three months
+
+Trial
+
+NCT02320799
+
+Psychological intervention with explicitly reported domestic/IPV exposure; mixed-cohort transfer is qualified where applicable. See population and limitations; not a population-wide recommendation.
+
+Study design and blinding
+
+Excel-generated random color sequence in blocks of ten; coordinator assigned next color after baseline, with the next allocation visible.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/33428625) · Study source 2 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7799784/fullTextXML) · Study source 3 ↗ (https://api.crossref.org/works/10.1371/journal.pmed.1003468)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmed.1003468)Citation details (/informatics/read/publications/dv-adult-therapy-33428625-39889ce8.html)

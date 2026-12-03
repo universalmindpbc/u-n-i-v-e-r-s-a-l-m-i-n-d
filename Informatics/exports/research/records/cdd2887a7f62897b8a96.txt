@@ -1,0 +1,37 @@
+Fast and simple high-capacity quantum cryptography with error detection
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-srep46302-cdd2887a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Fast and simple high-capacity quantum cryptography with error detection (https://www.nature.com/articles/srep46302) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2017
+
+ Theoretical quantum-cryptography algorithm · 4 citations
+
+ Study summary
+
+Fibonacci- and Lucas-valued orbital-angular-momentum states supply inputs to recursive matrix-based coding. The paper proposes matrix operations for high-capacity key use and error detection.
+
+Claims depend on the stated protocol assumptions. A proposal and analytical examples do not establish a production-ready cryptosystem, end-to-end hardware performance, or independent cryptanalytic validation.
+
+ Study methods and measurements
+
+Evidence
+
+Theoretical quantum-cryptography algorithm
+
+Measurement
+
+Recursive Fibonacci and Lucas matrices; protocol analysis
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Theoretical quantum-cryptography algorithm. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep46302)
+
+ Read publication ↗ (https://www.nature.com/articles/srep46302)Citation details (/informatics/read/publications/nature-fibonacci-srep46302-cdd2887a.html)

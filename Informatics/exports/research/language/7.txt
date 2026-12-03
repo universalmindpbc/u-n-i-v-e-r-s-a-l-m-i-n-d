@@ -1,0 +1,1141 @@
+Sub-audible mantra & masked-language processing
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/language/7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Language · CHAPTER 07
+
+Sub-audible mantra & masked-language processing
+
+38 sources · 35 research publications · 3 background references
+
+Controlled speech-priming, cortical recording and EEG studies show how acoustic cues can reach word recognition and, under some conditions, meaning through masking. The strongest, most relevant studies lead this chapter. Supporting sources explain the mechanisms that make a psychological or physiological response to externally delivered language a testable possibility.
+
+Sub-audible mantra here means an external spoken recording mixed beneath music, with words difficult or impossible to consciously distinguish. Silent mental mantra means actively repeating a phrase internally. The index identifies what each study contributes to the rationale for I AM and where the evidence leaves an open question.
+
+Complete source register · JSON ↓ (library-data/masked-language-expansion.json)Source index · CSV ↓ (library-data/masked-language-register.csv)
+
+Mechanisms, terminology and research priorities
+
+From sound to a possible response
+
+Acoustic encodingAuditory pathways represent surviving features of a masked voice.
+
+Word recognitionLearned language patterns help match incomplete cues to words.
+
+Meaning and associationContext, familiarity and personal significance may shape further processing.
+
+Psychological or physiological responseA downstream effect is a separate hypothesis to measure.
+
+These steps are supported at different levels and in different experiments; the complete chain has not been established for an I AM mantra recording.
+
+Editorial order combines relevance, controls, awareness testing and converging measurements. It is separate from the library’s study-design Trust Factor and is not a formal certainty score.
+
+Masked describes competing sound. Unattended describes attention directed elsewhere. Subliminal requires a defined awareness test; inability to repeat a phrase alone does not establish zero awareness. Sub-audible is the delivery label used here, not a universal decibel threshold or ultrasonic signal.
+
+A future I AM study can compare the same music with familiar mantra, unfamiliar or neutral speech, and no speech. Calibrate each listener’s detectability and word identification, conceal track assignment from participants and assessors where feasible, and register the main outcomes in advance. EEG can test tracking and lexical responses; ECG-derived HRV needs concurrent respiration; self-report can assess psychological change. Molecular sampling is a later exploratory endpoint with its own controls.
+
+Speech-processing research during anaesthesia remains a separate strand for investigating how language representations persist when conscious access changes. Guided meditation also introduces longer sentences and instructions, so comprehension across time needs its own test.
+
+Start here · strongest relevant mechanisms
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+Controlled speech-priming, cortical recording and EEG studies establish complementary steps in processing speech through masking. Read these together: sensory tracking, lexical access and meaning are related but distinct.
+
+ Cerebral bases of subliminal speech priming (https://pubmed.ncbi.nlm.nih.gov/19715763/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Direct evidence that lexical processing can occur without reportable word identification.
+
+NeuroImage · 2010
+
+ Behavioural priming and fMRI; 16 participants
+
+ Study summary
+
+Masked, compressed spoken words influenced subsequent word processing. Repetition-related responses in temporal and insular regions occurred with prime identification near chance.
+
+Short, tightly controlled primes; repetition suppression indexes altered processing, not a measured emotional or therapeutic response.
+
+ Study methods and measurements
+
+Evidence
+
+Behavioural priming and fMRI; 16 participants
+
+Direct evidence that lexical processing can occur without reportable word identification.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19715763/)Citation details (/informatics/read/publications/pmid-19715763-cd7f5560.html)
+
+ Subliminal speech priming (https://pubmed.ncbi.nlm.nih.gov/16102064/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Establishes a behavioural route from a masked acoustic signal to word-level representations.
+
+Psychological Science · 2005
+
+ Controlled experiments with compressed and masked speech
+
+ Study summary
+
+Masked speech produced repetition priming, including effects across different voices. Evidence for semantic overlap was more limited.
+
+Word identity, phonological processing and sentence meaning are distinct levels of processing.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled experiments with compressed and masked speech
+
+Establishes a behavioural route from a masked acoustic signal to word-level representations.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/16102064/)Citation details (/informatics/read/publications/pmid-16102064-e0c44605.html)
+
+ The effects of speech masking on neural tracking of acoustic and semantic features of natural speech (https://pubmed.ncbi.nlm.nih.gov/37169066/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Shows how speech meaning and timing can remain represented when competing sound obscures speech.
+
+Neuropsychologia · 2023
+
+ EEG during stories presented with competing speech
+
+ Study summary
+
+Acoustic and semantic tracking changed differently with masking. Semantic tracking remained measurable across several masking levels and weakened under the most severe masking.
+
+Participants attended to the stories; partially intelligible speech is distinct from objectively undetectable speech.
+
+ Study methods and measurements
+
+Evidence
+
+EEG during stories presented with competing speech
+
+Shows how speech meaning and timing can remain represented when competing sound obscures speech.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/37169066/)Citation details (/informatics/read/publications/pmid-37169066-da62d778.html)
+
+ Perceptual restoration of masked speech in human cortex (https://www.nature.com/articles/ncomms13619) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Demonstrates reconstruction of missing speech information using surviving acoustic cues and expectations.
+
+Nature Communications · 2016
+
+ Intracranial cortical recordings; five participants
+
+ Study summary
+
+Neural responses reflected the speech sounds listeners perceived when noise replaced parts of words. Context and prior neural activity helped explain restoration.
+
+The experiment replaced parts of speech; it did not remove all acoustic information from an entire message.
+
+ Study methods and measurements
+
+Evidence
+
+Intracranial cortical recordings; five participants
+
+Demonstrates reconstruction of missing speech information using surviving acoustic cues and expectations.
+
+ Read publication ↗ (https://www.nature.com/articles/ncomms13619)Citation details (/informatics/read/publications/masked-language-leonard2016-7e3a824e.html)
+
+ Enhanced neural speech tracking through noise indicates stochastic resonance in humans (https://elifesciences.org/articles/100830) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Converging experimental evidence
+
+Function in the rationale: Identifies a testable mechanism through which some noise conditions enhance early speech tracking.
+
+eLife · 2025
+
+ Five EEG experiments; peer-reviewed version of record
+
+ Study summary
+
+Minimal background noise enhanced neural tracking of speech amplitude onsets across a series of experiments.
+
+Speech remained intelligible and louder than the added noise. The result depends on signal-to-noise conditions and does not establish a universal mixing level.
+
+ Study methods and measurements
+
+Evidence
+
+Five EEG experiments; peer-reviewed version of record
+
+Identifies a testable mechanism through which some noise conditions enhance early speech tracking.
+
+ Read publication ↗ (https://elifesciences.org/articles/100830)Citation details (/informatics/read/publications/masked-language-herrmann2025-c23a506d.html)
+
+Supporting mechanisms · attention, meaning and familiarity
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+7 sources
+
+These sources extend the mechanism map. Each distinguishes auditory masking, inattention and cross-modal evidence.
+
+Auditory neural tracking and lexical processing of speech in noise: Masker type, spatial location, and language experience Paper Trust Factor: 1 of 3 · peer-reviewed publicationJournal of the Acoustical Society of America · 2020 · Controlled mechanistic evidenceExplains why masking, listening conditions and learned language knowledge alter speech extraction.
+
+ Auditory neural tracking and lexical processing of speech in noise: Masker type, spatial location, and language experience (https://pubmed.ncbi.nlm.nih.gov/32752786/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Explains why masking, listening conditions and learned language knowledge alter speech extraction.
+
+Journal of the Acoustical Society of America · 2020
+
+ EEG; speech-in-noise experiments
+
+ Study summary
+
+Masker type, spatial separation and language experience influenced neural tracking and lexical processing of attended speech.
+
+The task involved attended sentences; it does not establish full comprehension at every masking level.
+
+ Study methods and measurements
+
+Evidence
+
+EEG; speech-in-noise experiments
+
+Explains why masking, listening conditions and learned language knowledge alter speech extraction.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/32752786/)Citation details (/informatics/read/publications/pmid-32752786-e128df28.html)
+
+Neural Correlates of Auditory Perceptual Awareness under Informational Masking Paper Trust Factor: 1 of 3 · peer-reviewed publicationPLOS Biology · 2008 · Controlled mechanistic evidenceSeparates sensory encoding from conscious access, a foundation for studying masked-language processing.
+
+ Neural Correlates of Auditory Perceptual Awareness under Informational Masking (https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060138) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated auditory mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Separates sensory encoding from conscious access, a foundation for studying masked-language processing.
+
+PLOS Biology · 2008
+
+ MEG; detected and undetected tones in competing sounds
+
+ Study summary
+
+Early auditory responses persisted for undetected tones, while later activity tracked perceptual awareness.
+
+Tone detection establishes an auditory processing principle; linguistic decoding requires additional evidence.
+
+ Study methods and measurements
+
+Evidence
+
+MEG; detected and undetected tones in competing sounds
+
+Separates sensory encoding from conscious access, a foundation for studying masked-language processing.
+
+ Read publication ↗ (https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060138)Citation details (/informatics/read/publications/masked-language-gutschalk2008-37c13e3b.html)
+
+Neural markers of speech processing during inattentional deafness Paper Trust Factor: 1 of 3 · peer-reviewed publicationCortex · 2025 · Controlled mechanistic evidenceSupports lexical processing outside focal attention and motivates tests during music listening.
+
+ Neural markers of speech processing during inattentional deafness (https://pubmed.ncbi.nlm.nih.gov/41253014/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated lexical mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Supports lexical processing outside focal attention and motivates tests during music listening.
+
+Cortex · 2025
+
+ Two preregistered EEG experiments; 67 participants
+
+ Study summary
+
+Neural differences between words and pseudowords remained measurable when attention was occupied and participants failed to notice the speech.
+
+Inattention and acoustic masking are different routes to reduced awareness. Task relevance affected processing.
+
+ Study methods and measurements
+
+Evidence
+
+Two preregistered EEG experiments; 67 participants
+
+Supports lexical processing outside focal attention and motivates tests during music listening.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/41253014/)Citation details (/informatics/read/publications/pmid-41253014-2d03e1aa.html)
+
+Neurophysiological Evidence for Semantic Processing of Irrelevant Speech and Own-Name Detection in a Virtual Café Paper Trust Factor: 1 of 3 · peer-reviewed publicationJournal of Neuroscience · 2023 · Controlled mechanistic evidenceConnects unattended language, personal relevance and physiological measures.
+
+ Neurophysiological Evidence for Semantic Processing of Irrelevant Speech and Own-Name Detection in a Virtual Café (https://pmc.ncbi.nlm.nih.gov/articles/PMC10324990/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated semantic and salience mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Connects unattended language, personal relevance and physiological measures.
+
+Journal of Neuroscience · 2023
+
+ EEG and skin conductance; 50 recruited participants
+
+ Study summary
+
+Unattended café speech elicited responses related to semantic violations and personally significant own-name information.
+
+Irrelevant speech was audible; own-name effects do not establish an effect for every familiar phrase.
+
+ Study methods and measurements
+
+Evidence
+
+EEG and skin conductance; 50 recruited participants
+
+Connects unattended language, personal relevance and physiological measures.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10324990/)Citation details (/informatics/read/publications/pmid-37336758-2a935ad8.html)
+
+Exposure to subliminal arousing stimuli induces robust activation in the amygdala, hippocampus, anterior cingulate, insular cortex and primary visual cortex: a systematic meta-analysis of fMRI studies Paper Trust Factor: 1 of 3 · peer-reviewed publicationNeuroImage · 2012 · Evidence synthesis; indirect modalityProvides a general bridge between reduced awareness and emotion-related neural responses.
+
+ Exposure to subliminal arousing stimuli induces robust activation in the amygdala, hippocampus, anterior cingulate, insular cortex and primary visual cortex: a systematic meta-analysis of fMRI studies (https://pubmed.ncbi.nlm.nih.gov/22001789/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated emotional mechanism · Evidence synthesis; indirect modality
+
+Function in the rationale: Provides a general bridge between reduced awareness and emotion-related neural responses.
+
+NeuroImage · 2012
+
+ Systematic meta-analysis of fMRI studies
+
+ Study summary
+
+Subliminal emotional stimuli recruited networks involved in salience and emotion; evidence differed by stimulus type, with prominent facial-stimulus findings.
+
+Much of this literature is visual. Its contribution is a cross-modal hypothesis about emotional processing.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic meta-analysis of fMRI studies
+
+Provides a general bridge between reduced awareness and emotion-related neural responses.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22001789/)Citation details (/informatics/read/publications/pmid-22001789-58fff819.html)
+
+Task-induced attention load guides and gates unconscious semantic interference Paper Trust Factor: 1 of 3 · peer-reviewed publicationNature Communications · 2020 · Controlled mechanistic evidenceHelps formulate when limited attention may permit or constrain implicit meaning processing.
+
+ Task-induced attention load guides and gates unconscious semantic interference (https://www.nature.com/articles/s41467-020-15439-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated attention mechanism · Controlled mechanistic evidence
+
+Function in the rationale: Helps formulate when limited attention may permit or constrain implicit meaning processing.
+
+Nature Communications · 2020
+
+ Controlled visual masking experiments
+
+ Study summary
+
+Attentional load modulated unconscious semantic interference.
+
+Visual-word experiments; transfer to auditory music masking remains a research question.
+
+ Study methods and measurements
+
+Evidence
+
+Controlled visual masking experiments
+
+Helps formulate when limited attention may permit or constrain implicit meaning processing.
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-020-15439-x)Citation details (/informatics/read/publications/masked-language-hung2020-9d05084b.html)
+
+The effect of speech masking on the human subcortical response to continuous speech Paper Trust Factor: 1 of 3 · peer-reviewed publicationeNeuro · 2025 · Controlled electrophysiological evidenceExtends the evidence map to early auditory encoding and signal degradation.
+
+ The effect of speech masking on the human subcortical response to continuous speech (https://pubmed.ncbi.nlm.nih.gov/40127932/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated auditory mechanism · Controlled electrophysiological evidence
+
+Function in the rationale: Extends the evidence map to early auditory encoding and signal degradation.
+
+eNeuro · 2025
+
+ Auditory brainstem responses to competing speech; 25 participants
+
+ Study summary
+
+Brainstem responses to individual speech streams remained measurable in mixtures. More competing talkers reduced response amplitude and increased latency.
+
+Published in 2025 after the indexed preprint. Brainstem encoding is an early processing stage, distinct from understanding meaning.
+
+ Study methods and measurements
+
+Evidence
+
+Auditory brainstem responses to competing speech; 25 participants
+
+Extends the evidence map to early auditory encoding and signal degradation.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/40127932/)Citation details (/informatics/read/publications/pmid-40127932-3dcefa18.html)
+
+Speech under anaesthesia · language and physiological outcomes
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+3 sources
+
+Retained as a distinct research strand: reduced consciousness offers another way to investigate language processing and later responses to externally delivered audio.
+
+Effect of therapeutic suggestions during general anaesthesia on postoperative pain and opioid use: multicentre randomised controlled trial Paper Trust Factor: 3 of 3 · verified double-blind studyBMJ · 2020 · Multicentre double-blind RCTHigh-quality clinical evidence that externally delivered audio during an unconscious state may influence later physiological or behavioural outcomes.
+
+ Effect of therapeutic suggestions during general anaesthesia on postoperative pain and opioid use: multicentre randomised controlled trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Associated clinical evidence · Multicentre double-blind RCT
+
+Function in the rationale: High-quality clinical evidence that externally delivered audio during an unconscious state may influence later physiological or behavioural outcomes.
+
+BMJ · 2020
+
+ Multicentre double-blind randomized controlled trial; 385 analysed
+
+ Study summary
+
+Music with therapeutic suggestions during general anaesthesia reduced postoperative opioid use relative to a blank recording. Median morphine-equivalent use was 4.0 versus 5.3 mg.
+
+The intervention combined music and suggestions. Anaesthesia differs from awake masking, and the design does not isolate the spoken component.
+
+ Study methods and measurements
+
+Evidence
+
+Multicentre double-blind randomized controlled trial; 385 analysed
+
+High-quality clinical evidence that externally delivered audio during an unconscious state may influence later physiological or behavioural outcomes.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/)Citation details (/informatics/read/publications/pmid-33303476-c8e17bf8.html)
+
+Efficacy of therapeutic suggestions under general anesthesia: a systematic review and meta-analysis of randomized controlled trials Paper Trust Factor: 1 of 3 · peer-reviewed publicationBMC Anesthesiology · 2016 · Systematic review of randomized trialsPlaces anaesthesia audio studies in a larger evidence base and identifies outcomes with stronger or weaker signals.
+
+ Efficacy of therapeutic suggestions under general anesthesia: a systematic review and meta-analysis of randomized controlled trials (https://pmc.ncbi.nlm.nih.gov/articles/PMC5178078/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated clinical synthesis · Systematic review of randomized trials
+
+Function in the rationale: Places anaesthesia audio studies in a larger evidence base and identifies outcomes with stronger or weaker signals.
+
+BMC Anesthesiology · 2016
+
+ Systematic review and meta-analysis; 32 randomized trials, 2,102 patients
+
+ Study summary
+
+Pooled results found small effects for medication use and recovery, with little or no overall effect for pain and distress.
+
+Trials varied in interventions and methods. A review of trials is not itself a double-blind trial.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review and meta-analysis; 32 randomized trials, 2,102 patients
+
+Places anaesthesia audio studies in a larger evidence base and identifies outcomes with stronger or weaker signals.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5178078/)Citation details (/informatics/read/publications/pmid-28007033-4fbf7d96.html)
+
+Plasticity and language in the anaesthetized human hippocampus Paper Trust Factor: 1 of 3 · peer-reviewed publicationNature · 2026 · Direct human neuronal recordings; small sampleAdds direct human neuronal evidence that language-related processing can persist during an unconscious state.
+
+ Plasticity and language in the anaesthetized human hippocampus (https://www.nature.com/articles/s41586-026-10448-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Associated language mechanism · Direct human neuronal recordings; small sample
+
+Function in the rationale: Adds direct human neuronal evidence that language-related processing can persist during an unconscious state.
+
+Nature · 2026
+
+ Human hippocampal single-unit recordings during anaesthesia
+
+ Study summary
+
+Hippocampal recordings during propofol anaesthesia showed responses to language features and learning-related patterns. Natural-speech analyses included four participants and 375 units.
+
+Small neurosurgical sample; intact speech under anaesthesia is distinct from speech masked beneath music.
+
+ Study methods and measurements
+
+Evidence
+
+Human hippocampal single-unit recordings during anaesthesia
+
+Adds direct human neuronal evidence that language-related processing can persist during an unconscious state.
+
+ Read publication ↗ (https://www.nature.com/articles/s41586-026-10448-0)Citation details (/informatics/read/publications/masked-language-katlowitz2026-a2b37cee.html)
+
+Masked audio · physiological and behavioural studies
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+9 sources
+
+Outcome studies are ranked by design and relevance, with positive and null findings retained. Neural encoding, autonomic response and a lasting psychological change are separate questions.
+
+Double-Blind Tests of Subliminal Self-Help Audiotapes Paper Trust Factor: 3 of 3 · verified double-blind studyPsychological Science · 1991 · Double-blind randomized evidenceA strong design reference for separating message effects, expectations and general listening effects.
+
+ Double-Blind Tests of Subliminal Self-Help Audiotapes (https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1991.tb00112.x/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Direct masked-audio outcome test · Double-blind randomized evidence
+
+Function in the rationale: A strong design reference for separating message effects, expectations and general listening effects.
+
+Psychological Science · 1991
+
+ Double-blind randomized experiments; 237 participants across three replications
+
+ Study summary
+
+A month of use produced no content-specific improvement in the targeted memory or self-esteem measures. Perceived improvement followed tape labels.
+
+These null outcomes constrain those tested self-help recordings; they do not negate auditory encoding or word priming.
+
+ Study methods and measurements
+
+Evidence
+
+Double-blind randomized experiments; 237 participants across three replications
+
+A strong design reference for separating message effects, expectations and general listening effects.
+
+ Read publication ↗ (https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1991.tb00112.x/)Citation details (/informatics/read/publications/masked-language-greenwald1991-2fbc942d.html)
+
+Effect of Subliminal Auditory Stimulation on Components of Auditory Late Responses and Functional Magnetic Resonance Imaging Data in Adults with Normal Hearing Paper Trust Factor: 1 of 3 · peer-reviewed publicationAuditory and Vestibular Research · 2023 · Exploratory controlled studyA close delivery match for testing whether repeated speech beneath music can alter subsequent neural responses.
+
+ Effect of Subliminal Auditory Stimulation on Components of Auditory Late Responses and Functional Magnetic Resonance Imaging Data in Adults with Normal Hearing (https://publish.kne-publishing.com/index.php/AVR/article/view/12934) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct delivery match · Exploratory controlled study
+
+Function in the rationale: A close delivery match for testing whether repeated speech beneath music can alter subsequent neural responses.
+
+Auditory and Vestibular Research · 2023
+
+ Small controlled exposure study; EEG and fMRI
+
+ Study summary
+
+Words masked beneath instrumental music were presented repeatedly over ten days. The study reported changes in auditory evoked-potential amplitudes and some fMRI responses.
+
+Small groups and incompletely clear allocation and participant flow. Responses to audible test words were measured after exposure; structural brain change and emotional benefit were not established.
+
+ Study methods and measurements
+
+Evidence
+
+Small controlled exposure study; EEG and fMRI
+
+A close delivery match for testing whether repeated speech beneath music can alter subsequent neural responses.
+
+ Read publication ↗ (https://publish.kne-publishing.com/index.php/AVR/article/view/12934)Citation details (/informatics/read/publications/masked-language-aarabi2023-92a36c4e.html)
+
+Positive effects of subliminal stimulation on memory Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyPerceptual and Motor Skills · 1992 · Small randomized study; limited reportingAn early positive behavioural signal linking masked verbal stimulation with memory performance.
+
+ Positive effects of subliminal stimulation on memory (https://pubmed.ncbi.nlm.nih.gov/1608733/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Direct masked-audio outcome test · Small randomized study; limited reporting
+
+Function in the rationale: An early positive behavioural signal linking masked verbal stimulation with memory performance.
+
+Perceptual and Motor Skills · 1992
+
+ Randomized three-group study; 60 participants
+
+ Study summary
+
+The subliminal music group improved name recall after a short exposure; silence and music comparison groups were also included.
+
+The abstract reports within-group improvement; a verified between-group effect and blinding details are needed for stronger inference.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized three-group study; 60 participants
+
+An early positive behavioural signal linking masked verbal stimulation with memory performance.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/1608733/)Citation details (/informatics/read/publications/pmid-1608733-20a39dc7.html)
+
+Is there an effect of subliminal messages in music on choice behavior? Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyJournal of Articles in Support of the Null Hypothesis · 2006 · Single-blind controlled evidenceTests a specific step from masked messages to overt decisions and helps select sensitive endpoints.
+
+ Is there an effect of subliminal messages in music on choice behavior? (https://www.jasnh.com/pdf/Vol4-No2-article1.pdf) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Direct masked-music outcome test · Single-blind controlled evidence
+
+Function in the rationale: Tests a specific step from masked messages to overt decisions and helps select sensitive endpoints.
+
+Journal of Articles in Support of the Null Hypothesis · 2006
+
+ Participant-blinded controlled experiments; 66 adults and 82 children
+
+ Study summary
+
+Messages embedded in music did not reliably change the tested word or drink choices.
+
+Choice outcomes differ from neural encoding, autonomic response and longer-term learning.
+
+ Study methods and measurements
+
+Evidence
+
+Participant-blinded controlled experiments; 66 adults and 82 children
+
+Tests a specific step from masked messages to overt decisions and helps select sensitive endpoints.
+
+ Read publication ↗ (https://www.jasnh.com/pdf/Vol4-No2-article1.pdf)Citation details (/informatics/read/publications/masked-language-egermann2006-ecec7f32.html)
+
+Psychophysiological responses to subliminal auditory suggestions for activation Paper Trust Factor: 1 of 3 · peer-reviewed publicationPerceptual and Motor Skills · 1989 · Exploratory physiological experimentAn early physiological link for testing autonomic responses to masked verbal content.
+
+ Psychophysiological responses to subliminal auditory suggestions for activation (https://pubmed.ncbi.nlm.nih.gov/2608414/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct masked-audio physiology · Exploratory physiological experiment
+
+Function in the rationale: An early physiological link for testing autonomic responses to masked verbal content.
+
+Perceptual and Motor Skills · 1989
+
+ Small psychophysiological experiment; 20 participants
+
+ Study summary
+
+Masked activating suggestions were associated with a heart-rate response during a stress task; skin conductance did not show the same effect.
+
+Small, older study; heart rate is not heart-rate variability and the measures are not interchangeable.
+
+ Study methods and measurements
+
+Evidence
+
+Small psychophysiological experiment; 20 participants
+
+An early physiological link for testing autonomic responses to masked verbal content.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/2608414/)Citation details (/informatics/read/publications/pmid-2608414-09194b3a.html)
+
+Subliminal Priming with Positive Auditory Stimuli Significantly Improves Self-Esteem and Emotional Well-Being Paper Trust Factor: 1 of 3 · peer-reviewed publicationEuropean Journal of Medical and Health Sciences · 2022 · Observational service dataProvides an observational signal and candidate psychological outcomes for prospective controlled work.
+
+ Subliminal Priming with Positive Auditory Stimuli Significantly Improves Self-Esteem and Emotional Well-Being (https://www.ej-med.org/index.php/ejmed/article/view/1328) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct intervention context · Observational service data
+
+Function in the rationale: Provides an observational signal and candidate psychological outcomes for prospective controlled work.
+
+European Journal of Medical and Health Sciences · 2022
+
+ Retrospective service study; 535 adults and children
+
+ Study summary
+
+Self-reported wellbeing improved during a programme of repeated positive auditory sessions.
+
+No randomized comparator; provider involvement and self-report limit causal attribution. The publication title is retained verbatim.
+
+ Study methods and measurements
+
+Evidence
+
+Retrospective service study; 535 adults and children
+
+Provides an observational signal and candidate psychological outcomes for prospective controlled work.
+
+ Read publication ↗ (https://www.ej-med.org/index.php/ejmed/article/view/1328)Citation details (/informatics/read/publications/masked-language-funk2022-e6d8efc8.html)
+
+Effectiveness of subliminal audio messages on depression and anxiety in women with hypertension: a quasi-experimental study Paper Trust Factor: 1 of 3 · peer-reviewed publicationSocial Determinants of Health · 2025 · Preliminary clinical reportAdds a preliminary clinical signal and a population for further replication.
+
+ Effectiveness of subliminal audio messages on depression and anxiety in women with hypertension: a quasi-experimental study (https://journals.sbmu.ac.ir/sdh/article/view/48724) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct intervention context · Preliminary clinical report
+
+Function in the rationale: Adds a preliminary clinical signal and a population for further replication.
+
+Social Determinants of Health · 2025
+
+ Author-described quasi-experimental study; 30 women
+
+ Study summary
+
+The report describes reduced anxiety and depression after six weeks of subliminal-audio sessions.
+
+Purposive recruitment; allocation, blinding and comparator details require full methodological confirmation. No verified double-blind classification.
+
+ Study methods and measurements
+
+Evidence
+
+Author-described quasi-experimental study; 30 women
+
+Adds a preliminary clinical signal and a population for further replication.
+
+ Read publication ↗ (https://journals.sbmu.ac.ir/sdh/article/view/48724)Citation details (/informatics/read/publications/masked-language-khalilpour2025-547a9019.html)
+
+Positive Auditory Stimuli and Its Effects on PTSD: A Case Study on Police Officers Paper Trust Factor: 1 of 3 · peer-reviewed publicationEuropean Journal of Medical and Health Sciences · 2025 · Case seriesDescriptive material for generating outcome questions and documenting intervention delivery.
+
+ Positive Auditory Stimuli and Its Effects on PTSD: A Case Study on Police Officers (https://eu-opensci.org/index.php/ejmed/article/download/42290/10924/53575) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Direct intervention context · Case series
+
+Function in the rationale: Descriptive material for generating outcome questions and documenting intervention delivery.
+
+European Journal of Medical and Health Sciences · 2025
+
+ Case series; three police officers
+
+ Study summary
+
+The report describes self-reported changes during a positive-auditory-stimulation programme.
+
+Three uncontrolled cases, provider involvement and subjective outcomes; no causal estimate.
+
+ Study methods and measurements
+
+Evidence
+
+Case series; three police officers
+
+Descriptive material for generating outcome questions and documenting intervention delivery.
+
+ Read publication ↗ (https://eu-opensci.org/index.php/ejmed/article/download/42290/10924/53575)Citation details (/informatics/read/publications/masked-language-vieira2025-92dd07f2.html)
+
+Subliminal Priming Effects on Motor and Cognitive Performance: Pilot Evidence With Implications for Neurorehabilitation Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyNeurosciences · 2026 · Exploratory randomized pilotExtends the outcome map beyond self-report and suggests objective performance measures.
+
+ Subliminal Priming Effects on Motor and Cognitive Performance: Pilot Evidence With Implications for Neurorehabilitation (https://pmc.ncbi.nlm.nih.gov/articles/PMC13340606/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Associated priming outcomes · Exploratory randomized pilot
+
+Function in the rationale: Extends the outcome map beyond self-report and suggests objective performance measures.
+
+Neurosciences · 2026
+
+ Single-blind randomized pilot; 30 participants, three priming modalities
+
+ Study summary
+
+The pilot compared priming modalities and reported selective motor and cognitive findings.
+
+Small groups, multiple outcomes and no sham group; selective findings need replication.
+
+ Study methods and measurements
+
+Evidence
+
+Single-blind randomized pilot; 30 participants, three priming modalities
+
+Extends the outcome map beyond self-report and suggests objective performance measures.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC13340606/)Citation details (/informatics/read/publications/pmid-42415977-5bfc21ab.html)
+
+Mantra, HRV and molecular research · measurement context
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+11 sources
+
+Active mantra and meditation research supplies candidate pathways and measurements. These publications describe the role of meaning, breathing, stress regulation and molecular endpoints.
+
+The neurophysiological correlates of religious chanting Paper Trust Factor: 1 of 3 · peer-reviewed publicationScientific Reports · 2019 · Small experimental studyHelps frame the role of learned meaning, practice and personally meaningful mantra associations.
+
+ The neurophysiological correlates of religious chanting (https://www.nature.com/articles/s41598-019-40200-w) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Meaningful-mantra context · Small experimental study
+
+Function in the rationale: Helps frame the role of learned meaning, practice and personally meaningful mantra associations.
+
+Scientific Reports · 2019
+
+ EEG and ECG in experienced practitioners; supplementary single-person fMRI
+
+ Study summary
+
+Silent internal religious chanting was associated with neural and cardiac differences across comparison conditions.
+
+Participants actively recited internally. This is silent mental mantra, a different intervention from an external masked recording.
+
+ Study methods and measurements
+
+Evidence
+
+EEG and ECG in experienced practitioners; supplementary single-person fMRI
+
+Helps frame the role of learned meaning, practice and personally meaningful mantra associations.
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-019-40200-w)Citation details (/informatics/read/publications/masked-language-gao2019-024d01fd.html)
+
+Repetitive Religious Chanting Modulates the Late-Stage Brain Response to Fear- and Stress-Provoking Pictures Paper Trust Factor: 1 of 3 · peer-reviewed publicationFrontiers in Psychology · 2017 · Experimental EEG evidenceSupports testing whether learned associations and repetition alter later emotional appraisal.
+
+ Repetitive Religious Chanting Modulates the Late-Stage Brain Response to Fear- and Stress-Provoking Pictures (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.02055/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Emotion and mantra context · Experimental EEG evidence
+
+Function in the rationale: Supports testing whether learned associations and repetition alter later emotional appraisal.
+
+Frontiers in Psychology · 2017
+
+ EEG; active chanting and emotional pictures
+
+ Study summary
+
+Religious chanting modulated later brain responses to negative pictures.
+
+Active chanting; overlap with related research samples may limit independence. Early and late responses differed.
+
+ Study methods and measurements
+
+Evidence
+
+EEG; active chanting and emotional pictures
+
+Supports testing whether learned associations and repetition alter later emotional appraisal.
+
+ Read publication ↗ (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.02055/full)Citation details (/informatics/read/publications/pmid-28119651-bf54d3aa.html)
+
+Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study Paper Trust Factor: 1 of 3 · peer-reviewed publicationBMJ · 2001 · Controlled physiological comparisonIdentifies respiration as an important pathway and measurement variable in mantra-related autonomic effects.
+
+ Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study (https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Autonomic mechanism context · Controlled physiological comparison
+
+Function in the rationale: Identifies respiration as an important pathway and measurement variable in mantra-related autonomic effects.
+
+BMJ · 2001
+
+ Comparative physiological study; 23 participants
+
+ Study summary
+
+Recitation slowed breathing towards six breaths per minute and increased cardiovascular rhythm coordination and baroreflex sensitivity.
+
+Active recitation directly changes breathing. An external masked track may not reproduce this respiratory behaviour.
+
+ Study methods and measurements
+
+Evidence
+
+Comparative physiological study; 23 participants
+
+Identifies respiration as an important pathway and measurement variable in mantra-related autonomic effects.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/)Citation details (/informatics/read/publications/pmid-11751348-57e56a4b.html)
+
+Yogic meditation reverses NF-κB and IRF-related transcriptome dynamics in leukocytes of family dementia caregivers in a randomized controlled trial Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyPsychoneuroendocrinology · 2013 · Small randomized trialProvides a molecular endpoint precedent for a future controlled study of stress regulation.
+
+ Yogic meditation reverses NF-κB and IRF-related transcriptome dynamics in leukocytes of family dementia caregivers in a randomized controlled trial (https://pubmed.ncbi.nlm.nih.gov/22795617/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Molecular endpoint context · Small randomized trial
+
+Function in the rationale: Provides a molecular endpoint precedent for a future controlled study of stress regulation.
+
+Psychoneuroendocrinology · 2013
+
+ Randomized active-meditation versus music study; 45 randomized, 39 completed
+
+ Study summary
+
+Eight weeks of Kirtan Kriya were associated with differences in leukocyte gene-expression patterns and inferred transcription-factor activity.
+
+Active multicomponent meditation, not masked audio. Peripheral gene expression does not establish a masked-language mechanism. Linked to the Lavretsky caregiver trial.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized active-meditation versus music study; 45 randomized, 39 completed
+
+Provides a molecular endpoint precedent for a future controlled study of stress regulation.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22795617/)Citation details (/informatics/read/publications/src-e9b23a765f28-9f5266bf.html)
+
+A pilot study of yogic meditation for family dementia caregivers with depressive symptoms: effects on mental health, cognition, and telomerase activity Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyInternational Journal of Geriatric Psychiatry · 2013 · Small randomized trialProvides a precedent for combining psychological and cellular measurements.
+
+ A pilot study of yogic meditation for family dementia caregivers with depressive symptoms: effects on mental health, cognition, and telomerase activity (https://pubmed.ncbi.nlm.nih.gov/22407663/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cellular endpoint context · Small randomized trial
+
+Function in the rationale: Provides a precedent for combining psychological and cellular measurements.
+
+International Journal of Geriatric Psychiatry · 2013
+
+ Randomized caregiver meditation pilot; 39 completers
+
+ Study summary
+
+The active-meditation comparison assessed mood, cognition and telomerase activity after eight weeks.
+
+Related to the Black transcriptome report; these publications do not count as independent trials.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized caregiver meditation pilot; 39 completers
+
+Provides a precedent for combining psychological and cellular measurements.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22407663/)Citation details (/informatics/read/publications/pmid-22407663-5be223b6.html)
+
+Digital meditation at scale: a randomized citizen science trial comparing four meditation practices Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyBMC Psychology · 2026 · Large randomized study; attrition limitationsA useful design and feasibility reference for digital delivery, active controls, HRV and EEG.
+
+ Digital meditation at scale: a randomized citizen science trial comparing four meditation practices (https://link.springer.com/article/10.1186/s40359-026-05869-5) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Digital evaluation context · Large randomized study; attrition limitations
+
+Function in the rationale: A useful design and feasibility reference for digital delivery, active controls, HRV and EEG.
+
+BMC Psychology · 2026
+
+ Randomized digital trial; 1,211 participants assigned to meditation or music conditions
+
+ Study summary
+
+Four weeks of practice were assessed with subjective, EEG and HRV measures. The preregistered primary findings did not survive multiplicity correction.
+
+Active practices, including mantra, differ from masked playback; substantial attrition complicates interpretation.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized digital trial; 1,211 participants assigned to meditation or music conditions
+
+A useful design and feasibility reference for digital delivery, active controls, HRV and EEG.
+
+ Read publication ↗ (https://link.springer.com/article/10.1186/s40359-026-05869-5)Citation details (/informatics/read/publications/masked-language-wahbeh2026-a6a648a1.html)
+
+Music structure determines heart rate variability of singers Paper Trust Factor: 1 of 3 · peer-reviewed publicationFrontiers in Psychology · 2013 · Experimental physiologyShows why respiration and musical structure need measurement alongside any spoken-message manipulation.
+
+ Music structure determines heart rate variability of singers (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00334/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Music and breathing context · Experimental physiology
+
+Function in the rationale: Shows why respiration and musical structure need measurement alongside any spoken-message manipulation.
+
+Frontiers in Psychology · 2013
+
+ Physiological experiments during singing
+
+ Study summary
+
+Musical phrasing and breathing patterns organised heart-rate variability during singing and mantra-like phrases.
+
+Active vocalisation and coordinated breathing; this mechanism is not automatically present during passive masked listening.
+
+ Study methods and measurements
+
+Evidence
+
+Physiological experiments during singing
+
+Shows why respiration and musical structure need measurement alongside any spoken-message manipulation.
+
+ Read publication ↗ (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00334/full)Citation details (/informatics/read/publications/pmid-23847555-8f35a628.html)
+
+Cardiovascular and nervous system changes during meditation Paper Trust Factor: 1 of 3 · peer-reviewed publicationFrontiers in Human Neuroscience · 2015 · Experimental physiologyEncourages endpoint-specific interpretation of autonomic effects.
+
+ Cardiovascular and nervous system changes during meditation (https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00145/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Autonomic measurement context · Experimental physiology
+
+Function in the rationale: Encourages endpoint-specific interpretation of autonomic effects.
+
+Frontiers in Human Neuroscience · 2015
+
+ Physiological study during active meditation
+
+ Study summary
+
+Cardiovascular and neural measures changed during meditation; HRV measures did not all move in the same direction.
+
+Different HRV indices reflect different processes and depend on respiration, timing and experience.
+
+ Study methods and measurements
+
+Evidence
+
+Physiological study during active meditation
+
+Encourages endpoint-specific interpretation of autonomic effects.
+
+ Read publication ↗ (https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00145/full)Citation details (/informatics/read/publications/masked-language-meditation2015-45c26707.html)
+
+Beating stress: music with monaural beats reduces anxiety and improves mood in a non-clinical population Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyPMC publication record · 2025 · Randomized sound comparisonDocuments potential effects from the carrier audio itself, informing controls for masked-language research.
+
+ Beating stress: music with monaural beats reduces anxiety and improves mood in a non-clinical population (https://pmc.ncbi.nlm.nih.gov/articles/PMC12213757/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Carrier-audio control context · Randomized sound comparison
+
+Function in the rationale: Documents potential effects from the carrier audio itself, informing controls for masked-language research.
+
+PMC publication record · 2025
+
+ Single-blind randomized sound study; 308 participants
+
+ Study summary
+
+The trial compared music with monaural beats, beats and pure-tone conditions on anxiety and mood.
+
+No music-only arm; nonlinguistic beats are distinct from verbal messages.
+
+ Study methods and measurements
+
+Evidence
+
+Single-blind randomized sound study; 308 participants
+
+Documents potential effects from the carrier audio itself, informing controls for masked-language research.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12213757/)Citation details (/informatics/read/publications/masked-language-beats2025-ad605e23.html)
+
+Inducing unconscious stress: Cardiovascular activity in response to subliminal presentation of threatening and neutral words Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind studyPsychophysiology · 2017 · Randomized physiological experimentIndexes a route for examining semantic content and autonomic measures across modalities.
+
+ Inducing unconscious stress: Cardiovascular activity in response to subliminal presentation of threatening and neutral words (https://pubmed.ncbi.nlm.nih.gov/28497544/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Cross-modal autonomic hypothesis · Randomized physiological experiment
+
+Function in the rationale: Indexes a route for examining semantic content and autonomic measures across modalities.
+
+Psychophysiology · 2017
+
+ Randomized subliminal visual-word experiment; 116 participants
+
+ Study summary
+
+Threatening versus neutral masked words increased total peripheral resistance significantly. Mean arterial pressure and HRV followed the predicted directions without statistically significant differences.
+
+Visual presentation; the cardiovascular endpoints differed in statistical support. Transfer to auditory masking remains a research question.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized subliminal visual-word experiment; 116 participants
+
+Indexes a route for examining semantic content and autonomic measures across modalities.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28497544/)Citation details (/informatics/read/publications/pmid-28497544-bb3f41ca.html)
+
+What Is Meditation? Proposing an Empirically Derived Classification System Paper Trust Factor: 1 of 3 · peer-reviewed publicationFrontiers in Psychology · 2019 · Classification researchHelps separate internally repeated mantra from an external acoustic intervention.
+
+ What Is Meditation? Proposing an Empirically Derived Classification System (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02276/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Terminology · Classification research
+
+Function in the rationale: Helps separate internally repeated mantra from an external acoustic intervention.
+
+Frontiers in Psychology · 2019
+
+ Empirical classification of meditation techniques
+
+ Study summary
+
+The paper maps different meditation practices and terminology.
+
+Terminology and classification context; not a test of masked-speech effects.
+
+ Study methods and measurements
+
+Evidence
+
+Empirical classification of meditation techniques
+
+Helps separate internally repeated mantra from an external acoustic intervention.
+
+ Read publication ↗ (https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02276/full)Citation details (/informatics/read/publications/masked-language-classification2019-d174397f.html)
+
+Original background references
+
+3 sources
+
+Every source supplied in the initial Gemini discussion is retained. Commercial explainers and the unverified video remain identifiable background sources.
+
+Do Subliminal Messages Work? EMOTIV · Background explainerRetained for provenance and for tracing the background rationale to primary research.
+
+ Do Subliminal Messages Work? (https://www.emotiv.com/blog/do-subliminal-messages-work)
+
+ Source provenance · Background explainer
+
+Function in the rationale: Retained for provenance and for tracing the background rationale to primary research.
+
+EMOTIV
+
+ Commercial explanatory article
+
+ Study summary
+
+Explainer supplied in the original research discussion.
+
+Not a peer-reviewed experiment; empirical claims are evaluated through the linked primary-source index.
+
+ Study methods and measurements
+
+Evidence
+
+Commercial explanatory article
+
+Retained for provenance and for tracing the background rationale to primary research.
+
+ Read publication ↗ (https://www.emotiv.com/blog/do-subliminal-messages-work)Citation details (/informatics/read/publications/masked-language-emotiv-64d664e7.html)
+
+The science of auditory masking Brain.fm · 2026 · Background explainerIntroduces terminology and preserves the original source trail.
+
+ The science of auditory masking (https://www.brain.fm/blog/science-of-auditory-masking)
+
+ Source provenance · Background explainer
+
+Function in the rationale: Introduces terminology and preserves the original source trail.
+
+Brain.fm · 2026
+
+ Commercial explanatory article
+
+ Study summary
+
+Overview of auditory masking supplied in the original discussion.
+
+Commercial background material; not an independent neural or clinical study.
+
+ Study methods and measurements
+
+Evidence
+
+Commercial explanatory article
+
+Introduces terminology and preserves the original source trail.
+
+ Read publication ↗ (https://www.brain.fm/blog/science-of-auditory-masking)Citation details (/informatics/read/publications/masked-language-brainfm-fd6763c1.html)
+
+Supplied video reference · BEBxeP-1fAU YouTube · Unverified multimediaPreserves the supplied reference without assigning unverified scientific findings.
+
+ Supplied video reference · BEBxeP-1fAU (https://www.youtube.com/watch?v=BEBxeP-1fAU)
+
+ Source provenance · Unverified multimedia
+
+Function in the rationale: Preserves the supplied reference without assigning unverified scientific findings.
+
+YouTube
+
+ Multimedia reference; content verification pending
+
+ Study summary
+
+The original video link is retained for completeness.
+
+Title, authorship and substantive content were not verified; no evidence rating assigned.
+
+ Study methods and measurements
+
+Evidence
+
+Multimedia reference; content verification pending
+
+Preserves the supplied reference without assigning unverified scientific findings.
+
+ Read publication ↗ (https://www.youtube.com/watch?v=BEBxeP-1fAU)Citation details (/informatics/read/publications/masked-language-video-c8ac5bf6.html)
+
+← AI Guided Youth Research (/informatics/research/?collection=language&chapter=6)Back to contents ↑ (/informatics/research/?collection=language)

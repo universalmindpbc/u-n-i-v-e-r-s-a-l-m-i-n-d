@@ -1,0 +1,19 @@
+Light damage induces inflammatory factors in mouse retina and vitreous humor
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38222454-cc2230c6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Light damage induces inflammatory factors in mouse retina and vitreous humor (https://doi.org/10.5281/zenodo.7870831) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular vision · 2023
+
+ Mouse light-induced retinal injury model
+
+ Study summary
+
+Strong light exposure induced retinal inflammatory transcriptional changes. Vitreous IL-6 protein was approximately tenfold higher in the injury model.
+
+The IL-6 fold change concerns vitreous protein. This is a harmful exposure model, not evidence for a therapeutic visual protocol.
+
+ Read publication ↗ (https://doi.org/10.5281/zenodo.7870831)Citation details (/informatics/read/publications/pmid-38222454-cc2230c6.html)

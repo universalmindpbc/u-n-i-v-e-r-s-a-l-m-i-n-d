@@ -1,0 +1,67 @@
+A Personalized, Transdiagnostic Smartphone Intervention (Mello) Targeting Repetitive Negative Thinking in Young People With Depression and Anxiety: Pilot Randomized Controlled Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38090786-0aae8ab4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A Personalized, Transdiagnostic Smartphone Intervention (Mello) Targeting Repetitive Negative Thinking in Young People With Depression and Anxiety: Pilot Randomized Controlled Trial. (https://doi.org/10.2196/47860) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Promising preliminary depression, anxiety and repetitive-thinking effects; app use fell from 90% at week three to 59% at week six.
+
+Small pilot, inactive comparator and extra contact. Mediation is exploratory and does not prove mechanism.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Test personalised digital support with engagement and clinical monitoring; do not extrapolate pilot efficacy to an academy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-38090786. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Mello adaptive app for six weeks plus brief weekly encouragement calls versus inactive control
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+55 randomized; 52 retained at six weeks
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38090786
+
+Test personalised digital support with engagement and clinical monitoring; do not extrapolate pilot efficacy to an academy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Pilot RCT
+
+Masking: Allocation concealed in REDCap; participants and researchers explicitly unblinded.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38090786/) · Study source 2 ↗ (https://doi.org/10.2196/47860) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10753417/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10753417/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2F47860)
+
+ Read publication ↗ (https://doi.org/10.2196/47860)Citation details (/informatics/read/publications/youth-pmid-38090786-0aae8ab4.html)

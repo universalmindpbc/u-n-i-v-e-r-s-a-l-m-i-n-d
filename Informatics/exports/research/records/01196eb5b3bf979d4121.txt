@@ -1,0 +1,67 @@
+The effectiveness of peer support from a person with lived experience of mental health challenges for young people with anxiety and depression: a systematic review.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36964523-01196eb5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The effectiveness of peer support from a person with lived experience of mental health challenges for young people with anxiety and depression: a systematic review. (https://doi.org/10.1186/s12888-023-04578-2) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC psychiatry · 2023
+
+ Review / synthesis
+
+ Study summary
+
+Some depression/anxiety or negative-affect benefits, but most studies targeted other conditions and the evidence was limited and heterogeneous.
+
+Only one trial directly targeted depression/anxiety; narrative synthesis cannot establish universal effectiveness of peer support.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Train, supervise and evaluate lived-experience support rather than treat social contact as equivalent to therapy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-36964523. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+Nine RCTs, 2003 participants
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36964523
+
+Train, supervise and evaluate lived-experience support rather than treat social contact as equivalent to therapy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review of controlled peer-support interventions
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36964523/) · Study source 2 ↗ (https://doi.org/10.1186/s12888-023-04578-2) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10038377/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10038377/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs12888-023-04578-2)
+
+ Read publication ↗ (https://doi.org/10.1186/s12888-023-04578-2)Citation details (/informatics/read/publications/youth-pmid-36964523-01196eb5.html)

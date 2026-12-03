@@ -1,0 +1,65 @@
+Group music therapy for the proactive management of stress and anxiety.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-41662046-100bba64.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Group music therapy for the proactive management of stress and anxiety. (https://doi.org/10.1371/journal.pmen.0000312) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PLOS mental health · 2025
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Reported greater reductions in stress, state anxiety and hair cortisol; 71% of intervention respondents found it helpful.
+
+Unblinded self-report, inactive comparator, mostly female, course participation recruitment, missing hair samples and unusable HRV. No economic evaluation supports the paper's broader cost-effectiveness language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-41662046. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+45-minute professionally facilitated group music therapy weekly for 6 weeks versus campus life as usual
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+168 assigned across two blocks; 148 completed (67 music, 81 control)
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41662046
+
+Direct age fit for a pilot of credentialed group music therapy and short-term stress measurement, not evidence of whole-lab or electronic production efficacy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Participant/provider masking not established; no verified double blinding.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41662046/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pmen.0000312) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12798455/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798455/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pmen.0000312)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pmen.0000312)Citation details (/informatics/read/publications/youth-pmid-41662046-100bba64.html)

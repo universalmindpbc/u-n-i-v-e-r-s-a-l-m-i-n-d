@@ -1,0 +1,65 @@
+Online group music therapy: proactive management of undergraduate students' stress and anxiety.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-37151974-e37aaf0e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Online group music therapy: proactive management of undergraduate students' stress and anxiety. (https://doi.org/10.3389/fpsyt.2023.1183311) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychiatry · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Immediate session stress/anxiety decreased; changes did not clearly differ from verbal therapy. Six-week perceived stress did not improve; cortisol rose in control but remained stable in therapy groups.
+
+Under-recruited and attrition; unusable HRV; remote COVID context. No proof of equivalence despite authors' similar-effect language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37151974. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Weekly 45-minute online active music, receptive music or verbal group therapy for 6 weeks versus no intervention; credentialed therapists
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+110 randomised; 84 completed
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37151974
+
+Supports feasibility of facilitated digital/hybrid creative groups and assessing both immediate and sustained outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised four-arm pilot trial
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37151974/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyt.2023.1183311) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10160410/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10160410/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyt.2023.1183311)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2023.1183311)Citation details (/informatics/read/publications/youth-pmid-37151974-e37aaf0e.html)

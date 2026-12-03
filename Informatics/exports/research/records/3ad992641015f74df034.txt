@@ -1,0 +1,59 @@
+Dropout From Trauma-Focused Treatment for Intimate Partner Violence Against Women.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-40425196-3ad99264.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Dropout From Trauma-Focused Treatment for Intimate Partner Violence Against Women. (https://doi.org/10.1002/cpp.70092) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Clinical psychology & psychotherapy · 2025
+
+ Observational secondary analysis of randomized trial
+
+ Study summary
+
+Most dropout occurred before session four, commonly for practical or external reasons; younger and migrant participants faced retention difficulties.
+
+Associations with dropout are observational, with no independent randomization of retention barriers.
+
+ Study methods and measurements
+
+Evidence
+
+Observational secondary analysis of randomized trial
+
+Intervention
+
+Trauma-focused group CBT. Eight weekly sessions.
+
+Comparison
+
+Observational comparison of dropouts and completers within a randomized trial.
+
+Participants
+
+91 parent-trial participants; no new randomized sample.
+
+Measurement
+
+Treatment dropout
+
+Timing
+
+Treatment period
+
+Trial
+
+ISRCTN73702156
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Parent trial randomized therapy versions; dropout predictors were not randomized.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40425196%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1002%2Fcpp.70092)
+
+ Read publication ↗ (https://doi.org/10.1002/cpp.70092)Citation details (/informatics/read/publications/dv-adult-therapy-40425196-3ad99264.html)

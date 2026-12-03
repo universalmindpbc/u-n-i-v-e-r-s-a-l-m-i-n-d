@@ -1,0 +1,65 @@
+Effects of eye movement desensitisation and reprocessing on depressive symptoms, stress and rumination in adolescents with depression: a randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40243164-13a606b4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Effects of eye movement desensitisation and reprocessing on depressive symptoms, stress and rumination in adolescents with depression: a randomised controlled trial. (https://doi.org/10.1080/20008066.2025.2488558) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+European journal of psychotraumatology · 2025
+
+ Randomized controlled trial report · double blinding not verified · 7 citations
+
+ Study summary
+
+The add-on EMDR arm improved more on depression, event-related distress and rumination over time. This tests EMDR with medication and hospital care, not stand-alone treatment or a community wellbeing activity.
+
+Small sample, short follow-up, no attention-matched psychotherapy control and unclear assessor masking.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports a clinically governed referral/treatment research question; does not validate generic EMDR-like stimulation.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-40243164. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Six 60-minute EMDR sessions across two weeks added to an SSRI versus SSRI alone; assessments through four weeks.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+30 randomized and completed; 15 per arm.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-40243164
+
+Supports a clinically governed referral/treatment research question; does not validate generic EMDR-like stimulation. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+rct
+
+Masking: participants: Intervention distinguishable; providers: Unblinded; assessors: Independent of treatment; group masking not established; analysts: Not established
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/40243164/) · Study source 2 ↗ (https://doi.org/10.1080/20008066.2025.2488558) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12006939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12006939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1080%2F20008066.2025.2488558)
+
+ Read publication ↗ (https://doi.org/10.1080/20008066.2025.2488558)Citation details (/informatics/read/publications/pmid-40243164-13a606b4.html)

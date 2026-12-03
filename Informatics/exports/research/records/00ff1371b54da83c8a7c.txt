@@ -1,0 +1,15 @@
+Cloud Quantum Computing of an Atomic Nucleus
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-1fa27d13ad19-00ff1371.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Cloud Quantum Computing of an Atomic Nucleus (https://arxiv.org/abs/1801.03897)
+
+ ArXiv Quantum Physics
+
+ 172 citations
+
+ “Our work is the first step towards scalable nuclear structure computations on a quantum processor via the cloud, and it sheds light on how to map scientific computing applications onto nascent quantum devices.”
+
+ Read publication ↗ (https://arxiv.org/abs/1801.03897)Citation details (/informatics/read/publications/src-1fa27d13ad19-00ff1371.html)

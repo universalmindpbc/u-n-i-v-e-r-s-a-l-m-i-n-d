@@ -1,0 +1,59 @@
+Problem-solving therapy for pregnant women experiencing depressive symptoms and intimate partner violence: A randomised, controlled feasibility trial in rural Ethiopia.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-37889918-8eeaea97.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Problem-solving therapy for pregnant women experiencing depressive symptoms and intimate partner violence: A randomised, controlled feasibility trial in rural Ethiopia. (https://doi.org/10.1371/journal.pgph.0002054) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: full-text. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+PLOS global public health · 2023
+
+ Randomized controlled feasibility study with material allocation-protocol deviations
+
+ Study summary
+
+PST-IPV was implementable with adaptations, but serious allocation errors, 25% missing follow-up and short descriptive assessment preclude an efficacy conclusion. One serious assault event was reported without arm or causal attribution.
+
+Seventeen women with psychological/emotional IPV had no chance of assignment toPST-IPV; baseline imbalance suggests possible nonrandom allocation. Twelve of 39 assessments occurred before 9 weeks. Underpowered feasibility, missing follow-up, provider fidelity problems and overlapping IPV recall periods limit interpretation.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled feasibility study with material allocation-protocol deviations
+
+Intervention
+
+Four-session problem-solving therapy adapted with trauma/IPV-informed training, risk awareness and avoidance of victim blaming; sessions address participants’ chosen problems. Four sessions within 8 weeks; mean session durations approximately 32–51 minutes. 19/25 completed all 4; 5 attended none, 1 attended one.
+
+Comparison
+
+Four-session standard PST (12 women) or enhanced usual care (15 women: well-being leaflet and local support information). All arms additional to routine antenatal care. Shared comparator structure with linked depression feasibility trial.
+
+Participants
+
+Final 25 PST-IPV/12 standard PST/15 enhanced usual care. Only 35 entered intended three-arm allocation (25/5/5); 17 psychological/emotional-IPV women were wrongly routed to linked two-arm table. Follow-up 19/25, 8/12, 12/15.
+
+Measurement
+
+Implementation feasibility; Acceptability and delivery fidelity; Depressive symptoms and IPV; Safety
+
+Timing
+
+Recruitment 35 days; follow-up planned 9 weeks; Four-session intervention over 8 weeks; Planned 9 weeks; 12/39 assessments occurred early; During trial and births by data-collection end
+
+Trial
+
+PACTR202002513482084
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+Independent statistician generated 3-arm 2: 1: 1 table; coordinator/research assistant retained tables and received calls after baseline. Enrollment in an arm closed at 25. Seventeen of 52 women misclassified as no IPV were instead allocated by linked trial’s 2-arm table, excluding their opportunity forPST-IPV; authors note possible nonrandom allocation from baseline imbalance.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37889918%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pgph.0002054) · Study source 3 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10610520/fullTextXML)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pgph.0002054)Citation details (/informatics/read/publications/dv-adult-therapy-37889918-8eeaea97.html)

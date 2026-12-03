@@ -1,0 +1,37 @@
+Biofeedback-Enhanced Virtual Reality Training for Stress Regulation: Concept and Pilot Study Results
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/lab-4eb5fd30048276-8054f146.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Biofeedback-Enhanced Virtual Reality Training for Stress Regulation: Concept and Pilot Study Results (https://doi.org/10.1007/978-3-032-13174-4_18)
+
+ Lecture Notes in Computer Science · 2026
+
+ Participant study
+
+ Study summary
+
+A seven-person pilot used heart signals to vary the field of view during a demanding game. The result establishes a working prototype. Occupational relevance does not establish a military sample.
+
+The field of view changed with a stress level derived from HRV in a seven-person pilot.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart-rate variability · Derived score
+
+The field of view changed with a stress level derived from HRV in a seven-person pilot.
+
+Study design and blinding
+
+No qualifying paper-level evidence for a cross was verified under the library criteria.
+
+Study source 1 ↗ (https://doi.org/10.1007/978-3-032-13174-4_18)
+
+ Read publication ↗ (https://doi.org/10.1007/978-3-032-13174-4_18)Citation details (/informatics/read/publications/lab-4eb5fd30048276-8054f146.html)

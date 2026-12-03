@@ -1,0 +1,37 @@
+Vagal Nerve Biofeedback Intervention for Improving Health Outcomes Among Ukrainian Forced Migrants: A Proof-of-Concept Study
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40283741-e73a3bdf.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Vagal Nerve Biofeedback Intervention for Improving Health Outcomes Among Ukrainian Forced Migrants: A Proof-of-Concept Study (https://doi.org/10.3390/ijerph22040515) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International Journal of Environmental Research and Public Health · 2025
+
+ Methods verification incomplete
+
+ Study summary
+
+Twenty-one Ukrainian forced migrants practised paced breathing. Stress and several physiological measures improved in a before–after comparison. The paper leaves live HRV display during practice unclear.
+
+The authors describe live HRV feedback as a technique. Their procedure specifies resting HRV measurements before and after practice. They leave the participant’s access to a live display during the exercise unclear.
+
+ Study methods and measurements
+
+Evidence
+
+Signal or implementation unclear
+
+Measurement
+
+Signal or implementation unclear
+
+The authors describe live HRV feedback as a technique. Their procedure specifies resting HRV measurements before and after practice. They leave the participant’s access to a live display during the exercise unclear.
+
+Study design and blinding
+
+The publication is a peer-reviewed journal study or review. A qualifying randomised comparison was not verified in the assessed source.
+
+Study source 1 ↗ (https://doi.org/10.3390/ijerph22040515)
+
+ Read publication ↗ (https://doi.org/10.3390/ijerph22040515)Citation details (/informatics/read/publications/pmid-40283741-e73a3bdf.html)

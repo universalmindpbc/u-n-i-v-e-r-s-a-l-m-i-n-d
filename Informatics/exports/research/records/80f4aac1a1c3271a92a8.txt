@@ -1,0 +1,11 @@
+Quantifying Mental Health Signals in Twitter
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-6a76d25fd47a-80f4aac1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantifying Mental Health Signals in Twitter (https://www.aclweb.org/anthology/W14-3207)
+
+ Human Language Technology Center of Excellence, Johns Hopkins University
+
+ Read publication ↗ (https://www.aclweb.org/anthology/W14-3207)Citation details (/informatics/read/publications/src-6a76d25fd47a-80f4aac1.html)

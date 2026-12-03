@@ -1,0 +1,65 @@
+Mental and Physical Health Impacts of Mindfulness Training for College Undergraduates: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38250521-babadc15.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mental and Physical Health Impacts of Mindfulness Training for College Undergraduates: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. (https://doi.org/10.1007/s12671-023-02212-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Mindfulness · 2023
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Mindfulness generally outperformed active/inactive controls; strongest evidence concerned anxiety/depression. Delivery-mode moderators did not establish equivalence.
+
+Publication bias and other study-quality concerns; eligibility based on mean age does not guarantee all participants 16–24; heterogeneous programmes and outcomes.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Supports testing accessible student mindfulness options, with no assumption that a portal reproduces the studied programmes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-38250521. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+58 studies
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38250521
+
+Supports testing accessible student mindfulness options, with no assumption that a portal reproduces the studied programmes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Systematic review/meta-analysis of RCTs
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38250521/) · Study source 2 ↗ (https://doi.org/10.1007/s12671-023-02212-6) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10798265/) · Study source 4 ↗ (https://api.crossref.org/works/10.1007%2Fs12671-023-02212-6) · Study source 5 ↗ (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10798265&retmode=xml)
+
+ Read publication ↗ (https://doi.org/10.1007/s12671-023-02212-6)Citation details (/informatics/read/publications/youth-pmid-38250521-babadc15.html)

@@ -1,0 +1,19 @@
+Irregular light schedules disrupt daily rhythms and dysregulate genes involved in neuroplasticity, motivation, and stress responses
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-40749778-c0e01dfb.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Irregular light schedules disrupt daily rhythms and dysregulate genes involved in neuroplasticity, motivation, and stress responses (https://doi.org/10.1016/j.pbb.2025.174075) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Pharmacology, biochemistry, and behavior · 2025
+
+ Controlled mouse light-schedule experiment
+
+ Study summary
+
+Short-term changes to the light–dark schedule disrupted circadian rhythms and region-dependent expression of genes including Oxtr, Cry2 and Per2, despite limited behavioural changes.
+
+Mouse light-schedule disruption is distinct from human screen use, EMDR or geometric stimulation. The abstract does not establish a single direction of Oxtr change across tissues and time points.
+
+ Read publication ↗ (https://doi.org/10.1016/j.pbb.2025.174075)Citation details (/informatics/read/publications/pmid-40749778-c0e01dfb.html)

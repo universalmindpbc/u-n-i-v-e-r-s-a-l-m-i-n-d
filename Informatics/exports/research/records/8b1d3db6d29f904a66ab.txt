@@ -1,0 +1,65 @@
+Mindfulness instruction for medication adherence among adolescents and young adults living with HIV: a randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-35914112-8b1d3db6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness instruction for medication adherence among adolescents and young adults living with HIV: a randomized controlled trial. (https://doi.org/10.1080/09540121.2022.2105796) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+AIDS care · 2022
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Medication adherence improved post-programme; viral-load comparison p=.052 does not meet conventional .05 threshold. Mindfulness later decreased.
+
+Small sample, baseline viral-load/mindfulness imbalance and pooled control conditions; medically specific HIV cohort.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Shows why supportive skills should complement clinical care; cannot generalise disease outcomes to the lab.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: hiv-youth-mbsr-2015-2017. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Nine adapted MBSR sessions versus health-education/usual-care controls
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+74 randomised (34 MBSR, 32 health education, 8 usual care); 68 retained after withdrawals
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+hiv-youth-mbsr-2015-2017
+
+Shows why supportive skills should complement clinical care; cannot generalise disease outcomes to the lab. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial
+
+Masking: Outcome/data extraction staff masked; participant/provider masking not established.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/35914112/) · Study source 2 ↗ (https://doi.org/10.1080/09540121.2022.2105796) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9712224/) · Study source 4 ↗ (https://api.crossref.org/works/10.1080%2F09540121.2022.2105796) · Study source 5 ↗ (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9712224&retmode=xml)
+
+ Read publication ↗ (https://doi.org/10.1080/09540121.2022.2105796)Citation details (/informatics/read/publications/youth-pmid-35914112-8b1d3db6.html)

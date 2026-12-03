@@ -1,0 +1,31 @@
+Digital meditation at scale: a randomized citizen science trial comparing four meditation practices
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/masked-language-wahbeh2026-a6a648a1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Digital meditation at scale: a randomized citizen science trial comparing four meditation practices (https://link.springer.com/article/10.1186/s40359-026-05869-5) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Digital evaluation context · Large randomized study; attrition limitations
+
+Function in the rationale: A useful design and feasibility reference for digital delivery, active controls, HRV and EEG.
+
+BMC Psychology · 2026
+
+ Randomized digital trial; 1,211 participants assigned to meditation or music conditions
+
+ Study summary
+
+Four weeks of practice were assessed with subjective, EEG and HRV measures. The preregistered primary findings did not survive multiplicity correction.
+
+Active practices, including mantra, differ from masked playback; substantial attrition complicates interpretation.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized digital trial; 1,211 participants assigned to meditation or music conditions
+
+A useful design and feasibility reference for digital delivery, active controls, HRV and EEG.
+
+ Read publication ↗ (https://link.springer.com/article/10.1186/s40359-026-05869-5)Citation details (/informatics/read/publications/masked-language-wahbeh2026-a6a648a1.html)

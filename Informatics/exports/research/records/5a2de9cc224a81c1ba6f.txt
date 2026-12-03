@@ -1,0 +1,65 @@
+Research Review: The effects of mindfulness-based interventions on cognition and mental health in children and adolescents - a meta-analysis of randomized controlled trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-30345511-5a2de9cc.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Research Review: The effects of mindfulness-based interventions on cognition and mental health in children and adolescents - a meta-analysis of randomized controlled trials. (https://doi.org/10.1111/jcpp.12980) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of child psychology and psychiatry, and allied disciplines · 2019
+
+ Systematic review / meta-analysis
+
+ Study summary
+
+Small overall benefits; active-control advantages limited to mindfulness, depression and anxiety/stress.
+
+Earlier evidence base superseded/extended by 2022 update; small studies and heterogeneous controls. Do not add overlapping review participant counts.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Historical synthesis for teacher-delivered sustained mindfulness, interpreted alongside newer null/limited findings.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: dunning-youth-mindfulness-reviews. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Systematic review / meta-analysis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+33 independent studies; 3,666 participants; 17 active-control studies
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+dunning-youth-mindfulness-reviews
+
+Historical synthesis for teacher-delivered sustained mindfulness, interpreted alongside newer null/limited findings. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Meta-analysis of randomised controlled trials
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/30345511/) · Study source 2 ↗ (https://doi.org/10.1111/jcpp.12980) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6546608/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6546608/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1111%2Fjcpp.12980)
+
+ Read publication ↗ (https://doi.org/10.1111/jcpp.12980)Citation details (/informatics/read/publications/youth-pmid-30345511-5a2de9cc.html)

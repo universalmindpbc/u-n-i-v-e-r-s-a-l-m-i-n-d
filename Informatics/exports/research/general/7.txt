@@ -1,0 +1,495 @@
+Computing, trust and economics
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/7.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 07
+
+Computing, trust and economics
+
+Trust FactorChapter Trust Factor: 1 of 351 papers
+
+Quantum computing methods for bioinformatics and gene-expression modelling
+
+10 papers
+
+ The prospects of quantum computing in computational molecular biology (https://doi.org/10.1002/wcms.1481) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ WIREs Computational Molecular Science · 2021
+
+ Peer-reviewed review · 4 citations
+
+ “Quantum computers promise faster algorithms that can affect molecular biology and bioinformatics – for example, in data analysis, electronic structure simulations and protein modeling.”
+
+“The potential of even small quantum computers to outperform the best supercomputers on certain tasks may prove transformative to computational biology, promising to make impossible problems difficult, and difficult problems routine.”
+
+“There are potential benefits across the entire field, from the ability to process vast amounts of information and run machine learning algorithms far more efficiently, to algorithms for quantum simulation that are poised to improve computational calculations in drug discovery, to quantum algorithms for optimization that may advance fields from protein structure prediction to network analysis.”
+
+ Study methods and measurements
+
+Study design and blinding
+
+The author institution identifies this as a peer-reviewed review of quantum computation. The imported citation linked to the military binaural-beat trial in error; the publisher DOI and university record resolve its identity.
+
+Study source 1 ↗ (https://ora.ox.ac.uk/objects/uuid%3A9fcfe879-d852-4678-a21d-f9bc009d43be) · Study source 2 ↗ (https://doi.org/10.1002/wcms.1481)
+
+ Read publication ↗ (https://doi.org/10.1002/wcms.1481)Citation details (/informatics/read/publications/src-9329423f6826-c56d5fdc.html)
+
+ Quantum Computing-Applications in Bioinformatics (https://www.ijcaonline.org/archives/volume177/number12/baiskhiyar-2019-ijca-919527.pdf)
+
+ International Journal of Computer Applications
+
+ “Quantum computing equipped with features such as superposition, entanglement, parallelism possesses the potential capability to tackle many problems that are classical computing unable to solve.
+
+Although quantum computing is yet in a nascent phase, it paves the way towards a new era of power computing which will enable to solve complicated problems including genome assembly, discovering protein- DNA binding interaction, disease detection and many more.”
+
+ Read publication ↗ (https://www.ijcaonline.org/archives/volume177/number12/baiskhiyar-2019-ijca-919527.pdf)Citation details (/informatics/read/publications/src-ba204cd2f0e1-490a438e.html)
+
+ Scalable Quantum Simulation of Molecular Energies (https://journals.aps.org/prx/abstract/10.1103/PhysRevX.6.031007)
+
+ Physical Review X
+
+ 565 citations
+
+ “Our findings suggest that the quantum simulation of classically intractable molecules may be possible without the overhead of quantum error correction.”
+
+ Read publication ↗ (https://journals.aps.org/prx/abstract/10.1103/PhysRevX.6.031007)Citation details (/informatics/read/publications/src-8b2ea769f9f9-907740c6.html)
+
+ Α Quantum Pattern Recognition Method for Improving Pairwise Sequence Alignment (https://www.nature.com/articles/s41598-019-43697-3)
+
+ Scientific Reports (Nature Portfolio)
+
+ 2 citations
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-019-43697-3)Citation details (/informatics/read/publications/src-199d07efad3e-970a100a.html)
+
+ Finding low-energy conformations of lattice protein models by quantum annealing (https://doi.org/10.1038/srep00571) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2012
+
+ 234 citations
+
+ “Lattice protein folding models are a cornerstone of computational biophysics.
+
+This first implementation of a biophysical problem paves the way towards studying optimization problems in biophysics and statistical mechanics using quantum devices.”
+
+ Read publication ↗ (https://doi.org/10.1038/srep00571)Citation details (/informatics/read/publications/pmid-22891157-c5ebbe18.html)
+
+ Cloud Quantum Computing of an Atomic Nucleus (https://arxiv.org/abs/1801.03897)
+
+ ArXiv Quantum Physics
+
+ 172 citations
+
+ “Our work is the first step towards scalable nuclear structure computations on a quantum processor via the cloud, and it sheds light on how to map scientific computing applications onto nascent quantum devices.”
+
+ Read publication ↗ (https://arxiv.org/abs/1801.03897)Citation details (/informatics/read/publications/src-1fa27d13ad19-00ff1371.html)
+
+ Quantum annealing versus classical machine learning applied to a simplified computational biology problem (https://www.nature.com/articles/s41534-018-0060-8)
+
+ npj Quantum Information (Nature Portfolio)
+
+ 50 citations
+
+ “Transcription factors regulate gene expression, but how these proteins recognize and specifically bind to their DNA targets is still debated. Machine learning models are effective means to reveal interaction mechanisms. Here we studied the ability of a quantum machine learning approach to classify and rank binding affinities.”
+
+“Despite technological limitations, we find a slight advantage in classification performance and nearly equal ranking performance using the quantum annealer for these fairly small training data sets.”
+
+“Thus, we propose that quantum annealing might be an effective method to implement machine learning for certain computational biology problems.
+
+ Read publication ↗ (https://www.nature.com/articles/s41534-018-0060-8)Citation details (/informatics/read/publications/src-32ff0961cd36-635c7b4f.html)
+
+ Quantum Computing at the Frontiers of Biological Sciences (https://arxiv.org/abs/1911.07127)
+
+ Nature Methods
+
+ 4 citations
+
+ Read publication ↗ (https://arxiv.org/abs/1911.07127)Citation details (/informatics/read/publications/src-0096ffba98ce-a5688485.html)
+
+ Quantum Computing, Grover’s Search Algorithm and its Application in Bioinformatics (https://doi.org/10.1142/S0219607706000171)
+
+ Cosmos
+
+ Read publication ↗ (https://doi.org/10.1142/S0219607706000171)Citation details (/informatics/read/publications/src-c04464bc7c82-63f8e946.html)
+
+ YinYang Bipolar Relativity: A Unifying Theory of Nature, Agents and Causality with Applications in Quantum Computing, Cognitive Informatics and Life Sciences (https://www.igi-global.com/book.aspx?ref=yinyang-bipolar-relativity&titleid=45961&f=hardcover-e-book&f=hardcover-e-book)
+
+ Georgia Southern University
+
+ 81 citations
+
+ Read publication ↗ (https://www.igi-global.com/book.aspx?ref=yinyang-bipolar-relativity&titleid=45961&f=hardcover-e-book&f=hardcover-e-book)Citation details (/informatics/read/publications/src-c7690e396a71-aeb52d79.html)
+
+Corporate social responsibility and consumer trust
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+23 papers
+
+ 2015 Cone Communications/Ebiquity Global CSR Study (https://odpowiedzialnybiznes.pl/wp-content/uploads/2015/06/publikacje_2015_cone_communications_ebiquity_global_csr_study.pdf)
+
+ Cone
+
+ 5 citations
+
+ “91% of global consumers expect companies to do more than make a profit, but also operate responsibly to address social and environmental issues”
+
+“84% say they seek out responsible products whenever possible”
+
+“87% will purchase a product because the company advocated for a cause they care about”
+
+ Read publication ↗ (https://odpowiedzialnybiznes.pl/wp-content/uploads/2015/06/publikacje_2015_cone_communications_ebiquity_global_csr_study.pdf)Citation details (/informatics/read/publications/src-79f3e30fa012-672af453.html)
+
+ Doing Well by Doing Good: Increasingly, Consumers care about corporate social responsibility, but does it convert to consumption? (https://www.unioncamere.gov.it/sites/default/files/articoli/2022-04/corporate-social-responsibilty-nielsen%20%283%29.pdf)
+
+ Nielson
+
+ 6 citations
+
+ Read publication ↗ (https://www.unioncamere.gov.it/sites/default/files/articoli/2022-04/corporate-social-responsibilty-nielsen%20%283%29.pdf)Citation details (/informatics/read/publications/src-0331f0f8df05-c9972bc5.html)
+
+ Meaningful Brands (https://meaningful-brands.com/)
+
+ Havas Vivendi
+
+ 15 citations
+
+ Read publication ↗ (https://meaningful-brands.com/)Citation details (/informatics/read/publications/src-8fc39ea39386-a51be853.html)
+
+ The Right Culture: Not Just About Employee Satisfaction (https://www.gallup.com/workplace/236366/right-culture-not-employee-satisfaction.aspx)
+
+ Gallop
+
+ 9 citations
+
+ “Many employees who are not engaged want a reason to be inspired.”
+
+“Approaching inspired engagement as a way to happiness, as a business strategy, yields better results than wellbeing on its own”
+
+“Highly engaged organizations share common philosophies and practices”
+
+ Read publication ↗ (https://www.gallup.com/workplace/236366/right-culture-not-employee-satisfaction.aspx)Citation details (/informatics/read/publications/src-c0ab648e5e97-2a80d053.html)
+
+ JB Hi-Fi Saving to the Tune of $8M With Workplace Giving Program (https://web.archive.org/web/20251016055613/https://probonoaustralia.com.au/news/2018/07/jb-hi-fi-saving-tune-8m-workplace-giving-program/)
+
+ Workplace Giving Australia
+
+ 10 citations
+
+ “JB Hi-Fi recently commissioned a report on the program from Workplace Giving Australia, and discovered the positive impact of workplace giving on workplace culture, employee engagement and ROI”
+
+“91 per cent of staff felt proud to be a JB Hi-Fi employee”
+
+“76 per cent thought that workplace giving made JB Hi-Fi a better company to work for”
+
+“65 per cent of workplace giving employees felt more actively engaged in their work”
+
+“The company’s Helping Hands workplace giving initiative, established in 2008, provides 12,000 employees the opportunity to donate to nine charity partners through regular payroll donations.
+
+All donations are matched by the company, the program involves 80 per cent of staff, and has generated more than $15 million so far for its charity partners.”
+
+ Read archived publication ↗ (https://web.archive.org/web/20251016055613/https://probonoaustralia.com.au/news/2018/07/jb-hi-fi-saving-tune-8m-workplace-giving-program/)Citation details (/informatics/read/publications/src-8fa7c87846bb-81132367.html)
+
+ Leading the social enterprise: Reinvent with a human focus 2019 (https://www.deloitte.com/us/en/insights/topics/talent/human-capital-trends/2019/leading-social-enterprise.html)
+
+ Deloitte Global Human Capital Trends
+
+ 17 citations
+
+ “65% of CEOs rated “inclusive growth” as a top three strategic concern, more than three times greater than the proportion citing “shareholder value””
+
+“In 2019, the number one measurement of success cited by CEOs, is societal impact, including income, inequality, diversity and the environment”
+
+ Read publication ↗ (https://www.deloitte.com/us/en/insights/topics/talent/human-capital-trends/2019/leading-social-enterprise.html)Citation details (/informatics/read/publications/src-1bdc22144734-c4f5ce45.html)
+
+ The road ahead: The KPMG Survey of Corporate Responsibility Reporting 2017 (https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2017/10/kpmg-survey-of-corporate-responsibility-reporting-2017.pdf)
+
+ KPMG
+
+ 23 citations
+
+ Read publication ↗ (https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2017/10/kpmg-survey-of-corporate-responsibility-reporting-2017.pdf)Citation details (/informatics/read/publications/src-62d753228d9f-3c7bab02.html)
+
+ Project ROI Report: Defining the Competitive and Financial Advantages of Corporate Responsibility and Sustainability (https://www.issuelab.org/resources/22448/22448.pdf)
+
+ Project ROI
+
+ 7 citations
+
+ “CSR Assets can support returns related to:
+
+* Share price and market value * Sales and revenue * Reputation and brand * Human resources * Risk and license to operate
+
+CSR could avoid revenue losses of up to 7% of a company’s market value.
+
+It can also reduce the employee turnover rate by a staggering 50%.”
+
+ Read publication ↗ (https://www.issuelab.org/resources/22448/22448.pdf)Citation details (/informatics/read/publications/src-f5f4305c559e-cf40c1a2.html)
+
+ Perceived CSR and Corporate Reputation: The Mediating Role of Employee Trust (https://doi.org/10.1177/0256090918794823) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Vikalpa: The Journal for Decision Makers · 2018
+
+ 593 citations
+
+ Read publication ↗ (https://doi.org/10.1177/0256090918794823)Citation details (/informatics/read/publications/doi-16fea1e714a7ade6-49d6b4e0.html)
+
+ Do Stock Market Investors Reward Companies with Reputations for Social Performance? (https://doi.org/10.1057/palgrave.crr.1540048) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Corporate Reputation Review · 1998
+
+ 111 citations
+
+ Read publication ↗ (https://doi.org/10.1057/palgrave.crr.1540048)Citation details (/informatics/read/publications/doi-06a35c77903dbedd-e3222dd0.html)
+
+ CSR and Market Valuation: International Evidence (https://doi.org/10.2139/ssrn.1833581)
+
+ AFFI
+
+ 26 citations
+
+ Read publication ↗ (https://doi.org/10.2139/ssrn.1833581)Citation details (/informatics/read/publications/src-41119f037bd1-ea144ccf.html)
+
+ Corporate Social Responsibility and Stock Prices: The Environmental Awareness of Shareholders (http://corporate-sustainability.org/wp-content/uploads/arcs-2012-Flammer.pdf)
+
+ Corporate Sustainability
+
+ 42 citations
+
+ Read publication ↗ (http://corporate-sustainability.org/wp-content/uploads/arcs-2012-Flammer.pdf)Citation details (/informatics/read/publications/src-3a89367924ad-3133b14d.html)
+
+ Corporate Social Performance and Stock Returns: UK Evidence from Disaggregate Measures (https://doi.org/10.2469/dig.v37.n2.4619) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ CFA Digest · 2007
+
+ 732 citations
+
+ Read publication ↗ (https://doi.org/10.2469/dig.v37.n2.4619)Citation details (/informatics/read/publications/doi-16f513abd981c573-e3dc2ade.html)
+
+ The Effect of CSR on Stock Performance: New Evidence for the USA and Europe (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1102528)
+
+ Center of Economic Research at ETH Zurich
+
+ 54 citations
+
+ Read publication ↗ (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1102528)Citation details (/informatics/read/publications/src-d899a7527d6e-3eb5af9a.html)
+
+ Do social responsibility disclosures show improvements on stock price? (https://muse.jhu.edu/article/621336/summary)
+
+ The Journal of Developing Areas
+
+ 12 citations
+
+ Read publication ↗ (https://muse.jhu.edu/article/621336/summary)Citation details (/informatics/read/publications/src-9903c78b8bca-5628cd3f.html)
+
+ The influence of the implementation of CSR on business strategy: An empirical approach based on Cameroonian enterprises (https://www.econstor.eu/bitstream/10419/187533/1/S2214462516300135-main.pdf)
+
+ The University of Yaounde II, Yaounde, Cameroon
+
+ 4 citations
+
+ Read publication ↗ (https://www.econstor.eu/bitstream/10419/187533/1/S2214462516300135-main.pdf)Citation details (/informatics/read/publications/src-973ffd9f69b7-4ed2c838.html)
+
+ The expansion of non-financial reporting: an exploratory study (https://doi.org/10.1080/00014788.2018.1470141)
+
+ Journal of Accounting & Business Research
+
+ 7 citations
+
+ Read publication ↗ (https://doi.org/10.1080/00014788.2018.1470141)Citation details (/informatics/read/publications/src-34b978285d9c-13192c22.html)
+
+ The Link Between Competitive Advantage and Corporate Social Responsibility (https://hbr.org/2006/12/strategy-and-society-the-link-between-competitive-advantage-and-corporate-social-responsibility)
+
+ Harvard Business Review
+
+ 10,194 citations
+
+ Read publication ↗ (https://hbr.org/2006/12/strategy-and-society-the-link-between-competitive-advantage-and-corporate-social-responsibility)Citation details (/informatics/read/publications/src-eb73dd2f6645-a0ea8a7b.html)
+
+ Converting Social Problems into Business Opportunities: The New Meaning of Corporate Social Responsibility (https://search.proquest.com/openview/8dde78b449d8452c447619ddb82d15f9/1?pq-origsite=gscholar&cbl=42246)
+
+ California Management Review
+
+ 1,126 citations
+
+ Read publication ↗ (https://search.proquest.com/openview/8dde78b449d8452c447619ddb82d15f9/1?pq-origsite=gscholar&cbl=42246)Citation details (/informatics/read/publications/src-2c4944155b58-013697a0.html)
+
+ Corporate Social Responsibility, Customer Satisfaction, and Market Value (https://doi.org/10.1509/jmkg.70.4.001)
+
+ Journal of Marketing
+
+ 2,715 citations
+
+ Read publication ↗ (https://doi.org/10.1509/jmkg.70.4.001)Citation details (/informatics/read/publications/src-f9996534c3de-44734268.html)
+
+ Valuing social responsibility programs (https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Valuing%20social%20responsibility%20programs/Valuing%20social%20responsibility%20programs.pdf)
+
+ McKinsey
+
+ 9 citations
+
+ Read publication ↗ (https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Valuing%20social%20responsibility%20programs/Valuing%20social%20responsibility%20programs.pdf)Citation details (/informatics/read/publications/src-f8cfd5c578c0-a95d167e.html)
+
+ Making the most of corporate social responsibility (https://www.mckinsey.com/featured-insights/leadership/making-the-most-of-corporate-social-responsibility)
+
+ McKinsey
+
+ 64 citations
+
+ Read publication ↗ (https://www.mckinsey.com/featured-insights/leadership/making-the-most-of-corporate-social-responsibility)Citation details (/informatics/read/publications/src-65918bab6057-2e41af56.html)
+
+ Beyond corporate social responsibility: Integrated external engagement (https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/beyond-corporate-social-responsibility-integrated-external-engagement)
+
+ McKinsey
+
+ 69 citations
+
+ Read publication ↗ (https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/beyond-corporate-social-responsibility-integrated-external-engagement)Citation details (/informatics/read/publications/src-0b5043af2ada-3eac8576.html)
+
+Wellbeing, trust and economic participation
+
+18 papers
+
+ Spending Money on Others Promotes Happiness (https://pubmed.ncbi.nlm.nih.gov/18356530/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Science (New York, N.Y.) · 2008
+
+ 1,621 citations
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/18356530/)Citation details (/informatics/read/publications/pmid-18356530-adce757c.html)
+
+ The Macroeconomics of Happiness (https://doi.org/10.2139/ssrn.285918)
+
+ Review of Economics and Statistics
+
+ 1,913 citations
+
+ Read publication ↗ (https://doi.org/10.2139/ssrn.285918)Citation details (/informatics/read/publications/src-81feac0bd644-bf6a5495.html)
+
+ World happiness report [2012] (https://open.library.ubc.ca/media/download/pdf/52383/1.0053622/3)
+
+ University of British Columbia Library
+
+ 1,893 citations
+
+ Read publication ↗ (https://open.library.ubc.ca/media/download/pdf/52383/1.0053622/3)Citation details (/informatics/read/publications/src-3f86d9ca1d91-249415e4.html)
+
+ Income and Happiness: Towards a Unified Theory (https://doi.org/10.1111/1468-0297.00646) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Economic Journal · 2001
+
+ 3,262 citations
+
+ Read publication ↗ (https://doi.org/10.1111/1468-0297.00646)Citation details (/informatics/read/publications/doi-b76baa5fd9acdf58-f5a5d945.html)
+
+ Happiness, Economy and Institutions (https://doi.org/10.2139/ssrn.203211)
+
+ The Economic Journal · 2000
+
+ 1,957 citations
+
+ Read publication ↗ (https://doi.org/10.2139/ssrn.203211)Citation details (/informatics/read/publications/doi-1a368149449ab40a-ee5f21fc.html)
+
+ What Can Economists Learn from Happiness Research? (https://doi.org/10.1257/002205102320161320)
+
+ Journal of Economic Literature
+
+ Read publication ↗ (https://doi.org/10.1257/002205102320161320)Citation details (/informatics/read/publications/src-e9e860c4c356-0e0b4139.html)
+
+ Happiness and Economic Performance (https://doi.org/10.1111/j.1468-0297.1997.tb00085.x)
+
+ The Economic Journal
+
+ 4,254 citations
+
+ Read publication ↗ (https://doi.org/10.1111/j.1468-0297.1997.tb00085.x)Citation details (/informatics/read/publications/src-29d7f1722875-4599cf19.html)
+
+ Happiness - A Revolution in Economics (https://pdfs.semanticscholar.org/f1e1/fcfea840733b67bec7487195b3693a7b79ff.pdf)
+
+ MIT
+
+ 1,137 citations
+
+ Read publication ↗ (https://pdfs.semanticscholar.org/f1e1/fcfea840733b67bec7487195b3693a7b79ff.pdf)Citation details (/informatics/read/publications/src-c395c5051a97-226bc45d.html)
+
+ Happiness and the Human Development Index: The Paradox of Australia (https://www.nber.org/papers/w11416)
+
+ NBER
+
+ 214 citations
+
+ Read publication ↗ (https://www.nber.org/papers/w11416)Citation details (/informatics/read/publications/src-61127c5b6ae5-a13f8621.html)
+
+ Happiness and the Human Development Index: Australia Is Not a Paradox (https://doi.org/10.1111/j.1467-8462.2006.00408.x)
+
+ Australian Economic Review
+
+ 130 citations
+
+ Read publication ↗ (https://doi.org/10.1111/j.1467-8462.2006.00408.x)Citation details (/informatics/read/publications/src-56579cb2ab4b-2f921b9a.html)
+
+ Happiness and Growth the World Over: Time Series Evidence on the Happiness-Income Paradox (https://doi.org/10.2139/ssrn.1369806)
+
+ IZA
+
+ 250 citations
+
+ Read publication ↗ (https://doi.org/10.2139/ssrn.1369806)Citation details (/informatics/read/publications/src-d14e94a49dd0-68017513.html)
+
+ Development as Happiness: The Subjective Perception of Happiness and UNDP’s Analysis of Poverty, Wealth and Development (https://doi.org/10.1007/978-94-007-5702-8_15)
+
+ Journal of Happiness Studies · 2013
+
+ 125 citations
+
+ Read publication ↗ (https://doi.org/10.1007/978-94-007-5702-8_15)Citation details (/informatics/read/publications/doi-ed68cfcb4dcfc73a-3ca787a3.html)
+
+ Wealth and Happiness Revisited – Growing National Income Does Go with Greater Happiness Social Indicator Research (https://link.springer.com/article/10.1023/A:1024790530822)
+
+ 626 citations
+
+ Read publication ↗ (https://link.springer.com/article/10.1023/A:1024790530822)Citation details (/informatics/read/publications/src-cd60e63a37c8-dbf14d1f.html)
+
+ United Nations Development Programme Human Development Index (HDI) (http://hdr.undp.org/en/content/human-development-index-hdi)
+
+ UNDP
+
+ 2 citations
+
+ Read publication ↗ (http://hdr.undp.org/en/content/human-development-index-hdi)Citation details (/informatics/read/publications/src-afa869d2686e-247b2f35.html)
+
+ OECD Better Life Index (http://www.oecdbetterlifeindex.org/)
+
+ OECD
+
+ 1,056 citations
+
+ Read publication ↗ (http://www.oecdbetterlifeindex.org/)Citation details (/informatics/read/publications/src-22567131f310-d5406de2.html)
+
+ World Happiness Report (https://worldhappiness.report/)
+
+ United Nations Sustainable Development Solutions Network
+
+ 1,143 citations
+
+ Read publication ↗ (https://worldhappiness.report/)Citation details (/informatics/read/publications/src-94a4e0f0ceac-641f9857.html)
+
+ Happy Planet Index - Sustainable Wellbeing (http://happyplanetindex.org/)
+
+ New Economics Foundation
+
+ 225 citations
+
+ Read publication ↗ (http://happyplanetindex.org/)Citation details (/informatics/read/publications/src-d5a8539d2615-2adde495.html)
+
+ Global Happiness and Well-Being Policy Report (http://www.happinesscouncil.org/)
+
+ UN Sustainable Development Solutions Network
+
+ 2 citations
+
+ Read publication ↗ (http://www.happinesscouncil.org/)Citation details (/informatics/read/publications/src-48c16fe9201b-959a6069.html)
+
+← Visual interventions and art therapy (/informatics/research/?collection=general&chapter=6)Neurotransmitters, stress and synaptic plasticity → (/informatics/research/?collection=general&chapter=8)

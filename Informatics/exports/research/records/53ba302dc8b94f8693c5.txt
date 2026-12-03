@@ -1,0 +1,31 @@
+The antidepressant effect of whole-body hyperthermia is associated with the classical interleukin-6 signaling pathway.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-38677624-53ba302d.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The antidepressant effect of whole-body hyperthermia is associated with the classical interleukin-6 signaling pathway. (https://pubmed.ncbi.nlm.nih.gov/38677624/) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Brain, behavior, and immunity · 2024
+
+ Secondary biomarker analysis of randomized sham trial
+
+ Study summary
+
+An acute increase in the IL-6-to-soluble-IL-6-receptor ratio after whole-body hyperthermia was associated with later depression improvement, consistent with a proposed classical-signalling mechanism.
+
+Small secondary analysis; a circulating ratio is not direct proof of cellular signalling. Illustrates context-dependent biology rather than a universal benefit of IL-6 suppression. Linked correction notice identified; its full content remains unresolved in this appraisal. Access: Indexed abstract reviewed; full-text methods not comprehensively assessed.
+
+ Study methods and measurements
+
+Evidence
+
+Secondary biomarker analysis of randomized sham trial
+
+Participants
+
+34 randomized; 26 in biomarker analysis
+
+Mental-health IL-6 evidence; association and treatment effects appraised separately
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/38677624/)Citation details (/informatics/read/publications/pmid-38677624-53ba302d.html)

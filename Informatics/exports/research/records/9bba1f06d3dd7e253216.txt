@@ -1,0 +1,29 @@
+Practical RGB Measurement of Fluorescence and Blood Distributions in Skin
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-bb8bd49cde6956-9bba1f06.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Practical RGB Measurement of Fluorescence and Blood Distributions in Skin (https://doi.org/10.2352/cic.2024.32.1.24)
+
+ Color and Imaging Conference · 2024
+
+ Conference publication
+
+ Study summary
+
+Reference associated with RGB Measurement of Fluorescence and Blood Distributions in Skin.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-164
+
+NPL-164 · Metadata reconciledConference publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Original bibliography wording · not independently appraisedNogué S, Maguire C, Sherlock A et al. (2024). "Practical RGB Measurement of Fluorescence and Blood Distributions in Skin." Color and Imaging Conference 32(1):133–141 — Commodity RGB cameras isolate elastin fluorescence + haemoglobin/melanin chromophores via Donaldson re-radiation matrices; no UV capture or dense hyperspectral rig required
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://api.crossref.org/works/10.2352%2FCIC.2024.32.1.24)
+
+ Read publication ↗ (https://doi.org/10.2352/cic.2024.32.1.24)Citation details (/informatics/read/publications/hsi-bb8bd49cde6956-9bba1f06.html)

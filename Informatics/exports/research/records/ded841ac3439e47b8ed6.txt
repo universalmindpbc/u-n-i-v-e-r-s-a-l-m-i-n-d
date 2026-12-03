@@ -1,0 +1,55 @@
+An interpersonally based intervention for low-income pregnant women with intimate partner violence: a pilot study.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-21153559-ded841ac.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+An interpersonally based intervention for low-income pregnant women with intimate partner violence: a pilot study. (https://doi.org/10.1007/s00737-010-0195-x) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Archives of women's mental health · 2011
+
+ Randomized controlled trial
+
+ Study summary
+
+The pilot did not significantly reduce major depressive episodes, PTSD diagnosis or IPV. Symptom-level effects suggested possible benefit and require larger trials.
+
+Small pilot with short postpartum follow-up; symptom effect sizes do not establish prevention of diagnoses or further violence.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Interpersonal-psychotherapy-based intervention addressing social support and transition to motherhood. Four antenatal sessions and one booster within two weeks after delivery.
+
+Comparison
+
+Control group; specific care content not established from abstract.
+
+Participants
+
+54 women randomly assigned to intervention or control.
+
+Measurement
+
+Major depression, PTSD and IPV; PTSD and depression symptoms
+
+Timing
+
+Pregnancy through 3 months postpartum; During pregnancy and postpartum
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+54 women randomly assigned to intervention or control.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21153559%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1007%2Fs00737-010-0195-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s00737-010-0195-x)Citation details (/informatics/read/publications/dv-adult-therapy-21153559-ded841ac.html)

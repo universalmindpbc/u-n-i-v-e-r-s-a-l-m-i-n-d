@@ -1,0 +1,27 @@
+Imaging translation in single cells using fluorescent microscopy.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-1bfd258cce7eef-84957de9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Imaging translation in single cells using fluorescent microscopy. (https://pubmed.ncbi.nlm.nih.gov/22960595/)
+
+ Cold Spring Harbor perspectives in biology · 2012
+
+ Review
+
+ Study summary
+
+Reference associated with Tryptophan Autofluorescence as a Primary Optical Marker of Gene Transcription.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-197
+
+NPL-197 · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedChao JA, Yoon YJ, Singer RH (2012). "Imaging Translation in Single Cells Using Fluorescent Microscopy." Cold Spring Harbor Perspectives in Biology 4(11):a012310 (PMC 3536344) — FUNCAT, fluorescent puromycin, fl-tRNA FRET, photoconvertible reporters, MS2/PP7 dual-label systems for single-molecule and single-cell translation imaging; establishes fluorescent microscopy as primary modality for visualising protein synthesis in vivo
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC3536344&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/22960595/)Citation details (/informatics/read/publications/hsi-1bfd258cce7eef-84957de9.html)

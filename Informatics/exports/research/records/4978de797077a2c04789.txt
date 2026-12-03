@@ -1,0 +1,55 @@
+Group-based Compassion-focused Therapy on Experiential Avoidance, Meaning-in-life, and Sense of Coherence in Female Survivors of Intimate Partner Violence with PTSD: A Randomized Controlled Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-32933348-4978de79.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Group-based Compassion-focused Therapy on Experiential Avoidance, Meaning-in-life, and Sense of Coherence in Female Survivors of Intimate Partner Violence with PTSD: A Randomized Controlled Trial. (https://doi.org/10.1177/0886260520958660) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Journal of interpersonal violence · 2022
+
+ Randomized controlled trial
+
+ Study summary
+
+Experiential avoidance decreased and meaning in life increased; sense of coherence did not significantly improve.
+
+Small inactive-control trial; same authors, sample size and dose suggest overlap with the companion report, grouped conservatively pending full-text verification.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Compassion-focused therapy. Eight sessions.
+
+Comparison
+
+No intervention.
+
+Participants
+
+42 women randomly assigned, 21 per group.
+
+Measurement
+
+Experiential avoidance and meaning in life; Sense of coherence
+
+Timing
+
+Post-treatment
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+42 women randomly assigned, 21 per group.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32933348%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1177%2F0886260520958660)
+
+ Read publication ↗ (https://doi.org/10.1177/0886260520958660)Citation details (/informatics/read/publications/dv-adult-therapy-32933348-4978de79.html)

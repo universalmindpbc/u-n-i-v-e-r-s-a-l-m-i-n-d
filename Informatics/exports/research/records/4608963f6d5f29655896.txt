@@ -1,0 +1,37 @@
+Golden ratio in venation patterns of dragonfly wings
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-023-34880-8-4608963f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Golden ratio in venation patterns of dragonfly wings (https://www.nature.com/articles/s41598-023-34880-8) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2023
+
+ Observational morphology with a geometric model · 6 citations
+
+ Study summary
+
+Measurements from 50 dragonfly wings reveal preferred intervein angles. A golden-angle and golden-ratio partition model describes selected features of the angle distributions.
+
+Geometric agreement is observational. The analysis does not experimentally establish a developmental cause or prove that this arrangement optimizes wing performance.
+
+ Study methods and measurements
+
+Evidence
+
+Observational morphology with a geometric model
+
+Measurement
+
+Angular distributions from 50 dragonfly wings
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Observational morphology with a geometric model. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-023-34880-8)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-023-34880-8)Citation details (/informatics/read/publications/nature-fibonacci-s41598-023-34880-8-4608963f.html)

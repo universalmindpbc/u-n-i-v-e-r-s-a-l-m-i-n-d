@@ -1,0 +1,219 @@
+Music and gene expression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/sound/3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 03
+
+Music and gene expression
+
+Trust FactorChapter Trust Factor: 1 of 315 papers
+
+Music-making, gene expression and stress
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 papers
+
+ Recreational Music-Making alters gene expression pathways in patients with coronary heart disease (https://doi.org/10.12659/msm.883807) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Medical science monitor : international medical journal of experimental and clinical research · 2013
+
+ 21 citations
+
+ “Relaxation through active engagement in Recreational Music Making may be more effective than quiet reading at altering gene expression and thus more clinically useful for stress amelioration”
+
+ Read publication ↗ (https://doi.org/10.12659/msm.883807)Citation details (/informatics/read/publications/pmid-23435350-2186e74b.html)
+
+ Recreational music-making modulates natural killer cell activity, cytokines, and mood states in corporate employees (https://pubmed.ncbi.nlm.nih.gov/17261984/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Medical science monitor : international medical journal of experimental and clinical research · 2007
+
+ 68 citations
+
+ “gene expression changes for interferon-gamma, interleukin-10, and improved mood, this RMM protocol has significant potential for utilization in the corporate wellness environment”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/17261984/)Citation details (/informatics/read/publications/pmid-17261984-076d170f.html)
+
+ Early music exposure modifies GluR2 protein expression in rat auditory cortex and anterior cingulate cortex (https://doi.org/10.1016/j.neulet.2007.05.005) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Neuroscience letters · 2007
+
+ 29 citations
+
+ Read publication ↗ (https://doi.org/10.1016/j.neulet.2007.05.005)Citation details (/informatics/read/publications/pmid-17543993-52b38cab.html)
+
+ Recreational music-making modulates immunological responses and mood states in older adults (https://pubmed.ncbi.nlm.nih.gov/20099470/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of medical and dental sciences · 2009
+
+ 45 citations
+
+ “improvement in immunological profile and mood states in the older group and the low level of energy required for participation suggest this music-making protocol has potential as a health improvement strategy for older individuals”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/20099470/)Citation details (/informatics/read/publications/pmid-20099470-eb23c808.html)
+
+ The effect of music performance on the transcriptome of professional musicians (https://www.nature.com/articles/srep09506) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2015
+
+ Controlled, non-randomized transcriptome study · 49 citations
+
+ Study summary
+
+Whole-blood gene expression changed after a two-hour concert performed by professional musicians. Genes including SNCA, FOS and DUSP1 contributed to the reported response, with enrichment of pathways related to neuronal activity and plasticity.
+
+Ten performers were compared with ten music-free controls. Blood transcription does not directly measure gene expression in the brain, and allocation was not randomized.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Participants
+
+10 professional performers and 10 controls
+
+Measurement
+
+Whole-blood transcriptome before and after two hours
+
+Genes measured
+
+SNCA, FOS, DUSP1
+
+Ten performers were compared with ten music-free controls. Blood transcription does not directly measure gene expression in the brain, and allocation was not randomized.
+
+Study design and blinding
+
+Controlled, non-randomized transcriptome study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep09506) · Study source 2 ↗ (https://doi.org/10.1038/srep09506) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5380155/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/25806429/)
+
+ Read publication ↗ (https://www.nature.com/articles/srep09506)Citation details (/informatics/read/publications/pmid-25806429-04a1420a.html)
+
+Music, NMDA receptors and learning
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+9 papers
+
+ Toward an Epigenetic View of Our Musical Mind (https://www.frontiersin.org/articles/10.3389/fgene.2011.00111/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Genetics · 2011
+
+ 15 citations
+
+ “In the hippocampus, following activation of NMDA receptors and extracellular signal-regulated kinase (essential events in several forms of LTP) acetylation and phosphorylation of histone H3 are increased (Reul et al., 2009)”
+
+“In neuroscience, LTP long-term potentiation is a persistent strengthening of synapses based on recent patterns of activity. These are patterns of synaptic activity that produce a long-lasting increase in signal transmission between two neurons (Wikipedia)”
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fgene.2011.00111/full)Citation details (/informatics/read/publications/pmid-22303405-2b0bbd84.html)
+
+ Art and science: how musical training shapes the brain (https://pmc.ncbi.nlm.nih.gov/articles/PMC3797461/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2013
+
+ 97 citations
+
+ “the expression of N-Methyl-aspartate (NMDA) glutamate receptors has been implicated in increasing synaptic efficacy to bring about learning, with more effective learning taking place in animals with more NMDA receptors (for review, see Lau and Zukin, 2007)”
+
+“Auditory enrichment early in life through music exposure has been linked to increased NMDA receptor expression in the rat auditory cortex, paralleled by improved performance on auditory discrimination and learning and memory tasks (Tang et al., 1999; Xu et al., 2009; see also Cui et al., 2009)”
+
+“it is possible that early enrichment through musical training may cause an upregulation of proteins like NMDA receptors to promote synaptic efficacy and improve auditory learning abilities, in turn feeding back to promote musical development”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3797461/)Citation details (/informatics/read/publications/pmid-24137142-d1097ba1.html)
+
+ Anxiolytic effect of Mozart music over short and long photoperiods as part of environmental enrichment in captive Rattus norvegicus (Rodentia: Muridae) (http://www.sjlas.org/index.php/SJLAS/article/download/341/266)
+
+ Scandinavian Journal of Laboratory Animal Science
+
+ 5 citations
+
+ “the effects of light on the mammalian circadian system of rodents are mediated by glutamatergic mechanisms and that the N-methyl-D-aspartate (NMDA) receptor plays an important role in this regulation (Colwell 2001)”
+
+“Mozart music could involve modulation of the NMDA receptor (Cruz et al. 2011)”
+
+“music may enrich some environments in comparison to silence”
+
+ Read publication ↗ (http://www.sjlas.org/index.php/SJLAS/article/download/341/266)Citation details (/informatics/read/publications/src-923111869fef-dff470d3.html)
+
+ Effect of music on learning and memory and expression of NMDA receptor on rat hippocampus (http://en.cnki.com.cn/Article_en/CJFDTOTAL-TSYX200705021.htm)
+
+ School of Medicine,Shandong University
+
+ “Music can improve the spatial memory of rats and increase the expression of the NMDA receptor and the mRNA coding the NMDA receptor in hippocampus.”
+
+ Read publication ↗ (http://en.cnki.com.cn/Article_en/CJFDTOTAL-TSYX200705021.htm)Citation details (/informatics/read/publications/src-9f4f86bba592-5398756e.html)
+
+ Effect of music on expression of NMDA-receptor in rat hippocampus (http://en.cnki.com.cn/Article_en/CJFDTOTAL-JPXZ200304019.htm)
+
+ Department of Anatomy, Medical School, Shandong University
+
+ 1 citation
+
+ “Music can enhance the expression of NMDA-receptor and its mRNA in the rat hippocampus in a time-dependent manner, and effect is more obvious postnatally.”
+
+ Read publication ↗ (http://en.cnki.com.cn/Article_en/CJFDTOTAL-JPXZ200304019.htm)Citation details (/informatics/read/publications/src-29826cfefdd8-1d7cbc29.html)
+
+ Biological impact of preschool music classes on processing speech in noise (https://doi.org/10.1016/j.dcn.2013.06.003)
+
+ Developmental Cognitive Neuroscience
+
+ 87 citations
+
+ “rats exposed to music shortly after the onset of hearing, for example, demonstrate enhanced NMDA receptor (NMDAR) subunit NR2B protein expression in auditory cortex (Xu et al., 2009), which facilitates the experience-dependent synaptic plasticity that undergirds learning”
+
+ Read publication ↗ (https://doi.org/10.1016/j.dcn.2013.06.003)Citation details (/informatics/read/publications/src-217758559eb4-53afdafa.html)
+
+ Exploring a Neuroplasticity Model of Music Therapy (https://pubmed.ncbi.nlm.nih.gov/25316915/)
+
+ Journal of Music Therapy
+
+ 73 citations
+
+ “Bliss and Lømo (1973) were the first to discover that a few sec- onds of high-frequency stimulation enhanced the synaptic activity between two neurons and that this change persisted for weeks.
+
+Thus, this phenomenon has been labeled long-term potentiation (LTP). It was later discovered that specific receptors, N-methyl-D- aspartate (NMDA), mediate the LTP response”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25316915/)Citation details (/informatics/read/publications/src-06f32466fb34-ebcea36f.html)
+
+ Early auditory enrichment with music enhances auditory discrimination learning and alters NR2B protein expression in rat auditory cortex (https://doi.org/10.1016/j.bbr.2008.07.018) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Behavioural brain research · 2009
+
+ 54 citations
+
+ “Our findings suggest that early auditory enrichment with music influences NMDA-mediated neural plasticity, which results in enhanced auditory discrimination learning”
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbr.2008.07.018)Citation details (/informatics/read/publications/pmid-18706452-8d2b2d2e.html)
+
+ Music Affects Rodents: A Systematic Review of Experimental Research (https://pmc.ncbi.nlm.nih.gov/articles/PMC6302112/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Behavioral Neuroscience · 2018
+
+ 11 citations
+
+ “Rats exposed to music showed a significant increase in the expression of the NMDA receptor NR2B protein in their auditory cortex (Xu et al., 2009)”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6302112/)Citation details (/informatics/read/publications/pmid-30618659-ffe8e908.html)
+
+Music-making, IL6 expression and the stress response
+
+1 paper
+
+ Recreational music-making modulates the human stress response: a preliminary individualized gene expression strategy (https://pubmed.ncbi.nlm.nih.gov/15668624/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Medical science monitor : international medical journal of experimental and clinical research · 2005
+
+ 99 citations
+
+ “The resultant amelioration of stress-induced genomic expression supports the underlying premise that recreational music making warrants additional consideration as a rational choice within our armamentarium of stress reduction strategies”
+
+“While reversing individualized genomic stress induction signatures rather than describing the modulation or mecha- nisms associated with individual gene expression is the focus of this investigation, it should be noted that statistically significant Phase II reversals common to both the resting control and recreational music making experimental groups include: IL6 (interleukin 6)”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/15668624/)Citation details (/informatics/read/publications/pmid-15668624-f0ce50ec.html)
+
+← Music, heart-rate variability and autonomic regulation (/informatics/research/?collection=sound&chapter=2)Electromagnetic stimulation and Schumann resonance → (/informatics/research/?collection=sound&chapter=4)

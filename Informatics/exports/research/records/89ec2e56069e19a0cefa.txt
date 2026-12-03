@@ -1,0 +1,43 @@
+Randomized controlled trial of mindfulness meditation for generalized anxiety disorder: effects on anxiety and stress reactivity.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-23541163-89ec2e56.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Randomized controlled trial of mindfulness meditation for generalized anxiety disorder: effects on anxiety and stress reactivity. (https://pubmed.ncbi.nlm.nih.gov/23541163/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ The Journal of clinical psychiatry · 2013
+
+ Randomized controlled trial · 267 citations
+
+ Study summary
+
+In a 93-person generalised-anxiety trial, MBSR improved several secondary anxiety ratings and stress-challenge responses more than stress-management education.
+
+The primary Hamilton Anxiety outcome improved in both arms without a significant between-group difference. The positive findings are secondary outcomes and laboratory stress responses.
+
+ Study methods and measurements
+
+Evidence
+
+Clinical or experimental outcomes
+
+Intervention
+
+Eight-week MBSR
+
+Comparison
+
+Stress-management education
+
+Trial
+
+NCT01033851
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/23541163/) · Study source 2 ↗ (https://doi.org/10.4088/jcp.12m08083) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC3772979/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23541163/)Citation details (/informatics/read/publications/pmid-23541163-89ec2e56.html)

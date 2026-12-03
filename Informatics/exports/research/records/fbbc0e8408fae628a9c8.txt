@@ -1,0 +1,65 @@
+An arts-literacy intervention for adolescent depression and anxiety symptoms: outcomes of a randomised controlled trial of Pre-Texts with Kenyan adolescents.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38192586-fbbc0e84.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+An arts-literacy intervention for adolescent depression and anxiety symptoms: outcomes of a randomised controlled trial of Pre-Texts with Kenyan adolescents. (https://doi.org/10.1016/j.eclinm.2023.102288) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+EClinicalMedicine · 2023
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Depression and anxiety improved at one month, effects around d 0.5. Elevated-symptom anxiety subgroup CI crossed zero.
+
+Two schools, shorter-than-planned recruitment and changed schedule, short follow-up. Registration November 2021 follows August recruitment despite preregistration language.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-38192586. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Five one-hour arts/literacy groups over one week, trained lay facilitators, versus study skills
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+235 Kenyan students
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-38192586
+
+Promising creative-learning analogue, requiring replication and local adaptation; not evidence for the full lab or any specific music frequency. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Active-controlled RCT
+
+Masking: Random-number assignment; masking roles not established in inspected methods.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38192586/) · Study source 2 ↗ (https://doi.org/10.1016/j.eclinm.2023.102288) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10772152/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10772152/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1016%2Fj.eclinm.2023.102288)
+
+ Read publication ↗ (https://doi.org/10.1016/j.eclinm.2023.102288)Citation details (/informatics/read/publications/youth-pmid-38192586-fbbc0e84.html)

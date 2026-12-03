@@ -1,0 +1,19 @@
+Predicting psychosocial intervention response from baseline gene expression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39098435-88168d8a.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Predicting psychosocial intervention response from baseline gene expression (https://doi.org/10.1016/j.bbi.2024.08.004) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, and immunity · 2024
+
+ Prediction analyses across two randomized trials
+
+ Study summary
+
+Baseline CREB activity predicted selected psychological responses to compassion-based meditation in two datasets. The same relationship was not seen for mindfulness meditation.
+
+The study concerns prediction from baseline expression rather than a demonstrated therapy-induced transcriptional mechanism. Clinical deployment requires further validation.
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbi.2024.08.004)Citation details (/informatics/read/publications/pmid-39098435-88168d8a.html)

@@ -1,0 +1,55 @@
+Emotional skills and health assessment in interventions for intimate partner violence perpetrators: A systematic review of randomized controlled trials.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-cont-40632759-b03c9668.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Emotional skills and health assessment in interventions for intimate partner violence perpetrators: A systematic review of randomized controlled trials. (https://doi.org/10.1371/journal.pone.0328034) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+PloS one · 2025
+
+ Systematic review of randomized trials
+
+ Study summary
+
+Eight of 15 trials favored an emotional-skills programme on at least one selected outcome, but only one of five trials using official IPV recidivism records favored the intervention. A count of positive trials does not establish a pooled effect.
+
+No review registration or published protocol. Heterogeneous interventions and active controls often shared emotional components; four pilot/feasibility trials and frequent self-report limit causal attribution to emotional skills alone.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review of randomized trials
+
+Intervention
+
+Perpetrator programmes incorporating emotional skills, usually within CBT; emotion regulation, anger management, communication and empathy. Single-session to more than 16-session programmes; duration and emotional-content intensity varied.
+
+Comparison
+
+Mostly heterogeneous active interventions; some no-treatment, usual-care or placebo comparisons.
+
+Participants
+
+15 primary trial reports with 2,390 reported participants; 1,369 intervention and 1,021 comparator. Pooled trial participants are not new independent studies.
+
+Measurement
+
+Official IPV recidivism; Any selected recidivism or associated outcome; Adherence/dropout
+
+Timing
+
+Study-specific, extending to 3 years; Study-specific; During treatment
+
+Adds a methods-supported map of emotional-skills interventions while retaining weak official-record evidence and preventing positive-outcome vote counting from becoming an efficacy claim. No review registration or published protocol. Heterogeneous interventions and active controls often shared emotional components; four pilot/feasibility trials and frequent self-report limit causal attribution to emotional skills alone.
+
+Study design and blinding
+
+Evidence synthesis or secondary meta-regression; this publication does not randomize participants. Included-study design labels do not confer trial crosses.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12240372/) · Study source 2 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pone.0328034)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0328034)Citation details (/informatics/read/publications/dv-reviews-cont-40632759-b03c9668.html)

@@ -1,0 +1,37 @@
+Enhancing detection of topological order by local error correction
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/quantum-rydberg-local-error-correction-2024-6320eebd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Enhancing detection of topological order by local error correction (https://www.nature.com/articles/s41467-024-45584-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Communications · 2024
+
+ Numerical modelling and analysis of Rydberg-atom measurements · 25 citations
+
+ Study summary
+
+Cong and colleagues use local error-correction ideas to identify topological order despite noise. They test the method numerically and apply it to measurements from a Rydberg-atom quantum spin liquid, making it directly relevant to analysing neutral-atom experiments.
+
+The method improves the diagnosis of a prepared state. It is not a demonstration that Aquila stores arbitrary information fault-tolerantly, and it does not test M9 P24 sequences.
+
+ Study methods and measurements
+
+Evidence
+
+Numerical modelling and analysis of Rydberg-atom measurements
+
+Measurement
+
+Locally error-corrected decoration of measured correlations to identify topological order.
+
+Investigate whether the required correlation measurements and state preparation are available in our neutral-atom model before adopting the diagnostic.
+
+Study design and blinding
+
+Numerical modelling and analysis of Rydberg-atom measurements. This is not a clinical efficacy trial.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41467-024-45584-6) · Study source 2 ↗ (https://doi.org/10.1038/s41467-024-45584-6) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/38378727/) · Study source 4 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10879205/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41467-024-45584-6)Citation details (/informatics/read/publications/quantum-rydberg-local-error-correction-2024-6320eebd.html)

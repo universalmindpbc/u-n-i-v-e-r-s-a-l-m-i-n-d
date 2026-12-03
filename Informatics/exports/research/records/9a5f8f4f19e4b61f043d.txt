@@ -1,0 +1,41 @@
+Interdependency between oxytocin and dopamine in trust-based learning in mice
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41663511-9a5f8f4f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Interdependency between oxytocin and dopamine in trust-based learning in mice (https://www.nature.com/articles/s41598-026-38976-9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2026
+
+ Experimental mouse study · 1 citation
+
+ Study summary
+
+Oxytocin and dopamine interacted during socially acquired food-preference learning in mice. Oxytocin affected updating after an aversive outcome, and dopamine depletion removed this effect, indicating dependence on intact dopaminergic signalling.
+
+“Trust” is operationalised through a mouse food-learning task. The experiment does not directly measure human trust or DRD2 gene expression.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Mice
+
+Measurement
+
+Social transmission of food preference and pharmacological manipulation
+
+“Trust” is operationalised through a mouse food-learning task. The experiment does not directly measure human trust or DRD2 gene expression.
+
+Study design and blinding
+
+Experimental mouse study. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-026-38976-9) · Study source 2 ↗ (https://doi.org/10.1038/s41598-026-38976-9) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12957489/) · Study source 4 ↗ (https://pubmed.ncbi.nlm.nih.gov/41663511/)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-026-38976-9)Citation details (/informatics/read/publications/pmid-41663511-9a5f8f4f.html)

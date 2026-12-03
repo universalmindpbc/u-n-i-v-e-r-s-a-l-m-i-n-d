@@ -1,0 +1,67 @@
+Facilitating improvements in young people's social relationships to prevent or treat depression: A review of empirically supported interventions.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-34021113-5fd90d04.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Facilitating improvements in young people's social relationships to prevent or treat depression: A review of empirically supported interventions. (https://doi.org/10.1038/s41398-021-01406-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Translational psychiatry · 2021
+
+ Review / synthesis
+
+ Study summary
+
+Interpersonal approaches, especially IPT-A, have evidence for youth depression; preventive/social approaches are more variable.
+
+Selective narrative synthesis from 140 eligible reports, not a new meta-analysis; clinical interpersonal therapy differs from ordinary group participation.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Prioritise relationships and referral capability while avoiding an equivalence between an academy and psychotherapy.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-34021113. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+53 selected reports plus eight supplementary articles
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-34021113
+
+Prioritise relationships and referral capability while avoiding an equivalence between an academy and psychotherapy. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Narrative review informed by structured evidence search and stakeholder consultation
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/34021113/) · Study source 2 ↗ (https://doi.org/10.1038/s41398-021-01406-7) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC8139977/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8139977/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1038%2Fs41398-021-01406-7)
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01406-7)Citation details (/informatics/read/publications/youth-pmid-34021113-5fd90d04.html)

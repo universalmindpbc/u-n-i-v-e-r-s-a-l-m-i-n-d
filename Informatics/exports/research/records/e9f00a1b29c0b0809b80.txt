@@ -1,0 +1,37 @@
+Using a virtual reality game to train biofeedback-based regulation under stress conditions
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-39385361-e9f00a1b.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Using a virtual reality game to train biofeedback-based regulation under stress conditions (https://doi.org/10.1111/psyp.14705) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychophysiology · 2024
+
+ Participant study
+
+ Study summary
+
+Two experiments examined use of a breathing skill under a laboratory stressor. In the comparison experiment, trained participants showed higher HRV under stress. This is evidence of skill transfer to a task.
+
+The training displayed the pulse trace. A study-defined stress score used rolling heart rate relative to baseline. HRV was an outcome.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Heart rate / heartbeat · Derived score
+
+The training displayed the pulse trace. A study-defined stress score used rolling heart rate relative to baseline. HRV was an outcome.
+
+Study design and blinding
+
+The publication is a peer-reviewed journal study or review. A qualifying randomised comparison was not verified in the assessed source.
+
+Study source 1 ↗ (https://doi.org/10.1111/psyp.14705)
+
+ Read publication ↗ (https://doi.org/10.1111/psyp.14705)Citation details (/informatics/read/publications/pmid-39385361-e9f00a1b.html)

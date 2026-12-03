@@ -1,0 +1,33 @@
+Detecting Changes in Tissue Perfusion With Hyperspectral Imaging and Thermal Imaging Following Endovascular Treatment for Peripheral Arterial Disease.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/hsi-cefd1a89919598-2cbf1b52.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Detecting Changes in Tissue Perfusion With Hyperspectral Imaging and Thermal Imaging Following Endovascular Treatment for Peripheral Arterial Disease. (https://pubmed.ncbi.nlm.nih.gov/35255764/)
+
+ Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists · 2023
+
+ Journal publication
+
+ Study summary
+
+Reference associated with Detectability by HSI / Optical Imaging.
+
+Bibliographic metadata matched; scientific claims await appraisal.
+
+ Bibliography provenance · NPL-44
+
+NPL-44 · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedChin MS et al. (2023). "Detecting Changes in Tissue Perfusion With Hyperspectral Imaging." Advances in Wound Care (PMC 10209500)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1177%2F15266028221082013%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/35255764/)Citation details (/informatics/read/publications/hsi-cefd1a89919598-2cbf1b52.html)

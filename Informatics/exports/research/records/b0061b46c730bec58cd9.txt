@@ -1,0 +1,11 @@
+EMOTEX: Detecting Emotions in Twitter Messages
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-dee30f32ce8c-b0061b46.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+EMOTEX: Detecting Emotions in Twitter Messages (http://web.cs.wpi.edu/~emmanuel/publications/PDFs/C30.pdf)
+
+ ASE BIGDATA/SOCIALCOM/CYBERSECURITY Conference, Stanford University
+
+ Read publication ↗ (http://web.cs.wpi.edu/~emmanuel/publications/PDFs/C30.pdf)Citation details (/informatics/read/publications/src-dee30f32ce8c-b0061b46.html)

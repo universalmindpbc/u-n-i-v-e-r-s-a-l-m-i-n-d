@@ -1,0 +1,65 @@
+Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-37205669-2acce08c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. (https://doi.org/10.1371/journal.pone.0286023) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+PloS one · 2023
+
+ Review / synthesis
+
+ Study summary
+
+The review found inconsistent evidence that binaural beats reliably entrain brain activity. Methodological variation prevented a quantitative synthesis.
+
+Heterogeneous EEG methods; only published studies; extraction by one reviewer. Entrainment is not a clinical mental-health outcome.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-37205669. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Binaural beats versus comparator sound conditions; heterogeneous frequencies and exposure durations.
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+14 EEG studies; five supportive, eight contradictory and one mixed regarding entrainment.
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-37205669
+
+Present brain entrainment as an investigational mechanism, not an established benefit of electronic music or sound sessions. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+systematic-review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/37205669/) · Study source 2 ↗ (https://doi.org/10.1371/journal.pone.0286023) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10198548/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1371%2Fjournal.pone.0286023)
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0286023)Citation details (/informatics/read/publications/youth-pmid-37205669-2acce08c.html)

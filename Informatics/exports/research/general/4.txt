@@ -1,0 +1,649 @@
+Digital health, communication and access
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 04
+
+Digital health, communication and access
+
+Trust FactorChapter Trust Factor: 2 of 394 papers
+
+Digital communication, conversational therapies and mental health
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+26 papers
+
+ Delivering Cognitive Behavior Therapy to Young Adults With Symptoms of Depression and Anxiety Using a Fully Automated Conversational Agent (Woebot): A Randomized Controlled Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC5478797/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JMIR mental health · 2017
+
+ randomised controlled trial
+
+ Bibliography provenance · NPL-140
+
+NPL-140 · Metadata matchedJournal publication · Not independently appraised
+
+Published title reconciled with the metadata record.
+
+Original bibliography wording · not independently appraisedFitzpatrick KK, Darcy A, Vierhile M (2017). "Delivering Cognitive Behavior Therapy to Young Adults With Symptoms of Depression via a Fully Automated Conversational Agent (Woebot): A Randomized Clinical Trial." JMIR Mental Health 4(2):e19 — Users disclosed mental health concerns to AI chatbot at rates comparable to human clinicians with reduced stigma
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://api.crossref.org/works?query.title=Delivering+Cognitive+Behavior+Therapy+to+Young+Adults+With+Symptoms+of+Depression+via+a+Fully+Automated+Conversational+Agent+%28Woebot%29%3A+A+Randomized+Clinical+Trial&rows=3)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5478797/)Citation details (/informatics/read/publications/pmid-28588005-2086135c.html)
+
+ The Feasibility, Acceptability, and Efficacy of Delivering Internet-Based Self-Help and Guided Self-Help Interventions for Generalized Anxiety Disorder to Indian University Students: Design of a Randomized Controlled Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC4704912/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JMIR research protocols · 2015
+
+ randomised controlled trial
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4704912/)Citation details (/informatics/read/publications/pmid-26679295-9b9e83a9.html)
+
+ Using Psychological Artificial Intelligence (Tess) to Relieve Symptoms of Depression and Anxiety: Randomized Controlled Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC6315222/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JMIR mental health · 2018
+
+ randomised controlled trial
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6315222/)Citation details (/informatics/read/publications/pmid-30545815-3c616c55.html)
+
+ EMOTEX: Detecting Emotions in Twitter Messages (http://web.cs.wpi.edu/~emmanuel/publications/PDFs/C30.pdf)
+
+ ASE BIGDATA/SOCIALCOM/CYBERSECURITY Conference, Stanford University
+
+ Read publication ↗ (http://web.cs.wpi.edu/~emmanuel/publications/PDFs/C30.pdf)Citation details (/informatics/read/publications/src-dee30f32ce8c-b0061b46.html)
+
+ Detecting Early Risk of Depression from Social Media User-generated Content (http://ceur-ws.org/Vol-1866/paper_127.pdf)
+
+ University of Quebec in Montreal (UQAM)
+
+ Read publication ↗ (http://ceur-ws.org/Vol-1866/paper_127.pdf)Citation details (/informatics/read/publications/src-36ff9563ed31-49ecef2b.html)
+
+ Detecting Emotional Contagion in Massive Social Networks (https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0090315&type=printable)
+
+ PLoS ONE
+
+ Read publication ↗ (https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0090315&type=printable)Citation details (/informatics/read/publications/src-c1a1df977433-af440944.html)
+
+ Quantifying Mental Health Signals in Twitter (https://www.aclweb.org/anthology/W14-3207)
+
+ Human Language Technology Center of Excellence, Johns Hopkins University
+
+ Read publication ↗ (https://www.aclweb.org/anthology/W14-3207)Citation details (/informatics/read/publications/src-6a76d25fd47a-80f4aac1.html)
+
+ Activities on Facebook Reveal the Depressive State of Users (https://doi.org/10.2196/jmir.2718)
+
+ Journal of Medical Internet Research
+
+ Read publication ↗ (https://doi.org/10.2196/jmir.2718)Citation details (/informatics/read/publications/src-804727a0fe5d-46ce80d6.html)
+
+ Predicting Postpartum Changes in Emotion and Behavior via Social Media (https://www.microsoft.com/en-us/research/publication/predicting-postpartum-changes-emotion-behavior-via-social-media)
+
+ Microsoft
+
+ Read publication ↗ (https://www.microsoft.com/en-us/research/publication/predicting-postpartum-changes-emotion-behavior-via-social-media)Citation details (/informatics/read/publications/src-0306fa89e427-3ac22209.html)
+
+ Social Media, Big Data, and Public Health Informatics: Ruminating Behavior of Depression Revealed through Twitter (https://ieeexplore.ieee.org/abstract/document/7070166)
+
+ IEEE
+
+ Read publication ↗ (https://ieeexplore.ieee.org/abstract/document/7070166)Citation details (/informatics/read/publications/src-cec16e08a07b-bb51ee41.html)
+
+ Instagram photos reveal predictive markers of depression (https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0110-z)
+
+ EPJ Data Science
+
+ Read publication ↗ (https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0110-z)Citation details (/informatics/read/publications/src-ec9560b5ddc0-eab1ac57.html)
+
+ Naturally Occurring Peer Support through Social Media: The Experiences of Individuals with Severe Mental Illness Using YouTube (https://doi.org/10.1371/journal.pone.0110171) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2014
+
+ Read publication ↗ (https://doi.org/10.1371/journal.pone.0110171)Citation details (/informatics/read/publications/pmid-25333470-0d15172c.html)
+
+ Using social media for support and feedback by mental health service users: thematic analysis of a twitter conversation (https://doi.org/10.1186/s12888-015-0408-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BMC psychiatry · 2015
+
+ Read publication ↗ (https://doi.org/10.1186/s12888-015-0408-y)Citation details (/informatics/read/publications/pmid-25881089-9fdbea37.html)
+
+ Young adults' experiences of seeking online information about diabetes and mental health in the age of social media (https://pmc.ncbi.nlm.nih.gov/articles/PMC5139057/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Health expectations : an international journal of public participation in health care and health policy · 2016
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5139057/)Citation details (/informatics/read/publications/pmid-26647109-034d58ff.html)
+
+ The future of mental health care: peer-to-peer support and social media (https://doi.org/10.1017/s2045796015001067) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Epidemiology and psychiatric sciences · 2016
+
+ Read publication ↗ (https://doi.org/10.1017/s2045796015001067)Citation details (/informatics/read/publications/pmid-26744309-a817469a.html)
+
+ A New Dimension of Health Care: Systematic Review of the Uses, Benefits, and Limitations of Social Media for Health Communication (https://pubmed.ncbi.nlm.nih.gov/23615206/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of medical Internet research · 2013
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23615206/)Citation details (/informatics/read/publications/pmid-23615206-e47bc01a.html)
+
+ Predicting Depression via Social Media (https://www.microsoft.com/en-us/research/publication/predicting-depression-via-social-media/)
+
+ Proceedings of the International AAAI Conference on Web and Social Media
+
+ Read publication ↗ (https://www.microsoft.com/en-us/research/publication/predicting-depression-via-social-media/)Citation details (/informatics/read/publications/src-346c18a7b207-3a66bab1.html)
+
+ Multi-Task Learning for Mental Health using Social Media Text (https://arxiv.org/abs/1712.03538)
+
+ Cornell University
+
+ Read publication ↗ (https://arxiv.org/abs/1712.03538)Citation details (/informatics/read/publications/src-7f7df6f3a7e2-a1af7875.html)
+
+ The influence of social networking sites on health behavior change: a systematic review and meta-analysis (https://doi.org/10.1136/amiajnl-2014-002841)
+
+ Journal of the American Medical Informatics Association
+
+ meta-analysis
+
+ Read publication ↗ (https://doi.org/10.1136/amiajnl-2014-002841)Citation details (/informatics/read/publications/src-1fa89730e1eb-94b73a44.html)
+
+ Media, Materialism, and Human Happiness (https://webspace.royalroads.ca/llefevre/wp-content/uploads/sites/258/2017/08/Media-Materialism-and-Human-Happiness-by-Marsha-L.pdf)
+
+ Association for Consumer Research
+
+ Read publication ↗ (https://webspace.royalroads.ca/llefevre/wp-content/uploads/sites/258/2017/08/Media-Materialism-and-Human-Happiness-by-Marsha-L.pdf)Citation details (/informatics/read/publications/src-26666e925d94-0a301234.html)
+
+ Take Two Aspirin And Tweet Me In The Morning: How Twitter, Facebook, And Other Social Media Are Reshaping Health Care (https://pubmed.ncbi.nlm.nih.gov/19275991/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Health affairs (Project Hope) · 2009
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/19275991/)Citation details (/informatics/read/publications/pmid-19275991-7a82812e.html)
+
+ Using social media to monitor mental health discussions − evidence from Twitter (https://pubmed.ncbi.nlm.nih.gov/27707822/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of the American Medical Informatics Association : JAMIA · 2017
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/27707822/)Citation details (/informatics/read/publications/pmid-27707822-f4e7003f.html)
+
+ Psychotherapy and Artificial Intelligence: A Proposal for Alignment (https://doi.org/10.3389/fpsyg.2019.00263) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychology · 2019
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2019.00263)Citation details (/informatics/read/publications/pmid-30804863-959956a9.html)
+
+ Can Your Phone Be Your Therapist? Young People's Ethical Perspectives on the Use of Fully Automated Conversational Agents (Chatbots) in Mental Health Support (https://pmc.ncbi.nlm.nih.gov/articles/PMC6402067/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biomedical informatics insights · 2019
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6402067/)Citation details (/informatics/read/publications/pmid-30858710-ab0f3193.html)
+
+ Using Health Chatbots for Behavior Change: A Mapping Study (https://doi.org/10.1007/s10916-019-1237-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of medical systems · 2019
+
+ Read publication ↗ (https://doi.org/10.1007/s10916-019-1237-1)Citation details (/informatics/read/publications/pmid-30949846-40208bec.html)
+
+ Supported Internet-Delivered Cognitive Behavioral Therapy Programs for Depression, Anxiety, and Stress in University Students: Open, Non-Randomised Trial of Acceptability, Effectiveness, and Satisfaction (https://pmc.ncbi.nlm.nih.gov/articles/PMC6315236/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ JMIR mental health · 2018
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6315236/)Citation details (/informatics/read/publications/pmid-30552076-b3626922.html)
+
+Digital access, social support and humanitarian technology
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+57 papers
+
+ 95 per cent of homeless surveyed own a mobile but access not guaranteed (https://web.archive.org/web/20250331013021/https://accan.org.au/our-work/937-homeless-mobile-use)
+
+ Accan
+
+ Read archived publication ↗ (https://web.archive.org/web/20250331013021/https://accan.org.au/our-work/937-homeless-mobile-use)Citation details (/informatics/read/publications/src-487a37fcb405-00d7489f.html)
+
+ Homeless and Connected: Mobile phones and mobile internet in the lives of families and young people experiencing homelessness (https://researchers.westernsydney.edu.au/en/publications/homeless-and-connected-mobile-phones-and-the-internet-in-the-live-4/)
+
+ Accan
+
+ Read publication ↗ (https://researchers.westernsydney.edu.au/en/publications/homeless-and-connected-mobile-phones-and-the-internet-in-the-live-4/)Citation details (/informatics/read/publications/src-7079ef417f29-108cf9d1.html)
+
+ Homeless use smart phones for help (https://www.thegoodnewsmovement.com/homeless-use-smart-phones-for-help)
+
+ Good News Movement
+
+ Read publication ↗ (https://www.thegoodnewsmovement.com/homeless-use-smart-phones-for-help)Citation details (/informatics/read/publications/src-0f21374720c6-52e63649.html)
+
+ Digital Communications Among Homeless People: Anomaly or Necessity? (https://doi.org/10.1111/juaf.12310) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Urban Affairs · 2017
+
+ Read publication ↗ (https://doi.org/10.1111/juaf.12310)Citation details (/informatics/read/publications/doi-3033fb68b3cc2d76-8cbd71b2.html)
+
+ Internet and Social Media Use as a Resource Among Homeless Youth (https://doi.org/10.1111/jcc4.12038)
+
+ Journal of Computer-Mediated Communication
+
+ Read publication ↗ (https://doi.org/10.1111/jcc4.12038)Citation details (/informatics/read/publications/src-056d5bb4ab8f-3d4ecce3.html)
+
+ Smartphone-Based Intervention for Homeless Youth (https://www.jaacap.org/article/S0890-8567(17)30718-9/fulltext)
+
+ Child and Adolescent Psychiatry
+
+ Read publication ↗ (https://www.jaacap.org/article/S0890-8567(17)30718-9/fulltext)Citation details (/informatics/read/publications/src-c2a045689063-bbea393f.html)
+
+ Youth StreetConnect - Helping homeless young women (https://ieeexplore.ieee.org/abstract/document/6970348)
+
+ IEEE
+
+ Read publication ↗ (https://ieeexplore.ieee.org/abstract/document/6970348)Citation details (/informatics/read/publications/src-3fd04fd75050-461b05b3.html)
+
+ Designs on Mobility: Perceptions of Mobile Phones Among the Homeless (https://pdfs.semanticscholar.org/6bcb/3a16eab630c63a811b85a9017973860ea2b4.pdf)
+
+ Semantic Scholar
+
+ Read publication ↗ (https://pdfs.semanticscholar.org/6bcb/3a16eab630c63a811b85a9017973860ea2b4.pdf)Citation details (/informatics/read/publications/src-e697165c619f-30087aca.html)
+
+ Hack for the homeless: A humanitarian technology hackathon (https://ieeexplore.ieee.org/abstract/document/6970341)
+
+ IEEE · 2014
+
+ Read publication ↗ (https://ieeexplore.ieee.org/abstract/document/6970341)Citation details (/informatics/read/publications/doi-0e7b54c332697f06-5292c8aa.html)
+
+ Feasibility, Acceptability, and Preliminary Efficacy of a Smartphone Intervention for Schizophrenia (https://pubmed.ncbi.nlm.nih.gov/24609454/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Schizophrenia bulletin · 2014
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24609454/)Citation details (/informatics/read/publications/pmid-24609454-96da6fbf.html)
+
+ No digital divide? Technology use among homeless adults (https://pmc.ncbi.nlm.nih.gov/articles/PMC6516785/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of social distress and the homeless · 2017
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6516785/)Citation details (/informatics/read/publications/pmid-31097900-b835c0a9.html)
+
+ The Potential for Health Related Use of Mobile Phones and Internet with Homeless Veterans: results from Multi-site Survey (https://pubmed.ncbi.nlm.nih.gov/25046280/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Telemedicine journal and e-health : the official journal of the American Telemedicine Association · 2014
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25046280/)Citation details (/informatics/read/publications/pmid-25046280-e3ceb1ab.html)
+
+ mHealth for Mental Health: Integrating smartphone technology in behavioural healthcare (https://psycnet.apa.org/doiLanding?doi=10.1037/a0024485)
+
+ Professional Psychology: Research and Practice
+
+ Read publication ↗ (https://psycnet.apa.org/doiLanding?doi=10.1037/a0024485)Citation details (/informatics/read/publications/src-c5f78a99d96b-22be7070.html)
+
+ Homeless and (mostly) connected: Mobile phones and mobile internet in the lives of youth, families and adults experiencing homelessness (https://search.informit.com.au/documentSummary;dn=649816056264332;res=IELFSC;type=pdf)
+
+ Families and Society Connection
+
+ Read publication ↗ (https://search.informit.com.au/documentSummary;dn=649816056264332;res=IELFSC;type=pdf)Citation details (/informatics/read/publications/src-c31d71bab531-a070a4db.html)
+
+ New Media Use by Patients Who Are Homeless: The Potential of mHealth to Build Connectivity (https://pubmed.ncbi.nlm.nih.gov/24001876/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of medical Internet research · 2013
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/24001876/)Citation details (/informatics/read/publications/pmid-24001876-a066aa0f.html)
+
+ YTH StreetConnect: Development and Usability of a Mobile App for Homeless and Unstably Housed Youth (https://pmc.ncbi.nlm.nih.gov/articles/PMC4965613/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ JMIR mHealth and uHealth · 2016
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4965613/)Citation details (/informatics/read/publications/pmid-27417882-c4823367.html)
+
+ Exploring the Potential of Technology-Based Mental Health Services for Homeless Youth: A Qualitative Study (https://doi.org/10.1037/ser0000120) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Psychological services · 2017
+
+ Read publication ↗ (https://doi.org/10.1037/ser0000120)Citation details (/informatics/read/publications/pmid-28481610-9c625c03.html)
+
+ Blockchain for Change: Identity, Security, and Financial Inclusion (https://medium.com/@blockchainforchange/blockchain-for-change-identity-security-and-financial-inclusion-1bcef12d4846)
+
+ Medium
+
+ Read publication ↗ (https://medium.com/@blockchainforchange/blockchain-for-change-identity-security-and-financial-inclusion-1bcef12d4846)Citation details (/informatics/read/publications/src-4e8fa4627757-ee01ca7a.html)
+
+ Using Blockchain to Create Transaction Identity for Persons Experiencing Homelessness in America: Policy Proposal (https://doi.org/10.2196/10654)
+
+ JMIR Research Protocols
+
+ Read publication ↗ (https://doi.org/10.2196/10654)Citation details (/informatics/read/publications/src-1ce42b7cb8c4-d7706d61.html)
+
+ Introducing Hypergive — Secure digital food wallets for homeless or hungry people in your community (https://medium.com/hypergive/introducing-hypergive-secure-digital-food-wallets-for-homeless-or-hungry-people-in-your-community-4e7ad17def81)
+
+ Medium
+
+ Read publication ↗ (https://medium.com/hypergive/introducing-hypergive-secure-digital-food-wallets-for-homeless-or-hungry-people-in-your-community-4e7ad17def81)Citation details (/informatics/read/publications/src-742beffd7dfb-b402b7fc.html)
+
+ Inside the Jordan refugee camp that runs on blockchain: Syrian refugees could regain legal identities that were lost when they fled their homes (https://www.technologyreview.com/s/610806/inside-the-jordan-refugee-camp-that-runs-on-blockchain)
+
+ MIT Technology Review
+
+ Read publication ↗ (https://www.technologyreview.com/s/610806/inside-the-jordan-refugee-camp-that-runs-on-blockchain)Citation details (/informatics/read/publications/src-d7f47e4a1e10-98d143f3.html)
+
+ The Promise of Blockchain and Safe Identity Storage for Refugees (https://www.unhcr.org/blogs/wp-content/uploads/sites/48/2018/04/fs.pdf)
+
+ UNHCR
+
+ Read publication ↗ (https://www.unhcr.org/blogs/wp-content/uploads/sites/48/2018/04/fs.pdf)Citation details (/informatics/read/publications/src-b9232b337294-a5fbbdd6.html)
+
+ Dive into the Refugee Camp in Jordan that Runs on Blockchain (https://hackernoon.com/dive-into-the-refugee-camp-in-jordan-that-runs-on-blockchain-924a8fde2d9d)
+
+ Hackernoon
+
+ Read publication ↗ (https://hackernoon.com/dive-into-the-refugee-camp-in-jordan-that-runs-on-blockchain-924a8fde2d9d)Citation details (/informatics/read/publications/src-7bab2527ffda-b34e1b66.html)
+
+ 3 things you need to know about blockchain (https://www.unhcr.org/blogs/3-things-you-need-to-know-about-blockchain)
+
+ UNHCR
+
+ Read publication ↗ (https://www.unhcr.org/blogs/3-things-you-need-to-know-about-blockchain)Citation details (/informatics/read/publications/src-f81bce3efd79-3dc4c41d.html)
+
+ On May 1, 2017, across the Azraq refugee camp in Jordan, 1,500 mobile phones signaled an incoming message, and the United Nations’ trial for aid distribution on the Ethereum blockchain hit the real world (https://web.archive.org/web/20191122094511/https://breakermag.com/the-u-n-s-powerful-new-way-to-aid-refugees/)
+
+ Breaker Mag
+
+ Read archived publication ↗ (https://web.archive.org/web/20191122094511/https://breakermag.com/the-u-n-s-powerful-new-way-to-aid-refugees/)Citation details (/informatics/read/publications/src-319a0032dd2e-73923d54.html)
+
+ Blockchain for Zero Hunger: Building Blocks (https://innovation.wfp.org/project/building-blocks)
+
+ WFP
+
+ Read publication ↗ (https://innovation.wfp.org/project/building-blocks)Citation details (/informatics/read/publications/src-2821ce68942b-76400a5d.html)
+
+ Biometric identifiers for refugees (https://web.archive.org/web/20240420183227/https://www.keesingtechnologies.com/wp-content/uploads/2016/10/KJD51_Mordini_copyright.pdf)
+
+ Political context and ethical challenges Keesing
+
+ Read archived publication ↗ (https://web.archive.org/web/20240420183227/https://www.keesingtechnologies.com/wp-content/uploads/2016/10/KJD51_Mordini_copyright.pdf)Citation details (/informatics/read/publications/src-b66173aa6453-72a8ceea.html)
+
+ E-residency and blockchain (https://doi.org/10.1016/j.clsr.2017.03.016)
+
+ Computer Law & Security Review
+
+ Read publication ↗ (https://doi.org/10.1016/j.clsr.2017.03.016)Citation details (/informatics/read/publications/src-51437ce1145b-ead2790d.html)
+
+ Blockchain in Developing Countries (https://ieeexplore.ieee.org/abstract/document/8338009)
+
+ IT Professional
+
+ Read publication ↗ (https://ieeexplore.ieee.org/abstract/document/8338009)Citation details (/informatics/read/publications/src-9c3263b6b942-277c2db6.html)
+
+ Blockchain for humanitarian action and development aid (https://jhumanitarianaction.springeropen.com/articles/10.1186/s41018-018-0044-5)
+
+ Journal of International Humanitarian Action
+
+ Read publication ↗ (https://jhumanitarianaction.springeropen.com/articles/10.1186/s41018-018-0044-5)Citation details (/informatics/read/publications/src-e4870b8eaf8c-b909caf1.html)
+
+ Wireless communication system design for refugee camps and conflict areas (https://upcommons.upc.edu/bitstream/handle/2099.1/22866/Wireless%20communication%20system%20design%20for%20refugee%20camps%20and%20conflict%20areas.pdf)
+
+ Barcelona Tech
+
+ Read publication ↗ (https://upcommons.upc.edu/bitstream/handle/2099.1/22866/Wireless%20communication%20system%20design%20for%20refugee%20camps%20and%20conflict%20areas.pdf)Citation details (/informatics/read/publications/src-66b12deb6c93-47502d3e.html)
+
+ The digital divide and social inclusion among refugee migrants: A case in regional Australia (https://doi.org/10.1108/ITP-04-2014-0083)
+
+ Emerald Insight
+
+ Read publication ↗ (https://doi.org/10.1108/ITP-04-2014-0083)Citation details (/informatics/read/publications/src-b3cbba6f11c8-1b5112c7.html)
+
+ Emergency Wireless Health Monitoring System using Wearable Technology for Refugee Camp and Disaster Affected People (https://www.researchgate.net/profile/Humayun_Rashid3/publication/313574574_Emergency_Wireless_Health_Monitoring_System_using_Wearable_Technology_for_Refugee_Camp_and_Disaster_Affected_People/links/58ea472fa6fdccb4a834ed14/Emergency-Wireless-Health-Monitoring-System-using-Wearable-Technology-for-Refugee-Camp-and-Disaster-Affected-People.pdf)
+
+ International Conference on Computer, Communication, Chemical, Materials and Electronic Engineering
+
+ Read publication ↗ (https://www.researchgate.net/profile/Humayun_Rashid3/publication/313574574_Emergency_Wireless_Health_Monitoring_System_using_Wearable_Technology_for_Refugee_Camp_and_Disaster_Affected_People/links/58ea472fa6fdccb4a834ed14/Emergency-Wireless-Health-Monitoring-System-using-Wearable-Technology-for-Refugee-Camp-and-Disaster-Affected-People.pdf)Citation details (/informatics/read/publications/src-0d942853ac35-a7c452f3.html)
+
+ The Empowered Refugee: The Smartphone as a Tool of Resistance on the Journey to Europe (https://firstmonday.org/ojs/index.php/spir/article/view/9034)
+
+ SPIR
+
+ Read publication ↗ (https://firstmonday.org/ojs/index.php/spir/article/view/9034)Citation details (/informatics/read/publications/src-4ea7fc11a568-d7877a85.html)
+
+ Helping: Homeless Refugee and Protection of Women Through Mobile Application (http://www.purkh.com/index.php/tocomp/article/view/49)
+
+ Advanced Computing
+
+ Read publication ↗ (http://www.purkh.com/index.php/tocomp/article/view/49)Citation details (/informatics/read/publications/src-468b71eb3291-de3af299.html)
+
+ Life, Connectivity and Integration of Syrian Refugees in Turkey: Surviving through a Smartphone (https://doi.org/10.4000/questionsdecommunication.12523)
+
+ Questions de communication
+
+ Read publication ↗ (https://doi.org/10.4000/questionsdecommunication.12523)Citation details (/informatics/read/publications/src-2de5a21f0816-dade24af.html)
+
+ A smartphone dongle for diagnosis of infectious diseases at the point of care (https://pubmed.ncbi.nlm.nih.gov/25653222/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Science translational medicine · 2015
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/25653222/)Citation details (/informatics/read/publications/pmid-25653222-4245664d.html)
+
+ Now you see them: Self-representation and the refugee selfie (https://doi.org/10.1080/15405702.2017.1413191) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Popular Communication · 2018
+
+ Read publication ↗ (https://doi.org/10.1080/15405702.2017.1413191)Citation details (/informatics/read/publications/doi-66e3650652d792e2-6d7067b9.html)
+
+ Exploring Media Platforms to Serve the Needs of the South Sudanese Former Refugee Community in Southeast Queensland (https://doi.org/10.1080/15562948.2013.856510) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Immigrant & Refugee Studies · 2015
+
+ Read publication ↗ (https://doi.org/10.1080/15562948.2013.856510)Citation details (/informatics/read/publications/doi-335fd4c429caa4ae-b6311169.html)
+
+ The Role of Digital Literacy Practices on Refugee Resettlement (https://doi.org/10.1002/jaal.254)
+
+ Journal of Adolescent & Adult Literacy
+
+ Read publication ↗ (https://doi.org/10.1002/jaal.254)Citation details (/informatics/read/publications/src-87bf47f60a24-c5c2ed83.html)
+
+ GeeBot: A Robotic Platform for Refugee Integration (https://dl.acm.org/citation.cfm?id=3177833)
+
+ IEEE International Conference on Human-Robot Interaction
+
+ Read publication ↗ (https://dl.acm.org/citation.cfm?id=3177833)Citation details (/informatics/read/publications/src-418e29320057-4e6b6e1a.html)
+
+ Leveraging Technology for Refugee Integration: How can we help? (https://aisel.aisnet.org/icis2016/Panels/Presentations/5)
+
+ AIS
+
+ Read publication ↗ (https://aisel.aisnet.org/icis2016/Panels/Presentations/5)Citation details (/informatics/read/publications/src-ddd4bad4438e-43af2759.html)
+
+ Refugee Selfies and the (Self-)Representation of Disenfranchised Social Groups (https://www.researchgate.net/profile/Ioana_Literat/publication/313599385_Refugee_Selfies_and_the_Self-Representation_of_Disenfranchised_Social_Groups/links/589f401a92851c7fb4bdec97/Refugee-Selfies-and-the-Self-Representation-of-Disenfranchised-Social-Groups.pdf)
+
+ Media Fields Journal
+
+ Read publication ↗ (https://www.researchgate.net/profile/Ioana_Literat/publication/313599385_Refugee_Selfies_and_the_Self-Representation_of_Disenfranchised_Social_Groups/links/589f401a92851c7fb4bdec97/Refugee-Selfies-and-the-Self-Representation-of-Disenfranchised-Social-Groups.pdf)Citation details (/informatics/read/publications/src-8914d4e08c84-8b257d06.html)
+
+ Digital Humanitarianism: How tech entrepreneurs are supporting refugee integration (https://www.migrationpolicy.org/sites/default/files/publications/TCM-Asylum-Benton-FINAL.pdf)
+
+ Transatlantic Council on Migration
+
+ Read publication ↗ (https://www.migrationpolicy.org/sites/default/files/publications/TCM-Asylum-Benton-FINAL.pdf)Citation details (/informatics/read/publications/src-35bb6dff46f4-ecaeae90.html)
+
+ Syrian Refugees and the Digital Passage to Europe: Smartphone Infrastructures and Affordances (https://doi.org/10.1177/2056305118764440) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Social Media + Society · 2018
+
+ Read publication ↗ (https://doi.org/10.1177/2056305118764440)Citation details (/informatics/read/publications/doi-94ef326e2e9a602d-48c63e86.html)
+
+ Connectivity for refugees (https://emergency.unhcr.org/emergency-assistance/core-relief-items/connectivity-refugees)
+
+ UNHCR Innovation Service
+
+ Read publication ↗ (https://emergency.unhcr.org/emergency-assistance/core-relief-items/connectivity-refugees)Citation details (/informatics/read/publications/src-765723fc55e2-e9f4401b.html)
+
+ The Importance of mobile for refugees: a landscape of new services and approaches (https://www.gsma.com/mobilefordevelopment/resources/the-importance-of-mobile-for-refugees-a-landscape-of-new-services-and-approaches)
+
+ GSMA
+
+ Read publication ↗ (https://www.gsma.com/mobilefordevelopment/resources/the-importance-of-mobile-for-refugees-a-landscape-of-new-services-and-approaches)Citation details (/informatics/read/publications/src-d6d47376f9c0-0a992c72.html)
+
+ Connecting Refugees: How Internet and Mobile Connectivity can Improve Refugee Well-Being and Transform Humanitarian Action (https://www.unhcr.org/en-au/5770d43c4.pdf)
+
+ UNHCR
+
+ Read publication ↗ (https://www.unhcr.org/en-au/5770d43c4.pdf)Citation details (/informatics/read/publications/src-eb96e0eb602d-c11ea44d.html)
+
+ Internet Connectivity seen as having a positive impact on life in Sub-Saharan Africa (https://www.pewglobal.org/2018/10/09/majorities-in-sub-saharan-africa-own-mobile-phones-but-smartphone-adoption-is-modest)
+
+ PEW
+
+ Read publication ↗ (https://www.pewglobal.org/2018/10/09/majorities-in-sub-saharan-africa-own-mobile-phones-but-smartphone-adoption-is-modest)Citation details (/informatics/read/publications/src-b5a8b2663640-aaa3ae44.html)
+
+ The Mobile Economy Sub-Saharan Africa 2018 (https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2024/05/ME-SSA-2018.pdf)
+
+ GSMA
+
+ Read publication ↗ (https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2024/05/ME-SSA-2018.pdf)Citation details (/informatics/read/publications/src-38150b2a118e-42466334.html)
+
+ Africa could be the next frontier for cryptocurrency (https://www.un.org/africarenewal/magazine/april-2018-july-2018/africa-could-be-next-frontier-cryptocurrency)
+
+ Africa Renewal
+
+ Read publication ↗ (https://www.un.org/africarenewal/magazine/april-2018-july-2018/africa-could-be-next-frontier-cryptocurrency)Citation details (/informatics/read/publications/src-8e2c843200d2-d09d8fc5.html)
+
+ Social media and digital technology use among Indigenous young people in Australia: a literature review (https://doi.org/10.1186/s12939-016-0366-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International journal for equity in health · 2016
+
+ Read publication ↗ (https://doi.org/10.1186/s12939-016-0366-0)Citation details (/informatics/read/publications/pmid-27225519-632f140d.html)
+
+ Aboriginal and Torres Strait Islander Census (https://www.abs.gov.au/ausstats/abs%40.nsf/Lookup/by%20Subject/2071.0~2016~Main%20Features~Aboriginal%20and%20Torres%20Strait%20islander%20Population%20Article~12)
+
+ ABS
+
+ Read publication ↗ (https://www.abs.gov.au/ausstats/abs%40.nsf/Lookup/by%20Subject/2071.0~2016~Main%20Features~Aboriginal%20and%20Torres%20Strait%20islander%20Population%20Article~12)Citation details (/informatics/read/publications/src-41ca41304bcd-c490256a.html)
+
+ Aboriginal use of social media (https://www.creativespirits.info/aboriginalculture/media/aboriginal-use-of-social-media)
+
+ Creative Spirits
+
+ Read publication ↗ (https://www.creativespirits.info/aboriginalculture/media/aboriginal-use-of-social-media)Citation details (/informatics/read/publications/src-cb0ec4e8402c-0e1ccb77.html)
+
+ Technology Use and Wellbeing Report (https://www.dva.gov.au/sites/default/files/technology-use-and-wellbeing-report.pdf)
+
+ Department of Veterans' Affairs
+
+ Read publication ↗ (https://www.dva.gov.au/sites/default/files/technology-use-and-wellbeing-report.pdf)Citation details (/informatics/read/publications/src-fd4c7398e614-f05b75fc.html)
+
+ DVA has developed a range of apps and websites to assist in maintaining mental and physical health of veterans and their families (https://web.archive.org/web/20200417001029/https://at-ease.dva.gov.au/resources/mobile-apps)
+
+ Department of Veteran Affairs
+
+ Read archived publication ↗ (https://web.archive.org/web/20200417001029/https://at-ease.dva.gov.au/resources/mobile-apps)Citation details (/informatics/read/publications/src-431b8c7039b1-e959af84.html)
+
+ AT-Ease is the Australian Government’s health and wellbeing portal for veterans and their families. AT-Ease provides tailored mental health and wellbeing resources for the serving and ex-serving community (https://web.archive.org/web/20200520002805/https://at-ease.dva.gov.au/)
+
+ Department of Veteran Affairs
+
+ Read archived publication ↗ (https://web.archive.org/web/20200520002805/https://at-ease.dva.gov.au/)Citation details (/informatics/read/publications/src-6187c7d861f2-9155b6ec.html)
+
+Gamification and engagement with digital health interventions
+
+Trust FactorSubchapter Trust Factor: 2 of 3
+
+11 papers
+
+ Improving Health Care by Gamifying It (https://hbr.org/2019/05/improving-health-care-by-gamifying-it)
+
+ Harvard Business Review
+
+ 5 citations
+
+ Read publication ↗ (https://hbr.org/2019/05/improving-health-care-by-gamifying-it)Citation details (/informatics/read/publications/src-3108ecac9819-052038f3.html)
+
+ Using Wearable Devices and Smartphones to Track Physical Activity: Initial Activation, Sustained Use, and Step Counts Across Sociodemographic Characteristics in a National Sample (https://doi.org/10.7326/m17-1495)
+
+ Annals of Internal Medicine
+
+ 31 citations
+
+ Read publication ↗ (https://doi.org/10.7326/m17-1495)Citation details (/informatics/read/publications/src-58e202d443bd-fc3545c2.html)
+
+ Gamification Use and Design in Popular Health and Fitness Mobile Applications (https://pmc.ncbi.nlm.nih.gov/articles/PMC6348030/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of health promotion : AJHP · 2019
+
+ 26 citations
+
+ “Gamification was commonly used by popular health and fitness mobile applications, but none used the specified behavioral economic principles to design rewards or points. Mobile applications could potentially improve their use if their design better leveraged principles from behavioral economic”
+
+“Use of behavioral economic principles focused on designing rewards or points using loss aversion (allocated upfront and could be lost), variable reinforcement (not allocated constantly), and probability inflation (using drawings or lottery designs).”
+
+“The top 50 rankes free health and fitness apps were downloaded from the App Store by Apple. Gamification was used by 64% of mobile applications. Most applications that included gamification (97%) targeted behaviors related to physical activity and weight loss. Applications focused on other areas such as reproductive health, meditation, and sleep used gamification less often (11%). Game elements used most commonly included goal setting (78%), social influences (78%), and challenges (63%), while less common elements included points (6%) and levels (3%). No applications incorporated behavioral economics principles specified in the study.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6348030/)Citation details (/informatics/read/publications/pmid-30049225-37b00682.html)
+
+ A Randomized Controlled Trial of Opt-In Versus Opt-Out Enrollment Into a Diabetes Behavioral Intervention (https://pubmed.ncbi.nlm.nih.gov/28281353/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ American journal of health promotion : AJHP · 2018
+
+ randomised controlled trial · 12 citations
+
+ “Opt-out defaults, where clinically appropriate, could be a useful approach for increasing the generalizability of low-risk trials testing behavioral interventions in clinical settings.”
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28281353/)Citation details (/informatics/read/publications/pmid-28281353-c6cd611d.html)
+
+ Participation Rates With Opt-out Enrollment in a Remote Monitoring Intervention for Patients With Myocardial Infarction (https://pmc.ncbi.nlm.nih.gov/articles/PMC6140334/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ JAMA cardiology · 2016
+
+ 9 citations
+
+ “Results of this study suggest that an opt-out approach to enrollment can significantly increase participation in trials of health system interventions.”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6140334/)Citation details (/informatics/read/publications/pmid-27603755-648736d0.html)
+
+ Loss‐Framed Financial Incentives and Personalized Goal‐Setting to Increase Physical Activity Among Ischemic Heart Disease Patients Using Wearable Devices: The ACTIVE REWARD Randomized Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC6220554/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of the American Heart Association · 2018
+
+ Randomized Trial · 34 citations
+
+ “Loss‐framed financial incentives with personalized goal setting significantly increased physical activity among ischemic heart disease patients using wearable devices during the 16‐week intervention, and effects were sustained during the 8‐week follow‐up”
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6220554/)Citation details (/informatics/read/publications/pmid-29899015-03a83638.html)
+
+ Effect of a Game-Based Intervention Designed to Enhance Social Incentives to Increase Physical Activity Among Families. The BE FIT Randomized Clinical Trial (https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2655242) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ JAMA Internal Medicine
+
+ randomised controlled trial · 68 citations
+
+ Read publication ↗ (https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2655242)Citation details (/informatics/read/publications/src-62baf77006d6-08f0fa38.html)
+
+ Commitment Devices - Using Initiatives to Change Behavior (https://jamanetwork.com/journals/jama/article-abstract/1866163)
+
+ JAMA
+
+ 97 citations
+
+ Read publication ↗ (https://jamanetwork.com/journals/jama/article-abstract/1866163)Citation details (/informatics/read/publications/src-c6b891dd9958-2f45e91c.html)
+
+ Framing Financial Incentives to Increase Physical Activity Among Overweight and Obese Adults: A Randomized, Controlled Trial (https://annals.org/aim/article-abstract/2491916/framing-financial-incentives-increase-physical-activity-among-overweight-obese-adults) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Annals of Internal Medicine
+
+ randomised controlled trial · 147 citations
+
+ Read publication ↗ (https://annals.org/aim/article-abstract/2491916/framing-financial-incentives-increase-physical-activity-among-overweight-obese-adults)Citation details (/informatics/read/publications/src-7447bc610298-926fdbc2.html)
+
+ The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior (https://doi.org/10.1037/e578192014-307)
+
+ Management Science
+
+ 171 citations
+
+ Read publication ↗ (https://doi.org/10.1037/e578192014-307)Citation details (/informatics/read/publications/src-beb7877d1a26-f201d3e5.html)
+
+ Social Incentives and Gamification to Promote Weight Loss: The LOSE IT Randomized, Controlled Trial (https://doi.org/10.1007/s11606-018-4552-1) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Journal of general internal medicine · 2018
+
+ randomised controlled trial · 20 citations
+
+ “Using digital health devices to track behavior with a partner led to significant weight loss through 36 weeks”
+
+ Read publication ↗ (https://doi.org/10.1007/s11606-018-4552-1)Citation details (/informatics/read/publications/pmid-30003481-93e0c9bd.html)
+
+← Molecular hydrogen (/informatics/research/?collection=general&chapter=3)Population health and wellbeing → (/informatics/research/?collection=general&chapter=5)

@@ -1,0 +1,67 @@
+Feasibility and effectiveness of a web-based positive psychology program for youth mental health: randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-24901900-ff07c900.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Feasibility and effectiveness of a web-based positive psychology program for youth mental health: randomized controlled trial. (https://doi.org/10.2196/jmir.3176) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Journal of medical Internet research · 2014
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Favourable findings concentrated in high-use subgroups; low-use participants did not show significant improvements.
+
+Post-randomisation adherence groups and exclusion of noncompliers prevent causal dose-response claims; 34.5% not in final analysis, self-reported use.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Make content relevant and feasible to use; engagement association does not prove that prescribing more portal time causes benefit.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: bite-back-programme. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Six-week Bite Back positive-psychology website versus neutral entertainment sites
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+235 randomised; 154 analysed after dropout and exclusion of 13 noncompliant intervention users
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+biteback-community-trial
+
+Make content relevant and feasible to use; engagement association does not prove that prescribing more portal time causes benefit. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Randomised controlled trial with completer/adherence analyses
+
+Masking: Participants' clinical focus/condition concealed; independent Excel blocks; analysts explicitly unmasked.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/24901900/) · Study source 2 ↗ (https://doi.org/10.2196/jmir.3176) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4071231/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4071231/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.2196%2Fjmir.3176)
+
+ Read publication ↗ (https://doi.org/10.2196/jmir.3176)Citation details (/informatics/read/publications/youth-pmid-24901900-ff07c900.html)

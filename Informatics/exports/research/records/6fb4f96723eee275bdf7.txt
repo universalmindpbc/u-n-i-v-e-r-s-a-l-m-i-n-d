@@ -1,0 +1,65 @@
+Adolescents do not benefit from universal school-based mindfulness interventions: a reanalysis of Dunning et al. (2022).
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-38939220-6fb4f967.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Adolescents do not benefit from universal school-based mindfulness interventions: a reanalysis of Dunning et al. (2022). (https://doi.org/10.3389/fpsyg.2024.1384531) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Frontiers in psychology · 2024
+
+ Review / synthesis
+
+ Study summary
+
+No benefit across combined controls or at follow-up; small immediate anxiety/stress and wellbeing effects against active controls, and lower trait mindfulness against passive controls.
+
+Secondary selection/reanalysis of an existing review rather than new trials; broad adolescent age range and outcome multiplicity.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Include counterevidence when considering universal programmes; no additional independent participants should be counted.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: dunning-youth-mindfulness-reviews. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+22 trials, 16558 participants already represented in Dunning review
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+dunning-youth-mindfulness-reviews
+
+Include counterevidence when considering universal programmes; no additional independent participants should be counted. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Meta-analytic reanalysis of existing RCT dataset
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38939220/) · Study source 2 ↗ (https://doi.org/10.3389/fpsyg.2024.1384531) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11210347/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11210347/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.3389%2Ffpsyg.2024.1384531)
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyg.2024.1384531)Citation details (/informatics/read/publications/youth-pmid-38939220-6fb4f967.html)

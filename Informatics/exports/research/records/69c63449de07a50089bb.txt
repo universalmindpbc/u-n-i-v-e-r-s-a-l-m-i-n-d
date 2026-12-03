@@ -1,0 +1,59 @@
+Psychological interventions for common mental disorders in women experiencing intimate partner violence in low-income and middle-income countries: a systematic review and meta-analysis.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-reviews-31981539-69c63449.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Psychological interventions for common mental disorders in women experiencing intimate partner violence in low-income and middle-income countries: a systematic review and meta-analysis. (https://doi.org/10.1016/s2215-0366(19)30510-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+The lancet. Psychiatry · 2020
+
+ Systematic review and meta-analysis
+
+ Study summary
+
+IPV exposure did not predict a smaller treatment response. Anxiety response was larger in IPV-exposed women; differences for depression, PTSD and distress were uncertain.
+
+These are subgroup differences in treatment effects, not direct pooled effects of therapy versus no therapy in IPV survivors. Trials were not necessarily tailored to IPV.
+
+ Study methods and measurements
+
+Evidence
+
+Systematic review and meta-analysis
+
+Intervention
+
+Psychological interventions for common mental disorders Not established from accessed abstract.
+
+Comparison
+
+Differences in treatment response between IPV-exposed and non-exposed women
+
+Participants
+
+15 RCTs provided subgroup data from 21 eligible trials. Outcome samples overlap.
+
+Measurement
+
+Anxiety response modification by IPV; Depression response modification by IPV
+
+Timing
+
+Trial-specific
+
+Trial
+
+PROSPERO CRD42017078611
+
+Direct evidence concerning therapeutic or psychosocial responses to IPV, with survivor and perpetrator findings kept distinct. These are subgroup differences in treatment effects, not direct pooled effects of therapy versus no therapy in IPV survivors. Trials were not necessarily tailored to IPV.
+
+Study design and blinding
+
+Evidence synthesis; not a participant-randomized experiment.
+
+Study source 1 ↗ (https://europepmc.org/article/MED/31981539) · Study source 2 ↗ (https://api.crossref.org/works/10.1016%2Fs2215-0366%2819%2930510-3)
+
+ Read publication ↗ (https://doi.org/10.1016/s2215-0366(19)30510-3)Citation details (/informatics/read/publications/dv-reviews-31981539-69c63449.html)

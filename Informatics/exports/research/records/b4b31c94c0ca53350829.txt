@@ -1,0 +1,37 @@
+Evaluation of a Virtual Reality Platform to Train Stress Management Skills for a Defense Workforce: Multisite, Mixed Methods Feasibility Study
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37930751-b4b31c94.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Evaluation of a Virtual Reality Platform to Train Stress Management Skills for a Defense Workforce: Multisite, Mixed Methods Feasibility Study (https://doi.org/10.2196/46368) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Medical Internet Research · 2023
+
+ Participant study
+
+ Study summary
+
+On-base implementation with 189 trainees across 372 VR sessions showed practical delivery and slower breathing during training. Immediate outcomes and implementation were the focus.
+
+A live respiratory trace provided feedback on controlled breathing in ADF training.
+
+ Study methods and measurements
+
+Evidence
+
+Participant study
+
+Measurement
+
+Respiration
+
+A live respiratory trace provided feedback on controlled breathing in ADF training.
+
+Study design and blinding
+
+The publication is a peer-reviewed journal study or review. A qualifying randomised comparison was not verified in the assessed source.
+
+Study source 1 ↗ (https://doi.org/10.2196/46368)
+
+ Read publication ↗ (https://doi.org/10.2196/46368)Citation details (/informatics/read/publications/pmid-37930751-b4b31c94.html)

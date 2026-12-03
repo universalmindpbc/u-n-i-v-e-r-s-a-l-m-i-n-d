@@ -1,0 +1,37 @@
+Biophysical optimality of the golden angle in phyllotaxis
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-srep15358-f9fb21a6.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Biophysical optimality of the golden angle in phyllotaxis (https://www.nature.com/articles/srep15358) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2015
+
+ Mathematical and numerical model of plant development · 31 citations
+
+ Study summary
+
+An energy-cost model identifies the golden angle as an optimum for transitions between phyllotactic fractions and reproduces several common and less common leaf-arrangement sequences.
+
+The proposed evolutionary explanation depends on the chosen transition-cost model. Agreement with known patterns does not measure the assumed energy costs or establish the genetic mechanism.
+
+ Study methods and measurements
+
+Evidence
+
+Mathematical and numerical model of plant development
+
+Measurement
+
+Phyllotactic fractions and divergence-angle cost function
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Mathematical and numerical model of plant development. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/srep15358)
+
+ Read publication ↗ (https://www.nature.com/articles/srep15358)Citation details (/informatics/read/publications/nature-fibonacci-srep15358-f9fb21a6.html)

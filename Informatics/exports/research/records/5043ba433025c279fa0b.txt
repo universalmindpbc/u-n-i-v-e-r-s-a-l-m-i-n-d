@@ -1,0 +1,41 @@
+NMDA receptor trafficking in synaptic plasticity and neuropsychiatric disorders
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-17514195-5043ba43.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+NMDA receptor trafficking in synaptic plasticity and neuropsychiatric disorders (https://www.nature.com/articles/nrn2153) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Reviews Neuroscience · 2007
+
+ Narrative review · 993 citations
+
+ Study summary
+
+This review explains how NMDA receptor trafficking and subunit composition influence synaptic plasticity, and discusses their relevance to neuropsychiatric disorders. It provides background for interpreting activity-dependent changes in excitatory signalling.
+
+NMDA denotes a receptor family. This review does not establish a direct OXTR interaction or the efficacy of a particular intervention.
+
+ Study methods and measurements
+
+Evidence
+
+Brain & nervous system
+
+Participants
+
+Cellular, animal and neuropsychiatric literature
+
+Measurement
+
+Review of receptor trafficking and synaptic plasticity
+
+NMDA denotes a receptor family. This review does not establish a direct OXTR interaction or the efficacy of a particular intervention.
+
+Study design and blinding
+
+Narrative review. No masked human randomized trial classification is assigned.
+
+Study source 1 ↗ (https://www.nature.com/articles/nrn2153) · Study source 2 ↗ (https://doi.org/10.1038/nrn2153) · Study source 3 ↗ (https://pubmed.ncbi.nlm.nih.gov/17514195/)
+
+ Read publication ↗ (https://www.nature.com/articles/nrn2153)Citation details (/informatics/read/publications/pmid-17514195-5043ba43.html)

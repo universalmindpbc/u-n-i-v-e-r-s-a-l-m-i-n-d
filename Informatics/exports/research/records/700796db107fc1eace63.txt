@@ -1,0 +1,27 @@
+Oxytocin Modulates Microglial IL-17-Linked Inflammatory Pathways Through the IL-6/COX-2
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-41598260-700796db.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin Modulates Microglial IL-17-Linked Inflammatory Pathways Through the IL-6/COX-2 (https://doi.org/10.3390/life16010105) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Life (Basel, Switzerland) · 2026
+
+ BV-2 mouse microglial RNA sequencing and gene-expression experiments
+
+ Study summary
+
+Oxytocin pretreatment reduced IL6 and COX2 transcripts after LPS challenge. Transcriptomic enrichment implicated IL-17-linked inflammatory pathways; TNF and IBA1 transcript changes were not significant in the reported targeted comparison.
+
+Pathway enrichment is not direct evidence of IL-17 blockade. This cell study does not establish reduced secreted IL-6, human brain exposure or clinical benefit; receptor-specific causality was not established by a knockout or antagonist experiment. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+BV-2 mouse microglial RNA sequencing and gene-expression experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.3390/life16010105)Citation details (/informatics/read/publications/pmid-41598260-700796db.html)

@@ -1,0 +1,19 @@
+Nucleotide Frequencies in Human Genome and Fibonacci Numbers
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-17994268-93d643f1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Nucleotide Frequencies in Human Genome and Fibonacci Numbers (https://link.springer.com/article/10.1007/s11538-007-9261-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Bulletin of mathematical biology · 2008
+
+ 188 citations
+
+ “This work presents a mathematical model that establishes an interesting connection between nucleotide frequencies in human single-stranded DNA and the famous Fibonacci ’s numbers.
+
+“Under these two hypotheses, it is possible to predict the human nucleotide frequencies with accuracy .”
+
+“This result may be used as evidence to the Fibonacci string model that was proposed to the sequence growth of DNA repetitive sequences.”
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s11538-007-9261-6)Citation details (/informatics/read/publications/pmid-17994268-93d643f1.html)

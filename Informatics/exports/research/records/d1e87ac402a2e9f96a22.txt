@@ -1,0 +1,31 @@
+528Hz: The Sound Of Tranquillity And Its Effect On Anxiety
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-heti2024-d1e87ac4.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+528Hz: The Sound Of Tranquillity And Its Effect On Anxiety (https://doi.org/10.69980/redvet.v25i1S.787) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Revista Electrónica de Veterinaria · 2024
+
+ Reported randomized controlled experiment; 48 analysed; single session
+
+ Study summary
+
+A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.
+
+Random sequence generation and concealment are unspecified. Participant-flow arithmetic, outlier handling, STAI descriptions and statistical reporting contain inconsistencies. No biomarkers or sustained outcomes were measured. Treat this as a low-confidence preliminary result.
+
+ Study methods and measurements
+
+Trial
+
+10.69980/redvet.v25i1S.787
+
+Study design and blinding
+
+The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.
+
+Study source 1 ↗ (https://doi.org/10.69980/redvet.v25i1S.787) · Study source 2 ↗ (https://veterinaria.org/index.php/REDVET/article/download/787/500/) · Study source 3 ↗ (https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729)
+
+ Read publication ↗ (https://doi.org/10.69980/redvet.v25i1S.787)Citation details (/informatics/read/publications/sound528-heti2024-d1e87ac4.html)

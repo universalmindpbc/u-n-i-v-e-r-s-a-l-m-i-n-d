@@ -1,0 +1,65 @@
+The Western Australian medical schools mindfulness project: a randomised controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-39438861-6b578f3c.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+The Western Australian medical schools mindfulness project: a randomised controlled trial. (https://doi.org/10.1186/s12909-024-06128-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMC medical education · 2024
+
+ Randomized controlled trial report · double blinding not verified
+
+ Study summary
+
+Mindfulness improved between groups at eight weeks; perceived stress did not. No significant between-group differences remained at six months.
+
+Only 5% of eligible students enrolled; unequal technical exclusions, self-report, facilitator-investigator overlap and retrospective 2024 registration of 2018–2020 recruitment.
+
+ Universal Mind Mobile Lab · Limits and open questions
+
+Do not equate improved mindfulness scores with reduced stress or lasting wellbeing.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-39438861. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · double blinding not verified
+
+Intervention
+
+Eight weekly ten-minute videos plus five-minute weekday meditation recordings
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+114 randomized, 101 analysed after technical loss of 13 controls
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-39438861
+
+Do not equate improved mindfulness scores with reduced stress or lasting wellbeing. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Waitlist RCT
+
+Masking: Investigator and statistician not blinded, explicitly stated.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/39438861/) · Study source 2 ↗ (https://doi.org/10.1186/s12909-024-06128-0) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11495070/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11495070/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1186%2Fs12909-024-06128-0)
+
+ Read publication ↗ (https://doi.org/10.1186/s12909-024-06128-0)Citation details (/informatics/read/publications/youth-pmid-39438861-6b578f3c.html)

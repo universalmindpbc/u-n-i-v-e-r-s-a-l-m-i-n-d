@@ -1,0 +1,27 @@
+Epigenome-wide association study of posttraumatic stress disorder identifies novel loci in U.S. military veterans
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dock2-montalvo2022-4d2b2e61.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Epigenome-wide association study of posttraumatic stress disorder identifies novel loci in U.S. military veterans (https://doi.org/10.1038/s41398-022-01822-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2022
+
+ Saliva methylation EWAS; 1,135 male European–American veterans
+
+ Study summary
+
+The article cites the earlier DOCK2 study as background. Its reported genome-wide significant results concern other loci.
+
+A background citation is not independent confirmation. Saliva and blood are different tissues, and absence from the leading findings alone is not an exact-site negative replication. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Saliva methylation EWAS; 1,135 male European–American veterans
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-022-01822-3)Citation details (/informatics/read/publications/dock2-montalvo2022-4d2b2e61.html)

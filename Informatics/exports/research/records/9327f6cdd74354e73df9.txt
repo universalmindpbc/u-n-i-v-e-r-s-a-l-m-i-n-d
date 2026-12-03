@@ -1,0 +1,37 @@
+Quantum Walks in Periodic and Quasiperiodic Fibonacci Fibers
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/nature-fibonacci-s41598-020-64065-6-9327f6cd.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Quantum Walks in Periodic and Quasiperiodic Fibonacci Fibers (https://www.nature.com/articles/s41598-020-64065-6) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports (Nature Portfolio) · 2020
+
+ Optical-fibre experiments and wave-propagation simulation · 11 citations
+
+ Study summary
+
+Periodic and Fibonacci-arranged multicore ring fibres produce distinct propagation and localization patterns consistent with the numerical model. The authors present these fibres as a platform for quantum-walk analogues.
+
+The measured classical coherent-wave behaviour models single-particle quantum walks. It does not by itself demonstrate entangled quantum computation or computational advantage.
+
+ Study methods and measurements
+
+Evidence
+
+Optical-fibre experiments and wave-propagation simulation
+
+Measurement
+
+Fabricated multicore fibres; optical intensity distributions and simulations
+
+Background literature only. This paper does not test or validate an OXTR–Fibonacci relationship.
+
+Study design and blinding
+
+Optical-fibre experiments and wave-propagation simulation. No human randomized controlled trial is reported.
+
+Study source 1 ↗ (https://www.nature.com/articles/s41598-020-64065-6)
+
+ Read publication ↗ (https://www.nature.com/articles/s41598-020-64065-6)Citation details (/informatics/read/publications/nature-fibonacci-s41598-020-64065-6-9327f6cd.html)

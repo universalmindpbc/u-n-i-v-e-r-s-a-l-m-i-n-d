@@ -1,0 +1,37 @@
+Epigenetic impact of a 1-week intensive multimodal group program for adolescents with multiple adverse childhood experiences.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36266402-f1d6b487.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Epigenetic impact of a 1-week intensive multimodal group program for adolescents with multiple adverse childhood experiences. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9585146/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Scientific Reports (Nature Portfolio) · 2022
+
+ Randomized trial · molecular analysis · 24 citations
+
+ Study summary
+
+A one-week programme combining mindfulness, artistic expression and EMDR group therapy studied 44 adolescent girls with multiple adverse experiences. Forty-nine DNA-methylation loci differed with intervention; SIRT5 and TRAPPC2L changes correlated with trauma measures.
+
+The programme has several components. Saliva methylation findings do not isolate EMDR; the study detected no intervention effect on intrinsic epigenetic age acceleration.
+
+ Study methods and measurements
+
+Evidence
+
+Epigenetics
+
+Genes measured
+
+SIRT5, TRAPPC2L
+
+The programme has several components. Saliva methylation findings do not isolate EMDR; the study detected no intervention effect on intrinsic epigenetic age acceleration.
+
+Study design and blinding
+
+The methods report random-number allocation for 44 girls. Post-allocation participant or assessor masking is not established. The intervention combines mindfulness, art and group EMDR.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36266402/) · Study source 2 ↗ (https://doi.org/10.1038/s41598-022-21246-9)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9585146/)Citation details (/informatics/read/publications/pmid-36266402-f1d6b487.html)

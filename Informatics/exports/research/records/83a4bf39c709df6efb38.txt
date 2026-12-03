@@ -1,0 +1,67 @@
+A cross-sectional exploration of the clinical characteristics of disengaged (NEET) young people in primary mental healthcare.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-25537785-83a4bf39.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A cross-sectional exploration of the clinical characteristics of disengaged (NEET) young people in primary mental healthcare. (https://doi.org/10.1136/bmjopen-2014-006378) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+BMJ open · 2014
+
+ Observational study
+
+ Study summary
+
+19% were outside education, employment or training; this status co-occurred with economic hardship, depression and poorer functioning.
+
+Selected clinical sample, cross-sectional associations, no community control; cannot infer that training alone improves illness.
+
+ Universal Mind Mobile Lab · Direct response to an identified need
+
+Respond to functional and vocational needs through supported creative skills pathways and referral partnerships; measure real participation outcomes.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Orygen · headspace services. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-25537785. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Observational study
+
+Intervention
+
+Not applicable or not established from inspected sections
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+696 help-seeking young people across four Australian centres
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-25537785
+
+Respond to functional and vocational needs through supported creative skills pathways and referral partnerships; measure real participation outcomes. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Cross-sectional clinical cohort analysis
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/25537785/) · Study source 2 ↗ (https://doi.org/10.1136/bmjopen-2014-006378) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC4275674/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4275674/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1136%2Fbmjopen-2014-006378)
+
+ Read publication ↗ (https://doi.org/10.1136/bmjopen-2014-006378)Citation details (/informatics/read/publications/youth-pmid-25537785-83a4bf39.html)

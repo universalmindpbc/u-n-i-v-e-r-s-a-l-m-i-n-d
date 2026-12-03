@@ -1,0 +1,59 @@
+Mindfulness-Based Stress Reduction Reduces Proinflammatory Gene Regulation But Not Systemic Inflammation Among Older Adults: A Randomized Controlled Trial
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-37982547-04112f29.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Mindfulness-Based Stress Reduction Reduces Proinflammatory Gene Regulation But Not Systemic Inflammation Among Older Adults: A Randomized Controlled Trial (https://pmc.ncbi.nlm.nih.gov/articles/PMC11098967/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Psychosomatic medicine · 2024
+
+ Randomized controlled trial; single-blind (laboratory assessors) · 15 citations
+
+ Study summary
+
+MBSR reduced inferred NF-κB activity relative to the active comparison programme (d=0.17; p=0.028). It did not reduce circulating IL-6 or C-reactive protein. CREB, IRF and glucocorticoid-receptor pathway differences were not statistically significant.
+
+The gene-regulation signal was small and did not translate into a measured reduction in systemic inflammation. Pathway activity was inferred from RNA profiles.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Mindfulness-based stress reduction (MBSR)
+
+Comparison
+
+Health Enhancement Program
+
+Participants
+
+190 lonely adults aged 65–85
+
+Measurement
+
+Peripheral blood mononuclear cells; RNA profiling and promoter analysis
+
+Timing
+
+8 weeks; follow-up at 3 months
+
+Pathways / gene sets
+
+NF-κB, CREB, IRF, Glucocorticoid receptor signalling
+
+Trial
+
+NCT02888600
+
+Study design and blinding
+
+Laboratory technicians were blind to treatment condition; the linked trial register identifies single masking of outcome assessors.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11098967/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/37982547/) · Study source 3 ↗ (https://doi.org/10.1097/psy.0000000000001264) · Trial register ↗ (https://clinicaltrials.gov/study/NCT02888600)
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC11098967/)Citation details (/informatics/read/publications/pmid-37982547-04112f29.html)

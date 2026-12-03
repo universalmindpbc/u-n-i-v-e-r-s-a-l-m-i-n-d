@@ -1,0 +1,55 @@
+Online, low-volume meditation does not alter immune-related biomarkers
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36267832-adf8db5f.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Online, low-volume meditation does not alter immune-related biomarkers (https://doi.org/10.1016/j.bbih.2022.100531) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Brain, behavior, & immunity - health · 2022
+
+ Randomized pilot trial; single-blind · 10 citations
+
+ Study summary
+
+The trial found no significant between-group differences in the prespecified immune-related gene set, wider RNA expression or other tested biomarkers. Stress improved earlier in the music group and later in the mindfulness group.
+
+A small trial of brief online practice in otherwise healthy nurses. The result concerns this dose and delivery; it does not establish the absence of effects from other programmes.
+
+ Study methods and measurements
+
+Evidence
+
+RNA expression
+
+Intervention
+
+Online mindfulness-based stress management
+
+Comparison
+
+Relaxing music
+
+Participants
+
+61 nurses randomized; 52 included in analysis
+
+Measurement
+
+Whole-blood mRNA sequencing; cytokines; PBMC telomerase; salivary cortisol
+
+Timing
+
+6 weeks; questionnaires through 12 weeks
+
+Pathways / gene sets
+
+CTRA
+
+Study design and blinding
+
+The Methods section explicitly describes a single-blind randomized parallel pilot trial.
+
+Study source 1 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9576541/) · Study source 2 ↗ (https://pubmed.ncbi.nlm.nih.gov/36267832/) · Study source 3 ↗ (https://doi.org/10.1016/j.bbih.2022.100531)
+
+ Read publication ↗ (https://doi.org/10.1016/j.bbih.2022.100531)Citation details (/informatics/read/publications/pmid-36267832-adf8db5f.html)

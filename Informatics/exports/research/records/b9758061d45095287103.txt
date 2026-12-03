@@ -1,0 +1,65 @@
+A Systematic Review of Music-Based Interventions to Improve Treatment Engagement and Mental Health Outcomes for Adolescents and Young Adults.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-36407676-b9758061.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A Systematic Review of Music-Based Interventions to Improve Treatment Engagement and Mental Health Outcomes for Adolescents and Young Adults. (https://doi.org/10.1007/s10560-022-00893-x) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+Child & adolescent social work journal : C & A · 2022
+
+ Review / synthesis
+
+ Study summary
+
+Social-emotional/internalising improvements reported in many studies; engagement rarely measured and young-adult evidence sparse.
+
+Heterogeneous designs and outcomes; includes uncontrolled studies; English-only; excludes purely receptive listening without interpersonal context. Does not establish music improves service attendance.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study family: publication-36407676. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Review / synthesis
+
+Intervention
+
+Active/receptive music in interpersonal psychosocial contexts; variable comparators
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+26 studies; experimental, quasi-experimental and single-group designs
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-36407676
+
+Useful framework for social, sensory and reflective elements of a music programme; measure engagement rather than assuming it. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Prospectively registered systematic review
+
+Masking: Not applicable or not established from inspected methods; no masking inferred
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/36407676/) · Study source 2 ↗ (https://doi.org/10.1007/s10560-022-00893-x) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC9666939/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9666939/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1007%2Fs10560-022-00893-x)
+
+ Read publication ↗ (https://doi.org/10.1007/s10560-022-00893-x)Citation details (/informatics/read/publications/youth-pmid-36407676-b9758061.html)

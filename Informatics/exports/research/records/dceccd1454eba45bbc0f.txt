@@ -1,0 +1,27 @@
+Oxytocin attenuates NADPH-dependent superoxide activity and IL-6 secretion in macrophages and vascular cells
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-18940936-dceccd14.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Oxytocin attenuates NADPH-dependent superoxide activity and IL-6 secretion in macrophages and vascular cells (https://doi.org/10.1152/ajpendo.90718.2008) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ American journal of physiology. Endocrinology and metabolism · 2008
+
+ Cultured human macrophage and vascular-cell experiments
+
+ Study summary
+
+Oxytocin reduced stimulated IL-6 release by 56% in macrophages and 26% in endothelial cells in the reported experiments, alongside lower NADPH-dependent superoxide activity. The cells expressed OXTR, connecting an inflammatory readout with a plausible receptor pathway.
+
+These are laboratory effects in selected cell systems. They are not treatment-effect estimates in people and do not establish that ordinary changes in circulating oxytocin produce equivalent exposure. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Cultured human macrophage and vascular-cell experiments
+
+Study-specific evidence; translation and limitations retained
+
+ Read publication ↗ (https://doi.org/10.1152/ajpendo.90718.2008)Citation details (/informatics/read/publications/pmid-18940936-dceccd14.html)

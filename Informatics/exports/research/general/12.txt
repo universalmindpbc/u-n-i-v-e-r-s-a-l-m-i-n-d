@@ -1,0 +1,801 @@
+DOCK2, trauma and PTSD: DNA methylation and gene expression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/research/general/12.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+General · CHAPTER 12
+
+DOCK2, trauma and PTSD: DNA methylation and gene expression
+
+Trust FactorChapter Trust Factor: 1 of 333 sources
+
+Universal Mind is investigating whether its interventions, developed around hypotheses concerning oxytocin receptor signalling, are associated with changes in DOCK2 gene expression or DNA methylation. DOCK2 is an exploratory biological outcome alongside symptoms, functioning and wellbeing. The aim is to test whether it can provide an early signal of intervention response.
+
+DOCK2 means dedicator of cytokinesis 2. It is distinct from the DOC2 family. Published human studies connect DOCK2 with PTSD-associated methylation, with limited expression evidence and mixed replication. These observations motivate a longitudinal research question; they do not establish a beneficial direction of change or a validated surrogate for recovery.
+
+Research purpose: intervention response, not initial diagnosis. The proposed chain from an intervention to OXTR-related biology, to DOCK2 change, to clinical benefit contains several untested links. Measuring each link separately keeps the hypothesis testable. Literature reviewed 21 November 2026; this is a targeted narrative evidence map, not a systematic review.
+
+Complete source register · JSON (/informatics/library-data/dock2-research-register.json)Source index · CSV (/informatics/library-data/dock2-research-register.csv)Read or print the complete chapter (/informatics/read/dock2/index.html)
+
+Research purpose · intervention response and OXTR
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+What excites us: the possibility of pairing lived improvement with repeatable molecular measurements, and of learning whether immune-related biology changes during recovery. Published psychotherapy studies demonstrate ways to examine molecular trajectories, while their positive and null findings help define a rigorous test.
+
+EMDR has clinical efficacy evidence as a complete trauma-focused psychotherapy delivered by trained clinicians. Universal Mind’s experimental visual, auditory and other components require their own evaluation; using an EMDR-related component does not establish the efficacy of the full therapy or an OXTR mechanism.
+
+Measure RNA expression and DNA methylation separately. RNA abundance measures gene output; methylation measures chemical marks at specified DNA sites. Neither directly measures oxytocin release, receptor activation or immune-protein function. Increased expression and increased methylation are not automatically beneficial.
+
+A proposed longitudinal study pairs baseline, early, post-intervention and follow-up samples with validated symptom and functioning measures, a suitable comparison condition, and a prespecified analysis. Match tissue, collection time and laboratory methods; assess cell composition, medication, smoking, recent infection and other relevant confounders. Register candidate CpGs, expression endpoints, timing and multiple-testing correction before analysis.
+
+An early molecular association becomes informative when it is reproducible, exceeds technical variation, differs meaningfully from the comparison condition and relates to later improvement. A DOCK2 change alone is not a success criterion. Clinical improvement without a DOCK2 change remains a meaningful outcome; a DOCK2 change without improvement remains an exploratory observation.
+
+ Phase-based treatment versus immediate trauma-focused treatment for post-traumatic stress disorder due to childhood abuse: randomised clinical trial (https://doi.org/10.1192/bjo.2021.1057) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ BJPsych Open · 2021
+
+ Randomised trial; 121 adults; EMDR versus STAIR followed by EMDR
+
+ Study summary
+
+PTSD symptoms improved in both treatment groups, with no significant between-group difference at post-treatment or follow-up. This supports the clinical rationale for investigating biological correlates of improvement during established EMDR therapy.
+
+Both groups received clinician-delivered EMDR. The trial did not measure DOCK2 or establish OXTR mediation. Its efficacy findings cannot be transferred automatically to isolated eye movements, audio, visual stimuli or Universal Mind components. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Randomised trial; 121 adults; EMDR versus STAIR followed by EMDR
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1192/bjo.2021.1057)Citation details (/informatics/read/publications/dv-vision-426ce6386119-13fd6b54.html)
+
+ Eye Movement Desensitization and Reprocessing for PTSD (https://www.ptsd.va.gov/professional/treat/txessentials/emdr_pro.asp)
+
+ VA National Center for PTSD · 2023
+
+ Official clinical guidance; evidence summary
+
+ Study summary
+
+VA/DoD guidance identifies EMDR as a recommended trauma-focused psychotherapy. The clinical protocol provides a relevant reference intervention for trauma research.
+
+Guidance is not a new trial and does not establish a DOCK2 response marker or efficacy of a specific Universal Mind intervention. Access: Official guidance reviewed; accessed 21 November 2026.
+
+ Study methods and measurements
+
+Evidence
+
+Official clinical guidance; evidence summary
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://www.ptsd.va.gov/professional/treat/txessentials/emdr_pro.asp)Citation details (/informatics/read/publications/dock2-va-emdr-79b930a6.html)
+
+ Longitudinal genome-wide methylation study of PTSD treatment using prolonged exposure and hydrocortisone (https://doi.org/10.1038/s41398-021-01513-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2021
+
+ Longitudinal molecular analysis within a randomised augmentation trial; 42 participants in the reported table
+
+ Study summary
+
+The study measured methylation before and after prolonged-exposure therapy and at follow-up, identifying candidate associations with recovery including FKBP5 and CREB–BDNF signalling.
+
+This supports the research strategy of pairing molecular change with clinical change. It does not establish a DOCK2 endpoint, EMDR-specific mechanism or an effect of Universal Mind interventions; the molecular analysis was small. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Longitudinal molecular analysis within a randomised augmentation trial; 42 participants in the reported table
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01513-5)Citation details (/informatics/read/publications/pmid-34282125-e227ca7c.html)
+
+ No evidence for intervention-associated DNA methylation changes in monocytes of patients with posttraumatic stress disorder (https://doi.org/10.1038/s41598-022-22177-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Scientific Reports · 2022
+
+ Pre/post treatment study; isolated monocytes from 60 women with PTSD
+
+ Study summary
+
+Despite symptom improvement, the study found no major recurrent treatment-associated methylation changes in the tested regions of NR3C1, FKBP5, SLC6A4 or OXTR. It highlights the value of controlling blood-cell composition.
+
+DOCK2 was not one of these four targeted genes. Only one cell type was examined; exploratory whole-genome sequencing used two patients. RNA expression may change independently of methylation. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Pre/post treatment study; isolated monocytes from 60 women with PTSD
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41598-022-22177-1)Citation details (/informatics/read/publications/dock2-hummel2022-5b3a8ff0.html)
+
+ Oxytocin receptor gene methylation in male and female PTSD patients and trauma-exposed controls (https://doi.org/10.1016/j.euroneuro.2018.10.006) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European Neuropsychopharmacology · 2019
+
+ Human case-control OXTR methylation study
+
+ Study summary
+
+This study examines OXTR methylation in PTSD and trauma-exposed controls and reports sex-dependent associations relevant to the oxytocin-system research rationale.
+
+The modest sample and observational design limit interpretation. OXTR methylation is not direct receptor activation, and this study does not demonstrate an OXTR-to-DOCK2 intervention pathway. Access: Publication metadata and abstract reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human case-control OXTR methylation study
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/j.euroneuro.2018.10.006)Citation details (/informatics/read/publications/pmid-30415783-b912ea9c.html)
+
+Direct human DOCK2 findings
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+4 sources
+
+The 2017 discovery and independent replication provide the main methylation association. The twin study supplies additional gene-level evidence; the sperm and rare-variant studies answer different questions. Shared participants and repeated publications are identified explicitly.
+
+ Genomewide DNA methylation analysis in combat veterans reveals a novel locus for PTSD (https://pubmed.ncbi.nlm.nih.gov/28795405/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Acta psychiatrica Scandinavica · 2017
+
+ Human blood methylation and expression; 96 veterans and 115 independent replication participants
+
+ Study summary
+
+Lower methylation at DOCK2 cg16277944 was associated with greater PTSD symptom severity and replicated in a separate cohort (p = 0.0028). Post-hoc blood analyses found a modest inverse methylation–expression association (r = −0.21) and a group difference in DOCK2 expression.
+
+Cross-sectional, male samples; discovery used a 10% false-discovery-rate threshold. Association does not establish intervention responsiveness. Genetic variation also influenced methylation. The 211 participants are the total across both cohorts, not the discovery sample alone. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human blood methylation and expression; 96 veterans and 115 independent replication participants
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/28795405/)Citation details (/informatics/read/publications/pmid-28795405-ed1fba4f.html)
+
+ DNA methylation from germline cells in veterans with PTSD (https://doi.org/10.1016/j.jpsychires.2019.06.001) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Psychiatric Research · 2019
+
+ Exploratory sperm and blood methylation; 38 sperm samples
+
+ Study summary
+
+DOCK2 appeared among nominally associated loci shared between sperm and blood. This extends the tissue question raised by the earlier veteran study.
+
+The veteran cohort overlaps earlier work. DOCK2 was not one of the genome-wide significant sperm findings; cross-tissue overlap was not significant enrichment. No offspring molecular data established transmission of DOCK2 methylation or trauma. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Exploratory sperm and blood methylation; 38 sperm samples
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/j.jpsychires.2019.06.001)Citation details (/informatics/read/publications/pmid-31195163-79bc74cf.html)
+
+ Using Monozygotic Twins to Dissect Common Genes in Posttraumatic Stress Disorder and Migraine (https://doi.org/10.3389/fnins.2021.678350) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Neuroscience · 2021
+
+ Blood methylation; six identical-twin pairs discordant for PTSD
+
+ Study summary
+
+DOCK2 was among candidate genes with methylation associations surviving gene-wise Bonferroni correction. The design matches inherited sequence and many demographic factors within twin pairs. Separate migraine analyses also implicated DOCK2.
+
+Only 12 PTSD-study participants. This is support at the gene level, without confirmed replication here of cg16277944. Different CpG sites changed in different directions. Gene-wise correction is distinct from genome-wide discovery significance, and migraine overlap limits specificity. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Blood methylation; six identical-twin pairs discordant for PTSD
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3389/fnins.2021.678350)Citation details (/informatics/read/publications/pmid-34239411-b4fa4dd9.html)
+
+ A preliminary investigation of rare variants associated with genetic risk for PTSD in a natural disaster-exposed adolescent sample (https://doi.org/10.1080/20008198.2019.1688935) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European Journal of Psychotraumatology · 2019
+
+ Rare-variant gene-burden analysis; 707 tornado-exposed adolescents
+
+ Study summary
+
+Rare variation in DOCK2 was associated with PTSD symptom burden in this preliminary genetic analysis, providing a distinct line of human evidence.
+
+DNA sequence variation is different from methylation or RNA expression. Small numbers of rare-variant carriers and exploratory analyses limit inference. This does not test intervention-related DOCK2 change. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Rare-variant gene-burden analysis; 707 tornado-exposed adolescents
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1080/20008198.2019.1688935)Citation details (/informatics/read/publications/pmid-31839899-d276ee4a.html)
+
+Replication, larger cohorts and longitudinal context
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+The unsuccessful exact-site replication belongs beside the positive findings. Larger studies that mention earlier DOCK2 work or highlight other loci are labelled accordingly. Posttraumatic growth and PTSD symptom recovery are separate outcomes.
+
+ An epigenome-wide association study of posttraumatic stress disorder in US veterans implicates several new DNA methylation loci (https://doi.org/10.1186/s13148-020-0820-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Clinical Epigenetics · 2020
+
+ Blood methylation EWAS; 513 veterans
+
+ Study summary
+
+Supplementary Table 5 explicitly tested the original DOCK2 site cg16277944: p = 0.21 and adjusted p = 0.69. This study did not replicate that association.
+
+An unsuccessful replication reduces confidence in a broadly reliable marker; it does not rule out effects in every population, tissue or symptom definition. A case-control replication also does not directly test response to treatment. Access: Main paper and Supplementary Table 5 inspected directly.
+
+ Study methods and measurements
+
+Evidence
+
+Blood methylation EWAS; 513 veterans
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1186/s13148-020-0820-0)Citation details (/informatics/read/publications/pmid-32171335-7f8fe037.html)
+
+ Epigenome-wide association study of posttraumatic stress disorder identifies novel loci in U.S. military veterans (https://doi.org/10.1038/s41398-022-01822-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2022
+
+ Saliva methylation EWAS; 1,135 male European–American veterans
+
+ Study summary
+
+The article cites the earlier DOCK2 study as background. Its reported genome-wide significant results concern other loci.
+
+A background citation is not independent confirmation. Saliva and blood are different tissues, and absence from the leading findings alone is not an exact-site negative replication. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Saliva methylation EWAS; 1,135 male European–American veterans
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-022-01822-3)Citation details (/informatics/read/publications/dock2-montalvo2022-4d2b2e61.html)
+
+ Epigenome-wide association studies identify novel DNA methylation sites associated with PTSD: a meta-analysis of 23 military and civilian cohorts (https://doi.org/10.1186/s13073-024-01417-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Genome Medicine · 2024
+
+ Blood methylation meta-analysis; 5,077 participants in 23 cohorts
+
+ Study summary
+
+The published meta-analysis identified 11 principal significant CpG associations. DOCK2 was not among the reported principal significant loci.
+
+This supplies large-cohort context, not a DOCK2 treatment-response test. Absence from the principal findings alone is insufficient to label this an exact-site DOCK2 replication failure. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Blood methylation meta-analysis; 5,077 participants in 23 cohorts
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1186/s13073-024-01417-1)Citation details (/informatics/read/publications/pmid-39696436-361107bc.html)
+
+ A Pilot Epigenome-Wide Study of Posttraumatic Growth: Identifying Novel Candidates for Future Research (https://doi.org/10.3390/epigenomes9040039) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Epigenomes · 2025
+
+ Pilot longitudinal methylation study; 39 discovery participants and 51 replication participants
+
+ Study summary
+
+The candidate-gene analysis included DOCK2. Its nominal associations did not survive correction within the gene.
+
+The outcome was posttraumatic growth, which differs from PTSD severity or recovery. This result neither validates DOCK2 as an intervention outcome nor directly refutes a PTSD-specific association. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Pilot longitudinal methylation study; 39 discovery participants and 51 replication participants
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/epigenomes9040039)Citation details (/informatics/read/publications/dock2-rubens2025-56e26770.html)
+
+ Genome-wide differentially methylated genes associated with posttraumatic stress disorder and longitudinal change in methylation in rape survivors (https://doi.org/10.1038/s41398-021-01608-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry · 2021
+
+ Discovery EWAS in 48 women; targeted longitudinal analyses in 96 participants
+
+ Study summary
+
+This study extends PTSD methylation research to rape survivors and evaluates longitudinal changes in BRSK2 and ADCYAP1.
+
+The highlighted findings concern other genes. This supplies population and longitudinal-method context, not a new DOCK2 result. Several targeted associations did not remain significant in adjusted models. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Discovery EWAS in 48 women; targeted longitudinal analyses in 96 participants
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41398-021-01608-z)Citation details (/informatics/read/publications/dock2-nothling2021-cdae3118.html)
+
+Immune biology and brain-expression context
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 sources
+
+DOCK2 biology makes neuroimmune mechanisms worth investigating. Peripheral blood, saliva, sperm and postmortem brain findings remain tissue-specific. Pathway enrichment, shared gene lists and animal fear-extinction experiments do not establish a causal OXTR-to-DOCK2 link in a human intervention.
+
+ DOCK2 is a microglial specific regulator of central nervous system innate immunity found in normal and Alzheimer’s disease brain (https://doi.org/10.2353/ajpath.2009.090443) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The American Journal of Pathology · 2009
+
+ Experimental microglial and brain-tissue research
+
+ Study summary
+
+DOCK2 has an experimental role in microglial innate immune function, providing biological context for investigating neuroimmune pathways.
+
+This is not a PTSD intervention study. Microglial biology does not establish that a peripheral DOCK2 assay measures brain recovery or that oxytocin signalling changes DOCK2. Access: Publication identity and reported mechanistic findings reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Experimental microglial and brain-tissue research
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.2353/ajpath.2009.090443)Citation details (/informatics/read/publications/dock2-cimino2009-f1715f7e.html)
+
+ The Molecular Motor KIF21B Mediates Synaptic Plasticity and Fear Extinction by Terminating Rac1 Activation (https://doi.org/10.1016/j.celrep.2018.05.089) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Cell Reports · 2018
+
+ Preclinical mouse and cellular fear-extinction experiments
+
+ Study summary
+
+The experiments connect KIF21B, Rac1/ELMO1/Dock signalling and fear extinction, supplying adjacent mechanistic context.
+
+The work concerns a Dock signalling complex including Dock180/DOCK1. It is not a human DOCK2 methylation or expression validation study; inhibitor-related DOCK2 citations do not establish DOCK2-specific treatment efficacy. Access: Publisher abstract and publicly available author manuscript passages reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Preclinical mouse and cellular fear-extinction experiments
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/j.celrep.2018.05.089)Citation details (/informatics/read/publications/pmid-29949770-4f65702e.html)
+
+ Central and Peripheral Immune Dysregulation in Posttraumatic Stress Disorder: Convergent Multi-Omics Evidence (https://doi.org/10.3390/biomedicines10051107) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biomedicines · 2022
+
+ Review with cross-study convergence analysis
+
+ Study summary
+
+The authors identify DOCK2 among immune-related genes overlapping animal-model and human postmortem brain transcriptomic findings. This provides a research lead linking peripheral associations with central immune biology.
+
+The DOCK2 convergence statement was reviewed in the synthesis; a DOCK2-specific effect estimate from each underlying brain dataset was not independently reconstructed. It supplies mechanistic context, not proof of OXTR mediation or a validated intervention endpoint. Access: Relevant full-text methods and results reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review with cross-study convergence analysis
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/biomedicines10051107)Citation details (/informatics/read/publications/dock2-immune2022-731e2c3c.html)
+
+ Transcriptomic organization of the human brain in post-traumatic stress disorder (https://doi.org/10.1038/s41593-020-00748-7) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2021
+
+ Human postmortem prefrontal-cortex transcriptomics
+
+ Study summary
+
+This primary brain study maps PTSD-associated gene-expression networks and is cited by the immune-convergence review.
+
+Abstract and accessible figures establish the broad transcriptomic context. A DOCK2-specific result was not independently extracted from its supplementary datasets; this is not counted as a separate confirmed DOCK2 replication. Access: Abstract, metadata and accessible figure descriptions reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Human postmortem prefrontal-cortex transcriptomics
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41593-020-00748-7)Citation details (/informatics/read/publications/pmid-33349712-8cda6782.html)
+
+ Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD (https://doi.org/10.1038/s41586-025-09083-y) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature · 2025
+
+ Single-nucleus brain transcriptomic and chromatin analysis; 111 postmortem donors
+
+ Study summary
+
+The study identifies cell-specific PTSD-associated molecular changes, including neuronal and immune-related pathways. It illustrates why tissue and cell type matter when interpreting a blood-based candidate.
+
+The main text does not establish DOCK2 as an intervention-response marker. This is broader mechanistic context, not a clinical trial or a DOCK2 replication. Access: Main article and DOCK2 relevance screened.
+
+ Study methods and measurements
+
+Evidence
+
+Single-nucleus brain transcriptomic and chromatin analysis; 111 postmortem donors
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1038/s41586-025-09083-y)Citation details (/informatics/read/publications/pmid-40533550-d7136044.html)
+
+Reviews and background sources
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+11 sources
+
+These sources explain the field and preserve the supplied reading list. Their citations do not multiply the number of independent experiments. Primary papers determine sample sizes, statistical thresholds and the direction of each site-specific finding. Access limits remain visible in each record.
+
+ A narrative review of the epigenetics of post-traumatic stress disorder and post-traumatic stress disorder treatment (https://doi.org/10.3389/fpsyt.2022.857087) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Psychiatry · 2022
+
+ Narrative review
+
+ Study summary
+
+Reviews PTSD epigenetics and treatment research, including the original DOCK2 association and the broader question of molecular change during recovery.
+
+Its DOCK2 discussion cites earlier primary work. Two entries in the supplied search list link to this same article; they represent one source, not two independent studies. Access: Relevant full-text sections and source citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3389/fpsyt.2022.857087)Citation details (/informatics/read/publications/dock2-frontiers2022-4b68f38c.html)
+
+ How stress affects gene expression through epigenetic modifications (https://doi.org/10.1016/B978-0-12-823039-8.00014-9)
+
+ Book chapter · 2022
+
+ Book chapter; access-limited synthesis
+
+ Study summary
+
+Provides background on stress, gene regulation and epigenetic mechanisms.
+
+Only metadata and abstract were accessible. No new DOCK2 cohort or specific result is inferred from the unavailable chapter. Access: Metadata and abstract only; full text unavailable.
+
+ Study methods and measurements
+
+Evidence
+
+Book chapter; access-limited synthesis
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/B978-0-12-823039-8.00014-9)Citation details (/informatics/read/publications/dock2-book2022-ceb5ccad.html)
+
+ The Molecular Biology of Susceptibility to Post-Traumatic Stress Disorder: Highlights of Epigenetics and Epigenomics (https://doi.org/10.3390/ijms221910743) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ International Journal of Molecular Sciences · 2021
+
+ Narrative review
+
+ Study summary
+
+Summarises epigenetic susceptibility research and discusses DOCK2 across earlier studies.
+
+This is synthesis rather than independent replication. Sample sizes, statistical thresholds and the direction of methylation are taken from the primary papers in this chapter, resolving inconsistencies in secondary summaries. Access: Relevant full-text sections and citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/ijms221910743)Citation details (/informatics/read/publications/dock2-susceptibility2021-12242c60.html)
+
+ DNA Methylation Correlates of PTSD: Recent Findings and Technical Challenges (https://doi.org/10.1016/j.pnpbp.2018.11.011) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Progress in Neuro-Psychopharmacology and Biological Psychiatry · 2019
+
+ Review of methylation evidence and methods
+
+ Study summary
+
+Discusses the original DOCK2 discovery and replication alongside technical challenges in PTSD methylation research.
+
+It is a secondary account of existing cohorts. Tissue, cell composition, study design and independent replication remain central to interpreting candidate markers. Access: Relevant full-text sections and citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of methylation evidence and methods
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1016/j.pnpbp.2018.11.011)Citation details (/informatics/read/publications/dock2-morrison2019-c2b91c29.html)
+
+ A Review of Epigenetics of PTSD in Comorbid Psychiatric Conditions (https://doi.org/10.3390/genes10020140) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Genes · 2019
+
+ Narrative review
+
+ Study summary
+
+Places DOCK2 in the wider context of PTSD epigenetics and psychiatric comorbidity.
+
+The DOCK2 account draws on the 2017 study. It adds context rather than a new sample, intervention or independent confirmation. Access: Relevant full-text sections and citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/genes10020140)Citation details (/informatics/read/publications/dock2-comorbid2019-3334edd1.html)
+
+ Mechanisms of Epigenetic Inheritance in Post-Traumatic Stress Disorder (https://doi.org/10.3390/life14010098) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Life · 2024
+
+ Narrative review
+
+ Study summary
+
+Lists DOCK2 within a wider discussion of PTSD-associated epigenetic findings and intergenerational hypotheses.
+
+Listing DOCK2 does not establish human germline transmission, inherited trauma or an intervention effect. The primary sperm study lacks offspring molecular validation. Access: Relevant full-text sections and citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.3390/life14010098)Citation details (/informatics/read/publications/dock2-inheritance2024-31b9e874.html)
+
+ Prominent genetic variants and epigenetic changes in post-traumatic stress disorder among combat veterans (https://doi.org/10.1007/s11033-024-09276-0) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Biology Reports · 2024
+
+ Review; full-text access limited
+
+ Study summary
+
+The accessible abstract and reference list cover genetic and epigenetic research in combat-related PTSD.
+
+Full text was unavailable. It is retained for provenance without assigning an unverified DOCK2-specific finding or counting it as an independent experiment. Access: Abstract, metadata and references only; full text unavailable.
+
+ Study methods and measurements
+
+Evidence
+
+Review; full-text access limited
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1007/s11033-024-09276-0)Citation details (/informatics/read/publications/dock2-combat2024-dc9e31a0.html)
+
+ Epigenetic Effects of Social Stress and Epigenetic Inheritance (https://doi.org/10.18863/pgy.1059315) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Current Approaches in Psychiatry · 2023
+
+ Narrative review
+
+ Study summary
+
+Reviews social stress and epigenetic inheritance, including earlier PTSD and germline-methylation research.
+
+No independent DOCK2 cohort is introduced. Animal inheritance findings and human associations require separate interpretation. Access: Relevant full-text sections and citations reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Narrative review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.18863/pgy.1059315)Citation details (/informatics/read/publications/dock2-social2023-71fcb29e.html)
+
+ Epigenetic Approach to PTSD: In the Aspects of Rat Models (https://doi.org/10.1055/s-0041-1736633) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Global Medical Genetics · 2022
+
+ Review of animal models and human epigenetic findings
+
+ Study summary
+
+Discusses DOCK2 among human PTSD methylation candidates while reviewing experimental stress models.
+
+Its table labels DOCK2 hypermethylation, whereas the original cg16277944 finding links lower methylation with greater symptom severity. This chapter follows the primary study and retains site-specific directions. Access: Full-text DOCK2 passages and table reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review of animal models and human epigenetic findings
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1055/s-0041-1736633)Citation details (/informatics/read/publications/dock2-rats2022-768954b0.html)
+
+ Traumatic Stress Epigenetics (https://doi.org/10.1007/s40473-018-0143-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Current Behavioral Neuroscience Reports · 2018
+
+ Review
+
+ Study summary
+
+Places the original DOCK2 finding among immune, endocrine and neural epigenetic research on traumatic stress.
+
+The DOCK2 citation refers to the existing primary association study. The review does not validate a treatment-response assay. Access: Relevant full-text passages reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.1007/s40473-018-0143-z)Citation details (/informatics/read/publications/dock2-pfeiffer2018-d21878c8.html)
+
+ A review of epigenetic contributions to post-traumatic stress disorder (https://doi.org/10.31887/DCNS.2019.21.4/kressler) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Dialogues in Clinical Neuroscience · 2019
+
+ Review
+
+ Study summary
+
+Summarises methylation, chromatin and RNA-related research, including the Mehta DOCK2 finding.
+
+Its table labels 211 as the discovery sample; the primary paper reports 96 discovery participants plus 115 replication participants, totalling 211. This chapter uses the primary figures. Access: Indexed full-text DOCK2 table and relevant passages reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Review
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://doi.org/10.31887/DCNS.2019.21.4/kressler)Citation details (/informatics/read/publications/dock2-howie2019-97054384.html)
+
+Theses, overlapping publications and access limits
+
+3 sources
+
+Theses are retained with their own source status. The QUT thesis reproduces the published twin study; the Konstanz thesis cites DOCK2 in background material; the Stellenbosch source remains access-limited. None is counted as an extra confirmed DOCK2 treatment-response study.
+
+ The Role of Genetics and Epigenetics in Post-Traumatic Stress and Migraine Disorders (https://eprints.qut.edu.au/256897/)
+
+ Queensland University of Technology · 2025
+
+ PhD by publication; thesis
+
+ Study summary
+
+Chapter 4 contains the monozygotic-twin study published in Frontiers in Neuroscience. DOCK2 passages and associated tables were checked in the thesis.
+
+The thesis and the 2021 article share the same twin evidence and count as one study. Thesis examination is distinct from journal peer review. Access: Thesis DOCK2 passages and tables reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+PhD by publication; thesis
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://eprints.qut.edu.au/256897/)Citation details (/informatics/read/publications/dock2-qut2025-c54f8f72.html)
+
+ Sequel of war: Investigating appetitive aggression, violence perpetration, PTSD symptoms and treatment effects using psychological and epigenetic variables (https://kops.uni-konstanz.de/server/api/core/bitstreams/5bd1e613-8a79-40f1-9d38-b8585ac91973/content)
+
+ University of Konstanz · 2022
+
+ Doctoral thesis
+
+ Study summary
+
+The DOCK2 reference occurs in background discussion of earlier PTSD methylation work.
+
+Searching the thesis for DOCK2 did not identify a separate reported DOCK2 intervention result. This record preserves the supplied source without treating a background citation as new evidence. Access: Title pages and all text-search DOCK2 occurrences reviewed.
+
+ Study methods and measurements
+
+Evidence
+
+Doctoral thesis
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://kops.uni-konstanz.de/server/api/core/bitstreams/5bd1e613-8a79-40f1-9d38-b8585ac91973/content)Citation details (/informatics/read/publications/dock2-konstanz2022-79ff4398.html)
+
+ Epigenomic analysis of posttraumatic stress disorder in female rape survivors in South Africa (https://scholar.sun.ac.za/items/683ceac9-b32e-4100-9450-34dc3cdabe34)
+
+ Stellenbosch University
+
+ Thesis source supplied for review; access unresolved
+
+ Study summary
+
+The supplied source concerns PTSD epigenomics in female rape survivors. Related peer-reviewed work by Nöthling and colleagues is separately listed in this chapter.
+
+The repository blocked full-text access. No thesis-specific DOCK2 finding, date or sample size is inferred, and overlap with the related article is not counted as independent confirmation. Access: Supplied title and repository link screened; full text unavailable.
+
+ Study methods and measurements
+
+Evidence
+
+Thesis source supplied for review; access unresolved
+
+Exploratory intervention-response research; see study-specific findings and limitations.
+
+ Read publication ↗ (https://scholar.sun.ac.za/items/683ceac9-b32e-4100-9450-34dc3cdabe34)Citation details (/informatics/read/publications/dock2-stellenbosch-4260e416.html)
+
+← Hyperspectral Imaging (/informatics/research/?collection=general&chapter=11)Oxytocin, OXTR and IL-6 → (/informatics/research/?collection=general&chapter=13)

@@ -1,0 +1,31 @@
+Instruments for sound therapy vs. music therapy for teenager's emotional development
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/sound528-pomazan2023-ee1076b1.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Instruments for sound therapy vs. music therapy for teenager's emotional development (https://doi.org/10.1145/3634848.3634863) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Proceedings of ICSIE 2023 · ACM · 2023
+
+ Author-reported randomized controlled conference study; 28 adolescents
+
+ Study summary
+
+The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.
+
+Only eight participants received the sound device. The described frequencies are 240–500 Hz with a 410–450 Hz base; 528 Hz appears in the conceptual Solfeggio mapping, rather than as a verified delivered tone. This is related frequency-family context with uncertain transfer to 528 Hz listening.
+
+ Study methods and measurements
+
+Trial
+
+10.1145/3634848.3634863
+
+Study design and blinding
+
+The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.
+
+Study source 1 ↗ (https://doi.org/10.1145/3634848.3634863) · Study source 2 ↗ (https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development)
+
+ Read publication ↗ (https://doi.org/10.1145/3634848.3634863)Citation details (/informatics/read/publications/sound528-pomazan2023-ee1076b1.html)

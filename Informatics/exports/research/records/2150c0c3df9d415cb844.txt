@@ -1,0 +1,55 @@
+Culturally adapted trauma-focused CBT-based guided self-help (CatCBT GSH) for female victims of domestic violence in Pakistan: feasibility randomized controlled trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/dv-adult-therapy-32993831-2150c0c3.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Culturally adapted trauma-focused CBT-based guided self-help (CatCBT GSH) for female victims of domestic violence in Pakistan: feasibility randomized controlled trial. (https://doi.org/10.1017/s1352465820000685) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: abstract. Qualified research-library summaries. No professional clinical peer review or treatment recommendation is claimed.
+
+Behavioural and cognitive psychotherapy · 2021
+
+ Randomized controlled trial
+
+ Study summary
+
+The guided self-help trial supported feasibility and acceptability, with improvements in secondary PTSD, depression, anxiety and functioning measures.
+
+Small feasibility trial with a waitlist control; secondary symptom findings require a larger confirmatory trial. Masking and effect-size confidence intervals were not established from the abstract.
+
+ Study methods and measurements
+
+Evidence
+
+Randomized controlled trial
+
+Intervention
+
+Culturally adapted trauma-focused CBT guided self-help. Nine sessions over 12 weeks.
+
+Comparison
+
+Waitlist.
+
+Participants
+
+50 participants randomized to equal groups.
+
+Measurement
+
+Feasibility and acceptability; PTSD, anxiety, depression, disability
+
+Timing
+
+12 weeks
+
+Explicit domestic/intimate-partner violence exposure in the studied population; psychological intervention is within Language scope. See limitation and quality fields; no population-wide clinical recommendation is implied.
+
+Study design and blinding
+
+50 participants randomized to equal groups.
+
+Study source 1 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32993831%20AND%20SRC:MED&format=json&resultType=core) · Study source 2 ↗ (https://api.crossref.org/works/10.1017%2Fs1352465820000685)
+
+ Read publication ↗ (https://doi.org/10.1017/s1352465820000685)Citation details (/informatics/read/publications/dv-adult-therapy-32993831-2150c0c3.html)

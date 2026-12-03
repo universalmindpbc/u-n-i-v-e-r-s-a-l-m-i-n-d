@@ -1,0 +1,49 @@
+Dataset on gene expression in the elderly after Mindfulness Awareness Practice or Health Education Program.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-29900257-7e2f815e.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Dataset on gene expression in the elderly after Mindfulness Awareness Practice or Health Education Program. (https://pubmed.ncbi.nlm.nih.gov/29900257/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ Data in brief · 2018
+
+ Gene-expression dataset from a randomized trial · 5 citations
+
+ Study summary
+
+A blood gene-expression dataset from 60 older adults with mild cognitive impairment compares mindful-awareness practice with health education over nine months. It provides a reusable resource for analysing intervention-associated molecular patterns.
+
+This is a data publication, not independent proof of a successful clinical or molecular effect. Participant overlap with associated trial reports must be retained in any synthesis.
+
+ Study methods and measurements
+
+Evidence
+
+Gene expression
+
+Intervention
+
+Mindful-awareness practice
+
+Comparison
+
+Health education
+
+Participants
+
+60 older adults with mild cognitive impairment
+
+Measurement
+
+Affymetrix blood-expression microarray dataset
+
+Data publication from the mindful-awareness versus health-education trial
+
+Study design and blinding
+
+Reported design checked against the primary publication abstract. Blinding terminology reflects the source report, not an independent risk-of-bias rating.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29900257/) · Study source 2 ↗ (https://doi.org/10.1016/j.dib.2018.03.086) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC5996403/)
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/29900257/)Citation details (/informatics/read/publications/pmid-29900257-7e2f815e.html)

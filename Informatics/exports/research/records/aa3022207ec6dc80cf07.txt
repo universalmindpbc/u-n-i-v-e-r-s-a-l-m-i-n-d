@@ -1,0 +1,67 @@
+Brief Digital Interventions for Psychological Distress: An AI-Enhanced Response-Adaptive Randomized Clinical Trial.
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/youth-pmid-41171275-aa302220.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Brief Digital Interventions for Psychological Distress: An AI-Enhanced Response-Adaptive Randomized Clinical Trial. (https://doi.org/10.1001/jamanetworkopen.2025.40502) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
+
+ AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
+
+JAMA network open · 2025
+
+ Randomized controlled trial report · single masked role verified
+
+ Study summary
+
+Mindfulness and activity outperformed assessment control in severe distress; activity and sleep hygiene in mild distress; no differences in moderate distress.
+
+Brief self-report endpoint, adaptive imbalance with small control groups, subgroup-dependent findings and exclusion of high suicide risk/psychosis/bipolar disorder.
+
+ Universal Mind Mobile Lab · Inspired by relevant evidence
+
+Offer tailored options and evaluate who benefits; AI-guided allocation does not prove AI counselling or the lab model.
+
+Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Institutional association: Black Dog Institute. Association is not endorsement or a confirmed partnership.
+
+Study family: publication-41171275. Linked publications are not independent replications.
+
+Study methods and measurements
+
+Evidence
+
+Randomized controlled trial report · single masked role verified
+
+Intervention
+
+Two weeks app mindfulness, physical activity, sleep hygiene or active daily assessment after onboarding
+
+Comparison
+
+See design/intervention description; otherwise unknown
+
+Participants
+
+1282 students across 12 mini-trials
+
+Measurement
+
+Specific outcomes are reported in the finding and retained appraisal.
+
+Trial
+
+publication-41171275
+
+Offer tailored options and evaluate who benefits; AI-guided allocation does not prove AI counselling or the lab model. Component evidence does not establish efficacy of the combined Universal Mind lab model.
+
+Study design and blinding
+
+Response-adaptive four-arm RCT
+
+Masking: Participants/operational staff unblinded; other investigators and statisticians blinded through final analysis.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/41171275/) · Study source 2 ↗ (https://doi.org/10.1001/jamanetworkopen.2025.40502) · Study source 3 ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC12579342/) · Study source 4 ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12579342/fullTextXML) · Study source 5 ↗ (https://api.crossref.org/works/10.1001%2Fjamanetworkopen.2025.40502)
+
+ Read publication ↗ (https://doi.org/10.1001/jamanetworkopen.2025.40502)Citation details (/informatics/read/publications/youth-pmid-41171275-aa302220.html)

@@ -1,0 +1,19 @@
+Glial cell response to constant low light exposure in rat retina
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-36164752-8f1361cb.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Glial cell response to constant low light exposure in rat retina (https://doi.org/10.1017/s0952523822000049) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Visual neuroscience · 2022
+
+ Rat constant-light exposure experiment
+
+ Study summary
+
+Prolonged constant low light was followed by retinal degeneration, glial activation and increased immune-mediator expression, including IL-6 and TNF.
+
+This is a retinal-damage model. It does not establish that ordinary visual activity produces the same changes, or that increased expression is beneficial.
+
+ Read publication ↗ (https://doi.org/10.1017/s0952523822000049)Citation details (/informatics/read/publications/pmid-36164752-8f1361cb.html)

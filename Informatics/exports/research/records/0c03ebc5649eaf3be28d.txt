@@ -1,0 +1,31 @@
+Ovarian Hormone Deprivation Reduces Oxytocin Expression in Paraventricular Nucleus Preautonomic Neurons and Correlates with Baroreflex Impairment in Rats
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/pmid-27790154-0c03ebc5.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Ovarian Hormone Deprivation Reduces Oxytocin Expression in Paraventricular Nucleus Preautonomic Neurons and Correlates with Baroreflex Impairment in Rats (https://www.frontiersin.org/articles/10.3389/fphys.2016.00461/full) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Frontiers in Physiology · 2016
+
+ 13 citations
+
+ “Several studies have shown that OTergic drive from PVN to brainstem increases baroreflex sensitivity and improves autonomic control of the circulation”
+
+“reduced PVN oxytocin protein levels were positively correlated with decreased baroreflex sensitivity”
+
+ Bibliography provenance · NPL-32
+
+NPL-32 · Metadata reconciledJournal publication · Not independently appraised
+
+Canonical title, authors, year and identifiers follow the linked public metadata record. The original citation is retained for comparison.
+
+Published title reconciled with the metadata record.
+
+Author attribution differs from the public metadata; canonical authors are shown in source details.
+
+Original bibliography wording · not independently appraisedMartins AS et al. (2016). "Ovarian Hormone Deprivation Reduces Oxytocin Expression in Paraventricular Nucleus." Frontiers in Physiology (PMC 5063006)
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.3389%2Ffphys.2016.00461%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.frontiersin.org/articles/10.3389/fphys.2016.00461/full)Citation details (/informatics/read/publications/pmid-27790154-0c03ebc5.html)

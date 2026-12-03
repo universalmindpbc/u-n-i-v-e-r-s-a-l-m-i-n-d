@@ -1,0 +1,19 @@
+A randomized clinical trial of repetitive transcranial magnetic stimulation in the treatment of major depression
+Updated 2026-12-03
+https://universalmind.tv/informatics/read/publications/src-11c37f0b338c-fe67b941.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A randomized clinical trial of repetitive transcranial magnetic stimulation in the treatment of major depression (https://doi.org/10.1016/s0006-3223(99)00243-7) Paper Trust Factor: 3 of 3 · verified double-blind study
+
+ Biological Psychiatry
+
+ Double-blind randomized sham-controlled trial · 432 citations
+
+ Study design and blinding
+
+The primary abstract describes a randomized double-blind comparison of ten active and ten sham rTMS participants.
+
+Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/10686268/)
+
+ Read publication ↗ (https://doi.org/10.1016/s0006-3223(99)00243-7)Citation details (/informatics/read/publications/src-11c37f0b338c-fe67b941.html)
