@@ -10,6 +10,19 @@ portals={p['id']:p for p in config['portals']}
 def write(path,text):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text)
 def flat(portal):return [item for entry in portal['entries'] for item in [entry,*entry.get('children',[])]]
+# Refresh the shared runtime and its Informatics cache keys without rebuilding
+# independently maintained page content or the publication datasets.
+if '--informatics-runtime-only' in sys.argv:
+ runtime='window.UniversalPortalNavigation='+json.dumps(config,ensure_ascii=False,separators=(',',':'))+';\n'+(ROOT/'site-navigation/runtime.js').read_text()
+ write('site-navigation/routes.js',runtime)
+ token=hashlib.sha256(runtime.encode()).hexdigest()[:12]
+ changed=[]
+ for path in (ROOT/'Informatics').rglob('*.html'):
+  original=path.read_text()
+  updated=re.sub(r'(/site-navigation/routes\.js\?v=)[^"\s]+',lambda m:m[1]+token,original)
+  if updated!=original:path.write_text(updated);changed.append(path.relative_to(ROOT).as_posix())
+ print(json.dumps({'runtime_version':token,'informatics_pages':changed}))
+ sys.exit(0)
 # Refresh readable Informatics content without regenerating other portal work.
 if '--informatics-reading-only' in sys.argv:
  for entry in portals['informatics']['entries']:

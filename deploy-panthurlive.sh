@@ -647,6 +647,36 @@ provision_sovereignty_runtime() {
 }
 
 # Scoped Informatics deployment, using the existing Panthur transport.
+deploy_research_routing() {
+  local relative remote manifest_tmp
+  local release_list="$ROOT_DIR/tools/research-routing-release-files.txt"
+  local paths=()
+  git -C "$ROOT_DIR" diff --quiet HEAD -- tools/research-routing-release-files.txt deploy-panthurlive.sh || return 1
+  while IFS= read -r relative; do
+    [[ -n "$relative" && "$relative" != *".."* ]] || return 1
+    case "$relative" in
+      site-navigation/runtime.js|site-navigation/routes.js|Informatics/*.html) ;;
+      *) echo "Unexpected research routing source: $relative" >&2; return 1 ;;
+    esac
+    git -C "$ROOT_DIR" ls-files --error-unmatch "$relative" >/dev/null || return 1
+    git -C "$ROOT_DIR" diff --quiet HEAD -- "$relative" || return 1
+    [[ -f "$ROOT_DIR/$relative" ]] || return 1
+    paths+=("$relative")
+  done < "$release_list"
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then cp "$MANIFEST_FILE" "$manifest_tmp"; fi
+  for relative in "${paths[@]}"; do
+    remote="$relative"
+    if [[ "$relative" == Informatics/* ]]; then remote="informatics/${relative#Informatics/}"; fi
+    put_file "$ROOT_DIR/$relative" "$remote"
+    awk -F '\t' -v path="$remote" '$2 != path' "$manifest_tmp" > "$manifest_tmp.next"
+    mv "$manifest_tmp.next" "$manifest_tmp"
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$remote" >> "$manifest_tmp"
+  done
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Research routing: ${#paths[@]} committed assets published through Panthur FTP."
+}
+
 deploy_informatics() {
   local manifest_tmp queue_tmp
   python3 "$ROOT_DIR/tools/check-informatics-discovery.py" || return 1
@@ -1108,6 +1138,9 @@ if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
 fi
 
 case "$DEPLOY_MODE" in
+  research-routing)
+    deploy_research_routing
+    ;;
   iam-navigation)
     deploy_iam_navigation
     ;;

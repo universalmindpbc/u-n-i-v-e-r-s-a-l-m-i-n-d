@@ -32,12 +32,29 @@
     url.search=route.query.toString();url.hash=new URL(value,document.baseURI).hash;return url;
   }
   const handlers=new Map(); let restoring=false;
+  // Research query parameters identify public documents, including chapters,
+  // individual papers and filtered reading views. Keep them after hydration.
+  const researchCanonicalKeys=new Set(['collection','chapter','record','view','query','topic','journal','category','physiology','target','gene','condition','community','age','kind','period','trust','jadad','sort','related']);
+  function canonicalURL(route) {
+    const url=new URL(route.path,'https://universalmind.tv');
+    url.hash='';
+    const query=new URLSearchParams();
+    if(route.portal==='informatics' && route.id==='research') {
+      if(route.query.get('record')) {
+        query.set('collection','all');query.set('record',route.query.get('record'));
+      } else {
+        for(const [key,value] of route.query) if(researchCanonicalKeys.has(key))query.append(key,value);
+      }
+    }
+    url.search=query.toString();
+    return url.href;
+  }
   function commit(value, mode='push') {
     const route=resolve(value);if(!route)return false;
     const current=location.pathname+location.search+location.hash;
     let parentOwner=null;try {if(parent!==window && parent.UniversalMindEntry)parentOwner=parent.UniversalMindEntry;}catch{}
     if(current!==route.path || mode==='replace') history[parentOwner||mode==='replace'||restoring?'replaceState':'pushState']({...history.state,portalRoute:route.path},'',route.path);
-    const canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href='https://universalmind.tv'+route.path.split('?')[0].split('#')[0];
+    const canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href=canonicalURL(route);
     parentOwner?.adoptRoute?.(route.path, mode==='replace'||restoring?'replace':'push');
     return true;
   }
