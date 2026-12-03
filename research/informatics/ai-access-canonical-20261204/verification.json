@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "source_commit": "a03abf6d66908cb5cb828ccf115f473fbb4bbbf9",
+  "base_production_commit": "20b3be45990217d16c668c58338f4e305ab20dc8",
+  "staging_url": "https://staging.universalmind.tv/informatics/research/",
+  "production_source_changed": false,
+  "runtime_version": "f469034e4158",
+  "scope": "Canonical metadata only. Nineteen Informatics HTML edits change only the route-script cache key; original content, styles and trust crosses are unchanged.",
+  "deployment": "Existing Panthur FTP scripts, research-routing scope, 21 committed assets.",
+  "verified": {
+    "rendered_chapters": 37,
+    "canonical_record_identifiers": 1621,
+    "collection_indexes": 4,
+    "mobile_next_chapter_journeys": 4,
+    "legacy_route_unit_cases": 14,
+    "portal_chapter_checks": 29,
+    "export_chapter_record_sets": 37,
+    "http_assets": 21,
+    "production_runtime_byte_match": true,
+    "browser_process_audio_muted": true
+  },
+  "qa_notes": [
+    "The original canonical failure was reproduced against the production runtime and observed in Google Search Console rendered HTML.",
+    "Browser checks resume completed chapter observations after harness adjustments. Universal positive paper-badge assertions were removed: some chapters contain sources without qualifying scores. The Hyperspectral zero-badge rendering was compared with production and matched.",
+    "Mobile QA waits for iframe CSS/layout and uses the visible next-chapter pagination control.",
+    "The final browser run passed all 37 chapter checks and all four mobile transitions. All browser processes closed after verification.",
+    "No publication record mismatch was found; all 37 JSON record sets match the chapter paper identifiers."
+  ],
+  "provider_status": "Search Console verification and discovery are complete. This additional code correction awaits production approval. Universal consumer-chat retrieval remains unverified; Perplexity transport causation remains undetermined."
+}

@@ -1,0 +1,196 @@
+{
+  "passed": true,
+  "chapters": 37,
+  "hyperspectral": {
+    "recordCount": 121,
+    "chapterIdsMatchRecords": true,
+    "explanation": "The JSON records list uses corpus ordering; its seven PMID records also appear within the chapter topics. No record mismatch was found."
+  },
+  "results": [
+    {
+      "chapter": "sound/1",
+      "records": 79,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/2",
+      "records": 79,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/3",
+      "records": 15,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/4",
+      "records": 24,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/5",
+      "records": 67,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/6",
+      "records": 45,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/7",
+      "records": 8,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "sound/8",
+      "records": 11,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/1",
+      "records": 94,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/2",
+      "records": 153,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/3",
+      "records": 131,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/4",
+      "records": 46,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/5",
+      "records": 99,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/6",
+      "records": 89,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "language/7",
+      "records": 38,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/1",
+      "records": 48,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/2",
+      "records": 33,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/3",
+      "records": 19,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/4",
+      "records": 94,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/5",
+      "records": 42,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/6",
+      "records": 6,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/7",
+      "records": 51,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/8",
+      "records": 14,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/9",
+      "records": 24,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/10",
+      "records": 13,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/11",
+      "records": 121,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/12",
+      "records": 33,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/13",
+      "records": 42,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "general/14",
+      "records": 120,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/1",
+      "records": 53,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/2",
+      "records": 5,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/3",
+      "records": 26,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/4",
+      "records": 10,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/5",
+      "records": 2,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/6",
+      "records": 3,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/7",
+      "records": 10,
+      "recordsMatchDisplayedPaperIds": true
+    },
+    {
+      "chapter": "vision/8",
+      "records": 7,
+      "recordsMatchDisplayedPaperIds": true
+    }
+  ]
+}

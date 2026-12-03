@@ -1,0 +1,120 @@
+{
+  "checked_at": "2026-12-04T03:05:32.468193+11:00",
+  "account": "ben@universalmind.tv",
+  "domain": "universalmind.tv",
+  "existing_properties": "No matching property in signed-in account",
+  "property_state": "Verified domain property",
+  "verification_method": "One TXT record at apex, TTL Auto",
+  "dns_record_saved": true,
+  "ownership_verified": true,
+  "next_actions": [
+    "Ben proofs the staging canonical correction",
+    "After explicit production approval, publish the same candidate via deploy-panthurlive.sh research-routing",
+    "Repeat Google live inspection and request recrawl after the corrected production canonical is visible",
+    "Retest ordinary Gemini and Perplexity chats after provider indexing changes"
+  ],
+  "site_source_changed": true,
+  "authorization": "Ben explicitly approved: Yes, verify the domain.",
+  "sitemap": "https://universalmind.tv/sitemap.xml",
+  "sitemap_status": "Sitemap index processed successfully",
+  "sitemap_initial_fetch_error": "Initial transient fetch failure cleared on the detail view and subsequent sitemap table; final status Success.",
+  "research_root_indexed": true,
+  "research_root_last_crawl": "27 Nov 2026, 01:26:20",
+  "research_root_indexing_requested": true,
+  "sound_chapter_1_indexed": false,
+  "sound_chapter_1_reason": "URL is unknown to Google",
+  "sitemap_discovered_pages": 1156,
+  "accepted_indexing_requests": 8,
+  "inspections": [
+    {
+      "url": "https://universalmind.tv/informatics/research/",
+      "indexed": true,
+      "last_crawl": "27 Nov 2026, 01:26:20",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+      "indexed": false,
+      "reason": "URL is unknown to Google",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/?collection=vision&chapter=1",
+      "indexed": false,
+      "reason": "URL is unknown to Google",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/?collection=language&chapter=1",
+      "indexed": false,
+      "reason": "URL is unknown to Google",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/?collection=general&chapter=1",
+      "indexed": false,
+      "reason": "URL is unknown to Google",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/",
+      "indexed": false,
+      "reason": "Alternative page with proper canonical tag",
+      "last_crawl": "4 Nov 2026, 08:27:20",
+      "canonical": "https://universalmind.tv/informatics/read/index.html",
+      "indexing_requested": false
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/index.html",
+      "indexed": true,
+      "last_crawl": "27 Nov 2026, 03:18:51",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/connect/",
+      "indexed": true,
+      "last_crawl": "4 Nov 2026, 15:32:23",
+      "indexing_requested": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/read/research/index.html",
+      "indexed": false,
+      "reason": "Discovered \u2013 currently not indexed",
+      "indexing_requested": true
+    }
+  ],
+  "sound_recrawl": {
+    "last_crawl": "4 Dec 2026, 02:40:33",
+    "indexed": false,
+    "reason": "Alternative page with proper canonical tag",
+    "crawl_allowed": true,
+    "fetch": "Successful",
+    "indexing_allowed": true,
+    "user_declared_canonical": "https://universalmind.tv/informatics/research/"
+  },
+  "sound_live_test": {
+    "time": "4 Dec 2026, 02:46:13",
+    "crawler": "Google Inspection Tool smartphone",
+    "status": "URL is available to Google",
+    "fetch": "Successful",
+    "crawl_allowed": true,
+    "indexing_allowed": true,
+    "user_declared_canonical": "https://universalmind.tv/informatics/research/",
+    "rendered_title": "Brain entrainment, sound and gene expression",
+    "research_content_present": true,
+    "trust_crosses_present": true,
+    "individual_paper_score_present": "3 of 3",
+    "json_csv_text_links_present": true
+  },
+  "canonical_diagnosis": {
+    "initial_http_canonical": "https://universalmind.tv/informatics/research/?collection=sound&chapter=1",
+    "rendered_canonical": "https://universalmind.tv/informatics/research/",
+    "cause": "site-navigation/runtime.js commit() removed all query parameters from the canonical link after hydration.",
+    "consequence": "Google classified the recrawled chapter as an alternative page pointing to the Research root.",
+    "perplexity_causation": "Not established by this finding."
+  },
+  "production_source_changed": false,
+  "staging_source_changed": true,
+  "staging_candidate": "a03abf6d66908cb5cb828ccf115f473fbb4bbbf9",
+  "staging_url": "https://staging.universalmind.tv/informatics/research/"
+}

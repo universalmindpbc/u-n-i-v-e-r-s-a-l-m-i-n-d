@@ -1,0 +1,175 @@
+{
+  "passed": true,
+  "stagingAssets": 21,
+  "productionRuntimeUnchanged": true,
+  "results": [
+    {
+      "file": "site-navigation/runtime.js",
+      "url": "https://staging.universalmind.tv/site-navigation/runtime.js",
+      "status": 200,
+      "sha256": "ba23d73ee15349af4a9c5e6bb1f7e603e75fdcaef5e014886177a3ab4216bd11",
+      "sourceHashMatch": true,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "site-navigation/routes.js",
+      "url": "https://staging.universalmind.tv/site-navigation/routes.js",
+      "status": 200,
+      "sha256": "f469034e4158ba4adb4752e26a64b40f2542c3b7d6a2de2d97791d6807092b00",
+      "sourceHashMatch": true,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/about.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/about.html",
+      "status": 200,
+      "sha256": "3854d7043ca3359e3c9d697d117cc32535e308bb53d591bd937d68225f7f2405",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/connect.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/connect.html",
+      "status": 200,
+      "sha256": "cad6e13c86878ec26eb051b04d863d49d0c00f8d3490ae655679a602d754d234",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/geometry.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/geometry.html",
+      "status": 200,
+      "sha256": "5bca94fcab7cbfdc99fb929954d69b8daf207bd7918b2cd4bad4d6365d688831",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/language.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/language.html",
+      "status": 200,
+      "sha256": "4b6e4a9ef69c48023ffbe10c87ac1f8579bb3149c6dccb098df8fd25d5ae9a75",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/molecular.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/molecular.html",
+      "status": 200,
+      "sha256": "73d9dda367494de581d44b6ab267de9004c023a72e03cd9cff0f16c0f9e15867",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/partners.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/partners.html",
+      "status": 200,
+      "sha256": "ffc2983796907b8a03f0ac74bd11ef6cd5877db05b76151e273e456961612fab",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/quantum.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/quantum.html",
+      "status": 200,
+      "sha256": "0535f36340a84b83afb669880f6713219ea1c29956d86cfc0a16ddd7968597af",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/research.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/research.html",
+      "status": 200,
+      "sha256": "4da28cc07a3fd4cc371933831f14fad0412c6fb505936c3da1dbdad79cfdad84",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/sound.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/sound.html",
+      "status": 200,
+      "sha256": "56c6e21996918e504314f066fd8b0b930b0e0eada8466a7e3fc54b71bf90eb98",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/transcription.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/transcription.html",
+      "status": 200,
+      "sha256": "1a7ec9f7d53c7365320de47109e0c8246592a919ee974252ea4cf97471fa31c2",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/chapters/vision.html",
+      "url": "https://staging.universalmind.tv/informatics/chapters/vision.html",
+      "status": 200,
+      "sha256": "78cf88ecb4847889cde5f52c9bb1f77e451407666d2039bb00e16d776aa3af91",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/connect.html",
+      "url": "https://staging.universalmind.tv/informatics/connect/",
+      "status": 200,
+      "sha256": "cad6e13c86878ec26eb051b04d863d49d0c00f8d3490ae655679a602d754d234",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/index.html",
+      "url": "https://staging.universalmind.tv/informatics/index.html",
+      "status": 200,
+      "sha256": "8f41e7fe672a0a28c5e5f0cd252b5d2fc8f2ae8f210085aaf82c99f24a4927dd",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/library.html",
+      "url": "https://staging.universalmind.tv/informatics/research/",
+      "status": 200,
+      "sha256": "f1a47d23fd4241fd1a71858411e5154b8b2eda01ebb426139b511313cfb3fead",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/molecular/index.html",
+      "url": "https://staging.universalmind.tv/informatics/molecular/",
+      "status": 200,
+      "sha256": "73d9dda367494de581d44b6ab267de9004c023a72e03cd9cff0f16c0f9e15867",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/quantum/index.html",
+      "url": "https://staging.universalmind.tv/informatics/quantum/",
+      "status": 200,
+      "sha256": "0535f36340a84b83afb669880f6713219ea1c29956d86cfc0a16ddd7968597af",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/quantum/verification.html",
+      "url": "https://staging.universalmind.tv/informatics/quantum/verification.html",
+      "status": 200,
+      "sha256": "43bd9232617416f8a9ad8f4a8aef388ee7d476cba46ca408a7632a5453ccd2f7",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/research.html",
+      "url": "https://staging.universalmind.tv/informatics/geometry/",
+      "status": 200,
+      "sha256": "5bca94fcab7cbfdc99fb929954d69b8daf207bd7918b2cd4bad4d6365d688831",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    },
+    {
+      "file": "Informatics/sitemap/index.html",
+      "url": "https://staging.universalmind.tv/informatics/sitemap/index.html",
+      "status": 200,
+      "sha256": "798b3e9703c4c48c6eb87212544fdd233ebad76398c079c730f2f058d48429a0",
+      "sourceHashMatch": false,
+      "runtimeVersion": "f469034e4158"
+    }
+  ]
+}
