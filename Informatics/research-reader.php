@@ -120,7 +120,7 @@ $readingMode = research_param('reading') === '1';
 $template = file_get_contents(__DIR__ . ($readingMode ? '/read/research/index.html' : ($embedded ? '/library.html' : '/chapters/research.html')));
 $template = preg_replace('~<title>.*?</title>~s', '<title>' . research_escape($title) . ' · Universal Informatics</title>', $template, 1);
 $template = preg_replace('~<link\b[^>]*rel="canonical"[^>]*>~', '<link rel="canonical" href="https://universalmind.tv' . research_escape($canonical) . '">', $template, 1);
-$meta = '<link rel="alternate" type="application/json" href="' . research_escape($downloads['json']) . '"><link rel="alternate" type="text/csv" href="' . research_escape($downloads['csv']) . '"><link rel="alternate" type="text/plain" href="' . research_escape($downloads['text']) . '"><link rel="help" href="/informatics/read/"><link rel="stylesheet" href="research-sharing.css?v=20261203">';
+$meta = '<link rel="alternate" type="application/json" href="' . research_escape($downloads['json']) . '"><link rel="alternate" type="text/csv" href="' . research_escape($downloads['csv']) . '"><link rel="alternate" type="text/plain" href="' . research_escape($downloads['text']) . '"><link rel="help" href="/informatics/read/"><link rel="stylesheet" href="research-sharing.css?v=20261203-2">';
 if ($readingMode) {
     $document = '<main class="research-reading-document"><h1>' . research_escape($title) . '</h1>' . $access . $html . '</main>';
     $template = preg_replace_callback('~<main\b[^>]*>.*?</main>~s', static fn() => $document, $template, 1);
