@@ -1,7 +1,7 @@
 """Check crawl policy, complete HTML discovery, source fidelity and safe links."""
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urlsplit, unquote, urljoin
 import hashlib, json, re, xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,7 +45,7 @@ assert allowed(robots, 'Googlebot', '/vogue/iam/about.html')
 assert not allowed(robots, 'Googlebot', '/vogue/iam/stakeholders/budget/index.html')
 
 class Document(HTMLParser):
-    def __init__(self): super().__init__(); self.links=[]; self.canonical=[]; self.robots=[]; self.scripts=0; self.title=False
+    def __init__(self): super().__init__(); self.links=[]; self.canonical=[]; self.robots=[]; self.scripts=0; self.title=False; self.base=None
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='a' and 'href' in a: self.links.append(a['href'])
@@ -53,6 +53,7 @@ class Document(HTMLParser):
         if tag=='meta' and a.get('name')=='robots': self.robots.append(a.get('content',''))
         if tag=='script': self.scripts+=1
         if tag=='title': self.title=True
+        if tag=='base': self.base=a.get('href')
 
 pages=list((SITE/'read').rglob('*.html'))
 assert len(pages)==report['pages']
@@ -82,7 +83,8 @@ for p in list(SITE.glob('*.html'))+list((SITE/'molecular').glob('*.html'))+list(
             if u.scheme or u.netloc: continue
             target=unquote(u.path)
             if not target: continue
-            local=ROOT/target.lstrip('/') if target.startswith('/') else p.parent/target
+            if d.base: target=unquote(urlsplit(urljoin(d.base,target)).path)
+            local=SITE/target.removeprefix('/informatics/') if target.startswith('/informatics/') else ROOT/target.lstrip('/') if target.startswith('/') else p.parent/target
             assert local.exists() or str(local.resolve()).lower() in [str((SITE/entry['id']).resolve()).lower() for portal in json.loads((ROOT/'site-navigation/portals.json').read_text())['portals'] if portal['id']=='informatics' for entry in portal['entries']],(p,href)
             links+=1
 for s in report['sourceHashes']:

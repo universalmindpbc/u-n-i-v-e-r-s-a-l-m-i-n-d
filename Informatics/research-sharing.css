@@ -1,0 +1,23 @@
+/* The interactive research typography and layout stay in library.css. */
+.research-share{position:relative;margin-left:auto;font:inherit}
+.research-share>summary{display:flex;align-items:center;gap:.45rem;cursor:pointer;list-style:none;color:inherit;font-size:.8rem;padding:.4rem .1rem;white-space:nowrap}
+.research-share>summary::-webkit-details-marker{display:none}
+.research-share svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5}
+.research-share-panel{position:absolute;right:0;top:calc(100% + .5rem);z-index:40;width:230px;padding:10px;background:var(--paper,#fff);color:var(--ink,#172b24);border:1px solid #aaa6;box-shadow:0 6px 24px #0002}
+.research-share-panel a,.research-share-panel button{display:block;width:100%;padding:9px 10px;text-align:left;font:inherit;font-size:.85rem;color:inherit;background:transparent;border:0;text-decoration:none;cursor:pointer}
+.research-share-panel a:hover,.research-share-panel button:hover{background:#8882}
+.research-share-panel [role=status]{font-size:.75rem;margin:5px 10px}
+.research-share-panel :focus-visible,.research-share>summary:focus-visible{outline:2px solid #1468a8;outline-offset:3px}
+.research-access-links{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.9rem;margin:20px 0}
+.research-reading-document{max-width:1200px;margin:0 auto;padding:40px 24px;color:#172b24;background:#fff;font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+.research-reading-document h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;font-weight:500}
+.research-reading-document a{color:inherit;text-underline-offset:3px}
+.research-reading-document .trust-score,.research-reading-page .trust-score{display:inline-flex;align-items:center;gap:4px;vertical-align:middle}
+.research-reading-document .trust-score svg,.research-reading-page .trust-score svg,body>main .trust-score svg{width:18px;height:18px;flex:0 0 18px}
+.trust-text{font-size:.8rem;display:block;color:inherit;opacity:.8;margin:6px 0}
+.research-trust-key{font-size:.85rem;margin:20px 0}
+.research-reading-page{background:#fff!important;overflow:auto!important;height:auto!important}
+.research-enhanced #research-readable{display:none}
+html:not(.research-enhanced):has(#research-readable) body{overflow:auto!important;background:#fff}
+html:not(.research-enhanced):has(#research-readable) #landing,html:not(.research-enhanced):has(#research-readable) #experience{display:none!important}
+@media(max-width:600px){.research-reading-document{padding:24px 18px}.research-share>summary{font-size:.75rem}.research-reading-document .contents-rail{display:none}.research-reading-document .narrative-layout{display:block}}

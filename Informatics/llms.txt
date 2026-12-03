@@ -88,3 +88,19 @@ An extensive, clinically searchable research index spanning sound and auditory e
 - [Connect and download](https://universalmind.tv/informatics/connect.html): Optional API, MCP, A2A and complete JSON/CSV exports.
 
 Staging is excluded. No public GitHub repository is asserted until a public source release exists.
+
+<!-- RESEARCH ACCESS START -->
+## Complete research access
+
+37 chapters across Sound, Vision, Language and General; 1621 publication records. Ordinary research links return readable chapter text and Trust Factors before JavaScript.
+
+- [Sound research](https://universalmind.tv/informatics/read/research/sound/index.html): all 8 chapters, with permanent JSON, CSV and text exports.
+- [Language research](https://universalmind.tv/informatics/read/research/language/index.html): all 7 chapters, with permanent JSON, CSV and text exports.
+- [General research](https://universalmind.tv/informatics/read/research/general/index.html): all 14 chapters, with permanent JSON, CSV and text exports.
+- [Vision research](https://universalmind.tv/informatics/read/research/vision/index.html): all 8 chapters, with permanent JSON, CSV and text exports.
+
+- [Complete library JSON](https://universalmind.tv/informatics/exports/research/index.json)
+- [Complete library CSV](https://universalmind.tv/informatics/exports/research/index.csv)
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+<!-- RESEARCH ACCESS END -->

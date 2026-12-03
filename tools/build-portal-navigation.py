@@ -10,6 +10,28 @@ portals={p['id']:p for p in config['portals']}
 def write(path,text):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text)
 def flat(portal):return [item for entry in portal['entries'] for item in [entry,*entry.get('children',[])]]
+# Refresh readable Informatics content without regenerating other portal work.
+if '--informatics-reading-only' in sys.argv:
+ for entry in portals['informatics']['entries']:
+  if entry['id'] in ['about','partners']:continue
+  destination=ROOT/'Informatics/chapters'/f"{entry['id']}.html"
+  if entry['id']=='research':
+   source=ROOT/'Informatics/read/research/index.html';source_url=ORIGIN+'/informatics/'
+  elif entry['id']=='connect':
+   source=ROOT/'Informatics/connect.html';source_url=ORIGIN+'/informatics/connect.html'
+  else:
+   source=ROOT/entry['wiki'].replace('/informatics/','Informatics/').lstrip('/');source_url=ORIGIN+entry['wiki']
+   if source.is_dir():source=source/'index.html'
+  if not source.is_file():continue
+  text=source.read_text();match=re.search(r'<main\b[^>]*>([\s\S]*?)</main>',text)
+  if not match:continue
+  explanation=match[1]
+  explanation=re.sub(r'(href|src)="([^"]+)"',lambda m:m[0]if m[2].startswith(('#','data:'))else m[1]+'="'+escape(urljoin(source_url,unescape(m[2])).removeprefix(ORIGIN),quote=True)+'"',explanation)
+  article='<noscript><style>#landing,#experience{display:none!important}body{overflow:auto!important}</style><main style="max-width:1000px;margin:40px auto;padding:20px"><h1>'+escape(entry['label'])+'</h1>'+explanation+'<p><a href="/informatics/read/">LLM wiki / reading room</a></p></main></noscript>'
+  html=destination.read_text();html=re.sub(r'<noscript>[\s\S]*?</noscript>',lambda _:article,html,count=1)
+  destination.write_text(html)
+ print(json.dumps({'informatics_reading_refresh':True}))
+ sys.exit(0)
 # Research-only refresh preserves independently maintained portal chapters.
 if '--publication-sitemap-only' in sys.argv:
  records=json.loads((ROOT/'research/informatics/discovery-20261026/build.json').read_text())['canonicalPaths']
@@ -157,7 +179,8 @@ for e in portals['informatics']['entries']:
    m=re.search(r'<section[^>]+id="area-partners"[\s\S]*?</section>',inf_source);explanation=m[0]if m else'<h2>Partners</h2>'
  if e['id']in ['research','connect']:
   t=(ROOT/'Informatics'/e['source']).read_text();m=re.search(r'<main\b[^>]*>([\s\S]*?)</main>',t);explanation=m[1]if m else '<p>'+escape(e['label'])+'</p>'
- explanation=re.sub(r'(href|src)="([^"]+)"',lambda m:m[0]if m[2].startswith(('#','data:'))else m[1]+'="'+escape(urljoin(ORIGIN+e['wiki'],unescape(m[2])).removeprefix(ORIGIN),quote=True)+'"',explanation).replace(' hidden','')
+ source_url=ORIGIN+'/informatics/'+e['source'] if e['id'] in ['research','connect'] else ORIGIN+e['wiki']
+ explanation=re.sub(r'(href|src)="([^"]+)"',lambda m:m[0]if m[2].startswith(('#','data:'))else m[1]+'="'+escape(urljoin(source_url,unescape(m[2])).removeprefix(ORIGIN),quote=True)+'"',explanation).replace(' hidden','')
  write('Informatics/chapters/'+e['id']+'.html',chapter(inf_source,e,'/informatics/',explanation))
 seen=set()
 for e in flat(portals['iam']):

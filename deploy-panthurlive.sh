@@ -664,7 +664,7 @@ deploy_informatics() {
     awk -F '\t' '$2 !~ /^(Informatics|informatics)\// && $2 != "sitemaps/informatics-publications.xml" && $2 != "sitemaps/informatics-records.xml"' "$MANIFEST_FILE" > "$manifest_tmp"
   fi
   python3 - "$ROOT_DIR" "$MANIFEST_FILE" "$manifest_tmp" "$queue_tmp" <<'PYQUEUE'
-import hashlib, pathlib, subprocess, sys
+import hashlib, os, pathlib, subprocess, sys
 root, old_file, manifest, queue = map(pathlib.Path, sys.argv[1:])
 old = {}
 if old_file.exists():
@@ -677,10 +677,23 @@ for path in filter(None, tracked):
     remote = 'Informatics/.htaccess' if path.endswith('legacy-uppercase.htaccess') else 'informatics/' + path.removeprefix('Informatics/')
     if path.startswith('sitemaps/'):
         remote = path
-    digest = hashlib.sha256((root / path).read_bytes()).hexdigest()
+    local = root / path
+    if local.exists():
+        digest = hashlib.sha256(local.read_bytes()).hexdigest()
+    else:
+        # Sparse task worktrees omit historic immutable export bundles. Keep
+        # their verified deployment entries only when the Git objects match
+        # the explicitly identified deployment baseline.
+        baseline = os.environ.get('INFORMATICS_SPARSE_BASE', '')
+        if not baseline or not path.startswith('Informatics/exports/') or remote not in old:
+            raise SystemExit('Missing deployment source: ' + path)
+        current = subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD:'+path]).strip()
+        previous = subprocess.check_output(['git','-C',str(root),'rev-parse',baseline+':'+path]).strip()
+        if current != previous: raise SystemExit('Sparse export differs from deployment baseline: ' + path)
+        digest = old[remote]
     entries.append((path, remote, digest))
-# Data and images first; the index and HTML/JS entry points form the final batch.
-entries.sort(key=lambda x: (2 if x[0] == 'Informatics/exports/manifest.json' else 1 if x[0].endswith(('index.json', '.html', '.js')) else 0, x[0]))
+# Data first, followed by page assets, PHP readers and finally route activation.
+entries.sort(key=lambda x: (4 if x[0].endswith('.htaccess') else 3 if x[0] == 'Informatics/exports/manifest.json' else 2 if x[0].endswith('.php') else 1 if x[0].endswith(('index.json', '.html', '.js')) else 0, x[0]))
 with manifest.open('a') as f, queue.open('w') as q:
     for path, remote, digest in entries:
         f.write(digest + '\t' + remote + '\n')
