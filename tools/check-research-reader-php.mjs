@@ -1,10 +1,12 @@
-import {PHP} from '/private/tmp/um-ai-access-php-runtime/node_modules/@php-wasm/universal/index.js';
-import {loadNodeRuntime,createNodeFsMountHandler} from '/private/tmp/um-ai-access-php-runtime/node_modules/@php-wasm/node/index.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import {researchCorpus} from './research-corpus.mjs';
+const runtime=process.env.PHP_WASM_MODULE_ROOT;
+assert(runtime,'Set PHP_WASM_MODULE_ROOT to an installed @php-wasm node_modules directory.');
+const {PHP}=await import(path.join(runtime,'@php-wasm/universal/index.js'));
+const {loadNodeRuntime,createNodeFsMountHandler}=await import(path.join(runtime,'@php-wasm/node/index.js'));
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),site=path.join(root,'Informatics');
 const php=new PHP(await loadNodeRuntime('8.3',{emscriptenOptions:{processId:process.pid}}));await php.mount('/site',createNodeFsMountHandler(site));
 const corpus=researchCorpus(),index=JSON.parse(fs.readFileSync(path.join(site,'exports/research/index-map.json')));

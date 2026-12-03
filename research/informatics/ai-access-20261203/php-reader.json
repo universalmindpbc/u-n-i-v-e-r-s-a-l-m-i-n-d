@@ -1,0 +1,170 @@
+[
+  {
+    "chapter": "sound/1",
+    "bytes": 213362
+  },
+  {
+    "chapter": "sound/2",
+    "bytes": 160648
+  },
+  {
+    "chapter": "sound/3",
+    "bytes": 64044
+  },
+  {
+    "chapter": "sound/4",
+    "bytes": 81002
+  },
+  {
+    "chapter": "sound/5",
+    "bytes": 126390
+  },
+  {
+    "chapter": "sound/6",
+    "bytes": 105954
+  },
+  {
+    "chapter": "sound/7",
+    "bytes": 64874
+  },
+  {
+    "chapter": "sound/8",
+    "bytes": 160744
+  },
+  {
+    "chapter": "language/1",
+    "bytes": 220858
+  },
+  {
+    "chapter": "language/2",
+    "bytes": 290466
+  },
+  {
+    "chapter": "language/3",
+    "bytes": 169051
+  },
+  {
+    "chapter": "language/4",
+    "bytes": 185917
+  },
+  {
+    "chapter": "language/5",
+    "bytes": 386154
+  },
+  {
+    "chapter": "language/6",
+    "bytes": 1028718
+  },
+  {
+    "chapter": "language/7",
+    "bytes": 160803
+  },
+  {
+    "chapter": "general/1",
+    "bytes": 113392
+  },
+  {
+    "chapter": "general/2",
+    "bytes": 94906
+  },
+  {
+    "chapter": "general/3",
+    "bytes": 70698
+  },
+  {
+    "chapter": "general/4",
+    "bytes": 130374
+  },
+  {
+    "chapter": "general/5",
+    "bytes": 87975
+  },
+  {
+    "chapter": "general/6",
+    "bytes": 48165
+  },
+  {
+    "chapter": "general/7",
+    "bytes": 87769
+  },
+  {
+    "chapter": "general/8",
+    "bytes": 84950
+  },
+  {
+    "chapter": "general/9",
+    "bytes": 105057
+  },
+  {
+    "chapter": "general/10",
+    "bytes": 75857
+  },
+  {
+    "chapter": "general/11",
+    "bytes": 675349
+  },
+  {
+    "chapter": "general/12",
+    "bytes": 113411
+  },
+  {
+    "chapter": "general/13",
+    "bytes": 165763
+  },
+  {
+    "chapter": "general/14",
+    "bytes": 360036
+  },
+  {
+    "chapter": "vision/1",
+    "bytes": 188536
+  },
+  {
+    "chapter": "vision/2",
+    "bytes": 47762
+  },
+  {
+    "chapter": "vision/3",
+    "bytes": 109939
+  },
+  {
+    "chapter": "vision/4",
+    "bytes": 69200
+  },
+  {
+    "chapter": "vision/5",
+    "bytes": 45130
+  },
+  {
+    "chapter": "vision/6",
+    "bytes": 48787
+  },
+  {
+    "chapter": "vision/7",
+    "bytes": 77409
+  },
+  {
+    "chapter": "vision/8",
+    "bytes": 117414
+  },
+  {
+    "query": "target=OXTR",
+    "records": 71
+  },
+  {
+    "query": "condition=ptsd&trust=2",
+    "records": 57
+  },
+  {
+    "query": "kind=trial",
+    "records": 396
+  },
+  {
+    "query": "jadad=unassessed",
+    "records": 1419
+  },
+  {
+    "query": "target=OXTR&target=OXT",
+    "records": 116
+  }
+]

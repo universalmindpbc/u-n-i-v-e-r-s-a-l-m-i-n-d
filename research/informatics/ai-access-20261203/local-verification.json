@@ -19,5 +19,42 @@
     "grok": "Guest page explicitly requires agreement to terms before messaging; no existing authenticated session available.",
     "gemini": "Consumer request completed. It reported using search snippets and indexed metadata, and was unable to establish the blue and white cross legend from the retrieved text."
   },
-  "production_modified": false
+  "production_modified": false,
+  "provider_requirements": {
+    "google": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "claude": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search"
+  },
+  "staging_limit": "Staging stays excluded from indexing. Search-index discovery of the changed production URLs requires an approved production release and subsequent indexing.",
+  "consumer_staging": {
+    "google_ai_mode_web": "Direct retrieval failed; response cited missing search index and reused earlier production context. This was the web surface, not the Google Search mobile app.",
+    "gemini_web": "Direct retrieval failed; response used related production snippets and explicitly left collection counts and cross legend unconfirmed.",
+    "claude": "No authenticated session available.",
+    "grok": "No authenticated session; guest messaging requires new terms acceptance.",
+    "overall": "Consumer chat retrieval is not marked passed. Production verification requires explicit release approval; staging retains its noindex and crawl exclusion."
+  },
+  "source_commit": "5df125699e97b2e63160b55549db70f859e10806",
+  "staging_deployment": "Completed through ./deploy-panthur-staging.sh informatics using existing Panthur FTP",
+  "automated_http": {
+    "chapter_requests": 296,
+    "chapters": 37,
+    "site_routes": 15,
+    "atlas_guides": 8,
+    "atlas_downloads": 43
+  },
+  "local_links_verified": 36617,
+  "browser_checks": {
+    "passed": true,
+    "viewports": [
+      1365,
+      390
+    ],
+    "interactive_pages": 8,
+    "no_javascript_pages": 2,
+    "reading_room_pages": 1,
+    "copy_link": true,
+    "copy_research_text": true,
+    "json_download": true,
+    "black_menu_contrast_minimum": 4.5,
+    "visual_review": "Desktop, mobile, reading room, JavaScript-disabled and dark sharing menu screenshots inspected. Original chapter paper and badge counts preserved."
+  }
 }

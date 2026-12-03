@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "chapters": [],
+  "routes": [],
+  "atlas_guides": [
+    {
+      "guide": "/informatics/read/atlas/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/geometry-atlas.csv",
+        "/informatics/atlas-guides/geometry-atlas.json",
+        "/informatics/atlas-guides/geometry-atlas.md",
+        "/informatics/pilot-v1/index.json",
+        "/informatics/pilot-v1/m1-m1001.json",
+        "/informatics/pilot-v1/m9-reduction-audit.json"
+      ]
+    },
+    {
+      "guide": "/informatics/read/transcription/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/transcription-atlas.csv",
+        "/informatics/atlas-guides/transcription-atlas.json",
+        "/informatics/atlas-guides/transcription-atlas.md",
+        "/informatics/pilot-v1/oxtr-tfbs-v1/binding-outcomes.json",
+        "/informatics/pilot-v1/oxtr-tfbs-v1/catalogue.json",
+        "/informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/manifest.json",
+        "/informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/methods.md",
+        "/informatics/pilot-v1/oxtr-tfbs-v1/study-additions-v1/braintf-peaks.csv"
+      ]
+    },
+    {
+      "guide": "/informatics/read/molecular/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/molecular-atlas.csv",
+        "/informatics/atlas-guides/molecular-atlas.json",
+        "/informatics/atlas-guides/molecular-atlas.md",
+        "/informatics/molecular/data/catalogue.json",
+        "/informatics/molecular/data/genes/index.json"
+      ]
+    },
+    {
+      "guide": "/informatics/read/quantum/index.html",
+      "verified_downloads": [
+        "/informatics/quantum/reading/quantum-atlas.csv",
+        "/informatics/quantum/reading/quantum-atlas.json",
+        "/informatics/quantum/reading/quantum-atlas.md",
+        "/informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.csv",
+        "/informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.json",
+        "/informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.csv",
+        "/informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.json"
+      ]
+    },
+    {
+      "guide": "/informatics/read/music/index.html",
+      "verified_downloads": [
+        "/informatics/music-atlas/music-atlas.csv",
+        "/informatics/music-atlas/music-atlas.json",
+        "/informatics/music-atlas/music-atlas.md",
+        "/informatics/pilot-v1/m9.json"
+      ]
+    },
+    {
+      "guide": "/informatics/read/vision/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/vision-atlas.csv",
+        "/informatics/atlas-guides/vision-atlas.json",
+        "/informatics/atlas-guides/vision-atlas.md"
+      ]
+    },
+    {
+      "guide": "/informatics/read/language/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/language-atlas.csv",
+        "/informatics/atlas-guides/language-atlas.json",
+        "/informatics/atlas-guides/language-atlas.md",
+        "/informatics/library-data/language-edition.json",
+        "/informatics/library-data/language-source.json"
+      ]
+    },
+    {
+      "guide": "/informatics/read/computer-vision/index.html",
+      "verified_downloads": [
+        "/informatics/atlas-guides/computer-vision-atlas.csv",
+        "/informatics/atlas-guides/computer-vision-atlas.json",
+        "/informatics/atlas-guides/computer-vision-atlas.md",
+        "/informatics/library-data/hyperspectral-register.csv",
+        "/informatics/library-data/hyperspectral-register.json"
+      ]
+    }
+  ],
+  "production_modified": false
+}
