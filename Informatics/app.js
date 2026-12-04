@@ -36,6 +36,7 @@ const M9='fibonacci-m9-p24',initialParams=new URLSearchParams(location.search),i
 // Retain deep links even when cached data resolves before the deferred frame bridge.
 if(initialRoute?.id==='research'){const url=new URL(initialRoute.href);document.documentElement.dataset.libraryQuery=url.search;document.documentElement.dataset.libraryHash=url.hash;}
 if(initialRoute?.portal==='informatics'&&!['home','document'].includes(initialRoute.id)){initialParams.set('area',initialRoute.id);initialParams.set('entry','research');}
+if(initialRoute?.id==='document'){initialParams.set('area','document');initialParams.set('entry','research');}
 let area='home',resumeAnimation=true,recordId=initialParams.get('record')||M9,recordMode=initialParams.get('record-mode')||((initialParams.get('area')==='geometry'||initialParams.get('atlas')==='1'||recordId!==M9)?'research':'animation'),recordView=location.hash.slice(1);
 const researchFrame=$('#atlas-frame');
 function announceRecord(){document.dispatchEvent(new CustomEvent('atlas:selection',{detail:{id:recordId,mode:recordMode}}));}
@@ -116,7 +117,7 @@ function navigateFromResearch(name,{focus=true}={}){
 document.addEventListener('atlas:navigate',event=>{routeHistoryMode=event.routeHistoryMode||'push';navigateFromResearch(event.detail);});
 function navigateRoute(route,mode='push'){
  pendingRoute=route;routeHistoryMode=mode;
- if(route.id==='document'){document.documentElement.dataset.portalDocument=route.path;window.PortalRoutes.loadFrame($('#connect-frame'),route.path);}
+ if(route.id==='document'){document.documentElement.dataset.portalDocument=route.path;$('#connect-frame').title=route.label||'Informatics document';const documentURL=new URL(route.path,location.origin);if(documentURL.pathname.startsWith('/informatics/research/learning/'))documentURL.searchParams.set('embedded','1');window.PortalRoutes.loadFrame($('#connect-frame'),documentURL.href);}
  if(route.id==='research'){const url=new URL(route.href);document.documentElement.dataset.libraryQuery=url.search;document.documentElement.dataset.libraryHash=url.hash;}
  if(route.id==='geometry'){recordId=route.query.get('record')||M9;recordMode=route.query.get('record-mode')||'research';recordView=new URL(route.href).hash.slice(1);}
  navigateFromResearch(route.id);
@@ -135,7 +136,7 @@ window.addEventListener('pagehide',()=>{film.pause();playing=false;});
 document.addEventListener('visibilitychange',()=>{last=null;if(document.hidden)film.pause();else if(entered)film.play().catch(()=>{});});
 function frame(now){const dt=last===null?0:Math.min(now-last,60);last=now;if(entered&&playing&&!document.hidden){elapsed=Math.min(total-1,elapsed+dt);if(elapsed>=total-1)playing=false;render();}requestAnimationFrame(frame);}render();requestAnimationFrame(frame);
 document.dispatchEvent(new Event('atlas:ready'));
-if(initialParams.get('entry')==='research'&&[...areas,'transcription'].includes(initialParams.get('area'))){const enter=()=>{routeHistoryMode='replace';navigateFromResearch(initialParams.get('area'),{focus:false});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enter,{once:true});else enter();}
+if(initialParams.get('entry')==='research'&&[...areas,'transcription'].includes(initialParams.get('area'))){const enter=()=>{routeHistoryMode='replace';if(initialRoute?.id==='document')navigateRoute(initialRoute,'replace');else navigateFromResearch(initialParams.get('area'),{focus:false});};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enter,{once:true});else enter();}
 })().catch(error=>{console.error(error);document.querySelector('#launch-status').textContent='Unable to load geometry. Please reload.';});
 
 // About opens from the discreet static title.

@@ -1,0 +1,13 @@
+{
+  "status": "candidate-verified",
+  "stagingBase": "325821dcc38f353ab4548aee141f41da4b08fab1",
+  "dedicatedSourceCommit": "9d951cbcfb6408a4711a718dc8975a4ed1184730",
+  "sourcePR": "https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-i-n-f-o-r-m-a-t-i-c-s/pull/1",
+  "module": "https://staging.universalmind.tv/informatics/research/learning/528-hz/",
+  "library": "https://staging.universalmind.tv/informatics/research/learning/",
+  "streamId": "485d250a2fcba20e8eb31bbe3b358221",
+  "productionModified": false,
+  "validationScope": "Persistent parent document and fullscreen owner, fullscreen API entry/exit wiring with simulated API (native fullscreen not invoked), browser back/forward, direct links, original audio decoding, one icon-only sound toggle, pause and loop controls. Chromium process --mute-audio verified.",
+  "newAIChanges": false,
+  "exportVersion": "519fe70f13a30292e322ae89ec7b31e4382f9a9a59a5138a56a4009c795303ac"
+}

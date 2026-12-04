@@ -14,6 +14,7 @@
   function load(area, extra) {
     const frame = frames[area];
     if (!frame) return;
+    frame.title=area==='connect'?'Connect your AI':'Universal Research';
     const url = new URL(area === 'connect' ? 'connect.html' : 'library.html', document.baseURI);
     if (area === 'research') {
       url.search = document.documentElement.dataset.libraryQuery || '';

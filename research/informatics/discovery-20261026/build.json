@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "77115fed974b4d9007afc766d5cfa84d4f859271a948cd2ff8b879453b781b0e",
+  "datasetManifestSHA256": "57ef1d71d97fa95c0b6622dfe97633a28f1bae425e5085f06aa3c1388e89d6d8",
   "generatedAt": "2026-10-26",
   "publications": 1621,
   "atlas": 1001,
@@ -8,7 +8,7 @@
   "sourceHashes": [
     {
       "path": "library.js",
-      "sha256": "1fe28ae83269e71596eba5a93664953ef4bc720a08904b60849234d7ecc18097"
+      "sha256": "ecec1bdb0632d76644ff9fefc609956e4a5ced440885fab8b3ee87e9e278bd35"
     },
     {
       "path": "library-data/sound-edition.json",

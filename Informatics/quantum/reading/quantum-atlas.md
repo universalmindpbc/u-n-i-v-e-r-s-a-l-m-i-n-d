@@ -1454,7 +1454,7 @@ The following JSON preserves the source fields, saved chart arrays, study interp
     "implementation_sources": [
       {
         "repository_path": "Informatics/quantum/index.html",
-        "sha256": "a61499c2b3db6bce1522f1bd86265d4dbb95aec0455ae15c3ee86b8918310f36",
+        "sha256": "714ebe38162d672cab1b56dbeb28a12050a726f935a340e9fc50ec2a1365d58d",
         "scope": "Original primary-page source with generated reading blocks removed"
       },
       {

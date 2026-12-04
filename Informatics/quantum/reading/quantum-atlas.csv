@@ -617,7 +617,7 @@ path,type,value
 /agent_architecture/implementation_sources,array,40
 /agent_architecture/implementation_sources/0,object,
 /agent_architecture/implementation_sources/0/repository_path,string,Informatics/quantum/index.html
-/agent_architecture/implementation_sources/0/sha256,string,a61499c2b3db6bce1522f1bd86265d4dbb95aec0455ae15c3ee86b8918310f36
+/agent_architecture/implementation_sources/0/sha256,string,714ebe38162d672cab1b56dbeb28a12050a726f935a340e9fc50ec2a1365d58d
 /agent_architecture/implementation_sources/0/scope,string,Original primary-page source with generated reading blocks removed
 /agent_architecture/implementation_sources/1,object,
 /agent_architecture/implementation_sources/1/repository_path,string,Informatics/quantum/study.js

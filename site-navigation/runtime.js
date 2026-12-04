@@ -16,6 +16,7 @@
       item = entries.find(e => e.portal === 'informatics' && e.id === area);
     }
     if (!item && path === '/informatics') item = {id:'home',portal:'informatics',label:'Universal Informatics',url:'/informatics/',source:'index.html'};
+    if (!item && /^\/informatics\/research\/learning(?:\/|$)/.test(url.pathname)) item = {id:'document',portal:'informatics',label:'Universal Learning',url:url.pathname};
     if (!item && /^\/informatics\/(read|sitemap)(\/|$)/.test(url.pathname)) item = {id:'document',portal:'informatics',label:path.includes('/sitemap')?'Informatics sitemap':'AI / LLM guide',url:url.pathname};
     if (!item && /^\/iam\/sitemap\/?$/.test(url.pathname)) item = {id:'document',portal:'iam',label:'I AM sitemap',url:'/iam/sitemap/'};
     if (!item && /^\/informatics\//.test(url.pathname)) item = entries.find(e => e.portal === 'informatics' && e.source !== 'index.html' && normalize('/informatics/'+e.source) === path);

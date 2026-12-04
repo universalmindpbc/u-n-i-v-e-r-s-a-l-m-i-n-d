@@ -1,0 +1,9 @@
+{
+  "originalURL": "https://www.youtube.com/watch?v=Z0St42jfgMU",
+  "cloudflareStreamId": "485d250a2fcba20e8eb31bbe3b358221",
+  "sha256": "39dc078505beb00934a1c792bcd287c82098be705af9bc38f2c77a0c542b51aa",
+  "audio": "Original AAC audio retrieved from the same source video; muxed without re-encoding.",
+  "processing": "Original video and audio streams copied; fast-start MP4; no added or synthesized sound.",
+  "audioSignalMeanDB": -16.6,
+  "audioSignalPeakDB": -8.2
+}

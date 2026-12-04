@@ -141,7 +141,7 @@ path,type,value
 /sources/0,object,
 /sources/0/path,string,index.html
 /sources/0/url,string,https://universalmind.tv/informatics/index.html
-/sources/0/sha256,string,59a186826fb12ce00af23fbb83045b47b8f06de5bb54969f0276f7b3b375d4d2
+/sources/0/sha256,string,af6b99938281d326d38c64e8da67c85d5af5f6cbe3653c01c0109bd256b59831
 /sources/0/sha256_scope,string,HTML with generated Atlas narrative blocks removed
 /sources/1,object,
 /sources/1/path,string,vision-science.js
