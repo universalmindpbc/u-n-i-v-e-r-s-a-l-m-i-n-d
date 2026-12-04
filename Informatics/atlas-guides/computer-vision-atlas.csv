@@ -36,7 +36,7 @@ path,type,value
 /sources/0,object,
 /sources/0/path,string,index.html
 /sources/0/url,string,https://universalmind.tv/informatics/index.html
-/sources/0/sha256,string,71381c6302ef61c827fb92892beb6c91a9b9f4d65d921f50084829bfa6e2a189
+/sources/0/sha256,string,59a186826fb12ce00af23fbb83045b47b8f06de5bb54969f0276f7b3b375d4d2
 /sources/0/sha256_scope,string,HTML with generated Atlas narrative blocks removed
 /downloads,object,
 /downloads/json,string,https://universalmind.tv/informatics/atlas-guides/computer-vision-atlas.json?v=2026-11-01-page-narrative-4

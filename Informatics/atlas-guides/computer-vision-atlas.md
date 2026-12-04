@@ -24,4 +24,4 @@ The initial biological application is to investigate spectral patterns potential
 
 ## Sources
 
-- [index.html](https://universalmind.tv/informatics/index.html) · SHA-256: 71381c6302ef61c827fb92892beb6c91a9b9f4d65d921f50084829bfa6e2a189 · HTML with generated Atlas narrative blocks removed
+- [index.html](https://universalmind.tv/informatics/index.html) · SHA-256: 59a186826fb12ce00af23fbb83045b47b8f06de5bb54969f0276f7b3b375d4d2 · HTML with generated Atlas narrative blocks removed

@@ -1,0 +1,50 @@
+[
+  {
+    "width": 1440,
+    "passed": true,
+    "checks": [
+      "12 papers",
+      "tuning",
+      "percentages",
+      "comparators",
+      "null findings",
+      "atlas filters",
+      "white black video controls",
+      "source disclosure",
+      "no horizontal overflow",
+      "library"
+    ]
+  },
+  {
+    "width": 390,
+    "passed": true,
+    "checks": [
+      "12 papers",
+      "tuning",
+      "percentages",
+      "comparators",
+      "null findings",
+      "atlas filters",
+      "white black video controls",
+      "source disclosure",
+      "no horizontal overflow",
+      "library"
+    ]
+  },
+  {
+    "width": 320,
+    "passed": true,
+    "checks": [
+      "12 papers",
+      "tuning",
+      "percentages",
+      "comparators",
+      "null findings",
+      "atlas filters",
+      "white black video controls",
+      "source disclosure",
+      "no horizontal overflow",
+      "library"
+    ]
+  }
+]

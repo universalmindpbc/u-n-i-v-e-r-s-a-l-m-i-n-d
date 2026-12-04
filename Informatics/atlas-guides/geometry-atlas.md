@@ -49572,6 +49572,6 @@ Research question · not yet assessed
 
 ## Sources
 
-- [research.html](https://universalmind.tv/informatics/research.html) · SHA-256: d3d9df1a440014973871ae0cafd6a2566a65ed92e4d20b124d918ab8b5787dfc · Exact file bytes
+- [research.html](https://universalmind.tv/informatics/research.html) · SHA-256: 354946e935f65eb2e70b88ca56b718b0da3d1a6e4ec9a930377289d02900c333 · Exact file bytes
 - [research.js](https://universalmind.tv/informatics/research.js) · SHA-256: f19fdd8ae872501abd7701ea9b3ed4eefff58f556dd9129050c9a0355fd1b2cd · Exact file bytes
 - [pilot-v1/index.json](https://universalmind.tv/informatics/pilot-v1/index.json) · SHA-256: 31329d27da1824f59b08fe1b43ab35e621afde4c902c9a5fd3032efc3c92dfd9 · Exact file bytes

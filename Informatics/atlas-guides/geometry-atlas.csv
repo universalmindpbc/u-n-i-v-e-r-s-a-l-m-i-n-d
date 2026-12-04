@@ -42794,7 +42794,7 @@ path,type,value
 /sources/0,object,
 /sources/0/path,string,research.html
 /sources/0/url,string,https://universalmind.tv/informatics/research.html
-/sources/0/sha256,string,d3d9df1a440014973871ae0cafd6a2566a65ed92e4d20b124d918ab8b5787dfc
+/sources/0/sha256,string,354946e935f65eb2e70b88ca56b718b0da3d1a6e4ec9a930377289d02900c333
 /sources/0/sha256_scope,string,Exact file bytes
 /sources/1,object,
 /sources/1/path,string,research.js

@@ -53,7 +53,7 @@ if '--publication-sitemap-only' in sys.argv:
  write('sitemaps/informatics-publications.xml',xml)
  record_map=ROOT/'sitemaps/informatics-records.xml'
  record_xml=record_map.read_text()
- reading_urls=[ORIGIN+'/informatics/'+p for p in records if p.startswith('read/') and '/publications/' not in p]
+ reading_urls=[ORIGIN+'/informatics/'+p for p in records if (p.startswith('read/') or p.startswith('research/learning/')) and '/publications/' not in p]
  additions=[url for url in reading_urls if escape(url)+'</loc>' not in record_xml]
  if additions:
   record_xml=record_xml.replace('</urlset>',''.join('  <url><loc>'+escape(url)+'</loc></url>\n' for url in additions)+'</urlset>')

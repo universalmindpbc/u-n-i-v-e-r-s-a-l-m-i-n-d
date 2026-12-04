@@ -8,13 +8,13 @@ Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adoles
 
  IEEE International Conference on Activity and Behavior Computing · 2026
 
- Conference publication; study design awaiting full-text verification
+ Three-group intervention study; allocation not verified
 
  Study summary
 
-The publication identity is verified through publisher-deposited Crossref metadata. The title concerns board-game and sound interventions with facial-emotion and stress detection.
+Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.
 
-Full methods were inaccessible during this review. Sample size, random allocation, delivered frequencies and treatment findings remain unverified. Retained as a research lead; no RCT or efficacy claim is assigned.
+The publisher abstract verifies the groups and reported percentages. Participant sample size, allocation, exposure duration, absolute HSCL-25 scores and statistical significance are not established from the accessible abstract. The full paper has not been accessed for this update. The screenshot-derived frequencies remain provisional; the beat difference is unspecified. These results do not isolate a 528 Hz effect or establish superiority between groups.
 
  Study methods and measurements
 
@@ -24,7 +24,7 @@ Trial
 
 Study design and blinding
 
-Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.
+IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.
 
 Study source 1 ↗ (https://doi.org/10.1109/ABC68169.2026.11567273) · Study source 2 ↗ (https://ieeexplore.ieee.org/abstract/document/11567273)
 

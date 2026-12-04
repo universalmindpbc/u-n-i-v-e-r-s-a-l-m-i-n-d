@@ -3751,16 +3751,16 @@
                 "Clinical & self-report"
               ],
               "targets": [],
-              "kind": "Conference publication; study design awaiting full-text verification",
-              "design": "Conference publication; study design awaiting full-text verification",
-              "finding": "The publication identity is verified through publisher-deposited Crossref metadata. The title concerns board-game and sound interventions with facial-emotion and stress detection.",
-              "summary": "The publication identity is verified through publisher-deposited Crossref metadata. The title concerns board-game and sound interventions with facial-emotion and stress detection.",
-              "limitation": "Full methods were inaccessible during this review. Sample size, random allocation, delivered frequencies and treatment findings remain unverified. Retained as a research lead; no RCT or efficacy claim is assigned.",
+              "kind": "Three-group intervention study; allocation not verified",
+              "design": "Three-group intervention study; allocation not verified",
+              "finding": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+              "summary": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+              "limitation": "The publisher abstract verifies the groups and reported percentages. Participant sample size, allocation, exposure duration, absolute HSCL-25 scores and statistical significance are not established from the accessible abstract. The full paper has not been accessed for this update. The screenshot-derived frequencies remain provisional; the beat difference is unspecified. These results do not isolate a 528 Hz effect or establish superiority between groups.",
               "quotes": [],
               "archiveEntries": [],
               "priority": 1,
               "stars": null,
-              "ratingBasis": "Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.",
+              "ratingBasis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
               "paperTrustAssessment": {
                 "score": null,
                 "scope": "Paper",
@@ -3768,21 +3768,21 @@
                 "randomizedControlledTrial": null,
                 "blinding": "not-confirmed",
                 "peerReviewed": false,
-                "basis": "Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.",
+                "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
                 "sources": [
                   "https://doi.org/10.1109/ABC68169.2026.11567273",
                   "https://ieeexplore.ieee.org/abstract/document/11567273"
                 ],
                 "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
-                "assessedAt": "2026-11-25"
+                "assessedAt": "2026-12-05"
               },
               "studyDesignAssessment": {
-                "basis": "Bibliographic verification establishes the publication, not its trial design. RCT eligibility remains unresolved.",
+                "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
                 "sources": [
                   "https://doi.org/10.1109/ABC68169.2026.11567273",
                   "https://ieeexplore.ieee.org/abstract/document/11567273"
                 ],
-                "reviewedAt": "2026-11-25"
+                "reviewedAt": "2026-12-05"
               },
               "jadad": {
                 "status": "unassessed",
@@ -3791,13 +3791,44 @@
               "citationCount": null,
               "evidence": {
                 "trialId": "10.1109/ABC68169.2026.11567273",
-                "researchRole": "Research lead; methods pending",
+                "researchRole": "528/639 Hz sound and adolescent mental health; acoustic details provisional",
                 "sampleSize": null
               },
               "sourceType": "Conference paper",
-              "sourceVerification": "Crossref identity verified; full methods unavailable",
+              "sourceVerification": "Publisher abstract reviewed; acoustic details from supplied Google Scholar Labs screenshot; full text not accessed",
               "recordId": "sound528-khalisha2026",
-              "sourcePages": []
+              "sourcePages": [],
+              "sourceProvenance": {
+                "reviewedAt": "2026-12-05",
+                "results": {
+                  "level": "publisher-abstract",
+                  "url": "https://ieeexplore.ieee.org/abstract/document/11567273",
+                  "groups": [
+                    {
+                      "name": "Board game only",
+                      "reportedImprovementPercent": 22.3
+                    },
+                    {
+                      "name": "Sound therapy only",
+                      "reportedImprovementPercent": 26.6
+                    },
+                    {
+                      "name": "Combined",
+                      "reportedImprovementPercent": 24.5
+                    }
+                  ]
+                },
+                "acoustics": {
+                  "level": "user-supplied-secondary-summary",
+                  "source": "Google Scholar Labs screenshot, 5 December 2026, 09:14",
+                  "description": "Binaural beats centered at 528 and 639 Hz",
+                  "provisional": true
+                },
+                "fullTextAccessed": false,
+                "participantCount": null,
+                "absoluteScores": null,
+                "statisticalSignificance": null
+              }
             },
             {
               "id": "ii-sound528-feneberg2020",

@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "9a1f354b73de547b7630ae67801b6d1100d76905e85342456dde61b480203bf0",
+  "datasetManifestSHA256": "6a42f2e742b7a8025cfbc41f83c8864eef93a14e76de29d953982017dbed4d30",
   "generatedAt": "2026-10-26",
   "publications": 1621,
   "atlas": 1001,
@@ -8,15 +8,15 @@
   "sourceHashes": [
     {
       "path": "library.js",
-      "sha256": "46ca8de4e1bfabb0e6cd333a03e801430285fbfcfe013d26c0bd85fafe078849"
+      "sha256": "1fe28ae83269e71596eba5a93664953ef4bc720a08904b60849234d7ecc18097"
     },
     {
       "path": "library-data/sound-edition.json",
-      "sha256": "02bb5d490445a2fa4c20c34b1cccfb9896cfb1a31aadfeeb7e68fec78554c424"
+      "sha256": "af9c9833567ac07035c356adae187071c3583acb0551469428e7ae03480cc3ec"
     },
     {
       "path": "library-data/library.json",
-      "sha256": "8d18b49c2dd357d8d7145bf84ae1abbc03445493e7a737f793a2900160a1a101"
+      "sha256": "cc99bff2d65215bb7afc44375735c1f6eec3a7fce886d7c2a31aa31e1cb48343"
     },
     {
       "path": "library-data/publication-access.json",
@@ -79,9 +79,11 @@
       "sha256": "3fe8ac5ff0b61e4348e5de0808e2f7956329df489b51ccf18a3f0163e00b376e"
     }
   ],
-  "publicationRecordSHA256": "4eabc95a05993272f90f5bb42d81d9917e6178be6c5a33cc684eb276f1ba7ac3",
+  "publicationRecordSHA256": "c3988541674aba39d8d2076f31d1db9e2586dcba554e427ef10d59ec4e538193",
   "canonicalPaths": [
     "",
+    "research/learning/",
+    "research/learning/528-hz/",
     "connect.html",
     "research/?collection=vision",
     "research/?collection=sound",
