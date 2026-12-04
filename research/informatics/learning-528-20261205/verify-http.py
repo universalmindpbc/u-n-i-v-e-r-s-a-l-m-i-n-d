@@ -3,7 +3,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[3];out=root/'research/informatics/learning-528-20261205';origin='https://staging.universalmind.tv';manifest=json.loads((root/'Informatics/exports/manifest.json').read_text())
 paths=['library.js','library.css','library-data/528hz-research-register.json','library-data/library.json','library-data/sound-edition.json','library-data/learning/528-hz.json','library-data/learning/528-hz.csv','library-data/learning/index.json','research/learning/index.html','research/learning/528-hz/index.html','research/learning/learning.css','research/learning/learning.js','read/528hz/index.html','exports/manifest.json']+[f'exports/{p["file"]}' for v in manifest['downloads'].values() for p in v['parts']]
 def check(p):
- request=urllib.request.Request(origin+'/informatics/'+p+'?qa=learning-20261205',headers={'User-Agent':'Mozilla/5.0'})
+ request=urllib.request.Request(origin+'/informatics/'+p+'?qa=learning-20261205-micro-32416c57b',headers={'User-Agent':'Mozilla/5.0'})
  proc=subprocess.Popen(['curl','--fail','--silent','--show-error','--max-time','120',request.full_url],stdout=subprocess.PIPE)
  h=hashlib.sha256();size=0
  while True:

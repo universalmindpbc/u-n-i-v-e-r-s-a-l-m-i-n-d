@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "productionUnchanged": {
+    "health": "c712db52023fbe66750653fc60d8a41fdcd82404bbb4cff7a5f5eb6ef4399c24",
+    "api/v1/inventory": "1d6aeccae111ac7a10c5ff941f5176710bfde6da67efec851e6115002edf4a4f"
+  }
+}

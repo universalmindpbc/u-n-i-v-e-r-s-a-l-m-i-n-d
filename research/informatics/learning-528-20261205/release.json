@@ -1,8 +1,8 @@
 {
-  "status": "microscopy-and-isochronic-update-ready-for-staging",
+  "status": "staging-deployed-and-verified",
   "date": "2026-12-05",
-  "sourceCommit": "dab10d7de",
-  "deploymentCommit": "5335605de3178cfb3aab7c940287424163ba9e2d",
+  "sourceCommit": "32416c57b3e306cc4f7ed8a6f2c7748f36e6f775",
+  "deploymentCommit": "32416c57b3e306cc4f7ed8a6f2c7748f36e6f775",
   "dedicatedSourceCommit": "5058cbf64e2a640dc2e84d03e8d34944776a7c62",
   "sourceReviewURL": "https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-i-n-f-o-r-m-a-t-i-c-s/pull/1",
   "module": "https://staging.universalmind.tv/informatics/research/learning/528-hz/",
@@ -23,8 +23,15 @@
     "1208 source records reconstructed from each complete download format",
     "REST and MCP agree on the corrected 12 records",
     "one live OpenAI request rendered correctly",
-    "production service unchanged"
+    "production service unchanged",
+    "Cloudflare film decodes, loops and pauses at desktop and mobile sizes",
+    "Reduced-motion and off-screen media pausing",
+    "Universal Mind delivery identified as isochronic tones",
+    "Separate biological hypothesis and attributed microscale demonstration"
   ],
   "mediaStreamId": "860593ea633f94341a2da5e39b8835ce",
-  "delivery": "Universal Mind uses isochronic tones; binaural references only describe the IEEE study."
+  "delivery": "Universal Mind uses isochronic tones; binaural references only describe the IEEE study.",
+  "datasetVersion": "d8cc9c36a9537ced56e7a1fd530f7a50f135a026f204b16e32592b6e959dfaf1",
+  "mediaPlaybackVerified": true,
+  "isochronicDeliveryVerified": true
 }

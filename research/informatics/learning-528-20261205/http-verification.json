@@ -36,8 +36,8 @@
     },
     {
       "path": "library-data/learning/528-hz.json",
-      "bytes": 25112,
-      "sha256": "93033584762180c95e979c58bda5730bbd4cd4db841e6bec759f9e3160091c1f",
+      "bytes": 26568,
+      "sha256": "c534233cc00066b608af248776720db2b3370f86bd30bad58ab8e96740677ac4",
       "passed": true
     },
     {
@@ -54,26 +54,26 @@
     },
     {
       "path": "research/learning/index.html",
-      "bytes": 5058,
-      "sha256": "04787a81b55f6a0d9ed77e36bf3a31ff22c3c8e8ee3140163485ec5a859d3847",
+      "bytes": 5070,
+      "sha256": "4bba32ff8b742c191c8958e9328cade34910f3c479c963b59b4e89b9f0d29e77",
       "passed": true
     },
     {
       "path": "research/learning/528-hz/index.html",
-      "bytes": 68164,
-      "sha256": "173a02f8819fb86ea12c6ae51f8ea0dc8e57af3ba452c1a7f60416be520f4094",
+      "bytes": 72450,
+      "sha256": "2950590b570f9fc5a30b954ac2281a8dbdd423242b248de3b0e0cec3f5bf2302",
       "passed": true
     },
     {
       "path": "research/learning/learning.css",
-      "bytes": 18260,
-      "sha256": "c79d8d09fc1243049541d103e6bac60492958081789f5b01ea3e10df6e7e648c",
+      "bytes": 20346,
+      "sha256": "abf12c695ab959f9e4e3ab051ff65b34bfa4be4f67544490fd19ec6de8c06e8e",
       "passed": true
     },
     {
       "path": "research/learning/learning.js",
-      "bytes": 3774,
-      "sha256": "2d583eaba4f70387fa0d820e77e5284a6994c57065239a1676b1e0dfd34e463e",
+      "bytes": 5746,
+      "sha256": "23dfa140e665c110a84032a00601db4ac37032f92c219f7ca32a84df8f39e8ad",
       "passed": true
     },
     {
@@ -85,43 +85,43 @@
     {
       "path": "exports/manifest.json",
       "bytes": 2401645,
-      "sha256": "6a42f2e742b7a8025cfbc41f83c8864eef93a14e76de29d953982017dbed4d30",
+      "sha256": "77115fed974b4d9007afc766d5cfa84d4f859271a948cd2ff8b879453b781b0e",
       "passed": true
     },
     {
-      "path": "exports/part-68a799866b5fb20489fe15dc110597e84f01996d9d21aed04fa208e8a7905318.bin",
+      "path": "exports/part-42a7159e39213e15618cfe7d9570b91fe96a709ea1c77d10b37597ce74a354c1.bin",
       "bytes": 50331648,
-      "sha256": "68a799866b5fb20489fe15dc110597e84f01996d9d21aed04fa208e8a7905318",
+      "sha256": "42a7159e39213e15618cfe7d9570b91fe96a709ea1c77d10b37597ce74a354c1",
       "passed": true
     },
     {
-      "path": "exports/part-c15943c468574912ca20c34e0422d875cb49518ab1165e12bfe2de3a8ad6294b.bin",
-      "bytes": 31440749,
-      "sha256": "c15943c468574912ca20c34e0422d875cb49518ab1165e12bfe2de3a8ad6294b",
+      "path": "exports/part-b068574dbf6d756349086ce8e8f1c2310d288ef829d0a31d4777f0d29fd5d9d6.bin",
+      "bytes": 31440354,
+      "sha256": "b068574dbf6d756349086ce8e8f1c2310d288ef829d0a31d4777f0d29fd5d9d6",
       "passed": true
     },
     {
-      "path": "exports/part-041e5f9bdff2c18fc665d95b5ff82591aa31e3bc1ae620dd69055d3c61eb991a.bin",
+      "path": "exports/part-6cbaff12284372287cf3820bbf25d834c8f70859d69673894ce27dde1672e813.bin",
       "bytes": 50331648,
-      "sha256": "041e5f9bdff2c18fc665d95b5ff82591aa31e3bc1ae620dd69055d3c61eb991a",
+      "sha256": "6cbaff12284372287cf3820bbf25d834c8f70859d69673894ce27dde1672e813",
       "passed": true
     },
     {
-      "path": "exports/part-a6ac74e1f3479c95424c1e05d9ab14f5b6ed1571cbc67a4f3dd632baa455234b.bin",
+      "path": "exports/part-5153076105b5402a0e56afc304ec326d0413f0c0caa140a1c49c37bcaa4a93d3.bin",
       "bytes": 50331648,
-      "sha256": "a6ac74e1f3479c95424c1e05d9ab14f5b6ed1571cbc67a4f3dd632baa455234b",
+      "sha256": "5153076105b5402a0e56afc304ec326d0413f0c0caa140a1c49c37bcaa4a93d3",
       "passed": true
     },
     {
-      "path": "exports/part-e540c9a21fde46e72a7a63456524fcdef30896bfaf1180242c9377c944ce75ee.bin",
+      "path": "exports/part-678861eedf74589b50c7895814278a20e8345a815e8e69c23c5f18650cf9c7d3.bin",
       "bytes": 50331648,
-      "sha256": "e540c9a21fde46e72a7a63456524fcdef30896bfaf1180242c9377c944ce75ee",
+      "sha256": "678861eedf74589b50c7895814278a20e8345a815e8e69c23c5f18650cf9c7d3",
       "passed": true
     },
     {
-      "path": "exports/part-c398838748ed5d3b6476ccb3be287a86a0c4f08a84e2b19ef4826d90e075e086.bin",
-      "bytes": 1020136,
-      "sha256": "c398838748ed5d3b6476ccb3be287a86a0c4f08a84e2b19ef4826d90e075e086",
+      "path": "exports/part-263f5c86c4d2091de1885ab409a00ef03ca06f77f75628c363f7a9d76e58d635.bin",
+      "bytes": 1018056,
+      "sha256": "263f5c86c4d2091de1885ab409a00ef03ca06f77f75628c363f7a9d76e58d635",
       "passed": true
     }
   ]
