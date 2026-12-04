@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1440,
+    "reducedMotion": false,
+    "passed": true,
+    "media": {
+      "duration": 34.96,
+      "width": 1366,
+      "height": 720,
+      "muted": true,
+      "paused": true
+    }
+  },
+  {
+    "width": 390,
+    "reducedMotion": true,
+    "passed": true,
+    "media": {
+      "duration": 34.96,
+      "width": 682,
+      "height": 360,
+      "muted": true,
+      "paused": true
+    }
+  },
+  {
+    "width": 320,
+    "reducedMotion": true,
+    "passed": true,
+    "media": {
+      "duration": 34.96,
+      "width": 682,
+      "height": 360,
+      "muted": true,
+      "paused": true
+    }
+  }
+]

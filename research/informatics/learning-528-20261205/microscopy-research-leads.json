@@ -1,5 +1,5 @@
 {
-  "scope": "Research response only; not added to module 001",
+  "scope": "Closed research branch: user rejected these sources as unrelated to the requested depth of cellular-scale structure in liquid or plasma photography. None added to the learning module.",
   "sources": [
     {
       "title": "Microscale Assembly Directed by Liquid-based Template",
@@ -27,5 +27,19 @@
       "url": "https://cymascope.com/micro-cymatics/",
       "relevance": "Microscopic water droplets; a physical model, not living-cell evidence."
     }
-  ]
+  ],
+  "selectedDemonstration": {
+    "status": "user-selected for branded looping presentation",
+    "source": "https://cymascope.com/micro-cymatics/",
+    "originalVideo": "https://www.youtube.com/watch?v=Z0St42jfgMU",
+    "streamId": "860593ea633f94341a2da5e39b8835ce",
+    "videoSha256": "0479103a3e8b271a8eef61b12c57ff41568d61a84d6301507348fcc50e73945e",
+    "verifiedSourceDimensions": "1920x1012",
+    "durationSeconds": 34.96,
+    "observed": "Rings, radial patterns and lobed forms visible in original video frames; original field retained.",
+    "reportedScale": "50\u2013100 micrometres, attributed to CymaScope. No individual measurement inferred from video.",
+    "stimulus": "AMI1000 code133; spectrum not supplied. No 528 Hz stimulus claim.",
+    "hypothesis": "Biological fluid and membrane dynamics at cellular dimensions; distinct from observed water-droplet demonstration.",
+    "upload": "Existing Cloudflare Stream account, UI upload verified in library. Existing Panthur website deployment retained."
+  }
 }

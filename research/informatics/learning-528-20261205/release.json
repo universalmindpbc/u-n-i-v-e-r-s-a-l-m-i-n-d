@@ -1,0 +1,30 @@
+{
+  "status": "microscopy-and-isochronic-update-ready-for-staging",
+  "date": "2026-12-05",
+  "sourceCommit": "dab10d7de",
+  "deploymentCommit": "5335605de3178cfb3aab7c940287424163ba9e2d",
+  "dedicatedSourceCommit": "5058cbf64e2a640dc2e84d03e8d34944776a7c62",
+  "sourceReviewURL": "https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-i-n-f-o-r-m-a-t-i-c-s/pull/1",
+  "module": "https://staging.universalmind.tv/informatics/research/learning/528-hz/",
+  "library": "https://staging.universalmind.tv/informatics/research/learning/",
+  "workerVersion": "aff4b267-6eb8-4629-81a5-14bce003321e",
+  "productionModified": false,
+  "liveAIWorkflowVerified": true,
+  "liveAIUpperCostUSD": 0.5291625,
+  "checks": [
+    "12 publication source coverage and provenance",
+    "41 quantitative chart rows",
+    "1440/390/320 px muted-browser interactions",
+    "white/black/video controls",
+    "source-linked percentage and absolute charts",
+    "research card and Learning navigation",
+    "no-JavaScript publication access",
+    "20 exact live static files including all 6 complete-export parts",
+    "1208 source records reconstructed from each complete download format",
+    "REST and MCP agree on the corrected 12 records",
+    "one live OpenAI request rendered correctly",
+    "production service unchanged"
+  ],
+  "mediaStreamId": "860593ea633f94341a2da5e39b8835ce",
+  "delivery": "Universal Mind uses isochronic tones; binaural references only describe the IEEE study."
+}
