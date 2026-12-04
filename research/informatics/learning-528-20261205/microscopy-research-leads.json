@@ -1,0 +1,31 @@
+{
+  "scope": "Research response only; not added to module 001",
+  "sources": [
+    {
+      "title": "Microscale Assembly Directed by Liquid-based Template",
+      "year": 2014,
+      "doi": "10.1002/adma.201402079",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159433/",
+      "relevance": "Actual cells and spheroids assembled by Faraday waves; Figure 5, viability and proliferation testing."
+    },
+    {
+      "title": "Bioacoustic-enabled patterning of human iPSC-derived cardiomyocytes into 3D cardiac tissue",
+      "year": 2017,
+      "doi": "10.1016/j.biomaterials.2017.03.037",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5446052/",
+      "relevance": "Faraday-wave patterned human cardiac cells; microscopic and functional measurements."
+    },
+    {
+      "title": "Two-dimensional single-cell patterning with one cell per well driven by surface acoustic waves",
+      "year": 2015,
+      "doi": "10.1038/ncomms9686",
+      "url": "https://www.nature.com/articles/ncomms9686",
+      "relevance": "Cell-scale acoustic wavelength; red cells and lymphocytes; high-frequency ultrasound, not 528 Hz."
+    },
+    {
+      "title": "Micro Cymatics",
+      "url": "https://cymascope.com/micro-cymatics/",
+      "relevance": "Microscopic water droplets; a physical model, not living-cell evidence."
+    }
+  ]
+}
