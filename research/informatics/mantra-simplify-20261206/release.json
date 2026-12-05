@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "e340ee718204387a3488ecdb013003c7c4596b7e",
+  "baselineCommit": "4b9bf602c7801af5d31c11118a5799e483371b1f",
+  "url": "https://staging.universalmind.tv/informatics/research/learning/subaudible-mantra/",
+  "deployment": "Existing deploy-panthur-staging.sh informatics; Panthur FTP; five changed website assets.",
+  "verified": {
+    "learningChecks": true,
+    "discoveryChecks": true,
+    "completeDatasetIntegrity": true,
+    "browserViewports": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "physiologyButtons": 5,
+    "researchButtons": 7,
+    "studyCards": 24,
+    "measures": 39,
+    "dropdowns": 0,
+    "passiveHypothesisWords": 46,
+    "keyboard": true,
+    "readingThemes": 3,
+    "navigation": true,
+    "httpSourceMatches": 8,
+    "readerRoutes": 2,
+    "javascriptErrors": 0
+  },
+  "productionModified": false,
+  "mediaQA": "Dedicated headless Chromium; process --mute-audio verified before navigation; all media paused and contexts/process closed; native fullscreen disabled.",
+  "outcomeDataChanged": false,
+  "pending": "User proof and explicit production approval."
+}
