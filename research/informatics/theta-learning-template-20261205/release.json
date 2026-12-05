@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "environment": "https://staging.universalmind.tv",
+  "sourceCommit": "e6ab5325cf04343b20de8215a5b761d8d7bc669d",
+  "base": "27f03a01413d81e2d1cb83937eb9503de32f0f1e",
+  "productionBaseline": "85325b2fa2fc0bdf13af0fe781ba9a53b44862d1",
+  "productionChanged": false,
+  "route": "/informatics/research/learning/brain-entrainment/",
+  "researchCallouts": [
+    "topic-i",
+    "topic-iii"
+  ],
+  "transport": "Existing Panthur curl/FTP deployment",
+  "uploads": [
+    19,
+    1
+  ],
+  "evidence": {
+    "http": "live-http.json",
+    "browser": "live-checks.json",
+    "callouts": "live-callout-checks.json",
+    "data": "data-checks.json",
+    "exports": "roundtrip.json"
+  },
+  "browserSource": "51b411b24",
+  "finalSourceDifference": "One explanatory sentence clarifying that the acoustic collection spans delta to gamma; final HTTP parity verified after that sentence was staged.",
+  "audio": "Process-level --mute-audio; playback controls verified silently; all contexts closed."
+}

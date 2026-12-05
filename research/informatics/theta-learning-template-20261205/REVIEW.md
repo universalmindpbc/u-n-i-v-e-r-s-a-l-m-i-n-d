@@ -45,3 +45,7 @@ Production remains outside this release. The existing Panthur staging workflow i
 ## Research entry callouts
 
 The brain-entrainment (topic i) and 7.83 Hz (topic iii) headings now reuse the existing 528 Hz callout component and styling. Both link to the unified module. The 528 Hz callout retains its markup. Candidate checks at 1440, 390 and 320 px verify all three cards, both new navigation paths, persistent document ownership and no card overflow. The callouts clone the existing 528 Hz component through a small UI script; the scientific record renderer and research export hashes remain unchanged. The discovery check covers 36,623 static local links, and both additional interactive entry links are exercised in browser QA.
+
+## Completed staging verification
+
+Final source `e6ab5325cf04343b20de8215a5b761d8d7bc669d` was uploaded through the existing Panthur transport. Live browser checks passed at 1440, 390 and 320 px, including both research callouts and microscopy playback. The final copy clarification is covered by exact HTTP parity: 13 files, 6 export parts, readable server-rendered content and five unchanged production assets. All browser processes closed. Release details are recorded in `release.json`.

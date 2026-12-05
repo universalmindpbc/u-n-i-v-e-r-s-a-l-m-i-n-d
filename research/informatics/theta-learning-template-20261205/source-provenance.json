@@ -1,0 +1,32 @@
+[
+  {
+    "file": "park.html",
+    "url": "https://www.jcohns.org/archive/view_article_pubreader?pid=jcohns-34-4-152",
+    "sha256": "e247c8ce6a6bf3d7f008e0545173e4b131c4ddcdef7e28d3844c4a9456167ce0",
+    "bytes": 90209
+  },
+  {
+    "file": "wang.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33111597&format=json&resultType=core",
+    "sha256": "7904f9e8e442e798b1474509d3712f691e1d8525e629242c8f192fa346e6b169",
+    "bytes": 5699
+  },
+  {
+    "file": "huang.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9189153/fullTextXML",
+    "sha256": "757c9bebbd213f61ae8d7833ec74a5da3889d921c3ff6eb9d37114d7fa7f00d7",
+    "bytes": 107589
+  },
+  {
+    "file": "tang.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30889982&format=json&resultType=core",
+    "sha256": "207707c694b1ae578eb9ee58128ba71b7aa59824162dcf83241737cc39f25fe8",
+    "bytes": 5271
+  },
+  {
+    "file": "dos-anjos.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39004412&format=json&resultType=core",
+    "sha256": "3f2628c6b9cdd6515aac3267182acbc8cf57bf366c32b213c87bedc11c9d572f",
+    "bytes": 7186
+  }
+]

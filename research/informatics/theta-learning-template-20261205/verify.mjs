@@ -30,6 +30,7 @@ try{
    for(let i=0;i<s.metrics.length;i++){if(s.metrics.length>1)await card.locator('[data-be-metric]').selectOption(String(i));const headline=await card.locator('.chart-headline').innerText();const m=s.metrics[i],expected=['prepost','between'].includes(m.mode)?`${m.percentageChange>=0?'+':'−'}${Math.abs(m.percentageChange).toFixed(1)}%`:m.headline;assert.equal(headline,expected);assert.equal(await card.locator('.bar-track span').evaluateAll(ns=>ns.some(n=>parseFloat(n.style.width)<0||parseFloat(n.style.width)>100)),false);metricChecks++;}
    if(s.metrics.length>1)await card.locator('[data-be-metric]').selectOption('0');
   }
+  await frame.locator('#publications').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await p.screenshot({path:path.join(out,`${live?'live':'candidate'}-outcomes-${width}.png`)});
   await frame.locator('[data-cell="26.4"]').click();assert.equal(await frame.locator('.cell-inhibited').count(),26);assert.equal(await frame.locator('.cell-partial').count(),1);await frame.locator('[data-cell="17"]').click();assert.equal(await frame.locator('.cell-inhibited').count(),17);
   await frame.locator('[data-tms=rtms]').click();assert((await frame.locator('#tms-output').innerText()).includes('1.02×'));await frame.locator('[data-tms=sham]').click();assert((await frame.locator('#tms-output').innerText()).includes('2.40×'));
   await frame.locator('[data-answer=comparison]').click();assert((await frame.locator('#check-feedback').innerText()).startsWith('Exactly.'));
