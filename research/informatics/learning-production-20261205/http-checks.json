@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "/informatics/app.js",
+      "status": 200,
+      "sha256": "0ea3dc50f859b248ded5d3d991a3dae6a9607e4eca5f0bc32200d9a1741cfb81",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/shared-experience.js",
+      "status": 200,
+      "sha256": "7aa6e08b2a30e280003cffa52434a4a5dadbf43027fa3bd3a9c7b132148e8e12",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library.js",
+      "status": 200,
+      "sha256": "ecec1bdb0632d76644ff9fefc609956e4a5ced440885fab8b3ee87e9e278bd35",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/learning.js",
+      "status": 200,
+      "sha256": "80182914c0b2f00584dde1be2191ed9139fef87f7876516bb9f08d4971411b39",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/learning.css",
+      "status": 200,
+      "sha256": "71095fba5ede84977536b4fa75bd776cb744357092aa6dcdbdddb48f4b6fd6f2",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/learning-shell.js",
+      "status": 200,
+      "sha256": "a8e647229660957f2dbb392a1be05a6a36d46bc968a1a6a8d9c44fdda44ffd34",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/528-hz/index.html?embedded=1",
+      "status": 200,
+      "sha256": "f17e57f5081fdb12ef35f4171865e289022b939cbcc6c1f46a08a9289567435f",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/index.html?embedded=1",
+      "status": 200,
+      "sha256": "0199168bf1f027fa8f6fc8b49e9542a3ddfffe81d5909a0c330885d15466a0a1",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library-data/learning/528-hz.json",
+      "status": 200,
+      "sha256": "990f70ece3a0b84a28c2ed9319927dee0bf706dd301a7c1f03cf08229d38531f",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library-data/learning/528-hz.csv",
+      "status": 200,
+      "sha256": "b01b19cad1ae065fb94d9b4776e495a167a1171a565ed6b21b80c19356a66f73",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library-data/528hz-research-register.json",
+      "status": 200,
+      "sha256": "632fd201b43d772d6bcb063e78227730b796993194e2d5f4c2e62273d95cc848",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library-data/sound-edition.json",
+      "status": 200,
+      "sha256": "af9c9833567ac07035c356adae187071c3583acb0551469428e7ae03480cc3ec",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/library.css",
+      "status": 200,
+      "sha256": "d1fe054d70916d00b7c8a2545d8b5603498a121c6e18e48ec5a58219f513863c",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/exports/manifest.json",
+      "status": 200,
+      "sha256": "57ef1d71d97fa95c0b6622dfe97633a28f1bae425e5085f06aa3c1388e89d6d8",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/llms.txt",
+      "status": 200,
+      "sha256": "ee0d14e975817cadf9c9b435ba56ca51a73fa2252b1a0a450d08624037a15723",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/read/528hz/index.html",
+      "status": 200,
+      "sha256": "05b050c781505fba59459a98ba1e81a61edd8417c467bdba977f69211eb5475c",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/site-navigation/runtime.js",
+      "status": 200,
+      "sha256": "fb88b8a7730c81e8e5682209fe2848b41f1ccc36580bb358bf302168b6f37244",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/site-navigation/routes.js",
+      "status": 200,
+      "sha256": "2fcbddbeb7b6f07cc54a95660a2bebaaaaa15564ee219ece2f985fdf91a5e5d4",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "/informatics/research/learning/528-hz/",
+      "status": 200,
+      "persistentShell": true,
+      "readableWithoutJavaScript": true,
+      "canonicalMatches": true,
+      "publications": 12
+    },
+    {
+      "path": "/informatics/research/learning/",
+      "status": 200,
+      "persistentShell": true,
+      "readableWithoutJavaScript": true,
+      "canonicalMatches": true,
+      "publications": null
+    }
+  ]
+}

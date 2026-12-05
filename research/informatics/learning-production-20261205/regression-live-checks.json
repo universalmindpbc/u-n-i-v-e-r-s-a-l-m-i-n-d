@@ -1,0 +1,41 @@
+[
+  {
+    "width": 1440,
+    "passed": true,
+    "retainedDocumentAndFullscreenOwner": true,
+    "fullscreenControls": "API calls simulated; no native fullscreen invoked",
+    "originalAudio": {
+      "muted": false,
+      "volume": 1,
+      "decodedAudioBytes": 17877,
+      "audioTracks": 0,
+      "currentTime": 0.516101
+    }
+  },
+  {
+    "width": 390,
+    "passed": true,
+    "retainedDocumentAndFullscreenOwner": true,
+    "fullscreenControls": "API calls simulated; no native fullscreen invoked",
+    "originalAudio": {
+      "muted": false,
+      "volume": 1,
+      "decodedAudioBytes": 17877,
+      "audioTracks": 0,
+      "currentTime": 0.534025
+    }
+  },
+  {
+    "width": 320,
+    "passed": true,
+    "retainedDocumentAndFullscreenOwner": true,
+    "fullscreenControls": "API calls simulated; no native fullscreen invoked",
+    "originalAudio": {
+      "muted": false,
+      "volume": 1,
+      "decodedAudioBytes": 18252,
+      "audioTracks": 0,
+      "currentTime": 0.548173
+    }
+  }
+]

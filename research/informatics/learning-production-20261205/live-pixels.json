@@ -1,0 +1,170 @@
+[
+  {
+    "kind": "module",
+    "width": 1440,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 61.5
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 53.0
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 56.3
+      }
+    ]
+  },
+  {
+    "kind": "module",
+    "width": 390,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 29.2
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 18.7
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 75.9
+      }
+    ]
+  },
+  {
+    "kind": "module",
+    "width": 320,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 32.3
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 15.0
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 79.8
+      }
+    ]
+  },
+  {
+    "kind": "library",
+    "width": 1440,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 53.0
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 45.8
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 53.6
+      }
+    ]
+  },
+  {
+    "kind": "library",
+    "width": 390,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 29.2
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 47.0
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 30.2
+      }
+    ]
+  },
+  {
+    "kind": "library",
+    "width": 320,
+    "passed": true,
+    "videoVisibleAcrossPage": [
+      {
+        "verticalRegion": [
+          240,
+          490
+        ],
+        "visibleVideoPercentage": 32.3
+      },
+      {
+        "verticalRegion": [
+          490,
+          740
+        ],
+        "visibleVideoPercentage": 41.5
+      },
+      {
+        "verticalRegion": [
+          740,
+          990
+        ],
+        "visibleVideoPercentage": 38.3
+      }
+    ]
+  }
+]

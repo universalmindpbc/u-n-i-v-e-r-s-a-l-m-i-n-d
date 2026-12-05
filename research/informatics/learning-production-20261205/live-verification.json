@@ -1,0 +1,228 @@
+{
+  "passed": true,
+  "processAudioMuted": true,
+  "limitUSD": 6,
+  "chargedUpperUSD": 0.5295375,
+  "requests": [
+    {
+      "question": "For the 528 Hz research collection, use the repository record to report the three HSCL-25 percentage improvements in Khalisha et al. 2026, identify which acoustic details come from the supplied summary, and state whether the human sample size and full text have been verified. Keep the answer concise.",
+      "status": 200,
+      "response": {
+        "answer": "Khalisha et al. (2026) reports these **average HSCL-25 improvements**, verified against the IEEE publisher abstract:\n- **Board game only:** 22.3%.\n- **Sound therapy only:** 26.6%.\n- **Board game plus sound therapy:** 24.5%. [S1]\n\n**Acoustic details:** The description of binaural beats centred at **528 and 639 Hz** comes from the supplied Google Scholar Labs screenshot/summary—not verified full-text methods. Those details remain provisional; the beat-frequency difference is unspecified. [S1]\n\n**Verification:** The human participant sample size is **not verified** and is recorded as unknown. The full text **has not been accessed for this review**. Statistical significance and superiority between groups remain unverified; these percentages do not isolate a 528 Hz-specific effect. [S1]",
+        "sources": [
+          {
+            "label": "S1",
+            "id": "sound528-khalisha2026",
+            "passageId": null,
+            "title": "Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection",
+            "authors": "Khalisha S, Alfarezy K, Villanda TM, Herlambang AF, Rahaman MS, Fikry M.",
+            "journal": "IEEE International Conference on Activity and Behavior Computing",
+            "year": 2026,
+            "url": "https://doi.org/10.1109/ABC68169.2026.11567273",
+            "section": "Library record",
+            "kind": "approved-record",
+            "text": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+            "doi": "10.1109/ABC68169.2026.11567273",
+            "rights": null,
+            "sha256": null,
+            "retrievalLabel": "S9"
+          }
+        ],
+        "model": "gpt-6-astra",
+        "reasoning": "max",
+        "providerResponses": [
+          {
+            "id": "resp_0066563f4d5a46a6016b136aed8a0087d088f42afb902144fe",
+            "requestedReasoning": "max",
+            "providerReasoning": "max",
+            "status": "completed"
+          },
+          {
+            "id": "resp_0066563f4d5a46a6016b136af4243087d085f58afacd383add",
+            "requestedReasoning": "max",
+            "providerReasoning": "max",
+            "status": "completed"
+          },
+          {
+            "id": "resp_0066563f4d5a46a6016b136af58a4887d0b3dd37b309316155",
+            "requestedReasoning": "max",
+            "providerReasoning": "max",
+            "status": "completed"
+          }
+        ],
+        "version": "research-20261026-daytab-v1",
+        "knowledgeVersions": {
+          "approvedYouth": {
+            "sourceBatch": "batch-f164c8325ea5f9c9.json",
+            "sourceSHA256": "f164c8325ea5f9c989c29524518b598913508117712826dc408f592b7f99a723",
+            "approvedAt": "2026-11-02",
+            "publications": 105
+          },
+          "biofeedback": {
+            "version": "lab-biofeedback-20261105-ratings",
+            "publications": 63
+          },
+          "inflammation": {
+            "version": "general-inflammation-20261128-v6",
+            "sourceSHA256": "926d13f64a0becf73f0b7cf564afc2b71451f8e24cacbb26026e3c600ab272af",
+            "sourceRecords": 195,
+            "chapters": [
+              {
+                "id": "dock2-trauma-ptsd",
+                "number": 12,
+                "sourceRecords": 33,
+                "reviewedAt": "2026-11-21"
+              },
+              {
+                "id": "oxtr-il6-inflammation",
+                "number": 13,
+                "sourceRecords": 42,
+                "reviewedAt": "2026-11-28"
+              },
+              {
+                "id": "il6-mental-health",
+                "number": 14,
+                "sourceRecords": 120,
+                "reviewedAt": "2026-11-28"
+              }
+            ]
+          },
+          "sound528": {
+            "version": "sound528-20261205-v4",
+            "sourceSHA256": "e198cfb5905ff473cbaa367ddd53a9b0880bec22bd6df09a0e5a773227b63b6f",
+            "sourceRecords": 12,
+            "completedAuthorReportedRCTs": 5,
+            "explicitly528HzRCTs": 4
+          },
+          "publicGenes": "public-gene-data-20261109-v1",
+          "literature": "literature-20261110-v2"
+        },
+        "usage": {
+          "totalTokens": 38544,
+          "qaSpend": {
+            "limitUSD": 2.25,
+            "chargedUpperUSD": 0.5295375,
+            "calls": [
+              {
+                "path": "/responses",
+                "model": "gpt-6-astra",
+                "inputTokenUpper": 62057,
+                "outputTokenUpper": 16384,
+                "boundMethod": "UTF-8 bytes plus framing",
+                "reservedUSD": 1.5949125,
+                "chargedUpperUSD": 0.1485375,
+                "usage": {
+                  "input_tokens": 10755,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 10752,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 10752
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 282,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 240
+                  },
+                  "total_tokens": 11037
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6-astra",
+                "inputTokenUpper": 34030,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.244575,
+                "chargedUpperUSD": 0.1629,
+                "usage": {
+                  "input_tokens": 12932,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 2177,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 2177
+                    },
+                    "cached_tokens": 10752
+                  },
+                  "output_tokens": 25,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 12957
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6-astra",
+                "inputTokenUpper": 24355,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.1236375,
+                "chargedUpperUSD": 0.21810000000000002,
+                "usage": {
+                  "input_tokens": 13584,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 652,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 652
+                    },
+                    "cached_tokens": 12857
+                  },
+                  "output_tokens": 966,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 784
+                  },
+                  "total_tokens": 14550
+                }
+              }
+            ]
+          }
+        },
+        "retrieval": {
+          "required": true,
+          "sourceCount": 9,
+          "contextMessages": 0,
+          "previousReferences": 0
+        }
+      }
+    }
+  ],
+  "turns": [
+    {
+      "question": "For the 528 Hz research collection, use the repository record to report the three HSCL-25 percentage improvements in Khalisha et al. 2026, identify which acoustic details come from the supplied summary, and state whether the human sample size and full text have been verified. Keep the answer concise.",
+      "rendered": "UNIVERSAL ONE\nKhalisha et al. (2026) reports these average HSCL-25 improvements, verified against the IEEE publisher abstract:\n- Board game only: 22.3%.\n- Sound therapy only: 26.6%.\n- Board game plus sound therapy: 24.5%. [1]\n\nAcoustic details: The description of binaural beats centred at 528 and 639 Hz comes from the supplied Google Scholar Labs screenshot/summary—not verified full-text methods. Those details remain provisional; the beat-frequency difference is unspecified. [1]\n\nVerification: The human participant sample size is not verified and is recorded as unknown. The full text has not been accessed for this review. Statistical significance and superiority between groups remain unverified; these percentages do not isolate a 528 Hz-specific effect. [1]\n1 source\nRead aloud",
+      "elapsedMs": 25509,
+      "citations": [
+        {
+          "id": "sound528-khalisha2026",
+          "url": "https://doi.org/10.1109/ABC68169.2026.11567273"
+        }
+      ],
+      "providerResponses": [
+        {
+          "id": "resp_0066563f4d5a46a6016b136aed8a0087d088f42afb902144fe",
+          "requestedReasoning": "max",
+          "providerReasoning": "max",
+          "status": "completed"
+        },
+        {
+          "id": "resp_0066563f4d5a46a6016b136af4243087d085f58afacd383add",
+          "requestedReasoning": "max",
+          "providerReasoning": "max",
+          "status": "completed"
+        },
+        {
+          "id": "resp_0066563f4d5a46a6016b136af58a4887d0b3dd37b309316155",
+          "requestedReasoning": "max",
+          "providerReasoning": "max",
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "blocked": []
+}

@@ -1,0 +1,34 @@
+{
+  "approvedStagingCommit": "4e777ae04997d057af18567c42ed13c4dde16cb3",
+  "previousProductionCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
+  "authorization": "Ben explicitly requested: push to production.",
+  "sourceChangesAfterApproval": false,
+  "websiteTransport": "Existing deploy-panthurlive.sh research-routing and informatics scopes",
+  "workerTransport": "Existing Wrangler production configuration, matching the staged source",
+  "status": "production-verified",
+  "workerVersion": "d8274fad-2061-4af1-9c03-ea089cfe8b4f",
+  "dedicatedSourceCommit": "19a175413f46076a3a7526cdb2f95e297a26dd37",
+  "sourcePR": "https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-i-n-f-o-r-m-a-t-i-c-s/pull/1",
+  "assistantWorkflow": "Verified live browser request, completed OpenAI response, rendered answer and source link.",
+  "nativeFullscreenInvoked": false,
+  "browserAudioDisabledAtProcessLaunch": true,
+  "productionTag": "production-2026-12-05-1243",
+  "productionTagTimezone": "Australia/Sydney",
+  "sourcePRMergeCommit": "08ba3227776c610adb6f58b4f62774ad209d2583",
+  "websiteChangedAssets": 5086,
+  "productionURLs": [
+    "https://universalmind.tv/informatics/research/learning/528-hz/",
+    "https://universalmind.tv/informatics/research/learning/"
+  ],
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "backgroundPixelRegionsVerified": 18,
+  "staticSourceHashesMatched": 18,
+  "canonicalReadableRoutes": 2,
+  "completeDownloadParts": 6,
+  "completeDownloadBytes": 233784781,
+  "temporaryScreenshotBytesRemoved": 4593681
+}
