@@ -26,10 +26,11 @@ try {
    assert.equal(await frame.locator('[data-topic]').count(),17);
    assert.equal(await frame.locator('.pathway-card').count(),4);
    assert.equal(await frame.locator('.trust-card').count(),4);
-   assert.equal(await frame.locator('.trust-card img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true);
    const overflow=()=>frame.evaluate(()=>({viewport:innerWidth,width:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('main *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+1&&!e.closest('svg');}).slice(0,15).map(e=>e.id||e.className)}));
    assert.equal((await overflow()).width<=(await overflow()).viewport,true,JSON.stringify(await overflow()));
    await page.screenshot({path:path.join(out,`${live?'staging':'candidate'}-${width}-hero.png`)});
+   for(const logo of await frame.locator('.trust-card img').all()){await logo.scrollIntoViewIfNeeded();await logo.evaluate(img=>img.decode());}
+   assert.equal(await frame.locator('.trust-card img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true);
    for(let i=0;i<8;i++){await frame.locator(`[data-phase="${i}"]`).click();assert.equal(await frame.locator(`[data-phase="${i}"]`).getAttribute('aria-pressed'),'true');assert.match(await frame.locator('#phase-detail').innerText(),new RegExp('Phase '+(i+1),'i'));}
    await frame.locator('[data-phase="7"]').focus();await page.keyboard.press('Enter');assert.match(await frame.locator('#phase-detail').innerText(),/Reevaluation/);
    await frame.locator('[data-motion="hexagonal"]').click();

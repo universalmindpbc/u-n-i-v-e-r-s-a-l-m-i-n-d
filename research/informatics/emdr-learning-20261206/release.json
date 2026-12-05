@@ -1,0 +1,25 @@
+{
+  "status": "Staging deployed and verified",
+  "sourceCommit": "7424757c9137e93195bc357830cba30634c3beff",
+  "sourceBaseline": "4a49dfbee69c8b62443e5befbdb11830269ae5e6",
+  "proofURL": "https://staging.universalmind.tv/informatics/research/learning/emdr/",
+  "method": "Existing ./deploy-panthur-staging.sh informatics via Panthur FTP",
+  "changedUploads": 22,
+  "checks": [
+    "local-checks.json",
+    "export-roundtrip.json",
+    "staging-browser.json",
+    "staging-http.json",
+    "staging-navigation.json"
+  ],
+  "noGPTChanges": true,
+  "productionModified": false,
+  "productionBaseline": "4a49dfbee69c8b62443e5befbdb11830269ae5e6",
+  "allAutomatedMediaPausedAndClosed": true,
+  "nativeFullscreenInvoked": false,
+  "knownVerificationLimits": [
+    "Chromium with explicit viewport sizes; native Safari was not tested.",
+    "No clinical efficacy or molecular result is claimed for the Universal Mind combined experience."
+  ],
+  "csvLineEndings": "RFC-style CRLF retained, matching the existing CSV generation format. Git whitespace check uses cr-at-eol."
+}

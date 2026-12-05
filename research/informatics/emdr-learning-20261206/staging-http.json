@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "url": "/informatics/research/learning/emdr/?embedded=1",
+      "status": 200,
+      "bytes": 84502,
+      "responseSHA256": "57a963fbda082dda750f3415e1ec1dc2385c0e6e4669b99b815ef0ccbc891fa8",
+      "sourceSHA256": "3556e48935b38a080e39ad7c67674206de9d670b2aa6e29832a41963063dbe61",
+      "existingAnalyticsBeaconRemovedForComparison": true,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/emdr.js",
+      "status": 200,
+      "bytes": 9421,
+      "responseSHA256": "263a40b95c38340ba7164c7337f062920ac694c7193d06dc47d709bfe911e56d",
+      "sourceSHA256": "263a40b95c38340ba7164c7337f062920ac694c7193d06dc47d709bfe911e56d",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/emdr.css",
+      "status": 200,
+      "bytes": 12410,
+      "responseSHA256": "01c34d5d304b7425775501e7264c5ab69d19698a0d21f9cfcbae62f27a143179",
+      "sourceSHA256": "01c34d5d304b7425775501e7264c5ab69d19698a0d21f9cfcbae62f27a143179",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/assets/va.png",
+      "status": 200,
+      "bytes": 45094,
+      "responseSHA256": "f8144ad1cf0d6bb1d7fe2d781da8a168d99ca3b10c1c3d715f79ac83fbd531c8",
+      "sourceSHA256": "f8144ad1cf0d6bb1d7fe2d781da8a168d99ca3b10c1c3d715f79ac83fbd531c8",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/assets/open-arms.png",
+      "status": 200,
+      "bytes": 81018,
+      "responseSHA256": "6d88d21042b8f20906aeba0eb8a88be477abc6f2f9fc6a9ee523e4baaa4c5d98",
+      "sourceSHA256": "6d88d21042b8f20906aeba0eb8a88be477abc6f2f9fc6a9ee523e4baaa4c5d98",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/emdr.json",
+      "status": 200,
+      "bytes": 78402,
+      "responseSHA256": "58dd99ddb2dc1ccd4d878187576979e81ec113a59b8bd3f0f3cb57ea796367a2",
+      "sourceSHA256": "58dd99ddb2dc1ccd4d878187576979e81ec113a59b8bd3f0f3cb57ea796367a2",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/emdr.csv",
+      "status": 200,
+      "bytes": 31186,
+      "responseSHA256": "8735d641844633b344ff57e7461898627dc7b89ef8a94452b2f3bc5321e0cba2",
+      "sourceSHA256": "8735d641844633b344ff57e7461898627dc7b89ef8a94452b2f3bc5321e0cba2",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/index.json",
+      "status": 200,
+      "bytes": 899,
+      "responseSHA256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3",
+      "sourceSHA256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/exports/manifest.json",
+      "status": 200,
+      "bytes": 2403091,
+      "responseSHA256": "22467bbfbf966d9b59d1b7c22173039af9cb55341bb45df0d3cd51b1de584d25",
+      "sourceSHA256": "22467bbfbf966d9b59d1b7c22173039af9cb55341bb45df0d3cd51b1de584d25",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/?embedded=1",
+      "status": 200,
+      "bytes": 8982,
+      "responseSHA256": "2b616cb64430cb9b7534a1edb31127512a73acc0a38310040c357823bed0cc2e",
+      "sourceSHA256": "3bbb3bd76d21b74ae4ec805b856d89fc54121ddad665c53dfbc14b587f029e16",
+      "existingAnalyticsBeaconRemovedForComparison": true,
+      "matchesCommittedSource": true
+    }
+  ],
+  "routes": [
+    {
+      "url": "https://staging.universalmind.tv/informatics/research/learning/emdr/",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "canonical": "https://universalmind.tv/informatics/research/learning/emdr/"
+    },
+    {
+      "url": "https://staging.universalmind.tv/informatics/research/learning/emdr/index.html",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "canonical": "https://universalmind.tv/informatics/research/learning/emdr/"
+    }
+  ],
+  "exportParts": [
+    {
+      "file": "part-2e82364a29ff90c8986185d4148fb0e2aa2702c9d576a467e8b04fef2f24ab2b.bin",
+      "bytes": 50331648,
+      "sha256": "2e82364a29ff90c8986185d4148fb0e2aa2702c9d576a467e8b04fef2f24ab2b"
+    },
+    {
+      "file": "part-38d00cf757d76134363de1d9d77d50706eed10d6f7d07a08442a2e0984ee7247.bin",
+      "bytes": 31498756,
+      "sha256": "38d00cf757d76134363de1d9d77d50706eed10d6f7d07a08442a2e0984ee7247"
+    },
+    {
+      "file": "part-f5e05c5149f8216d99eabc0763ca275e9d0de3db3d9c2c6271efc587fb19c073.bin",
+      "bytes": 50331648,
+      "sha256": "f5e05c5149f8216d99eabc0763ca275e9d0de3db3d9c2c6271efc587fb19c073"
+    },
+    {
+      "file": "part-3e52c1c94c4fc6982102ef3f21bc98cfd197e2cbdd8edea7841d3c9f9280880c.bin",
+      "bytes": 50331648,
+      "sha256": "3e52c1c94c4fc6982102ef3f21bc98cfd197e2cbdd8edea7841d3c9f9280880c"
+    },
+    {
+      "file": "part-4d404643ca58beb7d0d95b879036ba421b934a1ab06575b27e639f447c86a38a.bin",
+      "bytes": 50331648,
+      "sha256": "4d404643ca58beb7d0d95b879036ba421b934a1ab06575b27e639f447c86a38a"
+    },
+    {
+      "file": "part-eeeb679ee45e56be764ca522885d9b63754324b62df781f74977a53e52fb2bca.bin",
+      "bytes": 1128031,
+      "sha256": "eeeb679ee45e56be764ca522885d9b63754324b62df781f74977a53e52fb2bca"
+    }
+  ],
+  "exportBytesVerified": 233953379,
+  "datasetVersion": "778758f0c4a61a938a1cb450d86d4648f7d8a03c02065885f72756f8f73430c5"
+}

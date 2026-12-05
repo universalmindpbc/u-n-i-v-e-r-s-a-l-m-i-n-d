@@ -1,0 +1,56 @@
+{
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "passed": true,
+      "allEightPhases": true,
+      "threeMovementModes": true,
+      "sixHexagonalStops": true,
+      "manualStepping": true,
+      "reducedMotion": true,
+      "geometryTabs": true,
+      "latticeRotation": true,
+      "fourGeneFamilies": true,
+      "topicFiltering": true,
+      "threeBackgrounds": true,
+      "noHorizontalOverflow": true,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "passed": true,
+      "allEightPhases": true,
+      "threeMovementModes": true,
+      "sixHexagonalStops": true,
+      "manualStepping": true,
+      "reducedMotion": true,
+      "geometryTabs": true,
+      "latticeRotation": true,
+      "fourGeneFamilies": true,
+      "topicFiltering": true,
+      "threeBackgrounds": true,
+      "noHorizontalOverflow": true,
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "passed": true,
+      "allEightPhases": true,
+      "threeMovementModes": true,
+      "sixHexagonalStops": true,
+      "manualStepping": true,
+      "reducedMotion": true,
+      "geometryTabs": true,
+      "latticeRotation": true,
+      "fourGeneFamilies": true,
+      "topicFiltering": true,
+      "threeBackgrounds": true,
+      "noHorizontalOverflow": true,
+      "pageErrors": []
+    }
+  ],
+  "passed": true
+}
