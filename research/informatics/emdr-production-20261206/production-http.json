@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "url": "/informatics/research/learning/emdr/?embedded=1",
+      "status": 200,
+      "bytes": 55980,
+      "responseSHA256": "a051c1f212033b48a32270f6b62b547bf307f2b2c21c03b0e7a86de9fa74f679",
+      "sourceSHA256": "51958f2ab7644be4d479ab2b5af5e32e9094f9e194586a384d5dce0d60a725c3",
+      "existingAnalyticsBeaconRemovedForComparison": true,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/emdr.js?v=20261206-results",
+      "status": 200,
+      "bytes": 3735,
+      "responseSHA256": "bad313d6cda8cd39fdf1446aa114602caf674cef22f041006f68a04235e7c9ec",
+      "sourceSHA256": "bad313d6cda8cd39fdf1446aa114602caf674cef22f041006f68a04235e7c9ec",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/emdr.css?v=20261206-results",
+      "status": 200,
+      "bytes": 9673,
+      "responseSHA256": "ab2e5e21b59a425757743dcb30efe5cb579413093873e7e6c2bf8657c75c1d08",
+      "sourceSHA256": "ab2e5e21b59a425757743dcb30efe5cb579413093873e7e6c2bf8657c75c1d08",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/assets/va.png",
+      "status": 200,
+      "bytes": 45094,
+      "responseSHA256": "f8144ad1cf0d6bb1d7fe2d781da8a168d99ca3b10c1c3d715f79ac83fbd531c8",
+      "sourceSHA256": "f8144ad1cf0d6bb1d7fe2d781da8a168d99ca3b10c1c3d715f79ac83fbd531c8",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/emdr/assets/open-arms.png",
+      "status": 200,
+      "bytes": 81018,
+      "responseSHA256": "6d88d21042b8f20906aeba0eb8a88be477abc6f2f9fc6a9ee523e4baaa4c5d98",
+      "sourceSHA256": "6d88d21042b8f20906aeba0eb8a88be477abc6f2f9fc6a9ee523e4baaa4c5d98",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/emdr.json",
+      "status": 200,
+      "bytes": 99241,
+      "responseSHA256": "83e74a354e6f84c100e900a94a900a3d319eec6eef05ee2580dbd8aaedd899ab",
+      "sourceSHA256": "83e74a354e6f84c100e900a94a900a3d319eec6eef05ee2580dbd8aaedd899ab",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/emdr.csv",
+      "status": 200,
+      "bytes": 31186,
+      "responseSHA256": "8735d641844633b344ff57e7461898627dc7b89ef8a94452b2f3bc5321e0cba2",
+      "sourceSHA256": "8735d641844633b344ff57e7461898627dc7b89ef8a94452b2f3bc5321e0cba2",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/emdr-outcomes.csv",
+      "status": 200,
+      "bytes": 11413,
+      "responseSHA256": "4f544c73035f3339aa173a6fb62a379c950312590a55b5394aede8497a766bb1",
+      "sourceSHA256": "4f544c73035f3339aa173a6fb62a379c950312590a55b5394aede8497a766bb1",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/index.json",
+      "status": 200,
+      "bytes": 899,
+      "responseSHA256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3",
+      "sourceSHA256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/exports/manifest.json",
+      "status": 200,
+      "bytes": 2403329,
+      "responseSHA256": "ee7728d9c7df5385f888e16e2581aa4c3ab6269fd8f7734bfaf8dcc385f96ebc",
+      "sourceSHA256": "ee7728d9c7df5385f888e16e2581aa4c3ab6269fd8f7734bfaf8dcc385f96ebc",
+      "existingAnalyticsBeaconRemovedForComparison": false,
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/?embedded=1",
+      "status": 200,
+      "bytes": 9318,
+      "responseSHA256": "e6a521fcc8c7816cd321a798fc69401ccb11086de3407fdced99f45cb5f07832",
+      "sourceSHA256": "67a91c37b456f1ad91f4bdc7c7a8ab6147d5e7d39a106e6fc271d2f1acf7ac42",
+      "existingAnalyticsBeaconRemovedForComparison": true,
+      "matchesCommittedSource": true
+    }
+  ],
+  "routes": [
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/emdr/",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "canonical": "https://universalmind.tv/informatics/research/learning/emdr/"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/emdr/index.html",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "canonical": "https://universalmind.tv/informatics/research/learning/emdr/"
+    }
+  ],
+  "exportParts": [
+    {
+      "file": "part-70a55712b0ac0301446496abf51639e813b930573272fde8071a7ec92c91518b.bin",
+      "bytes": 50331648,
+      "sha256": "70a55712b0ac0301446496abf51639e813b930573272fde8071a7ec92c91518b"
+    },
+    {
+      "file": "part-d35350082e7aae7b2e339b97844987d042390f3e6fe4ee8211bc17ef8f1bcd08.bin",
+      "bytes": 31500293,
+      "sha256": "d35350082e7aae7b2e339b97844987d042390f3e6fe4ee8211bc17ef8f1bcd08"
+    },
+    {
+      "file": "part-2fa89bf075af4e4b5d629c3159d8f4a056ccd54260a8f958b55c58cc0b09b906.bin",
+      "bytes": 50331648,
+      "sha256": "2fa89bf075af4e4b5d629c3159d8f4a056ccd54260a8f958b55c58cc0b09b906"
+    },
+    {
+      "file": "part-137ff2e8cbe1f7091e0b7bafb1e0b913e1b06061a7eb63a31119a06fdc5f75ac.bin",
+      "bytes": 50331648,
+      "sha256": "137ff2e8cbe1f7091e0b7bafb1e0b913e1b06061a7eb63a31119a06fdc5f75ac"
+    },
+    {
+      "file": "part-e6be40741d2d2080b3caf05f93dc99f1064dab5afbd8dc43340bde9ca4e8a083.bin",
+      "bytes": 50331648,
+      "sha256": "e6be40741d2d2080b3caf05f93dc99f1064dab5afbd8dc43340bde9ca4e8a083"
+    },
+    {
+      "file": "part-4dc98b5f608fd06b26428ed6cd1d99e43608a10fc3f3b12112a9222d087042d7.bin",
+      "bytes": 1110821,
+      "sha256": "4dc98b5f608fd06b26428ed6cd1d99e43608a10fc3f3b12112a9222d087042d7"
+    }
+  ],
+  "exportBytesVerified": 233937706,
+  "datasetVersion": "94c448d9ea0b0bfd33963d112ff8e4a7d08abca174ba6a04d759d771a2fe5598"
+}

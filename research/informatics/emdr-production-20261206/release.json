@@ -1,0 +1,15 @@
+{
+  "releasedAt": "2026-12-06T05:52:55.164278+11:00",
+  "approvedStagingCommit": "e73b69bde27e9231b52e4df745422c92015b362f",
+  "previousProductionCommit": "4a49dfbee69c8b62443e5befbdb11830269ae5e6",
+  "productionURL": "https://universalmind.tv/informatics/research/learning/emdr/",
+  "tag": "production-2026-12-06-0552",
+  "authorization": "Ben explicitly approved the staged module and requested production publication. The subsequent Vision learning entry remains a separate staging change.",
+  "publicSourceUnchangedFromApprovedVersion": true,
+  "verification": [
+    "production-browser.json",
+    "production-navigation.json",
+    "production-http.json"
+  ],
+  "transport": "Existing deploy-panthurlive.sh informatics via Panthur FTP"
+}

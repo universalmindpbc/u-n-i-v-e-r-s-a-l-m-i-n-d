@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "libraryCards": 3,
+      "emdrCardWorks": true,
+      "parentRouteRetained": true,
+      "oneDocumentFrame": true,
+      "noLibraryOverflow": true
+    },
+    {
+      "width": 390,
+      "libraryCards": 3,
+      "emdrCardWorks": true,
+      "parentRouteRetained": true,
+      "oneDocumentFrame": true,
+      "noLibraryOverflow": true
+    }
+  ]
+}
