@@ -13,8 +13,9 @@ try{for(const width of [1440,390,320]){
  const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(origin+'/informatics/research/learning/',{waitUntil:'domcontentloaded'});let frame=await(await p.locator('#connect-frame').elementHandle()).contentFrame();await frame.locator('.site-head nav').waitFor();
  const marker=await p.evaluate(()=>window.__mastheadDocument);await p.locator('#fullscreen').click();
- for(const kind of ['library','module']){
-  if(kind==='module'){await frame.locator('.module-card[href="/informatics/research/learning/528-hz/"]').click();await p.waitForFunction(()=>location.pathname==='/informatics/research/learning/528-hz/');frame=await(await p.locator('#connect-frame').elementHandle()).contentFrame();await frame.locator('.site-head nav').waitFor();}
+ for(const kind of ['library','module',...(live?['brain-entrainment']:[])]){
+  if(kind==='brain-entrainment'){await frame.getByRole('link',{name:'Learning',exact:true}).click();await p.waitForFunction(()=>location.pathname==='/informatics/research/learning/');frame=await(await p.locator('#connect-frame').elementHandle()).contentFrame();await frame.locator('.module-card').first().waitFor();}
+  if(kind!=='library'){const modulePath='/informatics/research/learning/'+(kind==='module'?'528-hz':kind)+'/';await frame.locator(`.module-card[href="${modulePath}"]`).click();await p.waitForFunction(expected=>location.pathname===expected,modulePath);frame=await(await p.locator('#connect-frame').elementHandle()).contentFrame();await frame.locator(kind==='module'?'.module-hero h1':'.be-card:visible').first().waitFor();await frame.locator('.site-head nav').waitFor();}
   assert.equal(await p.evaluate(()=>window.__mastheadDocument),marker);assert.equal(await p.evaluate(()=>document.fullscreenElement?.id),'experience');
   assert.equal(await p.locator('#experience>header .brand:visible').count(),1);assert.equal(await frame.locator('.site-head>.wordmark').isVisible(),false);
   assert(await frame.evaluate(()=>document.documentElement.classList.contains('learning-embedded')));assert(await frame.getByRole('link',{name:'Research',exact:true}).isVisible());assert(await frame.getByRole('link',{name:'Learning',exact:true}).isVisible());

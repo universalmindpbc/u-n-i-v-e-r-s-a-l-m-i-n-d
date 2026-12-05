@@ -32,6 +32,32 @@
     "learning-shell.js syntax": "passed",
     "git diff --check": "passed"
   },
-  "staging": "Pending combined release owned by parallel Learning chat 01a243d9-0eb3-7e60-9c50-765af3fb3dd6",
-  "productionModified": false
+  "staging": "Verified on https://staging.universalmind.tv; single combined Panthur release.",
+  "productionModified": false,
+  "combinedMastheadCommit": "9290c60939fda03290cfe110a8b5472cbd1d47a0",
+  "combinedCandidateCommit": "f7ea769752f7404bac9cd829425cc99bdd774b0f",
+  "combinedSharedAssetsMatch": true,
+  "stagingReleaseCommit": "27f03a01413d81e2d1cb83937eb9503de32f0f1e",
+  "live": {
+    "pages": [
+      "library",
+      "528-hz",
+      "brain-entrainment"
+    ],
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "backgroundModeChecks": 27,
+    "oneVisibleMasthead": true,
+    "navigationAndSimulatedFullscreenOwnerRetained": true,
+    "standaloneBrandRetained": true,
+    "javascriptErrors": [],
+    "processAudioMuted": true,
+    "nativeFullscreenInvoked": false,
+    "allAutomatedBrowserContextsClosed": true,
+    "fiveStagingAssetsMatchCombinedCandidate": true,
+    "fourProductionAssetsMatchApprovedRelease": true
+  }
 }
