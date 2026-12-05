@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "module",
+    "width": 1440,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  },
+  {
+    "kind": "library",
+    "width": 1440,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  },
+  {
+    "kind": "module",
+    "width": 390,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  },
+  {
+    "kind": "library",
+    "width": 390,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  },
+  {
+    "kind": "module",
+    "width": 320,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  },
+  {
+    "kind": "library",
+    "width": 320,
+    "passed": true,
+    "sharedVideo": true,
+    "opaqueReadingPanels": true,
+    "whiteBlackModes": true,
+    "styles": {
+      "mode": "video",
+      "embedded": true,
+      "root": "rgba(0, 0, 0, 0)",
+      "body": "rgba(0, 0, 0, 0)",
+      "ambience": "none",
+      "hero": "rgba(0, 0, 0, 0)",
+      "section": "rgba(0, 0, 0, 0)",
+      "readingPanel": "rgb(9, 18, 26)",
+      "card": "rgb(11, 20, 30)",
+      "overflow": false,
+      "localFilmSrc": null
+    }
+  }
+]

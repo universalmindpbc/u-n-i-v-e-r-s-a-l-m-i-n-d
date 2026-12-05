@@ -1,0 +1,13 @@
+{
+  "status": "candidate-verified",
+  "stagingBase": "24c8cb058bd87552a93660aa03ee039baef1f522",
+  "dedicatedSourceCommit": "19a175413f46076a3a7526cdb2f95e297a26dd37",
+  "module": "https://staging.universalmind.tv/informatics/research/learning/528-hz/",
+  "library": "https://staging.universalmind.tv/informatics/research/learning/",
+  "changes": "Reuse the parent Informatics film, remove the empty embedded video backdrop and section-wide covers, and contain reading text in opaque individual panels.",
+  "checks": "Both pages at 1440, 390 and 320 pixels; video playback, transparent page canvas, opaque reading panels, black/white modes, no horizontal overflow; pixel comparisons establish video visibility in 18 regions below the masthead.",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "temporaryScreenshotBytesRemoved": 3701918,
+  "productionModified": false
+}
