@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "sourceNotes": {
+    "title": "m a n t r a - p h y s i o l o g y",
+    "provider": "Notion",
+    "pageId": "42d7b9c9-9c56-8024-a2b0-f940af1d5fe3",
+    "treatment": "Editorial input checked against primary publications; no conversation text reproduced."
+  },
+  "research": [
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26221571/",
+      "finding": "Silent single-word repetition in 23 non-meditators reduced fMRI activity centred on the default mode network.",
+      "limit": "Task experiment; not evidence that every meditation practice suppresses the DMN, or that suppression causes clinical recovery."
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19862565/",
+      "finding": "Ten-week random-assignment study in 38 adults reported increased alpha power and coherence during TM relative to eyes-closed rest.",
+      "limit": "EEG and fMRI measure different signals. This study also located alpha sources overlapping DMN regions; no universal DMN shutdown or whole-brain synchrony claim."
+    },
+    {
+      "source": "https://www.bmj.com/content/323/7327/1446",
+      "finding": "Spoken recitation slowed breathing to about six breaths per minute in 23 adults; baroreflex sensitivity increased relative to free talking.",
+      "limit": "Spoken recitation, not silent or masked passive delivery. No direct mechanical vagus-nerve stimulation claim."
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635809/",
+      "finding": "Eight-week MBSR trial in 40 older adults reduced NF-kappaB-associated gene-expression profiles.",
+      "limit": "Circulating IL-6 was not significantly reduced. No DNA rewriting, universal inflammatory suppression or longevity claim."
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22308408/",
+      "finding": "PET/fMRI associations between serotonin-1A receptor binding and region-specific DMN measures in 28 healthy subjects.",
+      "limit": "No mantra intervention and no demonstrated mantra-induced serotonin release."
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36005833/",
+      "finding": "Pharmacological oxytocin study found modulation of relationships between resting and task brain networks.",
+      "limit": "Administered oxytocin; no evidence that mantra releases endogenous oxytocin."
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/16102064/",
+      "finding": "Controlled compressed and masked speech produced repetition priming without conscious identification.",
+      "limit": "Lexical processing; does not establish semantic comprehension or clinical effects of mantra masked within music."
+    }
+  ],
+  "hypotheses": [
+    "Neurochemical relationship to serotonin and oxytocin explicitly labelled hypothesis.",
+    "Transfer from masked lexical processing to meditative regulation and wellbeing explicitly labelled hypothesis."
+  ],
+  "outcomeData": "Existing 24 studies, 39 measures, JSON and CSV unchanged.",
+  "controls": "Five physiology buttons; seven research category buttons; per-study measure buttons. No select elements or waveform mixer.",
+  "checkoutRecovery": "A shallow sparse staging checkout was necessary after existing linked-worktree creation and fetch failed on iCloud-offloaded Git metadata and a pack. Existing shared files and worktrees were preserved; Panthur deployment scripts unchanged."
+}

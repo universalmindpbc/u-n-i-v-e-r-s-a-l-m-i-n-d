@@ -175,7 +175,7 @@ assert 'primary schools and high schools in the United States' in page
 assert 'Benefits from recorded mantra masked within music remain a separate research question.' in page
 assert 'subaudible-mantra' in (ROOT/'Informatics/learning-reader.php').read_text()
 assert 'subaudible-mantra' in (ROOT/'Informatics/.htaccess').read_text()
-print(json.dumps({'passed':True,'module004Analyses':24,'outcomes':39,'benefitFilters':15,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))
+print(json.dumps({'passed':True,'module004Analyses':24,'outcomes':39,'researchCategories':7,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))
 
 assert len({s['id'] for s in mantra['studies']})==24
 assert len({s['sourceURL'] for s in mantra['studies']})==24
@@ -184,9 +184,11 @@ assert all(s['practiceGroup'] in {p['id'] for p in mantra['practices']} for s in
 assert by_id['ibobbly-indigenous-2017']['metrics'][0]['changes'][0]['percent']==-41.4
 assert 'not significant' in by_id['ibobbly-indigenous-2017']['metrics'][0]['note']
 assert 'nonsignificant' in by_id['mindfulness-ipv-2020']['metrics'][0]['test']
-assert len(__import__('re').findall('data-path-step=',page))==4
-assert '237 people' in page and 'Our working hypothesis' in page
-assert all(key in page for key in ['mantra-practice','mantra-community','voice-layer'])
+assert len(__import__('re').findall('data-physiology=',page))==5
+assert len(__import__('re').findall('data-category=',page))==7
+assert all(key not in page for key in ['<select','voice-layer','data-path-step','mantra-player','music-wave'])
+assert 'default mode network' in page and 'Hypothesis · Serotonin &amp; oxytocin' in page
+assert 'whether passive listening' in page.lower()
 
 row_index=0
 for study in mantra['studies']:
