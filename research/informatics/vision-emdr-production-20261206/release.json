@@ -1,0 +1,17 @@
+{
+  "releasedAt": "2026-12-06T06:29:04.774526+11:00",
+  "tag": "production-2026-12-06-0629",
+  "approvedBuild": "bb30a2488ac696acacd84d4a580905a237c6688e",
+  "previousProduction": "1836c0cfca52f7bd0a713a38259caea7522a61c9",
+  "productionURL": "https://universalmind.tv/informatics/research/?collection=vision",
+  "uploadedFiles": 3,
+  "unsignedMantraModulePublished": false,
+  "authorization": "Ben explicitly approved production publication of the Vision EMDR lightbox and explicitly excluded the unsigned mantra learning module.",
+  "verification": [
+    "scope-audit.json",
+    "upload-plan.tsv",
+    "production-browser.json",
+    "production-http.json"
+  ],
+  "transport": "Existing deploy-panthurlive.sh informatics; three changed Panthur FTP uploads."
+}
