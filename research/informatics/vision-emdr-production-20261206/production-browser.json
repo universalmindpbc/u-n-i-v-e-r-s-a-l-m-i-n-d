@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "mode": "production",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "entryImmediatelyAboveContents": true,
+      "oneEntryAfterCollectionSwitch": true,
+      "noHorizontalOverflow": true,
+      "lightboxFitsViewport": true,
+      "eightCharts": true,
+      "fourPathways": true,
+      "metricSelectWorks": true,
+      "closeButton": true,
+      "keyboardOpenAndEscape": true,
+      "focusAndScrollRestored": true,
+      "parentURLPreserved": true,
+      "sharedFilmStatePreserved": true,
+      "noExtraFilmLoaded": true,
+      "internalAtlasLink": "passed",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "entryImmediatelyAboveContents": true,
+      "oneEntryAfterCollectionSwitch": true,
+      "noHorizontalOverflow": true,
+      "lightboxFitsViewport": true,
+      "eightCharts": true,
+      "fourPathways": true,
+      "metricSelectWorks": true,
+      "closeButton": true,
+      "keyboardOpenAndEscape": true,
+      "focusAndScrollRestored": true,
+      "parentURLPreserved": true,
+      "sharedFilmStatePreserved": true,
+      "noExtraFilmLoaded": true,
+      "internalAtlasLink": "covered at desktop",
+      "errors": []
+    },
+    {
+      "width": 320,
+      "entryImmediatelyAboveContents": true,
+      "oneEntryAfterCollectionSwitch": true,
+      "noHorizontalOverflow": true,
+      "lightboxFitsViewport": true,
+      "eightCharts": true,
+      "fourPathways": true,
+      "metricSelectWorks": true,
+      "closeButton": true,
+      "keyboardOpenAndEscape": true,
+      "focusAndScrollRestored": true,
+      "parentURLPreserved": true,
+      "sharedFilmStatePreserved": true,
+      "noExtraFilmLoaded": true,
+      "internalAtlasLink": "covered at desktop",
+      "errors": []
+    }
+  ]
+}

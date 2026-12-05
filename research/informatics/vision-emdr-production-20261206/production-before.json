@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/informatics/research/learning/?embedded=1",
+    "status": 200,
+    "sha256": "67a91c37b456f1ad91f4bdc7c7a8ab6147d5e7d39a106e6fc271d2f1acf7ac42",
+    "bytes": 8951
+  },
+  {
+    "path": "/informatics/library-data/learning/index.json",
+    "status": 200,
+    "sha256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3",
+    "bytes": 899
+  },
+  {
+    "path": "/informatics/exports/manifest.json",
+    "status": 200,
+    "sha256": "ee7728d9c7df5385f888e16e2581aa4c3ab6269fd8f7734bfaf8dcc385f96ebc",
+    "bytes": 2403329
+  },
+  {
+    "path": "/informatics/research/learning/subaudible-mantra/",
+    "status": 404,
+    "sha256": "cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264",
+    "bytes": 355
+  },
+  {
+    "path": "/informatics/library-data/learning/subaudible-mantra.json",
+    "status": 404,
+    "sha256": "cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264",
+    "bytes": 355
+  }
+]

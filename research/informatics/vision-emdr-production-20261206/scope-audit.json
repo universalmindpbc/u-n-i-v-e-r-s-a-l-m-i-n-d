@@ -1,0 +1,33 @@
+{
+  "approvedCommit": "bb30a2488ac696acacd84d4a580905a237c6688e",
+  "productionBaseline": "1836c0cfca52f7bd0a713a38259caea7522a61c9",
+  "preservedStagingCommit": "7ee9d065bd9f026db7426f58bdf35ed6207cb646",
+  "uploadCount": 3,
+  "uploads": [
+    "Informatics/library-learning.css",
+    "Informatics/library-learning.js",
+    "Informatics/library.html"
+  ],
+  "excludedUnsignedMantraFiles": [
+    "Informatics/.htaccess",
+    "Informatics/exports/manifest-50ccb26e27b0800331158c4bc6804dae77fff3f948bcfa8a12b1d245dd8aa998.json",
+    "Informatics/exports/manifest.json",
+    "Informatics/exports/part-03b5da97f79c2eacd3643f1e4dd61acd5142715479f44dfb62b065ce7336f3a3.bin",
+    "Informatics/exports/part-7e83363f5489cb0ad0cf5dfc81638940875362ed406d8bcc800588e13b81ad84.bin",
+    "Informatics/exports/part-895547589a1ef5a17b92d76a9ea386d9a42fec229d94a541b3fe817f29ff6fcd.bin",
+    "Informatics/exports/part-974bae7615e1b4307c51c6edbb7f7bd09affe181f8472c584728c1b963a2f0fa.bin",
+    "Informatics/exports/part-be205f96ab7f4065f8041b87c853e95ae76238e3177bc6fc8c72681c691ef3e7.bin",
+    "Informatics/exports/part-fe99b293dcb90181c55f74ae91ac6060de6d502e545d96a88311ac68bdcc8dc9.bin",
+    "Informatics/learning-reader.php",
+    "Informatics/library-data/learning/index.json",
+    "Informatics/library-data/learning/subaudible-mantra.csv",
+    "Informatics/library-data/learning/subaudible-mantra.json",
+    "Informatics/llms.txt",
+    "Informatics/read/data.html",
+    "Informatics/research/learning/index.html",
+    "Informatics/research/learning/subaudible-mantra/index.html",
+    "Informatics/research/learning/subaudible-mantra/mantra.css",
+    "Informatics/research/learning/subaudible-mantra/mantra.js"
+  ],
+  "sourceMatchesApprovedBuild": true
+}

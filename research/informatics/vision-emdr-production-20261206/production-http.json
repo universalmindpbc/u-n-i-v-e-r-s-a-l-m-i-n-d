@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "productionAssets": [
+    {
+      "url": "https://universalmind.tv/informatics/library.html?embedded=1",
+      "expectedLearningAssets": true,
+      "serverRenderedResearchPreserved": true,
+      "sha256": "4762c4fd30da5fb56dac9f9e224c6cd5f13cde20c88e25822696698431c73972"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/library-learning.js?v=20261206-emdr-entry-2",
+      "matchesCommittedSource": true,
+      "sha256": "13311bf7286408771a7e9aa68cb0f68cbee53aea39c35f6bd218b6994d1309f4"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/library-learning.css?v=20261206-emdr-entry-2",
+      "matchesCommittedSource": true,
+      "sha256": "c4c68e150b373c580babf6750c9cc2675d187bd954027853974f6a8fefc0577f"
+    }
+  ],
+  "preservedLearningAndMantraState": [
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/?embedded=1",
+      "status": 200,
+      "unchangedFromBeforeRelease": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/library-data/learning/index.json",
+      "status": 200,
+      "unchangedFromBeforeRelease": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/manifest.json",
+      "status": 200,
+      "unchangedFromBeforeRelease": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/subaudible-mantra/",
+      "status": 404,
+      "unchangedFromBeforeRelease": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/library-data/learning/subaudible-mantra.json",
+      "status": 404,
+      "unchangedFromBeforeRelease": true
+    }
+  ],
+  "unsignedMantraModuleNotPublished": true
+}
