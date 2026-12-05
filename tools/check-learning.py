@@ -108,13 +108,41 @@ for record,row in zip(emdr['records'],emdr_rows):
 page=(ROOT/'Informatics/research/learning/emdr/index.html').read_text()
 ids=re.findall(r'\bid="([^"]+)"',page)
 assert len(ids)==len(set(ids))
-assert len(re.findall(r'data-topic="',page))==17
-assert len(re.findall(r'data-gene-panel="',page))==4
-assert 'Conditional recommendation' in page and 'Moderate quality of evidence' in page
+assert page.count('class="trust-card"')==5
+assert page.count('class="pathway-card"')==4
 assert 'one clinician and up to eight participants' in page
 assert 'replace EMDR therapists' in page
 assert not re.search(r'(?:world.s first|among the first)',page,re.I)
 assert 'DOCK2' in page and 'serotonin transporter' in page
 assert 'no Universal Mind molecular results' in emdr['molecularResearch']['status']
 assert 'brain receptor function' in emdr['molecularResearch']['measurement']
-print(json.dumps({'passed':True,'module003Records':93,'topics':17,'therapyPhases':8,'supportPathways':4,'candidateGeneFamilies':4,'csvEquivalent':True}))
+assert 'Animate diagram' not in page
+assert 'The added effect remains uncertain' not in page
+parsed=Cards();parsed.feed(page)
+assert {c['data-study'] for c in parsed.cards}=={s['id'] for s in emdr['studies']}
+assert len(parsed.cards)==8
+expected=[]
+for study in emdr['studies']:
+ assert study['sourceURL'].startswith('https://') and study['methods']
+ for metric in study['metrics']:
+  assert metric['sourceLocation'] and metric['sourceURL']==study['sourceURL']
+  assert len(metric['values'])>=2
+  assert all(math.isfinite(v['value']) and v['value']>=0 for v in metric['values'])
+  if metric['mode'] in ['prepost','between']:
+   a,b=[metric['values'][i]['value'] for i in metric['changeIndices']]
+   delta=round((b-a)/a*100,1)
+   assert metric['percentageChange']==delta
+   assert metric['headline']==f'{delta:.1f}%'.replace('-','−')
+  for value in metric['values']:
+   expected.append([study['id'],metric['label'],metric['mode'],value['label'],str(value['value']),metric['unit'],metric['test'],metric['note'],metric['sourceLocation'],metric['sourceURL']])
+with (D/'learning/emdr-outcomes.csv').open() as f: actual=list(csv.reader(f))[1:]
+assert expected==actual
+studies={s['id']:s for s in emdr['studies']}
+assert [v['value'] for v in studies['pmid-25607833']['metrics'][0]['values']]==[60,56.6,27.7]
+assert [v['value'] for v in studies['pmid-28660669']['metrics'][0]['values']]==[92.5,90.2,52.9]
+assert 'not a 92.5% recovery rate' in studies['pmid-28660669']['methods']
+assert studies['portal-1542d1de36c9']['metrics'][0]['percentageChange']==-64.9
+assert 'pools both groups' in studies['portal-1542d1de36c9']['methods']
+assert [v['value'] for v in studies['emdr-lee-cuijpers-2013']['metrics'][0]['values']]==[0.41,0.74]
+assert 'not a percentage' in studies['emdr-lee-cuijpers-2013']['methods']
+print(json.dumps({'passed':True,'module003Records':93,'researchCharts':len(parsed.cards),'outcomeRows':len(actual),'supportPathways':4,'organisationReferences':5,'csvEquivalent':True}))

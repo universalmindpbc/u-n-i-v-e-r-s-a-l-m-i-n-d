@@ -1,0 +1,44 @@
+[
+  {
+    "width": 1440,
+    "module": "528-hz",
+    "height": 11960,
+    "words": 1633,
+    "studyCards": 12
+  },
+  {
+    "width": 1440,
+    "module": "brain-entrainment",
+    "height": 18589,
+    "words": 2914,
+    "studyCards": 12
+  },
+  {
+    "width": 1440,
+    "module": "emdr",
+    "height": 18124,
+    "words": 2492,
+    "studyCards": 0
+  },
+  {
+    "width": 390,
+    "module": "528-hz",
+    "height": 17697,
+    "words": 1624,
+    "studyCards": 12
+  },
+  {
+    "width": 390,
+    "module": "brain-entrainment",
+    "height": 27955,
+    "words": 2905,
+    "studyCards": 12
+  },
+  {
+    "width": 390,
+    "module": "emdr",
+    "height": 25126,
+    "words": 2481,
+    "studyCards": 0
+  }
+]

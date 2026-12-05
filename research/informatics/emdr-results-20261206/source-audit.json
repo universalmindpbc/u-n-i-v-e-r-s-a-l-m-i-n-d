@@ -1,0 +1,357 @@
+{
+  "reviewedAt": "2026-12-06",
+  "selectedStudies": [
+    {
+      "id": "pmid-25607833",
+      "short": "van den Berg · 2015",
+      "title": "Prolonged exposure vs eye movement desensitization and reprocessing vs waiting list for posttraumatic stress disorder in patients with a psychotic disorder: a randomized clinical trial.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25607833/",
+      "methods": "EMDR, prolonged exposure (PE) and waiting list were compared using blinded assessment. Loss of PTSD diagnosis is the outcome shown; the paper defines full remission separately. The two active therapies performed similarly. Benefits were maintained at six months."
+    },
+    {
+      "id": "pmid-30197612",
+      "short": "Hurley · 2018",
+      "title": "Effective Treatment of Veterans With PTSD: Comparison Between Intensive Daily and Weekly EMDR Approaches.",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full",
+      "methods": "Retrospective evaluation of 30 treatment completers with follow-up data. Intensive treatment ran over ten days; weekly treatment over five to six months. IES-R is a trauma symptom scale. The study compares delivery formats and has no untreated control."
+    },
+    {
+      "id": "pmid-28660669",
+      "short": "de Roos et al. · 2017",
+      "title": "Comparison of eye movement desensitization and reprocessing therapy, cognitive behavioral writing therapy, and wait-list in pediatric posttraumatic stress disorder following single-incident trauma: a multicenter randomized clinical trial.",
+      "sourceURL": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf",
+      "methods": "Participants entered with full or subthreshold PTSD. Table 3 reports those below the full diagnostic threshold among assessed participants: EMDR 37/40, writing therapy 37/41, waiting list 9/17. The 92.5% figure includes participants who began below the full threshold; it is not a 92.5% recovery rate. Both active treatments outperformed waiting list and performed similarly."
+    },
+    {
+      "id": "pmid-29946275",
+      "short": "Yurtsever et al. · 2018",
+      "title": "An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial.",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00493/full",
+      "methods": "G-TEP adapted EMDR for groups. Diagnostic outcomes shown use the MINI assessment: 11/18 in EMDR and 3/29 controls no longer met PTSD criteria immediately after treatment. This is a small trial with unequal analysed groups. The diagnostic result and continuous symptom-scale analyses are separate outcomes."
+    },
+    {
+      "id": "portal-1542d1de36c9",
+      "short": "Farrell et al. · 2023",
+      "title": "Group early intervention eye movement desensitization and reprocessing therapy as a video-conference psychotherapy with frontline/emergency workers in response to the COVID-19 pandemic in the treatment of post-traumatic stress disorder and moral injury-An RCT study.",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full",
+      "methods": "Randomised immediate-versus-delayed treatment study. The displayed trajectory pools both groups after each received EMDR; it describes within-cohort change, not a six-month comparison with untreated controls. Groups had six participants, a clinician and an emotional protection worker. The International Trauma Questionnaire (ITQ) measured trauma symptoms."
+    },
+    {
+      "id": "pmid-40417270",
+      "short": "Yaşar et al. · 2025",
+      "title": "The effectiveness of online Eye Movement Desensitization and Reprocessing 2.0 Group Protocol on post-traumatic stress disorders symptoms, depression, anxiety, and stress in individuals who have experienced a traffic accident: a randomized-controlled study.",
+      "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+      "methods": "Small randomised comparison of online EMDR 2.0 with mhGAP support. One therapist and two co-therapists guided EMDR sessions. Bars show both arms; the headline is change within the EMDR arm. The reported interaction tests whether trajectories differ between arms. This is therapist-led digital treatment."
+    },
+    {
+      "id": "pmid-30186192",
+      "short": "Hase et al. · 2018",
+      "title": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial.",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full",
+      "methods": "All participants received usual inpatient care, including antidepressant treatment. Remission was defined as BDI-II below 9: 7/14 with EMDR plus usual care and 4/16 with usual care alone. The p = 0.02 result refers to adjusted depression scores, not a test of the two remission proportions. This is a small adjunct-treatment trial."
+    },
+    {
+      "id": "emdr-lee-cuijpers-2013",
+      "short": "Lee & Cuijpers · 2013",
+      "title": "A meta-analysis of the contribution of eye movements in processing emotional memories",
+      "sourceURL": "https://doi.org/10.1016/j.jbtep.2012.11.001",
+      "methods": "Clinical studies compared EMDR with and without eye movements. Laboratory studies tested eye movements during distressing-memory recall outside therapy. Cohen’s d is a standardised effect, not a percentage improvement. The two settings are shown separately. This synthesis does not test passive viewing or hexagonal paths."
+    }
+  ],
+  "quantitativeSources": [
+    {
+      "study": "pmid-25607833",
+      "measure": "Loss of PTSD diagnosis",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25607833/",
+      "location": "Abstract · Results",
+      "values": [
+        {
+          "label": "EMDR",
+          "value": 60
+        },
+        {
+          "label": "Prolonged exposure",
+          "value": 56.6
+        },
+        {
+          "label": "Waiting list",
+          "value": 27.7
+        }
+      ],
+      "calculatedPercentageChange": null
+    },
+    {
+      "study": "pmid-30197612",
+      "measure": "Intensive EMDR · after treatment",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full",
+      "location": "Table 1; Tables 3–4",
+      "values": [
+        {
+          "label": "Before",
+          "value": 53.2
+        },
+        {
+          "label": "After treatment",
+          "value": 17.4
+        },
+        {
+          "label": "At one year",
+          "value": 15.6
+        }
+      ],
+      "calculatedPercentageChange": -67.3
+    },
+    {
+      "study": "pmid-30197612",
+      "measure": "Weekly EMDR · after treatment",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full",
+      "location": "Table 1; Tables 5–6",
+      "values": [
+        {
+          "label": "Before",
+          "value": 51.8
+        },
+        {
+          "label": "After treatment",
+          "value": 16.07
+        },
+        {
+          "label": "At one year",
+          "value": 17.73
+        }
+      ],
+      "calculatedPercentageChange": -69.0
+    },
+    {
+      "study": "pmid-28660669",
+      "measure": "Below PTSD diagnostic threshold",
+      "source": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf",
+      "location": "Table 3; Table 2 for symptom effect",
+      "values": [
+        {
+          "label": "EMDR",
+          "value": 92.5
+        },
+        {
+          "label": "Writing therapy",
+          "value": 90.2
+        },
+        {
+          "label": "Waiting list",
+          "value": 52.9
+        }
+      ],
+      "calculatedPercentageChange": null
+    },
+    {
+      "study": "pmid-28660669",
+      "measure": "Therapist contact time",
+      "source": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf",
+      "location": "Results · Treatment",
+      "values": [
+        {
+          "label": "Writing therapy",
+          "value": 227
+        },
+        {
+          "label": "EMDR",
+          "value": 140
+        }
+      ],
+      "calculatedPercentageChange": -38.3
+    },
+    {
+      "study": "pmid-29946275",
+      "measure": "Loss of PTSD diagnosis",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00493/full",
+      "location": "Results; Table 4",
+      "values": [
+        {
+          "label": "Group EMDR",
+          "value": 61.1
+        },
+        {
+          "label": "Control",
+          "value": 10.3
+        }
+      ],
+      "calculatedPercentageChange": null
+    },
+    {
+      "study": "portal-1542d1de36c9",
+      "measure": "Trauma symptoms · six months",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full",
+      "location": "Results · Hypothesis 1 / Figure 3",
+      "values": [
+        {
+          "label": "Before",
+          "value": 36.8
+        },
+        {
+          "label": "After treatment",
+          "value": 21.2
+        },
+        {
+          "label": "At six months",
+          "value": 12.9
+        }
+      ],
+      "calculatedPercentageChange": -64.9
+    },
+    {
+      "study": "portal-1542d1de36c9",
+      "measure": "Session distress · regulation",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full",
+      "location": "Table 4",
+      "values": [
+        {
+          "label": "Before regulation",
+          "value": 5.06
+        },
+        {
+          "label": "After regulation",
+          "value": 2.87
+        }
+      ],
+      "calculatedPercentageChange": -43.3
+    },
+    {
+      "study": "pmid-40417270",
+      "measure": "Trauma symptoms · one month",
+      "source": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+      "location": "Table 2",
+      "values": [
+        {
+          "label": "EMDR · before",
+          "value": 37
+        },
+        {
+          "label": "EMDR · one month",
+          "value": 12.42
+        },
+        {
+          "label": "mhGAP · before",
+          "value": 34.54
+        },
+        {
+          "label": "mhGAP · one month",
+          "value": 21.18
+        }
+      ],
+      "calculatedPercentageChange": -66.4
+    },
+    {
+      "study": "pmid-40417270",
+      "measure": "Anxiety · one month",
+      "source": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+      "location": "Table 2",
+      "values": [
+        {
+          "label": "EMDR · before",
+          "value": 6.14
+        },
+        {
+          "label": "EMDR · one month",
+          "value": 2.42
+        },
+        {
+          "label": "mhGAP · before",
+          "value": 6.18
+        },
+        {
+          "label": "mhGAP · one month",
+          "value": 4.36
+        }
+      ],
+      "calculatedPercentageChange": -60.6
+    },
+    {
+      "study": "pmid-40417270",
+      "measure": "Stress · one month",
+      "source": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+      "location": "Table 2",
+      "values": [
+        {
+          "label": "EMDR · before",
+          "value": 9.14
+        },
+        {
+          "label": "EMDR · one month",
+          "value": 4.42
+        },
+        {
+          "label": "mhGAP · before",
+          "value": 8.54
+        },
+        {
+          "label": "mhGAP · one month",
+          "value": 6.45
+        }
+      ],
+      "calculatedPercentageChange": -51.6
+    },
+    {
+      "study": "pmid-30186192",
+      "measure": "Depression remission",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full",
+      "location": "Abstract; Discussion · remission counts",
+      "values": [
+        {
+          "label": "EMDR + usual care",
+          "value": 50
+        },
+        {
+          "label": "Usual care",
+          "value": 25
+        }
+      ],
+      "calculatedPercentageChange": null
+    },
+    {
+      "study": "pmid-30186192",
+      "measure": "Depression symptom scores",
+      "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full",
+      "location": "Tables 2 and 4",
+      "values": [
+        {
+          "label": "EMDR + care · before",
+          "value": 22.43
+        },
+        {
+          "label": "EMDR + care · after",
+          "value": 12.21
+        },
+        {
+          "label": "Usual care · before",
+          "value": 23.02
+        },
+        {
+          "label": "Usual care · after",
+          "value": 16.59
+        }
+      ],
+      "calculatedPercentageChange": -45.6
+    },
+    {
+      "study": "emdr-lee-cuijpers-2013",
+      "measure": "Added eye-movement effect",
+      "source": "https://doi.org/10.1016/j.jbtep.2012.11.001",
+      "location": "Abstract; Figures 2 and 3",
+      "values": [
+        {
+          "label": "Clinical studies",
+          "value": 0.41
+        },
+        {
+          "label": "Laboratory studies",
+          "value": 0.74
+        }
+      ],
+      "calculatedPercentageChange": null
+    }
+  ],
+  "trustSources": "Official sources verified in the preceding release; links and recommendation scope preserved. WHO and UNHCR use text identifiers; VA and Open Arms official assets retained.",
+  "artwork": "SVG paths and timed construction copied from existing Informatics/index.html Vision Atlas and atlas.css. No clinical superiority claim for geometry.",
+  "scope": "Learning only; full research records and appraisals retained. Eight selected positive analyses, not an exhaustive efficacy synthesis.",
+  "referenceModulesUnchanged": true
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1440,
+    "emdrBefore": 18124,
+    "emdrAfter": 7002,
+    "reductionPercent": 61.4,
+    "reference528": 11960,
+    "referenceBrain": 18589,
+    "visibleWordsBefore": 2492,
+    "visibleWordsAfter": 1210,
+    "shorterThanBothBenchmarks": true
+  },
+  {
+    "width": 390,
+    "emdrBefore": 25126,
+    "emdrAfter": 12207,
+    "reductionPercent": 51.4,
+    "reference528": 17697,
+    "referenceBrain": 27955,
+    "visibleWordsBefore": 2481,
+    "visibleWordsAfter": 1210,
+    "shorterThanBothBenchmarks": true
+  }
+]

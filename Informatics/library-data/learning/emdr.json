@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "universal-learning-emdr/v1",
+  "schemaVersion": "universal-learning-emdr/v2",
   "reviewedAt": "2026-12-06",
   "title": "EMDR · Movement, memory & care",
   "coverage": {
@@ -69,39 +69,31 @@
   "pathways": [
     {
       "id": "reset",
+      "number": "01",
       "title": "Nervous system reset",
-      "label": "Experimental · in-between days",
-      "text": "A somatic visual stimulus combines with brain entrainment and subaudible mantra inside the Universal Mind entertainment experience. The intention is an accessible space to settle and reconnect.",
-      "support": "Self-directed experience",
-      "boundary": "“Reset” names our research intention. This combined intervention and its hexagonal visual path are experimental; they are not established treatments for PTSD. It does not ask people to process traumatic memories alone.",
-      "icon": "reset"
+      "label": "Experimental · self-directed",
+      "text": "Somatic visuals, isochronic brain entrainment and subaudible mantra within electronic music culture. A free resource for the in-between days."
     },
     {
       "id": "live",
-      "title": "Together, with a clinician",
-      "label": "Live · group EMDR",
-      "text": "An audio room brings up to nine people together, including the clinician: one clinician and up to eight participants. Guidance and check-ins happen in real time, with the shared visual experience.",
-      "support": "Clinician present live",
-      "boundary": "The clinician assesses suitability, guides the protocol and determines the support each person needs. Research on remote group protocols informs this pathway; it does not directly validate an audio-only room or this particular platform.",
-      "icon": "group"
+      "number": "02",
+      "title": "Live group EMDR",
+      "label": "A clinician, with you",
+      "text": "An audio room for nine people: one clinician and up to eight participants, with live guidance and shared visuals."
     },
     {
       "id": "recorded",
-      "title": "A familiar guiding voice",
-      "label": "Prerecorded · guided experience",
-      "text": "A prerecorded therapist accompanies the somatic visual stimulus. People can return to the guidance in their own time, within the music and visual environment.",
-      "support": "Recorded therapist guidance",
-      "boundary": "The therapist is not present live and cannot assess or respond in the moment. A recording is a distinct form of support, with a smaller and less direct evidence base than clinician-led EMDR.",
-      "icon": "recording"
+      "number": "03",
+      "title": "Guided, in your own time",
+      "label": "Prerecorded therapist",
+      "text": "A recorded therapist accompanies the somatic visual experience. Guidance is available on demand; the therapist is not present live."
     },
     {
       "id": "referral",
-      "title": "A pathway to personal care",
+      "number": "04",
+      "title": "Personal clinical care",
       "label": "Referral · Australia & worldwide",
-      "text": "For acute needs or individual trauma work, Universal Mind connects people with EMDR clinicians and professional resources in Australia and internationally.",
-      "support": "Individual professional assessment",
-      "boundary": "Universal Mind supports EMDR therapists and offers a route into their care. For an immediate emergency, contact local emergency services; a directory or entertainment session is not urgent care.",
-      "icon": "referral"
+      "text": "Direct pathways to EMDR clinicians and professional resources for individual trauma work and acute needs."
     }
   ],
   "topics": [
@@ -1570,6 +1562,514 @@
     ],
     "primaryTarget": "OXTR",
     "measurement": "Paired blood gene expression; final assays and timing require laboratory agreement. Blood expression does not establish brain receptor function.",
-    "scope": "Ambition includes visual-only and other pathways; the current combined-experience comparison cannot isolate each component."
-  }
+    "scope": "Ambition includes visual-only and other pathways; the current combined-experience comparison cannot isolate each component.",
+    "summary": "A novel programme exploring connected gene families across EMDR and visual-only experiences: learning and memory, mood, stress, inflammation and immunity."
+  },
+  "studies": [
+    {
+      "id": "pmid-25607833",
+      "short": "van den Berg · 2015",
+      "type": "Randomised trial",
+      "headline": "Trauma treatment, even with complex needs.",
+      "explanation": "EMDR helped adults living with both PTSD and a psychotic disorder move below the PTSD diagnostic threshold.",
+      "population": "155 adults · three trial arms",
+      "duration": "8 weekly sessions",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25607833/",
+      "methods": "EMDR, prolonged exposure (PE) and waiting list were compared using blinded assessment. Loss of PTSD diagnosis is the outcome shown; the paper defines full remission separately. The two active therapies performed similarly. Benefits were maintained at six months.",
+      "metrics": [
+        {
+          "label": "Loss of PTSD diagnosis",
+          "unit": "%",
+          "values": [
+            {
+              "label": "EMDR",
+              "value": 60
+            },
+            {
+              "label": "Prolonged exposure",
+              "value": 56.6
+            },
+            {
+              "label": "Waiting list",
+              "value": 27.7
+            }
+          ],
+          "headline": "60%",
+          "caption": "no longer met PTSD criteria after EMDR",
+          "test": "EMDR vs waiting list: OR 3.92 · p < 0.001",
+          "note": "32.3 percentage points above waiting list.",
+          "sourceLocation": "Abstract · Results",
+          "mode": "reported",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25607833/"
+        }
+      ],
+      "title": "Prolonged exposure vs eye movement desensitization and reprocessing vs waiting list for posttraumatic stress disorder in patients with a psychotic disorder: a randomized clinical trial."
+    },
+    {
+      "id": "pmid-30197612",
+      "short": "Hurley · 2018",
+      "type": "Veteran cohort",
+      "headline": "Improvement that lasted a year.",
+      "explanation": "Veterans receiving intensive or weekly EMDR showed substantial reductions in trauma symptom scores, maintained at follow-up.",
+      "population": "30 veterans · 15 per format",
+      "duration": "18–20 sessions · 1-year follow-up",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full",
+      "methods": "Retrospective evaluation of 30 treatment completers with follow-up data. Intensive treatment ran over ten days; weekly treatment over five to six months. IES-R is a trauma symptom scale. The study compares delivery formats and has no untreated control.",
+      "metrics": [
+        {
+          "label": "Intensive EMDR · after treatment",
+          "unit": "IES-R",
+          "values": [
+            {
+              "label": "Before",
+              "value": 53.2
+            },
+            {
+              "label": "After treatment",
+              "value": 17.4
+            },
+            {
+              "label": "At one year",
+              "value": 15.6
+            }
+          ],
+          "headline": "−67.3%",
+          "caption": "change in mean trauma symptom score after treatment",
+          "test": "Before vs after: p < 0.001",
+          "note": "Intensive group · n = 15 · lower scores reflect fewer symptoms.",
+          "sourceLocation": "Table 1; Tables 3–4",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -67.3,
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full"
+        },
+        {
+          "label": "Weekly EMDR · after treatment",
+          "unit": "IES-R",
+          "values": [
+            {
+              "label": "Before",
+              "value": 51.8
+            },
+            {
+              "label": "After treatment",
+              "value": 16.07
+            },
+            {
+              "label": "At one year",
+              "value": 17.73
+            }
+          ],
+          "headline": "−69.0%",
+          "caption": "change in mean trauma symptom score after treatment",
+          "test": "Before vs after: p < 0.001",
+          "note": "Weekly group · n = 15 · lower scores reflect fewer symptoms.",
+          "sourceLocation": "Table 1; Tables 5–6",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -69.0,
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01458/full"
+        }
+      ],
+      "title": "Effective Treatment of Veterans With PTSD: Comparison Between Intensive Daily and Weekly EMDR Approaches."
+    },
+    {
+      "id": "pmid-28660669",
+      "short": "de Roos et al. · 2017",
+      "type": "Randomised trial",
+      "headline": "Helping young people move forward.",
+      "explanation": "Brief EMDR and cognitive behavioural writing therapy produced large improvements after single-event trauma.",
+      "population": "103 young people · ages 8–18",
+      "duration": "Up to 6 sessions · 12-month follow-up",
+      "sourceURL": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf",
+      "methods": "Participants entered with full or subthreshold PTSD. Table 3 reports those below the full diagnostic threshold among assessed participants: EMDR 37/40, writing therapy 37/41, waiting list 9/17. The 92.5% figure includes participants who began below the full threshold; it is not a 92.5% recovery rate. Both active treatments outperformed waiting list and performed similarly.",
+      "metrics": [
+        {
+          "label": "Below PTSD diagnostic threshold",
+          "unit": "%",
+          "values": [
+            {
+              "label": "EMDR",
+              "value": 92.5
+            },
+            {
+              "label": "Writing therapy",
+              "value": 90.2
+            },
+            {
+              "label": "Waiting list",
+              "value": 52.9
+            }
+          ],
+          "headline": "92.5%",
+          "caption": "below the full PTSD threshold after EMDR",
+          "test": "EMDR symptom effect vs waiting list: d = 1.27 · p < 0.001",
+          "note": "Full or subthreshold PTSD at entry · 40 assessed in the EMDR arm.",
+          "sourceLocation": "Table 3; Table 2 for symptom effect",
+          "mode": "reported",
+          "sourceURL": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf"
+        },
+        {
+          "label": "Therapist contact time",
+          "unit": "minutes",
+          "values": [
+            {
+              "label": "Writing therapy",
+              "value": 227
+            },
+            {
+              "label": "EMDR",
+              "value": 140
+            }
+          ],
+          "headline": "−38.3%",
+          "caption": "less therapist contact time than writing therapy",
+          "test": "p < 0.001",
+          "note": "Both therapies achieved similar clinical outcomes.",
+          "sourceLocation": "Results · Treatment",
+          "mode": "between",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -38.3,
+          "sourceURL": "https://pure.uva.nl/ws/files/22086935/Roos_et_al_2017_Journal_of_Child_Psychology_and_Psychiatry.pdf"
+        }
+      ],
+      "title": "Comparison of eye movement desensitization and reprocessing therapy, cognitive behavioral writing therapy, and wait-list in pediatric posttraumatic stress disorder following single-incident trauma: a multicenter randomized clinical trial."
+    },
+    {
+      "id": "pmid-29946275",
+      "short": "Yurtsever et al. · 2018",
+      "type": "Randomised group trial",
+      "headline": "Shared care after displacement.",
+      "explanation": "A group EMDR programme helped Syrian refugees move beyond the PTSD diagnostic threshold.",
+      "population": "47 analysed · 18 EMDR / 29 control",
+      "duration": "Two group sessions · 4-week follow-up",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00493/full",
+      "methods": "G-TEP adapted EMDR for groups. Diagnostic outcomes shown use the MINI assessment: 11/18 in EMDR and 3/29 controls no longer met PTSD criteria immediately after treatment. This is a small trial with unequal analysed groups. The diagnostic result and continuous symptom-scale analyses are separate outcomes.",
+      "metrics": [
+        {
+          "label": "Loss of PTSD diagnosis",
+          "unit": "%",
+          "values": [
+            {
+              "label": "Group EMDR",
+              "value": 61.1
+            },
+            {
+              "label": "Control",
+              "value": 10.3
+            }
+          ],
+          "headline": "61.1%",
+          "caption": "no longer met PTSD criteria after group EMDR",
+          "test": "50.8 percentage-point difference at post-treatment",
+          "note": "The EMDR proportion remained 61.1% at four weeks.",
+          "sourceLocation": "Results; Table 4",
+          "mode": "reported",
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00493/full"
+        }
+      ],
+      "title": "An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial."
+    },
+    {
+      "id": "portal-1542d1de36c9",
+      "short": "Farrell et al. · 2023",
+      "type": "Remote group trial",
+      "headline": "Connection across distance.",
+      "explanation": "Clinician-led video groups brought sustained reductions in trauma symptoms to frontline and emergency workers.",
+      "population": "85 completers · immediate / delayed groups",
+      "duration": "Four 2-hour sessions · 6-month follow-up",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full",
+      "methods": "Randomised immediate-versus-delayed treatment study. The displayed trajectory pools both groups after each received EMDR; it describes within-cohort change, not a six-month comparison with untreated controls. Groups had six participants, a clinician and an emotional protection worker. The International Trauma Questionnaire (ITQ) measured trauma symptoms.",
+      "metrics": [
+        {
+          "label": "Trauma symptoms · six months",
+          "unit": "ITQ",
+          "values": [
+            {
+              "label": "Before",
+              "value": 36.8
+            },
+            {
+              "label": "After treatment",
+              "value": 21.2
+            },
+            {
+              "label": "At six months",
+              "value": 12.9
+            }
+          ],
+          "headline": "−64.9%",
+          "caption": "change in mean trauma symptom score at six months",
+          "test": "Before vs six months: p < 0.001",
+          "note": "Both groups after treatment · n = 85.",
+          "sourceLocation": "Results · Hypothesis 1 / Figure 3",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            2
+          ],
+          "percentageChange": -64.9,
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full"
+        },
+        {
+          "label": "Session distress · regulation",
+          "unit": "SUD / 10",
+          "values": [
+            {
+              "label": "Before regulation",
+              "value": 5.06
+            },
+            {
+              "label": "After regulation",
+              "value": 2.87
+            }
+          ],
+          "headline": "−43.3%",
+          "caption": "change in mean distress during the regulation stage",
+          "test": "Overall regulation effect: η² = 0.189 · p < 0.001",
+          "note": "Immediate-treatment group; repeated session ratings within guided therapy.",
+          "sourceLocation": "Table 4",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -43.3,
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full"
+        }
+      ],
+      "title": "Group early intervention eye movement desensitization and reprocessing therapy as a video-conference psychotherapy with frontline/emergency workers in response to the COVID-19 pandemic in the treatment of post-traumatic stress disorder and moral injury-An RCT study."
+    },
+    {
+      "id": "pmid-40417270",
+      "short": "Yaşar et al. · 2025",
+      "type": "Online group trial",
+      "headline": "Digital delivery. Clinical support.",
+      "explanation": "Online EMDR 2.0 reduced trauma symptoms, anxiety and stress after traffic accidents.",
+      "population": "25 analysed · 14 EMDR / 11 mhGAP",
+      "duration": "Three sessions · 1-month follow-up",
+      "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+      "methods": "Small randomised comparison of online EMDR 2.0 with mhGAP support. One therapist and two co-therapists guided EMDR sessions. Bars show both arms; the headline is change within the EMDR arm. The reported interaction tests whether trajectories differ between arms. This is therapist-led digital treatment.",
+      "metrics": [
+        {
+          "label": "Trauma symptoms · one month",
+          "unit": "IES-R",
+          "values": [
+            {
+              "label": "EMDR · before",
+              "value": 37
+            },
+            {
+              "label": "EMDR · one month",
+              "value": 12.42
+            },
+            {
+              "label": "mhGAP · before",
+              "value": 34.54
+            },
+            {
+              "label": "mhGAP · one month",
+              "value": 21.18
+            }
+          ],
+          "headline": "−66.4%",
+          "caption": "change in mean trauma symptom score in the EMDR arm",
+          "test": "Group × time: p = 0.003 · η² = 0.223",
+          "note": "Lower IES-R scores reflect fewer trauma symptoms.",
+          "sourceLocation": "Table 2",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -66.4,
+          "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full"
+        },
+        {
+          "label": "Anxiety · one month",
+          "unit": "DASS-21",
+          "values": [
+            {
+              "label": "EMDR · before",
+              "value": 6.14
+            },
+            {
+              "label": "EMDR · one month",
+              "value": 2.42
+            },
+            {
+              "label": "mhGAP · before",
+              "value": 6.18
+            },
+            {
+              "label": "mhGAP · one month",
+              "value": 4.36
+            }
+          ],
+          "headline": "−60.6%",
+          "caption": "change in mean anxiety score in the EMDR arm",
+          "test": "Group × time: p = 0.037 · η² = 0.136",
+          "note": "DASS-21 anxiety subscale; reported raw scores.",
+          "sourceLocation": "Table 2",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -60.6,
+          "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full"
+        },
+        {
+          "label": "Stress · one month",
+          "unit": "DASS-21",
+          "values": [
+            {
+              "label": "EMDR · before",
+              "value": 9.14
+            },
+            {
+              "label": "EMDR · one month",
+              "value": 4.42
+            },
+            {
+              "label": "mhGAP · before",
+              "value": 8.54
+            },
+            {
+              "label": "mhGAP · one month",
+              "value": 6.45
+            }
+          ],
+          "headline": "−51.6%",
+          "caption": "change in mean stress score in the EMDR arm",
+          "test": "Group × time: p = 0.035 · η² = 0.140",
+          "note": "DASS-21 stress subscale; reported raw scores.",
+          "sourceLocation": "Table 2",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -51.6,
+          "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full"
+        }
+      ],
+      "title": "The effectiveness of online Eye Movement Desensitization and Reprocessing 2.0 Group Protocol on post-traumatic stress disorders symptoms, depression, anxiety, and stress in individuals who have experienced a traffic accident: a randomized-controlled study."
+    },
+    {
+      "id": "pmid-30186192",
+      "short": "Hase et al. · 2018",
+      "type": "Randomised adjunct trial",
+      "headline": "Extending the research to depression.",
+      "explanation": "Adding EMDR to usual inpatient care improved depression scores and increased the observed proportion reaching remission.",
+      "population": "30 inpatients · 14 EMDR / 16 usual care",
+      "duration": "EMDR alongside usual treatment",
+      "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full",
+      "methods": "All participants received usual inpatient care, including antidepressant treatment. Remission was defined as BDI-II below 9: 7/14 with EMDR plus usual care and 4/16 with usual care alone. The p = 0.02 result refers to adjusted depression scores, not a test of the two remission proportions. This is a small adjunct-treatment trial.",
+      "metrics": [
+        {
+          "label": "Depression remission",
+          "unit": "%",
+          "values": [
+            {
+              "label": "EMDR + usual care",
+              "value": 50
+            },
+            {
+              "label": "Usual care",
+              "value": 25
+            }
+          ],
+          "headline": "50%",
+          "caption": "reached the study’s depression remission threshold",
+          "test": "7 of 14 with EMDR + usual care · 4 of 16 with usual care",
+          "note": "25 percentage-point difference · end of treatment.",
+          "sourceLocation": "Abstract; Discussion · remission counts",
+          "mode": "reported",
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full"
+        },
+        {
+          "label": "Depression symptom scores",
+          "unit": "BDI-II",
+          "values": [
+            {
+              "label": "EMDR + care · before",
+              "value": 22.43
+            },
+            {
+              "label": "EMDR + care · after",
+              "value": 12.21
+            },
+            {
+              "label": "Usual care · before",
+              "value": 23.02
+            },
+            {
+              "label": "Usual care · after",
+              "value": 16.59
+            }
+          ],
+          "headline": "−45.6%",
+          "caption": "change in mean depression score with EMDR + care",
+          "test": "Adjusted between-group depression score: p = 0.02",
+          "note": "Before–after percentage calculated from the unadjusted means.",
+          "sourceLocation": "Tables 2 and 4",
+          "mode": "prepost",
+          "changeIndices": [
+            0,
+            1
+          ],
+          "percentageChange": -45.6,
+          "sourceURL": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01384/full"
+        }
+      ],
+      "title": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial."
+    },
+    {
+      "id": "emdr-lee-cuijpers-2013",
+      "short": "Lee & Cuijpers · 2013",
+      "type": "Component meta-analysis",
+      "headline": "What eye movements add.",
+      "explanation": "A synthesis of clinical and laboratory studies found an added benefit from eye movements while recalling distressing memories.",
+      "population": "26 comparisons · 849 participants",
+      "duration": "15 clinical + 11 laboratory comparisons",
+      "sourceURL": "https://doi.org/10.1016/j.jbtep.2012.11.001",
+      "methods": "Clinical studies compared EMDR with and without eye movements. Laboratory studies tested eye movements during distressing-memory recall outside therapy. Cohen’s d is a standardised effect, not a percentage improvement. The two settings are shown separately. This synthesis does not test passive viewing or hexagonal paths.",
+      "metrics": [
+        {
+          "label": "Added eye-movement effect",
+          "unit": "Cohen’s d",
+          "values": [
+            {
+              "label": "Clinical studies",
+              "value": 0.41
+            },
+            {
+              "label": "Laboratory studies",
+              "value": 0.74
+            }
+          ],
+          "headline": "d = 0.41",
+          "caption": "added effect in clinical EMDR comparisons",
+          "test": "Clinical 95% CI 0.13–0.70 · laboratory 0.57–0.91",
+          "note": "Positive values favour the eye-movement condition.",
+          "sourceLocation": "Abstract; Figures 2 and 3",
+          "mode": "reported",
+          "sourceURL": "https://doi.org/10.1016/j.jbtep.2012.11.001"
+        }
+      ],
+      "title": "A meta-analysis of the contribution of eye movements in processing emotional memories"
+    }
+  ],
+  "selection": "Eight selected outcome studies and syntheses. The full 93-record repository includes other results, reviews, guidance and mechanistic research; this is not an exhaustive synthesis or a ranking by effect size.",
+  "calculations": "Percentage score change = (later mean − earlier mean) / earlier mean × 100. Diagnostic percentages describe people at the named assessment. Percentage-point differences subtract two percentages. Cohen’s d is a standardised effect, not a percentage."
 }

@@ -1,0 +1,53 @@
+{
+  "mode": "local candidate on staging origin",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "height": 7002,
+      "words": 1210,
+      "viewport": 1440,
+      "charts": 8,
+      "metrics": 14,
+      "barValuesAndWidths": true,
+      "fourPathways": true,
+      "fiveTrustSources": true,
+      "threeMovementModes": true,
+      "reducedMotion": true,
+      "threeBackgrounds": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 12207,
+      "words": 1210,
+      "viewport": 390,
+      "charts": 8,
+      "metrics": 14,
+      "barValuesAndWidths": true,
+      "fourPathways": true,
+      "fiveTrustSources": true,
+      "threeMovementModes": true,
+      "reducedMotion": true,
+      "threeBackgrounds": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 13544,
+      "words": 1210,
+      "viewport": 320,
+      "charts": 8,
+      "metrics": 14,
+      "barValuesAndWidths": true,
+      "fourPathways": true,
+      "fiveTrustSources": true,
+      "threeMovementModes": true,
+      "reducedMotion": true,
+      "threeBackgrounds": true,
+      "errors": []
+    }
+  ],
+  "passed": true
+}
