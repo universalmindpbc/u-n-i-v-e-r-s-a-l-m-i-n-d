@@ -30,19 +30,19 @@ assert 'physicalAcoustics' not in m
 assert m['microdroplets']['streamId']=='485d250a2fcba20e8eb31bbe3b358221'
 assert 'code 133' in m['microdroplets']['stimulus']
 lib=json.loads((D/'learning/index.json').read_text())
-assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment']
-assert lib['planned'][0]['id']=='003'
+assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment','emdr']
+assert lib['planned'][0]['id']=='004'
 with (D/'learning/528-hz.csv').open() as f:
  rows=list(csv.DictReader(f))
 assert len(rows)==sum(len(met['values']) for s in m['studies'] for met in s.get('metrics',[]))
-for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html']:
+for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html','emdr/index.html']:
  text=(ROOT/'Informatics/research/learning'/rel).read_text()
  assert 'universal / informatics' not in text.lower()
  assert text.count('class="brand-flower"')==2
  assert 'data-reading-background="white"' in text
  assert len(re.findall('rel="canonical"',text))==1
  assert not re.search(r'\b(?:should|could|would|shouldn.t|couldn.t|wouldn.t)\b',text,re.I)
-print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':2}))
+print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':3}))
 
 module_html=(ROOT/"Informatics/research/learning/528-hz/index.html").read_text()
 delivery=module_html.split('id="delivery"')[1].split("</section>")[0]
@@ -84,10 +84,37 @@ class Cards(HTMLParser):
  def __init__(self):super().__init__();self.cards=[]
  def handle_starttag(self,tag,attrs):
   attrs=dict(attrs)
-  if tag=='article' and attrs.get('class')=='be-card':self.cards.append(attrs)
+  if tag=='article' and 'study-card' in attrs.get('class','').split():self.cards.append(attrs)
 parsed=Cards();parsed.feed((ROOT/'Informatics/research/learning/brain-entrainment/index.html').read_text())
-assert len(parsed.cards)==50 and sum('hidden' not in c for c in parsed.cards)==4
+expected_cards=set(brain['featuredStudies'])|{s['id'] for s in brain['schumannStudies']}
+assert {c['data-study'] for c in parsed.cards}==expected_cards
 with (D/'learning/brain-entrainment.csv').open() as f: brainrows=list(csv.DictReader(f))
-assert len(brainrows)==sum(len(metric['values']) for s in brain['studies'] for metric in s['metrics'])
+assert len(brainrows)==sum(len(metric['values']) for s in brain['studies']+brain['schumannStudies']+brain.get('comparisonStudies',[]) for metric in s['metrics'])
 assert sum(brain['sourceCoverage'][k] for k in ['fullText','abstract','recordOnly'])==50
-print(json.dumps({'passed':True,'module002Records':50,'initialVisibleCards':4,'numericalComparisons':sum(len(s['metrics']) for s in brain['studies']),'outcomeRows':len(brainrows)}))
+print(json.dumps({'passed':True,'module002Records':50,'teachingCards':len(parsed.cards),'numericalComparisons':sum(len(s['metrics']) for s in brain['studies']),'outcomeRows':len(brainrows)}))
+
+# Learning 003 covers the entire vision register without describing it as 93 trials.
+emdr=json.loads((D/'learning/emdr.json').read_text())
+edition=json.loads((D/'vision-edition.json').read_text())
+expected_ids={p['recordId'] for ch in edition['chapters'] for t in ch['topics'] for p in t['papers']}
+assert {r['id'] for r in emdr['records']}==expected_ids
+assert len(emdr['records'])==93 and len(emdr['topics'])==17
+assert len(emdr['phases'])==8 and len(emdr['pathways'])==4
+with (D/'learning/emdr.csv').open() as f: emdr_rows=list(csv.DictReader(f))
+assert len(emdr_rows)==93
+for record,row in zip(emdr['records'],emdr_rows):
+ assert row['record_id']==record['id'] and row['title']==record['title']
+ assert row['source_url']==record['url'] and row['topics']=='; '.join(record['topics'])
+page=(ROOT/'Informatics/research/learning/emdr/index.html').read_text()
+ids=re.findall(r'\bid="([^"]+)"',page)
+assert len(ids)==len(set(ids))
+assert len(re.findall(r'data-topic="',page))==17
+assert len(re.findall(r'data-gene-panel="',page))==4
+assert 'Conditional recommendation' in page and 'Moderate quality of evidence' in page
+assert 'one clinician and up to eight participants' in page
+assert 'replace EMDR therapists' in page
+assert not re.search(r'(?:world.s first|among the first)',page,re.I)
+assert 'DOCK2' in page and 'serotonin transporter' in page
+assert 'no Universal Mind molecular results' in emdr['molecularResearch']['status']
+assert 'brain receptor function' in emdr['molecularResearch']['measurement']
+print(json.dumps({'passed':True,'module003Records':93,'topics':17,'therapyPhases':8,'supportPathways':4,'candidateGeneFamilies':4,'csvEquivalent':True}))

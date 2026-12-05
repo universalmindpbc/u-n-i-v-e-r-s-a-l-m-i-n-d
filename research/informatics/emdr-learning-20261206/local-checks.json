@@ -1,0 +1,59 @@
+[
+  {
+    "command": [
+      "python3",
+      "tools/check-learning.py"
+    ],
+    "exitCode": 0,
+    "output": "{\"passed\": true, \"module001Publications\": 12, \"module001QuantitativeRows\": 41, \"provenanceBoundaries\": true, \"brandMatchesExisting\": true, \"availableModules\": 3}\n{\"passed\": true, \"module002Records\": 50, \"teachingCards\": 12, \"numericalComparisons\": 39, \"outcomeRows\": 93}\n{\"passed\": true, \"module003Records\": 93, \"topics\": 17, \"therapyPhases\": 8, \"supportPathways\": 4, \"candidateGeneFamilies\": 4, \"csvEquivalent\": true}",
+    "error": ""
+  },
+  {
+    "command": [
+      "node",
+      "tools/check-portal-navigation.mjs"
+    ],
+    "exitCode": 0,
+    "output": "{\"passed\":true,\"legacyRoutes\":14,\"chapterChecks\":29,\"orderedMaps\":3,\"retainedParentHistory\":true}",
+    "error": ""
+  },
+  {
+    "command": [
+      "python3",
+      "tools/check-informatics-discovery.py"
+    ],
+    "exitCode": 0,
+    "output": "{\"passed\": true, \"robotDecisions\": 270, \"HTMLPages\": 2685, \"localLinks\": 36625, \"publicationRecords\": 1621, \"atlasRecords\": 1001, \"experimentRecords\": 2, \"sourceFilesMatched\": 18}",
+    "error": ""
+  },
+  {
+    "command": [
+      "python3",
+      "tools/export-informatics.py",
+      "--check"
+    ],
+    "exitCode": 0,
+    "output": "{\"passed\": true, \"sources\": 1212, \"version\": \"778758f0c4a61a938a1cb450d86d4648f7d8a03c02065885f72756f8f73430c5\"}",
+    "error": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "Informatics/research/learning/emdr/emdr.js"
+    ],
+    "exitCode": 0,
+    "output": "",
+    "error": ""
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exitCode": 0,
+    "output": "",
+    "error": ""
+  }
+]

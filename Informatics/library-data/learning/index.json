@@ -18,13 +18,18 @@
       "publications": 50,
       "url": "/informatics/research/learning/brain-entrainment/",
       "status": "available"
+    },
+    {
+      "id": "003",
+      "slug": "emdr",
+      "title": "EMDR",
+      "subtitle": "Movement, memory & care.",
+      "records": 93,
+      "url": "/informatics/research/learning/emdr/",
+      "status": "available"
     }
   ],
   "planned": [
-    {
-      "id": "003",
-      "title": "EMDR"
-    },
     {
       "id": "004",
       "title": "Subaudible mantra"

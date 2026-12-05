@@ -1,0 +1,86 @@
+{
+  "reviewedAt": "2026-12-06",
+  "baseline": "4a49dfbee69c8b62443e5befbdb11830269ae5e6",
+  "scope": "New Universal Learning 003, preserving the existing 001 and 002 pages and shared shell.",
+  "coverage": {
+    "records": 93,
+    "topics": 17,
+    "source": "Informatics/library-data/vision-edition.json",
+    "note": "Deduplicated repository inventory, not 93 clinical trials or a fresh full-text appraisal."
+  },
+  "teachingClaims": [
+    {
+      "claim": "Individual EMDR for PTSD",
+      "source": "https://www.healthquality.va.gov/guidelines/MH/ptsd/PTSD-in-Annals-2024.pdf",
+      "finding": "Strong recommendation 8; CPT, EMDR and PE together. Quotation is 21 words."
+    },
+    {
+      "claim": "WHO guidance",
+      "source": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-(ptsd)--psychological-interventions---adults",
+      "finding": "2023 adult recommendation is conditional, moderate evidence."
+    },
+    {
+      "claim": "Humanitarian care",
+      "source": "https://www.unhcr.org/handbooks/ih/mental-health/mental-health",
+      "finding": "Recognises EMDR with other evidence-based refugee interventions; no claim of UN endorsement of Universal Mind."
+    },
+    {
+      "claim": "Australian veterans care",
+      "source": "https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf",
+      "finding": "The effectiveness quotation refers to the listed trauma-focused therapies together."
+    },
+    {
+      "claim": "Australian PTSD guideline",
+      "source": "https://www.phoenixaustralia.org/wp-content/uploads/2022/09/Treatment-Recommendations-for-Adults.pdf",
+      "finding": "Strong adult EMDR recommendation."
+    },
+    {
+      "claim": "Penicillin and clean water comparison",
+      "source": "https://irp.cdn-website.com/4e731c31/files/uploaded/2017%20Fellowship%20report%20Jenny%20DWYER%20and%20Sue%20Anne%20HUNTER%20%282019%29%20VIC.pdf",
+      "finding": "Repository wording retained; 22 words. Fellowship report p12 note28 traces comparison to a 2014 Rolf Carriere keynote. Original speech not independently transcribed; framed as personal perspective."
+    },
+    {
+      "claim": "Autonomic physiology",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18314305/",
+        "https://www.sciencedirect.com/science/article/pii/S0887618510001507",
+        "https://pubmed.ncbi.nlm.nih.gov/40706348/"
+      ],
+      "finding": "Memory engagement present. Preliminary cardiac changes do not isolate passive visual relaxation. The 2025 N91 component RCT found no added eye-movement effect on the main stress-reactivity comparison."
+    },
+    {
+      "claim": "Visual geometry",
+      "sources": [
+        "https://www.nature.com/articles/eye1998142",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3196663/",
+        "https://www.nature.com/articles/s41593-017-0050-8"
+      ],
+      "finding": "Distinguishes retinal observation, cortical orientation model, and population fMRI. No clinical superiority claim for hexagonal EMDR."
+    },
+    {
+      "claim": "Novel molecular programme",
+      "sources": [
+        "https://spj.science.org/doi/10.1891/EMDR-2023-0019",
+        "https://doi.org/10.1080/20008066.2024.2314913"
+      ],
+      "finding": "Existing molecular research acknowledged. Pioneering/novel describes the proposed programme, with no global priority assertion. Blood gene expression is distinct from brain receptor function or clinical benefit."
+    }
+  ],
+  "userBrief": {
+    "privatePDF": "v7.77 briefing, pages 2 and 4 inspected; private document is not published",
+    "musicJourney": "Compact illustrative flow; no song lyrics reproduced. Aphex Twin transition described from Ben\u2019s brief. The current opening prompt is scripted, so the module says guided introduction rather than promising live GPT interaction.",
+    "pathways": "Three experiences plus professional referral. Nine total in a live room includes one clinician and up to eight participants. No replacement of EMDR therapists.",
+    "geneCorrections": "DOCK2 distinguished from DOC2. SLC6A4 is a transporter; CD38 is an enzyme. Specific GRIN subunit assay selection remains open."
+  },
+  "assets": {
+    "marks": "VA and Open Arms downloaded from official websites. WHO and UNHCR use text nameplates.",
+    "whoPolicy": "https://www.who.int/about/policies/publishing/logo",
+    "relationship": "No institutional partnership or endorsement of Universal Mind implied."
+  },
+  "implementation": "Reuses the existing Learning shell, background controls and PHP reader. New diagrams are silent, stationary initially and optional; animation stops after 12 seconds, on leaving view and on hiding the page. No GPT/API feature changes.",
+  "storage": {
+    "partialExportCopyRemovedBytes": 14678840173,
+    "preservation": "Only tracked files from the interrupted task checkout were removed; complete Git objects and original release evidence remain. No chats or logs removed.",
+    "preBuildFreeGiB": 22
+  }
+}

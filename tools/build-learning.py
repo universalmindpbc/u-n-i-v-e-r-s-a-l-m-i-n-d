@@ -71,3 +71,6 @@ print('Built learning library, module 001 and quantitative CSV')
 
 from build_brain_entrainment import build as build_entrainment
 build_entrainment(shell,arrow,wave)
+
+from build_emdr_learning import build as build_emdr
+build_emdr(shell,arrow,wave)

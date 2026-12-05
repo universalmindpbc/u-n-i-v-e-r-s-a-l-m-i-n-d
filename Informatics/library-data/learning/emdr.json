@@ -1,0 +1,1575 @@
+{
+  "schemaVersion": "universal-learning-emdr/v1",
+  "reviewedAt": "2026-12-06",
+  "title": "EMDR · Movement, memory & care",
+  "coverage": {
+    "distinctRepositoryRecords": 93,
+    "topics": 17,
+    "scope": "All records in vision-edition.json; includes guidance, reviews, a search record, mechanistic studies and clinical research. Not a trial count."
+  },
+  "sources": {
+    "va": "https://www.healthquality.va.gov/guidelines/MH/ptsd/PTSD-in-Annals-2024.pdf",
+    "va-patient": "https://www.ptsd.va.gov/understand_tx/emdr.asp",
+    "who": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/conditions-related-to-stress/posttraumatic-stress-disorder-(ptsd)--psychological-interventions---adults",
+    "australia": "https://www.phoenixaustralia.org/wp-content/uploads/2022/09/Treatment-Recommendations-for-Adults.pdf",
+    "open-arms": "https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf",
+    "unhcr": "https://www.unhcr.org/handbooks/ih/mental-health/mental-health",
+    "phases": "https://www.emdria.org/about-emdr-therapy/experiencing-emdr-therapy/",
+    "eyes": "https://www.ncbi.nlm.nih.gov/books/NBK10991/",
+    "working-memory": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4933790/",
+    "sack": "https://pubmed.ncbi.nlm.nih.gov/18314305/",
+    "schubert": "https://www.sciencedirect.com/science/article/pii/S0887618510001507",
+    "stress-rct": "https://pubmed.ncbi.nlm.nih.gov/40706348/",
+    "group": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00493/full",
+    "remote-group": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1129912/full",
+    "online-rct": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1452206/full",
+    "step": "https://spj.science.org/doi/10.1891/EMDR-D-20-00047",
+    "self-help": "https://doi.org/10.1192/bjo.2020.92",
+    "quote-context": "https://irp.cdn-website.com/4e731c31/files/uploaded/2017%20Fellowship%20report%20Jenny%20DWYER%20and%20Sue%20Anne%20HUNTER%20%282019%29%20VIC.pdf",
+    "retina": "https://www.nature.com/articles/eye1998142",
+    "cortex": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3196663/",
+    "space": "https://www.nature.com/articles/s41593-017-0050-8",
+    "australian-directory": "https://emdraa.org/find-an-emdraa-therapist/",
+    "international-directory": "https://www.emdria.org/find-an-emdr-therapist/"
+  },
+  "phases": [
+    {
+      "title": "History & planning",
+      "text": "The clinician learns about the person, their needs and treatment goals, and considers readiness for the work."
+    },
+    {
+      "title": "Preparation",
+      "text": "The therapeutic relationship, an agreed stop signal and ways to regain steadiness create a foundation for processing."
+    },
+    {
+      "title": "Assessment",
+      "text": "Together, clinician and client identify a target memory, related beliefs, emotions and body sensations."
+    },
+    {
+      "title": "Desensitisation",
+      "text": "Brief periods of dual attention are interspersed with check-ins as the clinician follows the person’s response."
+    },
+    {
+      "title": "Installation",
+      "text": "An adaptive belief is strengthened in relation to the memory, as appropriate to the person’s experience."
+    },
+    {
+      "title": "Body scan",
+      "text": "The clinician helps the person notice whether distress remains in the body when the memory is considered."
+    },
+    {
+      "title": "Closure",
+      "text": "Each session ends with attention to steadiness and support between appointments, even when processing is incomplete."
+    },
+    {
+      "title": "Reevaluation",
+      "text": "Later sessions review changes, remaining distress and the next treatment priorities."
+    }
+  ],
+  "pathways": [
+    {
+      "id": "reset",
+      "title": "Nervous system reset",
+      "label": "Experimental · in-between days",
+      "text": "A somatic visual stimulus combines with brain entrainment and subaudible mantra inside the Universal Mind entertainment experience. The intention is an accessible space to settle and reconnect.",
+      "support": "Self-directed experience",
+      "boundary": "“Reset” names our research intention. This combined intervention and its hexagonal visual path are experimental; they are not established treatments for PTSD. It does not ask people to process traumatic memories alone.",
+      "icon": "reset"
+    },
+    {
+      "id": "live",
+      "title": "Together, with a clinician",
+      "label": "Live · group EMDR",
+      "text": "An audio room brings up to nine people together, including the clinician: one clinician and up to eight participants. Guidance and check-ins happen in real time, with the shared visual experience.",
+      "support": "Clinician present live",
+      "boundary": "The clinician assesses suitability, guides the protocol and determines the support each person needs. Research on remote group protocols informs this pathway; it does not directly validate an audio-only room or this particular platform.",
+      "icon": "group"
+    },
+    {
+      "id": "recorded",
+      "title": "A familiar guiding voice",
+      "label": "Prerecorded · guided experience",
+      "text": "A prerecorded therapist accompanies the somatic visual stimulus. People can return to the guidance in their own time, within the music and visual environment.",
+      "support": "Recorded therapist guidance",
+      "boundary": "The therapist is not present live and cannot assess or respond in the moment. A recording is a distinct form of support, with a smaller and less direct evidence base than clinician-led EMDR.",
+      "icon": "recording"
+    },
+    {
+      "id": "referral",
+      "title": "A pathway to personal care",
+      "label": "Referral · Australia & worldwide",
+      "text": "For acute needs or individual trauma work, Universal Mind connects people with EMDR clinicians and professional resources in Australia and internationally.",
+      "support": "Individual professional assessment",
+      "boundary": "Universal Mind supports EMDR therapists and offers a route into their care. For an immediate emergency, contact local emergency services; a directory or entertainment session is not urgent care.",
+      "icon": "referral"
+    }
+  ],
+  "topics": [
+    {
+      "id": "i",
+      "title": "Trauma & mental health",
+      "summary": "The core collection follows PTSD treatment, comparisons with other therapies and research in depression, psychosis and other conditions. Findings in one diagnosis do not automatically transfer to another. It includes reviews, protocols and a literature-search record alongside completed studies.",
+      "chapter": 1,
+      "records": [
+        "pmid-30858808",
+        "pmid-30186192",
+        "pmid-30166975",
+        "pmid-28660669",
+        "pmid-24965797",
+        "pmid-25101684",
+        "pmid-24626074",
+        "pmid-23702050",
+        "pmid-17284128",
+        "pmid-16899965",
+        "src-dc93723ec7c8",
+        "pmid-25607833",
+        "pmid-42773467",
+        "pmid-42880055",
+        "pmid-39731040",
+        "pmid-40769315",
+        "pmid-40716437",
+        "pmid-38227442",
+        "pmid-39758524",
+        "pmid-42518933",
+        "pmid-41655996",
+        "pmid-37882058",
+        "pmid-30711853",
+        "pmid-24880581",
+        "pmid-32892758",
+        "pmid-22322458",
+        "pmid-39916551"
+      ]
+    },
+    {
+      "id": "ii",
+      "title": "Veterans & military personnel",
+      "summary": "Combat-related PTSD, active-duty care, intensive versus weekly treatment and remote delivery are represented. A treatment study and a service guideline answer different questions; their roles remain visible in the source records.",
+      "chapter": 1,
+      "records": [
+        "pmid-30197612",
+        "pmid-26963955",
+        "pmid-18612994",
+        "pmid-9479673",
+        "src-757129132fdc",
+        "portal-7c6d9225444d"
+      ]
+    },
+    {
+      "id": "iii",
+      "title": "Refugees & asylum seekers",
+      "summary": "Trials and field studies examine individual and group treatment after war and displacement. Language, safety, culture and continuing adversity shape how a protocol can be delivered.",
+      "chapter": 1,
+      "records": [
+        "pmid-29946275",
+        "doi-648f6da34833f786",
+        "pmid-27353367",
+        "pmid-25989952",
+        "doi-4e5b48cad9b6436d",
+        "pmid-22893808",
+        "src-688f56d0a555",
+        "pmid-42324567"
+      ]
+    },
+    {
+      "id": "iv",
+      "title": "First Nations children & young people",
+      "summary": "The Australian LINKS work examines trauma-based therapies in out-of-home care, including Aboriginal children and young people. Service evaluations support learning about delivery; they do not isolate an EMDR-only effect or replace culturally responsive care.",
+      "chapter": 1,
+      "records": [
+        "src-3d07e41dbe7a",
+        "doi-37881ae999c094e1"
+      ]
+    },
+    {
+      "id": "children",
+      "title": "Children & adolescents",
+      "summary": "Trials and reviews examine age-adapted therapy after single events, medical experiences and other adversity. Development, caregiver involvement and clinical assessment matter; adult findings are not a universal paediatric prescription.",
+      "chapter": 1,
+      "records": [
+        "pmid-28660669",
+        "pmid-24965797",
+        "pmid-41340540",
+        "pmid-39630422",
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-40243164",
+        "pmid-42703195"
+      ]
+    },
+    {
+      "id": "young-adults",
+      "title": "Young adults",
+      "summary": "This collection includes university students, young women and intensive or remote programmes. Some interventions combine EMDR with other methods, so improvement cannot be attributed to eye movements alone.",
+      "chapter": 1,
+      "records": [
+        "pmid-34512458",
+        "pmid-39835632",
+        "pmid-38032626",
+        "pmid-42411718",
+        "pmid-9479674"
+      ]
+    },
+    {
+      "id": "v",
+      "title": "Australian guidance",
+      "summary": "Phoenix Australia’s recommendations and Open Arms guidance place EMDR within professional PTSD care. These sources describe treatment choices and service context, rather than trials of Universal Mind.",
+      "chapter": 2,
+      "records": [
+        "src-35cb6bd28036",
+        "src-75491f6f55b4"
+      ]
+    },
+    {
+      "id": "vi",
+      "title": "WHO & humanitarian guidance",
+      "summary": "The repository contains the WHO/UNHCR stress-care framework. Current WHO adult PTSD guidance and UNHCR’s integration handbook are linked in the trust section above, with their different roles identified.",
+      "chapter": 2,
+      "records": [
+        "src-4d549c318fe9"
+      ]
+    },
+    {
+      "id": "vii",
+      "title": "US veterans & defence guidance",
+      "summary": "The VA/DoD guideline recommends individual, manualised EMDR among the trauma-focused treatments for PTSD. Patient information explains what a session can involve.",
+      "chapter": 2,
+      "records": [
+        "src-d173f7852495",
+        "portal-937934d6d2dd"
+      ]
+    },
+    {
+      "id": "group",
+      "title": "Group EMDR",
+      "summary": "Group protocols adapt assessment, preparation and processing for several participants. Refugee, healthcare, cancer and other studies report promising outcomes; protocols, controls and follow-up vary.",
+      "chapter": 3,
+      "records": [
+        "doi-67fa7275f4f4ba77",
+        "pmid-29946275",
+        "doi-648f6da34833f786",
+        "src-e9a450b442d3",
+        "src-1a2a9900c208",
+        "pmid-33415797",
+        "portal-66ebe89ad390",
+        "portal-1542d1de36c9",
+        "pmid-39023949",
+        "pmid-40417270",
+        "pmid-34512458",
+        "pmid-42703195",
+        "doi-2a203fb071ddfe54",
+        "src-d5959fcb69bc"
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Remote & online delivery",
+      "summary": "Therapist-led individual and group treatment has been studied over remote connections. Retrospective evaluations and randomised studies coexist; digital delivery describes the channel, not the amount of clinical support.",
+      "chapter": 3,
+      "records": [
+        "pmid-36248508",
+        "doi-2a203fb071ddfe54",
+        "pmid-34763697",
+        "pmid-34025912",
+        "src-05fee8b7d126",
+        "src-d5959fcb69bc",
+        "pmid-38250261",
+        "pmid-42254728",
+        "portal-1542d1de36c9",
+        "pmid-40417270",
+        "portal-7c6d9225444d",
+        "pmid-34512458",
+        "pmid-38032626"
+      ]
+    },
+    {
+      "id": "self-help",
+      "title": "Digital & self-directed formats",
+      "summary": "Computerised STEP and EMDR-derived self-help are early areas of study. Clinical monitoring or other therapy components occur in some protocols, limiting claims about a completely unguided app or recording.",
+      "chapter": 3,
+      "records": [
+        "doi-b4b0af603557eafe",
+        "doi-37bd65a31f48ce93",
+        "src-796cb6656464",
+        "src-4981a8e87964"
+      ]
+    },
+    {
+      "id": "rna",
+      "title": "Gene expression & microRNAs",
+      "summary": "Exploratory studies associate trauma-focused psychotherapy with molecular changes, often in treatment-resistant depression. Mixed therapy groups and small samples limit causal attribution to EMDR.",
+      "chapter": 4,
+      "records": [
+        "doi-14a5c17359f1dfcb",
+        "pmid-35070159",
+        "pmid-42519422"
+      ]
+    },
+    {
+      "id": "epigenetics",
+      "title": "DNA methylation",
+      "summary": "Studies explore methylation profiles alongside treatment response in adults and young people. These are associations in particular samples, not evidence that visual stimulation rewrites trauma in DNA.",
+      "chapter": 4,
+      "records": [
+        "pmid-38362742",
+        "pmid-39060246",
+        "pmid-36266402",
+        "pmid-31645664"
+      ]
+    },
+    {
+      "id": "biomarkers",
+      "title": "Cortisol & biological markers",
+      "summary": "Cortisol, endocannabinoids and autonomic measures extend the clinical questions. Biomarker changes and symptom improvement are distinct outcomes; the component trial also contains a null comparison for eye movements.",
+      "chapter": 4,
+      "records": [
+        "pmid-31352130",
+        "pmid-35707677",
+        "pmid-40706348"
+      ]
+    },
+    {
+      "id": "bilateral-mechanisms",
+      "title": "Visual stimulation & memory",
+      "summary": "Human experimental work and a mouse fear-extinction circuit study investigate possible mechanisms. A mouse neural circuit is supporting context, not proof of a human digital treatment.",
+      "chapter": 5,
+      "records": [
+        "pmid-30760920",
+        "pmid-27698453"
+      ]
+    },
+    {
+      "id": "vision-geometry",
+      "title": "Geometry of vision",
+      "summary": "Retinal mosaics, a cortical orientation-map model and human sixfold visual-space coding motivate the hexagonal research question. None compares hexagonal EMDR with standard bilateral EMDR.",
+      "chapter": 6,
+      "records": [
+        "vision-photoreceptor-mosaic-1998",
+        "vision-retinal-orientation-2011",
+        "vision-hexadirectional-2018"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "pmid-30858808",
+      "title": "Psychological and Brain Connectivity Changes Following Trauma-Focused CBT and EMDR Treatment in Single-Episode PTSD Patients.",
+      "year": 2019,
+      "design": "Peer-reviewed research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397860/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-30186192",
+      "title": "Eye Movement Desensitization and Reprocessing Versus Treatment as Usual in the Treatment of Depression: A Randomized-Controlled Trial.",
+      "year": 2018,
+      "design": "Randomized controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6113947/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-30166975",
+      "title": "How Does Eye Movement Desensitization and Reprocessing Therapy Work? A Systematic Review on Suggested Mechanisms of Action.",
+      "year": 2018,
+      "design": "Systematic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6106867/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-28660669",
+      "title": "Comparison of eye movement desensitization and reprocessing therapy, cognitive behavioral writing therapy, and wait-list in pediatric posttraumatic stress disorder following single-incident trauma: a multicenter randomized clinical trial.",
+      "year": 2017,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28660669/",
+      "topics": [
+        "i",
+        "children"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-24965797",
+      "title": "Trauma-focused cognitive behavioral therapy or eye movement desensitization and reprocessing: what works in children with posttraumatic stress symptoms? A randomized controlled trial.",
+      "year": 2014,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24965797/",
+      "topics": [
+        "i",
+        "children"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-25101684",
+      "title": "Efficacy of eye-movement desensitization and reprocessing for patients with posttraumatic-stress disorder: a meta-analysis of randomized controlled trials.",
+      "year": 2014,
+      "design": "Systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125321/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-24626074",
+      "title": "The role of eye movement desensitization and reprocessing (EMDR) therapy in medicine: addressing the psychological and physical symptoms stemming from adverse life experiences.",
+      "year": 2014,
+      "design": "Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3951033/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-23702050",
+      "title": "A multi-site single blind clinical study to compare the effects of prolonged exposure, eye movement desensitization and reprocessing and waiting list on patients with a current diagnosis of psychosis and co morbid post traumatic stress disorder: study protocol for the randomized controlled trial Treating Trauma in Psychosis.",
+      "year": 2013,
+      "design": "Randomized trial protocol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3667059/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": "This publication describes the trial protocol. The completed trial is listed separately below; the quoted prospective interpretation is not a completed-trial result."
+    },
+    {
+      "id": "pmid-17284128",
+      "title": "A randomized clinical trial of eye movement desensitization and reprocessing (EMDR), fluoxetine, and pill placebo in the treatment of posttraumatic stress disorder: treatment effects and long-term maintenance.",
+      "year": 2007,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17284128/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-16899965",
+      "title": "Eye movement desensitization and reprocessing for posttraumatic stress disorder: a pilot blinded, randomized study of stimulation type.",
+      "year": 2006,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16899965/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-dc93723ec7c8",
+      "title": "EMDR randomized trials: literature search",
+      "year": null,
+      "design": "Research search",
+      "url": "https://scholar.google.com.au/scholar?start=0&q=emdr+randomised+control+trial&hl=en&as_sdt=0,5",
+      "topics": [
+        "i"
+      ],
+      "summary": "A research-search reference; it is not counted as an individual trial in the topic trust score.",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-25607833",
+      "title": "Prolonged exposure vs eye movement desensitization and reprocessing vs waiting list for posttraumatic stress disorder in patients with a psychotic disorder: a randomized clinical trial.",
+      "year": 2015,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25607833/",
+      "topics": [
+        "i"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-42773467",
+      "title": "The immediate and follow-up effects of EMDR therapy for adults with post-traumatic stress disorder: a meta-analysis of randomized controlled trials.",
+      "year": 2026,
+      "design": "Systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13599145/",
+      "topics": [
+        "i"
+      ],
+      "summary": "Sixty-five studies with 3,342 participants include immediate and follow-up PTSD outcomes.",
+      "limitation": "Comparator and trauma type influence results; overlapping trials in earlier reviews are not new independent evidence."
+    },
+    {
+      "id": "pmid-42880055",
+      "title": "Efficacy of eye movement desensitization and reprocessing for anxiety: An umbrella review and meta-meta-analysis of randomized controlled trials.",
+      "year": 2026,
+      "design": "Systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42880055/",
+      "topics": [
+        "i"
+      ],
+      "summary": "Eleven meta-analyses report an average anxiety reduction, with a smaller advantage against active psychological treatments.",
+      "limitation": "Most comparisons involve PTSD, nine reviews were rated low or critically low quality, and heterogeneity was substantial."
+    },
+    {
+      "id": "pmid-39731040",
+      "title": "The effect of eye movement desensitization on neurocognitive functioning compared to retrieval-only in PTSD patients: a randomized controlled trial.",
+      "year": 2024,
+      "design": "Randomized controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11673372/",
+      "topics": [
+        "i"
+      ],
+      "summary": "Ninety-one patients received eye movement desensitisation or retrieval alone; no additional neurocognitive benefit from eye movements was found.",
+      "limitation": "The tested neurocognitive endpoints and component intervention do not represent every outcome or the full clinical protocol."
+    },
+    {
+      "id": "pmid-40769315",
+      "title": "Treatment of traumatic birth experience with postpartum early eye movement desensitization and reprocessing therapy: a randomized clinical trial.",
+      "year": 2025,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40769315/",
+      "topics": [
+        "i"
+      ],
+      "summary": "Of 151 women randomised after a traumatic birth, 143 entered the reported intention-to-treat analysis. Two early postpartum EMDR sessions reduced self-reported and clinician-rated PTSD symptom severity compared with two telephone contacts; the reported raw symptom differences were 8.7 and 3.8 points respectively.",
+      "limitation": "Clinician-diagnosed PTSD rates did not differ significantly. The abstract contains an inconsistent confidence-interval entry, so that interval is not reproduced here; follow-up was nine weeks postpartum."
+    },
+    {
+      "id": "pmid-40716437",
+      "title": "The Effectiveness of Eye Movement Desensitization and Reprocessing Therapy on Post-Traumatic Stress Disorder Symptoms and Diagnostic Status in Patients with a Personality Disorder: A Randomized Controlled Trial.",
+      "year": 2025,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40716437/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 159 people with personality disorders, EMDR reduced PTSD symptoms more than a waitlist. Among participants with PTSD receiving EMDR, 65.5% no longer met the diagnosis after treatment and 73.1% at follow-up.",
+      "limitation": "A waitlist does not control for therapeutic attention. The remission percentages describe the treated subgroup; they are not an absolute treatment effect or a general remission guarantee."
+    },
+    {
+      "id": "pmid-38227442",
+      "title": "Eye movement desensitization and reprocessing (EMDR) therapy compared to usual treatment for posttraumatic stress disorder in adults with psychosis in forensic settings: Randomized controlled trial.",
+      "year": 2024,
+      "design": "Single-blind randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38227442/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 24 forensic patients with psychosis and PTSD, blinded assessments favoured EMDR over routine-care waitlist for clinician-rated PTSD symptoms. The estimated difference averaged across follow-ups was 11.4 points, with a 95% confidence interval of 1.3 to 21.4.",
+      "limitation": "Recruitment was curtailed by pandemic restrictions, leaving a small sample. Psychotic symptoms and adverse events did not differ significantly, so effectiveness claims remain specific to the measured PTSD outcomes."
+    },
+    {
+      "id": "pmid-39758524",
+      "title": "Eye Movement Desensitization and Reprocessing: Efficacy in Improving Clinical, Neuropsychological, and Quality of Life in Women Victims of Violence.",
+      "year": 2024,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39758524/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 120 women exposed to violence, ten sessions of EMDR produced greater reported improvements in post-traumatic symptoms, anxiety, depression, quality of life and selected cognitive tests than narrative exposure therapy.",
+      "limitation": "The abstract supplies significance levels without effect-size confidence intervals. Masking, multiple comparisons and durability require further appraisal before a high-confidence comparative claim."
+    },
+    {
+      "id": "pmid-42518933",
+      "title": "Eye movement desensitisation and reprocessing for post-traumatic stress in survivors of critical illness (EMERALD): a mixed-methods, randomised, single-blind, parallel group-controlled, feasibility trial.",
+      "year": 2026,
+      "design": "Single-blind randomized feasibility trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42518933/",
+      "topics": [
+        "i"
+      ],
+      "summary": "The 40-person EMERALD trial in critical-illness survivors achieved 98% clinician-rated follow-up at 12 months. Exploratory PTSD symptom change favoured EMDR plus usual care by 14.1 points, with a 95% confidence interval of 6.2 to 22.0 points.",
+      "limitation": "Feasibility, acceptability and safety were the primary objectives. The symptom estimate is hypothesis-generating and does not establish definitive treatment effectiveness."
+    },
+    {
+      "id": "pmid-41655996",
+      "title": "A Pilot Randomized Controlled Trial of Eye Movement Desensitization and Reprocessing Therapy for Adults With Binge-Eating Disorder.",
+      "year": 2026,
+      "design": "Single-blind randomized controlled pilot trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41655996/",
+      "topics": [
+        "i"
+      ],
+      "summary": "A 38-person pilot found greater reductions in binge-eating symptoms, days and frequency with an adapted ten-session EMDR protocol than waitlist, alongside improvements in selected anxiety and sleep outcomes.",
+      "limitation": "Treatment completion was 68.8%, and several other outcomes did not improve. The small pilot and immediate post-treatment assessment support a larger trial rather than a settled treatment recommendation."
+    },
+    {
+      "id": "pmid-37882058",
+      "title": "Trauma-focused therapy in early psychosis: results of a feasibility randomized controlled trial of EMDR for psychosis (EMDRp) in early intervention settings.",
+      "year": 2024,
+      "design": "Single-blind randomized feasibility trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37882058/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 60 early-psychosis service users, a 16-session EMDR adaptation met trial feasibility targets and showed promising clinical signals at six months. PTSD symptoms and general-health signals remained evident at 12 months.",
+      "limitation": "The study was designed to establish feasibility. Follow-up completion was 70% at 12 months, and the efficacy signals require confirmation in a larger trial."
+    },
+    {
+      "id": "pmid-30711853",
+      "title": "Clinical efficacy of trauma-focused psychotherapies in treatment-resistant depression (TRD) in-patients: A randomized, controlled pilot-study.",
+      "year": 2019,
+      "design": "Single-blind randomized controlled pilot trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30711853/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 22 treatment-resistant depression inpatients, both EMDR and trauma-focused CBT improved depressive symptoms; a post-hoc comparison favoured EMDR at the 12-week follow-up.",
+      "limitation": "The small pilot and post-hoc nature of the comparison limit confidence in superiority. Benefits were only partly maintained at 24 weeks."
+    },
+    {
+      "id": "pmid-24880581",
+      "title": "Eye movement desensitization and reprocessing therapy in subsyndromal bipolar patients with a history of traumatic events: a randomized, controlled pilot-study.",
+      "year": 2014,
+      "design": "Single-blind randomized controlled pilot trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24880581/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 20 people with bipolar disorder and trauma histories, EMDR improved depressive, hypomanic and trauma symptoms relative to usual care after treatment, using blinded outcome ratings.",
+      "limitation": "The trial was small, with unequal dropout between groups. Most differences were not sustained at the 24-week assessment; this is an adjunctive pilot rather than evidence for replacing established bipolar treatment."
+    },
+    {
+      "id": "pmid-32892758",
+      "title": "Imagery rescripting and eye movement desensitisation and reprocessing as treatment for adults with post-traumatic stress disorder from childhood trauma: randomised clinical trial.",
+      "year": 2020,
+      "design": "Single-blind randomized controlled trial (outcome assessors blinded)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32892758/",
+      "topics": [
+        "i"
+      ],
+      "summary": "A 155-person international trial found substantial PTSD improvement after either EMDR or imagery rescripting for childhood-related trauma, with a 7.7% dropout rate.",
+      "limitation": "The active treatments did not differ significantly. This supports EMDR as a promising structured treatment in this population, without establishing superiority to imagery rescripting."
+    },
+    {
+      "id": "pmid-22322458",
+      "title": "Brief eclectic psychotherapy v. eye movement desensitisation and reprocessing therapy for post-traumatic stress disorder: randomised controlled trial.",
+      "year": 2012,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22322458/",
+      "topics": [
+        "i"
+      ],
+      "summary": "In 140 people with PTSD, EMDR and brief eclectic psychotherapy produced similar final improvements; EMDR achieved improvement more rapidly during treatment.",
+      "limitation": "Dropout was substantial in both groups, approximately 29% and 36%. Faster improvement does not establish superior final outcomes or effectiveness of an automated EMDR-derived intervention."
+    },
+    {
+      "id": "pmid-39916551",
+      "title": "Imagery Rescripting (ImRs) and Eye Movement Desensitization and Reprocessing (EMDR) as treatment of childhood-trauma related post-traumatic stress disorder (Ch-PTSD) in adults: effects on Schema Modes.",
+      "year": 2025,
+      "design": "Secondary analysis of a randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39916551/",
+      "topics": [
+        "i"
+      ],
+      "summary": "Among 114 participants in the IREM childhood-trauma trial, both EMDR and imagery rescripting improved adaptive and maladaptive schema-mode measures, with gains maintained to one year.",
+      "limitation": "This is a secondary publication from the same trial as PMID 32892758, not an independent replication. The two treatments did not differ significantly on these outcomes."
+    },
+    {
+      "id": "pmid-30197612",
+      "title": "Effective Treatment of Veterans With PTSD: Comparison Between Intensive Daily and Weekly EMDR Approaches.",
+      "year": 2018,
+      "design": "Peer-reviewed research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6117416/",
+      "topics": [
+        "ii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-26963955",
+      "title": "Outcomes from eye movement desensitization and reprocessing in active-duty service members with posttraumatic stress disorder.",
+      "year": 2016,
+      "design": "Peer-reviewed research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26963955/",
+      "topics": [
+        "ii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-18612994",
+      "title": "Eye movement desensitization and reprocessing (EMDR) in the treatment of war veterans.",
+      "year": 2008,
+      "design": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18612994/",
+      "topics": [
+        "ii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-9479673",
+      "title": "Eye movement desensitization and reprocessing (EDMR) treatment for combat-related posttraumatic stress disorder.",
+      "year": 1998,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9479673/",
+      "topics": [
+        "ii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-757129132fdc",
+      "title": "Responding to an identified need: A joint department of defense/department of veterans affairs training program in eye movement desensitization and reprocessing (EMDR) for clinicians providing trauma services.",
+      "year": 2007,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1037/1072-5245.14.1.61",
+      "topics": [
+        "ii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "portal-7c6d9225444d",
+      "title": "A multisite retrospective review exploring the delivery of eye movement desensitization and reprocessing (EMDR) therapy to veterans via telehealth (TH) versus in person (IP).",
+      "year": 2025,
+      "design": "Multisite retrospective review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40424141/",
+      "topics": [
+        "ii",
+        "online"
+      ],
+      "summary": "Across 256 veterans, both delivery groups improved. Completion, reliable change and clinically significant change did not differ, although the in-person symptom reduction was larger.",
+      "limitation": "Treatment format was chosen rather than randomised. This supports individual telehealth delivery; it does not test online group EMDR."
+    },
+    {
+      "id": "pmid-29946275",
+      "title": "An Eye Movement Desensitization and Reprocessing (EMDR) Group Intervention for Syrian Refugees With Post-traumatic Stress Symptoms: Results of a Randomized Controlled Trial.",
+      "year": 2018,
+      "design": "Randomized controlled trial · reported single-blind",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005903/",
+      "topics": [
+        "iii",
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "doi-648f6da34833f786",
+      "title": "Evaluating the EMDR Group Traumatic Episode Protocol With Refugees: A Field Study",
+      "year": 2017,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1891/1933-3196.11.3.129",
+      "topics": [
+        "iii",
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-27353367",
+      "title": "The efficacy of eye movement desensitization and reprocessing for post-traumatic stress disorder and depression among Syrian refugees: results of a randomized controlled trial.",
+      "year": 2016,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27353367/",
+      "topics": [
+        "iii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-25989952",
+      "title": "EMDR for Syrian refugees with posttraumatic stress disorder symptoms: results of a pilot randomized controlled trial.",
+      "year": 2015,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438099/",
+      "topics": [
+        "iii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "doi-4e5b48cad9b6436d",
+      "title": "EMDR With Traumatized Refugees: From Experience-Based to Evidence-Based Practice",
+      "year": 2014,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1891/1933-3196.8.3.147",
+      "topics": [
+        "iii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-22893808",
+      "title": "EMDR versus stabilisation in traumatised asylum seekers and refugees: results of a pilot study.",
+      "year": 2011,
+      "design": "Randomized controlled pilot trial · single-blind (assessor)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3402110/",
+      "topics": [
+        "iii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-688f56d0a555",
+      "title": "Light in the Heart of Darkness: EMDR and the Treatment of War and Terrorism Survivors",
+      "year": 2003,
+      "design": "Book review",
+      "url": "https://doi.org/10.1176/appi.psychotherapy.2003.57.1.148",
+      "topics": [
+        "iii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-42324567",
+      "title": "Trauma-focused treatments for refugee children and adolescents with PTSD: a three-arm randomized controlled trial comparing the efficacy of EMDR and KIDNET versus a waitlist control group (the KIEM study).",
+      "year": 2026,
+      "design": "Randomized controlled trial · single-blind (assessor)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13576352/",
+      "topics": [
+        "iii",
+        "children"
+      ],
+      "summary": "Ninety-six refugee children aged 8–18 were allocated to EMDR, KIDNET or waitlist; both active treatments improved PTSD outcomes.",
+      "limitation": "Small arms and different dropout rates limit comparative claims. Outcomes do not establish treatment equivalence."
+    },
+    {
+      "id": "src-3d07e41dbe7a",
+      "title": "The efficacy of trauma-based therapies for Aboriginal children and young people in out-of-home care: a journey through LINKS",
+      "year": 2022,
+      "design": "Programme evaluation presentation",
+      "url": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/facsiar/research-seminars/past-seminars/2022/Debbie-Haynesv2-.pdf",
+      "topics": [
+        "iv"
+      ],
+      "summary": "The presentation reports 159 assessment completers from October 2017 to August 2020: 77 Aboriginal and 82 non-Aboriginal children aged 3–16. Referrals were voluntary through caseworkers for children experiencing placement instability, increased respite needs or repeated placement changes.",
+      "limitation": "Treatment allocation was not randomized. Different starting scores and participant characteristics limit comparisons across therapies and clinician groups."
+    },
+    {
+      "id": "doi-37881ae999c094e1",
+      "title": "The effectiveness of trauma-based therapies for Aboriginal and non-Aboriginal children and adolescents in out-of-home care",
+      "year": 2025,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1016/j.fnhli.2025.100070",
+      "topics": [
+        "iv"
+      ],
+      "summary": "Analysis of 144 children and adolescents in the LINKS programme reports reduced difficulties and trauma symptoms, with positive findings for EMDR and parent–child interaction therapy.",
+      "limitation": "No randomised treatment assignment or untreated control; the programme includes multiple therapies and cultural adaptations."
+    },
+    {
+      "id": "pmid-41340540",
+      "title": "Clinical and Cost-Effectiveness of Eye Movement Desensitisation and Reprocessing for Post-Traumatic Stress Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis.",
+      "year": 2025,
+      "design": "Systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12676259/",
+      "topics": [
+        "children"
+      ],
+      "summary": "Eight clinical RCTs include 794 children and adolescents; one additional study examines cost-effectiveness.",
+      "limitation": "Most comparisons use waitlist or usual care; limited active-comparator and economic evidence. EMDR UK funding is disclosed."
+    },
+    {
+      "id": "pmid-39630422",
+      "title": "Psychological Interventions for Pediatric Posttraumatic Stress Disorder: A Systematic Review and Network Meta-Analysis.",
+      "year": 2025,
+      "design": "Systematic review and network meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11618582/",
+      "topics": [
+        "children"
+      ],
+      "summary": "Across 70 pediatric PTSD trials involving 5,528 participants, EMDR reduced symptoms relative to passive controls at treatment end (g = 0.86). Trauma-focused CBT had the most consistent evidence across time points.",
+      "limitation": "The 70 trials cover several therapies, not EMDR alone. Longer-term EMDR data remain limited; included ages extend to 19."
+    },
+    {
+      "id": "pmid-33709117",
+      "title": "Long-term effectiveness of eye movement desensitization and reprocessing in children and adolescents with medically related subthreshold post-traumatic stress disorder: a randomized controlled trial.",
+      "year": 2021,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33709117/",
+      "topics": [
+        "children"
+      ],
+      "summary": "Among 74 previously hospitalized children aged 4–15 with subthreshold PTSD, EMDR did not outperform care as usual on the primary PTSD outcome through eight months. Parent-reported blood-injection-injury phobia improved more with EMDR.",
+      "limitation": "Subthreshold medically related PTSD differs from diagnosed PTSD after other trauma. Keep this neutral primary result alongside positive trials."
+    },
+    {
+      "id": "pmid-40243164",
+      "title": "Effects of eye movement desensitisation and reprocessing on depressive symptoms, stress and rumination in adolescents with depression: a randomised controlled trial.",
+      "year": 2025,
+      "design": "Randomized controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12006939/",
+      "topics": [
+        "children"
+      ],
+      "summary": "Thirty adolescents aged 12–18 completed a comparison of EMDR plus an SSRI with an SSRI alone. Six sessions over two weeks were associated with larger improvements in depression, event-related stress and rumination.",
+      "limitation": "Small trial with brief follow-up. This is adjunctive treatment alongside medication; it does not test an entertainment intervention."
+    },
+    {
+      "id": "pmid-42703195",
+      "title": "Efficacy of the Adapted Integrative Group EMDR Therapy Protocol for Ongoing Traumatic Stress in Adolescents after a Traumatic Event.",
+      "year": 2026,
+      "design": "Uncontrolled before-and-after study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42703195/",
+      "topics": [
+        "children",
+        "group"
+      ],
+      "summary": "Eleven school students meeting PTSD criteria received psychoeducation and psychologist-led group EMDR. PTSD symptoms fell following the programme.",
+      "limitation": "Only 11 of 235 screened students entered treatment. No control group isolates treatment effects."
+    },
+    {
+      "id": "pmid-34512458",
+      "title": "Coronavirus Disease 2019 Emergency and Remote Eye Movement Desensitization and Reprocessing Group Therapy With Adolescents and Young Adults: Overcoming Lockdown With the Butterfly Hug.",
+      "year": 2021,
+      "design": "Uncontrolled clinical cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8424043/",
+      "topics": [
+        "young-adults",
+        "group",
+        "online"
+      ],
+      "summary": "A remote clinician-led EMDR group intervention during COVID-19 was associated with reduced traumatic stress and anxiety in participants aged 13–24 who were already receiving mental-health care.",
+      "limitation": "Mixed adolescent and young-adult sample with no randomized control. Findings do not isolate an 18–24 subgroup or unguided use."
+    },
+    {
+      "id": "pmid-39835632",
+      "title": "Effectiveness of an intensive outpatient treatment programme combining prolonged exposure and EMDR therapy for adolescents and young adults with PTSD in a naturalistic setting.",
+      "year": 2025,
+      "design": "Naturalistic treatment cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11753006/",
+      "topics": [
+        "young-adults"
+      ],
+      "summary": "A six-day programme combining prolonged exposure, EMDR, physical activity and support from relatives or friends included 74 people aged 12–25. At one month, 65% no longer met PTSD criteria; dropout was 4%.",
+      "limitation": "Intensive clinician-delivered, multimodal treatment with no randomized comparator. The sample included 36 people aged 12–17 and 38 aged 18–25; it does not establish a gentle entertainment effect."
+    },
+    {
+      "id": "pmid-38032626",
+      "title": "The effect of eye movement desensitization and reprocessing-based online group counseling for university students: Psychological need satisfaction, psychological resilience, psychological well-being, and small 't' trauma.",
+      "year": 2023,
+      "design": "Controlled experimental study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38032626/",
+      "topics": [
+        "young-adults",
+        "online"
+      ],
+      "summary": "EMDR-based online group counselling for university students reported improvements in psychological need satisfaction, resilience, wellbeing and several small-t trauma measures across repeated assessments.",
+      "limitation": "University enrolment does not establish an exclusively 18–24 sample. The abstract does not provide sufficient age or masking detail; body-sense effects were not significant."
+    },
+    {
+      "id": "pmid-42411718",
+      "title": "Peer-delivered combined EMD and imagery rescripting for traumatized Chinese university students: a RCT.",
+      "year": 2026,
+      "design": "Randomized controlled trial · open-label",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13347840/",
+      "topics": [
+        "young-adults"
+      ],
+      "summary": "Ninety-five university students were randomized to peer-delivered EMD plus imagery rescripting, imagery rescripting alone or care as usual. Four supervised sessions produced similar changes in depression and anxiety across groups; the combined intervention better maintained resilience gains at follow-up.",
+      "limitation": "Trained peers received clinical supervision. The trial tested a combined intervention, with no significant group-by-time effects for depression, anxiety or self-efficacy."
+    },
+    {
+      "id": "pmid-9479674",
+      "title": "Brief psychological intervention with traumatized young women: the efficacy of eye movement desensitization and reprocessing.",
+      "year": 1998,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9479674/",
+      "topics": [
+        "young-adults"
+      ],
+      "summary": "Sixty women aged 16–25 received two sessions of EMDR or active listening. Both groups improved, with larger immediate changes in the EMDR group.",
+      "limitation": "A small, early trial with a mixed adolescent/young-adult sample. Immediate outcomes do not establish durable effects or an exclusively 18–24 result."
+    },
+    {
+      "id": "src-35cb6bd28036",
+      "title": "Australian Guidelines for PTSD",
+      "year": null,
+      "design": "Clinical guidance",
+      "url": "https://www.phoenixaustralia.org/australian-guidelines-for-ptsd",
+      "topics": [
+        "v"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-75491f6f55b4",
+      "title": "Open Arms Mental Health FAQs",
+      "year": null,
+      "design": "Clinical guidance",
+      "url": "https://www.openarms.gov.au/sites/default/files/2020-01/webinar_9_mental_health_faqs_panelist.pdf",
+      "topics": [
+        "v"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-4d549c318fe9",
+      "title": "Assessment and Management of Conditions Specifically related to Stress",
+      "year": null,
+      "design": "Clinical guidance",
+      "url": "https://apps.who.int/iris/bitstream/handle/10665/85623/9789241505932_eng.pdf",
+      "topics": [
+        "vi"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-d173f7852495",
+      "title": "Eye Movement Desensitization and Reprocessing (EMDR) for PTSD",
+      "year": null,
+      "design": "Clinical guidance",
+      "url": "https://www.ptsd.va.gov/understand_tx/emdr.asp",
+      "topics": [
+        "vii"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "portal-937934d6d2dd",
+      "title": "VA/DoD Clinical Practice Guideline for the Management of PTSD",
+      "year": 2023,
+      "design": "Clinical practice guideline",
+      "url": "https://www.ptsd.va.gov/professional/treat/txessentials/cpg_ptsd_management.asp",
+      "topics": [
+        "vii"
+      ],
+      "summary": "The current U.S. military and veterans guideline places EMDR among the individual trauma-focused psychotherapies with the strongest recommendation for PTSD.",
+      "limitation": "A clinical guideline for qualified care; it does not validate an entertainment-platform adaptation."
+    },
+    {
+      "id": "doi-67fa7275f4f4ba77",
+      "title": "Effects of EMDR Group Traumatic Episode Protocol on Burnout Within IAPT Healthcare Professionals: A Feasibility and Acceptability Study",
+      "year": 2022,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1891/emdr-2022-0029",
+      "topics": [
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-e9a450b442d3",
+      "title": "Early EMDR Interventions with Syrian Refugees in Turkey R-TEP and G-TEP",
+      "year": null,
+      "design": "Conference presentation",
+      "url": "https://www.ifemdr.fr/wp-content/uploads/2014/10/asena-yurtsever.pdf",
+      "topics": [
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-1a2a9900c208",
+      "title": "The Effects of the EMDR Group Traumatic Episode Protocol With Cancer Survivors",
+      "year": null,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1891/1933-3196.12.3.105",
+      "topics": [
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-33415797",
+      "title": "Group eye movement desensitization and reprocessing interventions in adults and children: A systematic review of randomized and nonrandomized trials.",
+      "year": 2021,
+      "design": "Systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33415797/",
+      "topics": [
+        "group"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "portal-66ebe89ad390",
+      "title": "Is the Group Traumatic Episode Protocol (G-TEP) Effective for Post-Traumatic Stress Disorder? A Meta-Analysis.",
+      "year": 2026,
+      "design": "Systematic review + meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42129972/",
+      "topics": [
+        "group"
+      ],
+      "summary": "Twelve G-TEP studies produced a large pooled reduction in PTSD symptoms (Hedges' g=1.28), supporting a feasible group option particularly after collective trauma.",
+      "limitation": "The synthesis covers G-TEP generally, not online delivery alone or a veterans-only population, and the included methods and samples differed."
+    },
+    {
+      "id": "portal-1542d1de36c9",
+      "title": "Group early intervention eye movement desensitization and reprocessing therapy as a video-conference psychotherapy with frontline/emergency workers in response to the COVID-19 pandemic in the treatment of post-traumatic stress disorder and moral injury-An RCT study.",
+      "year": 2023,
+      "design": "Randomised controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100089/",
+      "topics": [
+        "group",
+        "online"
+      ],
+      "summary": "Eighty-five participants completed a remotely delivered intensive group protocol; PTSD, anxiety and depression measures improved through six-month follow-up.",
+      "limitation": "The authors call the findings tentative, and no treatment effect was found for moral injury."
+    },
+    {
+      "id": "pmid-39023949",
+      "title": "The use of the \"group traumatic episode protocol (G-TEP) \" in an outpatient randomized and hospital setting: Implementation and effects in heterogeneous patient samples.",
+      "year": 2024,
+      "design": "Randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39023949/",
+      "topics": [
+        "group"
+      ],
+      "summary": "A 44-person outpatient study and a 23-person hospital study extend evidence on group implementation.",
+      "limitation": "The hospital component is distinct from the randomised outpatient component. Verify exact session structure and masking before grading."
+    },
+    {
+      "id": "pmid-40417270",
+      "title": "The effectiveness of online Eye Movement Desensitization and Reprocessing 2.0 Group Protocol on post-traumatic stress disorders symptoms, depression, anxiety, and stress in individuals who have experienced a traffic accident: a randomized-controlled study.",
+      "year": 2025,
+      "design": "Randomized controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12101063/",
+      "topics": [
+        "group",
+        "online"
+      ],
+      "summary": "Online EMDR 2.0 group delivery after traffic accidents produced advantages on several anxiety, stress and trauma measures.",
+      "limitation": "A small non-clinical sample and one-month follow-up; between-group differences were not significant for depression or intrusion."
+    },
+    {
+      "id": "doi-2a203fb071ddfe54",
+      "title": "“Online delivery gave me privacy and distance from others”: feasibility trial and qualitative evaluation of an online intervention for refugees and asylum seekers; LTP + EMDR G‐TEP",
+      "year": 2022,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1002/capr.12580",
+      "topics": [
+        "group",
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-d5959fcb69bc",
+      "title": "Early intervention for residential out-of-home care staff using eye movement desensitization and reprocessing (EMDR).",
+      "year": 2023,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.1037/tra0001418",
+      "topics": [
+        "group",
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-36248508",
+      "title": "The effect of the online eye movement desensitization and reprocessing early intervention protocol (EMDR R-TEP) for the risk groups with post-traumatic stress symptoms during the COVID-19 pandemic.",
+      "year": 2022,
+      "design": "Peer-reviewed research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559741/",
+      "topics": [
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-34763697",
+      "title": "An evaluation of eye movement desensitization and reprocessing therapy delivered remotely during the Covid-19 pandemic.",
+      "year": 2021,
+      "design": "Peer-reviewed research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8581955/",
+      "topics": [
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-34025912",
+      "title": "Safety and effectiveness of intensive treatment for complex PTSD delivered via home-based telehealth.",
+      "year": 2021,
+      "design": "Peer-reviewed research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128126/",
+      "topics": [
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "src-05fee8b7d126",
+      "title": "COVID-19, Isolation, Quarantine: On the Efficacy of Internet-Based Eye Movement Desensitization and Reprocessing (EMDR) and Cognitive-Behavioral Therapy (CBT) for Ongoing Trauma",
+      "year": 2021,
+      "design": "Peer-reviewed research",
+      "url": "https://doi.org/10.3390/brainsci11050579",
+      "topics": [
+        "online"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "pmid-38250261",
+      "title": "Addressing mental health need after COVID-19: a systematic review of remote EMDR therapy studies as an emerging option.",
+      "year": 2024,
+      "design": "Systematic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10799678/",
+      "topics": [
+        "online"
+      ],
+      "summary": "Sixteen articles with 1,231 participants cover remote individual, group and computerised interventions.",
+      "limitation": "Heterogeneous designs include uncontrolled studies; this is not a randomised comparison of delivery methods."
+    },
+    {
+      "id": "pmid-42254728",
+      "title": "Remote EMDR versus CBT for PTSD after the Kahramanmaraş earthquakes: a randomized trial.",
+      "year": 2026,
+      "design": "Randomized controlled trial · open-label",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13236641/",
+      "topics": [
+        "online"
+      ],
+      "summary": "In 89 randomized earthquake survivors, remote EMDR and CBT reduced PTSD, depression and anxiety scores relative to waitlist across 12 sessions.",
+      "limitation": "Outcomes were self-reported. Therapists and participants knew allocation; assessor/analyst masking does not blind the people reporting symptoms. Direct superiority comparisons were not the trial’s primary power target."
+    },
+    {
+      "id": "doi-b4b0af603557eafe",
+      "title": "Low-Intensity Interventions and EMDR Therapy",
+      "year": 2021,
+      "design": "Review and commentary",
+      "url": "https://doi.org/10.1891/emdr-d-21-00009",
+      "topics": [
+        "self-help"
+      ],
+      "summary": "",
+      "limitation": ""
+    },
+    {
+      "id": "doi-37bd65a31f48ce93",
+      "title": "Randomized Controlled Trial: Self-Care Traumatic Episode Protocol, Computerized EMDR Treatment of COVID-19-Related Stress",
+      "year": 2021,
+      "design": "Randomized controlled trial",
+      "url": "https://doi.org/10.1891/emdr-d-20-00047",
+      "topics": [
+        "self-help"
+      ],
+      "summary": "",
+      "limitation": "STEP tested 34 mental-health clinicians using a recorded session with worksheets, clinical screening and access to support. This population and protocol differ from general unguided entertainment use."
+    },
+    {
+      "id": "src-796cb6656464",
+      "title": "Use of EMDR-Derived Self-Help Intervention in Children in the Period of COVID-19: A Randomized-Controlled Study",
+      "year": 2021,
+      "design": "Randomized controlled trial",
+      "url": "https://doi.org/10.1891/emdr-d-20-00054",
+      "topics": [
+        "self-help"
+      ],
+      "summary": "",
+      "limitation": "Parent-supported story-based intervention during COVID-19. This is not a test of unsupervised trauma processing or a complete clinical EMDR protocol."
+    },
+    {
+      "id": "src-4981a8e87964",
+      "title": "Self-administered EMDR therapy: potential solution for expanding the availability of psychotherapy for PTSD or unregulated recipe for disaster?",
+      "year": 2020,
+      "design": "Review",
+      "url": "https://doi.org/10.1192/bjo.2020.92",
+      "topics": [
+        "self-help"
+      ],
+      "summary": "",
+      "limitation": "The quoted improvement describes an earlier feasibility study combining internet CBT and EMDR with clinician contact. It is not a result from a new randomized trial of unguided self-help."
+    },
+    {
+      "id": "doi-14a5c17359f1dfcb",
+      "title": "Transcriptional Modulation of Stress-Related Genes in Association with Early Life Stress Exposure and Trauma-Focused Psychotherapy in Treatment-Resistant Depression Patients",
+      "year": 2023,
+      "design": "Longitudinal gene-expression study",
+      "url": "https://doi.org/10.1891/emdr-2023-0019",
+      "topics": [
+        "rna"
+      ],
+      "summary": "In 21 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, whole-blood NR3C1, FKBP5 and SGK1 expression varied over time. FKBP5 and SGK1 fell significantly at eight weeks; transcript levels rebounded during follow-up.",
+      "limitation": "EMDR and CBT participants were analysed together, alongside medication. The 2021 microRNA paper uses the same underlying cohort; this is not an independent replication or evidence of an isolated eye-movement effect."
+    },
+    {
+      "id": "pmid-35070159",
+      "title": "Inflammation-related microRNAs are involved in stressful life events exposure and in trauma-focused psychotherapy in treatment-resistant depressed patients.",
+      "year": 2021,
+      "design": "Longitudinal molecular study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772504/",
+      "topics": [
+        "rna"
+      ],
+      "summary": "Blood microRNA was measured in 41 people with treatment-resistant depression; 21 received EMDR or trauma-focused CBT. miR-15a, miR-29a, miR-126, miR-195 and let-7f changed during treatment; baseline miR-29a was associated with response.",
+      "limitation": "The longitudinal group combined 12 EMDR and nine CBT participants. This cohort also informs the 2023 stress-gene paper, so the two publications are not independent replications."
+    },
+    {
+      "id": "pmid-42519422",
+      "title": "MicroRNAs expression changes associated with trauma-focused psychotherapy efficacy in treatment-resistant depression: An exploratory study.",
+      "year": 2026,
+      "design": "Exploratory longitudinal microRNA study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13383946/",
+      "topics": [
+        "rna"
+      ],
+      "summary": "In 24 people receiving EMDR or trauma-focused CBT for treatment-resistant depression, 148 microRNAs passed quality control. The combined sample’s miR-132-3p change survived correction for multiple testing.",
+      "limitation": "EMDR-only subgroup changes did not survive multiple-testing correction. The result does not establish an EMDR-specific microRNA effect."
+    },
+    {
+      "id": "pmid-38362742",
+      "title": "DNA methylation changes in association with trauma-focused psychotherapy efficacy in treatment-resistant depression patients: a prospective longitudinal study.",
+      "year": 2024,
+      "design": "Exploratory DNA-methylation study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10878335/",
+      "topics": [
+        "epigenetics"
+      ],
+      "summary": "Blood DNA methylation was studied in 30 people with treatment-resistant depression receiving EMDR (18) or trauma-focused CBT (12). Differentially methylated regions included inflammation-related genes and pathways.",
+      "limitation": "Small treatment groups and concurrent usual care limit attribution. DNA methylation is a separate measurement from RNA expression."
+    },
+    {
+      "id": "pmid-39060246",
+      "title": "Distinct saliva DNA methylation profiles in relation to treatment outcome in youth with posttraumatic stress disorder.",
+      "year": 2024,
+      "design": "Longitudinal DNA-methylation study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282249/",
+      "topics": [
+        "epigenetics"
+      ],
+      "summary": "The study included 46 young people with PTSD and 41 trauma-exposed controls, aged 8–18. Saliva DNA-methylation differences associated with treatment response included C18orf63 and the stress-related CRHR2 locus.",
+      "limitation": "Treatment combined evidence from EMDR and trauma-focused CBT. Saliva findings do not establish a brain-tissue effect or isolate eye movements."
+    },
+    {
+      "id": "pmid-36266402",
+      "title": "Epigenetic impact of a 1-week intensive multimodal group program for adolescents with multiple adverse childhood experiences.",
+      "year": 2022,
+      "design": "Randomized trial · molecular analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9585146/",
+      "topics": [
+        "epigenetics"
+      ],
+      "summary": "A one-week programme combining mindfulness, artistic expression and EMDR group therapy studied 44 adolescent girls with multiple adverse experiences. Forty-nine DNA-methylation loci differed with intervention; SIRT5 and TRAPPC2L changes correlated with trauma measures.",
+      "limitation": "The programme has several components. Saliva methylation findings do not isolate EMDR; the study detected no intervention effect on intrinsic epigenetic age acceleration."
+    },
+    {
+      "id": "pmid-31645664",
+      "title": "Successful treatment of post-traumatic stress disorder reverses DNA methylation marks.",
+      "year": 2019,
+      "design": "Longitudinal molecular cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31645664/",
+      "topics": [
+        "epigenetics"
+      ],
+      "summary": "In veterans receiving trauma-focused psychotherapy, remission was associated with changes in 12 blood DNA-methylation regions. ZFP57 also showed evidence in an independent prospective deployment cohort.",
+      "limitation": "Treatment included trauma-focused CBT and/or EMDR. This observational analysis does not isolate EMDR or establish altered gene expression from methylation alone."
+    },
+    {
+      "id": "pmid-31352130",
+      "title": "Pretreatment cortisol predicts trauma-focused psychotherapy response in youth with (partial) posttraumatic stress disorder.",
+      "year": 2019,
+      "design": "Prospective biomarker study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31352130/",
+      "topics": [
+        "biomarkers"
+      ],
+      "summary": "Among 53 young people aged 8–18 treated with EMDR or trauma-focused CBT, higher pretreatment basal salivary cortisol was associated with greater subsequent symptom improvement.",
+      "limitation": "The trauma script rarely produced a cortisol stress response. The predictive contribution was limited and insufficient for clinical application; this is not a gene-expression measurement."
+    },
+    {
+      "id": "pmid-35707677",
+      "title": "The Role of the Endocannabinoids 2-AG and Anandamide in Clinical Symptoms and Treatment Outcome in Veterans with PTSD.",
+      "year": 2022,
+      "design": "Longitudinal biomarker cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9190205/",
+      "topics": [
+        "biomarkers"
+      ],
+      "summary": "Plasma anandamide and 2-AG were measured in 54 veterans with PTSD and 26 combat controls. Pretreatment levels did not predict symptom reduction following trauma-focused therapy; cortisol decreased over time.",
+      "limitation": "Treatments included CBT with exposure or EMDR. Exploratory correlations require replication; endocannabinoid concentrations are distinct from gene expression."
+    },
+    {
+      "id": "pmid-40706348",
+      "title": "Stress and stress reactivity in posttraumatic stress disorder (PTSD) following eye movement desensitization (EMD): A randomized controlled trial.",
+      "year": 2025,
+      "design": "Randomized controlled component trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40706348/",
+      "topics": [
+        "biomarkers"
+      ],
+      "summary": "Ninety-one adults with PTSD received eye-movement desensitization or memory retrieval alone. Both groups showed reduced stress reactivity; the study found no specific overall benefit of eye movements and inconsistent cortisol differences.",
+      "limitation": "Saliva timing depended on participant adherence. This is the same registered component trial as the 2024 neurocognitive report, not an independent replication."
+    },
+    {
+      "id": "pmid-30760920",
+      "title": "Neural circuits underlying a psychotherapeutic regimen for fear disorders",
+      "year": 2019,
+      "design": "Experimental mouse neural-circuit study",
+      "url": "https://www.nature.com/articles/s41586-019-0931-y",
+      "topics": [
+        "bilateral-mechanisms"
+      ],
+      "summary": "Alternating bilateral visual stimulation during fear extinction recruited a superior-colliculus–thalamus–amygdala circuit in mice and reduced the return of conditioned fear. The experiments identify a possible neural mechanism relevant to eye-movement-based approaches.",
+      "limitation": "A mouse model inspired by a psychotherapeutic component; it is not a trial of clinical EMDR or a self-administered treatment in humans."
+    },
+    {
+      "id": "pmid-27698453",
+      "title": "Possible neural mechanisms of psychotherapy for trauma-related symptoms: cerebral responses to the neuropsychological treatment of post-traumatic stress disorder model individuals",
+      "year": 2016,
+      "design": "Human experimental neuroimaging study",
+      "url": "https://www.nature.com/articles/srep34610",
+      "topics": [
+        "bilateral-mechanisms"
+      ],
+      "summary": "During an EMDR-related procedure, healthy volunteers recalled moderately unpleasant memories while researchers measured cortical haemodynamic responses. The study examined temporal and orbitofrontal activity as possible correlates of memory processing.",
+      "limitation": "Participants were model volunteers, not a clinical PTSD cohort. The study does not establish treatment efficacy or a gene-expression effect."
+    },
+    {
+      "id": "vision-photoreceptor-mosaic-1998",
+      "title": "The photoreceptor mosaic",
+      "year": 1998,
+      "design": "Anatomical review of the human retinal photoreceptor mosaic",
+      "url": "https://www.nature.com/articles/eye1998142",
+      "topics": [
+        "vision-geometry"
+      ],
+      "summary": "Ahnelt describes how human rods and cones are distributed across the retina. Cone packing is especially dense near the fovea; different cone populations have different arrangements. This provides biological context for exploring local packing and sampling geometry in Vision Atlas.",
+      "limitation": "The review does not demonstrate a universal perfect hexagonal retina, tetrahedral visual processing, or a Fibonacci mechanism. It is anatomical evidence, not an EMDR treatment trial or a quantum-stability experiment."
+    },
+    {
+      "id": "vision-retinal-orientation-2011",
+      "title": "Retinal origin of orientation maps in visual cortex",
+      "year": 2011,
+      "design": "Computational model with comparative visual-cortex observations",
+      "url": "https://www.nature.com/articles/nn.2824",
+      "topics": [
+        "vision-geometry"
+      ],
+      "summary": "Paik and Ringach propose that interference between regularly spaced ON- and OFF-centre retinal ganglion-cell mosaics helps form orientation maps in visual cortex. Their model predicts hexagonal organisation of orientation-domain centres, with supporting patterns reported in four mammalian species.",
+      "limitation": "This is a proposed developmental mechanism with supporting observations. It does not establish that all visual cortex follows this model, that humans prefer hexagons, or that retinal geometry stabilises quantum information."
+    },
+    {
+      "id": "vision-hexadirectional-2018",
+      "title": "Hexadirectional coding of visual space in human entorhinal cortex",
+      "year": 2018,
+      "design": "Human fMRI during controlled visual tracking",
+      "url": "https://www.nature.com/articles/s41593-017-0050-8",
+      "topics": [
+        "vision-geometry"
+      ],
+      "summary": "Nau and colleagues found a sixfold directional pattern in human entorhinal-cortex activity during a visual tracking task. The result supports a grid-like representation of visual space and gives Vision Atlas a measured example of sixfold organisation in brain activity.",
+      "limitation": "An fMRI population signal is not a direct image of individual grid cells or proof of a tetrahedral eye mechanism. This study does not test Fibonacci sequences, EMDR outcomes, or quantum error correction."
+    }
+  ],
+  "quote": {
+    "text": "EMDR is akin to penicillin and clean water in its potential for transformational change in developing countries",
+    "attribution": "Rolf Carrière · former UNICEF Head of Health and Nutrition, India",
+    "source": "vision-source.json, page 1",
+    "status": "Wording reproduced from the repository. Dwyer & Hunter (2019), p. 12 and note 28, trace the comparison to his 2014 keynote. Original spoken wording not independently transcribed. Personal perspective, not a UNICEF institutional statement."
+  },
+  "molecularResearch": {
+    "status": "Proposed investigation; no Universal Mind molecular results reported",
+    "families": [
+      {
+        "id": "memory",
+        "title": "Learning & memory",
+        "genes": [
+          [
+            "NMDA receptor family",
+            "Glutamate receptors involved in synaptic plasticity. The assay panel needs specific GRIN subunit genes defined; NMDAR is not a single gene.",
+            "https://www.ncbi.nlm.nih.gov/gene/2904"
+          ]
+        ],
+        "question": "Do visual stimulation and the combined experience associate with molecular signatures relevant to learning and memory?",
+        "limit": "A blood RNA change does not demonstrate altered NMDA receptor function in the brain or improved memory. Cognitive measures address the behavioural question separately."
+      },
+      {
+        "id": "mood",
+        "title": "Mood & connection",
+        "genes": [
+          [
+            "OXTR",
+            "Oxytocin receptor; the proposed primary gene-expression target.",
+            "https://www.ncbi.nlm.nih.gov/gene/5021"
+          ],
+          [
+            "CD38",
+            "A multifunctional enzyme with roles in immune biology and oxytocin-related signalling.",
+            "https://www.ncbi.nlm.nih.gov/gene/952"
+          ],
+          [
+            "SLC6A4",
+            "The serotonin transporter, which regulates serotonin reuptake.",
+            "https://www.ncbi.nlm.nih.gov/gene/6532"
+          ],
+          [
+            "DRD2",
+            "The dopamine D2 receptor.",
+            "https://www.ncbi.nlm.nih.gov/gene/1813"
+          ]
+        ],
+        "question": "How do changes in candidate signalling systems relate to self-reported mood and felt connection?",
+        "limit": "These genes have many functions. Expression is not a direct reading of a person’s emotions, neurotransmitter levels or receptor activity."
+      },
+      {
+        "id": "stress",
+        "title": "Stress response",
+        "genes": [
+          [
+            "NR3C1",
+            "The glucocorticoid receptor, involved in cellular responses to cortisol.",
+            "https://www.ncbi.nlm.nih.gov/gene/2908"
+          ]
+        ],
+        "question": "Does the molecular stress-response profile change alongside physiological and reported stress?",
+        "limit": "Sampling time, cell composition and other exposures can influence blood expression. The direction of a change is not automatically beneficial."
+      },
+      {
+        "id": "immune",
+        "title": "Inflammation & immunity",
+        "genes": [
+          [
+            "IL6",
+            "The gene encoding interleukin-6, a cytokine involved in immune and inflammatory signalling.",
+            "https://www.ncbi.nlm.nih.gov/gene/3569"
+          ],
+          [
+            "DOCK2",
+            "An immune-cell signalling regulator; distinct from DOC2-family genes.",
+            "https://www.ncbi.nlm.nih.gov/gene/1794"
+          ],
+          [
+            "CD38",
+            "An enzyme and immune-cell marker, connecting several research questions.",
+            "https://www.ncbi.nlm.nih.gov/gene/952"
+          ]
+        ],
+        "question": "Do immune and inflammatory pathways show coordinated changes in response to the experience?",
+        "limit": "Gene expression, circulating protein levels and clinical inflammation are different measurements. A candidate association does not establish a trauma mechanism."
+      }
+    ],
+    "primaryTarget": "OXTR",
+    "measurement": "Paired blood gene expression; final assays and timing require laboratory agreement. Blood expression does not establish brain receptor function.",
+    "scope": "Ambition includes visual-only and other pathways; the current combined-experience comparison cannot isolate each component."
+  }
+}
