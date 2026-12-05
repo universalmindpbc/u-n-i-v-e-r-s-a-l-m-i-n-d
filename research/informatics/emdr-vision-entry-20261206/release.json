@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-06T06:03:25.487651+11:00",
+  "sourceCommit": "110660d42cafd4ba8fbb4a53c300522f2fd03a17",
+  "proofURL": "https://staging.universalmind.tv/informatics/research/?collection=vision",
+  "placement": "Immediately above the Vision research Contents heading",
+  "behaviour": "Opens the existing EMDR module in a native dialog inside the persistent Informatics experience; retains research location, scroll and shared film.",
+  "publicFiles": [
+    "Informatics/library.html",
+    "Informatics/library-learning.js",
+    "Informatics/library-learning.css"
+  ],
+  "productionCommit": "1836c0cfca52f7bd0a713a38259caea7522a61c9",
+  "productionTag": "production-2026-12-06-0552",
+  "productionScope": "Previously approved EMDR module only. New Vision entry is staging-only, awaiting proof and explicit production approval.",
+  "verification": [
+    "candidate-browser.json",
+    "staging-browser.json",
+    "staging-http.json"
+  ],
+  "transport": "Existing deploy-panthur-staging.sh informatics / Panthur FTP",
+  "loadingFix": "Waits for the active Vision collection before attaching; restores focus to the current card after the dialog close event."
+}
