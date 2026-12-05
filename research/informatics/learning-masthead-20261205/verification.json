@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "task": "Remove duplicate masthead from embedded Learning",
+  "integratedSourceCommit": "8a9c2310f79022ae87524a7930787e38dff3a764",
+  "dedicatedSourceCommit": "09e3f2abfa622506e65c6290d45db8610c3a07f4",
+  "sourcePullRequest": "https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-i-n-f-o-r-m-a-t-i-c-s/pull/2",
+  "candidate": {
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "pages": [
+      "library",
+      "528-hz"
+    ],
+    "backgroundModes": [
+      "white",
+      "black",
+      "video"
+    ],
+    "oneVisibleMasthead": true,
+    "standaloneBrandRetained": true,
+    "navigationAndSimulatedFullscreenOwnerRetained": true,
+    "processAudioMuted": true,
+    "nativeFullscreenInvoked": false,
+    "javascriptErrors": []
+  },
+  "checks": {
+    "check-learning.py": "passed; 12 publications, 41 quantitative rows",
+    "export-informatics.py --check": "passed; 1208 sources, dataset 519fe70f13a30292e322ae89ec7b31e4382f9a9a59a5138a56a4009c795303ac",
+    "learning-shell.js syntax": "passed",
+    "git diff --check": "passed"
+  },
+  "staging": "Pending combined release owned by parallel Learning chat 01a243d9-0eb3-7e60-9c50-765af3fb3dd6",
+  "productionModified": false
+}

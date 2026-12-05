@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "library",
+    "width": 1440,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  },
+  {
+    "kind": "module",
+    "width": 1440,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  },
+  {
+    "kind": "library",
+    "width": 390,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  },
+  {
+    "kind": "module",
+    "width": 390,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  },
+  {
+    "kind": "library",
+    "width": 320,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  },
+  {
+    "kind": "module",
+    "width": 320,
+    "oneVisibleMasthead": true,
+    "toolbarControlsPreserved": true,
+    "modes": 3,
+    "documentAndFullscreenOwnerRetained": true,
+    "passed": true
+  }
+]
