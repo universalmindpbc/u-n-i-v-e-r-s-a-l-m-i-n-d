@@ -41,3 +41,7 @@ Browser processes use `--mute-audio` before navigation and reject native fullscr
 `roundtrip.json` records complete reconstruction of all 1,210 dataset sources from both JSON and CSV exports. The discovery check passed 270 robot decisions, 2,685 HTML pages, 36,623 local links and 1,621 publication records.
 
 Production remains outside this release. The existing Panthur staging workflow is used.
+
+## Research entry callouts
+
+The brain-entrainment (topic i) and 7.83 Hz (topic iii) headings now reuse the existing 528 Hz callout component and styling. Both link to the unified module. The 528 Hz callout retains its markup. Candidate checks at 1440, 390 and 320 px verify all three cards, both new navigation paths, persistent document ownership and no card overflow. The discovery check now covers 36,625 local links.

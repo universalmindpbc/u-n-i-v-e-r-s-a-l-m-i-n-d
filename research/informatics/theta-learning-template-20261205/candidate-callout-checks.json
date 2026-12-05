@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1440,
+    "threeCallouts": true,
+    "bothNewLinksOpenModule": true,
+    "persistentDocument": true,
+    "noCardOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "threeCallouts": true,
+    "bothNewLinksOpenModule": true,
+    "persistentDocument": true,
+    "noCardOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "threeCallouts": true,
+    "bothNewLinksOpenModule": true,
+    "persistentDocument": true,
+    "noCardOverflow": true,
+    "errors": []
+  }
+]
