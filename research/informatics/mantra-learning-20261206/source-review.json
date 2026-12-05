@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-06",
+  "studies": [
+    {
+      "id": "mantra-mental-health-2022",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949812/",
+      "locations": [
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results"
+      ]
+    },
+    {
+      "id": "mantra-veterans-2018",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30449712/",
+      "locations": [
+        "Abstract \u00b7 Findings; DLF research summary, page 6"
+      ]
+    },
+    {
+      "id": "mantra-blood-pressure-2015",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25673114/",
+      "locations": [
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results"
+      ]
+    },
+    {
+      "id": "mantra-cardiovascular-2012",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23149426/",
+      "locations": [
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results",
+        "Abstract \u00b7 Results"
+      ]
+    },
+    {
+      "id": "mantra-breathing-2001",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+      "locations": [
+        "Table \u00b7 Respiratory frequency and variability, and sensitivity of baroreflex",
+        "Table \u00b7 Respiratory frequency and variability, and sensitivity of baroreflex"
+      ]
+    },
+    {
+      "id": "mantra-gene-expression-2023",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37560036/",
+      "locations": [
+        "Abstract \u00b7 Materials and methods; Results; Conclusions"
+      ]
+    }
+  ],
+  "acknowledgements": [
+    "https://www.davidlynchfoundation.org/message.html",
+    "https://www.davidlynchfoundation.org/pdf/Quiet-Time-Brochure.pdf",
+    "https://www.davidlynchfoundation.org/pdf/Research-on-TM.pdf",
+    "https://www.tm.org/what-is-tm"
+  ],
+  "interpretation": "Practice-specific findings are distinguished from experimental delivery of recorded mantra masked within music."
+}

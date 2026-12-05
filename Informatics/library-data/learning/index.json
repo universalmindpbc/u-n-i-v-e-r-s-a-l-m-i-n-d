@@ -27,12 +27,16 @@
       "records": 93,
       "url": "/informatics/research/learning/emdr/",
       "status": "available"
-    }
-  ],
-  "planned": [
+    },
     {
       "id": "004",
-      "title": "Subaudible mantra"
+      "slug": "subaudible-mantra",
+      "title": "Sub-audible mantra",
+      "subtitle": "Language, meditation & human biology.",
+      "researchAnalyses": 6,
+      "url": "/informatics/research/learning/subaudible-mantra/",
+      "status": "available"
     }
-  ]
+  ],
+  "planned": []
 }

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "universal-learning-mantra/v1",
+  "reviewedAt": "2026-12-06",
+  "title": "Sub-audible mantra",
+  "studies": [
+    {
+      "id": "mantra-mental-health-2022",
+      "short": "Álvarez-Pérez et al. / 2022",
+      "title": "Effectiveness of Mantra-Based Meditation on Mental Health: A Systematic Review and Meta-Analysis",
+      "headline": "A quieter mind. Measurable changes.",
+      "explanation": "A review of randomised trials found small to moderate improvements across several mental health measures. Select an outcome to explore the pooled estimate.",
+      "population": "Multiple populations · Randomised trials",
+      "duration": "Varied follow-up",
+      "practice": "TM and other mantra practices",
+      "methods": "Comparisons include passive and active controls. Bias and limited long-term evidence reduce certainty; the anxiety comparison with relaxation therapy was not significant. Hedges’ g is a standardised effect, not a percentage.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949812/",
+      "repositoryId": "language-i-pmid-35329068",
+      "metrics": [
+        {
+          "label": "Anxiety",
+          "category": "psychological",
+          "benefit": "anxiety",
+          "kind": "estimate",
+          "value": -0.46,
+          "unit": "g",
+          "ci": [
+            -0.6,
+            -0.32
+          ],
+          "domain": [
+            -1,
+            1
+          ],
+          "reference": 0,
+          "headline": "-0.46 g",
+          "caption": "Pooled difference versus control",
+          "note": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -0.6 to -0.32 g."
+        },
+        {
+          "label": "Depression",
+          "category": "psychological",
+          "benefit": "mood",
+          "kind": "estimate",
+          "value": -0.33,
+          "unit": "g",
+          "ci": [
+            -0.48,
+            -0.19
+          ],
+          "domain": [
+            -1,
+            1
+          ],
+          "reference": 0,
+          "headline": "-0.33 g",
+          "caption": "Pooled difference versus control",
+          "note": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -0.48 to -0.19 g."
+        },
+        {
+          "label": "Perceived stress",
+          "category": "psychological",
+          "benefit": "stress",
+          "kind": "estimate",
+          "value": -0.45,
+          "unit": "g",
+          "ci": [
+            -0.65,
+            -0.24
+          ],
+          "domain": [
+            -1,
+            1
+          ],
+          "reference": 0,
+          "headline": "-0.45 g",
+          "caption": "Pooled difference versus control",
+          "note": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -0.65 to -0.24 g."
+        },
+        {
+          "label": "Post-traumatic stress",
+          "category": "psychological",
+          "benefit": "trauma",
+          "kind": "estimate",
+          "value": -0.59,
+          "unit": "g",
+          "ci": [
+            -0.79,
+            -0.38
+          ],
+          "domain": [
+            -1,
+            1
+          ],
+          "reference": 0,
+          "headline": "-0.59 g",
+          "caption": "Pooled difference versus control",
+          "note": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -0.79 to -0.38 g."
+        },
+        {
+          "label": "Mental health quality of life",
+          "category": "psychological",
+          "benefit": "quality",
+          "kind": "estimate",
+          "value": 0.32,
+          "unit": "g",
+          "ci": [
+            0.15,
+            0.49
+          ],
+          "domain": [
+            -1,
+            1
+          ],
+          "reference": 0,
+          "headline": "+0.32 g",
+          "caption": "Pooled difference versus control",
+          "note": "Positive favours better quality of life. The interval shows uncertainty in the pooled estimate; individual results vary.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: 0.15 to 0.49 g."
+        }
+      ]
+    },
+    {
+      "id": "mantra-veterans-2018",
+      "short": "Nidich et al. / 2018",
+      "title": "Non-trauma-focused meditation versus exposure therapy in veterans with post-traumatic stress disorder: a randomised controlled trial",
+      "headline": "Relief from trauma symptoms.",
+      "explanation": "Veterans receiving TM showed clinically meaningful improvement in a trial comparing meditation, prolonged exposure and health education.",
+      "population": "203 veterans · Randomised trial",
+      "duration": "3 months",
+      "practice": "Taught Transcendental Meditation",
+      "methods": "Participants were assigned to TM (68), prolonged exposure (68), or PTSD health education (67). TM met the trial’s non-inferiority criterion versus prolonged exposure; this does not establish superiority. Clinical improvement meant a reduction of at least 10 CAPS points, not loss of diagnosis.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/30449712/",
+      "repositoryId": null,
+      "metrics": [
+        {
+          "label": "Clinically significant PTSD improvement",
+          "category": "psychological",
+          "benefit": "trauma",
+          "kind": "bars",
+          "values": [
+            {
+              "label": "Transcendental Meditation",
+              "value": 61
+            },
+            {
+              "label": "Prolonged exposure",
+              "value": 42
+            },
+            {
+              "label": "Health education",
+              "value": 32
+            }
+          ],
+          "unit": "%",
+          "headline": "61%",
+          "caption": "of the TM group had clinically significant improvement",
+          "note": "These are published response percentages, not recovery rates. The trial compared taught practices within care.",
+          "test": "CAPS score difference, TM vs health education: −14.6 points; 95% CI −23.3 to −5.9; p = 0.0009.",
+          "sourceLocation": "Abstract · Findings; DLF research summary, page 6",
+          "maximum": 100
+        }
+      ]
+    },
+    {
+      "id": "mantra-blood-pressure-2015",
+      "short": "Bai et al. / 2015",
+      "title": "Investigating the effect of transcendental meditation on blood pressure: a systematic review and meta-analysis",
+      "headline": "A modest shift in blood pressure.",
+      "explanation": "Across twelve studies, the TM groups had lower systolic and diastolic blood pressure than comparison groups.",
+      "population": "12 studies · 996 participants",
+      "duration": "Varied intervention lengths",
+      "practice": "Taught Transcendental Meditation",
+      "methods": "The review reports incomplete study-design and blood-pressure measurement information in the underlying trials. These pooled differences describe study groups; they do not predict an individual response.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25673114/",
+      "repositoryId": null,
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "category": "biological",
+          "benefit": "blood-pressure",
+          "kind": "estimate",
+          "value": -4.26,
+          "unit": "mmHg",
+          "ci": [
+            -6.06,
+            -2.23
+          ],
+          "domain": [
+            -8,
+            2
+          ],
+          "reference": 0,
+          "headline": "-4.26 mmHg",
+          "caption": "Pooled difference versus control",
+          "note": "Negative values indicate lower blood pressure in the TM groups. Values and confidence intervals are reported as published.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -6.06 to -2.23 mmHg."
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "category": "biological",
+          "benefit": "blood-pressure",
+          "kind": "estimate",
+          "value": -2.33,
+          "unit": "mmHg",
+          "ci": [
+            -3.7,
+            -0.97
+          ],
+          "domain": [
+            -8,
+            2
+          ],
+          "reference": 0,
+          "headline": "-2.33 mmHg",
+          "caption": "Pooled difference versus control",
+          "note": "Negative values indicate lower blood pressure in the TM groups. Values and confidence intervals are reported as published.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% confidence interval: -3.7 to -0.97 mmHg."
+        }
+      ]
+    },
+    {
+      "id": "mantra-cardiovascular-2012",
+      "short": "Schneider et al. / 2012",
+      "title": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+      "headline": "Following heart health over time.",
+      "explanation": "A trial in people with existing coronary heart disease examined clinical events alongside blood pressure.",
+      "population": "201 Black adults with coronary heart disease",
+      "duration": "Average follow-up · 5.4 years",
+      "practice": "Taught Transcendental Meditation",
+      "methods": "The primary endpoint combined death from any cause, nonfatal heart attack and nonfatal stroke. A hazard ratio describes relative event rates over time; it is not an absolute percentage of people protected. The secondary composite result was not statistically significant.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/23149426/",
+      "repositoryId": "language-i-pmid-23149426",
+      "metrics": [
+        {
+          "label": "Primary cardiovascular composite",
+          "category": "biological",
+          "benefit": "cardiovascular",
+          "kind": "estimate",
+          "value": 0.52,
+          "unit": "HR",
+          "ci": [
+            0.29,
+            0.92
+          ],
+          "domain": [
+            0,
+            1.5
+          ],
+          "reference": 1,
+          "headline": "48% lower",
+          "caption": "Relative hazard for the primary composite versus health education",
+          "note": "Hazard ratio 0.52. This result concerns adults with coronary heart disease, not a universal prevention claim.",
+          "sourceLocation": "Abstract · Results",
+          "test": "HR 0.52; 95% CI 0.29–0.92; p = 0.025."
+        },
+        {
+          "label": "Secondary cardiovascular composite",
+          "category": "biological",
+          "benefit": "cardiovascular",
+          "kind": "estimate",
+          "value": 0.76,
+          "unit": "HR",
+          "ci": [
+            0.51,
+            1.13
+          ],
+          "domain": [
+            0,
+            1.5
+          ],
+          "reference": 1,
+          "headline": "Uncertain difference",
+          "caption": "Secondary composite versus health education",
+          "note": "The interval crosses 1, the no-difference value. This endpoint combined cardiovascular death, revascularisation and cardiovascular hospitalisation.",
+          "sourceLocation": "Abstract · Results",
+          "test": "HR 0.76; 95% CI 0.51–1.13; p = 0.17."
+        },
+        {
+          "label": "Systolic blood pressure",
+          "category": "biological",
+          "benefit": "blood-pressure",
+          "kind": "estimate",
+          "value": -4.9,
+          "unit": "mmHg",
+          "ci": [
+            -8.3,
+            -1.5
+          ],
+          "domain": [
+            -10,
+            2
+          ],
+          "reference": 0,
+          "headline": "−4.9 mmHg",
+          "caption": "Difference versus health education",
+          "note": "A secondary blood-pressure outcome in the same clinical trial.",
+          "sourceLocation": "Abstract · Results",
+          "test": "95% CI −8.3 to −1.5 mmHg; p = 0.01."
+        }
+      ]
+    },
+    {
+      "id": "mantra-breathing-2001",
+      "short": "Bernardi et al. / 2001",
+      "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study",
+      "headline": "Voice, breath and heart rhythm.",
+      "explanation": "Spoken rhythmic recitation slowed breathing and changed cardiovascular regulation during a small laboratory comparison.",
+      "population": "23 healthy adults · Within-person comparison",
+      "duration": "Acute laboratory measurements",
+      "practice": "Active, spoken mantra",
+      "methods": "Participants completed several conditions. The table separates spoken mantra from prayer and controlled breathing. These acute physiological changes do not establish lasting clinical benefits or an effect of masked recordings.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+      "repositoryId": null,
+      "metrics": [
+        {
+          "label": "Breathing rate",
+          "category": "biological",
+          "benefit": "autonomic",
+          "kind": "bars",
+          "values": [
+            {
+              "label": "Spontaneous breathing",
+              "value": 14.1
+            },
+            {
+              "label": "Free talking",
+              "value": 7.6
+            },
+            {
+              "label": "Spoken mantra",
+              "value": 5.7
+            }
+          ],
+          "unit": "breaths/min",
+          "headline": "5.7",
+          "caption": "breaths per minute during spoken mantra",
+          "note": "Published means; SDs: 4.8, 2.4 and 0.6, respectively.",
+          "test": "Mantra vs spontaneous breathing: p < 0.001; vs free talking: p < 0.05.",
+          "sourceLocation": "Table · Respiratory frequency and variability, and sensitivity of baroreflex",
+          "maximum": null
+        },
+        {
+          "label": "Baroreflex sensitivity",
+          "category": "biological",
+          "benefit": "autonomic",
+          "kind": "bars",
+          "values": [
+            {
+              "label": "Spontaneous breathing",
+              "value": 10.5
+            },
+            {
+              "label": "Free talking",
+              "value": 9.5
+            },
+            {
+              "label": "Spoken mantra",
+              "value": 12.3
+            }
+          ],
+          "unit": "ms/mmHg",
+          "headline": "12.3",
+          "caption": "baroreflex sensitivity during spoken mantra",
+          "note": "A measure of heart-rate adjustment to changes in blood pressure. Published means; SDs: 5.3, 4.6 and 3.6, respectively.",
+          "test": "Mantra vs free talking: p < 0.05. The table does not mark significance versus spontaneous breathing.",
+          "sourceLocation": "Table · Respiratory frequency and variability, and sensitivity of baroreflex",
+          "maximum": null
+        }
+      ]
+    },
+    {
+      "id": "mantra-gene-expression-2023",
+      "short": "Walton et al. / 2023",
+      "title": "Transcendental Meditation practitioners show reduced expression of the Conserved Transcriptional Response to Adversity",
+      "headline": "A molecular research signal.",
+      "explanation": "Long-term practitioners had lower expression of a blood-cell gene profile associated with adversity, compared with matched controls.",
+      "population": "12 participants in total · Observational analysis",
+      "duration": "Practitioners averaged 38 years",
+      "practice": "Long-term TM technologies",
+      "methods": "A secondary analysis of a small, non-randomised study. Lifestyle differences and selection effects remain possible explanations. Blood-cell RNA does not directly measure brain receptor activity or demonstrate a causal meditation effect.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/37560036/",
+      "repositoryId": "language-mindfulness-rna-pmid-37560036",
+      "metrics": [
+        {
+          "label": "Stress-related gene expression",
+          "category": "biological",
+          "benefit": "gene-expression",
+          "kind": "qualitative",
+          "headline": "Early signal",
+          "caption": "Lower CTRA gene expression in practitioners",
+          "note": "CTRA is a composite pattern involving inflammatory and antiviral gene activity. Causality and specificity remain open.",
+          "test": "Observational finding · no clinical effect size inferred here.",
+          "sourceLocation": "Abstract · Materials and methods; Results; Conclusions",
+          "unit": ""
+        }
+      ]
+    }
+  ],
+  "benefits": [
+    {
+      "id": "stress",
+      "label": "Stress"
+    },
+    {
+      "id": "anxiety",
+      "label": "Anxiety"
+    },
+    {
+      "id": "mood",
+      "label": "Mood"
+    },
+    {
+      "id": "trauma",
+      "label": "Trauma symptoms"
+    },
+    {
+      "id": "quality",
+      "label": "Quality of life"
+    },
+    {
+      "id": "blood-pressure",
+      "label": "Blood pressure"
+    },
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular health"
+    },
+    {
+      "id": "autonomic",
+      "label": "Breath & autonomic regulation"
+    },
+    {
+      "id": "gene-expression",
+      "label": "Gene expression"
+    }
+  ],
+  "evidenceBoundary": "The studies concern practised meditation or spoken recitation. They do not establish equivalent benefits from recorded mantra masked within music."
+}

@@ -30,19 +30,19 @@ assert 'physicalAcoustics' not in m
 assert m['microdroplets']['streamId']=='485d250a2fcba20e8eb31bbe3b358221'
 assert 'code 133' in m['microdroplets']['stimulus']
 lib=json.loads((D/'learning/index.json').read_text())
-assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment','emdr']
-assert lib['planned'][0]['id']=='004'
+assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment','emdr','subaudible-mantra']
+assert lib['planned']==[]
 with (D/'learning/528-hz.csv').open() as f:
  rows=list(csv.DictReader(f))
 assert len(rows)==sum(len(met['values']) for s in m['studies'] for met in s.get('metrics',[]))
-for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html','emdr/index.html']:
+for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html','emdr/index.html','subaudible-mantra/index.html']:
  text=(ROOT/'Informatics/research/learning'/rel).read_text()
  assert 'universal / informatics' not in text.lower()
  assert text.count('class="brand-flower"')==2
  assert 'data-reading-background="white"' in text
  assert len(re.findall('rel="canonical"',text))==1
  assert not re.search(r'\b(?:should|could|would|shouldn.t|couldn.t|wouldn.t)\b',text,re.I)
-print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':3}))
+print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':4}))
 
 module_html=(ROOT/"Informatics/research/learning/528-hz/index.html").read_text()
 delivery=module_html.split('id="delivery"')[1].split("</section>")[0]
@@ -146,3 +146,30 @@ assert 'pools both groups' in studies['portal-1542d1de36c9']['methods']
 assert [v['value'] for v in studies['emdr-lee-cuijpers-2013']['metrics'][0]['values']]==[0.41,0.74]
 assert 'not a percentage' in studies['emdr-lee-cuijpers-2013']['methods']
 print(json.dumps({'passed':True,'module003Records':93,'researchCharts':len(parsed.cards),'outcomeRows':len(actual),'supportPathways':4,'organisationReferences':5,'csvEquivalent':True}))
+
+mantra=json.loads((D/'learning/subaudible-mantra.json').read_text())
+assert len(mantra['studies'])==6
+assert sum(len(s['metrics']) for s in mantra['studies'])==14
+assert len({b['id'] for b in mantra['benefits']})==9
+with (D/'learning/subaudible-mantra.csv').open() as f: mantra_rows=list(csv.DictReader(f))
+expected=[]
+for study in mantra['studies']:
+ for metric in study['metrics']:
+  if metric['kind']=='estimate':
+   assert metric['domain'][0]<=metric['ci'][0]<=metric['value']<=metric['ci'][1]<=metric['domain'][1]
+   assert metric['domain'][0]<=metric['reference']<=metric['domain'][1]
+  for value in metric.get('values',[{'label':metric['caption'],'value':metric.get('value','')}]):
+   expected.append((study['id'],metric['label'],str(value['value']),metric['unit']))
+assert [(r['study_id'],r['measure'],r['value'],r['unit']) for r in mantra_rows]==expected
+by_id={s['id']:s for s in mantra['studies']}
+assert [v['value'] for v in by_id['mantra-veterans-2018']['metrics'][0]['values']]==[61,42,32]
+assert by_id['mantra-cardiovascular-2012']['metrics'][1]['ci']==[.51,1.13]
+assert by_id['mantra-breathing-2001']['metrics'][1]['values'][-1]['value']==12.3
+page=(ROOT/'Informatics/research/learning/subaudible-mantra/index.html').read_text()
+assert 'collection=language&amp;chapter=7' in page
+assert 'David Lynch Foundation' in page and 'Transcendental Meditation organisation' in page
+assert 'primary schools and high schools in the United States' in page
+assert 'Benefits from recorded mantra masked within music remain a separate research question.' in page
+assert 'subaudible-mantra' in (ROOT/'Informatics/learning-reader.php').read_text()
+assert 'subaudible-mantra' in (ROOT/'Informatics/.htaccess').read_text()
+print(json.dumps({'passed':True,'module004Analyses':6,'outcomes':14,'benefitFilters':9,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))

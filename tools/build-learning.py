@@ -74,3 +74,6 @@ build_entrainment(shell,arrow,wave)
 
 from build_emdr_learning import build as build_emdr
 build_emdr(shell,arrow,wave)
+
+from build_mantra_learning import build as build_mantra
+build_mantra(shell,arrow,wave)

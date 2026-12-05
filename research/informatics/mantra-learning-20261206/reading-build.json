@@ -1,0 +1,10 @@
+{
+  "datasetManifestSHA256": "4c3dddabb8b520a031c76b9ebf9a69b89a087c340cd9ceebf117e0ad71dbd01e",
+  "oldSourceCount": 1213,
+  "newSourceCount": 1215,
+  "updatedPages": [
+    "Informatics/read/data.html",
+    "Informatics/llms.txt"
+  ],
+  "unrelatedGeneratedFormattingRestored": true
+}

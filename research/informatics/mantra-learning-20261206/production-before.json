@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://universalmind.tv/informatics/research/learning/?embedded=1",
+    "status": 200,
+    "sha256": "67a91c37b456f1ad91f4bdc7c7a8ab6147d5e7d39a106e6fc271d2f1acf7ac42"
+  },
+  {
+    "url": "https://universalmind.tv/informatics/library-data/learning/index.json",
+    "status": 200,
+    "sha256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3"
+  }
+]
