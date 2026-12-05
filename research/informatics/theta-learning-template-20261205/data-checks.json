@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "acousticRecords": 50,
+  "distinctRecords": 49,
+  "doubleBlind": 10,
+  "singleBlind": 7,
+  "randomisedControlled": 30,
+  "additionalSleepDeviceStudies": 2,
+  "percentagesChecked": 35,
+  "all17ContextReferences": 17
+}

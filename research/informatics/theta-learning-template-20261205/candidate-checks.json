@@ -1,0 +1,71 @@
+[
+  {
+    "width": 1440,
+    "processMuted": true,
+    "studyCards": 12,
+    "evidenceCounts": [
+      10,
+      7,
+      30,
+      50
+    ],
+    "brainwaveBands": 5,
+    "metricChecks": 27,
+    "interactiveAtlas": true,
+    "microscopyComponent": true,
+    "isochronicComparison": true,
+    "schumann": true,
+    "tmsConfidenceInterval": true,
+    "knowledgeCheck": true,
+    "threeBackgrounds": true,
+    "noOverflow": true,
+    "sameDocumentNavigation": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "processMuted": true,
+    "studyCards": 12,
+    "evidenceCounts": [
+      10,
+      7,
+      30,
+      50
+    ],
+    "brainwaveBands": 5,
+    "metricChecks": 27,
+    "interactiveAtlas": true,
+    "microscopyComponent": true,
+    "isochronicComparison": true,
+    "schumann": true,
+    "tmsConfidenceInterval": true,
+    "knowledgeCheck": true,
+    "threeBackgrounds": true,
+    "noOverflow": true,
+    "sameDocumentNavigation": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "processMuted": true,
+    "studyCards": 12,
+    "evidenceCounts": [
+      10,
+      7,
+      30,
+      50
+    ],
+    "brainwaveBands": 5,
+    "metricChecks": 27,
+    "interactiveAtlas": true,
+    "microscopyComponent": true,
+    "isochronicComparison": true,
+    "schumann": true,
+    "tmsConfidenceInterval": true,
+    "knowledgeCheck": true,
+    "threeBackgrounds": true,
+    "noOverflow": true,
+    "sameDocumentNavigation": true,
+    "errors": []
+  }
+]

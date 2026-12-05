@@ -14,7 +14,7 @@ $template = preg_replace('~<link\b[^>]*rel="canonical"[^>]*>~', '<link rel="cano
 if (preg_match('~<meta name="description" content="([^"]*)">~', $source, $description)) {
     $template = preg_replace('~<meta name="description" content="[^"]*">~', $description[0], $template, 1);
 }
-preg_match('~<main id="main">(.*?)</main>~s', $source, $content);
+preg_match('~<main\b[^>]*\bid="main"[^>]*>(.*?)</main>~s', $source, $content);
 $template = preg_replace('~<noscript>.*?</noscript>~s', '', $template);
 $readable = '<main id="learning-readable" class="research-reading-document">' . ($content[1] ?? '') . '</main>';
 $template = preg_replace_callback('~(<body\b[^>]*>)~', static fn($match) => $match[1] . $readable, $template, 1);

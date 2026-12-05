@@ -3,38 +3,73 @@
   "id": "002",
   "slug": "brain-entrainment",
   "title": "Brain entrainment",
-  "subtitle": "Measured changes. Human outcomes.",
+  "subtitle": "Rhythm, brainwaves & human biology.",
   "reviewedAt": "2026-12-05",
   "sourceRegister": "/informatics/library-data/sound-edition.json",
   "sourceTopic": "i",
   "systems": [
     {
       "id": "stress",
-      "title": "Anxiety & stress"
+      "title": "Anxiety & stress",
+      "text": "The clearest concentration of clinical research is around anxiety before medical procedures. Several trials report lower scores, but music without beats also helps in some comparisons.",
+      "measurement": "Questionnaires such as STAI measure reported anxiety; cortisol measures part of the hormonal stress response. Neither pinpoints a single brain region.",
+      "example": "pmid-41450809",
+      "region": "cortex",
+      "count": 31
     },
     {
       "id": "pain",
-      "title": "Pain & medication"
-    },
-    {
-      "id": "sleep",
-      "title": "Sleep"
-    },
-    {
-      "id": "cognition",
-      "title": "Cognition & function"
+      "title": "Pain & medication",
+      "text": "Some studies report lower pain scores or reduced analgesic and sedative requirements. These are different outcomes: using less medication does not automatically mean pain was lower.",
+      "measurement": "Pain is processed by distributed sensory and emotional networks. Drug dose, pain ratings and timing each matter.",
+      "example": "pmid-32564499",
+      "region": "cortex",
+      "count": 16
     },
     {
       "id": "autonomic",
-      "title": "Heart & autonomic"
+      "title": "Heart & autonomic",
+      "text": "Heart rate, blood pressure and heart-rate variability are the most frequently studied physiological measures in this collection. Results vary with the procedure, recovery period and comparator.",
+      "measurement": "Autonomic circuits connect the brain with the heart and circulation. HRV describes variation between heartbeats; its components need context.",
+      "example": "pmid-35713444",
+      "region": "stem",
+      "count": 16
     },
     {
       "id": "neural",
-      "title": "Brain activity"
+      "title": "Brain activity",
+      "text": "EEG studies show that some auditory patterns change measured brain activity. A response at the stimulus frequency and a change in overall band power are different observations.",
+      "measurement": "Scalp EEG measures the combined electrical activity of neuronal populations. It does not read thoughts or establish a therapeutic response.",
+      "example": "pmid-39004412",
+      "region": "auditory",
+      "count": 13
+    },
+    {
+      "id": "cognition",
+      "title": "Attention & function",
+      "text": "Attention and memory results depend on task and stimulus. A double-blind ADHD pilot found no advantage on objective attention tests; a stroke trial reported improved daily-living scores.",
+      "measurement": "Attention, memory and everyday function involve distributed networks. Improvements on one task cannot establish a general rise in intelligence.",
+      "example": "pmid-20117669",
+      "region": "cortex",
+      "count": 10
     },
     {
       "id": "biology",
-      "title": "Biological markers"
+      "title": "Hormones & biological markers",
+      "text": "Four distinct acoustic records address biological markers. The studies use different designs and measures, including cortisol, IGF-1 and BDNF, so a single molecular mechanism remains open.",
+      "measurement": "A measured biomarker change needs its own direction, comparator and sampling time. More or less of a molecule is not automatically better.",
+      "example": "pmid-42307797",
+      "region": "stem",
+      "count": 4
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep",
+      "text": "Only one of the 50 acoustic records is tagged primarily for sleep. The additional Schumann device studies below broaden this question, using a different form of stimulation.",
+      "measurement": "Sleep has its own measurable stages and rhythms. Diary scores, brain recordings and total sleep time answer different questions.",
+      "example": "pmid-38319068",
+      "region": "cortex",
+      "count": 1
     }
   ],
   "studies": [
@@ -107,7 +142,8 @@
         "label": "cardiovascular response to a stress task"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "abstract"
+      "sourceStatus": "abstract",
+      "headline": "The cardiovascular response to stress."
     },
     {
       "id": "pmid-25452734",
@@ -335,7 +371,8 @@
         "label": "intraoperative analgesic requirement"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "Less anaesthetic medication."
     },
     {
       "id": "pmid-20117669",
@@ -362,7 +399,8 @@
         "label": "between groups on objective attention tests"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "abstract"
+      "sourceStatus": "abstract",
+      "headline": "Attention did not improve beyond control."
     },
     {
       "id": "pmid-16115248",
@@ -415,7 +453,8 @@
         "label": "preoperative state-anxiety score"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "A quieter moment before surgery."
     },
     {
       "id": "pmid-22171868",
@@ -1198,7 +1237,8 @@
         "label": "state-anxiety score"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "Anxiety, heart rate and blood pressure."
     },
     {
       "id": "pmid-41911215",
@@ -1683,7 +1723,8 @@
         "label": "postoperative pain score"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "An alpha rhythm during cataract surgery."
     },
     {
       "id": "pmid-38319068",
@@ -1805,7 +1846,8 @@
         "label": "chronic-pain rating"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "abstract"
+      "sourceStatus": "abstract",
+      "headline": "Pain measured over minutes and days."
     },
     {
       "id": "pmid-33107329",
@@ -1883,7 +1925,8 @@
         "label": "first-day postoperative consumption"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "abstract"
+      "sourceStatus": "abstract",
+      "headline": "A lower postoperative morphine requirement."
     },
     {
       "id": "pmid-40269359",
@@ -2056,7 +2099,8 @@
         "label": "reported state-anxiety score change"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "Separate the music from the beat."
     },
     {
       "id": "pmid-38982009",
@@ -2184,7 +2228,8 @@
         "label": "Barthel Index after stroke"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "full-text"
+      "sourceStatus": "full-text",
+      "headline": "Everyday function after stroke."
     },
     {
       "id": "pmid-35655482",
@@ -2273,5 +2318,383 @@
     "recordOnly": 7,
     "quantitativeRecords": 17,
     "outcomeComparisons": 36
+  },
+  "featuredStudies": [
+    "pmid-41450809",
+    "pmid-16115248",
+    "pmid-32564499",
+    "pmid-36011825",
+    "src-d2427f4063b3",
+    "pmid-32412916",
+    "pmid-28544507",
+    "pmid-35713444",
+    "pmid-40621706",
+    "pmid-20117669"
+  ],
+  "evidenceOverview": {
+    "denominator": 50,
+    "distinctRecords": 49,
+    "double": [
+      "pmid-28544507",
+      "pmid-25452734",
+      "pmid-29297265",
+      "src-d2427f4063b3",
+      "pmid-20117669",
+      "pmid-16115248",
+      "pmid-42307797",
+      "pmid-32564499",
+      "pmid-40269359",
+      "pmid-35713444"
+    ],
+    "single": [
+      "pmid-9423966",
+      "pmid-41450809",
+      "pmid-41911215",
+      "pmid-39088370",
+      "pmid-36011825",
+      "pmid-38319068",
+      "pmid-40621706"
+    ],
+    "randomised": [
+      "pmid-28544507",
+      "pmid-25452734",
+      "pmid-29297265",
+      "src-d2427f4063b3",
+      "pmid-20117669",
+      "pmid-16115248",
+      "pmid-22171868",
+      "src-1023e40a3842",
+      "pmid-25635925",
+      "pmid-26612201",
+      "src-595a254107ad",
+      "pmid-41450809",
+      "pmid-41911215",
+      "pmid-40563070",
+      "pmid-42671585",
+      "pmid-42307797",
+      "pmid-39088370",
+      "pmid-32653082",
+      "pmid-36011825",
+      "pmid-38319068",
+      "pmid-32564499",
+      "pmid-33107329",
+      "pmid-32412916",
+      "pmid-40269359",
+      "pmid-36790246",
+      "pmid-35713444",
+      "pmid-38982009",
+      "pmid-42116620",
+      "pmid-40621706",
+      "pmid-35655482"
+    ],
+    "reported": [
+      "src-e3b0fd44d504"
+    ],
+    "countsNote": "Counts refer to the 50 acoustic publications. One conference report repeats the Gantt trial and is counted once. Randomised totals include clinical trials and controlled laboratory/crossover experiments. The unverified dissertation is excluded. Blinding categories overlap with the randomised total."
+  },
+  "bands": [
+    {
+      "id": "delta",
+      "name": "Delta",
+      "range": "0.5–4 Hz",
+      "hz": 2,
+      "theme": "Sleep",
+      "text": "Slow rhythms prominent in deep non-REM sleep. Delta activity also appears in other contexts; a delta stimulus does not guarantee sleep.",
+      "question": "In sleep research, investigators measure sleep stages, time asleep and awakenings."
+    },
+    {
+      "id": "theta",
+      "name": "Theta",
+      "range": "4–8 Hz",
+      "hz": 7.38,
+      "theme": "Mindfulness",
+      "text": "Associated with drowsiness and some meditative states, and involved in memory and cognitive control. Theta activity can accompany active tasks as well as rest.",
+      "question": "Our starting rhythm, 7.38 Hz, sits at the upper end of this conventional band."
+    },
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "range": "8–13 Hz",
+      "hz": 10,
+      "theme": "Calm",
+      "text": "Often prominent during relaxed wakefulness with eyes closed. Alpha also helps regulate attention and sensory processing; it is more than a relaxation signal.",
+      "question": "The 7–10 Hz target crosses high theta and low alpha. Band boundaries vary between papers."
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "range": "13–30 Hz",
+      "hz": 20,
+      "theme": "Active focus",
+      "text": "Associated with alertness, active thinking and motor processing. Beta is not simply a stress measure; its meaning depends on location and task.",
+      "question": "Changing stimulus frequency changes the research question; faster is not automatically better."
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "range": "30–100+ Hz",
+      "hz": 40,
+      "theme": "Inspiration",
+      "text": "Fast activity studied in perception, attention and memory. Gamma recordings require careful separation from muscle and other artefacts.",
+      "question": "The isochronic-derived comparison below studied gamma power and alpha changes, rather than the exact 7.38 Hz design."
+    }
+  ],
+  "educationSources": [
+    {
+      "label": "Brain rhythms and auditory stimulation · Dos Anjos et al. (2024)",
+      "url": "https://doi.org/10.1016/j.neuroscience.2024.07.014"
+    },
+    {
+      "label": "EEG responses and attention · original experiment (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448709/"
+    },
+    {
+      "label": "Sleep stages · US National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+    },
+    {
+      "label": "Earth–ionosphere resonance · NASA observations",
+      "url": "https://ntrs.nasa.gov/citations/20120000051"
+    }
+  ],
+  "schumannStudies": [
+    {
+      "id": "schumann-huang-2022",
+      "short": "Huang et al. · 2022",
+      "title": "The Subjective and Objective Improvement of Non-Invasive Treatment of Schumann Resonance in Insomnia—A Randomized and Double-Blinded Study",
+      "headline": "A double-blind test of sleep.",
+      "type": "Double-blind randomised trial",
+      "population": "40 completers · 20 per group",
+      "duration": "Nightly · 4 weeks",
+      "systems": [
+        "sleep"
+      ],
+      "explanation": "Subjective sleep quality improved more with the active device. Objective sleep changes within the active group did not establish a significant advantage over placebo.",
+      "delivery": "Bedside device emitting a composite described as 7.83 Hz plus theta and delta waves; matched inactive device. This was not a headphone audio trial and did not isolate 7.83 Hz.",
+      "limitation": "Small sample; 46 entered and 40 completed. Two participants stopped after headache or dizziness. The published device description lacks a complete field-dose specification. The corrigendum corrects the designer’s name.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189153/",
+      "sourceLabel": "Original full text · Tables 2–3; corrigendum checked",
+      "sourceStatus": "full-text",
+      "metrics": [
+        {
+          "label": "Subjective sleep quality",
+          "unit": "PSQI component points",
+          "values": [
+            {
+              "label": "Before",
+              "value": 1.95
+            },
+            {
+              "label": "After",
+              "value": 1.3
+            }
+          ],
+          "mode": "prepost",
+          "percentageChange": -33.3,
+          "caption": "lower subjective sleep-quality score · active-group baseline",
+          "test": "Between-group change p = 0.046; active-group time effect p = 0.001.",
+          "note": "Placebo: 2.10 → 1.85 points. This is one PSQI component, not the global sleep score. Relative change in a scale score, not the percentage of people cured.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189153/",
+          "sourceLocation": "Table 3"
+        },
+        {
+          "label": "Time to fall asleep · PSG",
+          "unit": "minutes",
+          "values": [
+            {
+              "label": "Before",
+              "value": 26.37
+            },
+            {
+              "label": "After",
+              "value": 17.31
+            }
+          ],
+          "mode": "prepost",
+          "percentageChange": -34.4,
+          "caption": "less time to fall asleep · within active group",
+          "test": "Within active group p = 0.012; between-group change p = 0.055.",
+          "note": "Placebo: 23.61 → 24.84 minutes. The between-group result did not reach the conventional 0.05 threshold.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189153/",
+          "sourceLocation": "Table 2"
+        },
+        {
+          "label": "Total sleep time · PSG",
+          "unit": "minutes",
+          "values": [
+            {
+              "label": "Before",
+              "value": 295.59
+            },
+            {
+              "label": "After",
+              "value": 322.1
+            }
+          ],
+          "mode": "prepost",
+          "percentageChange": 9.0,
+          "caption": "more recorded sleep · within active group",
+          "test": "Within active group p = 0.037; between-group change p = 0.495.",
+          "note": "Placebo: 306.53 → 307.53 minutes. The active-group increase alone does not establish superiority to placebo.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189153/",
+          "sourceLocation": "Table 2"
+        }
+      ]
+    },
+    {
+      "id": "schumann-park-2023",
+      "short": "Park et al. · 2023",
+      "title": "The Efficacy of 7.83 Hz Wave Generating Sleep Device for Improvement of Sleep Quality",
+      "headline": "Sleep diaries tell another part of the story.",
+      "type": "Uncontrolled before–after study",
+      "population": "37 participants analysed",
+      "duration": "1 baseline week · 1 device week",
+      "systems": [
+        "sleep"
+      ],
+      "explanation": "Participants reported falling asleep sooner during the device week. The study had no randomised sham group.",
+      "delivery": "A 7.83 Hz induction-coil sleep device placed 50–70 cm from the user. Alternating one-minute on/off periods for 30 minutes, followed by ten minutes off, repeated overnight.",
+      "limitation": "Self-reported sleep, fixed order and no blinding or sham comparison. Expectation, time and other factors may explain part of the change. Total sleep time did not significantly increase (p = 0.084).",
+      "sourceURL": "https://www.jcohns.org/archive/view_article_pubreader?pid=jcohns-34-4-152",
+      "sourceLabel": "Original full text · Table 2",
+      "sourceStatus": "full-text",
+      "metrics": [
+        {
+          "label": "Time to fall asleep · diary",
+          "unit": "minutes",
+          "values": [
+            {
+              "label": "Before",
+              "value": 46.9
+            },
+            {
+              "label": "After",
+              "value": 29.9
+            }
+          ],
+          "mode": "prepost",
+          "percentageChange": -36.2,
+          "caption": "less reported time to fall asleep · device week",
+          "test": "Paired before–after p = 0.003.",
+          "note": "No placebo comparator. These are average diary reports, not an EEG measurement.",
+          "sourceURL": "https://www.jcohns.org/archive/view_article_pubreader?pid=jcohns-34-4-152",
+          "sourceLocation": "Table 2"
+        }
+      ]
+    }
+  ],
+  "electromagneticContext": [
+    {
+      "id": "pmid-33111597",
+      "title": "Inhibition of B16F10 Cancer Cell Growth by Exposure to the Square Wave with 7.83+/-0.3Hz Involves L- and T-Type Calcium Channels",
+      "url": "https://doi.org/10.1080/15368378.2020.1839491",
+      "group": "Cell culture"
+    },
+    {
+      "id": "pmid-30889982",
+      "title": "Effects of extremely low-frequency electromagnetic fields on B16F10 cancer cells",
+      "url": "https://doi.org/10.1080/15368378.2019.1591438",
+      "group": "Cell culture"
+    },
+    {
+      "id": "src-944ec8023c08",
+      "title": "New Perspectives of Bioelectromagnetics in Biology and in Medicine: DNA Spectra for Diagnostic Purposes",
+      "url": "https://doi.org/10.1088/1742-6596/329/1/012011",
+      "group": "DNA / historical context"
+    },
+    {
+      "id": "src-5aaad2520e3b",
+      "title": "DNA waves and water",
+      "url": "https://doi.org/10.1088/1742-6596/306/1/012007",
+      "group": "DNA / historical context"
+    },
+    {
+      "id": "src-d8da0823ac49",
+      "title": "Transduction of DNA information through water and electromagnetic waves",
+      "url": "https://arxiv.org/pdf/1501.01620.pdf",
+      "group": "DNA / historical context"
+    },
+    {
+      "id": "pmid-20640802",
+      "title": "Electromagnetic detection of HIV DNA in the blood of AIDS patients treated by antiretroviral therapy",
+      "url": "https://doi.org/10.1007/s12539-009-0059-0",
+      "group": "DNA / historical context"
+    },
+    {
+      "id": "src-218662257ef3",
+      "title": "Analysis and Assessment of Gateway Process",
+      "url": "https://www.cia.gov/readingroom/docs/CIA-RDP96-00788R001700210016-5.pdf",
+      "group": "DNA / historical context"
+    },
+    {
+      "id": "pmid-19696930",
+      "title": "rTMS of the left dorsolateral prefrontal cortex modulates dopamine release in the ipsilateral anterior cingulate cortex and orbitofrontal cortex",
+      "url": "https://doi.org/10.1371/journal.pone.0006725",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-29170944",
+      "title": "Deep TMS of the insula using the H-coil modulates dopamine release: a crossover [11C] PHNO-PET pilot trial in healthy humans",
+      "url": "https://doi.org/10.1007/s11682-017-9800-1",
+      "group": "TMS research"
+    },
+    {
+      "id": "src-c64e6046b78d",
+      "title": "Striatal dopamine release after prefrontal repetitive transcranial magnetic stimulation in major depression: Preliminary results of a dynamic [123I] IBZM SPECT study",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022395605001214",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-17478041",
+      "title": "The effects of 10 Hz repetitive transcranial magnetic stimulation on resting EEG power spectrum in healthy subjects",
+      "url": "https://doi.org/10.1016/j.neulet.2007.04.030",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-31518601",
+      "title": "Simultaneous quantification of dopamine, serotonin, their metabolites and amino acids by LC-MS/MS in mouse brain following repetitive transcranial magnetic stimulation",
+      "url": "https://doi.org/10.1016/j.neuint.2019.104546",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-20378181",
+      "title": "Effects of 10 Hz repetitive transcranial magnetic stimulation (rTMS) on clinical global impression in chronic schizophrenia",
+      "url": "https://doi.org/10.1016/j.psychres.2009.01.014",
+      "group": "TMS research"
+    },
+    {
+      "id": "src-1848d7eaf430",
+      "title": "One session of high frequency repetitive transcranial magnetic stimulation (rTMS) to the right prefrontal cortex transiently reduces cocaine craving",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0376871606002225",
+      "group": "TMS research"
+    },
+    {
+      "id": "src-8ad1130190f0",
+      "title": "Theta-Burst Transcranial Magnetic Stimulation for Posttraumatic Stress Disorder",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31230462/",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-34050123",
+      "title": "Theta burst stimulation for the acute treatment of major depressive disorder: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1038/s41398-021-01441-4",
+      "group": "TMS research"
+    },
+    {
+      "id": "pmid-31794974",
+      "title": "One-year clinical outcomes following theta burst stimulation for post-traumatic stress disorder",
+      "url": "https://doi.org/10.1038/s41386-019-0584-4",
+      "group": "TMS research"
+    }
+  ],
+  "isochronicComparison": {
+    "study": "pmid-39004412",
+    "sample": 28,
+    "minutes": 4,
+    "sourceURL": "https://doi.org/10.1016/j.neuroscience.2024.07.014",
+    "gamma": "Greater EEG power change with isochronic-derived stimulation than binaural beats and white noise (p < 0.001).",
+    "alpha": "Alpha power progressively decreased during isochronic-derived stimulation; its time pattern differed from the two comparison conditions.",
+    "time": "Normalised power progressively increased more during isochronic-derived stimulation than binaural beats (p < 0.05).",
+    "scope": "Abstract-based directional illustration. Numerical effect sizes and participant-level EEG traces are unavailable here; the graphic does not recreate measured recordings. The experimental stimulus alternated audible frequencies and differs from a conventional fixed-carrier isochronic pulse."
   }
 }

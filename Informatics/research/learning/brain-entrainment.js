@@ -1,91 +1,39 @@
-/* Compact outcome explorer: four studies per page, with complete source data. */
+'use strict';
 (() => {
-  'use strict';
-  const dataNode = document.getElementById('brain-entrainment-data');
-  if (!dataNode) return;
-  const data = JSON.parse(dataNode.textContent);
-  const byId = new Map(data.studies.map(s => [s.id, s]));
-  const studies = data.displayOrder.map(id => byId.get(id));
-  const cards = new Map([...document.querySelectorAll('.be-card')].map(el => [el.dataset.study, el]));
-  const design = document.getElementById('be-design');
-  const outcomeSelect = document.getElementById('be-outcome');
-  const search = document.getElementById('be-search');
-  const prev = document.getElementById('be-prev');
-  const next = document.getElementById('be-next');
-  const pageLabel = document.getElementById('be-page');
-  const count = document.getElementById('be-count');
-  const explorer = document.getElementById('evidence-explorer');
-  let outcome = 'all', page = 0;
-  const perPage = 4;
-  const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const format = v => Number(v).toLocaleString('en', {maximumFractionDigits: 3});
-  function matches(s) {
-    if (outcome !== 'all' && !s.systems.includes(outcome)) return false;
-    const filter = design.value;
-    if (filter === 'blinded' && !['double','single'].includes(s.blinding)) return false;
-    if (['double','single'].includes(filter) && s.blinding !== filter) return false;
-    if (filter === 'randomised' && !s.randomized) return false;
-    if (filter === 'quantitative' && !s.metrics.length) return false;
-    const text = [s.short,s.title,s.delivery,s.explanation,s.type,...s.metrics.map(m=>m.label),...s.systems.map(id=>data.systems.find(x=>x.id===id)?.title)].join(' ').toLocaleLowerCase();
-    return search.value.trim().toLocaleLowerCase().split(/\s+/).every(term => text.includes(term));
-  }
-  function render(scroll = false) {
-    const filtered = studies.filter(matches);
-    const pages = Math.max(1, Math.ceil(filtered.length / perPage));
-    page = Math.max(0, Math.min(page, pages - 1));
-    const shown = new Set(filtered.slice(page * perPage, (page + 1) * perPage).map(s => s.id));
-    cards.forEach((card,id) => { card.hidden = !shown.has(id); });
-    count.textContent = filtered.length ? `Studies ${page * perPage + 1}–${Math.min((page + 1) * perPage, filtered.length)} of ${filtered.length}` : 'No matching studies';
-    outcomeSelect.value = outcome;
-    pageLabel.textContent = `Page ${page + 1} of ${pages}`;
-    prev.disabled = page === 0;
-    document.querySelector('[data-be-prev]').disabled = prev.disabled;
-    next.disabled = page + 1 === pages;
-    document.querySelector('[data-be-next]').disabled = next.disabled;
-    document.getElementById('be-empty').hidden = !!filtered.length;
-    document.querySelector('.be-pagination').hidden = !filtered.length;
-    document.querySelectorAll('[data-be-filter]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.beFilter === outcome)));
-    if (scroll) explorer.scrollIntoView({behavior:'instant',block:'start'});
-  }
-  function result(m) {
-    const numeric = ['prepost','between'].includes(m.mode);
-    const headline = numeric ? `${m.percentageChange > 0 ? '+' : ''}${m.percentageChange.toFixed(1)}%`.replace('-','−') : m.headline;
-    const signed = m.values.some(v=>v.value<0);
-    const max = Math.max(...m.values.map(v=>Math.abs(v.value)), 0.001);
-    const bars = m.values.map(v => {
-      const width = Math.abs(v.value)/max*(signed ? 48 : 100);
-      const left = signed ? (v.value<0 ? 50-width : 50) : 0;
-      return `<div class="bar-row"><div><span>${esc(v.label)}</span><strong>${format(v.value)} <small>${esc(m.unit)}</small></strong></div><div class="bar-track ${signed?'be-signed':''}"><span style="width:${width}%;margin-left:${left}%"></span></div></div>`;
-    }).join('');
-    const kind = {prepost:'Change from baseline',between:'Difference between conditions',reported:'Percentage reported by authors',absolute:'Published change · original units'}[m.mode];
-    return `<div class="be-result"><h3 class="be-headline">${esc(headline)}</h3><p class="be-caption">${esc(m.caption)}</p><div class="bars" aria-label="Published measurements">${bars}</div><p class="be-test">${esc(m.test)}</p><p class="be-comparison">${kind}</p></div>`;
-  }
-  document.querySelectorAll('[data-be-metric]').forEach(select => select.addEventListener('change', () => {
-    const card = select.closest('.be-card');
-    const m = byId.get(card.dataset.study).metrics[Number(select.value)];
-    const target = card.querySelector('[data-be-output]');
-    target.setAttribute('aria-live','polite');
-    target.setAttribute('aria-atomic','true');
-    target.innerHTML = result(m);
-    const provenance = card.querySelector('[data-be-provenance]');
-    provenance.innerHTML = `<p><strong>Reading this result</strong><br>${esc(m.note)}</p><p class="source-status">Numerical source: ${esc(m.sourceLocation)}</p><p><a href="${esc(m.sourceURL)}" target="_blank" rel="noopener noreferrer">Source for this measure</a></p>`;
-  }));
-  document.querySelectorAll('[data-be-filter]').forEach(b => b.addEventListener('click',()=>{outcome=b.dataset.beFilter;page=0;render();}));
-  outcomeSelect.addEventListener('change',()=>{outcome=outcomeSelect.value;page=0;render();});
-  design.addEventListener('change',()=>{page=0;render();});
-  search.addEventListener('input',()=>{page=0;render();});
-  document.getElementById('be-reset').addEventListener('click',()=>{outcome='all';page=0;design.value='all';search.value='';render();});
-  [prev,document.querySelector('[data-be-prev]')].forEach(b=>b.addEventListener('click',()=>{page--;render(true);}));
-  [next,document.querySelector('[data-be-next]')].forEach(b=>b.addEventListener('click',()=>{page++;render(true);}));
-  function reveal(id) {
-    const index = studies.findIndex(s=>s.id===id);
-    if(index<0) return;
-    outcome='all';design.value='all';search.value='';page=Math.floor(index/perPage);render();
-    const card=cards.get(id);card.querySelector('details').open=true;
-    card.scrollIntoView({behavior:'instant',block:'start'});
-  }
-  document.querySelectorAll('[data-be-study]').forEach(a=>a.addEventListener('click',event=>{event.preventDefault();reveal(a.dataset.beStudy);}));
-  document.querySelector('.be-controls').hidden=false;
-  render();
-  if(location.hash.startsWith('#study-')) reveal(location.hash.slice(7));
+ const node=document.getElementById('entrainment-data');if(!node)return;
+ const data=JSON.parse(node.textContent),$=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const studies=new Map([...data.studies,...data.schumannStudies].map(s=>[s.id,s]));
+ const press=(selector,target)=>all(selector).forEach(b=>b.setAttribute('aria-pressed',String(b===target)));
+ const fmt=x=>Number(x).toLocaleString('en',{maximumFractionDigits:2});
+ function chart(m){
+  const signed=m.values.some(v=>v.value<0),max=Math.max(...m.values.map(v=>Math.abs(v.value)))||1;
+  const headline=['prepost','between'].includes(m.mode)?`${m.percentageChange>=0?'+':'−'}${Math.abs(m.percentageChange).toFixed(1)}%`:(m.headline||`${m.values.at(-1).value} ${m.unit}`);
+  const bars=m.values.map(v=>{const w=Math.abs(v.value)/max*(signed?48:100),left=signed?(v.value<0?50-w:50):0;return `<div class="bar-row"><div><span>${esc(v.label)}</span><strong>${fmt(v.value)} <small>${esc(m.unit)}</small></strong></div><div class="bar-track ${signed?'signed':''}"><span style="width:${w}%;margin-left:${left}%"></span></div></div>`;}).join('');
+  return `<div class="chart-headline">${esc(headline)}</div><p class="chart-caption">${esc(m.caption)}</p><div class="bars">${bars}</div><p class="statistic">${esc(m.test)}</p><p class="chart-note">${esc(m.note)}</p>`;
+ }
+ all('[data-be-metric]').forEach(el=>el.addEventListener('change',()=>{const card=el.closest('[data-study]');card.querySelector('.chart-output').innerHTML=chart(studies.get(card.dataset.study).metrics[Number(el.value)]);}));
+ const evidenceCopy={
+  double:['Double-blind comparisons','Ten distinct studies have double blinding documented in the reviewed source. Masking helps reduce expectation and observer effects. The roles masked differ by protocol; Padmanabhan’s no-audio arm was unmasked.'],
+  single:['Single-blind comparisons','Seven studies report masking of one party, such as participants, assessors or surgeons. Those designs reduce some biases while leaving others possible.'],
+  randomised:['Random allocation strengthens a comparison','Thirty distinct randomised controlled studies have reviewed primary abstracts or full papers. This total includes clinical trials, crossover studies and controlled laboratory experiments. Randomisation balances groups on average; it does not guarantee successful masking or a positive result.'],
+  collection:['Fifty publications, distilled','The collection contains clinical trials, laboratory experiments, exploratory studies and three research reviews. One conference report repeats a later journal trial. Ten acoustic examples teach the main findings here; all fifty source records remain accessible below.']
+ };
+ all('[data-evidence]').forEach(b=>b.addEventListener('click',()=>{
+  const panel=$('#evidence-detail'),open=b.getAttribute('aria-expanded')==='true';all('[data-evidence]').forEach(x=>x.setAttribute('aria-expanded','false'));
+  if(open){panel.hidden=true;return;}b.setAttribute('aria-expanded','true');
+  const key=b.dataset.evidence,ids=key==='collection'?data.studies.map(s=>s.id):data.evidenceOverview[key],copy=evidenceCopy[key];
+  panel.innerHTML=`<h3>${copy[0]}</h3><p>${copy[1]}</p><p class="fineprint">${esc(data.evidenceOverview.countsNote)}</p><details><summary>View the ${ids.length} supporting ${key==='collection'?'publications':'studies'}</summary><ul class="source-list">${ids.map(id=>{const s=studies.get(id);return `<li><small>${esc(s.type)}</small><a href="${esc(s.sourceURL)}" target="_blank" rel="noopener noreferrer">${esc(s.short)} · ${esc(s.title)}</a></li>`;}).join('')}</ul></details>`;panel.hidden=false;
+ }));
+ function waveform(hz){return Array.from({length:721},(_,i)=>`${i?'L':'M'}${i},${(65-35*Math.sin(2*Math.PI*hz*i/720)).toFixed(2)}`).join(' ');}
+ all('[data-band]').forEach(b=>b.addEventListener('click',()=>{const band=data.bands.find(x=>x.id===b.dataset.band);press('[data-band]',b);$('#band-content').innerHTML=`<p class="eyebrow">${esc(band.name)} · ${esc(band.theme)}</p><h3>${esc(band.range)}</h3><p>${esc(band.text)}</p><p class="fineprint">${esc(band.question)}</p>`;$('#band-wave').setAttribute('d',waveform(band.hz));$('#band-wave').parentElement.setAttribute('aria-label',`Illustrative ${band.hz} Hz waveform over one second`);}));
+ function pulse(hz){$('#pulse-value').textContent=fmt(hz);$('#pulse-period').textContent=(1000/hz).toFixed(1);const path=Array.from({length:721},(_,i)=>`${i?'L':'M'}${i},${((i/720*hz)%1)<.4?20:80}`).join(' ');$('#pulse-wave').setAttribute('d',path);$('#pulse-scope').setAttribute('aria-label',`Illustrative ${hz} Hz pulse envelope over one second`);}
+ all('[data-pulse]').forEach(b=>b.addEventListener('click',()=>{press('[data-pulse]',b);pulse(Number(b.dataset.pulse));}));pulse(7.38);
+ const eegLabels={gamma:['Larger power change','Gamma power increased','Gamma power increased'],alpha:['Power fell over time','Different time pattern','Different time pattern'],time:['Progressive power increase','Smaller change versus ITd','No time comparison stated']};
+ all('[data-eeg]').forEach(b=>b.addEventListener('click',()=>{press('[data-eeg]',b);const k=b.dataset.eeg;all('#eeg-comparison h3').forEach((h,i)=>h.textContent=eegLabels[k][i]);$('#eeg-finding').textContent=data.isochronicComparison[k];}));
+ function atlas(id){const s=data.systems.find(x=>x.id===id);all('[data-atlas]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.atlas===id)));all('.brain-atlas [data-region]').forEach(g=>g.classList.toggle('active',g.dataset.region===s.region));const local=$(`#study-${s.example}`),link=local?`#study-${s.example}`:s.example==='pmid-39004412'?'#isochronic':`/informatics/research/?collection=all&record=${s.example}`;$('#atlas-description').innerHTML=`<h3>${esc(s.title)}</h3><p>${esc(s.text)}</p><p class="fineprint">${esc(s.measurement)}</p><p class="fineprint">${s.count} distinct records address this area.</p><a href="${esc(link)}">Explore a measured example <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;}
+ all('[data-atlas]').forEach(b=>b.addEventListener('click',()=>atlas(b.dataset.atlas)));atlas('stress');
+ all('[data-cell]').forEach(b=>b.addEventListener('click',()=>{press('[data-cell]',b);const n=Number(b.dataset.cell);all('#cell-grid i').forEach((el,i)=>{el.classList.toggle('cell-inhibited',i<Math.floor(n));el.classList.toggle('cell-partial',i===Math.floor(n)&&n%1>0);});$('#cell-result').innerHTML=`<strong>${n}%</strong> reported growth inhibition versus control.`;}));
+ all('[data-tms]').forEach(b=>b.addEventListener('click',()=>{press('[data-tms]',b);const sham=b.dataset.tms==='sham',v=sham?2.4:1.02,lo=sham?1.27:.85,hi=sham?4.55:1.23;$('#tms-output').innerHTML=`<div class="chart-headline">${v.toFixed(2)}×</div><p class="chart-caption">relative likelihood of clinical response</p><p class="statistic">95% CI ${lo.toFixed(2)}–${hi.toFixed(2)} · p = ${sham?'0.007':'0.80'}</p>`;const x=a=>25+90*a;$('#tms-ci').setAttribute('d',`M${x(lo)} 45H${x(hi)}M${x(lo)} 34V56M${x(hi)} 34V56`);$('#tms-point').setAttribute('cx',x(v));$('#tms-chart').setAttribute('aria-label',`Risk ratio ${v} with 95 percent confidence interval ${lo} to ${hi}; no difference is 1`);}));
+ all('[data-answer]').forEach(b=>b.addEventListener('click',()=>{$('#check-feedback').textContent=b.dataset.answer==='comparison'?'Exactly. Check the original scores, who was studied, the control group and the between-group statistical result. A percentage alone cannot separate the beat from music, expectation or time.':b.dataset.answer==='frequency'?'Frequency is part of the method. To interpret the result, also check the original scores and what happened in the comparison group.':'A 30% change in a group’s mean score does not mean every participant improved by 30%, or that 30% recovered.';press('[data-answer]',b);}));
 })();
