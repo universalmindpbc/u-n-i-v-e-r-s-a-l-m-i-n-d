@@ -24,7 +24,11 @@ def asset(item):
 
 assets=[('Informatics/research/learning/emdr/index.html','/informatics/research/learning/emdr/?embedded=1')]
 for suffix in ['emdr.js','emdr.css','assets/va.png','assets/open-arms.png']:
-    assets.append(('Informatics/research/learning/emdr/'+suffix,'/informatics/research/learning/emdr/'+suffix))
+    url='/informatics/research/learning/emdr/'+suffix
+    if suffix in ['emdr.js','emdr.css']:
+        page=(ROOT/'Informatics/research/learning/emdr/index.html').read_text()
+        url=re.search(re.escape(url)+r'\?v=[^\"]+',page).group()
+    assets.append(('Informatics/research/learning/emdr/'+suffix,url))
 for suffix in ['emdr.json','emdr.csv','emdr-outcomes.csv','index.json']:
     assets.append(('Informatics/library-data/learning/'+suffix,'/informatics/library-data/learning/'+suffix))
 assets += [('Informatics/exports/manifest.json','/informatics/exports/manifest.json'),('Informatics/research/learning/index.html','/informatics/research/learning/?embedded=1')]

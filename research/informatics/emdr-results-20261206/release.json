@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "sourceCommit": "dd3edf86d08aecc0bbb901eff9ef24e10caeb90a",
+  "baselineStagingCommit": "72bc8f7204548718b2e9686d832642f3b2223eaf",
+  "productionCommitUnchanged": "4a49dfbee69c8b62443e5befbdb11830269ae5e6",
+  "stagingURL": "https://staging.universalmind.tv/informatics/research/learning/emdr/",
+  "deployment": "Existing deploy-panthur-staging.sh informatics; 16 changed assets via Panthur FTP",
+  "datasetVersion": "94c448d9ea0b0bfd33963d112ff8e4a7d08abca174ba6a04d759d771a2fe5598",
+  "verification": {
+    "browser": "staging-browser.json",
+    "navigation": "staging-navigation.json",
+    "sourceParityAndDownloads": "staging-http.json",
+    "sourceReview": "source-audit.json",
+    "moduleLength": "length-comparison.json",
+    "completeExports": "complete-roundtrip.json"
+  },
+  "productionModified": false,
+  "referenceLearningPagesModified": false,
+  "mediaQA": "Separate headless Chromium with --mute-audio confirmed before navigation. Native fullscreen disabled. Media paused and every automated context closed.",
+  "assetCache": "HTTP parity checks use the exact versioned CSS/JS URLs referenced by the deployed HTML; data JSON and manifest are dynamic."
+}
