@@ -4,7 +4,7 @@
   if (!root) return;
   const data = JSON.parse(document.getElementById('mantra-data').textContent);
   const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const fmt = value => Number(value).toLocaleString('en', {maximumFractionDigits: 2}).replace('-', '−');
+  const fmt = value => Number(value).toLocaleString('en', {maximumFractionDigits: 3}).replace('-', '−');
   function render(card, metric) {
     let plot;
     if (metric.kind === 'bars') {
@@ -20,7 +20,8 @@
     } else {
       plot = '<div class="gene-signal"><span>Inflammatory signalling</span><span>Antiviral signalling</span><strong>Blood-cell RNA</strong></div>';
     }
-    card.querySelector('.chart-output').innerHTML = `<div class="chart-headline">${esc(metric.headline)}</div><p class="chart-caption">${esc(metric.caption)}</p>${plot}<p class="statistic">${esc(metric.test)}</p><p class="chart-note">${esc(metric.note)}</p>`;
+    const changes = metric.changes ? `<div class="percent-changes">${metric.changes.map(c => `<span><strong>${fmt(c.percent)}%</strong> ${esc(c.label)}</span>`).join('')}</div><p class="change-basis">${esc(metric.changeBasis)}</p>` : '';
+    card.querySelector('.chart-output').innerHTML = `<div class="chart-headline">${esc(metric.headline)}</div><p class="chart-caption">${esc(metric.caption)}</p>${plot}${changes}<p class="statistic">${esc(metric.test)}</p><p class="chart-note">${esc(metric.note)}</p>`;
     card.querySelector('.source-status').textContent = 'Chart source: ' + metric.sourceLocation + '.';
   }
   root.querySelectorAll('[data-mantra-metric]').forEach(select => select.addEventListener('change', () => {
@@ -29,11 +30,13 @@
   }));
   let category = 'all';
   const benefit = root.querySelector('#mantra-benefit');
+  const practice = root.querySelector('#mantra-practice');
+  const community = root.querySelector('#mantra-community');
   function filter() {
     let count = 0, outcomes = 0;
     data.studies.forEach(study => {
       const card = root.querySelector(`[data-study="${study.id}"]`);
-      const matches = study.metrics.map((m,i) => ({m,i})).filter(({m}) => (category === 'all' || m.category === category) && (benefit.value === 'all' || m.benefit === benefit.value));
+      const matches = study.metrics.map((m,i) => ({m,i})).filter(({m}) => (practice.value === 'all' || study.practiceGroup === practice.value) && (community.value === 'all' || study.community === community.value) && (category === 'all' || m.category === category) && (benefit.value === 'all' || m.benefit === benefit.value));
       card.hidden = matches.length === 0;
       if (!matches.length) return;
       count++; outcomes += matches.length;
@@ -44,8 +47,12 @@
         render(card, study.metrics[Number(select.value)]);
       }
     });
-    root.querySelector('#research-count').textContent = `${count} research ${count === 1 ? 'analysis' : 'analyses'} · ${outcomes} ${outcomes === 1 ? 'outcome' : 'outcomes'}`;
+    root.querySelector('#mantra-empty').hidden = count > 0;
+    root.querySelector('#research-count').textContent = `${count} ${count === 1 ? 'study' : 'studies'} · ${outcomes} ${outcomes === 1 ? 'outcome' : 'outcomes'}`;
   }
+  practice.addEventListener('change', filter);
+  community.addEventListener('change', filter);
+  root.querySelector('#mantra-reset').addEventListener('click', () => { category = 'all'; benefit.value = practice.value = community.value = 'all'; categoryState(); filter(); });
   function categoryState() {
     root.querySelectorAll('[data-category]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.category === category)));
   }
@@ -53,6 +60,23 @@
     category = button.dataset.category; benefit.value = 'all'; categoryState(); filter();
   }));
   benefit.addEventListener('change', () => { category = 'all'; categoryState(); filter(); });
+  const stepButtons = [...root.querySelectorAll('[data-path-step]')];
+  const stepPanels = [...root.querySelectorAll('.path-panel')];
+  function showStep(index) {
+    stepButtons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+    stepPanels.forEach((panel, i) => { panel.hidden = i !== index; });
+  }
+  stepButtons.forEach((button, i) => button.addEventListener('click', () => showStep(i)));
+  showStep(0);
+  const voiceLayer = root.querySelector('#voice-layer');
+  voiceLayer.addEventListener('input', () => {
+    const fraction = Number(voiceLayer.value) / 100;
+    root.querySelector('.tutorial-wave').style.setProperty('--voice-level', String(.15 + fraction * .85));
+    root.querySelector('.tutorial-wave').style.setProperty('--voice-scale', String(.3 + fraction * 2.5));
+    const label = fraction < .34 ? 'Quiet layer beneath music' : fraction < .67 ? 'Voice blended with music' : 'Voice prominent in the illustration';
+    root.querySelector('.mix-status').textContent = label;
+    voiceLayer.setAttribute('aria-valuetext', label);
+  });
   const modes = {
     active: ['Mantra in the voice', 'A mantra is spoken or chanted aloud, with voice, rhythm and breath.', 'Illustration of an audible spoken mantra waveform'],
     silent: ['Mantra in the mind', 'A mantra is repeated or imagined internally, in the inner voice.', 'Conceptual illustration of internally repeated mantra, not a sound recording'],

@@ -1,0 +1,4 @@
+{"passed": true, "module001Publications": 12, "module001QuantitativeRows": 41, "provenanceBoundaries": true, "brandMatchesExisting": true, "availableModules": 4}
+{"passed": true, "module002Records": 50, "teachingCards": 12, "numericalComparisons": 39, "outcomeRows": 93}
+{"passed": true, "module003Records": 93, "researchCharts": 8, "outcomeRows": 41, "supportPathways": 4, "organisationReferences": 5, "csvEquivalent": true}
+{"passed": true, "module004Analyses": 24, "outcomes": 39, "benefitFilters": 15, "csvRows": 95, "csvEquivalent": true, "clinicalComparisonsChecked": true}

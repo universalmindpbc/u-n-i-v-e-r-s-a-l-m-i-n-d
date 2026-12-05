@@ -148,13 +148,16 @@ assert 'not a percentage' in studies['emdr-lee-cuijpers-2013']['methods']
 print(json.dumps({'passed':True,'module003Records':93,'researchCharts':len(parsed.cards),'outcomeRows':len(actual),'supportPathways':4,'organisationReferences':5,'csvEquivalent':True}))
 
 mantra=json.loads((D/'learning/subaudible-mantra.json').read_text())
-assert len(mantra['studies'])==6
-assert sum(len(s['metrics']) for s in mantra['studies'])==14
-assert len({b['id'] for b in mantra['benefits']})==9
+assert len(mantra['studies'])==24
+assert sum(len(s['metrics']) for s in mantra['studies'])==39
+assert len({b['id'] for b in mantra['benefits']})==15
 with (D/'learning/subaudible-mantra.csv').open() as f: mantra_rows=list(csv.DictReader(f))
 expected=[]
 for study in mantra['studies']:
  for metric in study['metrics']:
+  for change in metric.get('changes',[]):
+   assert change['percent']==round((change['followup']-change['baseline'])/change['baseline']*100,1)
+   assert [change['baseline'],change['followup']]==[v['value'] for v in metric['values'] if v['label'].startswith(change['label']+' · ')]
   if metric['kind']=='estimate':
    assert metric['domain'][0]<=metric['ci'][0]<=metric['value']<=metric['ci'][1]<=metric['domain'][1]
    assert metric['domain'][0]<=metric['reference']<=metric['domain'][1]
@@ -172,4 +175,23 @@ assert 'primary schools and high schools in the United States' in page
 assert 'Benefits from recorded mantra masked within music remain a separate research question.' in page
 assert 'subaudible-mantra' in (ROOT/'Informatics/learning-reader.php').read_text()
 assert 'subaudible-mantra' in (ROOT/'Informatics/.htaccess').read_text()
-print(json.dumps({'passed':True,'module004Analyses':6,'outcomes':14,'benefitFilters':9,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))
+print(json.dumps({'passed':True,'module004Analyses':24,'outcomes':39,'benefitFilters':15,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))
+
+assert len({s['id'] for s in mantra['studies']})==24
+assert len({s['sourceURL'] for s in mantra['studies']})==24
+assert all(s['community'] in {c['id'] for c in mantra['communities']} for s in mantra['studies'])
+assert all(s['practiceGroup'] in {p['id'] for p in mantra['practices']} for s in mantra['studies'])
+assert by_id['ibobbly-indigenous-2017']['metrics'][0]['changes'][0]['percent']==-41.4
+assert 'not significant' in by_id['ibobbly-indigenous-2017']['metrics'][0]['note']
+assert 'nonsignificant' in by_id['mindfulness-ipv-2020']['metrics'][0]['test']
+assert len(__import__('re').findall('data-path-step=',page))==4
+assert '237 people' in page and 'Our working hypothesis' in page
+assert all(key in page for key in ['mantra-practice','mantra-community','voice-layer'])
+
+row_index=0
+for study in mantra['studies']:
+ for metric in study['metrics']:
+  for value in metric.get('values',[{'value':metric.get('value','')}]):
+   row=mantra_rows[row_index];row_index+=1
+   assert json.loads(row['percentage_changes'])==metric.get('changes',[])
+   assert row['percentage_basis']==metric.get('changeBasis','')

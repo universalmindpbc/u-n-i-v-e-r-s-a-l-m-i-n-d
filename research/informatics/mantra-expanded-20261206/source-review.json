@@ -1,0 +1,1317 @@
+{
+  "reviewedAt": "2026-12-06",
+  "method": "Primary abstracts and accessible full-text tables checked. Existing six analyses retained from the preceding verified release. Percentage changes calculated from explicitly identified reported means. This is a selected teaching collection, not a systematic review.",
+  "publications": [
+    {
+      "id": "mantra-veterans-2018",
+      "citation": "Nidich et al. / 2018",
+      "title": "Non-trauma-focused meditation versus exposure therapy in veterans with post-traumatic stress disorder: a randomised controlled trial",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30449712/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Clinically significant PTSD improvement",
+          "sourceLocation": "Abstract · Findings; DLF research summary, page 6",
+          "values": [
+            {
+              "label": "Transcendental Meditation",
+              "value": 61
+            },
+            {
+              "label": "Prolonged exposure",
+              "value": 42
+            },
+            {
+              "label": "Health education",
+              "value": 32
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "These are published response percentages, not recovery rates. The trial compared taught practices within care."
+        }
+      ]
+    },
+    {
+      "id": "loving-kindness-veterans-2021",
+      "citation": "Kearney et al. / 2021",
+      "title": "Loving-Kindness Meditation vs Cognitive Processing Therapy for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8052593/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [
+        {
+          "file": "33861329.json",
+          "sha256": "70c4321c046896557592994c814b886af225dd608ea3e314820db5b311434789"
+        },
+        {
+          "file": "33861329-tables.txt",
+          "sha256": "ccbf52aa76b85a5c7bde733a28fb18fa707e91728ef1362bb2f9d03c565917cf"
+        },
+        {
+          "file": "33861329.xml",
+          "sha256": "93ac95483380199eeb11538ad8d7c9f2bcf1ae3760c0858fdec441a090923ede"
+        }
+      ],
+      "measures": [
+        {
+          "label": "PTSD symptom score",
+          "sourceLocation": "Table 2, intention-to-treat CAPS-5 estimates",
+          "values": [
+            {
+              "label": "Loving-kindness · baseline",
+              "value": 34.99
+            },
+            {
+              "label": "Loving-kindness · follow-up",
+              "value": 25.92
+            },
+            {
+              "label": "Cognitive therapy · baseline",
+              "value": 35.18
+            },
+            {
+              "label": "Cognitive therapy · follow-up",
+              "value": 28.02
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "Loving-kindness",
+              "baseline": 34.99,
+              "followup": 25.92,
+              "percent": -25.9
+            },
+            {
+              "label": "Cognitive therapy",
+              "baseline": 35.18,
+              "followup": 28.02,
+              "percent": -20.4
+            }
+          ],
+          "interpretation": "Percentages describe each group’s mean score change. No significant superiority on PTSD."
+        },
+        {
+          "label": "Depression response",
+          "sourceLocation": "Table 3, posttreatment completers",
+          "values": [
+            {
+              "label": "Loving-kindness",
+              "value": 39.3
+            },
+            {
+              "label": "Cognitive therapy",
+              "value": 18
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Completer subgroup, not the whole randomised sample; response is distinct from remission."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-veterans-2015",
+      "citation": "Polusny et al. / 2015",
+      "title": "Mindfulness-Based Stress Reduction for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26241597/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-26241597",
+      "sourceFiles": [
+        {
+          "file": "26241597.json",
+          "sha256": "0cafe34531631609573633c9e90cb2cddf487f0197124df4c574396a5e81da0f"
+        }
+      ],
+      "measures": [
+        {
+          "label": "PTSD symptom score",
+          "sourceLocation": "Abstract, two-month follow-up",
+          "values": [
+            {
+              "label": "MBSR · baseline",
+              "value": 63.6
+            },
+            {
+              "label": "MBSR · follow-up",
+              "value": 54.4
+            },
+            {
+              "label": "Present-centred therapy · baseline",
+              "value": 58.8
+            },
+            {
+              "label": "Present-centred therapy · follow-up",
+              "value": 56
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "MBSR",
+              "baseline": 63.6,
+              "followup": 54.4,
+              "percent": -14.5
+            },
+            {
+              "label": "Present-centred therapy",
+              "baseline": 58.8,
+              "followup": 56,
+              "percent": -4.8
+            }
+          ],
+          "interpretation": "Raw scale runs from 17 to 85. A percentage of its mean is descriptive, not a percentage reduction in PTSD itself."
+        }
+      ]
+    },
+    {
+      "id": "mantram-veterans-2018",
+      "citation": "Bormann et al. / 2018",
+      "title": "Individual Treatment of Posttraumatic Stress Disorder Using Mantram Repetition: A Randomized Clinical Trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29921143/",
+      "additionalSource": null,
+      "repositoryId": "language-i-pmid-29921143",
+      "sourceFiles": [
+        {
+          "file": "29921143.json",
+          "sha256": "28046fd4ae4f2b86d0050fcab44455164b9f6e66e48d8e5946cae10a6bd62a6f"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Loss of PTSD diagnosis",
+          "sourceLocation": "Abstract, two-month diagnostic outcome",
+          "values": [
+            {
+              "label": "Mantram repetition",
+              "value": 59
+            },
+            {
+              "label": "Present-centred therapy",
+              "value": 40
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "A 19 percentage-point difference among completers; not a 59% symptom-score change."
+        }
+      ]
+    },
+    {
+      "id": "tm-veterans-2022",
+      "citation": "Bellehsen et al. / 2022",
+      "title": "A Pilot Randomized Controlled Trial of Transcendental Meditation as Treatment for Posttraumatic Stress Disorder in Veterans.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33734493/",
+      "additionalSource": null,
+      "repositoryId": "language-i-pmid-33734493",
+      "sourceFiles": [
+        {
+          "file": "33734493.json",
+          "sha256": "d9516c1f08b2c38657054106caf732f63398fb8e6296a2649255711159a94879"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Loss of PTSD diagnosis",
+          "sourceLocation": "Abstract, posttest diagnostic outcome",
+          "values": [
+            {
+              "label": "TM",
+              "value": 50
+            },
+            {
+              "label": "Treatment as usual",
+              "value": 10
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "A 40 percentage-point difference. Anger and quality-of-life differences were not significant."
+        }
+      ]
+    },
+    {
+      "id": "tm-refugees-2013",
+      "citation": "Rees et al. / 2013",
+      "title": "Reduction in posttraumatic stress symptoms in Congolese refugees practicing transcendental meditation.",
+      "source": "https://doi.org/10.1002/jts.21790",
+      "additionalSource": "https://theuncarvedblog.com/wp-content/uploads/2013/04/jts-tm-pts-study.pdf",
+      "repositoryId": "language-xi-pmid-23568415",
+      "sourceFiles": [
+        {
+          "file": "23568415.json",
+          "sha256": "8d6207b9063a8582ec079d80df5f3c1795d543e815eb885c7100fb019dcee05a"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Posttraumatic stress score",
+          "sourceLocation": "Table 1, 30-day scores",
+          "values": [
+            {
+              "label": "TM · baseline",
+              "value": 65.2
+            },
+            {
+              "label": "TM · follow-up",
+              "value": 29.2
+            },
+            {
+              "label": "Delayed start · baseline",
+              "value": 67.8
+            },
+            {
+              "label": "Delayed start · follow-up",
+              "value": 74.6
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "TM",
+              "baseline": 65.2,
+              "followup": 29.2,
+              "percent": -55.2
+            },
+            {
+              "label": "Delayed start",
+              "baseline": 67.8,
+              "followup": 74.6,
+              "percent": 10.0
+            }
+          ],
+          "interpretation": "Mean score change, not a diagnostic remission rate. The scale starts at 17."
+        }
+      ]
+    },
+    {
+      "id": "tm-refugees-2014",
+      "citation": "Rees et al. / 2014",
+      "title": "Significant reductions in posttraumatic stress symptoms in Congolese refugees within 10 days of Transcendental Meditation practice.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24515537/",
+      "additionalSource": null,
+      "repositoryId": "language-xi-pmid-24515537",
+      "sourceFiles": [
+        {
+          "file": "24515537.json",
+          "sha256": "0f1112ba2a8f4247407da89e068e31ccd6e2484815d2cdf4d9f9719dd0f39e1c"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Posttraumatic stress score",
+          "sourceLocation": "Abstract, baseline and day 30",
+          "values": [
+            {
+              "label": "TM · baseline",
+              "value": 77.9
+            },
+            {
+              "label": "TM · follow-up",
+              "value": 35.3
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "TM",
+              "baseline": 77.9,
+              "followup": 35.3,
+              "percent": -54.7
+            }
+          ],
+          "interpretation": "No concurrent control. Scale minimum 17; the percentage is a descriptive raw-score change."
+        }
+      ]
+    },
+    {
+      "id": "trauma-informed-women-2016",
+      "citation": "Kelly & Garland / 2016",
+      "title": "Trauma-Informed Mindfulness-Based Stress Reduction for Female Survivors of Interpersonal Violence: Results From a Stage I RCT.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4806391/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [
+        {
+          "file": "27002222-full.txt",
+          "sha256": "14f1e095bf2930f77f65a499baa099db4277f9baa1cd151b30c9c0a4352621b5"
+        },
+        {
+          "file": "27002222.json",
+          "sha256": "30c1741cd7fb6c9211dcd9181f03cf610168c357ea915817f2647a761607dfc2"
+        }
+      ],
+      "measures": [
+        {
+          "label": "PTSD symptom score",
+          "sourceLocation": "Table 4, completer means",
+          "values": [
+            {
+              "label": "Trauma-informed MBSR · baseline",
+              "value": 49
+            },
+            {
+              "label": "Trauma-informed MBSR · follow-up",
+              "value": 35
+            },
+            {
+              "label": "Waitlist · baseline",
+              "value": 46
+            },
+            {
+              "label": "Waitlist · follow-up",
+              "value": 40
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "Trauma-informed MBSR",
+              "baseline": 49,
+              "followup": 35,
+              "percent": -28.6
+            },
+            {
+              "label": "Waitlist",
+              "baseline": 46,
+              "followup": 40,
+              "percent": -13.0
+            }
+          ],
+          "interpretation": "Includes violence by partners, relatives or acquaintances; not exclusively domestic violence. Scale minimum 17."
+        },
+        {
+          "label": "Depression score",
+          "sourceLocation": "Table 4, completer means",
+          "values": [
+            {
+              "label": "Trauma-informed MBSR · baseline",
+              "value": 24
+            },
+            {
+              "label": "Trauma-informed MBSR · follow-up",
+              "value": 11
+            },
+            {
+              "label": "Waitlist · baseline",
+              "value": 22
+            },
+            {
+              "label": "Waitlist · follow-up",
+              "value": 17
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "Trauma-informed MBSR",
+              "baseline": 24,
+              "followup": 11,
+              "percent": -54.2
+            },
+            {
+              "label": "Waitlist",
+              "baseline": 22,
+              "followup": 17,
+              "percent": -22.7
+            }
+          ],
+          "interpretation": "Small pilot with a waitlist comparison; no long-term outcome established here."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-ipv-2020",
+      "citation": "Gallegos et al. / 2020",
+      "title": "Effects of mindfulness training on posttraumatic stress symptoms from a community-based pilot clinical trial among survivors of intimate partner violence.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8052636/",
+      "additionalSource": null,
+      "repositoryId": "dv-mindbody-32969703",
+      "sourceFiles": [
+        {
+          "file": "32969703-full.txt",
+          "sha256": "ebe31070ac1402b28bca3a5f17eb5e80cf174de735c72aac571f52acbd7349da"
+        },
+        {
+          "file": "32969703.json",
+          "sha256": "76a91b5c80344e5da7646531d3525dc530aa1bf2aa06b8cbd815300ab61cdbb3"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Posttraumatic stress score",
+          "sourceLocation": "Table 2, Time 1 and Time 3",
+          "values": [
+            {
+              "label": "MBSR · baseline",
+              "value": 49.84
+            },
+            {
+              "label": "MBSR · follow-up",
+              "value": 30.5
+            },
+            {
+              "label": "Active control · baseline",
+              "value": 49.6
+            },
+            {
+              "label": "Active control · follow-up",
+              "value": 42.22
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "MBSR",
+              "baseline": 49.84,
+              "followup": 30.5,
+              "percent": -38.8
+            },
+            {
+              "label": "Active control",
+              "baseline": 49.6,
+              "followup": 42.22,
+              "percent": -14.9
+            }
+          ],
+          "interpretation": "Substantial attrition: MBSR n = 19 → 8; control n = 10 → 9. This percentage is not a causal treatment effect."
+        },
+        {
+          "label": "Emotion regulation difficulties",
+          "sourceLocation": "Table 2, Time 1 and Time 3",
+          "values": [
+            {
+              "label": "MBSR · baseline",
+              "value": 97.95
+            },
+            {
+              "label": "MBSR · follow-up",
+              "value": 74.38
+            },
+            {
+              "label": "Active control · baseline",
+              "value": 98.1
+            },
+            {
+              "label": "Active control · follow-up",
+              "value": 81.56
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "MBSR",
+              "baseline": 97.95,
+              "followup": 74.38,
+              "percent": -24.1
+            },
+            {
+              "label": "Active control",
+              "baseline": 98.1,
+              "followup": 81.56,
+              "percent": -16.9
+            }
+          ],
+          "interpretation": "Baseline and follow-up samples differ; only 8 of 19 MBSR participants supplied week-12 data."
+        }
+      ]
+    },
+    {
+      "id": "ibobbly-indigenous-2017",
+      "citation": "Tighe et al. / 2017",
+      "title": "Ibobbly mobile health intervention for suicide prevention in Australian Indigenous youth: a pilot randomised controlled trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5278278/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [
+        {
+          "file": "28132007-tables.txt",
+          "sha256": "0d36c9d2f4d860d918387e4854a8f47aec8127d455b3b79a9734775e9c5361b1"
+        },
+        {
+          "file": "28132007.json",
+          "sha256": "075ab537bec106b9b8a21ed2d050938c3e41876a59d139aef2d112da40758be4"
+        },
+        {
+          "file": "28132007.xml",
+          "sha256": "00346074b47f1676bb243993eba24b583b5f5e0aaada54f23d51d03534f869bd"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Depression score",
+          "sourceLocation": "Table 2, T1 and T2",
+          "values": [
+            {
+              "label": "iBobbly · baseline",
+              "value": 15.2
+            },
+            {
+              "label": "iBobbly · follow-up",
+              "value": 8.9
+            },
+            {
+              "label": "Waitlist · baseline",
+              "value": 15.1
+            },
+            {
+              "label": "Waitlist · follow-up",
+              "value": 12.8
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "iBobbly",
+              "baseline": 15.2,
+              "followup": 8.9,
+              "percent": -41.4
+            },
+            {
+              "label": "Waitlist",
+              "baseline": 15.1,
+              "followup": 12.8,
+              "percent": -15.2
+            }
+          ],
+          "interpretation": "Secondary outcome. The primary suicidal-ideation comparison was not significant (p = .2962)."
+        },
+        {
+          "label": "Psychological distress",
+          "sourceLocation": "Table 2, T1 and T2",
+          "values": [
+            {
+              "label": "iBobbly · baseline",
+              "value": 31.6
+            },
+            {
+              "label": "iBobbly · follow-up",
+              "value": 22.7
+            },
+            {
+              "label": "Waitlist · baseline",
+              "value": 31.6
+            },
+            {
+              "label": "Waitlist · follow-up",
+              "value": 27.9
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "iBobbly",
+              "baseline": 31.6,
+              "followup": 22.7,
+              "percent": -28.2
+            },
+            {
+              "label": "Waitlist",
+              "baseline": 31.6,
+              "followup": 27.9,
+              "percent": -11.7
+            }
+          ],
+          "interpretation": "K10 starts at 10; the percentage describes raw means. No significant benefit on suicidal ideation or impulsivity."
+        }
+      ]
+    },
+    {
+      "id": "caregiver-kirtan-2013",
+      "citation": "Lavretsky et al. / 2013",
+      "title": "A pilot study of yogic meditation for family dementia caregivers with depressive symptoms: effects on mental health, cognition, and telomerase activity.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3423469/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [
+        {
+          "file": "22407663.json",
+          "sha256": "df03c5dbe7de3577eae478e8d5763023518b3be685b3f7c53b5814aaf60c2670"
+        },
+        {
+          "file": "22407663-full.txt",
+          "sha256": "2f5efe55346c609d6d8c639014560cbc16b7fd4e5cb0197b0f6d7ea932b845d4"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Depression response",
+          "sourceLocation": "Results, mental health response analysis",
+          "values": [
+            {
+              "label": "Kirtan Kriya",
+              "value": 65.2
+            },
+            {
+              "label": "Relaxing music",
+              "value": 31.2
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Response percentage, not mean symptom change."
+        },
+        {
+          "label": "Telomerase activity change",
+          "sourceLocation": "Results, Telomerase Activity; Figure 2",
+          "values": [
+            {
+              "label": "Kirtan Kriya",
+              "value": 43.3
+            },
+            {
+              "label": "Relaxing music",
+              "value": 3.7
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Exploratory pilot biomarker; telomerase activity does not measure telomere length or lifespan."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-loneliness-2012",
+      "citation": "Creswell et al. / 2012",
+      "title": "Mindfulness-Based Stress Reduction training reduces loneliness and pro-inflammatory gene expression in older adults: a small randomized controlled trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635809/",
+      "additionalSource": null,
+      "repositoryId": "language-ii-pmid-22820409",
+      "sourceFiles": [
+        {
+          "file": "22820409.json",
+          "sha256": "81290ccb52d39b73c69a9e69d41e6166cac43a3b9d943eda6082dbcdebba725f"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Loneliness score",
+          "sourceLocation": "Results, MBSR Training and Loneliness",
+          "values": [
+            {
+              "label": "MBSR · baseline",
+              "value": 42.35
+            },
+            {
+              "label": "MBSR · follow-up",
+              "value": 37.4
+            },
+            {
+              "label": "Waitlist · baseline",
+              "value": 38.4
+            },
+            {
+              "label": "Waitlist · follow-up",
+              "value": 40.75
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "MBSR",
+              "baseline": 42.35,
+              "followup": 37.4,
+              "percent": -11.7
+            },
+            {
+              "label": "Waitlist",
+              "baseline": 38.4,
+              "followup": 40.75,
+              "percent": 6.1
+            }
+          ],
+          "interpretation": "Raw score percentage is descriptive. A small self-selected sample and waitlist design limit generalisation."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-anxiety-2023",
+      "citation": "Hoge et al. / 2023",
+      "title": "Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-36350591",
+      "sourceFiles": [
+        {
+          "file": "36350591.json",
+          "sha256": "96a50b5e01dd398bb90a493c4ed2b47d59cb1508a40cc8aaa9aa49a7b61110ba"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Anxiety severity improvement",
+          "sourceLocation": "Abstract, per-protocol end point",
+          "values": [
+            {
+              "label": "MBSR",
+              "value": 1.35
+            },
+            {
+              "label": "Escitalopram",
+              "value": 1.43
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Noninferiority does not demonstrate identical effects or provide guidance to alter medication."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-sleep-2015",
+      "citation": "Black et al. / 2015",
+      "title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4407465/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-25686304",
+      "sourceFiles": [
+        {
+          "file": "25686304.json",
+          "sha256": "4980199f6b02b4f0d801dddaef19d2cfe14f02185a2c8e7c51cc2b53b4c8cfaf"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Sleep quality",
+          "sourceLocation": "Abstract, intention-to-treat PSQI means",
+          "values": [
+            {
+              "label": "Mindful awareness · baseline",
+              "value": 10.2
+            },
+            {
+              "label": "Mindful awareness · follow-up",
+              "value": 7.4
+            },
+            {
+              "label": "Sleep education · baseline",
+              "value": 10.2
+            },
+            {
+              "label": "Sleep education · follow-up",
+              "value": 9.1
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": [
+            {
+              "label": "Mindful awareness",
+              "baseline": 10.2,
+              "followup": 7.4,
+              "percent": -27.5
+            },
+            {
+              "label": "Sleep education",
+              "baseline": 10.2,
+              "followup": 9.1,
+              "percent": -10.8
+            }
+          ],
+          "interpretation": "Scores remained above the study’s sleep-disturbance entry threshold of 5."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-back-pain-2016",
+      "citation": "Cherkin et al. / 2016",
+      "title": "Effect of Mindfulness-Based Stress Reduction vs Cognitive Behavioral Therapy or Usual Care on Back Pain and Functional Limitations in Adults With Chronic Low Back Pain: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914381/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-27002445",
+      "sourceFiles": [
+        {
+          "file": "27002445.json",
+          "sha256": "654ded0a29682a376f257694581fc44ac3a57996d5d3c0f86d47a90888469bab"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Function response",
+          "sourceLocation": "Abstract, Roland disability outcome",
+          "values": [
+            {
+              "label": "MBSR",
+              "value": 60.5
+            },
+            {
+              "label": "Cognitive therapy",
+              "value": 57.7
+            },
+            {
+              "label": "Usual care",
+              "value": 44.1
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Response proportion, not the average percentage improvement in function."
+        },
+        {
+          "label": "Pain response",
+          "sourceLocation": "Abstract, pain bothersomeness outcome",
+          "values": [
+            {
+              "label": "MBSR",
+              "value": 43.6
+            },
+            {
+              "label": "Cognitive therapy",
+              "value": 44.9
+            },
+            {
+              "label": "Usual care",
+              "value": 26.6
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "No significant difference between MBSR and cognitive therapy."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-smoking-2011",
+      "citation": "Brewer et al. / 2011",
+      "title": "Mindfulness training for smoking cessation: results from a randomized controlled trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191261/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-21723049",
+      "sourceFiles": [
+        {
+          "file": "21723049.json",
+          "sha256": "58bb6b1f74a3e191147fea17b96967ae0aa3555f47be2c8f652338942706351a"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Smoking abstinence",
+          "sourceLocation": "Abstract, 17-week follow-up",
+          "values": [
+            {
+              "label": "Mindfulness",
+              "value": 31
+            },
+            {
+              "label": "Freedom From Smoking",
+              "value": 6
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "A 25 percentage-point difference. The end-of-treatment comparison (36% vs 15%) was not significant."
+        }
+      ]
+    },
+    {
+      "id": "tm-prison-2016",
+      "citation": "Nidich et al. / 2016",
+      "title": "Reduced Trauma Symptoms and Perceived Stress in Male Prison Inmates through the Transcendental Meditation Program: A Randomized Controlled Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5101089/",
+      "additionalSource": null,
+      "repositoryId": "language-i-pmid-27723444",
+      "sourceFiles": [
+        {
+          "file": "27723444.json",
+          "sha256": "532308c6c591edfc3838356aa19d86aa4dfb52ded0f65f1d0c9411fa2008c28c"
+        },
+        {
+          "file": "27723444-full.txt",
+          "sha256": "f0b8f74d34e92bb96bd0c2852b0a31b8359addc0aa0cb1ad1857bc335dcf75a4"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Table 2, adjusted posttest means",
+          "values": [
+            {
+              "label": "TM",
+              "value": 21.37
+            },
+            {
+              "label": "Usual care",
+              "value": 26.41
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Adjusted comparison among 73 TM and 71 control completers."
+        },
+        {
+          "label": "Trauma symptoms",
+          "sourceLocation": "Table 2, adjusted posttest means",
+          "values": [
+            {
+              "label": "TM",
+              "value": 12.5
+            },
+            {
+              "label": "Usual care",
+              "value": 20.02
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Self-reported trauma symptoms, not a PTSD diagnostic outcome."
+        }
+      ]
+    },
+    {
+      "id": "loving-kindness-emotions-2008",
+      "citation": "Fredrickson et al. / 2008",
+      "title": "Open hearts build lives: positive emotions, induced through loving-kindness meditation, build consequential personal resources.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156028/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [
+        {
+          "file": "18954193.json",
+          "sha256": "b7822b4212456ff2cd60f04da899adaba56200b1c98536adc1dba5859bb91d52"
+        },
+        {
+          "file": "18954193-full.txt",
+          "sha256": "0d58c374e660a25de2dce3e85aef628ea15b5673f190db3c95a29a8fa60dc9cd"
+        }
+      ],
+      "measures": [
+        {
+          "label": "Positive emotion growth",
+          "sourceLocation": "Table 2, experimental condition × week coefficients",
+          "values": [
+            {
+              "label": "Joy",
+              "value": 0.037
+            },
+            {
+              "label": "Love",
+              "value": 0.036
+            },
+            {
+              "label": "Gratitude",
+              "value": 0.035
+            },
+            {
+              "label": "Hope",
+              "value": 0.044
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Coefficients compare trajectories. The mediational model does not prove every proposed causal link."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-relapse-2015",
+      "citation": "Kuyken et al. / 2015",
+      "title": "Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): a randomised controlled trial",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25907157/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-clinical-pmid-25907157",
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Depressive relapse hazard",
+          "sourceLocation": "Abstract, intention-to-treat primary outcome",
+          "values": null,
+          "estimate": 0.89,
+          "ci": [
+            0.67,
+            1.18
+          ],
+          "changes": null,
+          "interpretation": "The interval includes no difference. The trial did not establish superiority."
+        }
+      ]
+    },
+    {
+      "id": "mantra-mental-health-2022",
+      "citation": "Álvarez-Pérez et al. / 2022",
+      "title": "Effectiveness of Mantra-Based Meditation on Mental Health: A Systematic Review and Meta-Analysis",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949812/",
+      "additionalSource": null,
+      "repositoryId": "language-i-pmid-35329068",
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Anxiety",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -0.46,
+          "ci": [
+            -0.6,
+            -0.32
+          ],
+          "changes": null,
+          "interpretation": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary."
+        },
+        {
+          "label": "Depression",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -0.33,
+          "ci": [
+            -0.48,
+            -0.19
+          ],
+          "changes": null,
+          "interpretation": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary."
+        },
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -0.45,
+          "ci": [
+            -0.65,
+            -0.24
+          ],
+          "changes": null,
+          "interpretation": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary."
+        },
+        {
+          "label": "Post-traumatic stress",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -0.59,
+          "ci": [
+            -0.79,
+            -0.38
+          ],
+          "changes": null,
+          "interpretation": "Negative favours lower symptom scores. The interval shows uncertainty in the pooled estimate; individual results vary."
+        },
+        {
+          "label": "Mental health quality of life",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": 0.32,
+          "ci": [
+            0.15,
+            0.49
+          ],
+          "changes": null,
+          "interpretation": "Positive favours better quality of life. The interval shows uncertainty in the pooled estimate; individual results vary."
+        }
+      ]
+    },
+    {
+      "id": "mantra-blood-pressure-2015",
+      "citation": "Bai et al. / 2015",
+      "title": "Investigating the effect of transcendental meditation on blood pressure: a systematic review and meta-analysis",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25673114/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -4.26,
+          "ci": [
+            -6.06,
+            -2.23
+          ],
+          "changes": null,
+          "interpretation": "Negative values indicate lower blood pressure in the TM groups. Values and confidence intervals are reported as published."
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -2.33,
+          "ci": [
+            -3.7,
+            -0.97
+          ],
+          "changes": null,
+          "interpretation": "Negative values indicate lower blood pressure in the TM groups. Values and confidence intervals are reported as published."
+        }
+      ]
+    },
+    {
+      "id": "mantra-cardiovascular-2012",
+      "citation": "Schneider et al. / 2012",
+      "title": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23149426/",
+      "additionalSource": null,
+      "repositoryId": "language-i-pmid-23149426",
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Primary cardiovascular composite",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": 0.52,
+          "ci": [
+            0.29,
+            0.92
+          ],
+          "changes": null,
+          "interpretation": "Hazard ratio 0.52. This result concerns adults with coronary heart disease, not a universal prevention claim."
+        },
+        {
+          "label": "Secondary cardiovascular composite",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": 0.76,
+          "ci": [
+            0.51,
+            1.13
+          ],
+          "changes": null,
+          "interpretation": "The interval crosses 1, the no-difference value. This endpoint combined cardiovascular death, revascularisation and cardiovascular hospitalisation."
+        },
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Abstract · Results",
+          "values": null,
+          "estimate": -4.9,
+          "ci": [
+            -8.3,
+            -1.5
+          ],
+          "changes": null,
+          "interpretation": "A secondary blood-pressure outcome in the same clinical trial."
+        }
+      ]
+    },
+    {
+      "id": "mantra-breathing-2001",
+      "citation": "Bernardi et al. / 2001",
+      "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+      "additionalSource": null,
+      "repositoryId": null,
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Breathing rate",
+          "sourceLocation": "Table · Respiratory frequency and variability, and sensitivity of baroreflex",
+          "values": [
+            {
+              "label": "Spontaneous breathing",
+              "value": 14.1
+            },
+            {
+              "label": "Free talking",
+              "value": 7.6
+            },
+            {
+              "label": "Spoken mantra",
+              "value": 5.7
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "Published means; SDs: 4.8, 2.4 and 0.6, respectively."
+        },
+        {
+          "label": "Baroreflex sensitivity",
+          "sourceLocation": "Table · Respiratory frequency and variability, and sensitivity of baroreflex",
+          "values": [
+            {
+              "label": "Spontaneous breathing",
+              "value": 10.5
+            },
+            {
+              "label": "Free talking",
+              "value": 9.5
+            },
+            {
+              "label": "Spoken mantra",
+              "value": 12.3
+            }
+          ],
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "A measure of heart-rate adjustment to changes in blood pressure. Published means; SDs: 5.3, 4.6 and 3.6, respectively."
+        }
+      ]
+    },
+    {
+      "id": "mantra-gene-expression-2023",
+      "citation": "Walton et al. / 2023",
+      "title": "Transcendental Meditation practitioners show reduced expression of the Conserved Transcriptional Response to Adversity",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37560036/",
+      "additionalSource": null,
+      "repositoryId": "language-mindfulness-rna-pmid-37560036",
+      "sourceFiles": [],
+      "measures": [
+        {
+          "label": "Stress-related gene expression",
+          "sourceLocation": "Abstract · Materials and methods; Results; Conclusions",
+          "values": null,
+          "estimate": null,
+          "ci": null,
+          "changes": null,
+          "interpretation": "CTRA is a composite pattern involving inflammatory and antiviral gene activity. Causality and specificity remain open."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "24 outcome publications include two overlapping research syntheses; no independent participant total is claimed.",
+    "Rees 2014 draws a separate unmatched waitlist subset from the earlier recruitment programme.",
+    "Kelly 2016 group counts differ across abstract and tables; the published Table 4 means are retained.",
+    "Gallegos 2020 has substantial differential attrition and nonsignificant between-group outcomes; these are explicit in the chart.",
+    "iBobbly is a culturally adapted, multi-component acceptance-based app, not a pure meditation or mantra intervention. The primary suicidal-ideation comparison is nonsignificant.",
+    "Hoge CGI-S ordinal changes remain in points; standardised effects and hazard ratios are not converted into percentage symptom changes.",
+    "Raw-score percentage changes with nonzero scale minima are labelled descriptive.",
+    "Tutorial separates acoustic and priming experiments, exploratory delivery-specific neural responses, null commercial-tape findings, and the project hypothesis."
+  ],
+  "baselineStagingCommit": "7ee9d065bd9f026db7426f58bdf35ed6207cb646",
+  "tutorialSources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37169066/",
+      "scope": "EEG tracking of attended stories through competing speech; moderate masking preserves semantic tracking, severe masking weakens it."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16102064/",
+      "scope": "Compressed masked-word auditory repetition priming; lexical processing, not demonstrated broad semantic comprehension."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19715763/",
+      "scope": "Auditory subliminal repetition priming and fMRI repetition suppression in temporal/insular regions."
+    },
+    {
+      "url": "https://publish.kne-publishing.com/index.php/AVR/article/view/12934",
+      "scope": "26-person exploratory repeated speech-under-music exposure with evoked-response amplitude changes; no established wellbeing benefit."
+    },
+    {
+      "url": "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1991.tb00112.x/",
+      "scope": "Three double-blind experiments, 237 participants: no claimed content-specific benefit; label-related perceived improvement."
+    }
+  ]
+}
