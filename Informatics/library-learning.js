@@ -8,7 +8,7 @@
  const host=owner.document;
  if(owner!==window&&!host.querySelector('[data-learning-lightbox-style]')){
   const style=host.createElement('link');style.rel='stylesheet';
-  style.href='/informatics/library-learning.css?v=20261206-emdr-entry';
+  style.href='/informatics/library-learning.css?v=20261206-emdr-entry-2';
   style.dataset.learningLightboxStyle='';host.head.append(style);
  }
  let dialog,frame,opener;
@@ -30,7 +30,10 @@
    dialog.addEventListener('close',()=>{
     frame.contentDocument?.querySelectorAll('video,audio').forEach(media=>media.pause());
     frame.removeAttribute('src');
-    if(opener?.isConnected&&(!host.querySelector('#experience')||host.querySelector('#experience').dataset.area==='research'))opener.focus({preventScroll:true});
+    owner.requestAnimationFrame(()=>{
+     const target=opener?.isConnected?opener:content.querySelector('[data-emdr-learning]');
+     if(!dialog.open&&target&&(!host.querySelector('#experience')||host.querySelector('#experience').dataset.area==='research'))target.focus({preventScroll:true});
+    });
    });
    frame.addEventListener('load',()=>{
     if(!frame.hasAttribute('src'))return;
@@ -55,7 +58,7 @@
  window.addEventListener('pagehide',()=>{closeLearning();dialog?.remove();});
  function attach(){
   const contents=content.querySelector('.edition-intro');
-  if(contents&&window.UniversalResearchContext?.().collection==='vision'&&!content.querySelector('[data-emdr-learning]')){
+  if(contents&&document.querySelector('[data-collection="vision"][aria-pressed="true"]')&&window.UniversalResearchContext?.().collection==='vision'&&!content.querySelector('[data-emdr-learning]')){
    const card=document.createElement('a');card.href=moduleURL;
    card.className='research-learning-card vision-learning-card';card.dataset.emdrLearning='';
    card.setAttribute('aria-haspopup','dialog');
