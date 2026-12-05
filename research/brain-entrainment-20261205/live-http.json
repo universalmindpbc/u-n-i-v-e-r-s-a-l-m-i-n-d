@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "origin": "https://staging.universalmind.tv",
+  "route": "/informatics/research/learning/brain-entrainment/",
+  "serverRenderedRecords": 50,
+  "canonicalVerified": true,
+  "exactFiles": [
+    {
+      "path": "/informatics/research/learning/brain-entrainment/index.html?embedded=1",
+      "status": 200,
+      "bytes": 205620,
+      "sha256": "f4c2644179f25310615a3d431ecc4e215bdd84fece31b67cdc191a2ab829df6e"
+    },
+    {
+      "path": "/informatics/research/learning/index.html?embedded=1",
+      "status": 200,
+      "bytes": 7082,
+      "sha256": "b3fda1f9f70077d008f6f9da8bff8b631110dd83bc6a8541191a7f5256226e99"
+    },
+    {
+      "path": "/informatics/research/learning/528-hz/index.html?embedded=1",
+      "status": 200,
+      "bytes": 73235,
+      "sha256": "0134a6ef60f6e493239b3236e4049b268ba8c14d22018da0ec5ac9ef36d95005"
+    },
+    {
+      "path": "/informatics/research/learning/brain-entrainment.js",
+      "status": 200,
+      "bytes": 6462,
+      "sha256": "e01f51c61c8a56a4f25665903e4452bc1b6fc1077fd38383f9b3cc0f660d22ca"
+    },
+    {
+      "path": "/informatics/research/learning/brain-entrainment.css",
+      "status": 200,
+      "bytes": 8656,
+      "sha256": "217b3ab4cfe3057d17f2d8774d431f8c4fcbdfef7918e6da76da6951c2f9196b"
+    },
+    {
+      "path": "/informatics/research/learning/learning.css",
+      "status": 200,
+      "bytes": 24267,
+      "sha256": "1e6ca991c14a04afdd2789f5478a5ba3d560d4888c97a0c820871078fa220c28"
+    },
+    {
+      "path": "/informatics/research/learning/learning-shell.js",
+      "status": 200,
+      "bytes": 887,
+      "sha256": "dadc861095f4b3c7174028a2ca813f2a222ba017b37248dc946d6dbfbd86b750"
+    },
+    {
+      "path": "/informatics/library-data/learning/brain-entrainment.json",
+      "status": 200,
+      "bytes": 95929,
+      "sha256": "bb7d59ba4b296af6b83f98f593b3d366d8d01a91497502be2d196743fdd05753"
+    },
+    {
+      "path": "/informatics/library-data/learning/brain-entrainment.csv",
+      "status": 200,
+      "bytes": 24856,
+      "sha256": "d479f2fee23d9a81f2d6b226b60853e579026a4e7b5be95cb988765c79c85ff9"
+    },
+    {
+      "path": "/informatics/exports/manifest.json",
+      "status": 200,
+      "bytes": 2402140,
+      "sha256": "6dfc1184a169d28e48b4466a7069c7b597bf81079d45eea491ab17d716d6c3a3"
+    },
+    {
+      "path": "/sitemaps/informatics-records.xml",
+      "status": 200,
+      "bytes": 91727,
+      "sha256": "517df324f30151dd18f1145fcd818d8fc361845191c997c904263def8fe16187"
+    }
+  ],
+  "exportParts": [
+    {
+      "file": "part-e11e1cf8b5b2466cba0aa92c0da201ba57f7364516c94b5baff2a656dfe9d443.bin",
+      "bytes": 50331648,
+      "status": 200
+    },
+    {
+      "file": "part-163acf82704f873391fc01f313dc150d82c76fc3173db3aa7b6e1e686650b189.bin",
+      "bytes": 31470338,
+      "status": 200
+    },
+    {
+      "file": "part-8a528471259949ff67e6c86d039090ae02745a4030cb649d6e803ace4fb492b6.bin",
+      "bytes": 50331648,
+      "status": 200
+    },
+    {
+      "file": "part-f71beb6137b352e741bfd6786d6f656adbb30f18438a0cb5241fbf062cdfac61.bin",
+      "bytes": 50331648,
+      "status": 200
+    },
+    {
+      "file": "part-fae0f8dcc19f6e0761e8cc70e263502e2b234e6dd8fe2490639bdc475ea579df.bin",
+      "bytes": 50331648,
+      "status": 200
+    },
+    {
+      "file": "part-c174c8b8d66b20751d1171c5808b2f85331b97ed86a5d3c3fef8085224dfde13.bin",
+      "bytes": 1043413,
+      "status": 200
+    }
+  ],
+  "stagingExcludedFromCrawling": true
+}

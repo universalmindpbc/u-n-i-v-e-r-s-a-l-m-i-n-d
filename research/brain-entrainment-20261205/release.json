@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "origin": "https://staging.universalmind.tv",
+  "path": "/informatics/research/learning/brain-entrainment/",
+  "deployedSourceCommit": "f7ea769752f7404bac9cd829425cc99bdd774b0f",
+  "incorporatedMastheadCommit": "8a9c2310f79022ae87524a7930787e38dff3a764",
+  "integratedMastheadCommit": "9290c6093",
+  "changedUploads": 23,
+  "studyRecords": 50,
+  "maximumVisibleCards": 4,
+  "numericalComparisons": 36,
+  "numericStudyRecords": 17,
+  "browserWidths": [
+    1440,
+    390,
+    320
+  ],
+  "processAudioDisabled": true,
+  "nativeFullscreenInvoked": false,
+  "httpSourceMatches": 11,
+  "exportPartHeadersVerified": 6,
+  "exportSourcesRoundTripped": 1210,
+  "productionModified": false,
+  "productionBaseline": "85325b2fa2fc0bdf13af0fe781ba9a53b44862d1"
+}

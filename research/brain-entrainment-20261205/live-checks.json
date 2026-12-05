@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1440,
+    "all50Reachable": true,
+    "maxVisible": 4,
+    "filters": true,
+    "pagination": true,
+    "metricChanges": true,
+    "threeThemes": true,
+    "noHorizontalOverflow": true,
+    "navigation": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "all50Reachable": true,
+    "maxVisible": 4,
+    "filters": true,
+    "pagination": true,
+    "metricChanges": true,
+    "threeThemes": true,
+    "noHorizontalOverflow": true,
+    "navigation": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "all50Reachable": true,
+    "maxVisible": 4,
+    "filters": true,
+    "pagination": true,
+    "metricChanges": true,
+    "threeThemes": true,
+    "noHorizontalOverflow": true,
+    "navigation": true,
+    "errors": []
+  }
+]
