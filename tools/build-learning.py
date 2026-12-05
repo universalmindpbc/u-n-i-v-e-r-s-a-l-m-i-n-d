@@ -68,3 +68,6 @@ with (DATA/'528-hz.csv').open('w',newline='') as f:
   for m in s.get('metrics',[]):
    for v in m['values']:w.writerow([s['id'],m['label'],m['mode'],v['label'],v['value'],m['unit'],m['test'],m['note'],s['sourceURL']])
 print('Built learning library, module 001 and quantitative CSV')
+
+from build_brain_entrainment import build as build_entrainment
+build_entrainment(shell,arrow,wave)

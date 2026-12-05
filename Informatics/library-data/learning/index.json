@@ -9,14 +9,18 @@
       "publications": 12,
       "url": "/informatics/research/learning/528-hz/",
       "status": "available"
+    },
+    {
+      "id": "002",
+      "slug": "brain-entrainment",
+      "title": "Brain entrainment",
+      "subtitle": "High theta. Low alpha. Measured outcomes.",
+      "publications": 50,
+      "url": "/informatics/research/learning/brain-entrainment/",
+      "status": "available"
     }
   ],
   "planned": [
-    {
-      "id": "002",
-      "title": "7.83 Hz / high theta / low alpha",
-      "scope": "One unified module spanning acoustic entrainment and electromagnetic stimulation, including TMS."
-    },
     {
       "id": "003",
       "title": "EMDR"

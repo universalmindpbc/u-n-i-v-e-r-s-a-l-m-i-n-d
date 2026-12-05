@@ -30,21 +30,64 @@ assert 'physicalAcoustics' not in m
 assert m['microdroplets']['streamId']=='485d250a2fcba20e8eb31bbe3b358221'
 assert 'code 133' in m['microdroplets']['stimulus']
 lib=json.loads((D/'learning/index.json').read_text())
-assert len(lib['modules'])==1 and lib['planned'][0]['id']=='002'
-assert 'TMS' in lib['planned'][0]['scope'] and 'acoustic' in lib['planned'][0]['scope']
+assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment']
+assert lib['planned'][0]['id']=='003'
 with (D/'learning/528-hz.csv').open() as f:
  rows=list(csv.DictReader(f))
 assert len(rows)==sum(len(met['values']) for s in m['studies'] for met in s.get('metrics',[]))
-for rel in ['index.html','528-hz/index.html']:
+for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html']:
  text=(ROOT/'Informatics/research/learning'/rel).read_text()
  assert 'universal / informatics' not in text.lower()
  assert text.count('class="brand-flower"')==2
  assert 'data-reading-background="white"' in text
  assert len(re.findall('rel="canonical"',text))==1
  assert not re.search(r'\b(?:should|could|would|shouldn.t|couldn.t|wouldn.t)\b',text,re.I)
-print(json.dumps({'passed':True,'publications':12,'quantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'onlyModule001Built':True}))
+print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':2}))
 
 module_html=(ROOT/"Informatics/research/learning/528-hz/index.html").read_text()
 delivery=module_html.split('id="delivery"')[1].split("</section>")[0]
 assert "Isochronic tones" in delivery and "binaural" not in delivery.lower()
 assert "Universal Mind uses isochronic tones" in delivery
+
+# Learning 002 retains every source without rendering an unbounded card list.
+brain=json.loads((D/'learning/brain-entrainment.json').read_text())
+papers=json.loads((D/'sound-edition.json').read_text())['chapters'][0]['topics'][0]['papers']
+assert len(brain['studies'])==50
+assert {s['id'] for s in brain['studies']}=={p['recordId'] for p in papers}
+assert len(set(brain['displayOrder']))==50
+assert set(brain['displayOrder'])=={s['id'] for s in brain['studies']}
+for s in brain['studies']:
+ assert s['systems'] and s['explanation'] and s['limitation'] and s['delivery']
+ assert s['sourceURL'].startswith(('https://','http://'))
+ for metric in s['metrics']:
+  assert metric['sourceLocation'] and metric['sourceURL'] and metric['test'] and metric['note']
+  assert all(math.isfinite(v['value']) for v in metric['values'])
+  if metric['mode'] in ['prepost','between']:
+   a,b=metric['values'][0]['value'],metric['values'][-1]['value']
+   assert a>0
+   assert metric['percentageChange']==round((b-a)/a*100,1)
+  else: assert 'percentageChange' not in metric
+lookup={s['number']:s for s in brain['studies']}
+assert lookup[41]['metrics'][0]['percentageChange']==-39.3
+assert lookup[6]['metrics'][0]['percentageChange']==-77.8
+assert lookup[43]['metrics'][0]['percentageChange']==-51.5
+assert lookup[39]['metrics'][0]['percentageChange']==-41.5
+assert lookup[49]['metrics'][1]['percentageChange']==-40.0
+assert 'p = 0.257' in lookup[49]['metrics'][1]['test']
+assert 'p = 0.053' in lookup[8]['metrics'][0]['test']
+assert lookup[32]['blinding']=='single' and lookup[46]['blinding']=='double'
+assert lookup[4]['relatedStudy']==lookup[1]['id']
+assert 'larger value' in lookup[14]['limitation']
+assert lookup[46]['metrics'][1]['mode']=='absolute' # Inconsistent published means: retain original change.
+from html.parser import HTMLParser
+class Cards(HTMLParser):
+ def __init__(self):super().__init__();self.cards=[]
+ def handle_starttag(self,tag,attrs):
+  attrs=dict(attrs)
+  if tag=='article' and attrs.get('class')=='be-card':self.cards.append(attrs)
+parsed=Cards();parsed.feed((ROOT/'Informatics/research/learning/brain-entrainment/index.html').read_text())
+assert len(parsed.cards)==50 and sum('hidden' not in c for c in parsed.cards)==4
+with (D/'learning/brain-entrainment.csv').open() as f: brainrows=list(csv.DictReader(f))
+assert len(brainrows)==sum(len(metric['values']) for s in brain['studies'] for metric in s['metrics'])
+assert sum(brain['sourceCoverage'][k] for k in ['fullText','abstract','recordOnly'])==50
+print(json.dumps({'passed':True,'module002Records':50,'initialVisibleCards':4,'numericalComparisons':sum(len(s['metrics']) for s in brain['studies']),'outcomeRows':len(brainrows)}))

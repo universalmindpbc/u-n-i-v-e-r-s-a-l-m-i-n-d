@@ -1,0 +1,2277 @@
+{
+  "schemaVersion": "universal-learning-entrainment/v1",
+  "id": "002",
+  "slug": "brain-entrainment",
+  "title": "Brain entrainment",
+  "subtitle": "Measured changes. Human outcomes.",
+  "reviewedAt": "2026-12-05",
+  "sourceRegister": "/informatics/library-data/sound-edition.json",
+  "sourceTopic": "i",
+  "systems": [
+    {
+      "id": "stress",
+      "title": "Anxiety & stress"
+    },
+    {
+      "id": "pain",
+      "title": "Pain & medication"
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep"
+    },
+    {
+      "id": "cognition",
+      "title": "Cognition & function"
+    },
+    {
+      "id": "autonomic",
+      "title": "Heart & autonomic"
+    },
+    {
+      "id": "neural",
+      "title": "Brain activity"
+    },
+    {
+      "id": "biology",
+      "title": "Biological markers"
+    }
+  ],
+  "studies": [
+    {
+      "id": "pmid-28544507",
+      "number": 1,
+      "title": "The Effect of Binaural Beat Technology on the Cardiovascular Stress Response in Military Service Members With Postdeployment Stress",
+      "short": "Gantt et al. · 2017",
+      "systems": [
+        "autonomic",
+        "stress"
+      ],
+      "type": "Double-blind randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "74 military service members",
+      "duration": "30+ minutes · 3 nights/week · 4 weeks",
+      "delivery": "Theta binaural beats embedded in music versus the same music without beats. Exact beat and carrier frequencies are not specified in the abstract.",
+      "explanation": "HRV responses and daily stress reports favoured music with binaural beats after four weeks.",
+      "limitation": "The abstract provides changes without baseline values. These cannot be converted into percentage changes. The conference report below describes the same trial.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/28544507/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "High-frequency HRV change",
+          "unit": "ms²/Hz",
+          "values": [
+            {
+              "label": "Music alone",
+              "value": -7.64
+            },
+            {
+              "label": "Music + beats",
+              "value": 2.5
+            }
+          ],
+          "mode": "absolute",
+          "caption": "increase in high-frequency HRV · change from baseline",
+          "test": "Between-group p = 0.01.",
+          "note": "Changes supplied in the abstract; baseline denominators unavailable. Units follow the abstract.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/28544507/",
+          "sourceLocation": "Abstract",
+          "headline": "+2.5"
+        },
+        {
+          "label": "Low-frequency HRV change",
+          "unit": "ms²/Hz",
+          "values": [
+            {
+              "label": "Music alone",
+              "value": 7.99
+            },
+            {
+              "label": "Music + beats",
+              "value": -2.5
+            }
+          ],
+          "mode": "absolute",
+          "caption": "change in low-frequency HRV",
+          "test": "Between-group p = 0.01.",
+          "note": "Low-frequency HRV reflects mixed autonomic influences. Baseline denominators unavailable.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/28544507/",
+          "sourceLocation": "Abstract",
+          "headline": "−2.5"
+        }
+      ],
+      "qualitative": {
+        "headline": "HRV change",
+        "label": "cardiovascular response to a stress task"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-25452734",
+      "number": 2,
+      "title": "Auditory driving of the autonomic nervous system: Listening to theta-frequency binaural beats post-exercise increases parasympathetic activation and sympathetic withdrawal",
+      "short": "McConnell et al. · 2014",
+      "systems": [
+        "autonomic",
+        "stress"
+      ],
+      "type": "Double-blind crossover experiment",
+      "blinding": "double",
+      "randomized": true,
+      "population": "21 healthy adults",
+      "duration": "20 minutes after exercise",
+      "delivery": "Binaural beats sweeping 5.5–8.5 Hz around 7 Hz, with changing carrier chords and pink noise; matched carrier-tone placebo.",
+      "explanation": "HRV trajectories differed during recovery, and participants reported greater relaxation with beats.",
+      "limitation": "End-of-session HRV did not differ significantly between conditions. Recovery percentages include the effects of rest after exercise.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231835/",
+      "sourceLabel": "Original full text · Table 3 and Results",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "High-frequency HRV power",
+          "unit": "normalised units",
+          "values": [
+            {
+              "label": "Onset · beats",
+              "value": 28.56
+            },
+            {
+              "label": "End · beats",
+              "value": 32.95
+            }
+          ],
+          "mode": "prepost",
+          "caption": "increase in HF HRV power · during recovery",
+          "test": "Condition × time p = 0.034; end-of-session between-condition p = 0.169.",
+          "note": "Published marginal means. Placebo: 27.91 to 34.47. This descriptive within-condition increase does not establish an advantage over placebo.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231835/",
+          "sourceLocation": "Table 3; Results: high-frequency normalised power",
+          "percentageChange": 15.4
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Onset · beats",
+              "value": 84.35
+            },
+            {
+              "label": "End · beats",
+              "value": 73.7
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower heart rate · during recovery",
+          "test": "End-of-session between-condition p = 0.858.",
+          "note": "Published marginal means. Placebo: 85.03 to 75.04 bpm. Both conditions included rest after exercise.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231835/",
+          "sourceLocation": "Table 3",
+          "percentageChange": -12.6
+        }
+      ],
+      "qualitative": {
+        "headline": "HRV response",
+        "label": "autonomic recovery after exercise"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "src-e3b0fd44d504",
+      "number": 3,
+      "title": "Psychophysiological reactivity to auditory Binaural Beats stimulation in the alpha and theta EEG brain-wave frequency bands: A randomized, double–blind and placebo–controlled study in human healthy young adult subjects",
+      "short": "UAM doctoral research · 2014",
+      "systems": [
+        "autonomic",
+        "stress",
+        "biology"
+      ],
+      "type": "Reported double-blind randomised experiment",
+      "blinding": "reported-double",
+      "randomized": true,
+      "population": "Healthy young adults · count unverified",
+      "duration": "Schedule unverified",
+      "delivery": "Alpha/theta binaural stimulation versus placebo; precise frequencies and carrier remain unverified.",
+      "explanation": "The repository summary reports HRV changes and differences in stress-related saliva markers, including cortisol and alpha-amylase.",
+      "limitation": "The complete methods and numerical tables were not retrieved. Blinding follows the source title; no percentage or between-group effect is inferred.",
+      "sourceURL": "https://repositorio.uam.es/handle/10486/663948",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Stress markers",
+        "label": "HRV, cortisol and salivary measures"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "src-6d277422d0a0",
+      "number": 4,
+      "title": "The Sound Mind Warrior Study: Using Sound Technology to Combat Stress in Military Service Members",
+      "short": "Sound Mind Warrior · 2016",
+      "systems": [
+        "autonomic",
+        "stress"
+      ],
+      "type": "Double-blind trial · conference report",
+      "blinding": "double",
+      "randomized": true,
+      "population": "74 military service members · same trial as Gantt",
+      "duration": "4 weeks",
+      "delivery": "Music with theta binaural beats versus music alone.",
+      "explanation": "This conference report describes the military stress trial published by Gantt and colleagues in 2017.",
+      "limitation": "Linked report of the same participants; it is not an independent replication. Numerical results are shown on the journal-publication card.",
+      "sourceURL": "https://sigma.nursingrepository.org/handle/10755/616141",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Linked report",
+        "label": "same trial as Gantt et al."
+      },
+      "reviewedAt": "2026-12-05",
+      "relatedStudy": "pmid-28544507",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "pmid-29297265",
+      "number": 5,
+      "title": "Short-Term Effects of Binaural Beats on EEG Power, Functional Connectivity, Cognition, Gait and Anxiety in Parkinson’s Disease",
+      "short": "Gálvez et al. · 2018",
+      "systems": [
+        "cognition",
+        "neural",
+        "stress"
+      ],
+      "type": "Double-blind crossover experiment",
+      "blinding": "double",
+      "randomized": true,
+      "population": "People with Parkinson’s disease · count obscured in indexed abstract",
+      "duration": "10 minutes · two sessions at least 7 days apart",
+      "delivery": "Rhythmic binaural sound versus control; exact acoustic settings require full text.",
+      "explanation": "The study reports changes in theta EEG activity, connectivity and working memory. Gait, heart rate and anxiety did not change significantly.",
+      "limitation": "Numerical outcomes and participant count cannot be reliably recovered from the indexed abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/29297265/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Memory & EEG",
+        "label": "reported working-memory and neural changes"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-d2427f4063b3",
+      "number": 6,
+      "title": "Hemispheric‐synchronisation during anaesthesia: a double‐blind randomised trial using audiotapes for intra‐operative nociception control",
+      "short": "Kliempt et al. · 1999",
+      "systems": [
+        "pain"
+      ],
+      "type": "Double-blind randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "76 surgical patients",
+      "duration": "During general anaesthesia",
+      "delivery": "Hemi-Sync recordings versus classical music or a blank tape; exact beat frequencies are not given in the abstract.",
+      "explanation": "Patients hearing Hemi-Sync required less fentanyl under the study’s standardised anaesthetic protocol.",
+      "limitation": "A medication requirement during surgery is the measured outcome. The study does not establish everyday pain relief or a particular frequency effect.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/10460529/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Fentanyl requirement",
+          "unit": "µg",
+          "values": [
+            {
+              "label": "Blank tape",
+              "value": 126
+            },
+            {
+              "label": "Hemi-Sync",
+              "value": 28
+            }
+          ],
+          "mode": "between",
+          "caption": "less fentanyl · versus blank tape",
+          "test": "p < 0.001 versus both comparison groups.",
+          "note": "Published group means. Classical-music mean: 124 µg. Percentage calculated from 126 and 28 µg.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/10460529/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -77.8
+        },
+        {
+          "label": "Fentanyl versus music",
+          "unit": "µg",
+          "values": [
+            {
+              "label": "Classical music",
+              "value": 124
+            },
+            {
+              "label": "Hemi-Sync",
+              "value": 28
+            }
+          ],
+          "mode": "between",
+          "caption": "less fentanyl · versus classical music",
+          "test": "p < 0.001.",
+          "note": "Published group means; study conducted during general anaesthesia.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/10460529/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -77.4
+        }
+      ],
+      "qualitative": {
+        "headline": "Less fentanyl",
+        "label": "intraoperative analgesic requirement"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-20117669",
+      "number": 7,
+      "title": "Pilot Feasibility Study of Binaural Auditory Beats for Reducing Symptoms of Inattention in Children and Adolescents with Attention-Deficit/Hyperactivity Disorder",
+      "short": "Kennel et al. · 2010",
+      "systems": [
+        "cognition"
+      ],
+      "type": "Double-blind randomised pilot",
+      "blinding": "double",
+      "randomized": true,
+      "population": "20 children and adolescents with ADHD",
+      "duration": "20 minutes · 3 times/week · 3 weeks",
+      "delivery": "Binaural-beat recording versus a sham recording without beats; frequencies are not specified in the abstract.",
+      "explanation": "Attention-test scores did not differ significantly between groups. Parents reported fewer homework problems over time.",
+      "limitation": "The study does not establish a beat-specific improvement in objective attention.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/20117669/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "No difference",
+        "label": "between groups on objective attention tests"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-16115248",
+      "number": 8,
+      "title": "A prospective, randomised, controlled study examining binaural beat audio and pre‐operative anxiety in patients undergoing general anaesthesia for day case surgery",
+      "short": "Padmanabhan et al. · 2005",
+      "systems": [
+        "stress"
+      ],
+      "type": "Double-blind audio comparison · randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "104 analysed · 108 enrolled",
+      "duration": "30 minutes before surgery",
+      "delivery": "Holosync music with a progressively slowing binaural beat, ending in 10 minutes of delta activity; identical music without beats and no-intervention controls.",
+      "explanation": "The reported mean reduction in state-anxiety scores was greater with binaural-beat audio than either comparator.",
+      "limitation": "Audio groups and the statistician were masked; the no-intervention group was not. Baseline anxiety was higher in the beat group. After baseline adjustment, the comparison with music alone was not significant (p = 0.053).",
+      "sourceURL": "https://doi.org/10.1111/j.1365-2044.2005.04287.x",
+      "sourceLabel": "Original paper · Results and Tables 1–2",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "State anxiety",
+          "unit": "% reduction",
+          "values": [
+            {
+              "label": "No intervention",
+              "value": 3.8
+            },
+            {
+              "label": "Same audio without beats",
+              "value": 11.1
+            },
+            {
+              "label": "Binaural audio",
+              "value": 26.3
+            }
+          ],
+          "mode": "reported",
+          "caption": "lower state-anxiety score · reported mean reduction",
+          "test": "Unadjusted reductions: beats versus audio p = 0.001. Baseline-adjusted score: p = 0.053 versus audio; p < 0.001 versus no intervention.",
+          "note": "Reported mean reduction, 95% CI 19–33%; music 6–16%; no intervention 0–7%. Baseline anxiety differed between groups. Percentages describe scores, not recovery rates.",
+          "sourceURL": "https://doi.org/10.1111/j.1365-2044.2005.04287.x",
+          "sourceLocation": "Results; Table 2",
+          "headline": "−26.3%"
+        }
+      ],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "preoperative state-anxiety score"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-22171868",
+      "number": 9,
+      "title": "Original sound compositions reduce anxiety in emergency department patients: a randomised controlled trial",
+      "short": "Weiland et al. · 2011",
+      "systems": [
+        "stress"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "170 before assessment · 169 after assessment",
+      "duration": "20 minutes",
+      "delivery": "Five conditions: silent headphones, emergency-department ambience, electroacoustic music, field-recording soundscapes, and soundscapes with binaural beats.",
+      "explanation": "Purpose-designed sound interventions reduced anxiety in emergency-department patients.",
+      "limitation": "The reported range spans sound interventions and cannot be attributed solely to binaural beats. Allocation was concealed until delivery.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/22171868/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "10–15%",
+        "label": "reported anxiety-score reduction across sound interventions"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-1023e40a3842",
+      "number": 10,
+      "title": "The effect of music with and without binaural beat audio on operative anxiety in patients undergoing cataract surgery: a randomized controlled trial",
+      "short": "Wiwatwongwana et al. · 2016",
+      "systems": [
+        "stress",
+        "autonomic"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "135 analysed · 141 enrolled",
+      "duration": "From 10 minutes before surgery through the procedure",
+      "delivery": "Beat music starts at 20 Hz and reaches 10 Hz by minute 10, compared with identical plain music and silent earphones. The paper lists 109/209 Hz carriers without fully describing their mixing.",
+      "explanation": "Both music groups reduced state anxiety and systolic pressure relative to silent earphones. Heart-rate reduction also favoured the beat group.",
+      "limitation": "Participants and researchers were masked until delivery; silent controls then recognised the absence of sound. Anxiety reduction did not differ significantly from plain music (p = 0.085).",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108018/",
+      "sourceLabel": "Original full text · Tables 1–3",
+      "sourceLocation": "Methods and Tables 1–3",
+      "metrics": [
+        {
+          "label": "State anxiety",
+          "unit": "STAI-S points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 35.2
+            },
+            {
+              "label": "After · derived from reported change",
+              "value": 26.2
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower anxiety score · within the beat group",
+          "test": "Change versus silence p < 0.001; versus plain music p = 0.085.",
+          "note": "Baseline mean 35.2; reported mean change −9.0. The after value is derived: 35.2 − 9.0 = 26.2. Plain music changed by −7.0 points; silent control by −2.9.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108018/",
+          "sourceLocation": "Table 1 baseline; Table 2 mean change",
+          "percentageChange": -25.6
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 73.9
+            },
+            {
+              "label": "After · derived from reported change",
+              "value": 68.6
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower heart rate · within the beat group",
+          "test": "Change versus silence p = 0.004; versus plain music p = 0.050.",
+          "note": "Baseline mean 73.9; reported change −5.3. After value is derived from these rounded means. Plain music changed by −1.5 bpm; silence by +0.4.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108018/",
+          "sourceLocation": "Tables 1 and 3",
+          "percentageChange": -7.2
+        }
+      ],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "state-anxiety scores around surgery"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-25635925",
+      "number": 11,
+      "title": "Effects of music in combination with vibration in acupuncture points on the treatment of fibromyalgia",
+      "short": "Weber et al. · 2015",
+      "systems": [
+        "pain"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "120 people with fibromyalgia · four groups",
+      "duration": "5 sessions · assessment at 20 days",
+      "delivery": "Bach music, vibration at acupuncture points, both with binaural beats, or no stimulation.",
+      "explanation": "The combined intervention produced the largest reductions in fibromyalgia-impact and disability scores.",
+      "limitation": "All groups improved; the combined treatment does not isolate binaural beats. Absolute scores were not available in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25635925/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Less disability",
+        "label": "fibromyalgia impact and daily function"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-30073406",
+      "number": 12,
+      "title": "Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis",
+      "short": "Garcia-Argibay et al. · 2019",
+      "systems": [
+        "cognition",
+        "stress",
+        "pain"
+      ],
+      "type": "Meta-analysis",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "22 studies · 35 effect estimates",
+      "duration": "Varied across included studies",
+      "delivery": "Binaural-beat studies spanning different frequencies, tasks and exposure durations.",
+      "explanation": "The review reports a moderate pooled effect across cognition, anxiety and pain outcomes.",
+      "limitation": "A standardised effect size is not a percentage improvement. Different outcomes and protocols were pooled.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/30073406/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "g = 0.45",
+        "label": "pooled standardised effect size"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "doi-98d676644dd46a51",
+      "number": 13,
+      "title": "Cumulative effects of theta binaural beats on brain power and functional connectivity",
+      "short": "Seifi Ala et al. · 2018",
+      "systems": [
+        "neural"
+      ],
+      "type": "EEG experiment",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unverified",
+      "duration": "Repeated stimulation · 6-minute response reported",
+      "delivery": "7 Hz binaural beats; carrier and full protocol remain unverified.",
+      "explanation": "The source record reports increased relative theta power in parietal and temporal regions.",
+      "limitation": "The original numerical tables were not retrieved. Relative EEG power is distinct from absolute power or clinical benefit.",
+      "sourceURL": "https://doi.org/10.1016/j.bspc.2018.01.022",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Theta power",
+        "label": "reported change in relative EEG activity"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "src-48e0742b692c",
+      "number": 14,
+      "title": "Alpha-rhythm stimulation using brain entrainment enhances heart rate variability in subjects with reduced HRV",
+      "short": "Casciaro et al. · 2013",
+      "systems": [
+        "autonomic"
+      ],
+      "type": "Uncontrolled exploratory study",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "10 adults",
+      "duration": "20 minutes",
+      "delivery": "Alpha brain-entrainment session using Neuro-Programmer audio; precise frequency settings are not fully described.",
+      "explanation": "The paper reports increased HRV power in a small group selected for reduced variability.",
+      "limitation": "The authors divide change by the larger value, not the baseline. Their 38–73% range is not directly comparable with baseline-relative percentages elsewhere here. Individual results from ten people without a control group.",
+      "sourceURL": "https://www.scirp.org/journal/paperinformation?paperid=36722",
+      "sourceLabel": "Original full text · Results and Discussion",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "38–73%",
+        "label": "HF HRV change · author-defined denominator"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-26541421",
+      "number": 15,
+      "title": "Binaural beats increase interhemispheric alpha-band coherence between auditory cortices",
+      "short": "Solcà et al. · 2016",
+      "systems": [
+        "neural",
+        "cognition"
+      ],
+      "type": "Controlled EEG experiment",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unavailable in abstract",
+      "duration": "During stimulation; task assessed afterwards",
+      "delivery": "4 and 10 Hz binaural beats compared with monaural beats and resting state.",
+      "explanation": "Both beat rates increased alpha-band synchrony between auditory cortices; the subsequent listening task showed no effect.",
+      "limitation": "The authors interpret this as binaural integration. Numerical coherence estimates are unavailable in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/26541421/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Alpha coherence",
+        "label": "greater synchrony between auditory cortices"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-25345689",
+      "number": 16,
+      "title": "Intracranial electroencephalography power and phase synchronization changes during monaural and binaural beat stimulation",
+      "short": "Becher et al. · 2015",
+      "systems": [
+        "neural"
+      ],
+      "type": "Intracranial EEG experiment",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Presurgical epilepsy patients · count unavailable in abstract",
+      "duration": "5-second stimuli",
+      "delivery": "Monaural and binaural beats at 5, 10, 40 and 80 Hz, at 60 dB SPL, versus control signals.",
+      "explanation": "Beat stimulation changed regional EEG power and phase synchronisation, with both increases and decreases.",
+      "limitation": "The strongest power increase followed monaural 40 Hz stimulation. Neural measurements alone do not establish symptom improvement.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/25345689/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "EEG modulation",
+        "label": "regional power and phase synchronisation"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-4658f2126f07",
+      "number": 17,
+      "title": "A comprehensive review of the psychological effects of brainwave entrainment",
+      "short": "Huang & Charyton · 2008",
+      "systems": [
+        "cognition",
+        "stress",
+        "pain"
+      ],
+      "type": "Systematic review",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "20 experimental and quasi-experimental studies",
+      "duration": "Single and repeated sessions",
+      "delivery": "Auditory and/or visual stimulation with varied frequency protocols.",
+      "explanation": "The review describes promising psychological findings across cognition, stress and pain.",
+      "limitation": "The review provides no single pooled percentage and calls for more controlled trials.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/18780583/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Evidence review",
+        "label": "psychological outcomes across 20 studies"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-26612201",
+      "number": 18,
+      "title": "More attentional focusing through binaural beats: evidence from the global–local task",
+      "short": "Colzato et al. · 2017",
+      "systems": [
+        "cognition"
+      ],
+      "type": "Randomised controlled experiment",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "36 students · 18 per group",
+      "duration": "3 minutes before and during task",
+      "delivery": "40 Hz binaural beats versus a constant 340 Hz control tone.",
+      "explanation": "Gamma beats reduced the global-precedence effect in a visual attention task.",
+      "limitation": "This task-specific result concerns 40 Hz. It does not measure general attention improvement or the 7–10 Hz range.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233742/",
+      "sourceLabel": "Original full text · Table 1 and Results",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Global-precedence effect",
+          "unit": "ms",
+          "values": [
+            {
+              "label": "Control",
+              "value": 57
+            },
+            {
+              "label": "40 Hz beats",
+              "value": 36
+            }
+          ],
+          "mode": "between",
+          "caption": "smaller global-precedence effect",
+          "test": "Target level × group interaction p < 0.05; partial η² = 0.11.",
+          "note": "Calculated from the rounded differences in Table 1. A smaller global-precedence effect describes processing style, not a percentage increase in intelligence.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233742/",
+          "sourceLocation": "Table 1",
+          "percentageChange": -36.8
+        }
+      ],
+      "qualitative": {
+        "headline": "Attention focus",
+        "label": "global–local visual processing"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "src-595a254107ad",
+      "number": 19,
+      "title": "Effectiveness of binaural beats in reducing preoperative dental anxiety",
+      "short": "Isik et al. · 2017",
+      "systems": [
+        "stress"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "60 dental patients · 30 per group",
+      "duration": "10 minutes",
+      "delivery": "9.3 Hz binaural difference: 200 Hz left, 209.3 Hz right; no special treatment in the control group.",
+      "explanation": "Anxiety decreased in the binaural group after local anaesthesia and before tooth extraction.",
+      "limitation": "The abstract supplies significance but no score means. Its comparator does not separate beats from headphone and listening effects.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/28325532/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "within-group p = 0.001"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-fee7457e290f",
+      "number": 20,
+      "title": "Exploratory Evidence for Correlations between Entrained Mental Coherence and Random Physical Systems",
+      "short": "Exploratory coherence report",
+      "systems": [
+        "neural"
+      ],
+      "type": "Exploratory report",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unverified",
+      "duration": "Schedule unverified",
+      "delivery": "Entrained mental coherence and random physical-system measurements.",
+      "explanation": "This historical record examines a proposed association between mental coherence and random physical systems.",
+      "limitation": "Original results were not retrieved. It supplies no verified biological or clinical effect estimate for this module.",
+      "sourceURL": "http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.686.6679&rep=rep1&type=pdf",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Exploratory",
+        "label": "no verified human outcome estimate"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "pmid-20453018",
+      "number": 21,
+      "title": "Efficacy of Guided Imagery With Theta Music for Advanced Cancer Patients With Dyspnea: A Pilot Study",
+      "short": "Lai et al. · 2010",
+      "systems": [
+        "pain",
+        "autonomic"
+      ],
+      "type": "Uncontrolled repeated-measures pilot",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "53 people with advanced cancer",
+      "duration": "10-minute theta-music sequence with 4 minutes of guided imagery",
+      "delivery": "Sequential non-theta music, theta music, and guided imagery with theta music.",
+      "explanation": "Breathlessness ratings, heart rate and respiratory rate decreased; oxygen saturation did not change significantly.",
+      "limitation": "The fixed sequential intervention and lack of a randomised control limit attribution. Numerical changes were not supplied in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/20453018/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Easier breathing",
+        "label": "reported breathlessness and respiratory changes"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-17309374",
+      "number": 22,
+      "title": "Binaural Beat Technology in Humans: A Pilot Study To Assess Psychologic and Physiologic Effects",
+      "short": "Wahbeh et al. · 2007",
+      "systems": [
+        "stress",
+        "biology"
+      ],
+      "type": "Uncontrolled pilot",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "8 healthy adults",
+      "duration": "Daily listening · 60 days",
+      "delivery": "Delta-range binaural beats, 0–4 Hz.",
+      "explanation": "Trait anxiety, IGF-1 and dopamine decreased, and quality of life increased in this small exploratory study.",
+      "limitation": "No control group and only eight participants. Numerical baseline and follow-up values are unavailable in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/17309374/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Stress & hormones",
+        "label": "anxiety, IGF-1 and dopamine measurements"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-9423966",
+      "number": 23,
+      "title": "Binaural Auditory Beats Affect Vigilance Performance and Mood",
+      "short": "Lane et al. · 1998",
+      "systems": [
+        "cognition",
+        "stress"
+      ],
+      "type": "Participant-blinded controlled experiment",
+      "blinding": "single",
+      "randomized": false,
+      "population": "29 participants",
+      "duration": "30-minute vigilance task",
+      "delivery": "Beta beats at 16/24 Hz versus theta/delta beats at 1.5/4 Hz, embedded in pink noise.",
+      "explanation": "Beta-frequency beats were associated with better vigilance and less negative mood than the lower-frequency condition.",
+      "limitation": "This comparison does not support a universal advantage for theta frequencies. Numeric outcome values require full text.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/9423966/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Vigilance & mood",
+        "label": "beta versus theta/delta stimulation"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-be36c0b9673d",
+      "number": 24,
+      "title": "A Fast Fourier Transform Analysis of Time Series Data of Heart Rate Variability During Alfa-Rhythm Stimulation in Brain Entrainment",
+      "short": "Conte et al. · 2013",
+      "systems": [
+        "autonomic"
+      ],
+      "type": "Exploratory HRV report",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "4 participants · preliminary report",
+      "duration": "Schedule unverified",
+      "delivery": "Alpha-rhythm brain stimulation, assessed using HRV spectral analysis.",
+      "explanation": "The record reports increased total and high-frequency HRV power.",
+      "limitation": "The later ten-person Casciaro paper identifies an earlier four-person report. Possible participant overlap limits independent counting.",
+      "sourceURL": "http://www.neuroquantology.com/index.php/journal/article/view/632",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "HRV power",
+        "label": "preliminary autonomic findings"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "src-e9a8e7396e01",
+      "number": 25,
+      "title": "Isochronic Tones in the Schumann Resonance Frequency for the Treatment of Anxiety: A Descriptive Exploratory Study",
+      "short": "Ray · 2017",
+      "systems": [
+        "stress"
+      ],
+      "type": "Exploratory doctoral dissertation",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unverified",
+      "duration": "Schedule unverified",
+      "delivery": "Isochronic tones described at the Schumann resonance frequency, 7.83 Hz.",
+      "explanation": "The dissertation investigates anxiety during isochronic-tone listening.",
+      "limitation": "The original results and methods were not retrieved. No numerical effect or blinding claim is inferred.",
+      "sourceURL": "https://search.proquest.com/openview/4ff918413d437dd05406e7c667256d5c/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Anxiety study",
+        "label": "7.83 Hz isochronic research · figures unavailable"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "pmid-11191043",
+      "number": 26,
+      "title": "Use of binaural beat tapes for treatment of anxiety: a pilot study of tape preference and outcomes",
+      "short": "Le Scouarnec et al. · 2001",
+      "systems": [
+        "stress"
+      ],
+      "type": "Uncontrolled pilot",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "15 mildly anxious volunteers",
+      "duration": "4 weeks · 30-minute sessions; at least 5/week prescribed",
+      "delivery": "Binaural-beat tapes in the delta/theta range; participants selected a preferred tape.",
+      "explanation": "Diary anxiety measures improved, but the pre–post State-Trait Anxiety Inventory change was not significant.",
+      "limitation": "Uncontrolled pilot. Actual use averaged about 1.4–2.4 sessions per week, below the prescribed frequency. Numeric score changes were unavailable in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/11191043/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "pilot diary-based findings"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "src-c29b6e4e773f",
+      "number": 27,
+      "title": "An Alpha-wave-based binaural beat sound control system using fuzzy logic and autoregressive forecasting model",
+      "short": "Settapat & Ohkura · 2008",
+      "systems": [
+        "neural"
+      ],
+      "type": "Engineering conference paper",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unverified",
+      "duration": "Schedule unverified",
+      "delivery": "Alpha-wave-based binaural sound control using fuzzy logic and an autoregressive forecasting model.",
+      "explanation": "The paper proposes an adaptive sound-control system informed by alpha activity.",
+      "limitation": "Full results were not retrieved; no verified clinical or psychological percentage is available.",
+      "sourceURL": "https://ieeexplore.ieee.org/document/4654631",
+      "sourceLabel": "Existing research record · full text not retrieved",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Adaptive audio",
+        "label": "engineering study of alpha-based control"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "record-only"
+    },
+    {
+      "id": "pmid-17827173",
+      "number": 28,
+      "title": "Cortical Steady-State Responses to Central and Peripheral Auditory Beats",
+      "short": "Draganova et al. · 2008",
+      "systems": [
+        "neural"
+      ],
+      "type": "Auditory physiology experiment",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Participant count unavailable in abstract",
+      "duration": "1-second stimuli · 2-second onset interval",
+      "delivery": "40 Hz beats from 500/540 Hz tones, delivered separately to each ear or combined to both ears; whole-head magnetoencephalography.",
+      "explanation": "Central and peripheral beat stimuli generated cortical steady-state responses in common auditory regions.",
+      "limitation": "A physiological response is distinct from symptom improvement. Numeric response magnitudes require full text.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/17827173/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Bibliographic record",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Cortical response",
+        "label": "steady-state auditory measurements"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "portal-e25cb1d2bb79",
+      "number": 29,
+      "title": "Theta binaural beats for pain, cognition and anxiety",
+      "short": "Fatima et al. · 2026",
+      "systems": [
+        "pain",
+        "stress",
+        "cognition"
+      ],
+      "type": "Systematic review and meta-analysis",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "13 trials · 630 participants; pain pool: 4 trials, 173 participants",
+      "duration": "Varied across trials",
+      "delivery": "Theta binaural-beat interventions versus controls.",
+      "explanation": "The pain meta-analysis found a moderate standardised reduction, graded as low-certainty evidence.",
+      "limitation": "Anxiety and cognition were not pooled because outcomes differed. The standardised pain effect is not a percentage.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42349368/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "SMD −0.53",
+        "label": "pain effect · 95% CI −0.84 to −0.23"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-39004412",
+      "number": 30,
+      "title": "Brain wave modulation and EEG power changes during auditory beats stimulation",
+      "short": "Dos Anjos et al. · 2024",
+      "systems": [
+        "neural"
+      ],
+      "type": "Comparative EEG experiment",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "28 participants",
+      "duration": "4 minutes per stimulus",
+      "delivery": "Isochronic-derived stimulation compared with gamma binaural beats and white noise.",
+      "explanation": "Isochronic-derived stimulation produced larger EEG power changes and a distinct alpha-band response over time.",
+      "limitation": "The study measured EEG activity rather than clinical improvement; it does not test the 7.38 Hz configuration.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/39004412/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "EEG power",
+        "label": "larger response with isochronic-derived stimulation"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-41450809",
+      "number": 31,
+      "title": "Effectiveness of binaural beats in alleviating anxiety during periodontal flap surgery: A randomized controlled trial.",
+      "short": "Madhumitha et al. · 2025",
+      "systems": [
+        "stress",
+        "autonomic"
+      ],
+      "type": "Assessor-blinded randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "50 periodontal-surgery patients",
+      "duration": "30 minutes · before and during surgery",
+      "delivery": "6 Hz binaural beats, 200/206 Hz tones, versus no auditory intervention.",
+      "explanation": "Anxiety scores, blood pressure and heart rate fell during periodontal flap surgery.",
+      "limitation": "The assessor was blinded, but participants heard whether audio was present. Baseline anxiety differed numerically between groups.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/",
+      "sourceLabel": "Original full text · Tables 2–4",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "State anxiety",
+          "unit": "STAI points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 49.5
+            },
+            {
+              "label": "After · beats",
+              "value": 38.7
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower state anxiety · within the beat group",
+          "test": "Within-group and postoperative between-group p < 0.0001.",
+          "note": "Published table means. No-audio control: 45.6 to 49.5 STAI points. Percentage is a score or measurement change, not a recovery rate.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/",
+          "sourceLocation": "Tables 2 and 4",
+          "percentageChange": -21.8
+        },
+        {
+          "label": "Systolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 132
+            },
+            {
+              "label": "After · beats",
+              "value": 124.6
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower systolic blood pressure · within the beat group",
+          "test": "Within-group and postoperative between-group p < 0.0001.",
+          "note": "Published table means. No-audio control: 128.5 to 135.3 mmHg. Percentage is a score or measurement change, not a recovery rate.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/",
+          "sourceLocation": "Tables 2 and 4",
+          "percentageChange": -5.6
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 87.2
+            },
+            {
+              "label": "After · beats",
+              "value": 79.8
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower diastolic blood pressure · within the beat group",
+          "test": "Within-group and postoperative between-group p < 0.0001.",
+          "note": "Published table means. No-audio control: 84.5 to 87.5 mmHg. Percentage is a score or measurement change, not a recovery rate.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/",
+          "sourceLocation": "Tables 2 and 4",
+          "percentageChange": -8.5
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 93.4
+            },
+            {
+              "label": "After · beats",
+              "value": 83.2
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower heart rate · within the beat group",
+          "test": "Within-group and postoperative between-group p < 0.0001.",
+          "note": "Published table means. No-audio control: 90.5 to 96.5 bpm. Percentage is a score or measurement change, not a recovery rate.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736686/",
+          "sourceLocation": "Tables 2 and 4",
+          "percentageChange": -10.9
+        }
+      ],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "state-anxiety score"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-41911215",
+      "number": 32,
+      "title": "Preoperative binaural beats reduce remimazolam dosage and enhance safety in anesthesia induction: A randomized controlled trial.",
+      "short": "Kim H.C. et al. · 2026",
+      "systems": [
+        "pain",
+        "stress",
+        "neural"
+      ],
+      "type": "Assessor-blinded randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "72 surgical patients · 36 per group",
+      "duration": "30 minutes before anaesthesia",
+      "delivery": "1 Hz binaural difference, 431/432 Hz tones, versus silent headphones.",
+      "explanation": "Less remimazolam was needed to reach loss of consciousness; induction was faster. Standard EEG-band power did not differ.",
+      "limitation": "Anaesthetists and outcome assessors were blinded; participant blinding was incomplete. Drug requirements at the deeper PSI ≤ 50 endpoint did not differ significantly.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/",
+      "sourceLabel": "Original full text · Tables 1–3",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Remimazolam at loss of consciousness",
+          "unit": "mg",
+          "values": [
+            {
+              "label": "Silent headphones",
+              "value": 17.7
+            },
+            {
+              "label": "1 Hz beats",
+              "value": 15
+            }
+          ],
+          "mode": "between",
+          "caption": "less remimazolam · versus silent headphones",
+          "test": "p = 0.006; mean difference −2.7 mg (95% CI −4.6 to −0.8).",
+          "note": "Published means at loss of verbal response. At PSI ≤ 50 the dose difference was not significant.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/",
+          "sourceLocation": "Table 2",
+          "percentageChange": -15.3
+        },
+        {
+          "label": "Time to loss of consciousness",
+          "unit": "seconds",
+          "values": [
+            {
+              "label": "Silent headphones",
+              "value": 168
+            },
+            {
+              "label": "1 Hz beats",
+              "value": 140
+            }
+          ],
+          "mode": "between",
+          "caption": "shorter induction time",
+          "test": "p = 0.003; difference −28 seconds (95% CI −47 to −10).",
+          "note": "Published means; endpoint is loss of response to verbal stimuli.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/",
+          "sourceLocation": "Table 2",
+          "percentageChange": -16.7
+        },
+        {
+          "label": "Preoperative anxiety",
+          "unit": "0–10 points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 4.7
+            },
+            {
+              "label": "After · beats",
+              "value": 3
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower anxiety score · within the beat group",
+          "test": "Descriptive comparison; Table 1 supplies no p-value.",
+          "note": "Control: 4.7 to 4.4 points. This measure was taken before transfer to the operating room, not immediately before induction.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035112/",
+          "sourceLocation": "Table 1",
+          "percentageChange": -36.2
+        }
+      ],
+      "qualitative": {
+        "headline": "Less anaesthetic",
+        "label": "remimazolam requirement"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-40795897",
+      "number": 33,
+      "title": "Binaural beat stimulation as a tool to reduce preoperative anxiety in patients undergoing elective surgery and general anesthesia - results from a randomized controlled trial.",
+      "short": "Ostertag et al. · 2025",
+      "systems": [
+        "stress",
+        "neural"
+      ],
+      "type": "Controlled preoperative study",
+      "blinding": "unverified",
+      "randomized": false,
+      "population": "Surgical patients · count unavailable in abstract",
+      "duration": "Preoperative listening · duration unverified",
+      "delivery": "Binaural-beat stimulation versus a control condition without beats; acoustic settings require full text.",
+      "explanation": "Anxiety decreased in both conditions, with a larger relative reduction in the beat group. Alpha power did not differ.",
+      "limitation": "The reported advantage is six percentage points in relative score change. It is not a 6% reduction from baseline.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/40795897/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "State-anxiety score change",
+          "unit": "STOA-S points",
+          "values": [
+            {
+              "label": "Control",
+              "value": -1.4
+            },
+            {
+              "label": "Beats",
+              "value": -2.7
+            }
+          ],
+          "mode": "absolute",
+          "caption": "change in state-anxiety score",
+          "test": "Within-group: control p = 0.003; beats p = 0.001.",
+          "note": "Relative-change advantage: 6 percentage points (95% CI 1–12.2), p = 0.045. Absolute-score change 95% CIs: control −2.3 to −0.7; beats −3.9 to −1.7.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/40795897/",
+          "sourceLocation": "Abstract",
+          "headline": "−2.7 points"
+        }
+      ],
+      "qualitative": {
+        "headline": "6 percentage points",
+        "label": "greater relative anxiety-score reduction"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-40563070",
+      "number": 34,
+      "title": "Effects of preoperative binaural beats on the propofol dose for induction of general anesthesia: a randomized controlled trial.",
+      "short": "Kim Y.J. et al. · 2025",
+      "systems": [
+        "pain",
+        "stress",
+        "neural"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "69 surgical patients · 34 beats, 35 control",
+      "duration": "20 minutes before anaesthesia",
+      "delivery": "1 Hz binaural difference from 432/431 Hz tones versus silent headphones.",
+      "explanation": "The binaural group needed less propofol to reach loss of consciousness. Anxiety and measured EEG-band activity did not differ.",
+      "limitation": "A clinical anaesthetic endpoint; the silent control does not isolate the contribution of beats from listening. Masking details require full text.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/40563070/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Propofol induction dose",
+          "unit": "mg",
+          "values": [
+            {
+              "label": "Silent headphones",
+              "value": 105
+            },
+            {
+              "label": "1 Hz beats",
+              "value": 87
+            }
+          ],
+          "mode": "between",
+          "caption": "less propofol · versus silent headphones",
+          "test": "p = 0.009; mean difference −18 mg (95% CI −32 to −5).",
+          "note": "Published means, SD 32 and 24 mg respectively. Anxiety and EEG outcomes did not differ significantly.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/40563070/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -17.1
+        }
+      ],
+      "qualitative": {
+        "headline": "Less propofol",
+        "label": "anaesthetic induction dose"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-42671585",
+      "number": 35,
+      "title": "Immediate effects of binaural beat stimulation on prefrontal cortical activation after cycling exercise: an electroencephalography-based study.",
+      "short": "Hsiao et al. · 2026",
+      "systems": [
+        "neural",
+        "autonomic"
+      ],
+      "type": "Randomised crossover experiment",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "52 completed · 60 recruited",
+      "duration": "20-minute recovery after 20 minutes of cycling",
+      "delivery": "5.5–8.5 Hz binaural beats with pink noise versus a sham recording.",
+      "explanation": "Theta and alpha EEG power were higher during post-exercise recovery with beats.",
+      "limitation": "The abstract reports statistical effects but no group means for a percentage calculation. These are recovery measurements in healthy adults.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42671585/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Theta & alpha",
+        "label": "higher EEG-band power during recovery"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-42307797",
+      "number": 36,
+      "title": "Effects of binaural beats on acute stress recovery and autonomic regulation in multiple sclerosis: a pilot double-blind randomized controlled trial.",
+      "short": "Vaheb et al. · 2026",
+      "systems": [
+        "stress",
+        "autonomic",
+        "biology"
+      ],
+      "type": "Double-blind randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "60 adults · 30 with multiple sclerosis, 30 healthy",
+      "duration": "20 minutes after a laboratory stress task",
+      "delivery": "4 Hz binaural difference from 240/244 Hz tones versus 244 Hz in both ears.",
+      "explanation": "Salivary cortisol decreased after stimulation. HRV shifted, with lower HF and higher LF/VLF power.",
+      "limitation": "The abstract supplies no baseline and follow-up means. The HRV pattern cannot be described simply as increased parasympathetic activity.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42307797/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Lower cortisol",
+        "label": "salivary stress marker"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-39088370",
+      "number": 37,
+      "title": "Effect of Binaural Beats on Anxiety and Tolerance in Patients Undergoing Upper Gastrointestinal Endoscopy Without Sedation: A Randomized Controlled Trial.",
+      "short": "Demirci et al. · 2024",
+      "systems": [
+        "stress",
+        "autonomic"
+      ],
+      "type": "Assessor-blinded randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "96 endoscopy patients · 48 per group",
+      "duration": "15 minutes before endoscopy",
+      "delivery": "5 Hz theta binaural-beat music for 15 minutes before endoscopy versus no audio. No music played during the procedure.",
+      "explanation": "Anxiety decreased more over time in the beat group, with better procedure tolerance and satisfaction.",
+      "limitation": "Only the outcome evaluator was blinded; patients and clinicians knew the allocation. There was no music-only comparator. Heart-rate and blood-pressure interactions were not significant.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659431/",
+      "sourceLabel": "Original full text · Table 2 and Methods",
+      "sourceLocation": "Table 2",
+      "metrics": [
+        {
+          "label": "State anxiety",
+          "unit": "STAI-S points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 39.93
+            },
+            {
+              "label": "After · beats",
+              "value": 34.79
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower anxiety score · within the beat group",
+          "test": "Group × time interaction p = 0.016.",
+          "note": "Published means. No-audio control: 40.39 to 38.62 points. The interaction evaluates whether change over time differs between groups.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659431/",
+          "sourceLocation": "Table 2",
+          "percentageChange": -12.9
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 88.29
+            },
+            {
+              "label": "After · beats",
+              "value": 88.58
+            }
+          ],
+          "mode": "prepost",
+          "caption": "heart-rate change · no significant interaction",
+          "test": "Group × time interaction p = 0.504.",
+          "note": "Published means. No-audio control: 88.83 to 90.67 bpm. This result does not establish a heart-rate benefit.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659431/",
+          "sourceLocation": "Table 2",
+          "percentageChange": 0.3
+        }
+      ],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "within-group anxiety-score reduction"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-32653082",
+      "number": 38,
+      "title": "Brainwave entrainment to minimise sedative drug doses in paediatric surgery: a randomised controlled trial.",
+      "short": "Schmid et al. · 2020",
+      "systems": [
+        "pain"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "49 boys receiving a caudal block",
+      "duration": "During surgery under sedation",
+      "delivery": "Binaural audio combined with synchronised visual stimulation versus standard care.",
+      "explanation": "Children receiving audiovisual stimulation required a lower propofol infusion rate.",
+      "limitation": "Audio and light were combined, so their contributions cannot be separated. This study concerns paediatric sedation.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32653082/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Propofol infusion rate",
+          "unit": "mg/kg/hour",
+          "values": [
+            {
+              "label": "Standard sedation",
+              "value": 4.2
+            },
+            {
+              "label": "Audiovisual stimulation",
+              "value": 3
+            }
+          ],
+          "mode": "between",
+          "caption": "lower propofol infusion rate",
+          "test": "The original abstract reports a significant difference.",
+          "note": "Published means; 95% CIs: standard care 3.6–4.8, audiovisual 2.4–3.6 mg/kg/hour. Light and sound were combined.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32653082/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -28.6
+        }
+      ],
+      "qualitative": {
+        "headline": "Less propofol",
+        "label": "mean infusion rate"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-36011825",
+      "number": 39,
+      "title": "The Effect of Binaural Beat Audio on Operative Pain and Anxiety in Cataract Surgery under Topical Anaesthesia: A Randomized Controlled Trial.",
+      "short": "Loong et al. · 2022",
+      "systems": [
+        "pain",
+        "stress",
+        "autonomic"
+      ],
+      "type": "Surgeon-blinded randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "61 cataract-surgery patients · 31 beats, 30 control",
+      "duration": "From 10 minutes before surgery through the procedure",
+      "delivery": "10 Hz binaural-beat recording versus silent earphones; both groups received topical anaesthesia.",
+      "explanation": "Pain scores were lower with beats. Anxiety, heart rate and several blood-pressure measures also favoured the intervention.",
+      "limitation": "The surgeon was blinded; participants were masked only until listening began. There was no music-only comparison.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/",
+      "sourceLabel": "Original full text · Results and Tables 2–5",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Postoperative pain",
+          "unit": "VAS points",
+          "values": [
+            {
+              "label": "Silent earphones",
+              "value": 2.6
+            },
+            {
+              "label": "10 Hz beats",
+              "value": 1.52
+            }
+          ],
+          "mode": "between",
+          "caption": "lower pain score · versus silent earphones",
+          "test": "p < 0.001.",
+          "note": "Published means; SD 1.19 in control and 0.93 with beats. A 41.5% difference in score is not 41.5% of patients pain-free.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/",
+          "sourceLocation": "Results, opening paragraph",
+          "percentageChange": -41.5
+        },
+        {
+          "label": "Anxiety",
+          "unit": "STAI-6 points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 11.65
+            },
+            {
+              "label": "After · beats",
+              "value": 9.74
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower anxiety score · within the beat group",
+          "test": "Within-group p < 0.001; follow-up between-group p = 0.009.",
+          "note": "Control: 11.00 to 11.37. Mean within-group reduction 1.90 points (95% CI 1.10–2.70); percentage uses rounded table means.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/",
+          "sourceLocation": "Tables 2, 4 and 5",
+          "percentageChange": -16.4
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 77.48
+            },
+            {
+              "label": "After · beats",
+              "value": 73.94
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower heart rate · within the beat group",
+          "test": "Within-group p = 0.004; follow-up between-group p < 0.001.",
+          "note": "Control: 82.50 to 86.47 bpm. Baseline rates were numerically different.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/",
+          "sourceLocation": "Tables 2, 4 and 5",
+          "percentageChange": -4.6
+        },
+        {
+          "label": "Systolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 161.74
+            },
+            {
+              "label": "After · beats",
+              "value": 157.68
+            }
+          ],
+          "mode": "prepost",
+          "caption": "change in systolic pressure · not significant",
+          "test": "Within-group p = 0.133; follow-up between-group p = 0.068.",
+          "note": "Control: 158.57 to 166.90 mmHg. This descriptive percentage is not a statistically established reduction.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408317/",
+          "sourceLocation": "Tables 2, 4 and 5",
+          "percentageChange": -2.5
+        }
+      ],
+      "qualitative": {
+        "headline": "Less pain",
+        "label": "postoperative pain score"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-38319068",
+      "number": 40,
+      "title": "Examining the effects of binaural beat music on sleep quality, heart rate variability, and depression in older people with poor sleep quality in a long-term care institution: A randomized controlled trial.",
+      "short": "Lin et al. · 2024",
+      "systems": [
+        "sleep",
+        "autonomic",
+        "stress"
+      ],
+      "type": "Single-blind randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "64 older adults with poor sleep",
+      "duration": "20 minutes morning and afternoon · 3 days/week · 14 days",
+      "delivery": "Binaural beats embedded in Taiwanese Hokkien oldies versus the same music alone. Exact beat frequency requires full text.",
+      "explanation": "Sleep quality improved more with beats, alongside a reduction in a sympathetic HRV index. Depression scores fell in both groups.",
+      "limitation": "The abstract reports significance without the means needed to calculate percentage changes.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/38319068/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Better sleep",
+        "label": "sleep-quality scores"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-32564499",
+      "number": 41,
+      "title": "Reduced pain and analgesic use after acoustic binaural beats therapy in chronic pain - A double-blind randomized control cross-over trial.",
+      "short": "Gkolias et al. · 2020",
+      "systems": [
+        "pain",
+        "stress",
+        "neural"
+      ],
+      "type": "Double-blind randomised crossover trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "People with chronic pain · count unavailable in abstract",
+      "duration": "30 minutes, then on-demand listening for 1 week",
+      "delivery": "5 Hz binaural beats versus sham stimulation, with EEG during the initial session.",
+      "explanation": "Pain scores and analgesic use were lower with theta binaural beats.",
+      "limitation": "The immediate percentage is a within-condition change. Sham and week-end comparisons are shown separately; results do not establish the effect of a 7–10 Hz protocol.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32564499/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Pain after 30 minutes",
+          "unit": "0–10 NRS points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 5.6
+            },
+            {
+              "label": "30 minutes · beats",
+              "value": 3.4
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower chronic-pain score · after 30 minutes",
+          "test": "Within-condition p < 0.001.",
+          "note": "Sham: 5.2 to 4.8 points (p = 0.78). SD with beats: 2.3 before and 2.6 after. This is a within-condition change.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32564499/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -39.3
+        },
+        {
+          "label": "Pain after one week",
+          "unit": "0–10 NRS points",
+          "values": [
+            {
+              "label": "Sham · week end",
+              "value": 5.5
+            },
+            {
+              "label": "Beats · week end",
+              "value": 3.9
+            }
+          ],
+          "mode": "between",
+          "caption": "lower pain score · versus sham at one week",
+          "test": "p < 0.001.",
+          "note": "Published week-end means following on-demand listening. This is a between-condition comparison.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32564499/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -29.1
+        },
+        {
+          "label": "Analgesic use",
+          "unit": "defined daily doses",
+          "values": [
+            {
+              "label": "Sham",
+              "value": 4.6
+            },
+            {
+              "label": "Beats",
+              "value": 3.9
+            }
+          ],
+          "mode": "between",
+          "caption": "less analgesic use · versus sham",
+          "test": "p < 0.05.",
+          "note": "Published means; SD 4.1 for sham and 3.7 for beats. Defined daily doses standardise medication consumption.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32564499/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -15.2
+        }
+      ],
+      "qualitative": {
+        "headline": "Less pain",
+        "label": "chronic-pain rating"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-33107329",
+      "number": 42,
+      "title": "Effects of Listening to Binaural Beats on Anxiety Levels and Pain Scores in Male Patients Undergoing Cystoscopy and Ureteral Stent Removal: A Randomized Placebo-Controlled Trial.",
+      "short": "Ölçücü et al. · 2021",
+      "systems": [
+        "pain",
+        "stress"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "352 analysed · cystoscopy or stent removal",
+      "duration": "During procedures under local anaesthesia",
+      "delivery": "Pure binaural beats versus classical music or silent headphones.",
+      "explanation": "Pain and anxiety findings favoured beat listening during urological procedures.",
+      "limitation": "Listening was less well tolerated in the pure-beat groups. Numerical score means were unavailable in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/33107329/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Pain & anxiety",
+        "label": "lower symptom scores; poorer audio tolerance"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-32412916",
+      "number": 43,
+      "title": "Binaural Beats Reduce Postoperative Morphine Consumption in Older adults After Total Knee Replacement Surgery.",
+      "short": "Tani et al. · 2021",
+      "systems": [
+        "pain",
+        "stress"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "40 older knee-replacement patients · 20 per group",
+      "duration": "Before surgery · opioid use assessed over the first postoperative day",
+      "delivery": "4 Hz binaural difference from 256/260 Hz tones versus 256 Hz in both ears.",
+      "explanation": "Patients receiving beats self-administered less morphine after knee replacement.",
+      "limitation": "Pain ratings did not differ between groups. The abstract does not provide a p-value or masking details.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32412916/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Postoperative morphine",
+          "unit": "mg",
+          "values": [
+            {
+              "label": "256 Hz control tone",
+              "value": 11.85
+            },
+            {
+              "label": "4 Hz beats",
+              "value": 5.75
+            }
+          ],
+          "mode": "between",
+          "caption": "less morphine · during the first postoperative day",
+          "test": "A p-value is not supplied in the indexed abstract.",
+          "note": "Published means; SD 7.71 and 5.25 mg respectively. Pain ratings did not differ between groups.",
+          "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/32412916/",
+          "sourceLocation": "Abstract",
+          "percentageChange": -51.5
+        }
+      ],
+      "qualitative": {
+        "headline": "Less morphine",
+        "label": "first-day postoperative consumption"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-40269359",
+      "number": 44,
+      "title": "Comparing binaural beats and 432 Hz music for reduction of preoperative anxiety in root canal patients: a randomized controlled trial.",
+      "short": "Zaki et al. · 2025",
+      "systems": [
+        "stress",
+        "autonomic"
+      ],
+      "type": "Double-blind randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "99 root-canal patients · 33 per group",
+      "duration": "10 minutes after local anaesthesia",
+      "delivery": "Binaural beats versus music tuned to 432 Hz or white noise. Beat frequency requires full text.",
+      "explanation": "Both binaural beats and 432 Hz music reduced dental anxiety; their effects were similar.",
+      "limitation": "Participants and outcome assessors were blinded. The abstract supplies no numerical means for a percentage calculation.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/40269359/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "both active audio groups"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-36790246",
+      "number": 45,
+      "title": "The effect of alpha binaural beat music on orthodontic pain after initial archwire placement: A randomized controlled trial.",
+      "short": "Aly et al. · 2023",
+      "systems": [
+        "pain"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "60 orthodontic patients · three groups",
+      "duration": "Pain assessed for 7 days after appliance placement",
+      "delivery": "Alpha binaural-beat music versus the same music without beats or no music.",
+      "explanation": "Pain was lower than no-music control at several later time points.",
+      "limitation": "No pain measure differed significantly between beat music and the music-only placebo. Numeric estimates require full text.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/36790246/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "No added benefit",
+        "label": "versus music alone on measured pain scores"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-35713444",
+      "number": 46,
+      "title": "The effect of binaural beat audio on anxiety in patients undergoing fiberoptic bronchoscopy: A prospective randomized controlled trial.",
+      "short": "Opartpunyasarn et al. · 2022",
+      "systems": [
+        "stress",
+        "autonomic",
+        "pain"
+      ],
+      "type": "Double-blind randomised trial",
+      "blinding": "double",
+      "randomized": true,
+      "population": "112 bronchoscopy patients · three groups",
+      "duration": "15 minutes before to 15 minutes after bronchoscopy",
+      "delivery": "Beat music starts at 20 Hz, reaches 10 Hz by minute 10; versus identical music without beats or silent earphones. The paper lists 109/209 Hz carriers without fully explaining their mixing.",
+      "explanation": "Anxiety reduction exceeded silent control, and systolic pressure fell relative to plain music.",
+      "limitation": "Silent controls recognised the lack of audio. Anxiety change did not differ significantly from plain music. The table’s anxiety means and reported change do not reconcile; no percentage is calculated for that measure.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/",
+      "sourceLabel": "Original full text · Tables 2–3",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 133.95
+            },
+            {
+              "label": "After · beats",
+              "value": 124.05
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower systolic pressure · within the beat group",
+          "test": "Within-group p = 0.002; change versus music p = 0.005; versus silence p = 0.369.",
+          "note": "Plain music: 134.03 to 138.71; silence: 133.03 to 130.25 mmHg. The comparison with silence was not significant.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/",
+          "sourceLocation": "Tables 2–3",
+          "percentageChange": -7.4
+        },
+        {
+          "label": "Anxiety-score change",
+          "unit": "STAI-S points",
+          "values": [
+            {
+              "label": "Silent earphones",
+              "value": -1.12
+            },
+            {
+              "label": "Plain music",
+              "value": -3.92
+            },
+            {
+              "label": "Beat music",
+              "value": -7.26
+            }
+          ],
+          "mode": "absolute",
+          "caption": "reported reduction in anxiety score",
+          "test": "Beats versus silence p = 0.009; versus plain music p = 0.282.",
+          "note": "Published change, 95% CI −10.22 to −4.30. The displayed pre/post means (39.26 and 33.09) do not reconcile with −7.26, so a percentage is not inferred.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/",
+          "sourceLocation": "Tables 2–3",
+          "headline": "−7.26 points"
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 78.92
+            },
+            {
+              "label": "After · beats",
+              "value": 73.16
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower diastolic pressure · within the beat group",
+          "test": "Within-group p = 0.005; change versus silence p = 0.016; versus music p = 0.165.",
+          "note": "Plain music: 78.95 to 78.42; silence: 76.33 to 78.36 mmHg.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/",
+          "sourceLocation": "Tables 2–3",
+          "percentageChange": -7.3
+        },
+        {
+          "label": "Heart rate",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 80.29
+            },
+            {
+              "label": "After · beats",
+              "value": 83.61
+            }
+          ],
+          "mode": "prepost",
+          "caption": "higher heart rate · within the beat group",
+          "test": "Within-group p = 0.035; change between groups p = 0.802.",
+          "note": "Heart rate rose across conditions. This is not evidence of a calming heart-rate effect.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276398/",
+          "sourceLocation": "Tables 2–3",
+          "percentageChange": 4.1
+        }
+      ],
+      "qualitative": {
+        "headline": "Lower anxiety",
+        "label": "reported state-anxiety score change"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-38982009",
+      "number": 47,
+      "title": "Effectiveness of brainwave entrainment on pre-operative fear and anxiety in pediatric dental patients: a randomized controlled trial.",
+      "short": "Shehani et al. · 2024",
+      "systems": [
+        "stress",
+        "autonomic"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "252 children · ages 7–12",
+      "duration": "During dental treatment",
+      "delivery": "David Delight Plus audiovisual stimulation versus standard care.",
+      "explanation": "Anxiety and behaviour ratings improved, alongside physiological measures during dental care.",
+      "limitation": "Combined sound and visual stimulation does not isolate an acoustic effect. Numerical outcome means were unavailable in the abstract.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/38982009/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Calmer dental care",
+        "label": "anxiety, behaviour and cardiovascular measures"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-42116620",
+      "number": 48,
+      "title": "The effects of neuromodulation through brainwave entrainment on pain in women with fibromyalgia: a randomized controlled clinical trial with follow-up.",
+      "short": "de Souza et al. · 2026",
+      "systems": [
+        "pain",
+        "stress",
+        "biology"
+      ],
+      "type": "Randomised controlled trial",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "84 women with fibromyalgia · 42 per group",
+      "duration": "20 minutes · 5 days/week · 8 weeks; follow-up at 6 months",
+      "delivery": "BrainTap headset entrainment versus music therapy. Exact sound/light settings require full text.",
+      "explanation": "The trial reports lower pain and anxiety. Quality of life, depression, oxidative-stress measures and BDNF changed in both groups.",
+      "limitation": "BDNF decreased; the result does not establish that increasing BDNF explains the benefit. The abstract supplies p-values but no means for percentage changes.",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42116620/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Pain & biology",
+        "label": "symptoms, oxidative stress and BDNF"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    },
+    {
+      "id": "pmid-40621706",
+      "number": 49,
+      "title": "Effects of Auditory Frequency Stimulation on Balance and Rehabilitation Outcomes in Patients With Stroke: A Randomized Case-Control Study.",
+      "short": "Chen et al. · 2025",
+      "systems": [
+        "cognition",
+        "stress"
+      ],
+      "type": "Assessor-blinded randomised trial",
+      "blinding": "single",
+      "randomized": true,
+      "population": "27 stroke survivors completed · 30 enrolled",
+      "duration": "Once daily · 14 days",
+      "delivery": "Modified binaural-beat music during occupational therapy versus unmodified music, alongside usual rehabilitation. Beat frequency is not specified.",
+      "explanation": "Daily-living scores improved in both groups and were higher in the beat group at follow-up.",
+      "limitation": "Depression improved within the beat group, but the follow-up between-group comparison was not significant. Small sample with three control-group withdrawals.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230630/",
+      "sourceLabel": "Original full text · Table 2",
+      "sourceLocation": "Abstract",
+      "metrics": [
+        {
+          "label": "Daily-living function",
+          "unit": "Barthel Index points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 64.6
+            },
+            {
+              "label": "After · beats",
+              "value": 76.87
+            }
+          ],
+          "mode": "prepost",
+          "caption": "higher daily-living score · within the beat group",
+          "test": "Within-group p < 0.05; follow-up between-group p = 0.023.",
+          "note": "Control: 58.58 to 68.92 points. Both groups received rehabilitation. Percentage describes the scale score.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230630/",
+          "sourceLocation": "Table 2",
+          "percentageChange": 19.0
+        },
+        {
+          "label": "Depressive symptoms",
+          "unit": "BDI points",
+          "values": [
+            {
+              "label": "Before · beats",
+              "value": 5
+            },
+            {
+              "label": "After · beats",
+              "value": 3
+            }
+          ],
+          "mode": "prepost",
+          "caption": "lower depression score · within the beat group",
+          "test": "Within-group p < 0.05; follow-up between-group p = 0.257.",
+          "note": "Published medians, not means. Control median: 6 to 4.5. Low baseline scores amplify relative percentages; no significant between-group difference.",
+          "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230630/",
+          "sourceLocation": "Table 2",
+          "percentageChange": -40.0
+        }
+      ],
+      "qualitative": {
+        "headline": "Daily function",
+        "label": "Barthel Index after stroke"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "full-text"
+    },
+    {
+      "id": "pmid-35655482",
+      "number": 50,
+      "title": "Effects of the Alpha, Beta, and Gamma Binaural Beat Brain Stimulation and Short-Term Training on Simultaneously Assessed Visuospatial and Verbal Working Memories, Signal Detection Measures, Response Times, and Intrasubject Response Time Variabilities: A Within-Subject Randomized Placebo-Controlled Clinical Trial.",
+      "short": "Rakhshan et al. · 2022",
+      "systems": [
+        "cognition"
+      ],
+      "type": "Randomised within-person experiment",
+      "blinding": "unverified",
+      "randomized": true,
+      "population": "31 adults · 155 listening sessions",
+      "duration": "8 minutes per condition",
+      "delivery": "10, 16 and 40 Hz binaural beats versus a 240 Hz pure tone and silence during a dual working-memory task.",
+      "explanation": "Some 10 Hz effects favoured visual processing; auditory-verbal results included lower hit rate and sensitivity.",
+      "limitation": "Effects were small and depended on sensory modality. The 155 sessions represent 31 participants, not 155 independent people.",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9153928/",
+      "sourceLabel": "Indexed original abstract",
+      "sourceLocation": "Abstract",
+      "metrics": [],
+      "qualitative": {
+        "headline": "Mixed task effects",
+        "label": "visual versus auditory working memory"
+      },
+      "reviewedAt": "2026-12-05",
+      "sourceStatus": "abstract"
+    }
+  ],
+  "displayOrder": [
+    "pmid-16115248",
+    "pmid-32564499",
+    "src-d2427f4063b3",
+    "pmid-41450809",
+    "pmid-36011825",
+    "pmid-35713444",
+    "pmid-32412916",
+    "pmid-40563070",
+    "pmid-41911215",
+    "pmid-38319068",
+    "pmid-28544507",
+    "pmid-25452734",
+    "pmid-40269359",
+    "pmid-42307797",
+    "pmid-40621706",
+    "pmid-32653082",
+    "pmid-40795897",
+    "pmid-36790246",
+    "pmid-20117669",
+    "pmid-29297265",
+    "pmid-42671585",
+    "pmid-39088370",
+    "pmid-33107329",
+    "pmid-38982009",
+    "pmid-42116620",
+    "src-595a254107ad",
+    "src-1023e40a3842",
+    "pmid-22171868",
+    "pmid-25635925",
+    "pmid-26612201",
+    "pmid-35655482",
+    "pmid-9423966",
+    "portal-e25cb1d2bb79",
+    "pmid-30073406",
+    "src-4658f2126f07",
+    "pmid-17309374",
+    "pmid-11191043",
+    "pmid-20453018",
+    "src-48e0742b692c",
+    "pmid-26541421",
+    "pmid-25345689",
+    "doi-98d676644dd46a51",
+    "pmid-39004412",
+    "pmid-17827173",
+    "src-e3b0fd44d504",
+    "src-6d277422d0a0",
+    "src-be36c0b9673d",
+    "src-e9a8e7396e01",
+    "src-c29b6e4e773f",
+    "src-fee7457e290f"
+  ],
+  "sourceCoverage": {
+    "totalRecords": 50,
+    "fullText": 12,
+    "abstract": 31,
+    "recordOnly": 7,
+    "quantitativeRecords": 17,
+    "outcomeComparisons": 36
+  }
+}

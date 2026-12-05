@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "57ef1d71d97fa95c0b6622dfe97633a28f1bae425e5085f06aa3c1388e89d6d8",
+  "datasetManifestSHA256": "6dfc1184a169d28e48b4466a7069c7b597bf81079d45eea491ab17d716d6c3a3",
   "generatedAt": "2026-10-26",
   "publications": 1621,
   "atlas": 1001,
@@ -84,6 +84,7 @@
     "",
     "research/learning/",
     "research/learning/528-hz/",
+    "research/learning/brain-entrainment/",
     "connect.html",
     "research/?collection=vision",
     "research/?collection=sound",

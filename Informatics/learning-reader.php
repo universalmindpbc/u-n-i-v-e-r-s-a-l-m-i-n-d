@@ -3,9 +3,10 @@
 declare(strict_types=1);
 header('X-Content-Type-Options: nosniff');
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH);
-$module = preg_match('~^/informatics/research/learning/528-hz/(?:index\.html)?$~i', $path);
-$canonical = '/informatics/research/learning/' . ($module ? '528-hz/' : '');
-$source = file_get_contents(__DIR__ . '/research/learning/' . ($module ? '528-hz/' : '') . 'index.html');
+preg_match('~^/informatics/research/learning/(528-hz|brain-entrainment)/(?:index\.html)?$~i', $path, $match);
+$module = isset($match[1]) ? strtolower($match[1]) . '/' : '';
+$canonical = '/informatics/research/learning/' . $module;
+$source = file_get_contents(__DIR__ . '/research/learning/' . $module . 'index.html');
 $template = file_get_contents(__DIR__ . '/chapters/research.html');
 preg_match('~<title>(.*?)</title>~s', $source, $title);
 $template = preg_replace('~<title>.*?</title>~s', '<title>' . ($title[1] ?? 'Universal Learning') . '</title>', $template, 1);
