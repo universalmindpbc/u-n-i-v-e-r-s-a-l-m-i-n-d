@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "030c2c0be55fb615d7890de988fbd7eca669bc17",
+  "stagingBase": "2582da07b",
+  "productionReference": "286fbb216778f74ef78c346c6693e77575d94668",
+  "publications": 24,
+  "measures": 39,
+  "beforeAfterCharts": 12,
+  "barCharts": 27,
+  "communityFilters": 9,
+  "practiceFilters": 5,
+  "outcomeFilters": 15,
+  "tutorialStages": 4,
+  "mutedBrowser": true,
+  "productionDeploymentPerformed": false,
+  "initialSourceCommit": "cd0927418aec408155d3a28b437d4c7802790b7c",
+  "verificationNotes": [
+    "Live interactions and layouts verified at 1440, 768, 390 and 320 pixels with Chromium --mute-audio.",
+    "The unversioned CSV response was cached from the earlier release. The module now links to the verified 20261206b JSON/CSV revision.",
+    "No OpenAI workflow changed. No native fullscreen or audible playback used."
+  ],
+  "verifiedAt": "2026-12-06",
+  "stagingURL": "https://staging.universalmind.tv/informatics/research/learning/subaudible-mantra/",
+  "verificationPassed": true,
+  "datasetVersion": "68510b682b72725790a4586e5604e24c2534a1b40f3a66791e03aa79f651019b"
+}

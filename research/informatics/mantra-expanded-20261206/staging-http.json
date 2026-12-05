@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/?embedded=1",
+      "status": 200,
+      "bytes": 149433,
+      "sha256": "68cc83c86ba4defd077c42938147994cd90c074dec9105fb8c54d4f191cec3f2",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/?embedded=1",
+      "status": 200,
+      "bytes": 14198,
+      "sha256": "f535f8b16eb924e6ecb8cd6eed0481c505320f9b536febca90dab25a83b5de76",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/mantra.css?v=20261206b",
+      "status": 200,
+      "bytes": 14194,
+      "sha256": "5bc6445d4d060b6e599e7435b5f86f5b9953d9d1554d27de36d994226b8b2668",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/mantra.js?v=20261206b",
+      "status": 200,
+      "bytes": 7404,
+      "sha256": "686dabbac2e2fc755493b86841ea7270db3ae4ddbeff649ea6efa3907fefc230",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/subaudible-mantra.json?v=20261206b",
+      "status": 200,
+      "bytes": 68459,
+      "sha256": "b628ba1d0a28318086a5f9c4087d1f617d1cf141885f0b6dd1a0287c674a220e",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/subaudible-mantra.csv?v=20261206b",
+      "status": 200,
+      "bytes": 52385,
+      "sha256": "e1ea6ab3fd0e8cf65943c9dcc3253771dc843ae73f0f9e43ba14232e3593a9b3",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/index.json",
+      "status": 200,
+      "bytes": 1117,
+      "sha256": "f8fc88c647c1fb515b79f6e34e70997755a26f95fb056cb4823b6ae7b1b34efa",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/exports/manifest.json",
+      "status": 200,
+      "bytes": 2403824,
+      "sha256": "778bd1424e1765c3a2a5ca4f9e8a5e82827b9d035f10d9e664c0158567dc211c",
+      "matchesCommittedSource": true
+    }
+  ],
+  "routes": [
+    {
+      "url": "https://staging.universalmind.tv/informatics/research/learning/subaudible-mantra/",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "noindex": true,
+      "canonicalCorrect": true
+    },
+    {
+      "url": "https://staging.universalmind.tv/informatics/research/learning/subaudible-mantra/index.html",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "noindex": true,
+      "canonicalCorrect": true
+    }
+  ],
+  "exportParts": [
+    {
+      "file": "part-2866a1b29d1e64054c484edb37673ef6813e3a06c4933b516926114eb99324bf.bin",
+      "bytes": 50331648,
+      "sha256": "2866a1b29d1e64054c484edb37673ef6813e3a06c4933b516926114eb99324bf"
+    },
+    {
+      "file": "part-5b0809144d11768a6baf18be9a068ab5d0d91bf953f189aeaeede8c18b2192fe.bin",
+      "bytes": 31527037,
+      "sha256": "5b0809144d11768a6baf18be9a068ab5d0d91bf953f189aeaeede8c18b2192fe"
+    },
+    {
+      "file": "part-d839d950bc0ec6d0944552f62d2f4eb1ebd0a294b285e58082e98f1206688b5d.bin",
+      "bytes": 50331648,
+      "sha256": "d839d950bc0ec6d0944552f62d2f4eb1ebd0a294b285e58082e98f1206688b5d"
+    },
+    {
+      "file": "part-6e98d29b79db5ce018c108b9455cfe2aa54c40ee3e00c1fff05a2251976faa57.bin",
+      "bytes": 50331648,
+      "sha256": "6e98d29b79db5ce018c108b9455cfe2aa54c40ee3e00c1fff05a2251976faa57"
+    },
+    {
+      "file": "part-db946771bd9b05088599943a68efa5c72e215f6a10a163716596e30774a539e4.bin",
+      "bytes": 50331648,
+      "sha256": "db946771bd9b05088599943a68efa5c72e215f6a10a163716596e30774a539e4"
+    },
+    {
+      "file": "part-78f9c7bd54d88f9af2a2a2f00f3e265b069c87207eed73ee1b918f548aebd5f5.bin",
+      "bytes": 1148439,
+      "sha256": "78f9c7bd54d88f9af2a2a2f00f3e265b069c87207eed73ee1b918f548aebd5f5"
+    }
+  ],
+  "production": [
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/?embedded=1",
+      "unchanged": true,
+      "sha256": "67a91c37b456f1ad91f4bdc7c7a8ab6147d5e7d39a106e6fc271d2f1acf7ac42"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/library-data/learning/index.json",
+      "unchanged": true,
+      "sha256": "acde535ec735ac8692bcad256349fa0b53347247ae2c0b0ff11d2d5a39bb7fa3"
+    }
+  ],
+  "datasetVersion": "68510b682b72725790a4586e5604e24c2534a1b40f3a66791e03aa79f651019b"
+}

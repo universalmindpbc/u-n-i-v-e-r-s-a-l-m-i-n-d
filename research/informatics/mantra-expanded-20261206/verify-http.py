@@ -15,7 +15,7 @@ def asset(item):
  return dict(url=url,status=status,bytes=len(data),sha256=hashlib.sha256(body).hexdigest(),matchesCommittedSource=True)
 assets=[('Informatics/research/learning/subaudible-mantra/index.html','/informatics/research/learning/subaudible-mantra/?embedded=1'),('Informatics/research/learning/index.html','/informatics/research/learning/?embedded=1')]
 for name in ['mantra.css','mantra.js']: assets.append(('Informatics/research/learning/subaudible-mantra/'+name,'/informatics/research/learning/subaudible-mantra/'+name+'?v=20261206b'))
-for name in ['subaudible-mantra.json','subaudible-mantra.csv','index.json']: assets.append(('Informatics/library-data/learning/'+name,'/informatics/library-data/learning/'+name))
+for name in ['subaudible-mantra.json','subaudible-mantra.csv','index.json']: assets.append(('Informatics/library-data/learning/'+name,'/informatics/library-data/learning/'+name+('?v=20261206b' if name.startswith('subaudible-mantra.') else '')))
 assets.append(('Informatics/exports/manifest.json','/informatics/exports/manifest.json'))
 with ThreadPoolExecutor(max_workers=4) as pool: checked=list(pool.map(asset,assets))
 routes=[]
@@ -26,6 +26,7 @@ for suffix in ['', 'index.html']:
  assert 'href="https://universalmind.tv/informatics/research/learning/subaudible-mantra/"' in text
  assert 'David Lynch Foundation' in text and 'recorded mantra masked within music remain a separate research question' in text
  assert 'noindex' in robots
+ assert 'subaudible-mantra.csv?v=20261206b' in text
  routes.append(dict(url=url,status=status,readableWithoutJavaScript=True,noindex=True,canonicalCorrect=True))
 manifest=json.loads((ROOT/'Informatics/exports/manifest.json').read_text())
 def part(item):
