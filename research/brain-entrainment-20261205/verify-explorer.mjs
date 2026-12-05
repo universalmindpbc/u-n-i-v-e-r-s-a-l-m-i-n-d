@@ -30,6 +30,7 @@ try {
   await frame.locator('.be-card:visible').first().waitFor();
   assert.equal(await frame.locator('.be-card:visible').count(),4);
   assert.equal(await frame.locator('#be-count').innerText(),'Studies 1–4 of 50');
+  assert.equal(await frame.locator('.site-head>.wordmark').isVisible(),false);
   const visibleHeadlines=await frame.locator('.be-card:visible .be-headline').allTextContents();
   assert.deepEqual(visibleHeadlines,['−26.3%','−39.3%','−77.8%','−21.8%']);
   await frame.locator('#evidence-explorer').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
