@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "path": "Informatics/research/learning/learning.css",
+      "sha256": "71095fba5ede84977536b4fa75bd776cb744357092aa6dcdbdddb48f4b6fd6f2",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "Informatics/research/learning/index.html",
+      "sha256": "0199168bf1f027fa8f6fc8b49e9542a3ddfffe81d5909a0c330885d15466a0a1",
+      "matchesCommittedSource": true
+    },
+    {
+      "path": "Informatics/research/learning/528-hz/index.html",
+      "sha256": "f17e57f5081fdb12ef35f4171865e289022b939cbcc6c1f46a08a9289567435f",
+      "matchesCommittedSource": true
+    }
+  ]
+}

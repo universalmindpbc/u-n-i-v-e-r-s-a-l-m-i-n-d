@@ -1,5 +1,5 @@
 {
-  "status": "candidate-verified",
+  "status": "staging-verified",
   "stagingBase": "24c8cb058bd87552a93660aa03ee039baef1f522",
   "dedicatedSourceCommit": "19a175413f46076a3a7526cdb2f95e297a26dd37",
   "module": "https://staging.universalmind.tv/informatics/research/learning/528-hz/",
@@ -9,5 +9,10 @@
   "processAudioMuted": true,
   "nativeFullscreenInvoked": false,
   "temporaryScreenshotBytesRemoved": 3701918,
-  "productionModified": false
+  "productionModified": false,
+  "stagingSourceCommit": "78cbb061cdc9b665b66e1e696bd2559af7cc97e3",
+  "fullScreenAndAudioRegression": "Passed at 1440, 390 and 320 pixels; native fullscreen API simulated and process audio muted.",
+  "publishedAssets": 3,
+  "temporaryLiveScreenshotBytesRemoved": 1959214,
+  "freeDiskBytesAfter": 36763521024
 }
