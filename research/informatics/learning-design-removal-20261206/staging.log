@@ -1,0 +1,7 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+{"passed": true, "robotDecisions": 270, "HTMLPages": 2685, "localLinks": 36623, "publicationRecords": 1621, "atlasRecords": 1001, "experimentRecords": 2, "sourceFilesMatched": 18}
+{"passed": true, "sources": 1210, "version": "a94631a6f7e145c21d2c14cb188cd46a57188ef0f0af968f9ed989115f9d930c"}
+Informatics: 21231 tracked assets; 1 changed uploads via Panthur FTP.
+Informatics: uploaded 1/1 changed assets.
+Informatics: completed changed uploads through the existing Panthur curl/FTP transport.
+Deploy complete: informatics

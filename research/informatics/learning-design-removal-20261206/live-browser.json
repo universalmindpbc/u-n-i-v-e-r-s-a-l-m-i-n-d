@@ -1,0 +1,33 @@
+{
+  "processMuted": true,
+  "nativeFullscreen": false,
+  "results": [
+    {
+      "width": 1440,
+      "removedBoxAbsent": true,
+      "referencesAbsent": true,
+      "neighbouringSectionsIntact": true,
+      "threeBackgrounds": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "removedBoxAbsent": true,
+      "referencesAbsent": true,
+      "neighbouringSectionsIntact": true,
+      "threeBackgrounds": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "removedBoxAbsent": true,
+      "referencesAbsent": true,
+      "neighbouringSectionsIntact": true,
+      "threeBackgrounds": true,
+      "noOverflow": true,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "sourceCommit": "71eb02e4a631c11e1272e700f06da96edcf17762",
+  "base": "805113defa97462ad46e6658cc4b20c914cc120b",
+  "environment": "https://staging.universalmind.tv",
+  "route": "/informatics/research/learning/brain-entrainment/",
+  "change": "Removed the complete unpublished frequency-design explanation box from the module and generator.",
+  "changedUploads": 1,
+  "transport": "Existing Panthur curl/FTP deployment",
+  "productionChanged": false,
+  "verification": [
+    "source-checks.json",
+    "live-browser.json",
+    "live-http.json"
+  ]
+}
