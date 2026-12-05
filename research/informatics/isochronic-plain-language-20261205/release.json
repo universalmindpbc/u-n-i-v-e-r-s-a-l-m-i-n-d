@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "environment": "https://staging.universalmind.tv",
+  "route": "/informatics/research/learning/brain-entrainment/",
+  "sourceCommit": "afef3e01346893cd079f2cab1c12f713869d74e6",
+  "base": "590ad4f423adad1cffe24450e49a24af11e21a32",
+  "productionBaseline": "85325b2fa2fc0bdf13af0fe781ba9a53b44862d1",
+  "productionChanged": false,
+  "transport": "Existing Panthur curl/FTP deployment",
+  "changedUploads": 14,
+  "comparison": "Hansen 2017: reported alpha ratio changes 11.5% / 11.1%, 10.88 Hz, 8 participants; preliminary conference evidence.",
+  "evidence": {
+    "data": "data-checks.json",
+    "browser": "live-checks.json",
+    "http": "live-http.json"
+  },
+  "audio": "Dedicated Chromium with --mute-audio asserted before navigation; every context and browser closed; no native fullscreen."
+}
