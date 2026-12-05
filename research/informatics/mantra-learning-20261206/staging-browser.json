@@ -1,0 +1,69 @@
+{
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "height": 6516,
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "words": 1037,
+      "deliveryModes": 3,
+      "outcomes": 14,
+      "benefitFilters": 9,
+      "categories": 3,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 7053,
+      "scrollWidth": 768,
+      "viewport": 768,
+      "words": 1037,
+      "deliveryModes": 3,
+      "outcomes": 14,
+      "benefitFilters": 9,
+      "categories": 3,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 10945,
+      "scrollWidth": 390,
+      "viewport": 390,
+      "words": 1037,
+      "deliveryModes": 3,
+      "outcomes": 14,
+      "benefitFilters": 9,
+      "categories": 3,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 12149,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "words": 1037,
+      "deliveryModes": 3,
+      "outcomes": 14,
+      "benefitFilters": 9,
+      "categories": 3,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    }
+  ],
+  "sharedShell": {
+    "singleMasthead": true,
+    "libraryRoundTrip": true,
+    "researchNavigation": true
+  },
+  "passed": true
+}

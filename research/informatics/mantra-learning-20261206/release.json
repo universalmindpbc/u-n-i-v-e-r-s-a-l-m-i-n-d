@@ -1,0 +1,36 @@
+{
+  "sourceCommit": "634def23cd96c53e6ab736dae718aa1db575cb2c",
+  "stagingBase": "bb30a2488ac696acacd84d4a580905a237c6688e",
+  "proofURL": "https://staging.universalmind.tv/informatics/research/learning/subaudible-mantra/",
+  "date": "2026-12-06",
+  "module": "004",
+  "researchAnalyses": 6,
+  "selectableOutcomes": 14,
+  "benefitFilters": 9,
+  "sourceTestsPassed": true,
+  "localBrowserWidths": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "OpenAIWorkflowChanged": false,
+  "productionDeployed": false,
+  "datasetVersion": "50ccb26e27b0800331158c4bc6804dae77fff3f948bcfa8a12b1d245dd8aa998",
+  "completeExportSourceCount": 1215,
+  "bothFormatsReconstructed": true,
+  "stagingVerified": true,
+  "stagingBrowserWidths": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "stagingSharedNavigationVerified": true,
+  "stagingSingleMastheadVerified": true,
+  "stagingAssetsMatchCommittedSource": true,
+  "stagingExportPartsVerified": 6,
+  "productionBaselineHashesUnchanged": true
+}

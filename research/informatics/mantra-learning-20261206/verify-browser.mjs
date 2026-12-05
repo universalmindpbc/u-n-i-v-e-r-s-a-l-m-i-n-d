@@ -81,7 +81,9 @@ try{
    await page.locator('.mantra-library-card').waitFor();assert.equal(await page.locator('.module-card').count(),4);
    await page.locator('.mantra-library-card').scrollIntoViewIfNeeded();
    if(width===390)await page.screenshot({path:path.join(out,`${live?'staging':'candidate'}-390-library.png`)});
-   await page.locator('.mantra-library-card').click();await page.locator('.mantra-module').waitFor();
+   await page.locator('.mantra-library-card').click();
+   if(live)await page.frameLocator('#connect-frame').locator('.mantra-module').waitFor();
+   else await page.locator('.mantra-module').waitFor();
    assert.deepEqual(errors,[]);
    report.checks.push({width,...dimensions,deliveryModes:3,outcomes:14,benefitFilters:9,categories:3,backgrounds:3,libraryNavigation:true,errors});
   }finally{for(const f of page.frames())await f.evaluate(()=>document.querySelectorAll('video,audio').forEach(v=>v.pause())).catch(()=>{});await context.close();}
