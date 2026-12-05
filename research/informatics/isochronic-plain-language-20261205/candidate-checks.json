@@ -1,0 +1,51 @@
+{
+  "processMuted": true,
+  "nativeFullscreen": false,
+  "results": [
+    {
+      "width": 1440,
+      "threeBackgrounds": true,
+      "percentages": [
+        11.5,
+        11.1
+      ],
+      "proportionalBars": true,
+      "noTabs": true,
+      "detailsToggle": true,
+      "noOverflow": true,
+      "originalStudyLinked": true,
+      "otherStudyCards": 12,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "threeBackgrounds": true,
+      "percentages": [
+        11.5,
+        11.1
+      ],
+      "proportionalBars": true,
+      "noTabs": true,
+      "detailsToggle": true,
+      "noOverflow": true,
+      "originalStudyLinked": true,
+      "otherStudyCards": 12,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "threeBackgrounds": true,
+      "percentages": [
+        11.5,
+        11.1
+      ],
+      "proportionalBars": true,
+      "noTabs": true,
+      "detailsToggle": true,
+      "noOverflow": true,
+      "originalStudyLinked": true,
+      "otherStudyCards": 12,
+      "errors": []
+    }
+  ]
+}

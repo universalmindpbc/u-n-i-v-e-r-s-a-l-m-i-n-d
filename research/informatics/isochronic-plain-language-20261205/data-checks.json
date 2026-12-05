@@ -1,0 +1,35 @@
+{
+  "displayedAlphaValues": [
+    11.5,
+    11.1
+  ],
+  "alphaStimulusHz": 10.88,
+  "participants": 8,
+  "publicationType": "Conference abstract",
+  "supplementarySources": 2,
+  "originalCollectionCount": 50,
+  "unchangedOtherRecords": 49,
+  "unchangedDesignCounts": true,
+  "originalSourceCoverage": {
+    "full-text": 13,
+    "abstract": 30,
+    "record-only": 7
+  },
+  "primarySources": [
+    {
+      "file": "dos-anjos-2024.pdf",
+      "sha256": "aad523c74c9aa91b10dcfbe90f18d9fc15618454aeee5001a357cccc87409701",
+      "bytes": 1698168
+    },
+    {
+      "file": "hansen-2017.pdf",
+      "sha256": "7c108b11bd982ae66d566c26a7ef700940bcb8ac607fe25b542753a43285f915",
+      "bytes": 256536
+    },
+    {
+      "file": "kanzler-2023.html",
+      "sha256": "2926c2eb764367bf6ac4d6b00eff8ae2c81781bc0dd76aa88e090407d8ed5f6f",
+      "bytes": 151182
+    }
+  ]
+}

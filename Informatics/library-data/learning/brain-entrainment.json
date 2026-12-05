@@ -1113,18 +1113,94 @@
       "population": "28 participants",
       "duration": "4 minutes per stimulus",
       "delivery": "Isochronic-derived stimulation compared with gamma binaural beats and white noise.",
-      "explanation": "Isochronic-derived stimulation produced larger EEG power changes and a distinct alpha-band response over time.",
-      "limitation": "The study measured EEG activity rather than clinical improvement; it does not test the 7.38 Hz configuration.",
-      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/39004412/",
-      "sourceLabel": "Indexed original abstract",
-      "sourceLocation": "Abstract",
-      "metrics": [],
+      "explanation": "The isochronic-style tones produced the strongest increase in this fast brainwave band. That finding supports our interest in isochronic sound as a way to influence brain rhythms.",
+      "limitation": "The study used a special sequence of changing tones, inspired by isochronic sound. All three sounds were delivered through earphones. It did not test our 7.38 Hz recording or listening through speakers. Participants’ relaxation and absorption ratings did not differ clearly between sounds.",
+      "sourceURL": "https://hal.science/hal-04739683/document",
+      "sourceLabel": "Original author manuscript",
+      "sourceLocation": "Author manuscript, printed pp. 8–9 (normalisation formula and Results), Figure 3; PDF pp. 9–10 and 13.",
+      "metrics": [
+        {
+          "label": "Low-gamma brainwave-change score",
+          "mode": "normalised",
+          "headline": "+9%",
+          "unit": "% on study scale",
+          "values": [
+            {
+              "label": "Isochronic-derived tones",
+              "value": 9
+            },
+            {
+              "label": "Binaural beats",
+              "value": 5
+            },
+            {
+              "label": "White noise",
+              "value": 6
+            }
+          ],
+          "caption": "Normalised change relative to resting activity",
+          "test": "ITd versus BB and WN: p < 0.001",
+          "note": "These are the paper’s brainwave-change scores: + means more activity and − means less. They use a special comparison with resting activity, rather than an ordinary percentage increase or decrease. 100 × (activity during listening − resting activity) ÷ (activity during listening + resting activity)",
+          "sourceURL": "https://hal.science/hal-04739683/document",
+          "sourceLocation": "Author manuscript, printed pp. 8–9 (normalisation formula and Results), Figure 3; PDF pp. 9–10 and 13."
+        },
+        {
+          "label": "Alpha brainwave-change score",
+          "mode": "normalised",
+          "headline": "−11%",
+          "unit": "% on study scale",
+          "values": [
+            {
+              "label": "Isochronic-derived tones",
+              "value": -11
+            },
+            {
+              "label": "Binaural beats",
+              "value": -14
+            },
+            {
+              "label": "White noise",
+              "value": -14
+            }
+          ],
+          "caption": "Normalised change relative to resting activity",
+          "test": "BB and WN versus ITd: p < 0.05",
+          "note": "These are the paper’s brainwave-change scores: + means more activity and − means less. They use a special comparison with resting activity, rather than an ordinary percentage increase or decrease. 100 × (activity during listening − resting activity) ÷ (activity during listening + resting activity)",
+          "sourceURL": "https://hal.science/hal-04739683/document",
+          "sourceLocation": "Author manuscript, printed pp. 8–9 (normalisation formula and Results), Figure 3; PDF pp. 9–10 and 13."
+        },
+        {
+          "label": "High-gamma brainwave-change score",
+          "mode": "normalised",
+          "headline": "+9%",
+          "unit": "% on study scale",
+          "values": [
+            {
+              "label": "Isochronic-derived tones",
+              "value": 9
+            },
+            {
+              "label": "Binaural beats",
+              "value": 9
+            },
+            {
+              "label": "White noise",
+              "value": 12
+            }
+          ],
+          "caption": "Normalised change relative to resting activity",
+          "test": "WN versus ITd and BB: p < 0.01",
+          "note": "These are the paper’s brainwave-change scores: + means more activity and − means less. They use a special comparison with resting activity, rather than an ordinary percentage increase or decrease. 100 × (activity during listening − resting activity) ÷ (activity during listening + resting activity)",
+          "sourceURL": "https://hal.science/hal-04739683/document",
+          "sourceLocation": "Author manuscript, printed pp. 8–9 (normalisation formula and Results), Figure 3; PDF pp. 9–10 and 13."
+        }
+      ],
       "qualitative": {
-        "headline": "EEG power",
-        "label": "larger response with isochronic-derived stimulation"
+        "headline": "+9%",
+        "label": "low-gamma brainwave-change score on the study’s scale"
       },
       "reviewedAt": "2026-12-05",
-      "sourceStatus": "abstract"
+      "sourceStatus": "full-text"
     },
     {
       "id": "pmid-41450809",
@@ -2691,10 +2767,133 @@
     "study": "pmid-39004412",
     "sample": 28,
     "minutes": 4,
-    "sourceURL": "https://doi.org/10.1016/j.neuroscience.2024.07.014",
-    "gamma": "Greater EEG power change with isochronic-derived stimulation than binaural beats and white noise (p < 0.001).",
-    "alpha": "Alpha power progressively decreased during isochronic-derived stimulation; its time pattern differed from the two comparison conditions.",
-    "time": "Normalised power progressively increased more during isochronic-derived stimulation than binaural beats (p < 0.05).",
-    "scope": "Abstract-based directional illustration. Numerical effect sizes and participant-level EEG traces are unavailable here; the graphic does not recreate measured recordings. The experimental stimulus alternated audible frequencies and differs from a conventional fixed-carrier isochronic pulse."
-  }
+    "sourceURL": "https://hal.science/hal-04739683/document",
+    "gamma": "The isochronic-style tones produced the strongest increase in this fast brainwave band. That finding supports our interest in isochronic sound as a way to influence brain rhythms.",
+    "alpha": "All three sounds reduced activity in a slower brainwave band, called alpha. The rhythmic tones produced the smallest average decrease. This alone does not tell us how relaxed someone feels.",
+    "scope": "The study used a special sequence of changing tones, inspired by isochronic sound. All three sounds were delivered through earphones. It did not test our 7.38 Hz recording or listening through speakers.",
+    "sourceLocation": "Author manuscript, printed pp. 8–9 (normalisation formula and Results), Figure 3; PDF pp. 9–10 and 13.",
+    "scaleNote": "Published brainwave-change scores, on the study’s own scale. A plus sign means activity increased compared with rest.",
+    "feeling": "People did not report a clear difference in relaxation or how absorbed they felt between the three sounds. A stronger brainwave response does not automatically mean a greater wellbeing benefit.",
+    "results": {
+      "gamma": {
+        "title": "A stronger response than binaural beats.",
+        "band": "Fast brainwaves · Low gamma",
+        "values": [
+          9,
+          5,
+          6
+        ],
+        "direction": "Brainwave response · percentages on the study’s scale"
+      },
+      "alpha": {
+        "title": "Slower brainwaves changed too.",
+        "band": "Alpha · 8–12 cycles per second",
+        "values": [
+          -11,
+          -14,
+          -14
+        ],
+        "direction": "Decrease in brainwave-change score"
+      },
+      "feeling": {
+        "title": "Did people feel more relaxed?",
+        "band": "Participants’ own ratings",
+        "values": null,
+        "answer": "No clear difference"
+      }
+    },
+    "methods": {
+      "measure": "Normalised EEG power relative to the pre-stimulation resting baseline, expressed as a percentage.",
+      "formula": "100 × (activity during listening − resting activity) ÷ (activity during listening + resting activity)",
+      "lowGamma": {
+        "ITd": 9,
+        "BB": 5,
+        "WN": 6,
+        "comparison": "ITd versus BB and WN: p < 0.001"
+      },
+      "alpha": {
+        "ITd": -11,
+        "BB": -14,
+        "WN": -14,
+        "comparison": "BB and WN versus ITd: p < 0.05"
+      },
+      "highGamma": {
+        "ITd": 9,
+        "BB": 9,
+        "WN": 12,
+        "comparison": "WN versus ITd and BB: p < 0.01"
+      },
+      "selfReport": "Relaxation: p = 0.25; absorption: p = 0.28. No detected between-sound difference.",
+      "time": "The low-gamma score rose over repeated sound segments for all three conditions, faster for ITd and WN than BB. Alpha decreased over time for ITd; this time trend is distinct from the average alpha values displayed."
+    }
+  },
+  "alphaComparison": {
+    "study": "hansen-2017-alpha-comparison",
+    "sourceURL": "https://www.neuroregulation.org/article/download/18039/11660/71199",
+    "sourceLocation": "ISNR 2017 poster abstracts, printed page 165; PDF page 8.",
+    "title": "Similar alpha responses.",
+    "band": "Alpha · 10.88 Hz",
+    "values": [
+      11.5,
+      11.1
+    ],
+    "measure": "Reported increase in alpha’s share of total brainwave activity",
+    "context": "8 participants · 2017 conference abstract · compared with music alone.",
+    "takeaway": "The changes were very similar, with no clear difference detected between the two methods. This is early evidence for comparable alpha responses.",
+    "targetNote": "10.88 Hz is just above our 7–10 Hz target. The same result at 7.38 Hz remains to be tested."
+  },
+  "comparisonStudies": [
+    {
+      "id": "hansen-2017-alpha-comparison",
+      "short": "Hansen · 2017",
+      "title": "Isochronic and Binaural Beats Affect the EEG to a Similar Degree at the Cranial Vertex",
+      "sourceURL": "https://www.neuroregulation.org/article/download/18039/11660/71199",
+      "sourceLocation": "ISNR 2017 poster abstracts, printed page 165; PDF page 8.",
+      "sourceStatus": "conference-abstract",
+      "population": "8 participants; 60 sessions",
+      "blinding": "not-reported",
+      "duration": "8 minutes per condition",
+      "delivery": "Piano music alone, with 10.88 Hz isochronic tones, or with 10.88 Hz binaural beats, in random order; 20-minute intervals.",
+      "explanation": "The changes were very similar, with no clear difference detected between the two methods. This is early evidence for comparable alpha responses.",
+      "limitation": "Small conference study; no significant difference is not a formal equivalence result. Stimulation was 10.88 Hz, outside the 7–10 Hz target. Original means and a percentage formula are absent; the author-reported figures are retained without reinterpretation as percentage points.",
+      "metrics": [
+        {
+          "label": "Alpha power ratio",
+          "mode": "reported-alpha-ratio",
+          "headline": "+11.5%",
+          "unit": "% reported change",
+          "values": [
+            {
+              "label": "Isochronic tones",
+              "value": 11.5
+            },
+            {
+              "label": "Binaural beats",
+              "value": 11.1
+            }
+          ],
+          "caption": "Reported increase in alpha’s share of total brainwave activity",
+          "test": "Each condition versus music control: p ≤ 0.05; difference between tone methods not statistically significant.",
+          "note": "Author-reported increase in alpha power as a share of total EEG power. Absolute alpha power decreased. No raw alpha ratios or percentage formula supplied in the conference abstract. Not a percentage of clinical improvement.",
+          "sourceURL": "https://www.neuroregulation.org/article/download/18039/11660/71199",
+          "sourceLocation": "ISNR 2017 poster abstracts, printed page 165; PDF page 8."
+        }
+      ]
+    },
+    {
+      "id": "kanzler-2023-alpha-trial",
+      "short": "Kanzler et al. · 2023",
+      "title": "Effects of acoustic neurostimulation in healthy adults on symptoms of depression, anxiety, stress and sleep quality: a randomized clinical study",
+      "sourceURL": "https://www.explorationpub.com/Journals/ent/Article/100464",
+      "sourceLocation": "Treatment schedule; Statistical analysis; EEG Results and Figure 1.",
+      "sourceStatus": "full-text",
+      "population": "37 adults reported; participant-flow wording is inconsistent",
+      "blinding": "single-blind",
+      "duration": "20 minutes daily for 21 days",
+      "delivery": "Nominal 10 Hz protocol; 8–12 Hz middle phase with beta adaptation and ending; binaural, isochronic, combined and white-noise groups.",
+      "explanation": "Relevant to the alpha target but does not establish equivalent entrainment between methods.",
+      "limitation": "The abstract says all active conditions increased alpha; the detailed Results name BB (p = 0.075) and combined BB + IT (p = 0.098), not IT alone. Authors used p ≤ 0.10 because of the small sample. Theta response was reported for BB. Do not promote the abstract as proof of equal alpha/theta effectiveness.",
+      "metrics": []
+    }
+  ]
 }
