@@ -1,0 +1,18 @@
+{
+  "recordedAt": "2026-12-06T02:19:54.113874+00:00",
+  "status": "cache-fix-staged-awaiting-production-approval",
+  "approvedSourceUploadedToProduction": "b2ea7d7d818c6f7fcf6830828e33889e4f2dd852",
+  "lastVerifiedProductionCommit": "fa11e94161ffcb2750b45879f45eb8d649257e04",
+  "stagedCacheFixSource": "9f8b532b6cdbc5668a81ba9930959669fbf7530b",
+  "productionVerificationComplete": false,
+  "reason": "The prior script and stylesheet are cached under the original release URLs. The one-line query-version fix is staged and verified; AGENTS.md requires additional source changes to return to staging for proof.",
+  "stagingURLs": [
+    "https://staging.universalmind.tv/informatics/research/?collection=language",
+    "https://staging.universalmind.tv/informatics/read/#learning-summary"
+  ],
+  "verification": [
+    "staging-browser.json",
+    "preflight-http.json"
+  ],
+  "transport": "Existing Panthur deployment scripts"
+}

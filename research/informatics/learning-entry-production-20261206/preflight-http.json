@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "originallyApprovedStagingCommit": "b2ea7d7d818c6f7fcf6830828e33889e4f2dd852",
+  "checks": [
+    {
+      "url": "https://staging.universalmind.tv/informatics/library.html?embedded=1",
+      "sha256": "b53c59d681b3ecd4d1d2fb1647eb09ee5ffa1d3b13421b0274e44ec34327a527",
+      "passed": true,
+      "verification": "rendered research and versioned entry assets"
+    },
+    {
+      "url": "https://staging.universalmind.tv/informatics/library-learning.js?v=20261206-learning-entry-4",
+      "sha256": "96394f04f9c5898a38ae70c4307f94c9c447ed8dfc7f535e7149d9dd95f12a79",
+      "passed": true,
+      "verification": "exact approved source bytes"
+    },
+    {
+      "url": "https://staging.universalmind.tv/informatics/library-learning.css?v=20261206-learning-entry-4",
+      "sha256": "023c43e4e1302b7bee069146714fdd70942c3d2208b4393ccf6c708ba658ddc8",
+      "passed": true,
+      "verification": "exact approved source bytes"
+    },
+    {
+      "url": "https://staging.universalmind.tv/informatics/read/index.html",
+      "sha256": "057e0fa28632aeab1f5efeef21ad960681cc7fe78f806c8a18399e58cfd83f39",
+      "passed": true,
+      "verification": "exact approved source bytes"
+    }
+  ]
+}

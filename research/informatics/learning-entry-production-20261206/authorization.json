@@ -1,0 +1,7 @@
+{
+  "approvedStagingCommit": "b2ea7d7d818c6f7fcf6830828e33889e4f2dd852",
+  "previousProductionCommit": "fa11e94161ffcb2750b45879f45eb8d649257e04",
+  "authorization": "Ben explicitly approved pushing staging to production for the mantra lightbox and wiki links on 6 December 2026.",
+  "publicSourceChangesAfterApproval": false,
+  "transport": "Existing deploy-panthurlive.sh informatics via Panthur FTP"
+}
