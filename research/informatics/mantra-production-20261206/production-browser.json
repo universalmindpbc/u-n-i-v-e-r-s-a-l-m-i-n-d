@@ -1,0 +1,73 @@
+{
+  "mode": "production",
+  "processAudioMuted": true,
+  "nativeFullscreenInvoked": false,
+  "checks": [
+    {
+      "width": 1440,
+      "heroHeight": 850,
+      "passiveWords": 44,
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "dropdowns": 0,
+      "physiologyAreas": 5,
+      "researchCategories": 6,
+      "outcomes": 42,
+      "keyboardActivation": true,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "heroHeight": 850,
+      "passiveWords": 44,
+      "scrollWidth": 768,
+      "viewport": 768,
+      "dropdowns": 0,
+      "physiologyAreas": 5,
+      "researchCategories": 6,
+      "outcomes": 42,
+      "keyboardActivation": true,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "heroHeight": 890,
+      "passiveWords": 44,
+      "scrollWidth": 390,
+      "viewport": 390,
+      "dropdowns": 0,
+      "physiologyAreas": 5,
+      "researchCategories": 6,
+      "outcomes": 42,
+      "keyboardActivation": true,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "heroHeight": 890,
+      "passiveWords": 44,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "dropdowns": 0,
+      "physiologyAreas": 5,
+      "researchCategories": 6,
+      "outcomes": 42,
+      "keyboardActivation": true,
+      "backgrounds": 3,
+      "libraryNavigation": true,
+      "errors": []
+    }
+  ],
+  "sharedShell": {
+    "singleMasthead": true,
+    "libraryRoundTrip": true,
+    "researchNavigation": true
+  },
+  "passed": true
+}

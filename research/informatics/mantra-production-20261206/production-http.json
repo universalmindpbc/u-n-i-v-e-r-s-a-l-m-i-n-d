@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/?embedded=1",
+      "status": 200,
+      "bytes": 172043,
+      "sha256": "4d8943af3705b9d9d9399b06a3b628227298ae6326b2451e359a8e28d9f0da91",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/?embedded=1",
+      "status": 200,
+      "bytes": 14619,
+      "sha256": "16c86a0cba6d6dccb8dc981a54c244ca7acbcec2fb3f6399676a8076164232c5",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/mantra.css?v=20261206d",
+      "status": 200,
+      "bytes": 13539,
+      "sha256": "55182ba326aee0f7d9adacb0911deaf083d6ab6c5706e2ebd97a75beccaf7936",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/research/learning/subaudible-mantra/mantra.js?v=20261206d",
+      "status": 200,
+      "bytes": 6188,
+      "sha256": "0474e7a22b836e778a8eedf7f040bf0d7241b93df9888ee7d72dc9913ddf1eb7",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/subaudible-mantra.json?v=20261206d",
+      "status": 200,
+      "bytes": 83449,
+      "sha256": "216d2163618f13e8da630781e7136b494f3b9398781bc69ff7b5cfe205c48a39",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/subaudible-mantra.csv?v=20261206d",
+      "status": 200,
+      "bytes": 63846,
+      "sha256": "73584123b812d5b2642f378092128bace71928715d833512513ec982f3e96e44",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/library-data/learning/index.json",
+      "status": 200,
+      "bytes": 1117,
+      "sha256": "f8fc88c647c1fb515b79f6e34e70997755a26f95fb056cb4823b6ae7b1b34efa",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/exports/manifest.json",
+      "status": 200,
+      "bytes": 2403824,
+      "sha256": "f27c34e3640fc024afe83a1453c8b2c0ebef46c208150cb7c51eb032afd72aec",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/llms.txt",
+      "status": 200,
+      "bytes": 10944,
+      "sha256": "c5d2848cdb1abd286b1bee72413b5ee046466be102b794bd65f2d80a764929bd",
+      "matchesCommittedSource": true
+    },
+    {
+      "url": "/informatics/exports/manifest-8f0a57a695bd90a4b2e9d29c195d102f755b4d68b133e961cc991850f604559b.json",
+      "status": 200,
+      "bytes": 2403824,
+      "sha256": "f27c34e3640fc024afe83a1453c8b2c0ebef46c208150cb7c51eb032afd72aec",
+      "matchesCommittedSource": true
+    }
+  ],
+  "routes": [
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/subaudible-mantra/",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "noindex": false,
+      "canonicalCorrect": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/research/learning/subaudible-mantra/index.html",
+      "status": 200,
+      "readableWithoutJavaScript": true,
+      "noindex": false,
+      "canonicalCorrect": true
+    }
+  ],
+  "exportParts": [
+    {
+      "file": "part-37f658dc32b05042369e2593640369583b04b922cf11e1cc2fdf2650016c275b.bin",
+      "bytes": 50331648,
+      "sha256": "37f658dc32b05042369e2593640369583b04b922cf11e1cc2fdf2650016c275b",
+      "passed": true
+    },
+    {
+      "file": "part-4d5717da00041f69660e11187eb89ea71878e3519b1efc14d6b54547cde1681f.bin",
+      "bytes": 31527852,
+      "sha256": "4d5717da00041f69660e11187eb89ea71878e3519b1efc14d6b54547cde1681f",
+      "passed": true
+    },
+    {
+      "file": "part-42a106d2c9c8228b213d86c22418b2148a8acff52fb4d5ee355a4a2da1a95d1e.bin",
+      "bytes": 50331648,
+      "sha256": "42a106d2c9c8228b213d86c22418b2148a8acff52fb4d5ee355a4a2da1a95d1e",
+      "passed": true
+    },
+    {
+      "file": "part-93ad5695477e4bf9674af526209674ce455ba7e310eae041a476eaff22465932.bin",
+      "bytes": 50331648,
+      "sha256": "93ad5695477e4bf9674af526209674ce455ba7e310eae041a476eaff22465932",
+      "passed": true
+    },
+    {
+      "file": "part-99fd3fd6a87094bc8684f6273c518e829de1df21a5420ab5b97696fa2b0e61c2.bin",
+      "bytes": 50331648,
+      "sha256": "99fd3fd6a87094bc8684f6273c518e829de1df21a5420ab5b97696fa2b0e61c2",
+      "passed": true
+    },
+    {
+      "file": "part-00f652ecebd089943a9da3c0e43d09c53a6609678a0b286626f6e1c720400ec3.bin",
+      "bytes": 1139761,
+      "sha256": "00f652ecebd089943a9da3c0e43d09c53a6609678a0b286626f6e1c720400ec3",
+      "passed": true
+    }
+  ],
+  "datasetVersion": "8f0a57a695bd90a4b2e9d29c195d102f755b4d68b133e961cc991850f604559b"
+}

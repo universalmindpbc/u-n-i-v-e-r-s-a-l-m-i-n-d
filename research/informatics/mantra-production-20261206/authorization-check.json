@@ -1,0 +1,51 @@
+{
+  "approvedCommit": "9c4a28f09d54981eab3e867681e49e4e5d7d5a6d",
+  "publicSourceUnchanged": true,
+  "untrackedPublicSource": false,
+  "newLightboxApplied": false,
+  "newWikiLinksApplied": false,
+  "pendingPatchLocation": "/private/tmp/learning-entry-update-20261206.py",
+  "pendingPatchExecuted": false,
+  "approvedAssetHashes": [
+    {
+      "path": "Informatics/research/learning/subaudible-mantra/index.html",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/research/learning/index.html",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/research/learning/subaudible-mantra/mantra.css",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/research/learning/subaudible-mantra/mantra.js",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/library-data/learning/subaudible-mantra.json",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/library-data/learning/subaudible-mantra.csv",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/library-data/learning/index.json",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/exports/manifest.json",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/llms.txt",
+      "matchesApprovedStagingHash": true
+    },
+    {
+      "path": "Informatics/exports/manifest-8f0a57a695bd90a4b2e9d29c195d102f755b4d68b133e961cc991850f604559b.json",
+      "matchesApprovedStagingHash": true
+    }
+  ]
+}

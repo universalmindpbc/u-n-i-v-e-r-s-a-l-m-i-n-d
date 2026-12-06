@@ -1,0 +1,15 @@
+{
+  "releasedAt": "2026-12-06T12:47:13+11:00",
+  "approvedStagingCommit": "9c4a28f09d54981eab3e867681e49e4e5d7d5a6d",
+  "previousProductionCommit": "286fbb216778f74ef78c346c6693e77575d94668",
+  "productionURL": "https://universalmind.tv/informatics/research/learning/subaudible-mantra/",
+  "tag": "production-2026-12-06-1247",
+  "authorization": "Ben explicitly approved the staged mantra module for production. New Learning wiki links and a Language callout remain a separate staging update.",
+  "publicSourceUnchangedFromApprovedVersion": true,
+  "verification": [
+    "production-browser.json",
+    "production-http.json",
+    "authorization-check.json"
+  ],
+  "transport": "Existing deploy-panthurlive.sh informatics via Panthur FTP"
+}
