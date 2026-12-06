@@ -1,10 +1,10 @@
 /* A compact entry above Vision contents, using the Learning module's geometry. */
-.vision-learning-card{grid-template-columns:170px minmax(0,1fr);margin:0 0 32px}
-.vision-learning-card .learning-card-art{min-height:170px;background:radial-gradient(circle at center,#152b38,#060e17)}
-.vision-learning-card .learning-card-art svg{width:180px;height:165px;opacity:1;stroke:none}
-.vision-learning-card .learning-card-copy{padding:22px 26px;gap:10px}
-.vision-learning-card .learning-card-copy strong{font-size:25px}
-.vision-learning-card .learning-card-copy>span:not(.eyebrow){line-height:1.5}
+:is(.vision-learning-card,.mantra-learning-card){grid-template-columns:170px minmax(0,1fr);margin:0 0 32px}
+:is(.vision-learning-card,.mantra-learning-card) .learning-card-art{min-height:170px;background:radial-gradient(circle at center,#152b38,#060e17)}
+:is(.vision-learning-card,.mantra-learning-card) .learning-card-art svg{width:180px;height:165px;opacity:1;stroke:none}
+:is(.vision-learning-card,.mantra-learning-card) .learning-card-copy{padding:22px 26px;gap:10px}
+:is(.vision-learning-card,.mantra-learning-card) .learning-card-copy strong{font-size:25px}
+:is(.vision-learning-card,.mantra-learning-card) .learning-card-copy>span:not(.eyebrow){line-height:1.5}
 /* The dialog lives inside the persistent experience, including fullscreen. */
 dialog.learning-lightbox{box-sizing:border-box;width:min(1320px,96vw);height:94dvh;max-width:none;max-height:94dvh;padding:0;margin:auto;overflow:hidden;border:1px solid #4c5b65;border-radius:12px;background:#fff;color:#192831;box-shadow:0 24px 100px #0008}
 dialog.learning-lightbox[data-reading-background=video]{background:transparent}
@@ -18,14 +18,26 @@ dialog.learning-lightbox::backdrop{background:#03080dcc;backdrop-filter:blur(5px
 .learning-lightbox-close svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.5;fill:none}
 .learning-lightbox>iframe{display:block;flex:1 1 auto;width:100%;min-height:0;border:0;background:transparent}
 @media(max-width:600px){
- .vision-learning-card{grid-template-columns:90px minmax(0,1fr)}
- .vision-learning-card .learning-card-art{min-height:170px}
- .vision-learning-card .learning-card-art svg{width:115px;height:150px}
- .vision-learning-card .learning-card-copy{padding:18px 16px;gap:8px}
- .vision-learning-card .learning-card-copy strong{font-size:21px}
- .vision-learning-card .learning-card-copy .eyebrow{font-size:9px}
- .vision-learning-card .learning-card-copy>span:not(.eyebrow){font-size:13px}
+ :is(.vision-learning-card,.mantra-learning-card){grid-template-columns:90px minmax(0,1fr)}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-art{min-height:170px}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-art svg{width:115px;height:150px}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-copy{padding:18px 16px;gap:8px}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-copy strong{font-size:21px}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-copy .eyebrow{font-size:9px}
+ :is(.vision-learning-card,.mantra-learning-card) .learning-card-copy>span:not(.eyebrow){font-size:13px}
  dialog.learning-lightbox{width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}
  .learning-lightbox-bar{padding:6px 12px}
  .learning-lightbox-bar h2{font-size:10px;letter-spacing:.08em}
 }
+
+/* Reuse the Learning brain illustration for the Language collection entry. */
+.mantra-learning-card .learning-card-art{background:#f1eef9;color:#7155bc;--muted:#5c6576;--card:#fff;--ink:#192831}
+.mantra-learning-card .learning-card-art .mantra-brain{display:block;width:190px;height:170px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mantra-learning-card .brain-structure{stroke:#798090;stroke-opacity:.7}
+.mantra-learning-card .cortical-folds,.mantra-learning-card .deep-contours,.mantra-learning-card .cerebellar-folds{stroke-width:1;opacity:.6}
+.mantra-learning-card .callosum{fill:#fff}
+.mantra-learning-card .brain-region{opacity:.12;fill:currentColor;fill-opacity:.22}
+.mantra-learning-card .brain-region.is-active{opacity:1}
+.mantra-learning-card .brain-region circle{fill-opacity:1;stroke:none}
+.mantra-learning-card .network-link{fill:none;stroke-dasharray:3 6}
+@media(max-width:600px){.mantra-learning-card .learning-card-art .mantra-brain{width:112px;height:145px}}
