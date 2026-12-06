@@ -1,0 +1,126 @@
+{
+  "sourceCommit": "599f09771552edb225ebbd0eeb0f1c330437c23a",
+  "stagingURLs": [
+    "https://staging.universalmind.tv/informatics/research/?collection=language",
+    "https://staging.universalmind.tv/informatics/read/#learning-summary"
+  ],
+  "productionCommit": "fa11e94161ffcb2750b45879f45eb8d649257e04",
+  "productionTag": "production-2026-12-06-1247",
+  "scope": "Shared LLM/wiki overview of all four Learning modules and the Language research mantra callout/lightbox. These additions are staged for proof.",
+  "verification": {
+    "staging-browser.json": {
+      "passed": true,
+      "processAudioMuted": true,
+      "nativeFullscreenInvoked": false,
+      "checks": [
+        {
+          "width": 1440,
+          "languageEntry": true,
+          "chapterEntry": true,
+          "oneCallout": true,
+          "mantraLightbox": true,
+          "studyCredentials": 24,
+          "brainPanelAndChartButtons": true,
+          "backgrounds": 3,
+          "closeButton": true,
+          "keyboardEscape": true,
+          "focusAndScrollRestored": true,
+          "parentURLPreserved": true,
+          "sharedFilmPreserved": true,
+          "noExtraFilmLoaded": true,
+          "emdrRegression": true,
+          "bothWikiJourneys": true,
+          "libraryModules": 4,
+          "noOverflow": true,
+          "errors": []
+        },
+        {
+          "width": 390,
+          "languageEntry": true,
+          "chapterEntry": true,
+          "oneCallout": true,
+          "mantraLightbox": true,
+          "studyCredentials": 24,
+          "brainPanelAndChartButtons": true,
+          "backgrounds": 3,
+          "closeButton": true,
+          "keyboardEscape": true,
+          "focusAndScrollRestored": true,
+          "parentURLPreserved": true,
+          "sharedFilmPreserved": true,
+          "noExtraFilmLoaded": true,
+          "emdrRegression": true,
+          "bothWikiJourneys": true,
+          "libraryModules": 4,
+          "noOverflow": true,
+          "errors": []
+        },
+        {
+          "width": 320,
+          "languageEntry": true,
+          "chapterEntry": true,
+          "oneCallout": true,
+          "mantraLightbox": true,
+          "studyCredentials": 24,
+          "brainPanelAndChartButtons": true,
+          "backgrounds": 3,
+          "closeButton": true,
+          "keyboardEscape": true,
+          "focusAndScrollRestored": true,
+          "parentURLPreserved": true,
+          "sharedFilmPreserved": true,
+          "noExtraFilmLoaded": true,
+          "emdrRegression": true,
+          "bothWikiJourneys": true,
+          "libraryModules": 4,
+          "noOverflow": true,
+          "errors": []
+        }
+      ]
+    },
+    "staging-http.json": {
+      "passed": true,
+      "stagingAssets": [
+        {
+          "url": "https://staging.universalmind.tv/informatics/library.html?embedded=1",
+          "sha256": "b35220412a69c16e64dc8085fabeb9666af4fa122b81830ab49461274cda7d8f",
+          "passed": true,
+          "verification": "rendered research and versioned entry assets"
+        },
+        {
+          "url": "https://staging.universalmind.tv/informatics/library-learning.js?v=20261206-learning-entry-3",
+          "sha256": "96394f04f9c5898a38ae70c4307f94c9c447ed8dfc7f535e7149d9dd95f12a79",
+          "passed": true,
+          "verification": "exact source bytes"
+        },
+        {
+          "url": "https://staging.universalmind.tv/informatics/library-learning.css?v=20261206-learning-entry-3",
+          "sha256": "023c43e4e1302b7bee069146714fdd70942c3d2208b4393ccf6c708ba658ddc8",
+          "passed": true,
+          "verification": "exact source bytes"
+        },
+        {
+          "url": "https://staging.universalmind.tv/informatics/read/index.html",
+          "sha256": "057e0fa28632aeab1f5efeef21ad960681cc7fe78f806c8a18399e58cfd83f39",
+          "passed": true,
+          "verification": "exact source bytes"
+        }
+      ],
+      "production": [
+        {
+          "url": "https://universalmind.tv/informatics/library-learning.js?v=20261206-learning-entry-3",
+          "unchangedSinceApprovedRelease": true
+        },
+        {
+          "url": "https://universalmind.tv/informatics/library-learning.css?v=20261206-learning-entry-3",
+          "unchangedSinceApprovedRelease": true
+        },
+        {
+          "url": "https://universalmind.tv/informatics/read/index.html",
+          "unchangedSinceApprovedRelease": true
+        }
+      ],
+      "productionCommit": "fa11e94161ffcb2750b45879f45eb8d649257e04"
+    }
+  }
+}
