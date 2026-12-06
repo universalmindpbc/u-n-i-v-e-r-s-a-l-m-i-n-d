@@ -149,51 +149,60 @@ print(json.dumps({'passed':True,'module003Records':93,'researchCharts':len(parse
 
 mantra=json.loads((D/'learning/subaudible-mantra.json').read_text())
 assert len(mantra['studies'])==24
-assert sum(len(s['metrics']) for s in mantra['studies'])==39
-assert len({b['id'] for b in mantra['benefits']})==15
+assert sum(len(s['metrics']) for s in mantra['studies'])==42
+assert len({s['id'] for s in mantra['studies']})==24
+assert len({s['sourceURL'] for s in mantra['studies']})==24
+assert sum(s['evidence']['kind']=='rct' for s in mantra['studies'])==21
+assert sum(s['evidence']['kind']=='review' for s in mantra['studies'])==3
+assert max(s['evidence']['sampleSize'] for s in mantra['studies'] if s['evidence']['kind']=='rct')==2182
+assert all(s['evidence']['sampleSize']>=103 for s in mantra['studies'] if s['evidence']['kind']=='rct')
 with (D/'learning/subaudible-mantra.csv').open() as f: mantra_rows=list(csv.DictReader(f))
 expected=[]
 for study in mantra['studies']:
+ ev=study['evidence']
+ assert all(ev[k] for k in ['sample','design','blinding','maskedRoles','comparison','basis','sourceURLs'])
+ assert all(url.startswith('https://') for url in ev['sourceURLs'])
+ assert 'double-blind' not in ev['blinding'].lower()
  for metric in study['metrics']:
+  assert metric['sourceLocation'] and metric['note'] and metric['test']
   for change in metric.get('changes',[]):
    assert change['percent']==round((change['followup']-change['baseline'])/change['baseline']*100,1)
    assert [change['baseline'],change['followup']]==[v['value'] for v in metric['values'] if v['label'].startswith(change['label']+' · ')]
   if metric['kind']=='estimate':
    assert metric['domain'][0]<=metric['ci'][0]<=metric['value']<=metric['ci'][1]<=metric['domain'][1]
    assert metric['domain'][0]<=metric['reference']<=metric['domain'][1]
-  for value in metric.get('values',[{'label':metric['caption'],'value':metric.get('value','')}]):
-   expected.append((study['id'],metric['label'],str(value['value']),metric['unit']))
-assert [(r['study_id'],r['measure'],r['value'],r['unit']) for r in mantra_rows]==expected
+  vals=metric.get('values',[dict(label=r['label']+' · '+key,value=r[key]) for r in metric['ranges'] for key in ['low','high']] if metric.get('ranges') else [dict(label=metric['caption'],value=metric.get('value',''))])
+  for value in vals:
+   expected.append((study,metric,value))
+assert len(mantra_rows)==len(expected)
+for row,(study,metric,value) in zip(mantra_rows,expected):
+ assert (row['study_id'],row['measure'],row['value'],row['unit'])==(study['id'],metric['label'],str(value['value']),metric['unit'])
+ assert json.loads(row['percentage_changes'])==metric.get('changes',[])
+ assert row['percentage_basis']==metric.get('changeBasis','')
+ for key,field in [('sample_size','sampleSize'),('sample','sample'),('study_design','design'),('blinding','blinding'),('masked_roles','maskedRoles'),('comparator','comparison')]:assert row[key]==str(study['evidence'][field])
 by_id={s['id']:s for s in mantra['studies']}
 assert [v['value'] for v in by_id['mantra-veterans-2018']['metrics'][0]['values']]==[61,42,32]
 assert by_id['mantra-cardiovascular-2012']['metrics'][1]['ci']==[.51,1.13]
-assert by_id['mantra-breathing-2001']['metrics'][1]['values'][-1]['value']==12.3
+assert [v['value'] for v in by_id['mantra-evidence-22430268']['metrics'][0]['values']]==[43.65,30.02,49.23,48.08]
+assert by_id['mantra-evidence-36006668']['metrics'][0]['changes'][0]['percent']==-20.9
+assert by_id['mantra-evidence-37982547']['metrics'][0]['values'][0]['value']==.17
+assert 'primary systemic inflammation outcomes were null' in by_id['mantra-evidence-37982547']['metrics'][0]['note']
+assert mantra['evidenceOverview']['maskedAssessmentTrials']==sum(s['evidence']['maskingCategory'] in ['assessor','registered'] for s in mantra['studies'])
 page=(ROOT/'Informatics/research/learning/subaudible-mantra/index.html').read_text()
 assert 'collection=language&amp;chapter=7' in page
 assert 'David Lynch Foundation' in page and 'Transcendental Meditation organisation' in page
 assert 'primary schools and high schools in the United States' in page
 assert 'Benefits from recorded mantra masked within music remain a separate research question.' in page
+assert page.count('class="study-credentials"')==24
+assert page.count('class="credential-sources"')==24
+assert len(re.findall('data-physiology=',page))==5
+assert len(re.findall('data-category=',page))==6
+assert all(key not in page for key in ['<select','anatomy-body','mantra-anatomy','voice-layer','data-path-step','mantra-player','music-wave'])
+assert 'default mode network' in page and 'Hypothesis · Serotonin &amp; oxytocin' in page
+assert 'effects on brain networks and wellbeing remain untested' in page
+hero=page.split('<section class="hero module-hero">',1)[1].split('</section>',1)[0]
+assert all(key not in hero for key in ['physiology-buttons','passive-hypothesis','approach-strip','study-credentials'])
+assert '<h1>Sub-audible' in hero
 assert 'subaudible-mantra' in (ROOT/'Informatics/learning-reader.php').read_text()
 assert 'subaudible-mantra' in (ROOT/'Informatics/.htaccess').read_text()
-print(json.dumps({'passed':True,'module004Analyses':24,'outcomes':39,'researchCategories':7,'csvRows':len(mantra_rows),'csvEquivalent':True,'clinicalComparisonsChecked':True}))
-
-assert len({s['id'] for s in mantra['studies']})==24
-assert len({s['sourceURL'] for s in mantra['studies']})==24
-assert all(s['community'] in {c['id'] for c in mantra['communities']} for s in mantra['studies'])
-assert all(s['practiceGroup'] in {p['id'] for p in mantra['practices']} for s in mantra['studies'])
-assert by_id['ibobbly-indigenous-2017']['metrics'][0]['changes'][0]['percent']==-41.4
-assert 'not significant' in by_id['ibobbly-indigenous-2017']['metrics'][0]['note']
-assert 'nonsignificant' in by_id['mindfulness-ipv-2020']['metrics'][0]['test']
-assert len(__import__('re').findall('data-physiology=',page))==5
-assert len(__import__('re').findall('data-category=',page))==7
-assert all(key not in page for key in ['<select','voice-layer','data-path-step','mantra-player','music-wave'])
-assert 'default mode network' in page and 'Hypothesis · Serotonin &amp; oxytocin' in page
-assert 'whether passive listening' in page.lower()
-
-row_index=0
-for study in mantra['studies']:
- for metric in study['metrics']:
-  for value in metric.get('values',[{'value':metric.get('value','')}]):
-   row=mantra_rows[row_index];row_index+=1
-   assert json.loads(row['percentage_changes'])==metric.get('changes',[])
-   assert row['percentage_basis']==metric.get('changeBasis','')
+print(json.dumps({'passed':True,'module004Analyses':24,'randomisedTrials':21,'reviews':3,'outcomes':42,'researchCategories':6,'csvRows':len(mantra_rows),'csvEquivalent':True,'credentialsComplete':True,'clinicalComparisonsChecked':True}))

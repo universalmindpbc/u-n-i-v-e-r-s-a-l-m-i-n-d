@@ -8,8 +8,13 @@
   function render(card, metric) {
     let plot;
     if (metric.kind === 'bars') {
-      const max = metric.maximum || Math.max(...metric.values.map(v => v.value)) * 1.08;
-      const rows = metric.values.map(v => `<div class="bar-row"><div><span>${esc(v.label)}</span><strong>${fmt(v.value)} <small>${esc(metric.unit)}</small></strong></div><div class="bar-track"><span style="width:${(v.value/max*100).toFixed(3)}%"></span></div></div>`).join('');
+      const signed = metric.values.some(v => v.value < 0);
+      const max = metric.maximum || Math.max(...metric.values.map(v => Math.abs(v.value))) * 1.08 || 1;
+      const rows = metric.values.map(v => {
+        const width = Math.abs(v.value)/max*(signed ? 48 : 100);
+        const left = signed ? (v.value < 0 ? 50-width : 50) : 0;
+        return `<div class="bar-row"><div><span>${esc(v.label)}</span><strong>${fmt(v.value)} <small>${esc(metric.unit)}</small></strong></div><div class="bar-track ${signed ? 'signed' : ''}"><span style="width:${width.toFixed(3)}%;margin-left:${left.toFixed(3)}%"></span></div></div>`;
+      }).join('');
       const label = metric.label + ': ' + metric.values.map(v => `${v.label} ${fmt(v.value)} ${metric.unit}`).join('; ');
       plot = `<div class="bars" role="img" aria-label="${esc(label)}">${rows}</div>`;
     } else if (metric.kind === 'estimate') {
@@ -17,11 +22,15 @@
       const scale = v => (v-lo)/(hi-lo)*100;
       const label = `${metric.label}: ${fmt(metric.value)} ${metric.unit}; 95% confidence interval ${fmt(lower)} to ${fmt(upper)}; no difference at ${fmt(ref)}.`;
       plot = `<div class="estimate-plot" role="img" aria-label="${esc(label)}"><div class="estimate-track"><span class="estimate-reference" style="left:${scale(ref)}%"></span><span class="estimate-interval" style="left:${scale(lower)}%;width:${scale(upper)-scale(lower)}%"></span><span class="estimate-point" style="left:${scale(metric.value)}%"></span></div><div class="estimate-axis"><span>${fmt(lo)}</span><span>${fmt(ref)} = no difference</span><span>${fmt(hi)}</span></div><p class="estimate-key">Point estimate &amp; 95% confidence interval</p></div>`;
+    } else if (metric.kind === 'ranges') {
+      const rows = metric.ranges.map(r => `<div class="effect-range"><div><span>${esc(r.label)}</span><strong>${fmt(r.low)}–${fmt(r.high)}</strong></div><div class="range-track"><i style="left:${r.low/metric.maximum*100}%;width:${(r.high-r.low)/metric.maximum*100}%"></i></div></div>`).join('');
+      const label = metric.ranges.map(r => `${r.label}: ${r.low} to ${r.high}`).join('; ');
+      plot = `<div class="effect-ranges" role="img" aria-label="${esc(label)}">${rows}<p class="estimate-key">Range across outcome measures · Scale 0–1 · Not a confidence interval</p></div>`;
     } else {
       plot = '<div class="gene-signal"><span>Inflammatory signalling</span><span>Antiviral signalling</span><strong>Blood-cell RNA</strong></div>';
     }
     const changes = metric.changes ? `<div class="percent-changes">${metric.changes.map(c => `<span><strong>${fmt(c.percent)}%</strong> ${esc(c.label)}</span>`).join('')}</div><p class="change-basis">${esc(metric.changeBasis)}</p>` : '';
-    card.querySelector('.chart-output').innerHTML = `<div class="chart-headline">${esc(metric.headline)}</div><p class="chart-caption">${esc(metric.caption)}</p>${plot}${changes}<p class="statistic">${esc(metric.test)}</p><p class="chart-note">${esc(metric.note)}</p>`;
+    card.querySelector('.chart-output').innerHTML = `<div class="chart-headline">${esc(metric.headline)}</div><p class="chart-caption">${esc(metric.caption)}</p>${plot}${changes}<p class="metric-sample">${esc(metric.sampleNote || metric.sampleNotes || "")}</p><p class="statistic">${esc(metric.test)}</p><p class="chart-note">${esc(metric.note)}</p>`;
     card.querySelector('.source-status').textContent = 'Chart source: ' + metric.sourceLocation + '.';
   }
   function chooseMetric(card, study, index) {

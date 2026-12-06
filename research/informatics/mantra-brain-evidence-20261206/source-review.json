@@ -1,0 +1,775 @@
+{
+  "date": "2026-12-06",
+  "base": "e3f1457a1259a4db84facf3298d89723feb78987",
+  "selectionPolicy": "A curated selection of 21 randomised trial reports and three reviews of randomised evidence, prioritising sample size, credible comparisons, verified masked roles and interpretable outcomes. This is not an exhaustive review or a ranking by benefit. Positive findings retain important null results, attrition and comparator limits. Reviews overlap with individual trials; participant totals are not additive.",
+  "removed": [
+    {
+      "id": "tm-veterans-2022",
+      "title": "A Pilot Randomized Controlled Trial of Transcendental Meditation as Treatment for Posttraumatic Stress Disorder in Veterans."
+    },
+    {
+      "id": "tm-refugees-2013",
+      "title": "Reduction in posttraumatic stress symptoms in Congolese refugees practicing transcendental meditation."
+    },
+    {
+      "id": "tm-refugees-2014",
+      "title": "Significant reductions in posttraumatic stress symptoms in Congolese refugees within 10 days of Transcendental Meditation practice."
+    },
+    {
+      "id": "trauma-informed-women-2016",
+      "title": "Trauma-Informed Mindfulness-Based Stress Reduction for Female Survivors of Interpersonal Violence: Results From a Stage I RCT."
+    },
+    {
+      "id": "mindfulness-ipv-2020",
+      "title": "Effects of mindfulness training on posttraumatic stress symptoms from a community-based pilot clinical trial among survivors of intimate partner violence."
+    },
+    {
+      "id": "ibobbly-indigenous-2017",
+      "title": "Ibobbly mobile health intervention for suicide prevention in Australian Indigenous youth: a pilot randomised controlled trial."
+    },
+    {
+      "id": "caregiver-kirtan-2013",
+      "title": "A pilot study of yogic meditation for family dementia caregivers with depressive symptoms: effects on mental health, cognition, and telomerase activity."
+    },
+    {
+      "id": "mindfulness-loneliness-2012",
+      "title": "Mindfulness-Based Stress Reduction training reduces loneliness and pro-inflammatory gene expression in older adults: a small randomized controlled trial."
+    },
+    {
+      "id": "mindfulness-sleep-2015",
+      "title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial."
+    },
+    {
+      "id": "mindfulness-smoking-2011",
+      "title": "Mindfulness training for smoking cessation: results from a randomized controlled trial."
+    },
+    {
+      "id": "loving-kindness-emotions-2008",
+      "title": "Open hearts build lives: positive emotions, induced through loving-kindness meditation, build consequential personal resources."
+    },
+    {
+      "id": "mantra-breathing-2001",
+      "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study"
+    },
+    {
+      "id": "mantra-gene-expression-2023",
+      "title": "Transcendental Meditation practitioners show reduced expression of the Conserved Transcriptional Response to Adversity"
+    }
+  ],
+  "added": [
+    "mantra-evidence-36006668",
+    "mantra-evidence-39808431",
+    "mantra-evidence-29422189",
+    "mantra-evidence-40379363",
+    "mantra-evidence-42599846",
+    "mantra-evidence-24647726",
+    "mantra-evidence-22430268",
+    "mantra-evidence-20876468",
+    "mantra-evidence-7591024",
+    "mantra-evidence-19798037",
+    "mantra-evidence-16772250",
+    "mantra-evidence-37982547",
+    "mantra-evidence-24107199"
+  ],
+  "studies": [
+    {
+      "id": "mantra-veterans-2018",
+      "title": "Non-trauma-focused meditation versus exposure therapy in veterans with post-traumatic stress disorder: a randomised controlled trial",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30449712/",
+      "evidence": {
+        "sampleSize": 203,
+        "sample": "203 veterans randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · registered investigator masking",
+        "maskedRoles": "Investigators; participants knew the treatment",
+        "maskingCategory": "registered",
+        "comparison": "Prolonged exposure therapy and PTSD health education",
+        "basis": "Published trial abstract; ClinicalTrials.gov NCT01865123, design masking field",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/30449712/",
+          "https://clinicaltrials.gov/study/NCT01865123"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Clinically significant PTSD improvement",
+          "sourceLocation": "Abstract · Findings; DLF research summary, page 6"
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-anxiety-2023",
+      "title": "Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/",
+      "evidence": {
+        "sampleSize": 276,
+        "sample": "276 adults randomised; 208 completed treatment",
+        "design": "Randomised noninferiority trial",
+        "kind": "rct",
+        "blinding": "Single-blind · clinical interviewers masked",
+        "maskedRoles": "Clinical interviewers; participants knew their treatment",
+        "maskingCategory": "assessor",
+        "comparison": "Escitalopram, 10–20 mg daily",
+        "basis": "Abstract: blinded clinical interviewer assessments",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9647561/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Anxiety severity improvement",
+          "sourceLocation": "Abstract, per-protocol end point"
+        }
+      ]
+    },
+    {
+      "id": "mantram-veterans-2018",
+      "title": "Individual Treatment of Posttraumatic Stress Disorder Using Mantram Repetition: A Randomized Clinical Trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29921143/",
+      "evidence": {
+        "sampleSize": 173,
+        "sample": "173 veterans randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · outcome assessors masked",
+        "maskedRoles": "Outcome assessors; treatment allocation was open",
+        "maskingCategory": "assessor",
+        "comparison": "Individual present-centred therapy",
+        "basis": "Abstract: open-allocation, blinded-assessment randomised trial",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/29921143/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Loss of PTSD diagnosis",
+          "sourceLocation": "Abstract, two-month diagnostic outcome"
+        }
+      ]
+    },
+    {
+      "id": "loving-kindness-veterans-2021",
+      "title": "Loving-Kindness Meditation vs Cognitive Processing Therapy for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8052593/",
+      "evidence": {
+        "sampleSize": 184,
+        "sample": "184 veterans randomised; 121 at six-month follow-up",
+        "design": "Randomised noninferiority trial",
+        "kind": "rct",
+        "blinding": "Single-blind · PTSD clinician masked",
+        "maskedRoles": "Clinician rating PTSD; depression was self-reported",
+        "maskingCategory": "assessor",
+        "comparison": "Group cognitive processing therapy",
+        "basis": "Full text: Assessments, masked clinician CAPS-5 interviews",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8052593/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "PTSD symptom score",
+          "sourceLocation": "Table 2, intention-to-treat CAPS-5 estimates"
+        },
+        {
+          "label": "Depression response",
+          "sourceLocation": "Table 3, posttreatment completers"
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-back-pain-2016",
+      "title": "Effect of Mindfulness-Based Stress Reduction vs Cognitive Behavioral Therapy or Usual Care on Back Pain and Functional Limitations in Adults With Chronic Low Back Pain: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914381/",
+      "evidence": {
+        "sampleSize": 342,
+        "sample": "342 adults randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · interviewers masked",
+        "maskedRoles": "Telephone outcome interviewers; symptoms were self-reported",
+        "maskingCategory": "assessor",
+        "comparison": "Cognitive behavioural therapy and usual care",
+        "basis": "Full text: trained interviewers masked to treatment group",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914381/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Function response",
+          "sourceLocation": "Abstract, Roland disability outcome"
+        },
+        {
+          "label": "Pain response",
+          "sourceLocation": "Abstract, pain bothersomeness outcome"
+        }
+      ]
+    },
+    {
+      "id": "mantra-cardiovascular-2012",
+      "title": "Stress Reduction in the Secondary Prevention of Cardiovascular Disease: Randomized, Controlled Trial of Transcendental Meditation and Health Education in Blacks",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23149426/",
+      "evidence": {
+        "sampleSize": 201,
+        "sample": "201 adults with coronary heart disease randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · assessors and event reviewer masked",
+        "maskedRoles": "Investigators, data staff and independent clinical-event adjudicator",
+        "maskingCategory": "assessor",
+        "comparison": "Health education, alongside usual medical care",
+        "basis": "Full text: Randomization and Clinical Events",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/23149426/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Primary cardiovascular composite",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Secondary cardiovascular composite",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Abstract · Results"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-36006668",
+      "title": "Health Care Workers' Need for Headspace: Findings From a Multisite Definitive Randomized Controlled Trial of an Unguided Digital Mindfulness-Based Self-help App to Reduce Healthcare Worker Stress.",
+      "source": "https://www.jmir.org/2022/9/e31744/",
+      "evidence": {
+        "sampleSize": 2182,
+        "sample": "2,182 NHS staff randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Study hypothesis and main analysis masked",
+        "maskedRoles": "Participants were unaware of the alternative programme and hypothesis; analysts masked except mediation analysis",
+        "maskingCategory": "analyst",
+        "comparison": "Moodzone, an active NHS stress resource",
+        "basis": "Full text: Procedure and Blinding. This is not participant masking to the content received.",
+        "sourceURLs": [
+          "https://www.jmir.org/2022/9/e31744/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Tables 2–4"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-39808431",
+      "title": "Digital Meditation to Target Employee Stress: A Randomized Clinical Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733700/",
+      "evidence": {
+        "sampleSize": 1458,
+        "sample": "1,458 employees randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Unmasked participants and research assistants",
+        "maskedRoles": "No blinded clinical assessment; outcomes were self-reported",
+        "maskingCategory": "none",
+        "comparison": "Waiting list",
+        "basis": "Full text: Randomization, assistants unblinded to track adherence",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733700/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Table 3"
+        },
+        {
+          "label": "Stress effect size",
+          "sourceLocation": "Table 3"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-29422189",
+      "title": "A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5813792/",
+      "evidence": {
+        "sampleSize": 616,
+        "sample": "616 students randomised; 453 provided exam-period scores",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Assessors and statistician masked",
+        "maskedRoles": "Online collection masked assessors; statistician masked; participants knew allocation",
+        "maskingCategory": "assessor",
+        "comparison": "Mental-health support as usual",
+        "basis": "Full text: Randomisation and masking",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5813792/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Clinically elevated distress",
+          "sourceLocation": "Published abstract"
+        },
+        {
+          "label": "Mean distress score",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-40379363",
+      "title": "Mindfulness-based cognitive therapy versus treatment as usual after non-remission with NHS Talking Therapies high-intensity psychological therapy for depression: a UK-based clinical effectiveness and cost-effectiveness randomised, controlled, superiority trial",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12078190/",
+      "evidence": {
+        "sampleSize": 234,
+        "sample": "234 eligible adults in the primary analysis",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Statistical analysts masked; treatment unmasked",
+        "maskedRoles": "Statistical analysts; participants, therapists and trial administrators unmasked",
+        "maskingCategory": "analyst",
+        "comparison": "Treatment as usual",
+        "basis": "Full text: Randomisation and masking. An additional 25 participants randomised in error were excluded from the primary eligible sample.",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12078190/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Depressive symptoms",
+          "sourceLocation": "Table 2"
+        },
+        {
+          "label": "Depression recovery",
+          "sourceLocation": "Table 3"
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-relapse-2015",
+      "title": "Effectiveness and cost-effectiveness of mindfulness-based cognitive therapy compared with maintenance antidepressant treatment in the prevention of depressive relapse or recurrence (PREVENT): a randomised controlled trial",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25907157/",
+      "evidence": {
+        "sampleSize": 424,
+        "sample": "424 adults randomised across 95 general practices",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · research assessors masked",
+        "maskedRoles": "Research assessors; participants knew allocation",
+        "maskingCategory": "assessor",
+        "comparison": "Maintenance antidepressant medication",
+        "basis": "Abstract explicitly identifies masked research assessors",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/25907157/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Depressive relapse hazard",
+          "sourceLocation": "Abstract, intention-to-treat primary outcome"
+        }
+      ]
+    },
+    {
+      "id": "mindfulness-veterans-2015",
+      "title": "Mindfulness-Based Stress Reduction for Posttraumatic Stress Disorder Among Veterans: A Randomized Clinical Trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26241597/",
+      "evidence": {
+        "sampleSize": 116,
+        "sample": "116 veterans randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · independent evaluators masked",
+        "maskedRoles": "Independent clinician evaluators; primary PTSD checklist was self-reported",
+        "maskingCategory": "assessor",
+        "comparison": "Present-centred group therapy",
+        "basis": "Published trial methods: independent evaluators blinded to treatment condition",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/26241597/",
+          "https://preview.thenewsmarket.com/Previews/JOUR/DocumentAssets/392848_v2.pdf"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "PTSD symptom score",
+          "sourceLocation": "Abstract, two-month follow-up"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-42599846",
+      "title": "Effectiveness and Cost-Effectiveness of a Digital Mindfulness-Based Intervention for Psychological Distress Delivered by Trainee Instructors: A Randomized Controlled Trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42599846/",
+      "evidence": {
+        "sampleSize": 1281,
+        "sample": "1,281 adults with significant distress randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Blinding not reported in the published abstract",
+        "maskedRoles": "No masked role verified in the available source",
+        "maskingCategory": "none",
+        "comparison": "Services as usual",
+        "basis": "Published primary abstract; full masking methods not verified",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/42599846/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Psychological distress",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-24647726",
+      "title": "Relative efficacy of mindfulness-based relapse prevention, standard relapse prevention, and treatment as usual for substance use disorders: a randomized clinical trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489711/",
+      "evidence": {
+        "sampleSize": 286,
+        "sample": "286 adults randomised after initial treatment",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Blinding not reported in the reviewed methods",
+        "maskedRoles": "No masked role verified; outcomes included self-reports and urine tests",
+        "maskingCategory": "none",
+        "comparison": "Standard relapse prevention and treatment as usual",
+        "basis": "Full text: Design, Assessments and Tables 2–4",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489711/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Drug-use days",
+          "sourceLocation": "Table 2; Table 4; 12-month results"
+        },
+        {
+          "label": "Any heavy drinking",
+          "sourceLocation": "Table 2 and Table 4"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-22430268",
+      "title": "Effectiveness of mindfulness-based stress reduction in mood, breast- and endocrine-related quality of life, and well-being in stage 0 to III breast cancer: a randomized, controlled trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22430268/",
+      "evidence": {
+        "sampleSize": 229,
+        "sample": "229 women with stage 0–III breast cancer randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · research assistant masked",
+        "maskedRoles": "Assistant collecting anonymised outcomes; instructor and participants unmasked",
+        "maskingCategory": "assessor",
+        "comparison": "Standard care with a waitlist",
+        "basis": "Full text: Patients and Methods, independent masked research assistant",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/22430268/",
+          "https://hull-repository.worktribe.com/preview/465521/JCO%20Hoffmann.pdf"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Mood disturbance",
+          "sourceLocation": "Table 2 of the published paper"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-20876468",
+      "title": "MS quality of life, depression, and fatigue improve after mindfulness training: a randomized trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463050/",
+      "evidence": {
+        "sampleSize": 150,
+        "sample": "150 adults with multiple sclerosis randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Data-entry staff masked; participants unmasked",
+        "maskedRoles": "Personnel entering patient-reported outcomes; no blinded symptom assessment verified",
+        "maskingCategory": "data",
+        "comparison": "Usual medical care",
+        "basis": "Full text: Randomization and Assessment",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463050/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Wellbeing outcomes",
+          "sourceLocation": "Published abstract; full text: Primary outcomes"
+        }
+      ]
+    },
+    {
+      "id": "tm-prison-2016",
+      "title": "Reduced Trauma Symptoms and Perceived Stress in Male Prison Inmates through the Transcendental Meditation Program: A Randomized Controlled Trial.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5101089/",
+      "evidence": {
+        "sampleSize": 181,
+        "sample": "181 incarcerated men randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Blinding not reported in the reviewed methods",
+        "maskedRoles": "No masked role verified; outcomes were self-reported",
+        "maskingCategory": "none",
+        "comparison": "Usual prison care",
+        "basis": "Trial report and original methods review; no verified blinding claim",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5101089/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Table 2, adjusted posttest means"
+        },
+        {
+          "label": "Trauma symptoms",
+          "sourceLocation": "Table 2, adjusted posttest means"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-7591024",
+      "title": "A randomised controlled trial of stress reduction for hypertension in older African Americans.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/7591024/",
+      "evidence": {
+        "sampleSize": 127,
+        "sample": "127 adults randomised; 111 completed follow-up",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · blood-pressure observers masked",
+        "maskedRoles": "Observers measuring clinic blood pressure",
+        "maskingCategory": "assessor",
+        "comparison": "Progressive muscle relaxation and lifestyle education",
+        "basis": "Published abstract: clinic pressures measured by blinded observers",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/7591024/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Published abstract"
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-19798037",
+      "title": "A randomized controlled trial on effects of the Transcendental Meditation program on blood pressure, psychological distress, and coping in young adults.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19798037/",
+      "evidence": {
+        "sampleSize": 298,
+        "sample": "298 students randomised; risk subgroup: 159",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · research assessors masked",
+        "maskedRoles": "Research staff administering all assessments",
+        "maskingCategory": "assessor",
+        "comparison": "Waitlist",
+        "basis": "Full text: Study Design and Randomization",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/19798037/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Systolic BP · at-risk subgroup",
+          "sourceLocation": "Published abstract"
+        },
+        {
+          "label": "Systolic BP · full sample",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-16772250",
+      "title": "Effects of a Randomized Controlled Trial of Transcendental Meditation on Components of the Metabolic Syndrome in Subjects With Coronary Heart Disease",
+      "source": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/410453",
+      "evidence": {
+        "sampleSize": 103,
+        "sample": "103 adults with coronary heart disease randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · outcome staff and analysts",
+        "maskedRoles": "Personnel collecting and analysing outcome data were masked to treatment assignment",
+        "maskingCategory": "assessor",
+        "comparison": "Health education matched for time and frequency",
+        "basis": "Full publication, Methods: Study protocol",
+        "sourceURLs": [
+          "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/410453"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Results: Blood pressure; covariate-adjusted change"
+        },
+        {
+          "label": "Heart-rate variability",
+          "sourceLocation": "Table 4: adjusted change in high-frequency power"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-37982547",
+      "title": "Mindfulness-Based Stress Reduction Reduces Proinflammatory Gene Regulation But Not Systemic Inflammation Among Older Adults: A Randomized Controlled Trial",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11098967/",
+      "evidence": {
+        "sampleSize": 190,
+        "sample": "190 lonely adults aged 65–85 randomised",
+        "design": "Randomised controlled trial",
+        "kind": "rct",
+        "blinding": "Single-blind · laboratory technicians masked",
+        "maskedRoles": "Laboratory technicians; instructors were unaware of outcome measures",
+        "maskingCategory": "assessor",
+        "comparison": "Health Enhancement Program",
+        "basis": "Full text: Procedures, laboratory technicians blind to condition",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11098967/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Inflammatory gene regulation",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    },
+    {
+      "id": "mantra-mental-health-2022",
+      "title": "Effectiveness of Mantra-Based Meditation on Mental Health: A Systematic Review and Meta-Analysis",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949812/",
+      "evidence": {
+        "sampleSize": 1825,
+        "sample": "1,825 participants in the 25-trial anxiety analysis",
+        "design": "Systematic review & meta-analysis of RCTs",
+        "kind": "review",
+        "blinding": "Varied or unreported across included trials",
+        "maskedRoles": "No uniform masked role; no included study rated low risk of bias",
+        "maskingCategory": "none",
+        "comparison": "Passive and active controls; separate relaxation comparison",
+        "basis": "Full text: sections 3.3 and 3.4.1–3.4.6",
+        "sourceURLs": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949812/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Anxiety",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Depression",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Perceived stress",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Post-traumatic stress",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Mental health quality of life",
+          "sourceLocation": "Abstract · Results"
+        }
+      ]
+    },
+    {
+      "id": "mantra-blood-pressure-2015",
+      "title": "Investigating the effect of transcendental meditation on blood pressure: a systematic review and meta-analysis",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25673114/",
+      "evidence": {
+        "sampleSize": 996,
+        "sample": "996 participants across 12 randomised trials",
+        "design": "Systematic review & meta-analysis of RCTs",
+        "kind": "review",
+        "blinding": "Varied; incomplete reporting in the source trials",
+        "maskedRoles": "A single masking label does not apply to a pooled review",
+        "maskingCategory": "none",
+        "comparison": "Control groups from 12 TM trials",
+        "basis": "Published abstract and source-review limitations",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/25673114/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "sourceLocation": "Abstract · Results"
+        },
+        {
+          "label": "Diastolic blood pressure",
+          "sourceLocation": "Abstract · Results"
+        }
+      ]
+    },
+    {
+      "id": "mantra-evidence-24107199",
+      "title": "Effects of the Transcendental Meditation Technique on Trait Anxiety: A Meta-Analysis of Randomized Controlled Trials",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24107199/",
+      "evidence": {
+        "sampleSize": 1295,
+        "sample": "1,295 participants across 16 randomised studies",
+        "design": "Systematic review & meta-analysis of RCTs",
+        "kind": "review",
+        "blinding": "Varied across included trials",
+        "maskedRoles": "No single blinding designation applies to the pooled studies",
+        "maskingCategory": "none",
+        "comparison": "Active alternatives; usual care, waitlist or attention controls",
+        "basis": "Published meta-analysis abstract; the two analyses overlap",
+        "sourceURLs": [
+          "https://pubmed.ncbi.nlm.nih.gov/24107199/"
+        ],
+        "reviewedAt": "2026-12-06"
+      },
+      "metrics": [
+        {
+          "label": "Anxiety · active comparison",
+          "sourceLocation": "Published abstract"
+        },
+        {
+          "label": "Anxiety · usual-care comparison",
+          "sourceLocation": "Published abstract"
+        }
+      ]
+    }
+  ]
+}

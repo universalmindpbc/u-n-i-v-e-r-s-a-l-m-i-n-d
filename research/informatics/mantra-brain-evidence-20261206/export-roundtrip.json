@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "datasetVersion": "8f0a57a695bd90a4b2e9d29c195d102f755b4d68b133e961cc991850f604559b",
+  "records": [
+    {
+      "id": "library-data/learning/subaudible-mantra.json",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 1618
+    },
+    {
+      "id": "library-data/learning/subaudible-mantra.csv",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 92
+    }
+  ]
+}

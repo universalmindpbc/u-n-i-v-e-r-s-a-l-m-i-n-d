@@ -1,66 +1,51 @@
-"""Compact, source-linked anatomy of mantra and related meditation practices."""
+"""A compact brain atlas. Region locations are schematic, not participant imaging."""
 from html import escape
 
 PATHWAYS = [
-    dict(id='brain', label='Brain networks', tag='Research · Silent repetition', title='The default mode network.',
-         text='Silently repeating a word reduced activity in the default mode network in 23 non-meditators. This network supports self-referential thought and mind-wandering: a plausible route to less mental chatter. Responses vary across meditation practices.',
-         sources=[('Berkovich-Ohana et al. · 2015 · fMRI', 'https://pubmed.ncbi.nlm.nih.gov/26221571/')]),
-    dict(id='alpha', label='Brain waves', tag='Research · Transcendental Meditation', title='Coordinated alpha activity.',
-         text='A 10-week study in 38 adults found higher frontal alpha power and greater alpha coherence during TM than during eyes-closed rest. EEG coherence measures coordination between brain regions. This electrical pattern is distinct from the fMRI measure of default mode activity.',
-         sources=[('Travis et al. · 2010 · EEG', 'https://pubmed.ncbi.nlm.nih.gov/19862565/')]),
-    dict(id='autonomic', label='Breath & heart', tag='Research · Spoken mantra', title='Autonomic regulation.',
-         text='Rhythmic recitation slowed breathing to about six breaths per minute in 23 adults, aligning breathing, heart-rate and blood-pressure rhythms. Baroreflex sensitivity—the reflex that stabilises blood pressure—increased relative to free talking.',
-         sources=[('Bernardi et al. · 2001 · Cardiovascular recordings', 'https://www.bmj.com/content/323/7327/1446')]),
-    dict(id='cells', label='Genes & cells', tag='Research · Mindfulness', title='Inflammatory gene activity.',
-         text='Eight weeks of mindfulness-based stress reduction reduced NF-κB-related inflammatory gene expression in blood cells in a trial of 40 older adults. Circulating IL-6 did not significantly change. The finding concerns gene activity, rather than a change to DNA sequence.',
-         sources=[('Creswell et al. · 2012 · Blood-cell RNA', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3635809/')]),
-    dict(id='hormones', label='Neurochemistry', tag='Hypothesis · Serotonin & oxytocin', title='A proposed chemical connection.',
-         text='Our hypothesis: changes in self-referential processing may interact with serotonin and oxytocin signalling. Receptor-imaging and intranasal-oxytocin experiments provide biological context; they do not establish that mantra raises either chemical.',
-         sources=[('Serotonin receptors · Hahn et al., 2012', 'https://pubmed.ncbi.nlm.nih.gov/22308408/'), ('Administered oxytocin · Wu et al., 2023', 'https://pubmed.ncbi.nlm.nih.gov/36005833/')]),
+ dict(id='brain', label='Default mode network', tag='Silent repetition · fMRI · 23 participants', title='Less self-referential activity.', text='Repeating a word silently reduced activity in the default mode network, including medial prefrontal and posterior midline regions. These regions help support self-referential thought and mind-wandering. The experiment measured brain activity during repetition, not a lasting clinical benefit.', sources=[('Berkovich-Ohana et al. · 2015', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4511287/')]),
+ dict(id='limbic', label='Emotion & salience', tag='Audible OM chanting · Pilot fMRI · 12 participants', title='A change in emotional processing.', text='A small experiment found lower activity in the anterior cingulate, thalamus, hippocampi and right amygdala during OM chanting. These regions contribute to salience, memory and emotional responses. The finding is exploratory; it does not establish the same response to silent or masked mantra.', sources=[('Kalyani et al. · 2011', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3099099/')]),
+ dict(id='alpha', label='Alpha coordination', tag='Transcendental Meditation · Randomised study · 38 participants', title='Coordination across the cortex.', text='After ten weeks, EEG measurements during TM showed greater frontal alpha power and frontal–parietal coherence than eyes-closed rest. Coherence measures coordination in electrical activity. It is a different signal from the fMRI findings; meditation practices do not produce one universal brain pattern.', sources=[('Travis et al. · 2010', 'https://pubmed.ncbi.nlm.nih.gov/19862565/')]),
+ dict(id='autonomic', label='Autonomic regulation', tag='Rhythmic recitation · Within-person experiment · 23 participants', title='Breathing and cardiovascular rhythms.', text='Spoken mantra slowed breathing to about six breaths per minute and increased baroreflex sensitivity, which helps stabilise blood pressure. The brainstem is shown as anatomical context: this study recorded breathing and cardiovascular signals, not brainstem activation.', sources=[('Bernardi et al. · 2001', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/')]),
+ dict(id='hormones', label='Neurochemistry', tag='Hypothesis · Serotonin & oxytocin', title='A chemical connection to test.', text='Serotonin-receptor imaging and experiments administering oxytocin link these signalling systems with brain-network activity. We hypothesise that mantra may interact with these systems. These studies do not demonstrate that mantra increases serotonin or oxytocin.', sources=[('Hahn et al. · 2012', 'https://pubmed.ncbi.nlm.nih.gov/22308408/'),('Wu et al. · 2023','https://pubmed.ncbi.nlm.nih.gov/36005833/')]),
 ]
 
 
-def body_art(prefix='physiology'):
-    return f'''<svg class="mantra-anatomy" viewBox="0 0 440 430" role="img" aria-labelledby="{prefix}-title {prefix}-description">
-<title id="{prefix}-title">Mantra, meditation and the body</title>
-<desc id="{prefix}-description">Schematic human body marking brain networks and alpha activity, breathing and cardiovascular regulation, and blood-cell gene activity. A dashed neurochemical connection marks a hypothesis. This is a map of research areas, not a proven causal chain.</desc>
-<defs><linearGradient id="{prefix}-wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="currentColor" stop-opacity=".11"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/></linearGradient></defs>
-<ellipse class="anatomy-halo" cx="222" cy="196" rx="132" ry="174"/>
-<path class="anatomy-body" fill="url(#{prefix}-wash)" d="M200 109c-25-13-36-43-27-68 7-22 27-34 48-33 29 0 48 23 47 49 0 24-12 43-29 53l1 22c9 12 37 16 46 34 11 23 21 83 32 123 4 16-12 22-18 7l-29-86-2 74 20 121c3 17-17 23-22 5l-33-111h-18l-31 112c-5 18-25 11-22-5l18-122-2-73-28 84c-5 16-23 11-19-5l27-121c6-24 33-27 43-38z"/>
-<g class="anatomy-region" data-region="brain alpha">
-<path class="anatomy-brain" d="M218 25c-11-11-30-2-31 10-12 3-14 20-6 27-6 14 5 26 18 24 6 9 17 6 21 0 8 8 21 4 24-5 14-2 18-18 10-27 4-13-6-23-17-22-4-9-13-12-19-7z"/>
-<path class="brain-fold" d="M218 25v61m-19-48c13 0 16 10 9 16m-27 8c17-9 29-2 26 12m31-40c-11 3-15 11-10 20m16 27c-13-1-17-11-12-20"/>
-<path class="network-links" d="m199 43 34 26-34 5 34-36"/><g class="network-nodes"><circle cx="199" cy="43" r="4"/><circle cx="233" cy="69" r="4"/><circle cx="199" cy="74" r="4"/><circle cx="233" cy="38" r="4"/></g>
-<path class="anatomy-guide" d="M184 51h-43l-19-14H24"/><text x="24" y="27">Brain networks</text>
-<path class="anatomy-guide" d="M254 57h28l18-20h116"/><text x="302" y="27">Alpha activity</text>
+def brain_art(prefix='mantra-brain', labels=True):
+    annotations = '''<g class="brain-labels"><path d="M168 216 107 164H24"/><text x="24" y="143">MEDIAL PREFRONTAL</text><text x="24" y="159">CORTEX</text><path d="M436 141 493 53h135"/><text x="493" y="39">PCC / PRECUNEUS</text><path d="M262 203 222 88H86"/><text x="86" y="74">ANTERIOR CINGULATE</text><path d="M319 269 419 315h211"/><text x="483" y="302">THALAMUS</text><path d="M370 357 427 416h202"/><text x="490" y="438">BRAINSTEM</text></g>''' if labels else ''
+    return f'''<svg class="mantra-brain" viewBox="0 0 700 470" role="img" aria-labelledby="{prefix}-title {prefix}-desc"><title id="{prefix}-title">The brain: networks, emotion and regulation</title><desc id="{prefix}-desc">Schematic medial view, front at left. Labels identify medial prefrontal cortex, anterior cingulate cortex, posterior cingulate and precuneus, thalamus, and brainstem. Coloured areas locate research topics; they are not measured activation maps. The amygdala is deeper and lateral to this view and is described in the emotion panel.</desc>
+<defs><linearGradient id="{prefix}-cortex" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="currentColor" stop-opacity=".04"/><stop offset=".6" stop-color="currentColor" stop-opacity=".12"/><stop offset="1" stop-color="currentColor" stop-opacity=".03"/></linearGradient><radialGradient id="{prefix}-light"><stop stop-color="currentColor" stop-opacity=".1"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="345" cy="235" rx="285" ry="216" fill="url(#{prefix}-light)" stroke="none"/>
+<g class="brain-structure">
+<path class="cortex-outline" fill="url(#{prefix}-cortex)" d="M147 296C114 286 101 264 108 240c-13-19-9-40 6-53-5-23 5-44 24-55 4-24 23-39 47-42 13-21 36-30 59-27 20-18 45-22 68-14 21-12 48-13 67-4 25-8 52-2 69 12 27-1 48 12 58 30 25 3 45 21 48 43 23 12 37 36 34 57 21 19 24 45 10 65 5 26-9 47-32 55-15 22-43 28-66 17-15 10-40 12-56 4-21 10-48 9-65 1-16 10-40 8-55-3-14 12-38 15-57 5-18 8-41 5-52-9-25 10-48-1-48-26z"/>
+<path class="brainstem" d="M339 284c-7 23 1 39 13 50-2 23 6 43 15 56l4 39 24-2-5-41c-12-21-15-41-10-62l-20-39z"/>
+<path class="cerebellum" d="M407 321c26-20 60-20 82-7 29-9 58 7 62 29 10 24-13 50-41 49-21 12-46 6-61-7-23 1-42-15-44-34-11-8-11-21 2-30z"/>
+<g class="cortical-folds">
+<path d="M123 249c19-17 32 3 44-13 10-13-2-32 11-44 13-12 31 1 42-14m-87 103c25-4 31 20 55 6 19-11 25 7 45 7m-112-68c23 5 39-8 36-29-4-22 7-35 26-35 16 0 20-10 20-24m-63 8c21-9 20-30 39-30 22-1 24-25 44-22m-45 53c13 11 30 6 39-9 9-16 23-10 34-19m-28-36c3 20 24 14 30 30 5 15-3 25 9 38m-9-76c20 5 24-18 43-10 18 8 30-9 48-1m-52 19c-1 20 11 26 9 43m18-70c12 14-4 28 8 39 13 11 25 0 32 14m-6-56c-8 20 16 26 10 45m24-47c-8 15 15 28 5 43m17-36c12 15 28 7 37 25 9 17 24 10 28 29m-54-39c-8 17 9 25 6 42m39-26c-13 17-1 35-12 48m35-35c-5 15 17 29 7 47m-55-34c16 16-5 29 8 47m35-22c17 4 21 15 15 28-7 14-20 12-23 27m-43-68c-18 4-14 23-25 34m25-13c7 21-16 28-10 47m44-24c-10 11-2 30-20 34m-64-35c-4 19-21 19-27 34m-18-21c-15 2-13 20-32 20m-120-17c-12 8-29-3-38 10m10-36c-21-10-36 9-54-3"/>
+<path d="M154 198c15 1 11-21 26-23m28-53c9 10 0 27 13 34m56-74c-3 18 14 24 12 39m41-52c-10 13-1 27-8 40m55-40c14 4 15 19 31 21m22 3c-1 14 15 16 14 29m48 38c-12 6-2 20-12 25m55 26c-15-8-26 4-26 19m-8 36c18 1 21 15 32 17m-57-5c-18-10-30 3-40 15m-110-8c-14 6-27-8-41-1"/>
 </g>
-<g class="anatomy-region" data-region="autonomic">
-<path class="autonomic-nerve" d="M225 96v45c-5 15-16 26-15 43m15-43c7 14 15 26 14 45m-14-45v102"/>
-<path class="anatomy-lung" d="M211 157c-13-10-31 24-32 50-2 24 21 23 32 9zm23 0c13-10 30 24 31 50 2 23-20 24-31 9z"/>
-<path class="lung-airway" d="M223 145v35m0-8-19 20m19-20 20 20"/>
-<path class="anatomy-heart" d="M228 191c-5-12-20-10-21 1-1 11 14 28 24 34 13-11 23-30 15-38-6-5-14-4-18 3z"/>
-<path class="anatomy-guide" d="M188 179h-49l-17-17H24"/><text x="24" y="151">Breathing</text>
-<path class="anatomy-guide" d="M249 207h34l17-18h116"/><text x="302" y="178">Heart &amp; vessels</text>
+<path class="cingulate-contour" d="M195 268c-13-35 4-73 36-91 42-24 112-27 160-7 37 15 57 45 45 74-7 19-29 29-46 25"/>
+<path class="callosum" d="M213 263c-13-25 3-53 28-66 39-20 99-20 139-5 29 11 44 31 34 51-5 9-17 10-24 2 11-13-4-27-26-34-33-11-85-10-115 5-20 10-29 25-20 40 8 11-8 19-16 7z"/>
+<path class="ventricle" d="M244 242c26-17 74-24 111-12 23 7 32 18 29 29-21-9-37-6-48 5-24-11-52-13-68-3z"/>
+<path class="thalamus" d="M285 258c10-17 45-19 64-6 21 14 12 36-12 41-24 4-53-9-52-35z"/>
+<path class="deep-contours" d="M273 274c-7 15 2 28 23 30l28-10m18 4c-7 12 2 20 14 26m-71-12c-26 10-49 4-57-9m-15-14c-13 13-30 13-42 5m213-16c24 12 52 10 65-5"/>
+<g class="cerebellar-folds"><path d="M414 330c34-15 87-8 119 9m-121-1c35-12 84-4 124 10m-122-1c37-10 82-3 123 10m-118-1c32-8 79 2 112 10m-102-1c30-5 65 2 95 10m-82-1c22-1 45 4 60 9"/></g>
 </g>
-<g class="anatomy-region" data-region="cells"><path class="anatomy-guide" d="M246 257h38l30 35"/>
-<circle class="anatomy-cell" cx="343" cy="318" r="42"/><circle class="cell-nucleus" cx="343" cy="318" r="16"/>
-<path class="cell-dna" d="M336 307c20 7-6 15 13 22m-1-22c-20 7 6 15-13 22m0-19h13m-10 7h6m-9 9h13"/>
-<circle class="cell-organelle" cx="320" cy="302" r="5"/><circle class="cell-organelle" cx="364" cy="333" r="6"/>
-<text x="293" y="382">Immune cells</text><text class="anatomy-small" x="293" y="399">Gene expression</text></g>
-<g class="anatomy-region hypothesis-region" data-region="hormones"><path d="M215 97c-69 7-85 53-83 94s-17 49-36 68"/>
-<circle cx="82" cy="275" r="25"/><path d="m73 269 8-5 9 6-1 11-9 5-8-6z"/>
-<text x="24" y="322">Neurochemistry</text><text class="anatomy-small" x="24" y="340">Hypothesis</text></g>
+<g class="brain-region" data-region="brain"><path d="M137 203c5-28 21-45 40-42 18 5 8 26 10 44 1 20 18 34 5 51-14 17-40-2-48-17z"/><path d="M391 128c17-17 40-23 58-14 20 10 20 31 8 44-12 14-23 22-34 16-12-6-19-17-32-20z"/><path class="network-link" d="M166 215Q285 91 429 143"/><circle cx="166" cy="215" r="5"/><circle cx="429" cy="143" r="5"/></g>
+<g class="brain-region" data-region="limbic"><path d="M199 241c0-27 19-54 54-65l11 17c-26 10-40 27-43 48z"/><ellipse cx="319" cy="267" rx="30" ry="20"/></g>
+<g class="brain-region" data-region="alpha"><path class="network-link" d="M184 150Q321 30 460 119M158 181Q315 61 469 151M207 126Q319 82 438 106"/><circle cx="184" cy="150" r="7"/><circle cx="460" cy="119" r="7"/><circle cx="158" cy="181" r="5"/><circle cx="469" cy="151" r="5"/></g>
+<g class="brain-region" data-region="autonomic"><path d="M344 312c22-3 33 14 30 33-3 21 8 35 12 49l-17 3c-14-23-21-37-17-62z"/></g>
+<g class="brain-region hypothesis-region" data-region="hormones"><ellipse cx="325" cy="266" rx="111" ry="76"/><path d="M223 224q96-105 207-65M318 318q12-43-5-69"/></g>{annotations}
 </svg>'''
 
 
 def physiology(arrow):
-    buttons = ''.join(f'<button type="button" data-physiology="{p["id"]}" aria-pressed="{str(i == 0).lower()}" aria-controls="physiology-{p["id"]}">{escape(p["label"])}{"<small>Hypothesis</small>" if p["id"] == "hormones" else ""}</button>' for i, p in enumerate(PATHWAYS))
-    panels = []
-    for i, p in enumerate(PATHWAYS):
-        links = ' · '.join(f'<a href="{url}" target="_blank" rel="noopener noreferrer">{escape(label)} {arrow}</a>' for label, url in p['sources'])
-        panels.append(f'<article id="physiology-{p["id"]}" class="physiology-panel" {"hidden" if i else ""}><p class="evidence-tag {"hypothesis-tag" if p["id"] == "hormones" else ""}">{escape(p["tag"])}</p><h3>{p["title"]}</h3><p>{p["text"]}</p><div class="physiology-sources">{links}</div></article>')
-    return f'''<div id="delivery" class="physiology-explorer" data-active-pathway="brain"><p class="eyebrow">Learning / Human physiology</p><figure class="physiology-figure">{body_art()}<figcaption>Research in practised meditation · Dashed connection = hypothesis</figcaption></figure><div class="physiology-buttons" role="group" aria-label="Explore body systems">{buttons}</div><div class="physiology-reading" aria-live="polite" aria-atomic="true">{''.join(panels)}</div></div>'''
+    buttons=''.join(f'<button type="button" data-physiology="{p["id"]}" aria-pressed="{str(i==0).lower()}" aria-controls="physiology-{p["id"]}">{escape(p["label"])}</button>' for i,p in enumerate(PATHWAYS))
+    panels=[]
+    for i,p in enumerate(PATHWAYS):
+        links=' · '.join(f'<a href="{url}" target="_blank" rel="noopener noreferrer">{escape(label)} {arrow}</a>' for label,url in p['sources'])
+        panels.append(f'<article id="physiology-{p["id"]}" class="physiology-panel" {"hidden" if i else ""}><p class="evidence-tag {"hypothesis-tag" if p["id"]=="hormones" else ""}">{escape(p["tag"])}</p><h3>{p["title"]}</h3><p>{p["text"]}</p><div class="physiology-sources">{links}</div></article>')
+    return f'''<section id="delivery" class="section brain-section"><div class="section-intro"><p class="eyebrow">Learning / The brain</p><h2>A word.<br>A network response.</h2><p>Select a pathway to see what researchers measured.</p></div><div class="physiology-explorer" data-active-pathway="brain"><figure class="physiology-figure">{brain_art()}<figcaption>Medial view · Front at left · Schematic locations, not an activation scan.<br>PCC = posterior cingulate cortex. Deeper lateral structures are described in the text.</figcaption></figure><div class="brain-reading"><div class="physiology-buttons" role="group" aria-label="Explore brain pathways">{buttons}</div><div class="physiology-reading" aria-live="polite" aria-atomic="true">{''.join(panels)}</div></div></div></section>'''
 
 
-def passive_hypothesis(arrow, masked_link):
-    return f'''<div class="passive-hypothesis"><p class="eyebrow">Sub-audible delivery / Our hypothesis</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/16102064/" target="_blank" rel="noopener noreferrer">Masked speech can influence word recognition without conscious identification.</a> We propose that mantra within music may support meditative regulation through auditory processing. Whether passive listening engages these brain–body pathways or improves wellbeing remains untested for this delivery.</p><a class="text-link" href="{masked_link}">Explore masked-language research {arrow}</a></div>'''
+def passive_hypothesis(arrow,masked_link):
+    return f'''<div class="passive-hypothesis"><p class="eyebrow">Sub-audible delivery / Our hypothesis</p><p>Masked speech can prime word recognition without conscious identification. We propose that mantra within music may engage auditory processing to support meditation; effects on brain networks and wellbeing remain untested for this delivery.</p><div class="hypothesis-links"><a href="https://pubmed.ncbi.nlm.nih.gov/16102064/" target="_blank" rel="noopener noreferrer">Masked-speech experiment {arrow}</a><a href="{masked_link}">Explore the research {arrow}</a></div></div>'''
