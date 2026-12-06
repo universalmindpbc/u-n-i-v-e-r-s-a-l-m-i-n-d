@@ -1,11 +1,9 @@
-# Learning entry release and cache refresh
+# Learning navigation production release
 
-Ben explicitly approved the mantra lightbox and wiki links on 6 December 2026. The exact approved staging source `b2ea7d7d818c6f7fcf6830828e33889e4f2dd852` was uploaded to production through the existing Panthur deployment, with four changed website files. Discovery and complete-export checks passed.
+The approved Language research callout now opens the mantra Learning module in the existing lightbox. Both LLM/wiki entry routes lead to the shared reading guide, which links to all four Learning modules and describes the collection as a snapshot of the larger research repository.
 
-Production verification then found stale JavaScript and CSS cached under the original version query, `20261206-learning-entry-3`. Fresh asset requests matched the approved files. Production verification is incomplete, and the production branch and release tag have not advanced.
+Production matches approved staging commit `fbe9181946346221a840571cb5bd48d62faa44cb`. The asset query version was refreshed after the original URLs returned stale CDN responses. The JavaScript, CSS, design and research content remained unchanged. Ben reaffirmed the instruction to publish the staged version, and the existing Panthur script uploaded the remaining single HTML file.
 
-The cache fix changes only the two asset query versions in `Informatics/library.html` to `20261206-learning-entry-4`. No design, research, JavaScript or CSS content changed. This additional source change returned to staging under AGENTS.md and awaits production approval.
+Production verification passed at widths of 1440, 390 and 320 pixels: Language contents and chapter callouts, 24 study credentials, brain and chart controls, closing and Escape, focus and scroll restoration, shared film state, both wiki journeys, four Learning destinations, EMDR regression and no horizontal overflow or JavaScript errors. All eight staging and production HTTP asset checks passed. Research discovery and complete-export integrity checks also passed.
 
-The staging fix passed exact asset parity, both wiki journeys, the Language contents and chapter callouts, 24 study credentials, brain and chart controls, closing and Escape, focus and scroll restoration, shared film state, EMDR regression, and widths of 1440, 390 and 320 pixels. QA uses separate headless Chromium with `--mute-audio` asserted before navigation. Native fullscreen is disabled; all pages were paused and closed.
-
-The production manifest records the actual approved-source upload. The staging manifest records the subsequent cache-version fix. The release remains open until approval, the single-file production upload, live verification, and the final GitHub production record.
+Browser verification used separate headless Chromium with `--mute-audio` asserted before navigation. Native fullscreen was disabled, and all automated pages were paused and closed. The deployment manifests and compact QA records accompany this release; the production tag is recorded in `release.json`.
