@@ -1,0 +1,5 @@
+{"passed":true,"legacyRoutes":14,"chapterChecks":29,"orderedMaps":3,"retainedParentHistory":true}
+Traceback (most recent call last):
+  File "/Users/benkorbel/Documents/m o d u l 8 i n f i n i t y/i n f o r m a t i c s/work/mantra-brain-evidence-20261206/tools/check-informatics-discovery.py", line 60, in <module>
+    assert hashlib.sha256((SITE/'exports/manifest.json').read_bytes()).hexdigest()==report['datasetManifestSHA256'], 'Reading pages are stale. Run node tools/build-informatics-reading.mjs.'
+AssertionError: Reading pages are stale. Run node tools/build-informatics-reading.mjs.
