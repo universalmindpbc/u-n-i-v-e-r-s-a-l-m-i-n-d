@@ -1,0 +1,19 @@
+{
+  "approvedStagingCommit": "718ed7d92e466265491e5deefede900be17f1bc5",
+  "previousProductionCommit": "dd3ebce92ef662c4b2f9fcc0819d7e7efce105e8",
+  "authorization": "Please push informatics staging to production.",
+  "websiteSourceChangesAfterApproval": false,
+  "deploymentMethods": [
+    "./deploy-panthurlive.sh informatics",
+    "./deploy-panthurlive.sh redirects"
+  ],
+  "productionURL": "https://universalmind.tv/informatics/research/learning/music/",
+  "shortcutURL": "https://universalmind.tv/learn",
+  "sourceFiles": {
+    "Informatics/research/learning/music/index.html": "be6f9ef46afef2395fd16480cf01adf603425917bc8f515f49f8734c2ac9fdb8",
+    "Informatics/research/learning/music/recommendations.css": "585073c26635cfb9933a36289da563ce6d91ae16fa8acd306dc76749589fc95b",
+    "Informatics/research/learning/music/recommendations.js": "69b1e0d980744f504f76f27eeb9660dbe36e1d1e07e5b5f6902dc3bab415ea62",
+    "site-navigation/redirects.htaccess": "886b4111a1623d3bd1728ec60cce53eee8cda9494ba5b72565e1fffe14b2f903"
+  },
+  "dataChanges": false
+}

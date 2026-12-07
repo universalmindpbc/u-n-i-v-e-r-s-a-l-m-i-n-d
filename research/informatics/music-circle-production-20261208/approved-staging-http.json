@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://staging.universalmind.tv/informatics/research/learning/music/?embedded=1",
+    "status": 200,
+    "rawSha256": "cf150bdfce79948d1e2da447f33385fc85cad464d2a2ca8837bd66566c44660f",
+    "localSha256": "be6f9ef46afef2395fd16480cf01adf603425917bc8f515f49f8734c2ac9fdb8",
+    "sourceMatches": true
+  },
+  {
+    "url": "https://staging.universalmind.tv/informatics/research/learning/music/recommendations.css?v=20261208-circle-6",
+    "status": 200,
+    "rawSha256": "585073c26635cfb9933a36289da563ce6d91ae16fa8acd306dc76749589fc95b",
+    "localSha256": "585073c26635cfb9933a36289da563ce6d91ae16fa8acd306dc76749589fc95b",
+    "sourceMatches": true
+  },
+  {
+    "url": "https://staging.universalmind.tv/informatics/research/learning/music/recommendations.js?v=20261208-circle-6",
+    "status": 200,
+    "rawSha256": "69b1e0d980744f504f76f27eeb9660dbe36e1d1e07e5b5f6902dc3bab415ea62",
+    "localSha256": "69b1e0d980744f504f76f27eeb9660dbe36e1d1e07e5b5f6902dc3bab415ea62",
+    "sourceMatches": true
+  }
+]

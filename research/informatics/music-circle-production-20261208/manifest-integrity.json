@@ -1,0 +1,13 @@
+{
+  "manifestMatchesStaging": true,
+  "informaticsEntries": 21305,
+  "changedEntries": [
+    "informatics/research/learning/music/recommendations.css",
+    "informatics/research/learning/music/index.html",
+    "informatics/research/learning/music/recommendations.js",
+    "site-navigation/redirects.htaccess"
+  ],
+  "priorManifestEntriesPreserved": true,
+  "approvedSourceUnchanged": true,
+  "exportSourceUnchanged": true
+}
