@@ -6,7 +6,7 @@
  const mantraURL='/informatics/research/learning/subaudible-mantra/';
  const musicURL='/informatics/research/learning/music/';
  const modules={
-  music:{id:'music',url:musicURL,title:'Universal Learning · Music',frameTitle:'Music · Message, memory and movement',closeLabel:'Close music learning module'},
+  music:{id:'music',url:musicURL,title:'Universal Learning · Music',frameTitle:'Music · Brain, body and wellbeing',closeLabel:'Close music learning module'},
   emdr:{id:'emdr',url:moduleURL,title:'Universal Learning · EMDR',frameTitle:'EMDR · Movement, memory and recovery',closeLabel:'Close EMDR learning module'},
   mantra:{id:'mantra',url:mantraURL,title:'Universal Learning · Sub-audible mantra',frameTitle:'Sub-audible mantra · Language, mind and connection',closeLabel:'Close mantra learning module'}
  };
@@ -74,7 +74,7 @@
    const card=document.createElement('a');card.href=musicURL;
    card.className='research-learning-card music-learning-card';card.dataset.musicLearning='';
    card.setAttribute('aria-haspopup','dialog');
-   card.innerHTML='<span class="learning-card-art" aria-hidden="true"><svg viewBox="0 0 500 420" class="music-entry-graph"><path d="M250 35 35 385 465 385ZM250 35v145l-70 40-145 165m215-350 70 185 145 165M180 220v80l70 40 70-40v-80l-70-40M35 385l145-85 70-45 70 45 145 85M250 180v75l-70-35m70 35 70-35m-70 35v85l-215 45m215-45 215 45"/><g><circle cx="250" cy="35" r="8"/><circle cx="35" cy="385" r="8"/><circle cx="465" cy="385" r="8"/><circle cx="250" cy="180" r="6"/><circle cx="180" cy="220" r="6"/><circle cx="320" cy="220" r="6"/><circle cx="180" cy="300" r="6"/><circle cx="320" cy="300" r="6"/><circle cx="250" cy="340" r="6"/><circle cx="250" cy="255" r="12"/></g></svg></span><span class="learning-card-copy"><span class="eyebrow">Universal Learning / Music</span><strong>Message. Memory. Movement.</strong><span>Explore gene networks, the I AM framework, transcription and 13 selected studies.</span><span class="learning-card-link">Explore music <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>';
+   card.innerHTML='<span class="learning-card-art" aria-hidden="true"><svg viewBox="0 0 500 420" class="music-entry-graph"><path d="M20 210h35l20-30 20 70 20-140 20 190 20-240 20 285 20-200 20 120 20-70 20 15 20-50 20 130 20-190 20 250 20-200 20 95 20-40h55"/></svg></span><span class="learning-card-copy"><span class="eyebrow">Universal Learning / Music</span><strong>How music affects us.</strong><span>Explore the brain, body, human needs and research.</span><span class="learning-card-link">Explore music <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>';
    soundOpening.before(card);
   }
   if(contents&&document.querySelector('[data-collection="vision"][aria-pressed="true"]')&&window.UniversalResearchContext?.().collection==='vision'&&!content.querySelector('[data-emdr-learning]')){

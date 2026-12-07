@@ -1,0 +1,37 @@
+{
+  "slow_oxytocin": {
+    "n": 23,
+    "means": [
+      6.100869565217391,
+      7.582173913043478
+    ],
+    "percentChange": 24.28021664766249,
+    "excludedIds": [
+      1,
+      16,
+      26
+    ]
+  },
+  "fast_cortisol": {
+    "n": 25,
+    "means": [
+      996.288,
+      816.9088
+    ],
+    "percentChange": -18.00475364553221,
+    "excludedIds": [
+      11
+    ]
+  },
+  "slow_heart_rate": {
+    "n": 26,
+    "means": [
+      68.53192307692308,
+      64.82384615384615
+    ],
+    "percentChange": -5.410729418631421,
+    "excludedIds": []
+  },
+  "source": "https://doi.org/10.1371/journal.pone.0189075.s005",
+  "sha256": "b5192c7a38e3470dca9df1769b886d61dae6fac7cdc0e3fc3d707e3bc275ec14"
+}

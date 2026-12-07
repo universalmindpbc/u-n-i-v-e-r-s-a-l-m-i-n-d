@@ -1,13 +1,20 @@
 study_id,measure,kind,group,value,unit,ci_lower,ci_upper,note,source_url
-hole2015,Pain,estimate,Pain,-0.77,SMD,-0.99,-0.56,45 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
-hole2015,Anxiety,estimate,Anxiety,-0.68,SMD,-0.95,-0.41,43 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
-hole2015,Analgesic use,estimate,Analgesic use,-0.37,SMD,-0.54,-0.2,34 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
-hole2015,Length of stay,estimate,Length of stay,-0.11,SMD,-0.35,0.12,7 trials · interval crosses zero; no clear difference.,https://pubmed.ncbi.nlm.nih.gov/26277246/
-chlan2013,Anxiety vs usual care,estimate,Anxiety vs usual care,-19.5,mm VAS-A,-32.2,-6.8,Adjusted model including sedation frequency · 0–100 mm scale · p = 0.003.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3683448/
-nowak2020,24-hour opioid dose,bars,Music + suggestions,4,mg morphine equivalents,,,"Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred.",https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
-nowak2020,24-hour opioid dose,bars,Blank tape,5.3,mg morphine equivalents,,,"Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred.",https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
-ferreri2019,Time experiencing chills,bars,Levodopa,65,% vs placebo,,,"Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration.",https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/
-ferreri2019,Time experiencing chills,bars,Risperidone,-43,% vs placebo,,,"Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration.",https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/
-bittman2005,Markers showing reversal,bars,Music-making,19,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/
-bittman2005,Markers showing reversal,bars,Rest,6,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/
-bittman2005,Markers showing reversal,bars,Continued stress,0,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/
+simcock2008,Pain at three hours,bars,Music,1.47, / 10,,,Mean pain scores on a visual analogue scale.,https://pubmed.ncbi.nlm.nih.gov/18979928/
+simcock2008,Pain at three hours,bars,Control,3.87, / 10,,,Mean pain scores on a visual analogue scale.,https://pubmed.ncbi.nlm.nih.gov/18979928/
+chlan2013,Anxiety on day five,bars,Music,33, / 100,,,Estimated scores for an average patient; the published relative difference is 36.5%.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3683448/
+chlan2013,Anxiety on day five,bars,Usual care,52, / 100,,,Estimated scores for an average patient; the published relative difference is 36.5%.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3683448/
+erkkila2011,Depression response at three months,bars,Music therapy + care,45,%,,,Response means at least a 50% drop in depression symptoms.,https://doi.org/10.1192/bjp.bp.110.085431
+erkkila2011,Depression response at three months,bars,Standard care,22,%,,,Response means at least a 50% drop in depression symptoms.,https://doi.org/10.1192/bjp.bp.110.085431
+nowak2020,Opioids in the first 24 hours,bars,Music + suggestions,4,mg,,,Median morphine-equivalent doses; music and speech were tested together.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
+nowak2020,Opioids in the first 24 hours,bars,Blank recording,5.3,mg,,,Median morphine-equivalent doses; music and speech were tested together.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
+koelsch2011,Propofol use,bars,Music,2.22,mg/kg/h,,,Mean propofol dose per body weight and hour.,https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2011.00058/full
+koelsch2011,Propofol use,bars,Control,2.65,mg/kg/h,,,Mean propofol dose per body weight and hour.,https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2011.00058/full
+ooishi2017,Oxytocin after slow music,bars,Before,6.101,pg/ml,,,23 men in the oxytocin analysis. This does not measure felt connection or OXTR expression.,https://doi.org/10.1371/journal.pone.0189075
+ooishi2017,Oxytocin after slow music,bars,After,7.582,pg/ml,,,23 men in the oxytocin analysis. This does not measure felt connection or OXTR expression.,https://doi.org/10.1371/journal.pone.0189075
+ooishi2017,Cortisol after fast music,bars,Before,996.288,pg/ml,,,"25 men; pre/post comparison, without a silent control.",https://doi.org/10.1371/journal.pone.0189075
+ooishi2017,Cortisol after fast music,bars,After,816.9088,pg/ml,,,"25 men; pre/post comparison, without a silent control.",https://doi.org/10.1371/journal.pone.0189075
+kreutz2004,Salivary immune marker,bars,Before singing,3.66,ratio,,,Secretory IgA / albumin; listening change was not significant.,https://doi.org/10.1007/s10865-004-0006-9
+kreutz2004,Salivary immune marker,bars,After singing,5.28,ratio,,,Secretory IgA / albumin; listening change was not significant.,https://doi.org/10.1007/s10865-004-0006-9
+bittman2005,RNA markers after stress,bars,Music-making,19,markers,,,"These are counts of RNA markers, not percentages of people who recovered.",https://pubmed.ncbi.nlm.nih.gov/15668624/
+bittman2005,RNA markers after stress,bars,Rest,6,markers,,,"These are counts of RNA markers, not percentages of people who recovered.",https://pubmed.ncbi.nlm.nih.gov/15668624/
+bittman2005,RNA markers after stress,bars,Continued stress,0,markers,,,"These are counts of RNA markers, not percentages of people who recovered.",https://pubmed.ncbi.nlm.nih.gov/15668624/

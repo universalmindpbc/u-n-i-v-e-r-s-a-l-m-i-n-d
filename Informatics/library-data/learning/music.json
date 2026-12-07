@@ -4,8 +4,8 @@
   "title": "Music",
   "subtitle": "Message. Memory. Movement.",
   "framing": "A genomics and systems biology hypothesis for music, focused on transcription and transcription factor binding motifs.",
-  "hypothesis": "Musical message, memory and movement may shape psychological and physiological states that converge on transcriptional regulation across interconnected gene networks.",
-  "selection": "A curated teaching selection prioritising substantial clinical samples, randomised or masked designs, and direct relevance to transcription and the proposed hubs. It includes null findings and preclinical evidence. It is not a systematic review or a pooled dataset.",
+  "hypothesis": "Lyrics, melody and rhythm may connect meaning, memory and movement with coordinated gene regulation across social, neural, stress and immune pathways.",
+  "selection": "Selected clinical and mechanistic studies begin with Sound Chapter 2, supplemented by larger clinical trials and mental-health research. Three final cards cover early gene-expression and inflammatory-marker work. Original study masking and measurement types are retained; this is an educational selection, not a systematic review.",
   "references": [
     {
       "id": "slc6a4",
@@ -181,6 +181,83 @@
       "title": "Universal Informatics · DOCK2 evidence register",
       "url": "https://universalmind.tv/informatics/library-data/dock2-research-register.json",
       "note": "Source map including Mehta (2017) and Logue (2020); the latter did not replicate cg16277944 in 513 veterans (Supplementary Table 5)."
+    },
+    {
+      "id": "simcock",
+      "number": 26,
+      "title": "Simcock et al. (2008) · Intraoperative music and pain after knee replacement",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18979928/",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "koelsch2011",
+      "number": 27,
+      "title": "Koelsch et al. (2011) · Music, cortisol and propofol during spinal anaesthesia",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2011.00058/full",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "brandes",
+      "number": 28,
+      "title": "Brandes et al. (2009) · Music programmes and burnout symptoms",
+      "url": "https://doi.org/10.1111/j.1749-6632.2009.04790.x",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "han",
+      "number": 29,
+      "title": "Han et al. (2010) · Music, physiological stress and anxiety in ventilated patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20492042/",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "nilsson2001",
+      "number": 30,
+      "title": "Nilsson et al. (2001) · Music and therapeutic suggestions during general anaesthesia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11472279/",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "nilsson2005",
+      "number": 31,
+      "title": "Nilsson et al. (2005) · Calming music, stress and postoperative pain",
+      "url": "https://doi.org/10.1017/S0265021505000189",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "vickhoff",
+      "number": 32,
+      "title": "Vickhoff et al. (2013) · Music structure and heart-rate variability",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00334/full",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "kreutz",
+      "number": 33,
+      "title": "Kreutz et al. (2004) · Choir singing, immune markers and mood",
+      "url": "https://doi.org/10.1007/s10865-004-0006-9",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "salimpoor",
+      "number": 34,
+      "title": "Salimpoor et al. (2011) · Dopamine release during musical pleasure",
+      "url": "https://www.nature.com/articles/nn.2726",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "erkkila",
+      "number": 35,
+      "title": "Erkkilä et al. (2011) · Individual music therapy for depression",
+      "url": "https://doi.org/10.1192/bjp.bp.110.085431",
+      "note": "Original peer-reviewed publication."
+    },
+    {
+      "id": "fancourt",
+      "number": 36,
+      "title": "Fancourt et al. (2016) · Group drumming and mental health",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151136",
+      "note": "Original peer-reviewed publication."
     }
   ],
   "hubs": [
@@ -305,70 +382,48 @@
   ],
   "studies": [
     {
-      "id": "hole2015",
-      "short": "Hole et al. · 2015",
-      "journal": "The Lancet",
-      "title": "Music as an aid for postoperative recovery in adults",
-      "sampleSize": null,
-      "sample": "73 randomised trials · trial sizes 20–458",
-      "design": "Systematic review & meta-analysis",
-      "blinding": "review",
-      "maskedRoles": "Masking varied across trials; awake listeners generally knew their condition.",
-      "categories": [
-        "clinical",
-        "psychology"
-      ],
-      "headline": "Recovery across 73 trials.",
-      "result": "Pooled results favoured music for pain, anxiety and analgesic use. Length of stay did not differ.",
-      "limitation": "Substantial clinical and statistical heterogeneity. Pooled standardised effects are not percentage improvements or evidence of a molecular mechanism.",
-      "reference": "hole",
+      "id": "simcock2008",
+      "short": "Simcock et al. · 2008",
+      "journal": "Journal of Knee Surgery",
+      "title": "Intraoperative music reduces perceived pain after total knee arthroplasty",
+      "sampleSize": 30,
+      "sample": "30 patients · 15 per group",
+      "design": "Double-blind randomised placebo-controlled trial",
+      "blinding": "double",
+      "maskedRoles": "Patients, surgeons, anaesthetists, operating-room staff, outcome collectors and data analysts were masked. Sedation preceded headphone placement; 60% later correctly recalled whether they heard music.",
+      "headline": "Less pain after knee surgery.",
+      "result": "Patients who heard their chosen music during surgery reported less pain three hours afterwards than the control group.",
+      "limitation": "Small trial alongside standard pain management. Some patients became aware of the music despite masking. At 24 hours, pain scores were 2.41 versus 4.03.",
+      "reference": "simcock",
       "metrics": [
         {
-          "kind": "estimate",
-          "label": "Pain",
-          "value": -0.77,
-          "ci": [
-            -0.99,
-            -0.56
+          "kind": "bars",
+          "label": "Pain at three hours",
+          "headline": "62% lower pain scores",
+          "caption": "Music compared with the control group.",
+          "unit": " / 10",
+          "values": [
+            {
+              "label": "Music",
+              "value": 1.47
+            },
+            {
+              "label": "Control",
+              "value": 3.87
+            }
           ],
-          "unit": "SMD",
-          "note": "45 trials · negative values favour music · 95% CI."
-        },
-        {
-          "kind": "estimate",
-          "label": "Anxiety",
-          "value": -0.68,
-          "ci": [
-            -0.95,
-            -0.41
-          ],
-          "unit": "SMD",
-          "note": "43 trials · negative values favour music · 95% CI."
-        },
-        {
-          "kind": "estimate",
-          "label": "Analgesic use",
-          "value": -0.37,
-          "ci": [
-            -0.54,
-            -0.2
-          ],
-          "unit": "SMD",
-          "note": "34 trials · negative values favour music · 95% CI."
-        },
-        {
-          "kind": "estimate",
-          "label": "Length of stay",
-          "value": -0.11,
-          "ci": [
-            -0.35,
-            0.12
-          ],
-          "unit": "SMD",
-          "note": "7 trials · interval crosses zero; no clear difference."
+          "note": "Mean pain scores on a visual analogue scale.",
+          "sourceLocation": "Original paper, Methods pp. 276–277; Results and Figure 3; masking limitation p. 278.",
+          "calculation": "(3.87 − 1.47) ÷ 3.87 × 100 = 62.0%.",
+          "test": "p = 0.01; SD 1.39 and 3.44 respectively.",
+          "percent": 62
         }
       ],
-      "repositoryId": null,
+      "repositoryId": "pmid-18979928",
+      "duration": "During surgery",
+      "categories": [
+        "clinical"
+      ],
       "featured": true
     },
     {
@@ -385,24 +440,94 @@
         "clinical",
         "psychology"
       ],
-      "headline": "Choice in a difficult moment.",
-      "result": "Patient-directed music produced lower anxiety scores than usual care in adjusted analyses. The anxiety advantage over noise-abating headphones was not established.",
+      "headline": "Less anxiety in intensive care.",
+      "result": "Patients chose music with help from a music therapist. Anxiety was lower than with usual care; the advantage over noise-reducing headphones was not established.",
       "limitation": "ICU patients and missing daily assessments limit generalisation. Music was tailored with a music therapist; this was not AI or gene-directed selection.",
       "reference": "chlan",
       "metrics": [
         {
-          "kind": "estimate",
-          "label": "Anxiety vs usual care",
-          "value": -19.5,
-          "ci": [
-            -32.2,
-            -6.8
+          "kind": "bars",
+          "label": "Anxiety on day five",
+          "headline": "37% lower anxiety",
+          "caption": "Music compared with usual care in the authors’ model.",
+          "unit": " / 100",
+          "values": [
+            {
+              "label": "Music",
+              "value": 33
+            },
+            {
+              "label": "Usual care",
+              "value": 52
+            }
           ],
-          "unit": "mm VAS-A",
-          "note": "Adjusted model including sedation frequency · 0–100 mm scale · p = 0.003."
+          "note": "Estimated scores for an average patient; the published relative difference is 36.5%.",
+          "sourceLocation": "Table 3 and Results, day-five illustration",
+          "calculation": "(52 − 33) ÷ 52 × 100 = 36.5%, rounded to 37%.",
+          "test": "Adjusted anxiety comparison p = 0.003.",
+          "percent": 37
+        },
+        {
+          "kind": "finding",
+          "label": "Sedation",
+          "headline": "38% fewer doses",
+          "caption": "The authors’ day-five model also estimated fewer sedative doses.",
+          "unit": "",
+          "values": [],
+          "note": "",
+          "sourceLocation": "Results, day-five illustration",
+          "calculation": "",
+          "test": "",
+          "percent": 38
         }
       ],
       "repositoryId": null,
+      "featured": true,
+      "duration": "Up to 30 days"
+    },
+    {
+      "id": "erkkila2011",
+      "short": "Erkkilä et al. · 2011",
+      "journal": "British Journal of Psychiatry",
+      "title": "Individual music therapy for depression: randomised controlled trial",
+      "sampleSize": 79,
+      "sample": "79 adults · ages 18–50",
+      "design": "Single-blind randomised controlled trial",
+      "blinding": "single",
+      "maskedRoles": "Clinical assessor masked to allocation; participants and therapists knew the treatment. Masking was broken for some assessments, as reported in the paper.",
+      "headline": "Making music as part of depression care.",
+      "result": "Adding individual music therapy to standard care increased the proportion of people whose depression score fell by at least half after three months.",
+      "limitation": "This was therapy with a trained professional. The response-rate difference was no longer significant at six months.",
+      "reference": "erkkila",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "Depression response at three months",
+          "headline": "45% responded",
+          "caption": "Compared with 22% receiving standard care alone.",
+          "unit": "%",
+          "values": [
+            {
+              "label": "Music therapy + care",
+              "value": 45
+            },
+            {
+              "label": "Standard care",
+              "value": 22
+            }
+          ],
+          "note": "Response means at least a 50% drop in depression symptoms.",
+          "sourceLocation": "Table 3, intention-to-treat results",
+          "calculation": "15/33 = 45.5%; 10/46 = 21.7%. Published rounded rates: 45% and 22%.",
+          "test": "p = 0.03; missing assessments counted as no response.",
+          "percent": 45
+        }
+      ],
+      "repositoryId": null,
+      "duration": "20 sessions over three months",
+      "categories": [
+        "mental-health"
+      ],
       "featured": true
     },
     {
@@ -412,75 +537,195 @@
       "title": "Therapeutic suggestions with music during general anaesthesia",
       "sampleSize": 385,
       "sample": "385 analysed · 400 recruited",
-      "design": "Multicentre randomised trial",
+      "design": "Double-blind multicentre randomised trial",
       "blinding": "double",
       "maskedRoles": "Patients, anaesthesia/surgical teams and postoperative assessment staff were masked to tape allocation.",
       "categories": [
         "clinical",
         "message"
       ],
-      "headline": "Words and music during surgery.",
-      "result": "Patients receiving positive spoken suggestions with background music required less opioid medication after surgery than the blank-tape group.",
+      "headline": "Less pain medication after surgery.",
+      "result": "Patients heard music and supportive spoken suggestions while under general anaesthesia. They used less opioid medication during the next day.",
       "limitation": "A combined intervention under general anaesthesia. The study cannot separate music from suggestions and does not test song lyrics or SLC6A4.",
       "reference": "nowak",
       "metrics": [
         {
           "kind": "bars",
-          "label": "24-hour opioid dose",
-          "unit": "mg morphine equivalents",
+          "label": "Opioids in the first 24 hours",
+          "headline": "25% less opioid medication",
+          "caption": "Music with spoken suggestions compared with a blank recording.",
+          "unit": "mg",
           "values": [
             {
               "label": "Music + suggestions",
               "value": 4
             },
             {
-              "label": "Blank tape",
+              "label": "Blank recording",
               "value": 5.3
             }
           ],
-          "note": "Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred."
+          "note": "Median morphine-equivalent doses; music and speech were tested together.",
+          "sourceLocation": "Results, primary outcome",
+          "calculation": "(5.3 − 4.0) ÷ 5.3 × 100 = 24.5%, rounded to 25%.",
+          "test": "p = 0.002; IQR 0–8 versus 2–12 mg.",
+          "percent": 25
         }
       ],
       "repositoryId": null,
+      "featured": true,
+      "duration": "During surgery"
+    },
+    {
+      "id": "brandes2009",
+      "short": "Brandes et al. · 2009",
+      "journal": "Annals of the New York Academy of Sciences",
+      "title": "Music programs designed to remedy burnout symptoms show significant effects after five weeks",
+      "sampleSize": 150,
+      "sample": "150 adults · four study groups",
+      "design": "Double-blind RCT, as reported",
+      "blinding": "double",
+      "maskedRoles": "The authors describe double-blinding of the music-programme study. Waiting-list participants necessarily knew they received no listening programme; the short report does not fully specify masked roles.",
+      "headline": "Music programmes for burnout.",
+      "result": "Two specially designed listening programmes reduced burnout symptoms after five weeks. Nature-sound and waiting-list groups provided comparisons.",
+      "limitation": "A brief trial report with programme-related commercial interests disclosed by the authors. No reliable percentage reduction is supplied here.",
+      "reference": "brandes",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Burnout symptoms",
+          "headline": "Fewer symptoms",
+          "caption": "Both designed music programmes improved burnout scores.",
+          "unit": "",
+          "values": [],
+          "note": "Two programmes, nature sounds and a waiting list were compared.",
+          "sourceLocation": "Abstract and Results, pp. 422–425",
+          "calculation": "",
+          "test": ""
+        }
+      ],
+      "repositoryId": "pmid-19673817",
+      "duration": "Five weeks",
+      "categories": [
+        "mental-health"
+      ],
       "featured": true
     },
     {
-      "id": "ferreri2019",
-      "short": "Ferreri et al. · 2019",
-      "journal": "PNAS",
-      "title": "Dopamine modulates the reward experiences elicited by music",
-      "sampleSize": 27,
-      "sample": "27 analysed · chills analysis in 16 responders",
-      "design": "Randomised crossover drug experiment",
-      "blinding": "double",
-      "maskedRoles": "Drug capsules were double-blind; participants heard music in every session.",
-      "categories": [
-        "reward",
-        "movement"
+      "id": "han2010",
+      "short": "Han et al. · 2010",
+      "journal": "Journal of Clinical Nursing",
+      "title": "Effects of music intervention on physiological stress response and anxiety level of mechanically ventilated patients in China",
+      "sampleSize": 137,
+      "sample": "137 patients · three groups",
+      "design": "Randomised controlled trial",
+      "blinding": "not-established",
+      "maskedRoles": "Random allocation to music, headphones or usual care. Masking is not established by the reviewed abstract.",
+      "headline": "A calmer body during intensive care.",
+      "result": "Music reduced heart rate, breathing rate, blood pressure and anxiety. Anxiety also fell with headphones alone.",
+      "limitation": "Oxygen saturation did not change significantly. Exact group means are not available in the reviewed abstract, so no percentage is calculated.",
+      "reference": "han",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Heart rate & breathing",
+          "headline": "Slower heart rate",
+          "caption": "Heart and breathing rates fell during music listening.",
+          "unit": "",
+          "values": [],
+          "note": "The control group showed increases over the same session.",
+          "sourceLocation": "Abstract, Results",
+          "calculation": "",
+          "test": "Between-group change tests: heart rate p < 0.001; respiratory rate p < 0.001."
+        }
       ],
-      "headline": "A causal role for dopamine.",
-      "result": "Levodopa increased, and risperidone reduced, music-related pleasure and motivation relative to the placebo pattern.",
-      "limitation": "The intervention manipulates dopaminergic signalling. Risperidone is not specific to DRD2 alone; the study measures no gene-expression change.",
-      "reference": "ferreri",
+      "repositoryId": "pmid-20492042",
+      "duration": "One listening session",
+      "categories": [
+        "physiology"
+      ],
+      "featured": true
+    },
+    {
+      "id": "koelsch2011",
+      "short": "Koelsch et al. · 2011",
+      "journal": "Frontiers in Psychology",
+      "title": "Effects of music listening on cortisol levels and propofol consumption during spinal anesthesia",
+      "sampleSize": 50,
+      "sample": "50 randomised · 40 analysed",
+      "design": "Double-blind RCT, as reported",
+      "blinding": "double",
+      "maskedRoles": "Experimenters used identical players and did not know the stimulus. Participants were not told whether their stimulus was experimental or control; the sounds remained audibly different.",
+      "headline": "Music and the surgical stress response.",
+      "result": "Patients hearing instrumental music during hip surgery used less sedative and had lower cortisol during surgery than those hearing a non-musical sound.",
+      "limitation": "Ten randomised patients were excluded for timing deviations. The stronger sedative comparison adjusted for depth of sedation; cortisol did not differ after surgery.",
+      "reference": "koelsch2011",
       "metrics": [
         {
           "kind": "bars",
-          "label": "Time experiencing chills",
-          "unit": "% vs placebo",
+          "label": "Propofol use",
+          "headline": "16% less sedative",
+          "caption": "Music compared with the sound-control group.",
+          "unit": "mg/kg/h",
           "values": [
             {
-              "label": "Levodopa",
-              "value": 65
+              "label": "Music",
+              "value": 2.22
             },
             {
-              "label": "Risperidone",
-              "value": -43
+              "label": "Control",
+              "value": 2.65
             }
           ],
-          "note": "Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration."
+          "note": "Mean propofol dose per body weight and hour.",
+          "sourceLocation": "Table 1B; Results, Propofol",
+          "calculation": "(2.65 − 2.22) ÷ 2.65 × 100 = 16.2%.",
+          "test": "Sedation-adjusted comparison p < 0.01; dose-alone test was one-tailed.",
+          "percent": 16
+        }
+      ],
+      "repositoryId": "pmid-21716581",
+      "duration": "Before and during surgery",
+      "categories": [
+        "physiology"
+      ],
+      "featured": true
+    },
+    {
+      "id": "fancourt2016",
+      "short": "Fancourt et al. · 2016",
+      "journal": "PLOS ONE",
+      "title": "Effects of group drumming interventions on anxiety, depression, social resilience and inflammatory immune response among mental health service users",
+      "sampleSize": 59,
+      "sample": "59 enrolled · 45 completed",
+      "design": "Controlled study · not randomised",
+      "blinding": "not-established",
+      "maskedRoles": "Groups were recruited by location, not randomly assigned. Participants knew their activity. This is not a blinded RCT.",
+      "headline": "Drumming together and mental health.",
+      "result": "A weekly group-drumming programme was associated with lower depression and anxiety scores and stronger social resilience.",
+      "limitation": "The groups differed in depression at baseline. The 38% is change within the drumming group, not a randomised treatment effect.",
+      "reference": "fancourt",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Depression symptoms",
+          "headline": "38% lower depression scores",
+          "caption": "Change from the drumming group’s own starting scores.",
+          "unit": "",
+          "values": [],
+          "note": "Anxiety scores also fell by 20%.",
+          "sourceLocation": "Results, Psychological results; Figure 2",
+          "calculation": "Authors’ reported relative change from baseline after ten weeks.",
+          "test": "Baseline-adjusted between-group change in depression p < 0.05.",
+          "percent": 38
         }
       ],
       "repositoryId": null,
+      "duration": "Ten weeks",
+      "categories": [
+        "mental-health",
+        "connection"
+      ],
       "featured": true
     },
     {
@@ -490,42 +735,140 @@
       "title": "Music listening enhances cognitive recovery and mood after stroke",
       "sampleSize": 60,
       "sample": "60 randomised · 54 completed six-month follow-up",
-      "design": "Three-arm randomised trial",
+      "design": "Single-blind randomised controlled trial",
       "blinding": "single",
       "maskedRoles": "Neuropsychological assessors were masked to allocation. Patients and music therapists knew the listening assignment.",
       "categories": [
         "memory",
         "clinical"
       ],
-      "headline": "Music and cognitive recovery.",
-      "result": "Daily music listening supported greater recovery in verbal memory and focused attention than audio books or usual care; mood also differed.",
+      "headline": "Music and memory after stroke.",
+      "result": "Patients listened to favourite music for at least an hour a day. Memory and attention recovered more than in comparison groups.",
       "limitation": "A stroke-rehabilitation setting with repeated listening and standard care. No NMDA receptor or gene-expression assay.",
       "reference": "sarkamo",
-      "metrics": [],
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Memory & attention",
+          "headline": "Better recall",
+          "caption": "Daily music supported recovery of verbal memory and focused attention.",
+          "unit": "",
+          "values": [],
+          "note": "Music was compared with audiobooks and usual rehabilitation.",
+          "sourceLocation": "Results, Cognitive recovery; Figure 1",
+          "calculation": "",
+          "test": ""
+        }
+      ],
       "repositoryId": null,
-      "featured": false
+      "featured": false,
+      "duration": "Two months of listening"
     },
     {
-      "id": "nilsson2009",
-      "short": "Nilsson · 2009",
-      "journal": "Journal of Clinical Nursing",
-      "title": "Soothing music and oxytocin after open-heart surgery",
-      "sampleSize": 40,
-      "sample": "40 patients · 20 per arm",
-      "design": "Randomised controlled trial",
-      "blinding": "unclear",
-      "maskedRoles": "Masking is not established in the reviewed abstract; music was audible to participants.",
-      "categories": [
-        "connection",
-        "hormones"
+      "id": "nilsson2001",
+      "short": "Nilsson et al. · 2001",
+      "journal": "Acta Anaesthesiologica Scandinavica",
+      "title": "Improved recovery after music and therapeutic suggestions during general anaesthesia: a double-blind randomised controlled trial",
+      "sampleSize": 90,
+      "sample": "90 patients · three groups",
+      "design": "Double-blind RCT, as reported",
+      "blinding": "double",
+      "maskedRoles": "Music, music plus suggestions and operating-room sound were delivered during general anaesthesia. The abstract reports double-blinding without specifying all masked staff.",
+      "headline": "Less fatigue during recovery.",
+      "result": "Music groups reported less fatigue at hospital discharge. Music alone also improved perceived pain relief and earlier mobilisation.",
+      "limitation": "Music with suggestions reduced rescue analgesic use on the surgery day. Nausea, bowel function and length of stay did not differ.",
+      "reference": "nilsson2001",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Postoperative recovery",
+          "headline": "Less fatigue",
+          "caption": "Both music groups reported less fatigue at discharge.",
+          "unit": "",
+          "values": [],
+          "note": "Music alone and music with spoken suggestions were studied separately.",
+          "sourceLocation": "Abstract, Results",
+          "calculation": "",
+          "test": ""
+        }
       ],
-      "headline": "An oxytocin signal after surgery.",
-      "result": "The music arm showed an oxytocin increase during recovery. Baseline oxytocin differed between groups, and post-intervention levels did not differ significantly.",
-      "limitation": "Small trial with baseline imbalance. Serum oxytocin is not a measurement of OXTR transcription or felt connection.",
-      "reference": "nilsson",
-      "metrics": [],
-      "repositoryId": "pmid-19583647",
-      "featured": false
+      "repositoryId": "pmid-11472279",
+      "duration": "During surgery",
+      "categories": [
+        "clinical"
+      ],
+      "featured": true
+    },
+    {
+      "id": "nilsson2005",
+      "short": "Nilsson et al. · 2005",
+      "journal": "European Journal of Anaesthesiology",
+      "title": "Stress reduction and analgesia in patients exposed to calming music postoperatively: a randomized controlled trial",
+      "sampleSize": 75,
+      "sample": "75 patients · three groups",
+      "design": "Randomised controlled trial",
+      "blinding": "not-established",
+      "maskedRoles": "Intraoperative music, postoperative music and control conditions were compared. Complete masking roles are not established from the reviewed abstract.",
+      "headline": "Music after surgery and cortisol.",
+      "result": "Postoperative music was associated with a greater fall in cortisol, less pain and less morphine use than the control condition.",
+      "limitation": "Cortisol naturally changes during recovery. This measured a hormone, not changes to the NR3C1 gene or the epigenome.",
+      "reference": "nilsson2005",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Stress hormone response",
+          "headline": "A larger cortisol fall",
+          "caption": "The postoperative music group showed a greater decline over two hours.",
+          "unit": "",
+          "values": [],
+          "note": "The result depends on when music and blood sampling occurred.",
+          "sourceLocation": "Abstract, Results",
+          "calculation": "",
+          "test": ""
+        }
+      ],
+      "repositoryId": "src-badc7276ec5f",
+      "duration": "Postoperative recovery",
+      "categories": [
+        "physiology"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vickhoff2013",
+      "short": "Vickhoff et al. · 2013",
+      "journal": "Frontiers in Psychology",
+      "title": "Music structure determines heart rate variability of singers",
+      "sampleSize": 20,
+      "sample": "15 in group study · 11 usable recordings; 5 in follow-up",
+      "design": "Experimental physiology study",
+      "blinding": "not-established",
+      "maskedRoles": "The same singers completed humming, hymn, mantra and baseline conditions. No participant blinding; not a randomised clinical trial.",
+      "headline": "Singing links breath and heartbeat.",
+      "result": "Song phrases shaped breathing and the rise and fall of heart rate. Singing together produced more shared heart-rate patterns.",
+      "limitation": "Small mechanistic study. More regular heart-rate variation is not a percentage improvement in health.",
+      "reference": "vickhoff",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Heart-rate variability",
+          "headline": "Breath and heart align",
+          "caption": "Regular phrases organised breathing and heart-rate variation.",
+          "unit": "",
+          "values": [],
+          "note": "The mantra used one breathing cycle every ten seconds.",
+          "sourceLocation": "Group-study results and Figures 2–4",
+          "calculation": "",
+          "test": ""
+        }
+      ],
+      "repositoryId": "pmid-23847555",
+      "duration": "Short singing tasks",
+      "categories": [
+        "physiology",
+        "movement"
+      ],
+      "featured": true
     },
     {
       "id": "ooishi2017",
@@ -542,145 +885,178 @@
         "hormones",
         "movement"
       ],
-      "headline": "Tempo, hormones and the body.",
-      "result": "Slow music was followed by higher salivary oxytocin; fast music by lower salivary cortisol. Oxytocin changes did not correlate with self-reported emotion.",
+      "headline": "Tempo and the body’s signals.",
+      "result": "Slow music raised salivary oxytocin and lowered heart rate. Fast music lowered cortisol. Different musical features produced different responses.",
       "limitation": "A small male-only sample with short-term peripheral assays. Receptor transcription and DNA binding were not measured.",
       "reference": "ooishi",
-      "metrics": [],
-      "repositoryId": "pmid-29211795",
-      "featured": false
-    },
-    {
-      "id": "kanduri2015",
-      "short": "Kanduri et al. · 2015",
-      "journal": "PeerJ",
-      "title": "The effect of listening to music on human transcriptome",
-      "sampleSize": 48,
-      "sample": "48 music listeners · 15 also completed a control session",
-      "design": "Controlled pre–post transcriptome study",
-      "blinding": "open",
-      "maskedRoles": "No randomised, blinded music allocation.",
-      "categories": [
-        "transcription",
-        "memory"
-      ],
-      "headline": "Listening at the level of RNA.",
-      "result": "Blood transcription profiles changed after 20 minutes of classical music, with prominent findings in musically experienced participants. Enriched functions included dopamine signalling and synaptic processes.",
-      "limitation": "Exploratory peripheral-blood associations. The control group overlaps the listening sample; 48 + 15 is not 63 independent people. No direct binding or methylation assay.",
-      "reference": "kanduri",
-      "metrics": [],
-      "repositoryId": null,
-      "featured": true
-    },
-    {
-      "id": "bittman2005",
-      "short": "Bittman et al. · 2005",
-      "journal": "Medical Science Monitor",
-      "title": "Recreational music-making and stress-related gene expression",
-      "sampleSize": 32,
-      "sample": "32 randomly assigned participants",
-      "design": "Randomised exploratory laboratory study",
-      "blinding": "unclear",
-      "maskedRoles": "Blinding is not established in the reviewed abstract.",
-      "categories": [
-        "transcription",
-        "inflammation"
-      ],
-      "headline": "Music-making and immune RNA.",
-      "result": "An exploratory individualised analysis identified reversal of stress-associated expression patterns in more markers after music-making than after rest or continued stress.",
-      "limitation": "Counts describe markers meeting the study’s reversal criterion, not people recovered or percentage reductions in inflammation. Multiple-testing and small-sample limits apply. No DNA methylation was measured.",
-      "reference": "bittman",
       "metrics": [
         {
           "kind": "bars",
-          "label": "Markers showing reversal",
-          "unit": "of 45 markers",
+          "label": "Oxytocin after slow music",
+          "headline": "24% higher oxytocin",
+          "caption": "Average saliva level after slow music, compared with before.",
+          "unit": "pg/ml",
           "values": [
             {
-              "label": "Music-making",
-              "value": 19
+              "label": "Before",
+              "value": 6.101
             },
             {
-              "label": "Rest",
-              "value": 6
-            },
-            {
-              "label": "Continued stress",
-              "value": 0
+              "label": "After",
+              "value": 7.582
             }
           ],
-          "note": "Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results."
+          "note": "23 men in the oxytocin analysis. This does not measure felt connection or OXTR expression.",
+          "sourceLocation": "Supplementary S1 File, https://doi.org/10.1371/journal.pone.0189075.s005; Results exclusions.",
+          "calculation": "(7.582173913 − 6.100869565) ÷ 6.100869565 × 100 = 24.28%. Mean concentrations, not mean individual percentages.",
+          "test": "Slow-music pre/post comparison p < 0.01.",
+          "percent": 24
+        },
+        {
+          "kind": "bars",
+          "label": "Cortisol after fast music",
+          "headline": "18% lower cortisol",
+          "caption": "Mean saliva concentration fell after fast-tempo music.",
+          "unit": "pg/ml",
+          "values": [
+            {
+              "label": "Before",
+              "value": 996.288
+            },
+            {
+              "label": "After",
+              "value": 816.9088
+            }
+          ],
+          "note": "25 men; pre/post comparison, without a silent control.",
+          "sourceLocation": "Supplementary S1 File",
+          "calculation": "(996.288 − 816.9088) ÷ 996.288 × 100 = 18.00%.",
+          "test": "",
+          "percent": 18
         }
       ],
-      "repositoryId": "pmid-15668624",
+      "repositoryId": "pmid-29211795",
+      "featured": false,
+      "duration": "20 minutes per condition"
+    },
+    {
+      "id": "kreutz2004",
+      "short": "Kreutz et al. · 2004",
+      "journal": "Journal of Behavioral Medicine",
+      "title": "Effects of choir singing or listening on secretory immunoglobulin A, cortisol, and emotional state",
+      "sampleSize": 31,
+      "sample": "31 choir members",
+      "design": "Within-person experimental study",
+      "blinding": "not-established",
+      "maskedRoles": "Singers completed singing and listening sessions one week apart. Participants knew the condition; not a blinded randomised trial.",
+      "headline": "Singing, mood and an immune marker.",
+      "result": "After choir singing, positive mood and a saliva-based immune marker increased. Listening produced a different pattern.",
+      "limitation": "The marker is the ratio of secretory IgA to albumin. It does not measure infection resistance or a 44% improvement in immunity.",
+      "reference": "kreutz",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "Salivary immune marker",
+          "headline": "44% higher marker level",
+          "caption": "After singing, compared with the same singers before.",
+          "unit": "ratio",
+          "values": [
+            {
+              "label": "Before singing",
+              "value": 3.66
+            },
+            {
+              "label": "After singing",
+              "value": 5.28
+            }
+          ],
+          "note": "Secretory IgA / albumin; listening change was not significant.",
+          "sourceLocation": "Table II, p. 629",
+          "calculation": "(5.28 − 3.66) ÷ 3.66 × 100 = 44.3%.",
+          "test": "Condition × time p < 0.05; singing pre/post p < 0.005.",
+          "percent": 44
+        }
+      ],
+      "repositoryId": "pmid-15669447",
+      "duration": "60-minute sessions",
+      "categories": [
+        "physiology",
+        "immunity"
+      ],
       "featured": true
     },
     {
-      "id": "koelsch2016",
-      "short": "Koelsch et al. · 2016",
-      "journal": "Scientific Reports",
-      "title": "Acute stress, hormones, cytokines and music-evoked positive mood",
-      "sampleSize": 143,
-      "sample": "143 adults · 71 music / 72 control",
-      "design": "Randomised laboratory stress experiment",
-      "blinding": "reported-double",
-      "maskedRoles": "Reported double-blind: experimenters were masked to the stimulus; participants were not told their group label, although music and the control sound were perceptibly different.",
-      "categories": [
-        "inflammation",
-        "hormones",
-        "psychology"
+      "id": "salimpoor2011",
+      "short": "Salimpoor et al. · 2011",
+      "journal": "Nature Neuroscience",
+      "title": "Anatomically distinct dopamine release during anticipation and experience of peak emotion to music",
+      "sampleSize": 8,
+      "sample": "8 selected listeners in PET experiment",
+      "design": "PET & functional brain-imaging experiment",
+      "blinding": "not-established",
+      "maskedRoles": "Within-person comparison of pleasurable and neutral music. Listeners knew the music; not a blinded treatment trial.",
+      "headline": "Why a favourite song gives you chills.",
+      "result": "Brain imaging detected dopamine release during intensely pleasurable music. Anticipation and peak pleasure involved different parts of the reward system.",
+      "limitation": "A small, selected sample with strong musical chills. PET tracer-binding changes are not a direct percentage measure of dopamine concentration.",
+      "reference": "salimpoor",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Brain reward response",
+          "headline": "Dopamine release",
+          "caption": "Pleasurable music engaged the brain’s reward system.",
+          "unit": "",
+          "values": [],
+          "note": "The effect was detected through PET tracer displacement.",
+          "sourceLocation": "Results; Figure 2",
+          "calculation": "",
+          "test": ""
+        }
       ],
-      "headline": "Mood and biology can diverge.",
-      "result": "Music improved mood and was associated with a stronger cortisol response. IL-6 changed after the stressor, but its recovery did not differ between auditory groups.",
-      "limitation": "IL-6 time × stimulus p = 0.725. Cortisol interaction p = 0.011 did not meet the paper’s p < 0.005 multiplicity threshold. No transcription assay.",
-      "reference": "koelsch",
-      "metrics": [],
-      "repositoryId": null,
-      "featured": false
+      "repositoryId": "pmid-21217764",
+      "duration": "Laboratory listening",
+      "categories": [
+        "brain",
+        "reward"
+      ],
+      "featured": true
     },
     {
-      "id": "conrad2007",
-      "short": "Conrad et al. · 2007",
-      "journal": "Critical Care Medicine",
-      "title": "Overture for growth hormone: requiem for interleukin-6?",
-      "sampleSize": 10,
-      "sample": "10 critically ill patients",
-      "design": "Small randomised pilot",
-      "blinding": "unclear",
-      "maskedRoles": "Masking is not established in the reviewed abstract.",
+      "id": "ferreri2019",
+      "short": "Ferreri et al. · 2019",
+      "journal": "PNAS",
+      "title": "Dopamine modulates the reward experiences elicited by music",
+      "sampleSize": 27,
+      "sample": "27 analysed · chills analysis in 16 responders",
+      "design": "Double-blind randomised drug crossover",
+      "blinding": "double",
+      "maskedRoles": "Drug capsules were double-blind; participants heard music in every session.",
       "categories": [
-        "inflammation",
-        "hormones"
+        "reward",
+        "movement"
       ],
-      "headline": "An early immune signal.",
-      "result": "The pilot reported lower plasma IL-6 and epinephrine, alongside increased growth hormone, during a music intervention.",
-      "limitation": "Ten patients provide exploratory evidence. Circulating cytokine protein cannot establish IL6 transcription or a general anti-inflammatory effect.",
-      "reference": "conrad",
-      "metrics": [],
+      "headline": "Dopamine changes musical pleasure.",
+      "result": "Changing dopamine signalling changed how pleasurable people found music. This supports a causal role for dopamine in musical reward.",
+      "limitation": "The intervention manipulates dopaminergic signalling. Risperidone is not specific to DRD2 alone; the study measures no gene-expression change.",
+      "reference": "ferreri",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Time experiencing chills",
+          "headline": "65% more time with chills",
+          "caption": "Levodopa compared with placebo in listeners who experienced chills.",
+          "unit": "",
+          "values": [],
+          "note": "Blocking dopamine signalling reduced time with chills by 43%.",
+          "sourceLocation": "Figure 1 and Results",
+          "calculation": "Reported percentage changes, not a measure of dopamine concentration.",
+          "test": "Drug contrast p < 0.019; chills subgroup n = 16.",
+          "percent": 65
+        }
+      ],
       "repositoryId": null,
-      "featured": false
-    },
-    {
-      "id": "xu2009",
-      "short": "Xu et al. · 2009",
-      "journal": "Behavioural Brain Research",
-      "title": "Early music enrichment, learning and NR2B in rat auditory cortex",
-      "sampleSize": null,
-      "sample": "Rats · group sizes not verified from the abstract",
-      "design": "Developmental animal experiment",
-      "blinding": "preclinical",
-      "maskedRoles": "Randomisation and masking not established in the reviewed abstract.",
-      "categories": [
-        "memory",
-        "preclinical"
-      ],
-      "headline": "An NMDA receptor connection.",
-      "result": "Music enrichment beginning on postnatal day 14 improved auditory learning and increased NR2B protein in auditory cortex. Later start times did not alter NR2B expression.",
-      "limitation": "Preclinical, developmental and region-specific. Protein expression is distinct from RNA transcription; the study does not establish an adult human effect.",
-      "reference": "xu",
-      "metrics": [],
-      "repositoryId": "pmid-18706452",
-      "featured": false
+      "featured": true,
+      "duration": "Three drug / placebo sessions"
     },
     {
       "id": "kakar2023",
@@ -696,13 +1072,181 @@
         "clinical",
         "psychology"
       ],
-      "headline": "A contrasting ICU result.",
-      "result": "This trial found no significant reduction in anxiety with the tested music intervention.",
+      "headline": "When music does not help.",
+      "result": "A later ICU trial did not find a significant anxiety reduction. Music studies do not all reach the same result.",
       "limitation": "Differences in baseline anxiety, timing, setting and intervention can affect results. This null finding belongs alongside positive trials.",
       "reference": "kakar",
-      "metrics": [],
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Anxiety in intensive care",
+          "headline": "No clear difference",
+          "caption": "This trial found no significant anxiety benefit from the music intervention.",
+          "unit": "",
+          "values": [],
+          "note": "A reminder that effects depend on the people, setting and delivery.",
+          "sourceLocation": "Abstract, primary outcome",
+          "calculation": "",
+          "test": ""
+        }
+      ],
+      "repositoryId": null,
+      "featured": false,
+      "duration": "ICU intervention"
+    },
+    {
+      "id": "kanduri2015",
+      "short": "Kanduri et al. · 2015",
+      "journal": "PeerJ",
+      "title": "The effect of listening to music on human transcriptome",
+      "sampleSize": 48,
+      "sample": "48 music listeners · 15 also completed a control session",
+      "design": "Controlled pre–post transcriptome study",
+      "blinding": "open",
+      "maskedRoles": "No randomised, blinded music allocation.",
+      "categories": [
+        "transcription"
+      ],
+      "headline": "Listening and gene expression.",
+      "result": "A small study measured blood RNA before and after a Mozart concerto. Changes were associated with musical experience and aptitude.",
+      "limitation": "Exploratory peripheral-blood associations. The control group overlaps the listening sample; 48 + 15 is not 63 independent people. No direct binding or methylation assay.",
+      "reference": "kanduri",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "Blood-cell gene activity",
+          "headline": "Expression changed",
+          "caption": "Some gene-expression patterns shifted after listening in musically experienced participants.",
+          "unit": "",
+          "values": [],
+          "note": "Blood RNA was measured; DNA methylation and brain tissue were not.",
+          "sourceLocation": "Results, musically experienced subgroups",
+          "calculation": "",
+          "test": ""
+        }
+      ],
+      "repositoryId": null,
+      "featured": true,
+      "duration": "20 minutes"
+    },
+    {
+      "id": "bittman2005",
+      "short": "Bittman et al. · 2005",
+      "journal": "Medical Science Monitor",
+      "title": "Recreational music-making and stress-related gene expression",
+      "sampleSize": 32,
+      "sample": "32 randomly assigned participants",
+      "design": "Randomised exploratory laboratory study",
+      "blinding": "unclear",
+      "maskedRoles": "Blinding is not established in the reviewed abstract.",
+      "categories": [
+        "transcription"
+      ],
+      "headline": "Making music and stress-related genes.",
+      "result": "After a laboratory stress task, recreational music-making was linked to reversal of more measured RNA responses than rest or continued stress.",
+      "limitation": "Counts describe markers meeting the study’s reversal criterion, not people recovered or percentage reductions in inflammation. Multiple-testing and small-sample limits apply. No DNA methylation was measured.",
+      "reference": "bittman",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "RNA markers after stress",
+          "headline": "19 of 45 markers",
+          "caption": "Met the study’s stress-reversal criterion after music-making.",
+          "unit": "markers",
+          "values": [
+            {
+              "label": "Music-making",
+              "value": 19
+            },
+            {
+              "label": "Rest",
+              "value": 6
+            },
+            {
+              "label": "Continued stress",
+              "value": 0
+            }
+          ],
+          "note": "These are counts of RNA markers, not percentages of people who recovered.",
+          "sourceLocation": "Abstract, Results",
+          "calculation": "",
+          "test": "Exploratory Pearson-correlation criterion p = 0.05."
+        }
+      ],
+      "repositoryId": "pmid-15668624",
+      "featured": true
+    },
+    {
+      "id": "conrad2007",
+      "short": "Conrad et al. · 2007",
+      "journal": "Critical Care Medicine",
+      "title": "Overture for growth hormone: requiem for interleukin-6?",
+      "sampleSize": 10,
+      "sample": "10 critically ill patients",
+      "design": "Small randomised pilot",
+      "blinding": "unclear",
+      "maskedRoles": "Masking is not established in the reviewed abstract.",
+      "categories": [
+        "immunity"
+      ],
+      "headline": "A first look at inflammation.",
+      "result": "Researchers measured hormones and inflammatory signals during music in critically ill patients. IL-6 and some stress-related measures fell.",
+      "limitation": "Ten patients provide exploratory evidence. Circulating cytokine protein cannot establish IL6 transcription or a general anti-inflammatory effect.",
+      "reference": "conrad",
+      "metrics": [
+        {
+          "kind": "finding",
+          "label": "IL-6 protein",
+          "headline": "Lower IL-6",
+          "caption": "A very small ICU trial reported lower circulating IL-6 with music.",
+          "unit": "",
+          "values": [],
+          "note": "An exploratory protein result, not evidence of IL6 gene regulation.",
+          "sourceLocation": "Abstract, Results",
+          "calculation": "",
+          "test": ""
+        }
+      ],
       "repositoryId": null,
       "featured": false
+    }
+  ],
+  "biology": [
+    {
+      "label": "Feelings",
+      "title": "Music can change how you feel.",
+      "text": "A song can feel comforting, energising or sad. In clinical studies, chosen music has reduced anxiety for some listeners. The response depends on the person and the setting.",
+      "study": "chlan2013"
+    },
+    {
+      "label": "Memory",
+      "title": "Music can help bring memories back.",
+      "text": "Melody draws on memory and attention. After stroke, a trial found that daily listening to favourite music supported recovery of verbal memory and focused attention.",
+      "study": "sarkamo2008"
+    },
+    {
+      "label": "Reward",
+      "title": "Your brain responds to musical pleasure.",
+      "text": "The build-up to a favourite moment can feel as powerful as the moment itself. Brain imaging has linked these experiences to dopamine release in reward circuits.",
+      "study": "salimpoor2011"
+    },
+    {
+      "label": "Heart & breathing",
+      "title": "Music reaches beyond your ears.",
+      "text": "When you sing, musical phrases guide your breathing. Breathing and heart rate influence each other, helping explain why a shared rhythm can create shared patterns in the body.",
+      "study": "vickhoff2013"
+    },
+    {
+      "label": "Stress & pain",
+      "title": "What you hear can affect what you feel.",
+      "text": "Music can shift attention and the stress response. Trials have measured lower pain, less medication use and changes in cortisol, a hormone involved in stress.",
+      "study": "simcock2008"
+    },
+    {
+      "label": "Cells & immunity",
+      "title": "Researchers also look inside cells.",
+      "text": "Music studies have measured immune signals and changes in gene activity. This evidence is still developing; an immune-marker change is different from preventing illness.",
+      "study": "bittman2005"
     }
   ]
 }
