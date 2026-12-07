@@ -6,10 +6,10 @@
   "assets": {
     "Informatics/research/learning/music/index.html": "95c13af7108b002799a982ca528a3eb771f1322002644d06fbb402bac98c3b7a",
     "Informatics/research/learning/music/recommendations.css": "45030276922d88848bc7bf3ca054784655b07f2350c398850f29ce4d3ff5c9cc",
-    "Informatics/research/learning/music/recommendations.js": "0a00b4e3bf68ec6ab1071650dc507b6a61593ed0438d4de5b9fe37b0ae14240c",
-    "Informatics/research/learning/music/recommendations-flower.png": "9265619edbd83d103f4408933ecdb9a02f7a5392075200c4000fa1ec8a14cdee"
+    "Informatics/research/learning/music/recommendations.js": "0a00b4e3bf68ec6ab1071650dc507b6a61593ed0438d4de5b9fe37b0ae14240c"
   },
-  "flowerSource": "lab/assets/universal-mind-flower.png at base commit; copied without alteration",
+  "flowerSource": "Existing /lab/assets/universal-mind-flower.png, verified byte-identical on staging",
   "dataChanges": false,
-  "productionModified": false
+  "productionModified": false,
+  "sharedFlowerSha256": "9265619edbd83d103f4408933ecdb9a02f7a5392075200c4000fa1ec8a14cdee"
 }

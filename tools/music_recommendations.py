@@ -43,7 +43,7 @@ def recommendation_circle():
 <div class="recommendation-panel">
 <div class="recommendation-diagram">
 <svg class="recommendation-orbit" viewBox="0 0 1200 700" aria-hidden="true">{''.join(arcs)}</svg>
-<div class="recommendation-centre"><img src="/informatics/research/learning/music/recommendations-flower.png" width="192" height="192" alt="" loading="lazy"><h2 id="recommendation-title">How we recommend music</h2></div>
+<div class="recommendation-centre"><img src="/lab/assets/universal-mind-flower.png" width="192" height="192" alt="" loading="lazy"><h2 id="recommendation-title">How we recommend music</h2></div>
 <ol class="recommendation-nodes">{''.join(cards)}</ol>
 </div>
 </div>
