@@ -1,0 +1,102 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const out=path.join(root,'research/informatics/music-recommendations-20261208');
+const candidate=process.env.CANDIDATE==='1',mode=candidate?'candidate':'staging';
+const origin='https://staging.universalmind.tv';
+await fs.mkdir(out,{recursive:true});
+const server=await chromium.launchServer({executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',headless:true,args:['--mute-audio','--autoplay-policy=user-gesture-required']});
+assert.ok(server.process().spawnargs.includes('--mute-audio'));
+const browser=await chromium.connect(server.wsEndpoint());
+const results=[],errors=[];
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function stop(page){for(const f of page.frames())await f.evaluate(()=>document.querySelectorAll('audio,video').forEach(v=>v.pause())).catch(()=>{});}
+async function inspect(frame,width,height){
+ const section=frame.locator('#recommendations');
+ await section.evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+ await frame.locator('.recommendation-centre img').evaluate(img=>img.decode());
+ const layout=await section.evaluate(el=>{
+  const cards=[...el.querySelectorAll('.recommendation-node')];
+  const rects=cards.map(n=>n.getBoundingClientRect());
+  const nav=document.querySelector('.section-nav').getBoundingClientRect();
+  const section=el.getBoundingClientRect(),footer=el.querySelector('.recommendation-footer').getBoundingClientRect();
+  const fonts=cards.map(n=>({title:parseFloat(getComputedStyle(n.querySelector('h3')).fontSize),detail:n.querySelector('p')?parseFloat(getComputedStyle(n.querySelector('p')).fontSize):null}));
+  const overlaps=[];
+  rects.forEach((a,i)=>rects.slice(i+1).forEach((b,j)=>{if(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top)overlaps.push([i,i+j+1]);}));
+  const clipped=cards.filter(n=>[...n.querySelectorAll('h3,p,svg')].some(c=>{const a=n.getBoundingClientRect(),b=c.getBoundingClientRect();return b.top<a.top-1||b.bottom>a.bottom+1||b.left<a.left-1||b.right>a.right+1;})).map(n=>n.textContent);
+  return {width:innerWidth,height:innerHeight,navBottom:nav.bottom,top:section.top,bottom:footer.bottom,overlaps,clipped,fonts,noOverflow:document.documentElement.scrollWidth<=innerWidth+1,headings:cards.map(n=>n.querySelector('h3').innerText.replace(/\n/g,' ')),placement:[...document.querySelectorAll('main.music-module>section')].map(n=>n.id)};
+ });
+ assert.equal(layout.noOverflow,true);
+ assert.equal(layout.headings.length,9);
+ assert.deepEqual(layout.overlaps,[]);
+ if(layout.clipped.length){console.log(JSON.stringify(layout));await section.screenshot({path:path.join(out,"layout-check.png")});}
+ assert.deepEqual(layout.clipped,[]);
+ assert.ok(layout.placement.indexOf('recommendations')===layout.placement.indexOf('needs')-1);
+ assert.deepEqual(layout.headings,['Self check-in','Music features','Story and meaning','Mental health','Trauma-informed music recommendations','Adaptive experience','Watch live music television together','Rewards','Referral pathways']);
+ if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.ok(layout.top>=layout.navBottom-1,'Section below sticky nav');assert.ok(layout.bottom<=layout.height+1,'Complete diagram and privacy line fit viewport');assert.ok(Math.min(...layout.fonts.map(x=>x.detail??100))>=12.5,'Readable supporting type');}
+ return layout;
+}
+try{
+ for(const [width,height] of [[1470,780],[1366,668],[1024,668],[390,844],[320,720]]){
+  const context=await browser.newContext({viewport:{width,height},reducedMotion:'reduce'});
+  if(candidate)await context.route(origin+'/informatics/**',async route=>{
+   let rel=decodeURIComponent(new URL(route.request().url()).pathname).replace('/informatics/','');
+   if(!path.extname(rel))rel+=(rel.endsWith('/')?'':'/')+'index.html';
+   const file=path.join(root,'Informatics',rel);
+   try{await route.fulfill({body:await fs.readFile(file),contentType:{'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'}[path.extname(file)]});}catch{await route.continue();}
+  });
+  const page=await context.newPage();page.setDefaultTimeout(20000);page.on('pageerror',e=>errors.push(e.message));
+  try{
+   await page.goto(origin+'/informatics/research/learning/music/?embedded=1',{waitUntil:'domcontentloaded'});
+   const layout=await inspect(page,width,height);results.push(layout);
+   assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'complete');
+   if(width===1366||width===390)await page.screenshot({path:path.join(out,`${mode}-${width}.png`)});
+   if(width===1366){
+    await page.emulateMedia({reducedMotion:'no-preference'});
+    await page.locator('.recommendation-replay').waitFor({state:'visible'});
+    await page.locator('.recommendation-replay').focus();await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'playing');
+    const reveal=await page.locator('#recommendations').evaluate(el=>new Promise(resolve=>{
+     const nodes=[...el.querySelectorAll('.recommendation-node')],order=[],seen=new Set(),start=performance.now();
+     const sample=()=>{
+      nodes.forEach((node,i)=>{if(!seen.has(i)&&Number(getComputedStyle(node).opacity)>.8){seen.add(i);order.push(i+1);}});
+      if(el.dataset.recommendationState==='complete'||performance.now()-start>10000)resolve({order,state:el.dataset.recommendationState});else requestAnimationFrame(sample);
+     };sample();
+    }));
+    assert.deepEqual(reveal.order,[1,2,3,4,5,6,7,8,9]);assert.equal(reveal.state,'complete');
+    await page.locator('.recommendation-replay').click();await wait(1000);
+    await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await wait(150);
+    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-running'),'false');
+    const paused=await page.locator('.recommendation-node').evaluateAll(ns=>ns.map(n=>getComputedStyle(n).opacity));await wait(350);
+    assert.deepEqual(await page.locator('.recommendation-node').evaluateAll(ns=>ns.map(n=>getComputedStyle(n).opacity)),paused);
+    await page.emulateMedia({reducedMotion:'reduce'});await inspect(page,width,height);
+    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'complete');
+    // Existing study filters and needs framework remain usable.
+    await page.locator('[data-research-category="gene-expression"]').click();assert.equal(await page.locator('.study-card:visible').count(),2);
+    await page.locator('[data-research-category="all"]').click();assert.equal(await page.locator('.study-card:visible').count(),20);
+    await page.locator('#needs').scrollIntoViewIfNeeded();
+    const needs=page.frameLocator('#needs-frame');
+    await needs.locator('.radar-toolbar [data-tensor-open]').click();assert.equal(await needs.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'false');
+    await needs.locator('[data-tensor-close]').click();assert.equal(await needs.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'true');
+    results.push({clockwiseReveal:reveal,keyboardReplay:true,offscreenPause:true,reducedMotion:true,researchFilter:true,needsFramework:true});
+   }
+  }finally{await stop(page);await context.close();}
+ }
+ if(!candidate){
+  const context=await browser.newContext({viewport:{width:1366,height:768},reducedMotion:'reduce'});
+  const page=await context.newPage();page.setDefaultTimeout(25000);
+  try{
+   await page.goto(origin+'/informatics/research/learning/music/',{waitUntil:'domcontentloaded'});
+   const frame=page.frameLocator('#connect-frame');
+   const layout=await inspect(frame,1366,768);results.push({canonicalShell:true,...layout});
+   await page.screenshot({path:path.join(out,'staging-canonical-1366.png')});
+  }finally{await stop(page);await context.close();}
+ }
+ assert.deepEqual(errors,[]);
+ const report={passed:true,mode,processAudioMuted:true,nativeFullscreen:false,errors,results};
+ await fs.writeFile(path.join(out,`${mode}-browser.json`),JSON.stringify(report,null,2)+'\n');
+ console.log(JSON.stringify(report));
+}finally{await browser.close();await server.close();}
