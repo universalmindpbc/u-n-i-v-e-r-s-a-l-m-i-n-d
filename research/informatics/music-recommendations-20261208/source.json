@@ -4,9 +4,9 @@
   "placement": "Immediately before How we understand your needs",
   "nodeCount": 9,
   "assets": {
-    "Informatics/research/learning/music/index.html": "8c3a1b55092d7606a0909c70e62046e65799fb29ab79753b991b5938ff3769a4",
-    "Informatics/research/learning/music/recommendations.css": "648cdd5b6777654bde7b987976255ab2d4bb74b574be0ed846140628ced76774",
-    "Informatics/research/learning/music/recommendations.js": "40f3bedee13c39848bd1c81bb9a53aa6d32236dd8bf93c26bb2dedca5fcf8d91"
+    "Informatics/research/learning/music/index.html": "40a83814f79447ba944829280be264320813d48110ed8153429b6278e3b0485c",
+    "Informatics/research/learning/music/recommendations.css": "0b4c32f3d587c203c61a9d6ec2a66271b61f254e21f8c4127166d11e5446a72e",
+    "Informatics/research/learning/music/recommendations.js": "f7d99ede824b652fc33273c4aa2a1eca497e04bfacaca085b0524915eadae69c"
   },
   "flowerSource": "Existing /lab/assets/universal-mind-flower.png, verified byte-identical on staging",
   "dataChanges": false,
@@ -18,8 +18,5 @@
     "Weather \u00b7 Temperature"
   ],
   "referenceSha256": "e184163f250be06cee5ad997235ba70ed210b9a1a17c886e42bed62deb4c1eb6",
-  "comparisonViews": [
-    "Fit screen with selectable enlarged nodes",
-    "Larger diagram with vertical scrolling"
-  ]
+  "presentation": "One automatic full-height diagram; masthead and section navigation retreat while in view and restore on exit; privacy below the frame"
 }

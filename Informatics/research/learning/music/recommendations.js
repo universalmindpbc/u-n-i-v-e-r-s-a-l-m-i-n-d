@@ -4,8 +4,6 @@
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const button = section.querySelector('.recommendation-replay');
   const openButtons = [...section.querySelectorAll('.recommendation-open')];
-  const viewControls = section.querySelector('.recommendation-view-controls');
-  const viewButtons = [...viewControls.querySelectorAll('button')];
   const dialog = section.querySelector('.recommendation-detail');
   const content = dialog.querySelector('.recommendation-detail-content');
   let visible = false;
@@ -24,7 +22,6 @@
   }
   section.dataset.recommendationState = preference.matches ? 'complete' : 'ready';
   button.hidden = preference.matches;
-  viewControls.hidden = false;
   openButtons.forEach(control => {
     control.hidden = false;
     control.disabled = !preference.matches;
@@ -46,11 +43,6 @@
     if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
   });
   dialog.addEventListener('close',sync);
-  viewButtons.forEach(control=>control.addEventListener('click',()=>{
-    section.dataset.recommendationView=control.dataset.recommendationViewButton;
-    viewButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===control)));
-    section.scrollIntoView({block:'start',behavior:'instant'});
-  }));
   // The last connecting arrow closes the circle. Keep the completed diagram still.
   section.querySelector('.recommendation-connection:last-child .recommendation-arrow')
     .addEventListener('animationend', finish);
@@ -64,9 +56,79 @@
   });
   preference.addEventListener('change', sync);
   new IntersectionObserver(entries => {
-    visible = entries[0].intersectionRatio >= (innerWidth <= 700 || section.dataset.recommendationView === 'large' ? .05 : .65);
+    visible = entries[0].intersectionRatio >= (innerWidth <= 700 ? .05 : .5);
     sync();
-  }, {threshold: [0,.05,.65]}).observe(section);
+  }, {threshold: [0,.05,.5]}).observe(section);
+
+  // Expand only this teaching frame. The parent remains in normal browser mode.
+  const nav = document.querySelector('.section-nav');
+  let owner = window, experience, header, parentStyle, parentObserver;
+  try {
+    if (parent !== window && parent.document.querySelector('#connect-frame')?.contentWindow === window) {
+      owner = parent;
+      experience = owner.document.querySelector('#experience');
+      header = experience.querySelector(':scope > header');
+      parentStyle = owner.document.createElement('style');
+      parentStyle.textContent = `
+        #experience.recommendation-shell-ready>header{transition:margin-top .4s cubic-bezier(.22,1,.36,1),opacity .3s}
+        #experience.recommendation-shell-focus>header{margin-top:calc(-1 * var(--recommendation-header-height));opacity:0;pointer-events:none}
+        @media(prefers-reduced-motion:reduce){#experience.recommendation-shell-ready>header{transition:none}}
+      `;
+      owner.document.head.append(parentStyle);
+      experience.classList.add('recommendation-shell-ready');
+    }
+  } catch {}
+  let focused = false, queued = false, aligningUntil = 0;
+  const navInert = nav?.inert, headerInert = header?.inert;
+  const activeDocument = () => !experience || (!experience.hidden && experience.dataset.area === 'document' && owner.document.documentElement.dataset.portalDocument?.includes('/learning/music'));
+  function setFocus(next, align = false) {
+    if (focused === next) return;
+    focused = next;
+    document.documentElement.classList.toggle('recommendation-focused', next);
+    if (nav) nav.inert = next || navInert;
+    experience?.classList.toggle('recommendation-shell-focus', next);
+    if (header) header.inert = next || headerInert;
+    if (next && align) {
+      aligningUntil = performance.now() + 700;
+      setTimeout(queueFocus, 720);
+      scrollTo({top: section.getBoundingClientRect().top + scrollY, behavior: preference.matches ? 'instant' : 'smooth'});
+    }
+  }
+  function measureFocus() {
+    queued = false;
+    const height = owner.innerHeight;
+    section.style.setProperty('--recommendation-viewport', `${height}px`);
+    if (header) experience.style.setProperty('--recommendation-header-height', `${header.getBoundingClientRect().height}px`);
+    if (innerWidth <= 700 || !activeDocument()) {setFocus(false); return;}
+    if (performance.now() < aligningUntil) return;
+    const box = section.getBoundingClientRect();
+    const panel = section.querySelector('.recommendation-panel').getBoundingClientRect();
+    const within = box.top <= (nav?.offsetHeight || 0) + 24 && panel.bottom > height * .45;
+    setFocus(within, within);
+  }
+  function queueFocus() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(measureFocus);
+  }
+  addEventListener('scroll', queueFocus, {passive:true});
+  addEventListener('resize', queueFocus);
+  if (owner !== window) {
+    owner.addEventListener('resize', queueFocus);
+    parentObserver = new MutationObserver(queueFocus);
+    parentObserver.observe(experience,{attributes:true,attributeFilter:['data-area','hidden']});
+    parentObserver.observe(owner.document.documentElement,{attributes:true,attributeFilter:['data-portal-document']});
+  }
+  addEventListener('pagehide', () => {
+    setFocus(false);
+    experience?.classList.remove('recommendation-shell-ready');
+    experience?.style.removeProperty('--recommendation-header-height');
+    parentObserver?.disconnect();
+    parentStyle?.remove();
+    owner.removeEventListener('resize', queueFocus);
+  });
+  queueFocus();
+
   document.addEventListener('visibilitychange', sync);
   window.addEventListener('pagehide', () => {visible = false; sync();});
 })();

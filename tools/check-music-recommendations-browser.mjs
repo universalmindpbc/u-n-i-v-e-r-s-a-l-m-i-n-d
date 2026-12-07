@@ -13,10 +13,11 @@ assert.ok(server.process().spawnargs.includes('--mute-audio'));
 const browser=await chromium.connect(server.wsEndpoint());
 const results=[],errors=[];
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-async function stop(page){for(const f of page.frames())await f.evaluate(()=>document.querySelectorAll('audio,video').forEach(v=>v.pause())).catch(()=>{});}
+async function stop(page){for(const f of page.frames())await Promise.race([f.evaluate(()=>document.querySelectorAll('audio,video').forEach(v=>v.pause())).catch(()=>{}),wait(1200)]);}
 async function inspect(frame,width,height){
  const section=frame.locator('#recommendations');
  await section.evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+ await wait(1100);
  await frame.locator('.recommendation-centre img').evaluate(img=>img.decode());
  const layout=await section.evaluate(el=>{
   const cards=[...el.querySelectorAll('.recommendation-node')];
@@ -27,7 +28,7 @@ async function inspect(frame,width,height){
   const overlaps=[];
   rects.forEach((a,i)=>rects.slice(i+1).forEach((b,j)=>{if(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top)overlaps.push([i,i+j+1]);}));
   const clipped=cards.filter(n=>[...n.querySelectorAll('h3,p,svg')].some(c=>{const a=n.getBoundingClientRect(),b=c.getBoundingClientRect();return b.top<a.top-1||b.bottom>a.bottom+1||b.left<a.left-1||b.right>a.right+1;})).map(n=>n.textContent);
-  return {width:innerWidth,height:innerHeight,navBottom:nav.bottom,top:section.top,bottom:footer.bottom,overlaps,clipped,fonts,noOverflow:document.documentElement.scrollWidth<=innerWidth+1,headings:cards.map(n=>n.querySelector('h3').innerText.replace(/\n/g,' ')),placement:[...document.querySelectorAll('main.music-module>section')].map(n=>n.id)};
+  return {width:innerWidth,height:innerHeight,navBottom:nav.bottom,top:section.top,bottom:section.top+el.querySelector('.recommendation-panel').offsetHeight,footerBottom:footer.bottom,focus:document.documentElement.classList.contains('recommendation-focused'),overlaps,clipped,fonts,noOverflow:document.documentElement.scrollWidth<=innerWidth+1,headings:cards.map(n=>n.querySelector('h3').innerText.replace(/\n/g,' ')),placement:[...document.querySelectorAll('main.music-module>section')].map(n=>n.id)};
  });
  assert.equal(layout.noOverflow,true);
  assert.equal(layout.headings.length,9);
@@ -37,11 +38,11 @@ async function inspect(frame,width,height){
  assert.deepEqual(layout.clipped,[]);
  assert.ok(layout.placement.indexOf('recommendations')===layout.placement.indexOf('needs')-1);
  assert.deepEqual(layout.headings,['Self check-in','Music features','Story and meaning','Mental health','Trauma-informed music recommendations','Adaptive experience','Watch live music television together','Rewards','Referral pathways']);
- if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.ok(layout.top>=layout.navBottom-1,'Section below sticky nav');assert.ok(layout.bottom<=layout.height+1,'Complete diagram and privacy line fit viewport');}
+ if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.equal(layout.focus,true);assert.ok(Math.abs(layout.top)<2,'Diagram aligned with viewport top');assert.ok(layout.bottom<=layout.height+1,'Complete diagram fits viewport');assert.ok(layout.bottom>=layout.height-5,'Diagram uses full viewport height');}
  return layout;
 }
 try{
- for(const [width,height] of [[1470,780],[1366,668],[1024,668],[390,844],[320,720]]){
+ for(const [width,height] of [[1470,956],[1366,668],[1024,768],[390,844],[320,720]]){
   const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:2,reducedMotion:'reduce'});
   if(candidate)await context.route(origin+'/informatics/**',async route=>{
    let rel=decodeURIComponent(new URL(route.request().url()).pathname).replace('/informatics/','');
@@ -65,13 +66,8 @@ try{
      await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);
      assert.equal(await openButtons.nth(i).evaluate(el=>el===document.activeElement),true);
     }
-    await page.locator('[data-recommendation-view-button="large"]').click();
-    const large=await page.locator('.recommendation-panel').boundingBox();
-    assert.ok(large.width>1200);assert.ok(large.height>900);
-    assert.ok(await page.locator('.recommendation-node p').first().evaluate(el=>parseFloat(getComputedStyle(el).fontSize))>14);
-    await page.locator('.recommendation-panel').screenshot({path:path.join(out,`${mode}-large-diagram.png`)});
-    await page.locator('[data-recommendation-view-button="fit"]').click();await inspect(page,width,height);
-    results.push({enlargedNodes:9,escapeCloseAndFocusRestore:true,largeDiagram:large});
+    assert.equal(await page.locator('.recommendation-view-controls').count(),0);
+    results.push({enlargedNodes:9,escapeCloseAndFocusRestore:true,singleAutomaticView:true});
     await page.emulateMedia({reducedMotion:'no-preference'});
     await page.locator('.recommendation-replay').waitFor({state:'visible'});
     await page.locator('.recommendation-replay').focus();await page.keyboard.press('Enter');
@@ -102,14 +98,38 @@ try{
    }
   }finally{await stop(page);await context.close();}
  }
- if(!candidate){
+ {
   const context=await browser.newContext({viewport:{width:1366,height:768},deviceScaleFactor:2,reducedMotion:'reduce'});
+  if(candidate)await context.route(origin+'/informatics/**',async route=>{
+   const url=new URL(route.request().url());
+   let rel=decodeURIComponent(url.pathname).replace('/informatics/','');
+   if(rel==='research/learning/music/'&&!url.searchParams.has('embedded'))rel='index.html';
+   if(!path.extname(rel))rel+=(rel.endsWith('/')?'':'/')+'index.html';
+   const file=path.join(root,'Informatics',rel);
+   try{await route.fulfill({body:await fs.readFile(file),contentType:{'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'}[path.extname(file)]});}catch{await route.continue();}
+  });
   const page=await context.newPage();page.setDefaultTimeout(25000);
   try{
    await page.goto(origin+'/informatics/research/learning/music/',{waitUntil:'domcontentloaded'});
    const frame=page.frameLocator('#connect-frame');
+   await frame.locator('#recommendations').waitFor();
+   const initialHeader=await page.locator('#experience>header').boundingBox();
    const layout=await inspect(frame,1366,768);results.push({canonicalShell:true,...layout});
-   await page.screenshot({path:path.join(out,'staging-canonical-1366.png')});
+   await page.screenshot({path:path.join(out,`${mode}-canonical-1366.png`)});
+   const foldedHeader=await page.locator('#experience>header').boundingBox();assert.ok(foldedHeader.y+foldedHeader.height<=1);
+   assert.equal(await page.locator('#experience>header').evaluate(el=>el.inert),true);
+   assert.ok((await page.locator('#connect-frame').boundingBox()).y<1);
+   await frame.locator('#needs').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await wait(900);
+   assert.ok((await page.locator('#experience>header').boundingBox()).height>=initialHeader.height-1);
+   assert.equal(await page.locator('#experience').evaluate(el=>el.classList.contains('recommendation-shell-focus')),false);
+   assert.equal(await page.locator('#experience>header').evaluate(el=>el.inert),false);
+   await inspect(frame,1366,768);
+   await frame.locator('#hypothesis').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await wait(900);
+   assert.equal(await page.locator('#experience').evaluate(el=>el.classList.contains('recommendation-shell-focus')),false);
+   await inspect(frame,1366,768);
+   await page.evaluate(()=>document.dispatchEvent(new CustomEvent('atlas:navigate',{detail:'sound'})));await wait(900);
+   assert.equal(await page.locator('#experience').evaluate(el=>el.classList.contains('recommendation-shell-focus')),false);
+   results.push({mastheadRetreat:true,restoresScrollingUp:true,restoresScrollingDown:true,restoresNavigationAway:true});
   }finally{await stop(page);await context.close();}
  }
  assert.deepEqual(errors,[]);
