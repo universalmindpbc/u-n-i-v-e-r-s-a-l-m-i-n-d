@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -11,7 +13,9 @@ await fs.mkdir(out,{recursive:true});
 const server=await chromium.launchServer({executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',headless:true,args:['--mute-audio','--autoplay-policy=user-gesture-required']});
 assert.ok(server.process().spawnargs.includes('--mute-audio'));
 const browser=await chromium.connect(server.wsEndpoint());
-const results=[],errors=[];
+const results=[],errors=[],http=[];
+const sha=buffer=>createHash('sha256').update(buffer).digest('hex');
+const normalize=buffer=>Buffer.from(buffer.toString().replace(/<script (?:defer|type="module") src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^>]*><\/script>\n?/g,''));
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function stop(page){for(const f of page.frames())await Promise.race([f.evaluate(()=>document.querySelectorAll('audio,video').forEach(v=>v.pause())).catch(()=>{}),wait(1200)]);}
 async function inspect(frame,width,height){
@@ -52,8 +56,21 @@ try{
   });
   const page=await context.newPage();page.setDefaultTimeout(20000);page.on('pageerror',e=>errors.push(e.message));
   try{
+   const assets=[];
+   if(!candidate&&width===1470)page.on('response',response=>{
+    const url=new URL(response.url());
+    if(url.pathname.startsWith('/informatics/research/learning/music/')&&['/informatics/research/learning/music/','/informatics/research/learning/music/recommendations.css','/informatics/research/learning/music/recommendations.js'].includes(url.pathname))assets.push((async()=>{
+     const body=await response.body();
+     const name=url.pathname.endsWith('/')?'index.html':path.basename(url.pathname);
+     const local=await fs.readFile(path.join(root,'Informatics/research/learning/music',name));
+     const same=normalize(body).equals(local);
+     if(!same)await fs.writeFile(path.join(out,`served-${name}.txt`),body);
+     return {name,status:response.status(),servedSha256:sha(body),localSha256:sha(local),sourceMatches:same};
+    })());
+   });
    await page.goto(origin+'/informatics/research/learning/music/?embedded=1',{waitUntil:'domcontentloaded'});
    const layout=await inspect(page,width,height);results.push(layout);
+   if(!candidate&&width===1470){http.push(...await Promise.all(assets));assert.equal(http.length,3);assert.ok(http.every(item=>item.sourceMatches),JSON.stringify(http));}
    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'complete');
    if(width===1366||width===390)await page.screenshot({path:path.join(out,`${mode}-${width}.png`)});
    if(width===1366){
@@ -130,6 +147,19 @@ try{
    await page.evaluate(()=>document.dispatchEvent(new CustomEvent('atlas:navigate',{detail:'sound'})));await wait(900);
    assert.equal(await page.locator('#experience').evaluate(el=>el.classList.contains('recommendation-shell-focus')),false);
    results.push({mastheadRetreat:true,restoresScrollingUp:true,restoresScrollingDown:true,restoresNavigationAway:true});
+   if(!candidate){
+    const response=await page.goto(origin+'/learn',{waitUntil:'domcontentloaded'});
+    await page.frameLocator('#connect-frame').locator('.music-library-card').waitFor();
+    assert.equal(page.url(),origin+'/informatics/research/learning/');
+    assert.equal(response.status(),200);
+    results.push({learningShortcutBrowserJourney:true,finalURL:page.url()});
+    const production=await page.goto('https://universalmind.tv/informatics/research/learning/music/?embedded=1',{waitUntil:'domcontentloaded'});
+    const body=await production.body();
+    const baseline=execFileSync('git',['show','dd3ebce92ef662c4b2f9fcc0819d7e7efce105e8:Informatics/research/learning/music/index.html'],{cwd:root});
+    assert.equal(production.status(),200);
+    assert.ok(normalize(body).equals(baseline),'Production matches baseline');
+    await fs.writeFile(path.join(out,'staging-http.json'),JSON.stringify({assets:http,productionUnchanged:true,productionServedSha256:sha(body),baselineSha256:sha(baseline)},null,2)+'\n');
+   }
   }finally{await stop(page);await context.close();}
  }
  assert.deepEqual(errors,[]);

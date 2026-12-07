@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "name": "index.html",
+      "status": 200,
+      "servedSha256": "d6612fb373922d71106e9770f13cf53141a608bcdea857e4d7d375a2e58841c0",
+      "localSha256": "40a83814f79447ba944829280be264320813d48110ed8153429b6278e3b0485c",
+      "sourceMatches": true
+    },
+    {
+      "name": "recommendations.css",
+      "status": 200,
+      "servedSha256": "0b4c32f3d587c203c61a9d6ec2a66271b61f254e21f8c4127166d11e5446a72e",
+      "localSha256": "0b4c32f3d587c203c61a9d6ec2a66271b61f254e21f8c4127166d11e5446a72e",
+      "sourceMatches": true
+    },
+    {
+      "name": "recommendations.js",
+      "status": 200,
+      "servedSha256": "f7d99ede824b652fc33273c4aa2a1eca497e04bfacaca085b0524915eadae69c",
+      "localSha256": "f7d99ede824b652fc33273c4aa2a1eca497e04bfacaca085b0524915eadae69c",
+      "sourceMatches": true
+    }
+  ],
+  "productionUnchanged": true,
+  "productionServedSha256": "813361ecd83d1bf2b6c7315f72a9c5993b65003a9ff56ac3ad106b09a982910a",
+  "baselineSha256": "12e6e201f1164e6803fa1b0e437b27b27423941de9c10f0ae22fc26b4f31df68"
+}

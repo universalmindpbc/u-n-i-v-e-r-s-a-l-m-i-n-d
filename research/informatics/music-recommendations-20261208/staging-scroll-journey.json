@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "viewport": {
+    "width": 1470,
+    "height": 956
+  },
+  "processAudioMuted": true,
+  "nativeFullscreen": false,
+  "realWheelEntry": true,
+  "smoothMastheadRetreat": true,
+  "completeClockwiseAnimation": true,
+  "realWheelExitRestoresChrome": true,
+  "panel": {
+    "x": 166.78125,
+    "y": -0.28125,
+    "width": 1136.421875,
+    "height": 954.3125
+  }
+}

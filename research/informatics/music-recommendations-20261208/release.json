@@ -1,0 +1,20 @@
+{
+  "diagramSourceCommit": "9d168c27",
+  "redirectSourceCommit": "ce4bc880",
+  "productionBaseline": "dd3ebce92ef662c4b2f9fcc0819d7e7efce105e8",
+  "presentation": "Single automatic full-height circle. Masthead and module navigation retreat in view and restore after scrolling past or navigating away. Privacy line follows beneath.",
+  "sourceGeometryPreserved": true,
+  "nodeOneContextUpdated": true,
+  "stagingURL": "https://staging.universalmind.tv/informatics/research/learning/music/",
+  "shortcutURL": "https://staging.universalmind.tv/learn",
+  "shortcutDestination": "/informatics/research/learning/",
+  "shortcutStatus": 301,
+  "verification": [
+    "staging-browser.json",
+    "staging-scroll-journey.json",
+    "staging-http.json",
+    "learning-shortcut-http.json"
+  ],
+  "dataChanges": false,
+  "productionModified": false
+}

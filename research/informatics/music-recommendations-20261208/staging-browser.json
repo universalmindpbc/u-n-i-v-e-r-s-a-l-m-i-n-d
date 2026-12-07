@@ -1,0 +1,460 @@
+{
+  "passed": true,
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "results": [
+    {
+      "width": 1470,
+      "height": 956,
+      "navBottom": -5.768798828125,
+      "top": -0.28125,
+      "bottom": 953.71875,
+      "footerBottom": 1000.03125,
+      "focus": true,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        },
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        },
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        },
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        },
+        {
+          "title": 16.7214,
+          "detail": null
+        },
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        },
+        {
+          "title": 16.7214,
+          "detail": null
+        },
+        {
+          "title": 16.7214,
+          "detail": null
+        },
+        {
+          "title": 16.7214,
+          "detail": 13.1366
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 668,
+      "navBottom": -5.768798828125,
+      "top": 0.484375,
+      "bottom": 666.484375,
+      "footerBottom": 712.78125,
+      "focus": true,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        },
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        },
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        },
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        },
+        {
+          "title": 11.6644,
+          "detail": null
+        },
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        },
+        {
+          "title": 11.6644,
+          "detail": null
+        },
+        {
+          "title": 11.6644,
+          "detail": null
+        },
+        {
+          "title": 11.6644,
+          "detail": 9.16376
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "enlargedNodes": 9,
+      "escapeCloseAndFocusRestore": true,
+      "singleAutomaticView": true
+    },
+    {
+      "clockwiseReveal": {
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "state": "complete"
+      },
+      "keyboardReplay": true,
+      "offscreenPause": true,
+      "reducedMotion": true,
+      "researchFilter": true,
+      "needsFramework": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "navBottom": -5.768798828125,
+      "top": 0.21875,
+      "bottom": 766.21875,
+      "footerBottom": 812.53125,
+      "focus": true,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "navBottom": 50.59375,
+      "top": -0.359375,
+      "bottom": 1768.640625,
+      "footerBottom": 1822.578125,
+      "focus": false,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": 16
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "navBottom": 50.59375,
+      "top": -0.234375,
+      "bottom": 1811.765625,
+      "footerBottom": 1865.734375,
+      "focus": false,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": 16
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": null
+        },
+        {
+          "title": 21,
+          "detail": 16
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "canonicalShell": true,
+      "width": 1366,
+      "height": 768,
+      "navBottom": -5.768798828125,
+      "top": 0.484375,
+      "bottom": 766.484375,
+      "footerBottom": 812.796875,
+      "focus": true,
+      "overlaps": [],
+      "clipped": [],
+      "fonts": [
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": null
+        },
+        {
+          "title": 13.4203,
+          "detail": 10.5432
+        }
+      ],
+      "noOverflow": true,
+      "headings": [
+        "Self check-in",
+        "Music features",
+        "Story and meaning",
+        "Mental health",
+        "Trauma-informed music recommendations",
+        "Adaptive experience",
+        "Watch live music television together",
+        "Rewards",
+        "Referral pathways"
+      ],
+      "placement": [
+        "",
+        "brain-body",
+        "hypothesis",
+        "recommendations",
+        "needs",
+        "publications"
+      ]
+    },
+    {
+      "mastheadRetreat": true,
+      "restoresScrollingUp": true,
+      "restoresScrollingDown": true,
+      "restoresNavigationAway": true
+    },
+    {
+      "learningShortcutBrowserJourney": true,
+      "finalURL": "https://staging.universalmind.tv/informatics/research/learning/"
+    }
+  ]
+}
