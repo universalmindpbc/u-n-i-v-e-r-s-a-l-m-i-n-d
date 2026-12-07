@@ -89,13 +89,15 @@ try{
     await page.locator('.recommendation-replay').focus();await page.keyboard.press('Enter');
     assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'playing');
     const reveal=await page.locator('#recommendations').evaluate(el=>new Promise(resolve=>{
-     const nodes=[...el.querySelectorAll('.recommendation-node')],order=[],seen=new Set(),start=performance.now();
+     const nodes=[...el.querySelectorAll('.recommendation-node')],order=[],seen=new Set(),currentPositions=new Set(),start=performance.now();
      const sample=()=>{
+      currentPositions.add(getComputedStyle(el.querySelector('.recommendation-current')).transform);
       nodes.forEach((node,i)=>{if(!seen.has(i)&&Number(getComputedStyle(node).opacity)>.8){seen.add(i);order.push(i+1);}});
-      if(el.dataset.recommendationState==='complete'||performance.now()-start>10000)resolve({order,state:el.dataset.recommendationState});else requestAnimationFrame(sample);
+      if(el.dataset.recommendationState==='complete'||performance.now()-start>10000)resolve({order,state:el.dataset.recommendationState,currentPositions:currentPositions.size});else requestAnimationFrame(sample);
      };sample();
     }));
-    assert.deepEqual(reveal.order,[1,2,3,4,5,6,7,8,9]);assert.equal(reveal.state,'complete');
+    assert.deepEqual(reveal.order,[1,2,3,4,5,6,7,8,9]);assert.equal(reveal.state,'complete');assert.ok(reveal.currentPositions>5,'Coloured pulse travels around the circle');
+    await page.locator('.recommendation-centre h2').click();
     await page.screenshot({path:path.join(out,`${mode}-colour-complete.png`)});
     await page.locator('.recommendation-replay').click();await wait(1000);
     await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await wait(150);

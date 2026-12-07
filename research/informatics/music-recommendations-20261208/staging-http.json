@@ -3,22 +3,22 @@
     {
       "name": "index.html",
       "status": 200,
-      "servedSha256": "d6612fb373922d71106e9770f13cf53141a608bcdea857e4d7d375a2e58841c0",
-      "localSha256": "40a83814f79447ba944829280be264320813d48110ed8153429b6278e3b0485c",
+      "servedSha256": "cf150bdfce79948d1e2da447f33385fc85cad464d2a2ca8837bd66566c44660f",
+      "localSha256": "be6f9ef46afef2395fd16480cf01adf603425917bc8f515f49f8734c2ac9fdb8",
       "sourceMatches": true
     },
     {
       "name": "recommendations.css",
       "status": 200,
-      "servedSha256": "0b4c32f3d587c203c61a9d6ec2a66271b61f254e21f8c4127166d11e5446a72e",
-      "localSha256": "0b4c32f3d587c203c61a9d6ec2a66271b61f254e21f8c4127166d11e5446a72e",
+      "servedSha256": "585073c26635cfb9933a36289da563ce6d91ae16fa8acd306dc76749589fc95b",
+      "localSha256": "585073c26635cfb9933a36289da563ce6d91ae16fa8acd306dc76749589fc95b",
       "sourceMatches": true
     },
     {
       "name": "recommendations.js",
       "status": 200,
-      "servedSha256": "f7d99ede824b652fc33273c4aa2a1eca497e04bfacaca085b0524915eadae69c",
-      "localSha256": "f7d99ede824b652fc33273c4aa2a1eca497e04bfacaca085b0524915eadae69c",
+      "servedSha256": "69b1e0d980744f504f76f27eeb9660dbe36e1d1e07e5b5f6902dc3bab415ea62",
+      "localSha256": "69b1e0d980744f504f76f27eeb9660dbe36e1d1e07e5b5f6902dc3bab415ea62",
       "sourceMatches": true
     }
   ],

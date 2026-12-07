@@ -11,46 +11,46 @@
       "navBottom": -5.768798828125,
       "top": -0.28125,
       "bottom": 953.71875,
-      "footerBottom": 1000.03125,
+      "footerBottom": 948.703125,
       "focus": true,
       "overlaps": [],
       "clipped": [],
       "fonts": [
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         },
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         },
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         },
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         },
         {
-          "title": 16.7214,
+          "title": 16.7509,
           "detail": null
         },
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         },
         {
-          "title": 16.7214,
+          "title": 16.7509,
           "detail": null
         },
         {
-          "title": 16.7214,
+          "title": 16.7509,
           "detail": null
         },
         {
-          "title": 16.7214,
-          "detail": 13.1366
+          "title": 16.7509,
+          "detail": 13.1598
         }
       ],
       "noOverflow": true,
@@ -80,46 +80,46 @@
       "navBottom": -5.768798828125,
       "top": 0.484375,
       "bottom": 666.484375,
-      "footerBottom": 712.78125,
+      "footerBottom": 661.46875,
       "focus": true,
       "overlaps": [],
       "clipped": [],
       "fonts": [
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         },
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         },
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         },
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         },
         {
-          "title": 11.6644,
+          "title": 11.6939,
           "detail": null
         },
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         },
         {
-          "title": 11.6644,
+          "title": 11.6939,
           "detail": null
         },
         {
-          "title": 11.6644,
+          "title": 11.6939,
           "detail": null
         },
         {
-          "title": 11.6644,
-          "detail": 9.16376
+          "title": 11.6939,
+          "detail": 9.18692
         }
       ],
       "noOverflow": true,
@@ -144,9 +144,17 @@
       ]
     },
     {
-      "enlargedNodes": 9,
-      "escapeCloseAndFocusRestore": true,
+      "noZoomPopup": true,
+      "noOuterBox": true,
+      "strongerGradientBorders": true,
       "singleAutomaticView": true
+    },
+    {
+      "privacyAndReplayAboveFold": true,
+      "top": 621.46875,
+      "bottom": 661.46875,
+      "height": 668,
+      "lastNode": 616.34375
     },
     {
       "clockwiseReveal": {
@@ -161,7 +169,8 @@
           8,
           9
         ],
-        "state": "complete"
+        "state": "complete",
+        "currentPositions": 462
       },
       "keyboardReplay": true,
       "offscreenPause": true,
@@ -175,46 +184,46 @@
       "navBottom": -5.768798828125,
       "top": 0.21875,
       "bottom": 766.21875,
-      "footerBottom": 812.53125,
+      "footerBottom": 761.203125,
       "focus": true,
       "overlaps": [],
       "clipped": [],
       "fonts": [
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         }
       ],
       "noOverflow": true,
@@ -243,8 +252,8 @@
       "height": 844,
       "navBottom": 50.59375,
       "top": -0.359375,
-      "bottom": 1768.640625,
-      "footerBottom": 1822.578125,
+      "bottom": 1782.640625,
+      "footerBottom": 1834.578125,
       "focus": false,
       "overlaps": [],
       "clipped": [],
@@ -312,8 +321,8 @@
       "height": 720,
       "navBottom": 50.59375,
       "top": -0.234375,
-      "bottom": 1811.765625,
-      "footerBottom": 1865.734375,
+      "bottom": 1825.765625,
+      "footerBottom": 1877.734375,
       "focus": false,
       "overlaps": [],
       "clipped": [],
@@ -383,46 +392,46 @@
       "navBottom": -5.768798828125,
       "top": 0.484375,
       "bottom": 766.484375,
-      "footerBottom": 812.796875,
+      "footerBottom": 761.46875,
       "focus": true,
       "overlaps": [],
       "clipped": [],
       "fonts": [
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
+          "title": 13.4498,
           "detail": null
         },
         {
-          "title": 13.4203,
-          "detail": 10.5432
+          "title": 13.4498,
+          "detail": 10.5664
         }
       ],
       "noOverflow": true,
