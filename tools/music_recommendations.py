@@ -1,6 +1,5 @@
 """Render Ben's approved nine-node recommendation sketch without rewriting it."""
 import math
-import html
 
 
 def recommendation_circle():
@@ -28,27 +27,28 @@ def recommendation_circle():
         ('gift', 'Rewards', '', 214, 616, 251, 146),
         ('care', 'Referral pathways', 'Live community · Live support<br>Live clinicians', 381, 229, 340, 185),
     ]
+    colours = ["#a97516", "#bc416c", "#7850bf", "#7850bf", "#087f82", "#087f82", "#a97516", "#a97516", "#bc416c"]
     cards = []
     for i, (icon, title, subtext, x, y, w, h) in enumerate(nodes):
         detail = f'<p>{subtext}</p>' if subtext else ''
-        label = html.escape(title.replace('<br>', ' '), quote=True)
-        cards.append(f'''<li class="recommendation-node" style="--x:{x/19:.4f}%;--y:{y/15.95:.4f}%;--w:{w/19:.4f}%;--h:{h/15.95:.4f}%;--step:{i}"><span class="recommendation-number" aria-hidden="true">{i+1}</span><svg class="recommendation-icon" viewBox="0 0 24 24" aria-hidden="true">{icons[icon]}</svg><h3>{title}</h3>{detail}<button class="recommendation-open" type="button" aria-label="Enlarge {label}" title="Enlarge {label}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></li>''')
+        cards.append(f'''<li class="recommendation-node" style="--x:{x/19:.4f}%;--y:{y/15.95:.4f}%;--w:{w/19:.4f}%;--h:{h/15.95:.4f}%;--step:{i};--node-colour:{colours[i]};--next-colour:{colours[(i+1)%9]}"><span class="recommendation-number" aria-hidden="true">{i+1}</span><svg class="recommendation-icon" viewBox="0 0 24 24" aria-hidden="true">{icons[icon]}</svg><h3>{title}</h3>{detail}</li>''')
     def point(angle):
         a = math.radians(angle)
         return (950 + 620*math.sin(a), 797 - 620*math.cos(a))
-    arcs = []
+    arcs, gradients = [], []
     for i, angle in enumerate([21, 61, 100, 141, 180, 219, 259, 300, 340]):
         a, b = point(i*40), point((i+1)*40)
         x, y = point(angle)
-        arcs.append(f'''<g class="recommendation-connection" style="--step:{i}"><path class="recommendation-arc" pathLength="1" d="M{a[0]:.3f} {a[1]:.3f}A620 620 0 0 1 {b[0]:.3f} {b[1]:.3f}"/><path class="recommendation-arrow" d="m-20-12 20 12-20 12" transform="translate({x:.3f} {y:.3f}) rotate({angle})"/></g>''')
+        gradients.append(f'<linearGradient id="recommendation-gradient-{i}" gradientUnits="userSpaceOnUse" x1="{a[0]:.3f}" y1="{a[1]:.3f}" x2="{b[0]:.3f}" y2="{b[1]:.3f}"><stop stop-color="{colours[i]}" stop-opacity=".7"/><stop offset="1" stop-color="{colours[(i+1)%9]}" stop-opacity=".7"/></linearGradient>')
+        arcs.append(f'''<g class="recommendation-connection" stroke="url(#recommendation-gradient-{i})" style="--step:{i}"><path class="recommendation-arc" pathLength="1" d="M{a[0]:.3f} {a[1]:.3f}A620 620 0 0 1 {b[0]:.3f} {b[1]:.3f}"/><path class="recommendation-arrow" d="m-20-12 20 12-20 12" transform="translate({x:.3f} {y:.3f}) rotate({angle})"/></g>''')
     return f'''<section id="recommendations" class="section recommendation-section" aria-labelledby="recommendation-title">
 <div class="recommendation-panel">
 <div class="recommendation-diagram">
-<svg class="recommendation-orbit" viewBox="0 0 1900 1595" aria-hidden="true">{''.join(arcs)}</svg>
+<svg class="recommendation-orbit" viewBox="0 0 1900 1595" aria-hidden="true"><defs>{''.join(gradients)}</defs>{''.join(arcs)}<g class="recommendation-current"><circle cx="950" cy="177" r="7"/></g></svg>
 <div class="recommendation-centre"><img src="/lab/assets/universal-mind-flower.png" width="192" height="192" alt="" loading="lazy"><h2 id="recommendation-title">How we recommend music</h2></div>
 <ol class="recommendation-nodes">{''.join(cards)}</ol>
 </div>
 </div>
 <div class="recommendation-footer"><p>Private and secure – you own your data</p><button class="recommendation-replay" type="button" aria-label="Replay recommendation animation" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 1 8M3 4v6h6"/></svg><span>Replay</span></button></div>
-<dialog class="recommendation-detail" aria-labelledby="recommendation-detail-title"><button class="recommendation-close" type="button" aria-label="Close enlarged node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="recommendation-detail-content"></div></dialog>
+
 </section>'''

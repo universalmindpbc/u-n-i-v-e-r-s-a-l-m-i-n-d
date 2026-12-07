@@ -42,7 +42,7 @@ async function inspect(frame,width,height){
  assert.deepEqual(layout.clipped,[]);
  assert.ok(layout.placement.indexOf('recommendations')===layout.placement.indexOf('needs')-1);
  assert.deepEqual(layout.headings,['Self check-in','Music features','Story and meaning','Mental health','Trauma-informed music recommendations','Adaptive experience','Watch live music television together','Rewards','Referral pathways']);
- if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.equal(layout.focus,true);assert.ok(Math.abs(layout.top)<2,'Diagram aligned with viewport top');assert.ok(layout.bottom<=layout.height+1,'Complete diagram fits viewport');assert.ok(layout.bottom>=layout.height-5,'Diagram uses full viewport height');}
+ if(width>700){if(!layout.focus)console.log(JSON.stringify({layout,errors}));if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.equal(layout.focus,true);assert.ok(Math.abs(layout.top)<2,'Diagram aligned with viewport top');assert.ok(layout.bottom<=layout.height+1,'Complete diagram fits viewport');assert.ok(layout.bottom>=layout.height-5,'Diagram uses full viewport height');assert.ok(layout.footerBottom<=layout.height,'Privacy line above fold');}
  return layout;
 }
 try{
@@ -72,21 +72,20 @@ try{
    const layout=await inspect(page,width,height);results.push(layout);
    if(!candidate&&width===1470){http.push(...await Promise.all(assets));assert.equal(http.length,3);assert.ok(http.every(item=>item.sourceMatches),JSON.stringify(http));}
    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'complete');
-   if(width===1366||width===390)await page.screenshot({path:path.join(out,`${mode}-${width}.png`)});
+   if(width===1470||width===1366||width===390)await page.screenshot({path:path.join(out,`${mode}-${width}.png`)});
    if(width===1366){
-    const openButtons=page.locator('.recommendation-open');
-    for(let i=0;i<9;i++){
-     await openButtons.nth(i).focus();await page.keyboard.press('Enter');
-     const dialog=page.locator('.recommendation-detail');await dialog.waitFor({state:'visible'});
-     assert.equal(await dialog.locator('h3').innerText(),await page.locator('.recommendation-node h3').nth(i).innerText());
-     if(i===0){assert.equal(await dialog.locator('.recommendation-context').innerText(),'Local time · Location\nWeather · Temperature');await page.screenshot({path:path.join(out,`${mode}-enlarged-node.png`)});}
-     await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);
-     assert.equal(await openButtons.nth(i).evaluate(el=>el===document.activeElement),true);
-    }
-    assert.equal(await page.locator('.recommendation-view-controls').count(),0);
-    results.push({enlargedNodes:9,escapeCloseAndFocusRestore:true,singleAutomaticView:true});
+    assert.equal(await page.locator('.recommendation-open,.recommendation-detail,.recommendation-view-controls').count(),0);
+    assert.equal(await page.locator('.recommendation-panel').evaluate(el=>parseFloat(getComputedStyle(el).borderTopWidth)),0);
+    assert.ok(await page.locator('.recommendation-node').first().evaluate(el=>parseFloat(getComputedStyle(el).borderTopWidth))>=1.5);
+    results.push({noZoomPopup:true,noOuterBox:true,strongerGradientBorders:true,singleAutomaticView:true});
     await page.emulateMedia({reducedMotion:'no-preference'});
     await page.locator('.recommendation-replay').waitFor({state:'visible'});
+    const footerFit=await page.locator('.recommendation-footer').evaluate(el=>{
+     const box=el.getBoundingClientRect(),lastNode=Math.max(...[...document.querySelectorAll('.recommendation-node')].map(n=>n.getBoundingClientRect().bottom));
+     return {top:box.top,bottom:box.bottom,height:innerHeight,lastNode};
+    });
+    assert.ok(footerFit.bottom<=footerFit.height&&footerFit.top>footerFit.lastNode,'Privacy and Replay fit below all nine nodes');
+    results.push({privacyAndReplayAboveFold:true,...footerFit});
     await page.locator('.recommendation-replay').focus();await page.keyboard.press('Enter');
     assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'playing');
     const reveal=await page.locator('#recommendations').evaluate(el=>new Promise(resolve=>{
@@ -97,6 +96,7 @@ try{
      };sample();
     }));
     assert.deepEqual(reveal.order,[1,2,3,4,5,6,7,8,9]);assert.equal(reveal.state,'complete');
+    await page.screenshot({path:path.join(out,`${mode}-colour-complete.png`)});
     await page.locator('.recommendation-replay').click();await wait(1000);
     await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await wait(150);
     assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-running'),'false');

@@ -3,14 +3,10 @@
   if (!section) return;
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const button = section.querySelector('.recommendation-replay');
-  const openButtons = [...section.querySelectorAll('.recommendation-open')];
-  const dialog = section.querySelector('.recommendation-detail');
-  const content = dialog.querySelector('.recommendation-detail-content');
   let visible = false;
   const finish = () => {
     section.dataset.recommendationState = 'complete';
     section.dataset.recommendationRunning = 'false';
-    openButtons.forEach(control => {control.disabled = false;});
   };
   function sync() {
     button.hidden = preference.matches;
@@ -18,38 +14,16 @@
     if (visible && section.dataset.recommendationState === 'ready') {
       section.dataset.recommendationState = 'playing';
     }
-    section.dataset.recommendationRunning = String(visible && !document.hidden && !dialog.open);
+    section.dataset.recommendationRunning = String(visible && !document.hidden);
   }
   section.dataset.recommendationState = preference.matches ? 'complete' : 'ready';
   button.hidden = preference.matches;
-  openButtons.forEach(control => {
-    control.hidden = false;
-    control.disabled = !preference.matches;
-    control.closest('li').addEventListener('animationend', event => {
-      if (event.animationName === 'recommendation-arrive') control.disabled = false;
-    });
-    control.addEventListener('click', () => {
-      const node = control.closest('li');
-      content.replaceChildren(...[...node.children].filter(el=>el.matches('svg,h3,p')).map(el=>el.cloneNode(true)));
-      content.querySelector('h3').id = 'recommendation-detail-title';
-      dialog.showModal();
-      sync();
-    });
-  });
-  dialog.querySelector('.recommendation-close').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('click',event=>{
-    if(event.target !== dialog)return;
-    const box=dialog.getBoundingClientRect();
-    if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
-  });
-  dialog.addEventListener('close',sync);
-  // The last connecting arrow closes the circle. Keep the completed diagram still.
-  section.querySelector('.recommendation-connection:last-child .recommendation-arrow')
+  // The last connecting arrow closes the circle. The colour journey then rests.
+  [...section.querySelectorAll('.recommendation-connection')].at(-1).querySelector('.recommendation-arrow')
     .addEventListener('animationend', finish);
   button.addEventListener('click', () => {
     if (preference.matches) return;
     section.dataset.recommendationState = 'ready';
-    openButtons.forEach(control => {control.disabled = true;});
     // Restart all staggered animations together, including their delays.
     void section.offsetWidth;
     sync();
