@@ -14,35 +14,35 @@ def recommendation_circle():
         'gift': '<rect x="4" y="10" width="16" height="12" rx="1"/><rect x="2" y="6" width="20" height="5" rx="1"/><path d="M12 6v16m0-16C6 7 4 4 6 2c3-2 6 1 6 4Zm0 0c6 1 8-2 6-4-3-2-6 1-6 4Z"/>',
         'care': '<circle cx="12" cy="12" r="10"/><path d="M12 18 6.8 13a3.2 3.2 0 0 1 4.5-4.5l.7.7.7-.7a3.2 3.2 0 0 1 4.5 4.5Z" fill="currentColor" stroke="none"/>',
     }
-    # Positions leave the original circular connector intact while using the
-    # laptop's width for the text. Consecutive boxes never overlap.
+    # Coordinates follow the supplied 1900 x 1680 sketch. The drawing area
+    # ends at y=1595; the privacy line follows below it.
     nodes = [
-        ('person', 'Self check-in', 'Mood + HR · HRV · BP · SpO₂<br>Oxytocin · Cortisol', 450, 8, 300, 138),
-        ('music', 'Music features', 'Rhythm · Melody · Lyrics, plus more', 765, 104, 290, 116),
-        ('book', 'Story and meaning', 'Hero’s Journey<br>Mindfulness · Dadirri<br>Maslow’s hierarchy of needs', 852, 249, 300, 150),
-        ('heart', 'Mental health', 'Mood · Emotion<br>Clinical diagnosis via eHealth', 822, 439, 290, 124),
-        ('signal', 'Trauma-informed music<br>recommendations', '', 625, 574, 305, 108),
-        ('sliders', 'Adaptive experience', 'EMDR · Brain entrainment<br>Subaudible mantra', 285, 566, 295, 126),
-        ('tv', 'Watch live music<br>television together', '', 88, 439, 290, 124),
-        ('gift', 'Rewards', '', 140, 271, 208, 100),
-        ('care', 'Referral pathways', 'Live community · Live support<br>Live clinicians', 145, 104, 290, 126),
+        ('person', 'Self check-in', 'Mood + HR · HRV · BP · SpO₂<br>Oxytocin · Cortisol<span class="recommendation-context">Local time · Location<br>Weather · Temperature</span>', 770, 54, 360, 247),
+        ('music', 'Music features', 'Rhythm · Melody · Lyrics, plus more', 1157, 239, 384, 166),
+        ('book', 'Story and meaning', 'Hero’s Journey<br>Mindfulness · Dadirri<br>Maslow’s hierarchy of needs', 1368, 586, 384, 206),
+        ('heart', 'Mental health', 'Mood · Emotion<br>Clinical diagnosis via eHealth', 1301, 1018, 370, 177),
+        ('signal', 'Trauma-informed music<br>recommendations', '', 957, 1292, 410, 175),
+        ('sliders', 'Adaptive experience', 'EMDR · Brain entrainment<br>Subaudible mantra', 557, 1285, 363, 190),
+        ('tv', 'Watch live music<br>television together', '', 223, 1018, 380, 177),
+        ('gift', 'Rewards', '', 214, 616, 251, 146),
+        ('care', 'Referral pathways', 'Live community · Live support<br>Live clinicians', 381, 229, 340, 185),
     ]
     cards = []
     for i, (icon, title, subtext, x, y, w, h) in enumerate(nodes):
         detail = f'<p>{subtext}</p>' if subtext else ''
-        cards.append(f'''<li class="recommendation-node" style="--x:{x/12:.4f}%;--y:{y/7:.4f}%;--w:{w/12:.4f}%;--h:{h/7:.4f}%;--step:{i}"><span class="recommendation-number" aria-hidden="true">{i+1}</span><svg class="recommendation-icon" viewBox="0 0 24 24" aria-hidden="true">{icons[icon]}</svg><h3>{title}</h3>{detail}</li>''')
+        cards.append(f'''<li class="recommendation-node" style="--x:{x/19:.4f}%;--y:{y/15.95:.4f}%;--w:{w/19:.4f}%;--h:{h/15.95:.4f}%;--step:{i}"><span class="recommendation-number" aria-hidden="true">{i+1}</span><svg class="recommendation-icon" viewBox="0 0 24 24" aria-hidden="true">{icons[icon]}</svg><h3>{title}</h3>{detail}</li>''')
     def point(angle):
         a = math.radians(angle)
-        return (600 + 255*math.sin(a), 330 - 255*math.cos(a))
+        return (950 + 620*math.sin(a), 797 - 620*math.cos(a))
     arcs = []
-    for i, angle in enumerate([38, 70, 112, 155, 180, 205, 248, 290, 322]):
+    for i, angle in enumerate([21, 61, 100, 141, 180, 219, 259, 300, 340]):
         a, b = point(i*40), point((i+1)*40)
         x, y = point(angle)
-        arcs.append(f'''<g class="recommendation-connection" style="--step:{i}"><path class="recommendation-arc" pathLength="1" d="M{a[0]:.3f} {a[1]:.3f}A255 255 0 0 1 {b[0]:.3f} {b[1]:.3f}"/><path class="recommendation-arrow" d="m-8-5 8 5-8 5" transform="translate({x:.3f} {y:.3f}) rotate({angle})"/></g>''')
+        arcs.append(f'''<g class="recommendation-connection" style="--step:{i}"><path class="recommendation-arc" pathLength="1" d="M{a[0]:.3f} {a[1]:.3f}A620 620 0 0 1 {b[0]:.3f} {b[1]:.3f}"/><path class="recommendation-arrow" d="m-20-12 20 12-20 12" transform="translate({x:.3f} {y:.3f}) rotate({angle})"/></g>''')
     return f'''<section id="recommendations" class="section recommendation-section" aria-labelledby="recommendation-title">
 <div class="recommendation-panel">
 <div class="recommendation-diagram">
-<svg class="recommendation-orbit" viewBox="0 0 1200 700" aria-hidden="true">{''.join(arcs)}</svg>
+<svg class="recommendation-orbit" viewBox="0 0 1900 1595" aria-hidden="true">{''.join(arcs)}</svg>
 <div class="recommendation-centre"><img src="/lab/assets/universal-mind-flower.png" width="192" height="192" alt="" loading="lazy"><h2 id="recommendation-title">How we recommend music</h2></div>
 <ol class="recommendation-nodes">{''.join(cards)}</ol>
 </div>

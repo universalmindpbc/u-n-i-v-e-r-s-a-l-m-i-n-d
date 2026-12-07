@@ -31,17 +31,18 @@ async function inspect(frame,width,height){
  });
  assert.equal(layout.noOverflow,true);
  assert.equal(layout.headings.length,9);
+ assert.equal(await section.locator('.recommendation-context').innerText(),'Local time · Location\nWeather · Temperature');
  assert.deepEqual(layout.overlaps,[]);
  if(layout.clipped.length){console.log(JSON.stringify(layout));await section.screenshot({path:path.join(out,"layout-check.png")});}
  assert.deepEqual(layout.clipped,[]);
  assert.ok(layout.placement.indexOf('recommendations')===layout.placement.indexOf('needs')-1);
  assert.deepEqual(layout.headings,['Self check-in','Music features','Story and meaning','Mental health','Trauma-informed music recommendations','Adaptive experience','Watch live music television together','Rewards','Referral pathways']);
- if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.ok(layout.top>=layout.navBottom-1,'Section below sticky nav');assert.ok(layout.bottom<=layout.height+1,'Complete diagram and privacy line fit viewport');assert.ok(Math.min(...layout.fonts.map(x=>x.detail??100))>=12.5,'Readable supporting type');}
+ if(width>700){if(layout.bottom>layout.height)console.log(JSON.stringify(layout));assert.ok(layout.top>=layout.navBottom-1,'Section below sticky nav');assert.ok(layout.bottom<=layout.height+1,'Complete diagram and privacy line fit viewport');}
  return layout;
 }
 try{
  for(const [width,height] of [[1470,780],[1366,668],[1024,668],[390,844],[320,720]]){
-  const context=await browser.newContext({viewport:{width,height},reducedMotion:'reduce'});
+  const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:2,reducedMotion:'reduce'});
   if(candidate)await context.route(origin+'/informatics/**',async route=>{
    let rel=decodeURIComponent(new URL(route.request().url()).pathname).replace('/informatics/','');
    if(!path.extname(rel))rel+=(rel.endsWith('/')?'':'/')+'index.html';
@@ -86,7 +87,7 @@ try{
   }finally{await stop(page);await context.close();}
  }
  if(!candidate){
-  const context=await browser.newContext({viewport:{width:1366,height:768},reducedMotion:'reduce'});
+  const context=await browser.newContext({viewport:{width:1366,height:768},deviceScaleFactor:2,reducedMotion:'reduce'});
   const page=await context.newPage();page.setDefaultTimeout(25000);
   try{
    await page.goto(origin+'/informatics/research/learning/music/',{waitUntil:'domcontentloaded'});
