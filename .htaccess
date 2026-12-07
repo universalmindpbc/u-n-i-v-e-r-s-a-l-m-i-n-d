@@ -16,7 +16,7 @@ RewriteEngine On
 
 # BEGIN Portal navigation compatibility
 # Shareable short URL for Universal Learning; retain the visitor's current host.
-RewriteRule ^learning/?$ /informatics/research/learning/ [R=301,L,NE]
+RewriteRule ^learn/?$ /informatics/research/learning/ [R=301,L,NE]
 
 RewriteCond %{QUERY_STRING} !(^|&)(adaptiveFrame|musicTelevisionFrame|navigationShell|embedded)=1(&|$) [NC]
 RewriteCond %{THE_REQUEST} \s/+vogue/iam/[^?\s]+ [NC]
