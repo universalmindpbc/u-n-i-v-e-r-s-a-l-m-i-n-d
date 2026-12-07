@@ -1,4 +1,7 @@
 # BEGIN Portal navigation compatibility
+# Shareable short URL for Universal Learning; retain the visitor's current host.
+RewriteRule ^learning/?$ /informatics/research/learning/ [R=301,L,NE]
+
 RewriteCond %{QUERY_STRING} !(^|&)(adaptiveFrame|musicTelevisionFrame|navigationShell|embedded)=1(&|$) [NC]
 RewriteCond %{THE_REQUEST} \s/+vogue/iam/[^?\s]+ [NC]
 RewriteRule ^vogue/iam/(about\.html|business\-model\.html|impact\.html|index\.html|light\.html|our\-team\.html|privacy\-first\.html|program\.html|research\.html|science\.html|shop\.html|technology\-citizen\-needs\.html|technology\-inference\-engine\.html|traction\.html|vogue\-self\-report\.html)$ site-navigation/legacy.php [L]
