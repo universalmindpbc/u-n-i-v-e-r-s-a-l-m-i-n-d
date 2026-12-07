@@ -98,6 +98,10 @@ elif [[ "${1:-}" == directory ]]; then
 elif [[ "${1:-}" == informatics ]]; then
   # Informatics also validates discovery and exports inside its existing deploy scope.
   for source in "$ROOT_DIR"/Informatics/*.js; do "$NODE_BIN" --check "$source"; done
+elif [[ "${1:-}" == redirects ]]; then
+  # Redirect-only releases use the navigation check above, not media-app preflight.
+  bash -n "$ROOT_DIR/deploy-panthurlive.sh"
+  "$NODE_BIN" --check "$ROOT_DIR/site-navigation/routes.js"
 elif [[ "${1:-}" == events ]]; then
   for source in "$ROOT_DIR"/events/assets/*.js; do "$NODE_BIN" --check "$source"; done
   if command -v php >/dev/null 2>&1; then
