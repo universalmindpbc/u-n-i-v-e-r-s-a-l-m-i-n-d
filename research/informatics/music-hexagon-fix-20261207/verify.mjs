@@ -23,7 +23,9 @@ try {
   try {
    const response=await page.goto(origin+route+'?embedded=1',{waitUntil:'domcontentloaded'});
    assert.equal(response.status(),200);
-   assert.equal(sha(await response.body()),sha(source));
+   // The edge inserts its analytics beacon for browsers; exclude only that addition.
+   const served=(await response.text()).replace(/<script\b[^>]*\bsrc="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js\/[^"\s]+"[^>]*><\/script>\n?/g,'');
+   assert.equal(sha(served),sha(source));
    const figure=page.locator('.network-figure'),svg=page.locator('.music-network');
    await figure.scrollIntoViewIfNeeded();
    const geometry=await svg.evaluate(el=>{

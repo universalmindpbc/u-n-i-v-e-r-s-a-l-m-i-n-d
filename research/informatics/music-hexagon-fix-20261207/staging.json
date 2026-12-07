@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "mode": "staging",
+  "processAudioMuted": true,
+  "errors": [],
+  "results": [
+    {
+      "width": 1366,
+      "completeHexagon": true,
+      "geometry": {
+        "units": "userSpaceOnUse",
+        "bounds": [
+          "357",
+          "326",
+          "543",
+          "542"
+        ],
+        "sides": [
+          [
+            450,
+            326,
+            357,
+            380
+          ],
+          [
+            450,
+            326,
+            543,
+            380
+          ],
+          [
+            357,
+            380,
+            357,
+            488
+          ],
+          [
+            543,
+            380,
+            543,
+            488
+          ],
+          [
+            357,
+            488,
+            450,
+            542
+          ],
+          [
+            543,
+            488,
+            450,
+            542
+          ]
+        ],
+        "edges": 30,
+        "particles": 15
+      },
+      "animationAndPause": true,
+      "noOverflow": true,
+      "sourceSha256": "12e6e201f1164e6803fa1b0e437b27b27423941de9c10f0ae22fc26b4f31df68"
+    },
+    {
+      "width": 390,
+      "completeHexagon": true,
+      "geometry": {
+        "units": "userSpaceOnUse",
+        "bounds": [
+          "357",
+          "326",
+          "543",
+          "542"
+        ],
+        "sides": [
+          [
+            450,
+            326,
+            357,
+            380
+          ],
+          [
+            450,
+            326,
+            543,
+            380
+          ],
+          [
+            357,
+            380,
+            357,
+            488
+          ],
+          [
+            543,
+            380,
+            543,
+            488
+          ],
+          [
+            357,
+            488,
+            450,
+            542
+          ],
+          [
+            543,
+            488,
+            450,
+            542
+          ]
+        ],
+        "edges": 30,
+        "particles": 15
+      },
+      "animationAndPause": true,
+      "noOverflow": true,
+      "sourceSha256": "12e6e201f1164e6803fa1b0e437b27b27423941de9c10f0ae22fc26b4f31df68"
+    }
+  ]
+}
