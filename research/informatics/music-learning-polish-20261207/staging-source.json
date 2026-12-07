@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "sourceParity": [
+    {
+      "path": "research/learning/index.html",
+      "sha256": "5974e2bc28c8659efbe7de6f6cd37c6b79d542ac681ffa2b0ebd307dab432db3"
+    },
+    {
+      "path": "research/learning/music/index.html",
+      "sha256": "a11a4cf954385bf3500aaa2d33320d583885baa67fa70bc13de1edb34619f918"
+    },
+    {
+      "path": "research/learning/music/music.js",
+      "sha256": "38334b3c793f89efaa2610d86a5be6badc12928bd063b62a243d0c11783dbe44"
+    },
+    {
+      "path": "research/learning/music/music.css",
+      "sha256": "73d14fca2f0e60c0337aac3cc9980695db0df083164a55d6c987c4959be0ec9f"
+    },
+    {
+      "path": "research/learning/music/needs.html",
+      "sha256": "62b87578011f7b7545bcfa3f96f930ceff3b7b873ec371242dc0bdfdc8b527e0"
+    },
+    {
+      "path": "research/learning/music/needs.js",
+      "sha256": "628d1ea8d1e24edb59ecd2fd54bdbb641b5e0b3fb52db766d93e8243c60e3638"
+    },
+    {
+      "path": "research/learning/music/needs.css",
+      "sha256": "3c47f36a8af0ef14c34dffa2f85732453802893f3bfb053c5665558d8d31a655"
+    }
+  ],
+  "canonicalHTTP200": true,
+  "crawlableUpdatedContent": true,
+  "stagingNoindex": true
+}

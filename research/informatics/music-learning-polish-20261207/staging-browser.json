@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "results": [
+    {
+      "width": 1366,
+      "height": 768,
+      "noOverflow": true,
+      "studies": 20,
+      "researchCategories": 7,
+      "noSearchOrDropdowns": true,
+      "videoDecoded": true,
+      "videoMuted": true,
+      "offscreenPause": true,
+      "biologyPanels": 6,
+      "oneGraph": true,
+      "originalRadar": true,
+      "frameworkFlip": true,
+      "keyboardFlip": true
+    },
+    {
+      "width": 900,
+      "height": 768,
+      "noOverflow": true,
+      "studies": 20,
+      "researchCategories": 7,
+      "noSearchOrDropdowns": true,
+      "videoDecoded": true,
+      "videoMuted": true,
+      "offscreenPause": true,
+      "biologyPanels": 6,
+      "oneGraph": true,
+      "originalRadar": true,
+      "frameworkFlip": true,
+      "keyboardFlip": true
+    },
+    {
+      "width": 390,
+      "height": 768,
+      "noOverflow": true,
+      "studies": 20,
+      "researchCategories": 7,
+      "noSearchOrDropdowns": true,
+      "videoDecoded": true,
+      "videoMuted": true,
+      "offscreenPause": true,
+      "biologyPanels": 6,
+      "oneGraph": true,
+      "originalRadar": true,
+      "frameworkFlip": true,
+      "keyboardFlip": true
+    },
+    {
+      "width": 320,
+      "height": 768,
+      "noOverflow": true,
+      "studies": 20,
+      "researchCategories": 7,
+      "noSearchOrDropdowns": true,
+      "videoDecoded": true,
+      "videoMuted": true,
+      "offscreenPause": true,
+      "biologyPanels": 6,
+      "oneGraph": true,
+      "originalRadar": true,
+      "frameworkFlip": true,
+      "keyboardFlip": true
+    },
+    {
+      "musicFirst": true,
+      "researchLightbox": true,
+      "escapeClose": true,
+      "focusRestored": true,
+      "blackWhiteThemes": true,
+      "canonicalRoute": true
+    },
+    {
+      "noJavaScriptStudiesReadable": true
+    }
+  ]
+}
