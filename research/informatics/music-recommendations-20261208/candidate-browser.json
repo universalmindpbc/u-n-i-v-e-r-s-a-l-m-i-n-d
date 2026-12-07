@@ -140,6 +140,16 @@
       ]
     },
     {
+      "enlargedNodes": 9,
+      "escapeCloseAndFocusRestore": true,
+      "largeDiagram": {
+        "x": 24,
+        "y": 78.484375,
+        "width": 1318,
+        "height": 1106.734375
+      }
+    },
+    {
       "clockwiseReveal": {
         "order": [
           1,
@@ -232,7 +242,7 @@
       "height": 844,
       "navBottom": 50.59375,
       "top": 59.640625,
-      "bottom": 1900.578125,
+      "bottom": 1929.171875,
       "overlaps": [],
       "clipped": [],
       "fonts": [
@@ -299,7 +309,7 @@
       "height": 720,
       "navBottom": 50.59375,
       "top": 59.765625,
-      "bottom": 1943.734375,
+      "bottom": 1972.328125,
       "overlaps": [],
       "clipped": [],
       "fonts": [

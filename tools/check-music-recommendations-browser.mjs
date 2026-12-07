@@ -31,7 +31,7 @@ async function inspect(frame,width,height){
  });
  assert.equal(layout.noOverflow,true);
  assert.equal(layout.headings.length,9);
- assert.equal(await section.locator('.recommendation-context').innerText(),'Local time · Location\nWeather · Temperature');
+ assert.equal(await section.locator('.recommendation-node .recommendation-context').innerText(),'Local time · Location\nWeather · Temperature');
  assert.deepEqual(layout.overlaps,[]);
  if(layout.clipped.length){console.log(JSON.stringify(layout));await section.screenshot({path:path.join(out,"layout-check.png")});}
  assert.deepEqual(layout.clipped,[]);
@@ -56,6 +56,22 @@ try{
    assert.equal(await page.locator('#recommendations').getAttribute('data-recommendation-state'),'complete');
    if(width===1366||width===390)await page.screenshot({path:path.join(out,`${mode}-${width}.png`)});
    if(width===1366){
+    const openButtons=page.locator('.recommendation-open');
+    for(let i=0;i<9;i++){
+     await openButtons.nth(i).focus();await page.keyboard.press('Enter');
+     const dialog=page.locator('.recommendation-detail');await dialog.waitFor({state:'visible'});
+     assert.equal(await dialog.locator('h3').innerText(),await page.locator('.recommendation-node h3').nth(i).innerText());
+     if(i===0){assert.equal(await dialog.locator('.recommendation-context').innerText(),'Local time · Location\nWeather · Temperature');await page.screenshot({path:path.join(out,`${mode}-enlarged-node.png`)});}
+     await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);
+     assert.equal(await openButtons.nth(i).evaluate(el=>el===document.activeElement),true);
+    }
+    await page.locator('[data-recommendation-view-button="large"]').click();
+    const large=await page.locator('.recommendation-panel').boundingBox();
+    assert.ok(large.width>1200);assert.ok(large.height>900);
+    assert.ok(await page.locator('.recommendation-node p').first().evaluate(el=>parseFloat(getComputedStyle(el).fontSize))>14);
+    await page.locator('.recommendation-panel').screenshot({path:path.join(out,`${mode}-large-diagram.png`)});
+    await page.locator('[data-recommendation-view-button="fit"]').click();await inspect(page,width,height);
+    results.push({enlargedNodes:9,escapeCloseAndFocusRestore:true,largeDiagram:large});
     await page.emulateMedia({reducedMotion:'no-preference'});
     await page.locator('.recommendation-replay').waitFor({state:'visible'});
     await page.locator('.recommendation-replay').focus();await page.keyboard.press('Enter');
