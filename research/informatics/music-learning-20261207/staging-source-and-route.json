@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "sourceParity": [
+    "research/learning/music/index.html",
+    "research/learning/music/music.js",
+    "research/learning/music/music.css",
+    "research/learning/index.html",
+    "library-learning.js",
+    "library-learning.css",
+    "library-data/learning/music.json",
+    "library-data/learning/music-studies.csv",
+    "library-data/learning/music-outcomes.csv",
+    "library-data/learning/index.json",
+    "exports/manifest.json"
+  ],
+  "canonicalHTTP200": true,
+  "crawlableStudyText": true,
+  "stagingNoindex": true,
+  "persistentShell": true,
+  "learningFirst": true,
+  "returnNavigation": true,
+  "processAudioMuted": true,
+  "errors": []
+}

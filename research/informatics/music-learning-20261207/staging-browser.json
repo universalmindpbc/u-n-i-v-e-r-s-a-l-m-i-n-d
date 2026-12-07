@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "results": [
+    {
+      "width": 1440,
+      "hubs": 7,
+      "frameworkLayers": 6,
+      "radar": true,
+      "careInputs": true,
+      "filters": true,
+      "sorting": true,
+      "outcomeToggle": true,
+      "keyboardGraph": true,
+      "citationFocus": true,
+      "noPageOverflow": true
+    },
+    {
+      "width": 900,
+      "hubs": 7,
+      "frameworkLayers": 6,
+      "radar": true,
+      "careInputs": true,
+      "filters": true,
+      "sorting": true,
+      "outcomeToggle": true,
+      "keyboardGraph": true,
+      "citationFocus": true,
+      "noPageOverflow": true
+    },
+    {
+      "width": 390,
+      "hubs": 7,
+      "frameworkLayers": 6,
+      "radar": true,
+      "careInputs": true,
+      "filters": true,
+      "sorting": true,
+      "outcomeToggle": true,
+      "keyboardGraph": true,
+      "citationFocus": true,
+      "noPageOverflow": true
+    },
+    {
+      "width": 320,
+      "hubs": 7,
+      "frameworkLayers": 6,
+      "radar": true,
+      "careInputs": true,
+      "filters": true,
+      "sorting": true,
+      "outcomeToggle": true,
+      "keyboardGraph": true,
+      "citationFocus": true,
+      "noPageOverflow": true
+    },
+    {
+      "libraryFirst": true,
+      "soundResearchLightbox": true,
+      "escapeClose": true,
+      "focusRestored": true
+    },
+    {
+      "noJavaScriptAllStudiesAndHubs": true
+    }
+  ]
+}
