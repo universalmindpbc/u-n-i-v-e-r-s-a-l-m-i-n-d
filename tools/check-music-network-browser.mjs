@@ -75,6 +75,16 @@ try{
     await page.locator('.network-motion').click();
     await figure.screenshot({path:path.join(out,`${mode}-dark-desktop.png`)});
    }
+   if(!candidate && width===1366){
+    await page.goto(origin+'/informatics/research/learning/music/',{waitUntil:'domcontentloaded'});
+    const embedded=page.frameLocator('#connect-frame');
+    await embedded.locator('.network-figure').scrollIntoViewIfNeeded();
+    await embedded.locator('[data-network-playing="true"]').waitFor();
+    await embedded.locator('.network-motion').click();
+    assert.equal(await embedded.locator('.network-figure').getAttribute('data-network-playing'),'false');
+    await page.screenshot({path:path.join(out,`${mode}-canonical.png`)});
+    results.push({canonicalEmbeddedAnimation:true});
+   }
    results.push({width,height:768,distinctColours:3,noOverflow:true,pause:true,keyboardResume:true,offscreenPause:true});
   }finally{
    for(const frame of page.frames())await Promise.race([frame.evaluate(()=>document.querySelectorAll('audio,video').forEach(v=>v.pause())).catch(()=>{}),delay(1200)]);

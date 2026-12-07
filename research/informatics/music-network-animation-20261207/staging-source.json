@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "sourceParity": [
+    {
+      "path": "research/learning/index.html",
+      "sha256": "a29a5b65ac4a1fb298368d087a6cea01c6cee0129843941e98b2183e0d1d5abe"
+    },
+    {
+      "path": "research/learning/music/index.html",
+      "sha256": "dad5d068c0e2da74c6376288e9ec18a3761e54a44c80a6e890481048b44a38c9"
+    },
+    {
+      "path": "research/learning/music/music.js",
+      "sha256": "421e8d48224f0dc7758dc35d8013baa77eaef7b1c47d65bfff847ada838bc185"
+    },
+    {
+      "path": "research/learning/music/music.css",
+      "sha256": "106212b4fe84c927b4fd21c4e2874b9dad3024402316c7ceb12d1da1a7d9cf68"
+    },
+    {
+      "path": "research/learning/music/needs.html",
+      "sha256": "f6e0ba94506ef700c83c0bfb6c6fb445ce598234cebe4feaf3d35fe0afc4d176"
+    }
+  ],
+  "canonicalHTTP200": true,
+  "crawlableUpdatedContent": true,
+  "stagingNoindex": true
+}
