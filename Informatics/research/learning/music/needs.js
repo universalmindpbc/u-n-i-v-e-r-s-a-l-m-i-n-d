@@ -1,5 +1,46 @@
 // Keep the original I AM state machine; expose its state on the teaching button.
 (() => {
+  const video = document.querySelector('#needs-film');
+  const control = document.querySelector('.needs-motion');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = parent === window, userPaused = reducedMotion.matches, chosen = false;
+  video.muted = true;
+  video.defaultMuted = true;
+  video.volume = 0;
+  const paint = () => {
+    control.setAttribute('aria-pressed', String(userPaused));
+    control.setAttribute('aria-label', userPaused ? 'Play background video' : 'Pause background video');
+  };
+  const sync = () => {
+    if (visible && !video.hasAttribute('src')) {
+      video.src = video.dataset.src;
+      video.preload = 'metadata';
+    }
+    if (visible && !document.hidden && !userPaused) {
+      video.play().catch(error => {
+        if (error.name !== 'AbortError') {userPaused = true; paint();}
+      });
+    } else video.pause();
+    paint();
+  };
+  video.addEventListener('loadedmetadata', () => {
+    if (userPaused && video.currentTime === 0) video.currentTime = .1;
+  });
+  window.addEventListener('message', event => {
+    if (event.source !== parent || event.origin !== location.origin ||
+        event.data?.type !== 'music:needs-visibility') return;
+    visible = event.data.visible === true; sync();
+  });
+  control.addEventListener('click', () => {chosen = true; userPaused = !userPaused; sync();});
+  reducedMotion.addEventListener('change', () => {
+    if (!chosen) userPaused = reducedMotion.matches;
+    sync();
+  });
+  document.addEventListener('visibilitychange', sync);
+  window.addEventListener('pagehide', () => {visible = false; video.pause();});
+  sync();
+})();
+(() => {
   const overlay = document.querySelector('[data-tensor-overlay]');
   const opener = document.querySelector('.radar-toolbar [data-tensor-open]');
   const sync = () => {
@@ -7,6 +48,11 @@
     opener.setAttribute('aria-expanded', String(open));
     // The original overlay stays in the DOM. Hidden layers must not receive keyboard focus.
     overlay.inert = !open;
+    if (open) requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (!overlay.inert && !overlay.contains(document.activeElement)) {
+        overlay.querySelector('[data-tensor-close]')?.focus({preventScroll:true});
+      }
+    }));
   };
   new MutationObserver(sync).observe(overlay, {attributes:true, attributeFilter:['aria-hidden']});
   sync();

@@ -23,7 +23,7 @@ expected=[(s['id'],m,v) for s in d['studies'] for m in s['metrics'] for v in m.g
 assert len(rows)==len(expected)
 for row,(s,m,v) in zip(rows,expected):
  assert row['study_id']==s and row['value']==str(v['value']) and row['group']==v['label']
-sys.path.insert(0,str(ROOT/'tools'));from build_music_learning import graph
+sys.path.insert(0,str(ROOT/'tools'));from build_music_learning import graph,RESEARCH_GROUPS
 class Graph(HTMLParser):
  def __init__(self):super().__init__();self.edges=[]
  def handle_starttag(self,t,a):
@@ -40,7 +40,12 @@ assert not re.search(r'\b(?:should|could|would|PhD)\b',page,re.I)
 assert len(re.findall(r'class="study-card"',page))==20
 for f in ['technology-citizen-needs.js','technology-citizen-needs.css']:
  assert (OUT/'iam'/f).read_bytes()==(ROOT/'i  a m'/f).read_bytes()
-frame=(OUT/'needs.html').read_text();assert '<video' not in frame and 'data-tensor-open' in frame and 'data-tensor-close' in frame
+frame=(OUT/'needs.html').read_text();assert frame.count('<video')==1 and 'data-tensor-open' in frame and 'data-tensor-close' in frame
+assert 'muted playsinline loop preload="none"' in frame and 'rihanna-global-citizen-loop.mp4' in frame
+assert graph().count('class="network-outline"')==9
+assert set().union(*(ids for _,_,ids in RESEARCH_GROUPS))==studies.keys()
+assert page.count('data-research-category=')==7
+assert page.count('data-research-groups=')==20
 assert 'Needs &amp; song meaning' in frame and frame.count('data-radar viewBox')==1
 assert json.loads((DATA/'index.json').read_text())['modules'][0]['slug']=='music'
-print(json.dumps(dict(passed=True,studies=20,hubs=7,percentHeadlines=9,csvEquivalent=True,outcomeRows=len(rows),originalRadarIdentical=True,graphVertices=12,graphEdges=30,noResearchFilters=True)))
+print(json.dumps(dict(passed=True,studies=20,hubs=7,percentHeadlines=9,csvEquivalent=True,outcomeRows=len(rows),originalRadarIdentical=True,graphVertices=12,graphEdges=30,researchCategoryButtons=7,noSearchOrDropdowns=True,sharedRadarVideo=True)))

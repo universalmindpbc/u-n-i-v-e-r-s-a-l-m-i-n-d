@@ -4,9 +4,10 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const out=path.join(root,'research/informatics/music-learning-revision-20261207');
+const out=path.join(root,'research/informatics/music-learning-polish-20261207');
 const candidate=process.env.CANDIDATE==='1',mode=candidate?'candidate':'staging';
 const origin='https://staging.universalmind.tv';
+await fs.mkdir(out,{recursive:true});
 const server=await chromium.launchServer({executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',headless:true,args:['--mute-audio','--autoplay-policy=user-gesture-required']});
 assert.ok(server.process().spawnargs.includes('--mute-audio'));
 const browser=await chromium.connect(server.wsEndpoint());
@@ -33,12 +34,26 @@ try{
    await p.screenshot({path:path.join(out,`${mode}-hero-${width}.png`)});
    for(let i=0;i<6;i++){await p.locator(`[data-biology="${i}"]`).click();assert.equal(await p.locator(`[data-biology-panel="${i}"]`).isVisible(),true);}
    await p.locator('[data-biology="0"]').click();
+   assert.equal(await p.locator('.network-outline').count(),9);
+   assert.ok(await p.locator('.network-outline').first().evaluate(e=>parseFloat(getComputedStyle(e).strokeWidth)>parseFloat(getComputedStyle(document.querySelector('.network-link')).strokeWidth)));
    await p.locator('#hypothesis').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(out,`${mode}-network-${width}.png`)});
    await p.locator('#needs').scrollIntoViewIfNeeded();
    const f=p.frameLocator('#needs-frame');
    await f.locator('.sector').first().waitFor();
    assert.equal(await f.locator('.sector').count(),6);
-   assert.equal(await f.locator('video,audio').count(),0);
+   assert.equal(await f.locator('video').count(),1);
+   const film=f.locator('#needs-film');
+   await film.evaluate(v=>new Promise((resolve,reject)=>{const deadline=setTimeout(()=>reject(new Error('Video did not decode')),20000);const check=()=>{if(v.readyState>=2){clearTimeout(deadline);resolve();}};v.addEventListener('loadeddata',check,{once:true});v.addEventListener('seeked',check,{once:true});check();}));
+   assert.equal(await film.evaluate(v=>v.muted && v.volume===0 && v.paused),true,'Reduced-motion starts with a silent still frame');
+   if(width===1366){
+    await p.emulateMedia({reducedMotion:'no-preference'});
+    await film.evaluate(v=>new Promise((resolve,reject)=>{let tries=0;const tick=()=>{if(!v.paused&&v.currentTime>.4)resolve();else if(++tries>100)reject(new Error('Muted playback did not advance'));else setTimeout(tick,100);};tick();}));
+    assert.equal(await film.evaluate(v=>v.muted&&v.volume===0&&!v.paused),true);
+    await f.locator('.needs-motion').click();
+    assert.equal(await film.evaluate(v=>v.paused),true);
+    await f.locator('.needs-motion').click();
+   }
+   await film.evaluate(v=>{window.__musicTestFilm=v;});
    const bounds=await f.locator('.radar-frame').boundingBox();const frameBounds=await p.locator('#needs-frame').boundingBox();
    assert.ok(bounds.y>=frameBounds.y && bounds.y+bounds.height<=frameBounds.y+frameBounds.height+1,'Radar fits iframe');
    await f.locator('.sector').first().focus();await p.keyboard.press('Enter');
@@ -58,6 +73,7 @@ try{
    await f.locator('.radar-toolbar [data-tensor-open]').click();
    await f.locator('[data-tensor-close]:focus').waitFor();
    await p.screenshot({path:path.join(out,`${mode}-framework-${width}.png`)});
+   assert.equal(await film.evaluate(v=>v===window.__musicTestFilm),true,'One clip persists through the framework flip');
    await f.locator('[data-tensor-close]').click();
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'true');
    await f.locator('.radar-toolbar [data-tensor-open]').focus();await p.keyboard.press('Enter');
@@ -65,9 +81,19 @@ try{
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'false');
    await p.keyboard.press('Escape');assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'true');
    await p.locator('#publications h2').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(out,`${mode}-research-${width}.png`)});
+   const counts={'all':20,'mental-health':5,'pain-recovery':3,'brain-memory':3,'autonomic':3,'hormones-immunity':5,'gene-expression':2};
+   for(const [key,count] of Object.entries(counts)){
+    await p.locator('[data-research-category="'+key+'"]').click();
+    assert.equal(await p.locator('.study-card:not([hidden])').count(),count,key);
+    assert.equal(await p.locator('[data-research-category="'+key+'"]').getAttribute('aria-pressed'),'true');
+   }
+   await p.locator('[data-research-category="all"]').focus();await p.keyboard.press('Enter');
+   assert.equal(await p.locator('.study-card:not([hidden])').count(),20);
+   await p.locator('.study-card').first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+   await film.evaluate(v=>new Promise((resolve,reject)=>{const deadline=setTimeout(()=>reject(new Error('Offscreen video did not pause')),5000);const tick=()=>{if(v.paused){clearTimeout(deadline);resolve();}else setTimeout(tick,50);};tick();}));
    await p.locator('.study-card .study-detail').first().locator('summary').click();
    assert.equal(await p.locator('.study-card .study-detail[open]').count(),1);
-   results.push({width,height:768,noOverflow:true,studies:20,noFilters:true,biologyPanels:6,oneGraph:true,originalRadar:true,frameworkFlip:true,keyboardFlip:true});
+   results.push({width,height:768,noOverflow:true,studies:20,researchCategories:7,noSearchOrDropdowns:true,videoDecoded:true,videoMuted:true,offscreenPause:true,biologyPanels:6,oneGraph:true,originalRadar:true,frameworkFlip:true,keyboardFlip:true});
   }finally{await stop(p);await c.close();}
  }
  const journey=await setup(1366);
