@@ -1,0 +1,245 @@
+{
+  "passed": true,
+  "files": 34,
+  "bytes": 475890906,
+  "results": [
+    {
+      "path": "Informatics/exports/manifest-23834c17b9ab7ad679ebb9a882eafda5ef4a960f7d78ab47e82bee182b55b2b9.json",
+      "bytes": 2404527,
+      "matched": true,
+      "sha256": "9e949cc53dd6c0d9f0be284641cfa56f90ee184885ea7518df9837446a1603ee",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/manifest-88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0.json",
+      "bytes": 2404527,
+      "matched": true,
+      "sha256": "a4379db6d84bf46b328575310fb44b59e86c02ab4462b7573ee46f66d3905a99",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/manifest.json",
+      "bytes": 2404527,
+      "matched": true,
+      "sha256": "a4379db6d84bf46b328575310fb44b59e86c02ab4462b7573ee46f66d3905a99",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-14605e233a45d8af926022ef881080eba8f512dbfcea74139e4121bc392e087f.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "14605e233a45d8af926022ef881080eba8f512dbfcea74139e4121bc392e087f",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc.bin",
+      "bytes": 31535815,
+      "matched": true,
+      "sha256": "22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-44048fe5a23a7685553efa6205209852be185ff719ef4cc79fb7f8d75709e187.bin",
+      "bytes": 1149047,
+      "matched": true,
+      "sha256": "44048fe5a23a7685553efa6205209852be185ff719ef4cc79fb7f8d75709e187",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f.bin",
+      "bytes": 1183779,
+      "matched": true,
+      "sha256": "4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-6a058bdde724c4c037f51ad59e66f31160231f4681c7e0b3904b75f6e4bc6fdb.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "6a058bdde724c4c037f51ad59e66f31160231f4681c7e0b3904b75f6e4bc6fdb",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-6f52b3d1ace8167c63849820013b02f8bade7f1e1c176ed3cfc2e56735f3d09d.bin",
+      "bytes": 31530943,
+      "matched": true,
+      "sha256": "6f52b3d1ace8167c63849820013b02f8bade7f1e1c176ed3cfc2e56735f3d09d",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-dfb09b605992e97c174a9d1a4a40ceb3b1875dd278043585dcfb1d63f2edbff5.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "dfb09b605992e97c174a9d1a4a40ceb3b1875dd278043585dcfb1d63f2edbff5",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b",
+      "error": ""
+    },
+    {
+      "path": "Informatics/exports/part-ffe46cb4a8fc9a824bc8f0c026b8dd114ebceaa957f8776e0a2ef6ad7bdebcca.bin",
+      "bytes": 50331648,
+      "matched": true,
+      "sha256": "ffe46cb4a8fc9a824bc8f0c026b8dd114ebceaa957f8776e0a2ef6ad7bdebcca",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-data/learning/index.json",
+      "bytes": 1353,
+      "matched": true,
+      "sha256": "c7546c9439b9fb1afbb8d4963863f361fa5bc29bf8b6adb033bd5e09689ba78c",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-data/learning/music-outcomes.csv",
+      "bytes": 3501,
+      "matched": true,
+      "sha256": "7a18c0fc2072205e402c718fd9bde37583fc63a7defaf82c5f2ad46c5fd769cb",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-data/learning/music-studies.csv",
+      "bytes": 13298,
+      "matched": true,
+      "sha256": "0ad9f304a19e685cc3b48fb0a51d52790e66fc9a93c95cc1d6bae63f9203fe05",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-data/learning/music.json",
+      "bytes": 57075,
+      "matched": true,
+      "sha256": "445ff8913f89df7592a4c1fa8358c5239060c092df4a13d1d93eead5450518de",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-learning.css",
+      "bytes": 4381,
+      "matched": true,
+      "sha256": "fd9f274bd041b67881fcdab83d9c70ccba18ab8cf81197c964a8ebec97f64c1f",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library-learning.js",
+      "bytes": 14674,
+      "matched": true,
+      "sha256": "17c781f371adaeef13afd324fb00a582168f7716a0e5c5b4373fa05675890122",
+      "error": ""
+    },
+    {
+      "path": "Informatics/llms.txt",
+      "bytes": 11368,
+      "matched": true,
+      "sha256": "955a4115594604daa9bebe639ea2477e85e6ffd4e1b2e12c7ee80c9869f8384b",
+      "error": ""
+    },
+    {
+      "path": "Informatics/read/data.html",
+      "bytes": 189102,
+      "matched": true,
+      "sha256": "fbc381ebc6fbbd234e131b3a2aa1b439f00ad6bb4ddbc62f6693230a3856f5f4",
+      "error": ""
+    },
+    {
+      "path": "Informatics/read/index.html",
+      "bytes": 10982,
+      "matched": true,
+      "sha256": "5dbc5c92dc8544630df32cba5ccf5ae5acb65d25d51211ee23bdff77be06db27",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/iam/technology-citizen-needs.css",
+      "bytes": 78356,
+      "matched": true,
+      "sha256": "4e475a53ed8ecf9ad150c29b5c8d318773cc5037ff69e75596f5bf7c6b0e431e",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/iam/technology-citizen-needs.js",
+      "bytes": 66483,
+      "matched": true,
+      "sha256": "3dfbad0c8b60fc46ad094e83ec8a3cce02987c4ff1c011bc5990498d8458f53b",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/music.css",
+      "bytes": 8520,
+      "matched": true,
+      "sha256": "106212b4fe84c927b4fd21c4e2874b9dad3024402316c7ceb12d1da1a7d9cf68",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/music.js",
+      "bytes": 5796,
+      "matched": true,
+      "sha256": "421e8d48224f0dc7758dc35d8013baa77eaef7b1c47d65bfff847ada838bc185",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/needs.css",
+      "bytes": 3350,
+      "matched": true,
+      "sha256": "3c47f36a8af0ef14c34dffa2f85732453802893f3bfb053c5665558d8d31a655",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/needs.html",
+      "bytes": 27644,
+      "matched": true,
+      "sha256": "f6e0ba94506ef700c83c0bfb6c6fb445ce598234cebe4feaf3d35fe0afc4d176",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/needs.js",
+      "bytes": 4048,
+      "matched": true,
+      "sha256": "628d1ea8d1e24edb59ecd2fd54bdbb641b5e0b3fb52db766d93e8243c60e3638",
+      "error": ""
+    },
+    {
+      "path": "Informatics/library.html",
+      "bytes": 37052,
+      "matched": true,
+      "sha256": "1950766bf6068d2804c8f402e882f29a84ccd61d2c1ded6f16d293b414074a55",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/index.html",
+      "bytes": 15246,
+      "matched": true,
+      "sha256": "a29a5b65ac4a1fb298368d087a6cea01c6cee0129843941e98b2183e0d1d5abe",
+      "error": ""
+    },
+    {
+      "path": "Informatics/research/learning/music/index.html",
+      "bytes": 72328,
+      "matched": true,
+      "sha256": "12e6e201f1164e6803fa1b0e437b27b27423941de9c10f0ae22fc26b4f31df68",
+      "error": ""
+    }
+  ]
+}

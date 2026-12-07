@@ -1,0 +1,26 @@
+{
+  "approvedStagingCommit": "24979d2e2017d3e137216ccd2f952123ea13fef5",
+  "previousProductionCommit": "50931f946e0a6898c2ec1eade4bc8758624c93d1",
+  "authorization": "Ben explicitly signed off and requested production publication.",
+  "sourceChangesAfterApproval": false,
+  "deploymentMethod": "./deploy-panthurlive.sh informatics",
+  "status": "production-verified",
+  "changedUploads": 36,
+  "sourceFilesMatched": 34,
+  "sourceBytesVerified": 475890906,
+  "productionURL": "https://universalmind.tv/informatics/research/learning/music/",
+  "productionTag": "production-2026-12-07-1511",
+  "verifiedAt": "2026-12-07T15:11:02.200588+11:00",
+  "timezone": "Australia/Sydney",
+  "viewports": [
+    1366,
+    390
+  ],
+  "animationRoutesVerified": 15,
+  "hexagonSidesVerified": 6,
+  "studyCards": 20,
+  "researchCategories": 7,
+  "nativeFullscreenInvoked": false,
+  "browserAudioDisabledAtProcessLaunch": true,
+  "apiChange": false
+}
