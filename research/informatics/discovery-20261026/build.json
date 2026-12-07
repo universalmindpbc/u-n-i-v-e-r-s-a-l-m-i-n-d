@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "f27c34e3640fc024afe83a1453c8b2c0ebef46c208150cb7c51eb032afd72aec",
+  "datasetManifestSHA256": "9e949cc53dd6c0d9f0be284641cfa56f90ee184885ea7518df9837446a1603ee",
   "generatedAt": "2026-10-26",
   "publications": 1621,
   "atlas": 1001,
@@ -83,6 +83,7 @@
   "canonicalPaths": [
     "",
     "research/learning/",
+    "research/learning/music/",
     "research/learning/528-hz/",
     "research/learning/brain-entrainment/",
     "research/learning/emdr/",

@@ -1,0 +1,13 @@
+study_id,measure,kind,group,value,unit,ci_lower,ci_upper,note,source_url
+hole2015,Pain,estimate,Pain,-0.77,SMD,-0.99,-0.56,45 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
+hole2015,Anxiety,estimate,Anxiety,-0.68,SMD,-0.95,-0.41,43 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
+hole2015,Analgesic use,estimate,Analgesic use,-0.37,SMD,-0.54,-0.2,34 trials · negative values favour music · 95% CI.,https://pubmed.ncbi.nlm.nih.gov/26277246/
+hole2015,Length of stay,estimate,Length of stay,-0.11,SMD,-0.35,0.12,7 trials · interval crosses zero; no clear difference.,https://pubmed.ncbi.nlm.nih.gov/26277246/
+chlan2013,Anxiety vs usual care,estimate,Anxiety vs usual care,-19.5,mm VAS-A,-32.2,-6.8,Adjusted model including sedation frequency · 0–100 mm scale · p = 0.003.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3683448/
+nowak2020,24-hour opioid dose,bars,Music + suggestions,4,mg morphine equivalents,,,"Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred.",https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
+nowak2020,24-hour opioid dose,bars,Blank tape,5.3,mg morphine equivalents,,,"Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred.",https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/
+ferreri2019,Time experiencing chills,bars,Levodopa,65,% vs placebo,,,"Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration.",https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/
+ferreri2019,Time experiencing chills,bars,Risperidone,-43,% vs placebo,,,"Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration.",https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/
+bittman2005,Markers showing reversal,bars,Music-making,19,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/
+bittman2005,Markers showing reversal,bars,Rest,6,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/
+bittman2005,Markers showing reversal,bars,Continued stress,0,of 45 markers,,,Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results.,https://pubmed.ncbi.nlm.nih.gov/15668624/

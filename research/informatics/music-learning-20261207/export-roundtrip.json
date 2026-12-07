@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "datasetVersion": "23834c17b9ab7ad679ebb9a882eafda5ef4a960f7d78ab47e82bee182b55b2b9",
+  "records": [
+    {
+      "id": "library-data/learning/music.json",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 558
+    },
+    {
+      "id": "library-data/learning/music-studies.csv",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 20
+    },
+    {
+      "id": "library-data/learning/music-outcomes.csv",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 19
+    },
+    {
+      "id": "library-data/learning/index.json",
+      "jsonExact": true,
+      "csvExact": true,
+      "typedCsvRows": 49
+    }
+  ]
+}

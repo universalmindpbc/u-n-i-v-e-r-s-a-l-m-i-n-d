@@ -41,3 +41,5 @@ dialog.learning-lightbox::backdrop{background:#03080dcc;backdrop-filter:blur(5px
 .mantra-learning-card .brain-region circle{fill-opacity:1;stroke:none}
 .mantra-learning-card .network-link{fill:none;stroke-dasharray:3 6}
 @media(max-width:600px){.mantra-learning-card .learning-card-art .mantra-brain{width:112px;height:145px}}
+
+.music-learning-card .learning-card-art{background:linear-gradient(140deg,#183c50,#34686a)}.music-entry-graph{width:90%;height:100%;max-height:300px;fill:none;stroke:#9bcac6;stroke-width:1.1}.music-entry-graph g{fill:#b9e9da;stroke:#173e50;stroke-width:2}.music-entry-graph circle:last-child{fill:#f4d46e}

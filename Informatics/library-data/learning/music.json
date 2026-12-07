@@ -1,0 +1,708 @@
+{
+  "schemaVersion": "universal-music-learning/v1",
+  "reviewedAt": "2026-12-07",
+  "title": "Music",
+  "subtitle": "Message. Memory. Movement.",
+  "framing": "A genomics and systems biology hypothesis for music, focused on transcription and transcription factor binding motifs.",
+  "hypothesis": "Musical message, memory and movement may shape psychological and physiological states that converge on transcriptional regulation across interconnected gene networks.",
+  "selection": "A curated teaching selection prioritising substantial clinical samples, randomised or masked designs, and direct relevance to transcription and the proposed hubs. It includes null findings and preclinical evidence. It is not a systematic review or a pooled dataset.",
+  "references": [
+    {
+      "id": "slc6a4",
+      "number": 1,
+      "title": "NCBI Gene · SLC6A4, serotonin transporter",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/6532",
+      "note": "Established gene function; no music or lyrics intervention."
+    },
+    {
+      "id": "meaning",
+      "number": 2,
+      "title": "Koelsch et al. (2004) · Music, language and meaning: brain signatures of semantic processing · Nature Neuroscience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14983184/",
+      "note": "Music and language semantic priming; no SLC6A4 or transcription assay."
+    },
+    {
+      "id": "nilsson",
+      "number": 3,
+      "title": "Nilsson (2009) · Soothing music can increase oxytocin levels during bed rest after open-heart surgery · Journal of Clinical Nursing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19583647/",
+      "note": "Randomised trial, 40 patients; serum oxytocin, not OXTR transcription."
+    },
+    {
+      "id": "ooishi",
+      "number": 4,
+      "title": "Ooishi et al. (2017) · Increase in salivary oxytocin and decrease in salivary cortisol after listening to music · PLOS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0189075",
+      "note": "26 men; slow/fast music and salivary hormones; no receptor-gene assay."
+    },
+    {
+      "id": "quintana",
+      "number": 5,
+      "title": "Quintana et al. (2019) · Oxytocin pathway gene networks in the human brain · Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-019-08503-8",
+      "note": "Human brain expression atlas and co-expression; supports a network perspective, not a music response or this graph’s topology."
+    },
+    {
+      "id": "dolen",
+      "number": 6,
+      "title": "Dölen et al. (2013) · Social reward requires coordinated activity of nucleus accumbens oxytocin and serotonin · Nature",
+      "url": "https://doi.org/10.1038/nature12518",
+      "note": "Experimental mouse social-reward mechanism; no music intervention."
+    },
+    {
+      "id": "xu",
+      "number": 7,
+      "title": "Xu et al. (2009) · Early auditory enrichment with music enhances auditory discrimination learning and alters NR2B protein expression in rat auditory cortex · Behavioural Brain Research",
+      "url": "https://doi.org/10.1016/j.bbr.2008.07.018",
+      "note": "Developmental rat experiment; NMDA receptor-subunit protein, not human transcription."
+    },
+    {
+      "id": "sarkamo",
+      "number": 8,
+      "title": "Särkämö et al. (2008) · Music listening enhances cognitive recovery and mood after middle cerebral artery stroke · Brain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18287122/",
+      "note": "Randomised trial, 60 patients; cognition and mood, not NMDA biology."
+    },
+    {
+      "id": "ferreri",
+      "number": 9,
+      "title": "Ferreri et al. (2019) · Dopamine modulates the reward experiences elicited by music · PNAS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397525/",
+      "note": "Double-blind drug crossover, 27 analysed; dopaminergic signalling, not DRD2 expression."
+    },
+    {
+      "id": "witek",
+      "number": 10,
+      "title": "Witek et al. (2014) · Syncopation, body-movement and pleasure in groove music · PLOS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0094446",
+      "note": "Rhythmic complexity, pleasure and desire to move; no DRD2 assay."
+    },
+    {
+      "id": "bittman",
+      "number": 11,
+      "title": "Bittman et al. (2005) · Recreational music-making modulates the human stress response: a preliminary individualized gene expression strategy · Medical Science Monitor",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15668624/",
+      "note": "32 randomly assigned participants; 45 immune-related RNA markers; exploratory multigene result."
+    },
+    {
+      "id": "conrad",
+      "number": 12,
+      "title": "Conrad et al. (2007) · Overture for growth hormone: requiem for interleukin-6? · Critical Care Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18074473/",
+      "note": "Randomised pilot, ten critically ill patients; circulating IL-6 protein, not IL6 transcription."
+    },
+    {
+      "id": "koelsch",
+      "number": 13,
+      "title": "Koelsch et al. (2016) · The impact of acute stress on hormones and cytokines, and how their recovery is affected by music-evoked positive mood · Scientific Reports",
+      "url": "https://doi.org/10.1038/srep23008",
+      "note": "143 participants. Music changed mood; IL-6 recovery did not differ by stimulus (interaction p = 0.725)."
+    },
+    {
+      "id": "mehta",
+      "number": 14,
+      "title": "Mehta et al. (2017) · Genomewide DNA methylation analysis in combat veterans reveals a novel locus for PTSD · Acta Psychiatrica Scandinavica",
+      "url": "https://doi.org/10.1111/acps.12778",
+      "note": "96 veterans and 115 replication participants; PTSD association at DOCK2; no music intervention."
+    },
+    {
+      "id": "nr3c1",
+      "number": 15,
+      "title": "NCBI Gene · NR3C1, glucocorticoid receptor",
+      "url": "https://www.ncbi.nlm.nih.gov/gene/2908",
+      "note": "The receptor can act as a DNA-binding transcription factor and regulate other transcription factors."
+    },
+    {
+      "id": "mcgowan",
+      "number": 16,
+      "title": "McGowan et al. (2009) · Epigenetic regulation of the glucocorticoid receptor in human brain associates with childhood abuse · Nature Neuroscience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19234457/",
+      "note": "Postmortem tissue and promoter experiments connect methylation, transcription-factor binding and NR3C1 expression; not music evidence."
+    },
+    {
+      "id": "kanduri",
+      "number": 17,
+      "title": "Kanduri et al. (2015) · The effect of listening to music on human transcriptome · PeerJ",
+      "url": "https://peerj.com/articles/830/",
+      "note": "Peripheral-blood RNA after 20 minutes; 48 music listeners, 15 of whom also attended the control session. No direct TF binding or DNA methylation measurement."
+    },
+    {
+      "id": "telis",
+      "number": 18,
+      "title": "Cole et al. (2005) · Expression-based monitoring of transcription factor activity: the TELiS database · Bioinformatics",
+      "url": "https://doi.org/10.1093/bioinformatics/bti038",
+      "note": "UCLA’s Transcription Element Listening System: promoter-motif enrichment provides reverse inference of transcription-factor activity."
+    },
+    {
+      "id": "hole",
+      "number": 19,
+      "title": "Hole et al. (2015) · Music as an aid for postoperative recovery in adults · The Lancet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26277246/",
+      "note": "Systematic review of 73 randomised trials; clinical outcomes, not a genomics experiment."
+    },
+    {
+      "id": "chlan",
+      "number": 20,
+      "title": "Chlan et al. (2013) · Effects of patient-directed music on anxiety and sedative exposure during mechanical ventilation · JAMA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3683448/",
+      "note": "373 randomised; 241 contributed repeated anxiety measurements. Preference-based listening, not gene-directed selection."
+    },
+    {
+      "id": "nowak",
+      "number": 21,
+      "title": "Nowak et al. (2020) · Therapeutic suggestions during general anaesthesia, postoperative pain and opioid use · BMJ",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726311/",
+      "note": "385 analysed of 400 recruited. Combined music and spoken suggestions; component effects cannot be separated."
+    },
+    {
+      "id": "kakar",
+      "number": 22,
+      "title": "Kakar et al. (2023) · Effect of a music intervention on anxiety in adult critically ill patients · Journal of Intensive Care",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37592358/",
+      "note": "94 in the primary analysis; no significant anxiety reduction, providing a contrasting clinical result."
+    },
+    {
+      "id": "dadirri",
+      "number": 23,
+      "title": "Miriam Rose Foundation · Dadirri",
+      "url": "https://www.miriamrosefoundation.org.au/dadirri",
+      "note": "Cultural source for deep listening, reflection and stillness, shared by Dr Miriam-Rose Ungunmerr-Baumann. A distinct Aboriginal tradition, not a gene-targeting protocol."
+    },
+    {
+      "id": "maslow",
+      "number": 24,
+      "title": "Maslow (1943) · A theory of human motivation · Psychological Review",
+      "url": "https://doi.org/10.1037/h0054346",
+      "note": "Conceptual source for needs; the hierarchy is an interpretive framework, not a fixed sequence or gene map."
+    },
+    {
+      "id": "dock2-register",
+      "number": 25,
+      "title": "Universal Informatics · DOCK2 evidence register",
+      "url": "https://universalmind.tv/informatics/library-data/dock2-research-register.json",
+      "note": "Source map including Mehta (2017) and Logue (2020); the latter did not replicate cg16277944 in 513 veterans (Supplementary Table 5)."
+    }
+  ],
+  "hubs": [
+    {
+      "id": "message",
+      "label": "Message",
+      "gene": "SLC6A4",
+      "tag": "Language · lyrics",
+      "colour": "#6757bf",
+      "role": "Meaning, cognition & emotion",
+      "hypothesis": "The meanings we meet in lyrics and language may engage serotonin-related networks and, through wider stress and social pathways, influence transcriptional regulation.",
+      "foundation": "Music and words can prime semantic meaning. SLC6A4 encodes the serotonin transporter; cognition and emotion involve many genes and circuits.",
+      "question": "Does a meaningful musical message predict changes in gene-expression patterns or their upstream regulatory motifs?",
+      "boundary": "The message-to-SLC6A4 transcription link is a proposed connection. The cited semantic experiment does not assay this gene.",
+      "refs": [
+        "meaning",
+        "slc6a4",
+        "dolen"
+      ]
+    },
+    {
+      "id": "connection",
+      "label": "Memory",
+      "gene": "OXTR",
+      "tag": "Melody · musicianship",
+      "colour": "#267c67",
+      "role": "Connection across networks",
+      "hypothesis": "Familiar melodies, shared music and musicianship may engage oxytocin-related networks that connect social experience, learning and stress regulation.",
+      "foundation": "Music studies report changes in peripheral oxytocin. Brain-expression maps connect oxytocin-pathway genes with dopaminergic and other systems; mouse experiments connect oxytocin with serotonin in social reward.",
+      "question": "Are music-associated transcript changes enriched for regulatory pathways linked to oxytocin signalling and social experience?",
+      "boundary": "Oxytocin concentration, felt connection and OXTR expression are separate outcomes. The central placement of OXTR represents the hypothesis, not measured network centrality.",
+      "refs": [
+        "nilsson",
+        "ooishi",
+        "quintana",
+        "dolen"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "Memory",
+      "gene": "NMDA / GRIN",
+      "tag": "Melody · learning",
+      "colour": "#2083a0",
+      "role": "Learning & memory",
+      "hypothesis": "Melody and musical practice may engage plasticity-related networks involving NMDA receptors, with transcriptional changes as one possible route for longer-term adaptation.",
+      "foundation": "Early music enrichment increased NR2B protein in rat auditory cortex alongside auditory learning. A human stroke trial found cognitive benefits from daily music listening.",
+      "question": "Do listening or music-making relate to expression changes across glutamatergic and plasticity-related pathways?",
+      "boundary": "NMDA is a receptor family. GRIN genes encode its subunits, including GRIN2B for GluN2B/NR2B. Animal protein findings do not establish a human transcriptional effect.",
+      "refs": [
+        "xu",
+        "sarkamo"
+      ]
+    },
+    {
+      "id": "movement",
+      "label": "Movement",
+      "gene": "DRD2",
+      "tag": "Rhythm · time signature",
+      "colour": "#c65d35",
+      "role": "Reward, timing & motivation",
+      "hypothesis": "Rhythmic structure and the invitation to move may engage reward networks, with DRD2 as a candidate anchor for studying downstream transcriptional responses.",
+      "foundation": "A double-blind pharmacological experiment shows dopamine contributes causally to musical pleasure. Groove research connects syncopation with pleasure and desire to move.",
+      "question": "How do rhythm, movement and reward relate to coordinated gene-expression changes?",
+      "boundary": "The dopamine experiment manipulates drugs, not DRD2 transcription. It does not isolate time signature or demonstrate a rhythm-specific gene effect.",
+      "refs": [
+        "ferreri",
+        "witek"
+      ]
+    },
+    {
+      "id": "inflammation",
+      "label": "Immunity & inflammation",
+      "gene": "IL6",
+      "tag": "Immune signalling",
+      "colour": "#b58a23",
+      "role": "Inflammatory regulation",
+      "hypothesis": "Music-related changes in stress and social experience may influence immune transcriptional programmes, with IL6 as one candidate within a larger network.",
+      "foundation": "A small ICU pilot measured lower circulating IL-6 during music. A larger stress experiment found no music-related IL-6 recovery difference. Music-making research also examined immune-related RNA signatures.",
+      "question": "Do transcript profiles show coordinated changes in inflammatory signalling and associated transcription-factor motifs?",
+      "boundary": "IL-6 protein and IL6 RNA are different measurements. Direction and timing matter; lower values are not universally better.",
+      "refs": [
+        "conrad",
+        "koelsch",
+        "bittman"
+      ]
+    },
+    {
+      "id": "trauma",
+      "label": "Immunity & inflammation",
+      "gene": "DOCK2",
+      "tag": "Trauma-associated marker",
+      "colour": "#b58a23",
+      "role": "Immune signalling & PTSD research",
+      "hypothesis": "DOCK2 may serve as an exploratory marker within the immune and stress-related networks investigated alongside musical experience.",
+      "foundation": "Human PTSD research identified a DOCK2 methylation association and reported expression analyses. The wider repository records mixed replication.",
+      "question": "Does DOCK2 expression change alongside the wider transcriptome and psychological outcomes?",
+      "boundary": "DOCK2 means dedicator of cytokinesis 2; it is distinct from DOC2B. PTSD associations motivate this question but do not establish a music response or a validated recovery marker.",
+      "refs": [
+        "mehta",
+        "dock2-register"
+      ]
+    },
+    {
+      "id": "stress",
+      "label": "Immunity & inflammation",
+      "gene": "NR3C1",
+      "tag": "Cortisol signalling",
+      "colour": "#b58a23",
+      "role": "From stress hormones to transcription",
+      "hypothesis": "Music-related stress regulation may influence glucocorticoid signalling and the transcriptional programmes controlled by the NR3C1 receptor.",
+      "foundation": "NR3C1 encodes a glucocorticoid receptor that can act as a transcription factor. Music experiments measure cortisol responses; separate promoter research links NR3C1 regulation with early-life experience.",
+      "question": "Are glucocorticoid-response motifs enriched among genes whose expression changes with the intervention?",
+      "boundary": "Cortisol concentration does not directly measure NR3C1 expression, receptor sensitivity or binding-site occupancy.",
+      "refs": [
+        "nr3c1",
+        "mcgowan",
+        "ooishi",
+        "koelsch"
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "id": "hole2015",
+      "short": "Hole et al. · 2015",
+      "journal": "The Lancet",
+      "title": "Music as an aid for postoperative recovery in adults",
+      "sampleSize": null,
+      "sample": "73 randomised trials · trial sizes 20–458",
+      "design": "Systematic review & meta-analysis",
+      "blinding": "review",
+      "maskedRoles": "Masking varied across trials; awake listeners generally knew their condition.",
+      "categories": [
+        "clinical",
+        "psychology"
+      ],
+      "headline": "Recovery across 73 trials.",
+      "result": "Pooled results favoured music for pain, anxiety and analgesic use. Length of stay did not differ.",
+      "limitation": "Substantial clinical and statistical heterogeneity. Pooled standardised effects are not percentage improvements or evidence of a molecular mechanism.",
+      "reference": "hole",
+      "metrics": [
+        {
+          "kind": "estimate",
+          "label": "Pain",
+          "value": -0.77,
+          "ci": [
+            -0.99,
+            -0.56
+          ],
+          "unit": "SMD",
+          "note": "45 trials · negative values favour music · 95% CI."
+        },
+        {
+          "kind": "estimate",
+          "label": "Anxiety",
+          "value": -0.68,
+          "ci": [
+            -0.95,
+            -0.41
+          ],
+          "unit": "SMD",
+          "note": "43 trials · negative values favour music · 95% CI."
+        },
+        {
+          "kind": "estimate",
+          "label": "Analgesic use",
+          "value": -0.37,
+          "ci": [
+            -0.54,
+            -0.2
+          ],
+          "unit": "SMD",
+          "note": "34 trials · negative values favour music · 95% CI."
+        },
+        {
+          "kind": "estimate",
+          "label": "Length of stay",
+          "value": -0.11,
+          "ci": [
+            -0.35,
+            0.12
+          ],
+          "unit": "SMD",
+          "note": "7 trials · interval crosses zero; no clear difference."
+        }
+      ],
+      "repositoryId": null,
+      "featured": true
+    },
+    {
+      "id": "chlan2013",
+      "short": "Chlan et al. · 2013",
+      "journal": "JAMA",
+      "title": "Patient-directed music, anxiety and sedative exposure during mechanical ventilation",
+      "sampleSize": 373,
+      "sample": "373 randomised · 241 in repeated anxiety analysis",
+      "design": "Multicentre randomised trial",
+      "blinding": "open",
+      "maskedRoles": "Participants and care staff were aware of the listening condition.",
+      "categories": [
+        "clinical",
+        "psychology"
+      ],
+      "headline": "Choice in a difficult moment.",
+      "result": "Patient-directed music produced lower anxiety scores than usual care in adjusted analyses. The anxiety advantage over noise-abating headphones was not established.",
+      "limitation": "ICU patients and missing daily assessments limit generalisation. Music was tailored with a music therapist; this was not AI or gene-directed selection.",
+      "reference": "chlan",
+      "metrics": [
+        {
+          "kind": "estimate",
+          "label": "Anxiety vs usual care",
+          "value": -19.5,
+          "ci": [
+            -32.2,
+            -6.8
+          ],
+          "unit": "mm VAS-A",
+          "note": "Adjusted model including sedation frequency · 0–100 mm scale · p = 0.003."
+        }
+      ],
+      "repositoryId": null,
+      "featured": true
+    },
+    {
+      "id": "nowak2020",
+      "short": "Nowak et al. · 2020",
+      "journal": "BMJ",
+      "title": "Therapeutic suggestions with music during general anaesthesia",
+      "sampleSize": 385,
+      "sample": "385 analysed · 400 recruited",
+      "design": "Multicentre randomised trial",
+      "blinding": "double",
+      "maskedRoles": "Patients, anaesthesia/surgical teams and postoperative assessment staff were masked to tape allocation.",
+      "categories": [
+        "clinical",
+        "message"
+      ],
+      "headline": "Words and music during surgery.",
+      "result": "Patients receiving positive spoken suggestions with background music required less opioid medication after surgery than the blank-tape group.",
+      "limitation": "A combined intervention under general anaesthesia. The study cannot separate music from suggestions and does not test song lyrics or SLC6A4.",
+      "reference": "nowak",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "24-hour opioid dose",
+          "unit": "mg morphine equivalents",
+          "values": [
+            {
+              "label": "Music + suggestions",
+              "value": 4
+            },
+            {
+              "label": "Blank tape",
+              "value": 5.3
+            }
+          ],
+          "note": "Medians, not means · IQR 0–8 vs 2–12 · p = 0.002. No error bars inferred."
+        }
+      ],
+      "repositoryId": null,
+      "featured": true
+    },
+    {
+      "id": "ferreri2019",
+      "short": "Ferreri et al. · 2019",
+      "journal": "PNAS",
+      "title": "Dopamine modulates the reward experiences elicited by music",
+      "sampleSize": 27,
+      "sample": "27 analysed · chills analysis in 16 responders",
+      "design": "Randomised crossover drug experiment",
+      "blinding": "double",
+      "maskedRoles": "Drug capsules were double-blind; participants heard music in every session.",
+      "categories": [
+        "reward",
+        "movement"
+      ],
+      "headline": "A causal role for dopamine.",
+      "result": "Levodopa increased, and risperidone reduced, music-related pleasure and motivation relative to the placebo pattern.",
+      "limitation": "The intervention manipulates dopaminergic signalling. Risperidone is not specific to DRD2 alone; the study measures no gene-expression change.",
+      "reference": "ferreri",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "Time experiencing chills",
+          "unit": "% vs placebo",
+          "values": [
+            {
+              "label": "Levodopa",
+              "value": 65
+            },
+            {
+              "label": "Risperidone",
+              "value": -43
+            }
+          ],
+          "note": "Reported Figure 1 changes · 16 chills responders · drug contrast p < 0.019. This is time reporting chills, not dopamine concentration."
+        }
+      ],
+      "repositoryId": null,
+      "featured": true
+    },
+    {
+      "id": "sarkamo2008",
+      "short": "Särkämö et al. · 2008",
+      "journal": "Brain",
+      "title": "Music listening enhances cognitive recovery and mood after stroke",
+      "sampleSize": 60,
+      "sample": "60 randomised · 54 completed six-month follow-up",
+      "design": "Three-arm randomised trial",
+      "blinding": "single",
+      "maskedRoles": "Neuropsychological assessors were masked to allocation. Patients and music therapists knew the listening assignment.",
+      "categories": [
+        "memory",
+        "clinical"
+      ],
+      "headline": "Music and cognitive recovery.",
+      "result": "Daily music listening supported greater recovery in verbal memory and focused attention than audio books or usual care; mood also differed.",
+      "limitation": "A stroke-rehabilitation setting with repeated listening and standard care. No NMDA receptor or gene-expression assay.",
+      "reference": "sarkamo",
+      "metrics": [],
+      "repositoryId": null,
+      "featured": false
+    },
+    {
+      "id": "nilsson2009",
+      "short": "Nilsson · 2009",
+      "journal": "Journal of Clinical Nursing",
+      "title": "Soothing music and oxytocin after open-heart surgery",
+      "sampleSize": 40,
+      "sample": "40 patients · 20 per arm",
+      "design": "Randomised controlled trial",
+      "blinding": "unclear",
+      "maskedRoles": "Masking is not established in the reviewed abstract; music was audible to participants.",
+      "categories": [
+        "connection",
+        "hormones"
+      ],
+      "headline": "An oxytocin signal after surgery.",
+      "result": "The music arm showed an oxytocin increase during recovery. Baseline oxytocin differed between groups, and post-intervention levels did not differ significantly.",
+      "limitation": "Small trial with baseline imbalance. Serum oxytocin is not a measurement of OXTR transcription or felt connection.",
+      "reference": "nilsson",
+      "metrics": [],
+      "repositoryId": "pmid-19583647",
+      "featured": false
+    },
+    {
+      "id": "ooishi2017",
+      "short": "Ooishi et al. · 2017",
+      "journal": "PLOS ONE",
+      "title": "Salivary oxytocin and cortisol after slow- and fast-tempo music",
+      "sampleSize": 26,
+      "sample": "26 healthy men",
+      "design": "Within-participant listening experiment",
+      "blinding": "open",
+      "maskedRoles": "Participants heard distinguishable music sequences; no verified double masking.",
+      "categories": [
+        "connection",
+        "hormones",
+        "movement"
+      ],
+      "headline": "Tempo, hormones and the body.",
+      "result": "Slow music was followed by higher salivary oxytocin; fast music by lower salivary cortisol. Oxytocin changes did not correlate with self-reported emotion.",
+      "limitation": "A small male-only sample with short-term peripheral assays. Receptor transcription and DNA binding were not measured.",
+      "reference": "ooishi",
+      "metrics": [],
+      "repositoryId": "pmid-29211795",
+      "featured": false
+    },
+    {
+      "id": "kanduri2015",
+      "short": "Kanduri et al. · 2015",
+      "journal": "PeerJ",
+      "title": "The effect of listening to music on human transcriptome",
+      "sampleSize": 48,
+      "sample": "48 music listeners · 15 also completed a control session",
+      "design": "Controlled pre–post transcriptome study",
+      "blinding": "open",
+      "maskedRoles": "No randomised, blinded music allocation.",
+      "categories": [
+        "transcription",
+        "memory"
+      ],
+      "headline": "Listening at the level of RNA.",
+      "result": "Blood transcription profiles changed after 20 minutes of classical music, with prominent findings in musically experienced participants. Enriched functions included dopamine signalling and synaptic processes.",
+      "limitation": "Exploratory peripheral-blood associations. The control group overlaps the listening sample; 48 + 15 is not 63 independent people. No direct binding or methylation assay.",
+      "reference": "kanduri",
+      "metrics": [],
+      "repositoryId": null,
+      "featured": true
+    },
+    {
+      "id": "bittman2005",
+      "short": "Bittman et al. · 2005",
+      "journal": "Medical Science Monitor",
+      "title": "Recreational music-making and stress-related gene expression",
+      "sampleSize": 32,
+      "sample": "32 randomly assigned participants",
+      "design": "Randomised exploratory laboratory study",
+      "blinding": "unclear",
+      "maskedRoles": "Blinding is not established in the reviewed abstract.",
+      "categories": [
+        "transcription",
+        "inflammation"
+      ],
+      "headline": "Music-making and immune RNA.",
+      "result": "An exploratory individualised analysis identified reversal of stress-associated expression patterns in more markers after music-making than after rest or continued stress.",
+      "limitation": "Counts describe markers meeting the study’s reversal criterion, not people recovered or percentage reductions in inflammation. Multiple-testing and small-sample limits apply. No DNA methylation was measured.",
+      "reference": "bittman",
+      "metrics": [
+        {
+          "kind": "bars",
+          "label": "Markers showing reversal",
+          "unit": "of 45 markers",
+          "values": [
+            {
+              "label": "Music-making",
+              "value": 19
+            },
+            {
+              "label": "Rest",
+              "value": 6
+            },
+            {
+              "label": "Continued stress",
+              "value": 0
+            }
+          ],
+          "note": "Pearson-correlation criterion at p = 0.05 · 32 people across groups · abstract results."
+        }
+      ],
+      "repositoryId": "pmid-15668624",
+      "featured": true
+    },
+    {
+      "id": "koelsch2016",
+      "short": "Koelsch et al. · 2016",
+      "journal": "Scientific Reports",
+      "title": "Acute stress, hormones, cytokines and music-evoked positive mood",
+      "sampleSize": 143,
+      "sample": "143 adults · 71 music / 72 control",
+      "design": "Randomised laboratory stress experiment",
+      "blinding": "reported-double",
+      "maskedRoles": "Reported double-blind: experimenters were masked to the stimulus; participants were not told their group label, although music and the control sound were perceptibly different.",
+      "categories": [
+        "inflammation",
+        "hormones",
+        "psychology"
+      ],
+      "headline": "Mood and biology can diverge.",
+      "result": "Music improved mood and was associated with a stronger cortisol response. IL-6 changed after the stressor, but its recovery did not differ between auditory groups.",
+      "limitation": "IL-6 time × stimulus p = 0.725. Cortisol interaction p = 0.011 did not meet the paper’s p < 0.005 multiplicity threshold. No transcription assay.",
+      "reference": "koelsch",
+      "metrics": [],
+      "repositoryId": null,
+      "featured": false
+    },
+    {
+      "id": "conrad2007",
+      "short": "Conrad et al. · 2007",
+      "journal": "Critical Care Medicine",
+      "title": "Overture for growth hormone: requiem for interleukin-6?",
+      "sampleSize": 10,
+      "sample": "10 critically ill patients",
+      "design": "Small randomised pilot",
+      "blinding": "unclear",
+      "maskedRoles": "Masking is not established in the reviewed abstract.",
+      "categories": [
+        "inflammation",
+        "hormones"
+      ],
+      "headline": "An early immune signal.",
+      "result": "The pilot reported lower plasma IL-6 and epinephrine, alongside increased growth hormone, during a music intervention.",
+      "limitation": "Ten patients provide exploratory evidence. Circulating cytokine protein cannot establish IL6 transcription or a general anti-inflammatory effect.",
+      "reference": "conrad",
+      "metrics": [],
+      "repositoryId": null,
+      "featured": false
+    },
+    {
+      "id": "xu2009",
+      "short": "Xu et al. · 2009",
+      "journal": "Behavioural Brain Research",
+      "title": "Early music enrichment, learning and NR2B in rat auditory cortex",
+      "sampleSize": null,
+      "sample": "Rats · group sizes not verified from the abstract",
+      "design": "Developmental animal experiment",
+      "blinding": "preclinical",
+      "maskedRoles": "Randomisation and masking not established in the reviewed abstract.",
+      "categories": [
+        "memory",
+        "preclinical"
+      ],
+      "headline": "An NMDA receptor connection.",
+      "result": "Music enrichment beginning on postnatal day 14 improved auditory learning and increased NR2B protein in auditory cortex. Later start times did not alter NR2B expression.",
+      "limitation": "Preclinical, developmental and region-specific. Protein expression is distinct from RNA transcription; the study does not establish an adult human effect.",
+      "reference": "xu",
+      "metrics": [],
+      "repositoryId": "pmid-18706452",
+      "featured": false
+    },
+    {
+      "id": "kakar2023",
+      "short": "Kakar et al. · 2023",
+      "journal": "Journal of Intensive Care",
+      "title": "Music intervention and anxiety in critically ill adults",
+      "sampleSize": 94,
+      "sample": "94 patients in the primary analysis",
+      "design": "Multicentre randomised trial",
+      "blinding": "open",
+      "maskedRoles": "Listening assignment was apparent to participants; no verified double masking.",
+      "categories": [
+        "clinical",
+        "psychology"
+      ],
+      "headline": "A contrasting ICU result.",
+      "result": "This trial found no significant reduction in anxiety with the tested music intervention.",
+      "limitation": "Differences in baseline anxiety, timing, setting and intervention can affect results. This null finding belongs alongside positive trials.",
+      "reference": "kakar",
+      "metrics": [],
+      "repositoryId": null,
+      "featured": false
+    }
+  ]
+}

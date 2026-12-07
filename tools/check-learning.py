@@ -30,19 +30,19 @@ assert 'physicalAcoustics' not in m
 assert m['microdroplets']['streamId']=='485d250a2fcba20e8eb31bbe3b358221'
 assert 'code 133' in m['microdroplets']['stimulus']
 lib=json.loads((D/'learning/index.json').read_text())
-assert [item['slug'] for item in lib['modules']]==['528-hz','brain-entrainment','emdr','subaudible-mantra']
+assert [item['slug'] for item in lib['modules']]==['music','528-hz','brain-entrainment','emdr','subaudible-mantra']
 assert lib['planned']==[]
 with (D/'learning/528-hz.csv').open() as f:
  rows=list(csv.DictReader(f))
 assert len(rows)==sum(len(met['values']) for s in m['studies'] for met in s.get('metrics',[]))
-for rel in ['index.html','528-hz/index.html','brain-entrainment/index.html','emdr/index.html','subaudible-mantra/index.html']:
+for rel in ['index.html','music/index.html','528-hz/index.html','brain-entrainment/index.html','emdr/index.html','subaudible-mantra/index.html']:
  text=(ROOT/'Informatics/research/learning'/rel).read_text()
  assert 'universal / informatics' not in text.lower()
  assert text.count('class="brand-flower"')==2
  assert 'data-reading-background="white"' in text
  assert len(re.findall('rel="canonical"',text))==1
  assert not re.search(r'\b(?:should|could|would|shouldn.t|couldn.t|wouldn.t)\b',text,re.I)
-print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':4}))
+print(json.dumps({'passed':True,'module001Publications':12,'module001QuantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'availableModules':5}))
 
 module_html=(ROOT/"Informatics/research/learning/528-hz/index.html").read_text()
 delivery=module_html.split('id="delivery"')[1].split("</section>")[0]

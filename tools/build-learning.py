@@ -77,3 +77,6 @@ build_emdr(shell,arrow,wave)
 
 from build_mantra_learning import build as build_mantra
 build_mantra(shell,arrow,wave)
+
+from build_music_learning import build as build_music
+build_music()
