@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "mode": "staging",
+  "processAudioMuted": true,
+  "nativeFullscreen": false,
+  "errors": [],
+  "results": [
+    {
+      "musicFirst": true,
+      "researchLightbox": true,
+      "escapeClose": true,
+      "focusRestored": true,
+      "blackWhiteThemes": true,
+      "canonicalRoute": true
+    },
+    {
+      "noJavaScriptStudiesReadable": true
+    }
+  ]
+}

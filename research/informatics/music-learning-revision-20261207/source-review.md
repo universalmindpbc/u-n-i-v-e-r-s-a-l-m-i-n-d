@@ -231,8 +231,12 @@ Ten patients provide exploratory evidence. Circulating cytokine protein cannot e
 
 ## Verification
 
-The adjacent JSON reports record checks and outcomes. Candidate layout checks cover 1366, 900, 390 and 320 pixel viewports at 768 pixel height; no overflow, 20 study cards, one graph, six biology panels, the actual radar and framework, keyboard controls, details and JavaScript-disabled reading. Browsers use process-level --mute-audio, do not enter native fullscreen, and close all contexts. The complete export round-trip verifies exact JSON records and typed CSV representations against the published source. Final staging evidence and Git commit are recorded after deployment.
+The adjacent JSON reports record checks and outcomes. Candidate layout checks cover 1366, 900, 390 and 320 pixel viewports at 768 pixel height; no overflow, 20 study cards, one graph, six biology panels, the actual radar and framework, keyboard controls, details and JavaScript-disabled reading. Browsers use process-level --mute-audio, do not enter native fullscreen, and close all contexts. The complete export round-trip verifies exact JSON records and typed CSV representations against the published source. Staging verification passed for all four widths, the actual radar/framework controls, themes, Music entry, lightbox, focus return and Learning navigation. Seventeen static assets match by SHA-256; the server-rendered Library includes the current assets. All six complete-export parts are available with the expected byte counts. The release record identifies the deployed source commit.
 
 ## Hypothesis boundary
 
 The graph is a visual research hypothesis, not a proven gene network or one-to-one mapping from musical features to genes. Gene function, receptor activity, hormone or cytokine concentration, transcription and epigenetic regulation remain distinct. NMDA is a receptor family (GRIN genes). DOCK2 is the PTSD-associated candidate, not DOC2B. TELiS infers enrichment of regulatory motifs; it does not directly measure binding or DNA methylation. Each hub retains source footnotes in the page.
+
+## Verification-tool corrections
+
+The browser check now waits for the original framework to focus its close control before exercising keyboard layer selection. Media cleanup has a bounded wait for frames that are navigating. The static Library source is transformed by the existing research reader, so its rendered response is checked for current assets instead of raw byte equality. These corrections change verification only; the deployed site source remains commit 1822d4d15aef272fb6f12f18c421d61ebd8ff6cd.

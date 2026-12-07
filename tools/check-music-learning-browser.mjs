@@ -11,7 +11,7 @@ const server=await chromium.launchServer({executablePath:'/Users/benkorbel/Libra
 assert.ok(server.process().spawnargs.includes('--mute-audio'));
 const browser=await chromium.connect(server.wsEndpoint());
 const errors=[],results=[];
-const stop=async p=>{for(const f of p.frames())await f.evaluate(()=>document.querySelectorAll('audio,video').forEach(x=>x.pause())).catch(()=>{});};
+const stop=async p=>{for(const f of p.frames())await Promise.race([f.evaluate(()=>document.querySelectorAll('audio,video').forEach(x=>x.pause())).catch(()=>{}),new Promise(r=>setTimeout(r,1500))]);};
 async function setup(width,js=true){
  const c=await browser.newContext({viewport:{width,height:768},reducedMotion:'reduce',javaScriptEnabled:js});
  if(candidate)await c.route(origin+'/informatics/**',async r=>{
@@ -19,7 +19,7 @@ async function setup(width,js=true){
   const p=path.join(root,'Informatics',rel);
   try{await r.fulfill({status:200,contentType:{'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.csv':'text/csv','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2'}[path.extname(p)],body:await fs.readFile(p)});}catch{await r.continue();}
  });
- const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));return {c,p};
+ const p=await c.newPage();p.setDefaultTimeout(30000);p.setDefaultNavigationTimeout(30000);p.on('pageerror',e=>errors.push(e.message));return {c,p};
 }
 try{
  for(const width of process.env.JOURNEY_ONLY==='1'?[]:[1366,900,390,320]){
@@ -50,15 +50,18 @@ try{
    await p.screenshot({path:path.join(out,`${mode}-radar-${width}.png`)});
    await f.locator('.radar-toolbar [data-tensor-open]').click();
    await f.locator('.radar-frame.is-kernel-open').waitFor();
+   await f.locator('[data-tensor-close]:focus').waitFor();
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'false');
    await f.locator('.kernel-hit-layers [data-kernel-layer="needs"]').focus();await p.keyboard.press('Enter');
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('data-active-layer'),'needs');
    await p.keyboard.press('Escape');
    await f.locator('.radar-toolbar [data-tensor-open]').click();
+   await f.locator('[data-tensor-close]:focus').waitFor();
    await p.screenshot({path:path.join(out,`${mode}-framework-${width}.png`)});
    await f.locator('[data-tensor-close]').click();
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'true');
    await f.locator('.radar-toolbar [data-tensor-open]').focus();await p.keyboard.press('Enter');
+   await f.locator('[data-tensor-close]:focus').waitFor();
    assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'false');
    await p.keyboard.press('Escape');assert.equal(await f.locator('[data-tensor-overlay]').getAttribute('aria-hidden'),'true');
    await p.locator('#publications h2').scrollIntoViewIfNeeded();await p.screenshot({path:path.join(out,`${mode}-research-${width}.png`)});
@@ -70,9 +73,11 @@ try{
  const journey=await setup(1366);
  try{
   const p=journey.p;
+  console.log('Checking Learning order');
   await p.goto(origin+'/informatics/research/learning/?embedded=1',{waitUntil:'domcontentloaded'});
   assert.equal(await p.locator('.module-card').first().getAttribute('href'),'/informatics/research/learning/music/');
   await p.goto(origin+'/informatics/library.html?embedded=1&collection=sound&chapter=3',{waitUntil:'domcontentloaded'});
+  console.log('Checking research lightbox');
   const reader=p.frameLocator('#research-frame');
   await reader.locator('[data-music-learning]').waitFor({timeout:60000});
   await reader.locator('[data-music-learning]').click();
@@ -85,13 +90,28 @@ try{
    assert.equal(await music.locator('html').getAttribute('data-reading-background'),mode);
   }
   await music.locator('h1').click();await p.keyboard.press('Escape');
+  console.log('Checking lightbox focus return');
   assert.equal(await p.locator('#music-learning-dialog[open]').count(),0);
   await reader.locator('[data-music-learning]:focus').waitFor();
   await p.goto(origin+'/informatics/research/learning/music/',{waitUntil:'domcontentloaded'});
-  await p.locator('.study-card').first().waitFor({timeout:30000});
-  assert.equal(await p.locator('.study-card').count(),20);
+  console.log('Checking canonical page');
+  const direct=candidate?p:p.frameLocator('#connect-frame');
+  await direct.locator('.study-card').first().waitFor({timeout:30000});
+  assert.equal(await direct.locator('.study-card').count(),20);
+  if(!candidate){
+   console.log('Checking Learning return journey');
+   await direct.locator('footer a[href="/informatics/research/learning/"]').click();
+   console.log('Learning footer clicked');
+   await direct.locator('.module-card').first().waitFor();
+   console.log('Learning cards loaded');
+   assert.equal(await direct.locator('.module-card').first().getAttribute('href'),'/informatics/research/learning/music/');
+   await direct.locator('.module-card').first().click();
+   console.log('Music card clicked');
+   await direct.locator('.study-card').first().waitFor();
+   assert.ok(p.url().includes('/learning/music/'));
+  }
   results.push({musicFirst:true,researchLightbox:true,escapeClose:true,focusRestored:true,blackWhiteThemes:true,canonicalRoute:true});
- }finally{await stop(journey.p);await journey.c.close();}
+ }catch(error){console.log('Journey failure:',error.message);console.log('Open routes:',journey.p.frames().map(f=>f.url()));throw error;}finally{console.log('Closing journey browser');await stop(journey.p);await journey.c.close();}
  const fallback=await setup(390,false);
  try{await fallback.p.goto(origin+'/informatics/research/learning/music/?embedded=1');assert.equal(await fallback.p.locator('.study-card:visible').count(),20);assert.equal(await fallback.p.locator('[data-biology-panel]:visible').count(),6);results.push({noJavaScriptStudiesReadable:true});}finally{await fallback.c.close();}
  assert.deepEqual(errors,[]);const report={passed:true,mode,processAudioMuted:true,nativeFullscreen:false,errors,results};await fs.writeFile(path.join(out,`${mode}-${process.env.JOURNEY_ONLY==='1'?'journey':'browser'}.json`),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

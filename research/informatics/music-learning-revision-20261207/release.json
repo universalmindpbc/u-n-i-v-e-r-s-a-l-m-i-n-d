@@ -1,0 +1,18 @@
+{
+  "sourceCommit": "1822d4d15aef272fb6f12f18c421d61ebd8ff6cd",
+  "baseCommit": "35a28d9add7b874c5917d6bc318aa63fdfcc9181",
+  "productionReference": "50931f946e0a6898c2ec1eade4bc8758624c93d1",
+  "verifiedAt": "2026-12-07T02:32:19.754385+00:00",
+  "environment": "https://staging.universalmind.tv",
+  "page": "/informatics/research/learning/music/",
+  "deploymentMethod": "./deploy-panthur-staging.sh informatics",
+  "changedUploads": 25,
+  "productionModified": false,
+  "githubTarget": "origin/staging",
+  "browserReport": "staging-browser.json",
+  "sourceAndRoutingReport": "staging-source-and-route.json",
+  "exportReport": "export-roundtrip.json",
+  "apiChange": false,
+  "originalIamCodeIdentical": true,
+  "studies": 20
+}

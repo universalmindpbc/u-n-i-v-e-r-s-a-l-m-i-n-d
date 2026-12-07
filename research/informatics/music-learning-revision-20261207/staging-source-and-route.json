@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "sourceParity": [
+    {
+      "path": "research/learning/music/index.html",
+      "sha256": "07e5967f69a9a98364e91beeead46dfd196716e98254fe2bef187f5223386946"
+    },
+    {
+      "path": "research/learning/music/music.js",
+      "sha256": "75eaae39443653326d221d6bb19bb00a9f951159eda035d278febd28495d95fe"
+    },
+    {
+      "path": "research/learning/music/music.css",
+      "sha256": "3f8985373c7dd5fd31a7cf57b5c4828319cdcafc2b5a40017516455215dbaa2d"
+    },
+    {
+      "path": "research/learning/music/needs.html",
+      "sha256": "9e6c42839bfdf47716ae3033240777b8a69512f4a204bc13f83511595234c059"
+    },
+    {
+      "path": "research/learning/music/needs.js",
+      "sha256": "5910cc416a89ec4f73511be51dc3aa507478effe49a28fbe80b8248f5dd76251"
+    },
+    {
+      "path": "research/learning/music/needs.css",
+      "sha256": "1bf81128030f9de03c53786ee5f134f4f3c509989fec94159c9280f8f09afcdf"
+    },
+    {
+      "path": "research/learning/music/iam/technology-citizen-needs.js",
+      "sha256": "3dfbad0c8b60fc46ad094e83ec8a3cce02987c4ff1c011bc5990498d8458f53b"
+    },
+    {
+      "path": "research/learning/music/iam/technology-citizen-needs.css",
+      "sha256": "4e475a53ed8ecf9ad150c29b5c8d318773cc5037ff69e75596f5bf7c6b0e431e"
+    },
+    {
+      "path": "research/learning/index.html",
+      "sha256": "ae5192323caaaf3ccea24ae13ccc48b33bf2a84ae76646b550c7d8efa1bd92df"
+    },
+    {
+      "path": "library-learning.js",
+      "sha256": "17c781f371adaeef13afd324fb00a582168f7716a0e5c5b4373fa05675890122"
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "955a4115594604daa9bebe639ea2477e85e6ffd4e1b2e12c7ee80c9869f8384b"
+    },
+    {
+      "path": "read/data.html",
+      "sha256": "fbc381ebc6fbbd234e131b3a2aa1b439f00ad6bb4ddbc62f6693230a3856f5f4"
+    },
+    {
+      "path": "library-data/learning/music.json",
+      "sha256": "445ff8913f89df7592a4c1fa8358c5239060c092df4a13d1d93eead5450518de"
+    },
+    {
+      "path": "library-data/learning/music-studies.csv",
+      "sha256": "0ad9f304a19e685cc3b48fb0a51d52790e66fc9a93c95cc1d6bae63f9203fe05"
+    },
+    {
+      "path": "library-data/learning/music-outcomes.csv",
+      "sha256": "7a18c0fc2072205e402c718fd9bde37583fc63a7defaf82c5f2ad46c5fd769cb"
+    },
+    {
+      "path": "library-data/learning/index.json",
+      "sha256": "c7546c9439b9fb1afbb8d4963863f361fa5bc29bf8b6adb033bd5e09689ba78c"
+    },
+    {
+      "path": "exports/manifest.json",
+      "sha256": "a4379db6d84bf46b328575310fb44b59e86c02ab4462b7573ee46f66d3905a99"
+    }
+  ],
+  "serverRenderedLibraryUsesCurrentAssets": true,
+  "canonicalHTTP200": true,
+  "crawlableStudyText": true,
+  "stagingNoindex": true,
+  "completeExportParts": [
+    {
+      "file": "part-4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68.bin",
+      "bytes": 50331648,
+      "http200": true
+    },
+    {
+      "file": "part-22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc.bin",
+      "bytes": 31535815,
+      "http200": true
+    },
+    {
+      "file": "part-f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3.bin",
+      "bytes": 50331648,
+      "http200": true
+    },
+    {
+      "file": "part-bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111.bin",
+      "bytes": 50331648,
+      "http200": true
+    },
+    {
+      "file": "part-febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b.bin",
+      "bytes": 50331648,
+      "http200": true
+    },
+    {
+      "file": "part-4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f.bin",
+      "bytes": 1183779,
+      "http200": true
+    }
+  ],
+  "datasetVersion": "88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0"
+}
