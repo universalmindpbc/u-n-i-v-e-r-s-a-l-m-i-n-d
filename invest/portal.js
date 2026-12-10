@@ -48,7 +48,7 @@
   const compactMenu = matchMedia('(max-width:900px)');
   // Update the header flower on the page timeline instead of a compositor-only
   // CSS animation, retaining its angle when Safari changes fullscreen layers.
-  const brandFlower = document.querySelector('.brand-flower');
+  const brandFlowers = [...document.querySelectorAll('.brand-flower')];
   let flowerFrame = 0, flowerTime = null, flowerAngle = 0;
   function stopFlowerMotion() {
     cancelAnimationFrame(flowerFrame);
@@ -58,16 +58,16 @@
   function drawFlower(time) {
     if (flowerTime !== null) flowerAngle = (flowerAngle + (time - flowerTime) * .12) % 360;
     flowerTime = time;
-    brandFlower.style.transform = `rotate(${flowerAngle}deg)`;
+    brandFlowers.forEach(flower => { flower.style.transform = `rotate(${flowerAngle}deg)`; });
     flowerFrame = requestAnimationFrame(drawFlower);
   }
   function syncFlowerMotion() {
-    if (!brandFlower) return;
+    if (!brandFlowers.length) return;
     if (reducedMotion.matches || document.hidden || experience.hidden) {
       stopFlowerMotion();
       if (reducedMotion.matches) {
         flowerAngle = 0;
-        brandFlower.style.transform = 'rotate(0deg)';
+        brandFlowers.forEach(flower => { flower.style.transform = 'rotate(0deg)'; });
       }
     } else if (!flowerFrame) flowerFrame = requestAnimationFrame(drawFlower);
   }

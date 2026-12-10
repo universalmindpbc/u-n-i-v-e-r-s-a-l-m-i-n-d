@@ -65,7 +65,7 @@
         background: linear-gradient(#0009, transparent);
         pointer-events: none;
       }
-      .film-title { margin: 0; font: 400 13px/1.4 Arial, Helvetica, sans-serif; letter-spacing: .24em; }
+      .film-brand { margin: 0; gap: 12px; }
       .film-lightbox button { color: #fff; cursor: pointer; -webkit-tap-highlight-color: transparent; }
       .film-icon-button {
         display: inline-grid;

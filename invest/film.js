@@ -29,7 +29,8 @@
         };
         const fullscreenChange = () => {
           const active = fullscreenElement();
-          fullscreen.setAttribute("aria-label", active ? "Exit fullscreen" : "Enter fullscreen");
+          fullscreen.hidden = Boolean(active) || !fullscreenRequest();
+          fullscreen.setAttribute("aria-label", "Enter fullscreen");
           if (active === fullscreenRoot && filmOwnsFullscreen) {
             if (!dialog.open) { void exitFullscreen(); }
             else if (active !== lastFullscreenElement) {
@@ -142,10 +143,6 @@
           if (filmOwnsFullscreen && fullscreenElement() === fullscreenRoot) void exitFullscreen();
           opener.focus({ preventScroll: true });
         };
-        const toggleFullscreen = () => {
-          if (fullscreenElement()) void exitFullscreen();
-          else enterFullscreen();
-        };
         opener.addEventListener("click", () => {
           if (dialog.open) return;
           previousOverflow = document.body.style.overflow;
@@ -163,7 +160,7 @@
         dialog.addEventListener("cancel", (event) => { event.preventDefault(); close(); });
         centre.addEventListener("click", () => void play());
         retry.addEventListener("click", () => void start());
-        fullscreen.addEventListener("click", toggleFullscreen);
+        fullscreen.addEventListener("click", enterFullscreen);
         if (!fullscreenRequest()) fullscreen.hidden = true;
         for (const event of ["play", "pause", "ended"]) video.addEventListener(event, updatePlayback);
         for (const event of ["timeupdate", "durationchange", "loadedmetadata"]) video.addEventListener(event, updateTime);
