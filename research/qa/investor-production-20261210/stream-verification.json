@@ -1,0 +1,10 @@
+{
+  "requireSignedURLs": false,
+  "readyToStream": true,
+  "allowedOrigins": [
+    "staging.universalmind.tv",
+    "invest.universalmind.tv"
+  ],
+  "new_production_config_invites": 0,
+  "temporary_token_stored_in_production_config": false
+}
