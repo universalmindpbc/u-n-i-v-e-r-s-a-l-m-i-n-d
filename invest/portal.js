@@ -85,18 +85,8 @@
   let route = 'splash';
   let accessView = 'request';
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
-  const safari = /Safari\//.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|Edg|OPR|FxiOS/.test(navigator.userAgent);
-  const emailAutocomplete = [...document.querySelectorAll('#access input[type="email"]')]
-    .map(input => ({input, value: input.getAttribute('autocomplete')}));
   function updateFullscreen() {
     if (fullscreen) fullscreen.hidden = isFullscreen() || !(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
-    // Safari email suggestions can open browser UI during website fullscreen.
-    // Keep manual entry in place; restore the normal AutoFill hint outside it.
-    if (safari) emailAutocomplete.forEach(({input, value}) => {
-      if (isFullscreen()) input.setAttribute('autocomplete', 'off');
-      else if (value === null) input.removeAttribute('autocomplete');
-      else input.setAttribute('autocomplete', value);
-    });
   }
   function requestFullscreen() {
     const enter = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen;
