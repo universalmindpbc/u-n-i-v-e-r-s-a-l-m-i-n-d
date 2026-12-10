@@ -26,6 +26,9 @@ assert.match(html,/<header class="masthead">[\s\S]*?<nav class="primary-nav"[\s\
 assert.match(html,/<img class="hero-flower" src="assets\/entry-flower\.png"/);
 assert.match(js,/function closeMenu/);
 assert.doesNotMatch(css,/chapter-index/);
+assert.doesNotMatch(html,/<footer|invest\.universalmind\.tv|universal\/mind|(?:0[1-4] \/ )?Universal Mind<\/p>/);
+assert.match(html,/<span>universal mind<\/span>/);
+assert.doesNotMatch(room,/universal\/mind/);
 assert.match(css,/\.entered \.world\{display:none\}/);
 assert.match(css,/\.home-page\{[^}]*text-align:center/);
 assert.match(css,/prefers-reduced-motion/);
@@ -42,4 +45,4 @@ for(const php of [room,request]){assert.match(php,/hash_equals/);assert.match(ph
 assert.match(room,/session_regenerate_id\(true\)/);assert.match(room,/\$documents\[\$id\]/);
 assert.match(request,/LOCK_EX/);assert.match(request,/FILTER_VALIDATE_EMAIL/);assert.match(request,/\$recentPeer >= 5/);assert.match(request,/if \(!\$qa\)/);
 assert.match(read('private-deny.htaccess'),/Require all denied/);
-console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, shared favicon and private-access boundaries.');
+console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, single brand label, shared favicon and private-access boundaries.');
