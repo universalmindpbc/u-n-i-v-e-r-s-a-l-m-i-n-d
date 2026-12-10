@@ -30,3 +30,7 @@ Automated fullscreen checks simulate standard and prefixed DOM states only. They
 ## Publishing boundary
 
 Staging only. The production website and its main/tag records were not modified. No private request data or credentials are included in this record. The mail receipt is a deliberately labelled test.
+
+## Subsequent investigation
+
+A Safari-specific fullscreen editor candidate is now on staging. See `../investor-safari-fullscreen-20261211/README.md` for its exact source, tradeoff, automated checks and pending native Safari test. The earlier finding above records the state before this candidate.

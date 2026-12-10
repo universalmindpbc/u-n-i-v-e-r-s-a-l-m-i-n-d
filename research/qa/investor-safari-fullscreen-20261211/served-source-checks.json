@@ -1,0 +1,42 @@
+[
+  {
+    "environment": "staging",
+    "file": "index.html",
+    "status": 200,
+    "sourceSha256": "93bb1d3d6d51e41cadf740ce375c9716686ff4580d31ff53d73a3b32abb4a7a3",
+    "matches": "committed candidate",
+    "normalization": "Cloudflare-added analytics script excluded"
+  },
+  {
+    "environment": "staging",
+    "file": "portal.js",
+    "status": 200,
+    "sourceSha256": "229df249c9a771a5a13c1d97d48bed0a7b7c7a61b5e6fd36f4757467b97c9dc3",
+    "matches": "committed candidate",
+    "normalization": "none"
+  },
+  {
+    "environment": "staging",
+    "file": "creative.css",
+    "status": 200,
+    "sourceSha256": "964567f5640561641e3fce5de10cc0273123cadd52a3be4e63ad59dbabb03d07",
+    "matches": "committed candidate",
+    "normalization": "none"
+  },
+  {
+    "environment": "production",
+    "file": "portal.js",
+    "status": 200,
+    "sourceSha256": "8d6bcafee52de1579408c2205bcad0454e013e97cdf743704440ab671feb6ab8",
+    "matches": "unchanged origin/main",
+    "normalization": "none"
+  },
+  {
+    "environment": "production",
+    "file": "creative.css",
+    "status": 200,
+    "sourceSha256": "78754105eb1dba967bed797481777d610ed231fda83efe060bafc75e838b8c54",
+    "matches": "unchanged origin/main",
+    "normalization": "none"
+  }
+]
