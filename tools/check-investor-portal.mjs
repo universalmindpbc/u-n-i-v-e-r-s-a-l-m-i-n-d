@@ -53,4 +53,4 @@ assert.match(film,/require|decl/);assert.doesNotMatch(film,/\$invite|\$_SESSION\
 assert.match(player,/fetch\('film.php'/);assert.doesNotMatch(player,/da48a54|41af23d6|Bearer/);
 assert.doesNotMatch(player,/authorised invitation|data-film-access/);assert.match(player,/opener.focus/);assert.match(player,/video.removeAttribute\("src"\)/);
 assert.match(charts,/ArrowLeft/);assert.match(charts,/\$185,000/);assert.match(charts,/selected===index\?null:index/);
-assert.match(html,/class="room-contents" open/);assert.match(html,/id="phase-count">10/);
+assert.match(html,/<details class="room-contents">/);assert.match(html,/id="phase-count">10/);

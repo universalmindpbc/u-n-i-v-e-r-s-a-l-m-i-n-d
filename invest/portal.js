@@ -151,7 +151,10 @@
     if (content) content.scrollTop = 0;
     const title = pages.get(next)?.querySelector('h1');
     document.title = next === 'home' || next === 'splash' ? 'Universal Mind — Invest in human potential.' : `${title?.textContent} — Universal Mind`;
-    if (next === 'access') setAccessView(new URLSearchParams(search).get('view'));
+    if (next === 'access') {
+      document.querySelector('.room-contents')?.removeAttribute('open');
+      setAccessView(new URLSearchParams(search).get('view'));
+    }
     if (focus && next !== 'splash') title?.focus({preventScroll:true});
     updateFullscreen();
     syncFlowerMotion();
