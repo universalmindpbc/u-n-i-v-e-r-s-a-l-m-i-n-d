@@ -189,5 +189,13 @@
     });
   });
 
+  document.querySelector('[data-global-discover]')?.addEventListener('click', () => {
+    const section = document.querySelector('#global-participation');
+    if (!section || !content) return;
+    const top = content.scrollTop + section.getBoundingClientRect().top - content.getBoundingClientRect().top;
+    document.querySelector('#global-participation-title')?.focus({preventScroll:true});
+    content.scrollTo({top, behavior:reducedMotion.matches ? 'instant' : 'smooth'});
+  });
+
   updateFullscreen(); showRoute(location.hash, false);
 })();

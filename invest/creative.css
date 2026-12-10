@@ -71,3 +71,17 @@
   .global-purpose>p:first-child{font-size:25px;line-height:1.4}
   .global-purpose>p+p{font-size:16px;line-height:1.5;margin-top:12px}
 }
+
+
+/* Keep the funding composition complete before the next section enters view. */
+.opportunity-overview{display:flex;flex-direction:column;min-height:calc(100svh - 158 * var(--u))}
+.opportunity-overview>*{flex-shrink:0}
+.global-discover{display:grid;place-items:center;align-self:center;width:56px;height:56px;min-height:56px;margin:auto auto calc(12 * var(--u));padding:16px;border:0;background:none;color:#aaa}
+.global-discover svg{width:24px;height:24px;stroke-width:1;animation:global-cue-pulse 4s ease-in-out infinite}
+.global-discover:hover,.global-discover:focus-visible{color:#eee}
+.global-discover:hover svg,.global-discover:focus-visible svg{animation:none;opacity:1}
+.global-participation{margin-top:0}
+#global-participation-title:focus{outline:0}
+@keyframes global-cue-pulse{0%,100%{opacity:.45}50%{opacity:.9}}
+@media(max-width:900px){.opportunity-overview{min-height:calc(100svh - 108px)}.global-discover{margin-top:24px;margin-bottom:12px}.global-participation{margin-top:0}}
+@media(prefers-reduced-motion:reduce){.global-discover svg{animation:none;opacity:1}}
