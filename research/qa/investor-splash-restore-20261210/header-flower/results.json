@@ -1,0 +1,102 @@
+{
+  "checks": [
+    "Signed-off splash wording, Bodoni/Didot font stack, weight and responsive sizes restored on desktop and mobile",
+    "Splash has no multilingual wordmark; invest entry and simulated fullscreen still work",
+    "Existing flower sits left of the header text with clear spacing, rotates continuously, and becomes still with reduced motion",
+    "Top-left main-page wordmark still rotates; joined English and bold mind retained",
+    "All four navigation destinations and shared favicon retained",
+    "No JavaScript runtime errors"
+  ],
+  "layouts": [
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "19px",
+      "weight": "400",
+      "spacing": "6.84px",
+      "width": 1440,
+      "height": 1000,
+      "bodyWidth": 1440
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "brand": {
+        "loaded": true,
+        "src": "assets/entry-flower.png",
+        "flowerLeft": 140,
+        "flowerRight": 168,
+        "flowerWidth": 28,
+        "wordLeft": 180,
+        "wordRight": 311.3125,
+        "controlsLeft": 0,
+        "controlsWidth": 0,
+        "navLeft": 903.828125,
+        "navWidth": 396.171875,
+        "animation": "none"
+      }
+    },
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "15px",
+      "weight": "400",
+      "spacing": "4.2px",
+      "width": 390,
+      "height": 844,
+      "bodyWidth": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "brand": {
+        "loaded": true,
+        "src": "assets/entry-flower.png",
+        "flowerLeft": 20,
+        "flowerRight": 48,
+        "flowerWidth": 28,
+        "wordLeft": 60,
+        "wordRight": 181.9375,
+        "controlsLeft": 326,
+        "controlsWidth": 44,
+        "navLeft": 0,
+        "navWidth": 0,
+        "animation": "none"
+      }
+    },
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "13px",
+      "weight": "400",
+      "spacing": "3.12px",
+      "width": 320,
+      "height": 740,
+      "bodyWidth": 320
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "brand": {
+        "loaded": true,
+        "src": "assets/entry-flower.png",
+        "flowerLeft": 16,
+        "flowerRight": 44,
+        "flowerWidth": 28,
+        "wordLeft": 56,
+        "wordRight": 159.171875,
+        "controlsLeft": 260,
+        "controlsWidth": 44,
+        "navLeft": 0,
+        "navWidth": 0,
+        "animation": "none"
+      }
+    }
+  ],
+  "errors": [],
+  "audioDisabled": true,
+  "nativeFullscreenInvoked": false
+}
