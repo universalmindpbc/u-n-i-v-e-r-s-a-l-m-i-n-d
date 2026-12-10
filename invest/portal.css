@@ -29,3 +29,6 @@ html:fullscreen,html:-webkit-full-screen{width:100%;height:100%;background:#0505
 
 /* Existing I AM wordmark: light Helvetica Neue, the same language text and soft fades. */
 .wordmark{display:inline-grid;vertical-align:middle;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:100;letter-spacing:.28em;line-height:1.7;white-space:nowrap;text-transform:none}.wordmark-language{grid-area:1/1;align-self:center;justify-self:start;unicode-bidi:isolate;opacity:0;filter:blur(7px);transition:opacity 2s ease,filter 2s ease;pointer-events:none}.wordmark-language.is-visible{opacity:1;filter:blur(0)}.wordmark-language[lang="ar"]{letter-spacing:0}.wordmark strong{font-weight:700}
+
+/* Main investor header only; the signed-off splash remains independent. */
+.masthead .brand{gap:12px}.brand-flower{display:block;flex:none;width:28px;height:28px;object-fit:contain;animation:brand-flower-spin 3s linear infinite}@keyframes brand-flower-spin{to{transform:rotate(360deg)}}
