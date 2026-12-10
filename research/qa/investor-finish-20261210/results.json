@@ -1,0 +1,339 @@
+{
+  "checks": [
+    "Splash contains only name, flower and invest; no main-screen copy",
+    "Main screen reveals approved copy, coloured flower, four photograph sequence and transparent live-rain overlay",
+    "Expand icon disappears in simulated fullscreen and returns on exit",
+    "Four populated destinations, expandable details, active navigation and browser Back retain fullscreen",
+    "Funding pathway carries into Request access; required fields prevent incomplete submission",
+    "Invitation sign-in, invalid-code response and keyboard tab navigation work inside the experience",
+    "Pause and resume control the original rain",
+    "1920×1080, 390×844, 320×740 and 844×390: every destination fits horizontally and long content scrolls within the experience",
+    "Reduced motion keeps a static portrait and static rain, with no crossfade animation",
+    "Fullscreen refusal still opens the full-viewport site",
+    "Standalone invitation page remains available",
+    "No JavaScript runtime failures or failed first-party requests"
+  ],
+  "browserErrors": [],
+  "consoleErrors": [
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+  ],
+  "failedRequests": [
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "error": "csp"
+    }
+  ],
+  "layouts": [
+    {
+      "id": "home",
+      "width": 1440,
+      "height": 1000,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "contentBottom": 940,
+      "footerTop": 940,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "company",
+      "width": 1440,
+      "height": 1000,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "contentBottom": 940,
+      "footerTop": 940,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "science",
+      "width": 1440,
+      "height": 1000,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "contentBottom": 940,
+      "footerTop": 940,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "opportunity",
+      "width": 1440,
+      "height": 1000,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "contentBottom": 940,
+      "footerTop": 940,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "access",
+      "width": 1440,
+      "height": 1000,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "contentBottom": 940,
+      "footerTop": 940,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "home",
+      "width": 1920,
+      "height": 1080,
+      "pageScrollWidth": 1600,
+      "pageWidth": 1600,
+      "bodyScrollWidth": 1920,
+      "contentBottom": 1020,
+      "footerTop": 1020,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "company",
+      "width": 1920,
+      "height": 1080,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1920,
+      "contentBottom": 1020,
+      "footerTop": 1020,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "science",
+      "width": 1920,
+      "height": 1080,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1920,
+      "contentBottom": 1020,
+      "footerTop": 1020,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "opportunity",
+      "width": 1920,
+      "height": 1080,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1920,
+      "contentBottom": 1020,
+      "footerTop": 1020,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "access",
+      "width": 1920,
+      "height": 1080,
+      "pageScrollWidth": 1440,
+      "pageWidth": 1440,
+      "bodyScrollWidth": 1920,
+      "contentBottom": 1020,
+      "footerTop": 1020,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "home",
+      "width": 390,
+      "height": 844,
+      "pageScrollWidth": 390,
+      "pageWidth": 390,
+      "bodyScrollWidth": 390,
+      "contentBottom": 795,
+      "footerTop": 795,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "company",
+      "width": 390,
+      "height": 844,
+      "pageScrollWidth": 390,
+      "pageWidth": 390,
+      "bodyScrollWidth": 390,
+      "contentBottom": 795,
+      "footerTop": 795,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "science",
+      "width": 390,
+      "height": 844,
+      "pageScrollWidth": 390,
+      "pageWidth": 390,
+      "bodyScrollWidth": 390,
+      "contentBottom": 795,
+      "footerTop": 795,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "opportunity",
+      "width": 390,
+      "height": 844,
+      "pageScrollWidth": 390,
+      "pageWidth": 390,
+      "bodyScrollWidth": 390,
+      "contentBottom": 795,
+      "footerTop": 795,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "access",
+      "width": 390,
+      "height": 844,
+      "pageScrollWidth": 390,
+      "pageWidth": 390,
+      "bodyScrollWidth": 390,
+      "contentBottom": 795,
+      "footerTop": 795,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "home",
+      "width": 320,
+      "height": 740,
+      "pageScrollWidth": 320,
+      "pageWidth": 320,
+      "bodyScrollWidth": 320,
+      "contentBottom": 691,
+      "footerTop": 691,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "company",
+      "width": 320,
+      "height": 740,
+      "pageScrollWidth": 320,
+      "pageWidth": 320,
+      "bodyScrollWidth": 320,
+      "contentBottom": 691,
+      "footerTop": 691,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "science",
+      "width": 320,
+      "height": 740,
+      "pageScrollWidth": 320,
+      "pageWidth": 320,
+      "bodyScrollWidth": 320,
+      "contentBottom": 691,
+      "footerTop": 691,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "opportunity",
+      "width": 320,
+      "height": 740,
+      "pageScrollWidth": 320,
+      "pageWidth": 320,
+      "bodyScrollWidth": 320,
+      "contentBottom": 691,
+      "footerTop": 691,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "access",
+      "width": 320,
+      "height": 740,
+      "pageScrollWidth": 320,
+      "pageWidth": 320,
+      "bodyScrollWidth": 320,
+      "contentBottom": 691,
+      "footerTop": 691,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "home",
+      "width": 844,
+      "height": 390,
+      "pageScrollWidth": 844,
+      "pageWidth": 844,
+      "bodyScrollWidth": 844,
+      "contentBottom": 348,
+      "footerTop": 348,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "company",
+      "width": 844,
+      "height": 390,
+      "pageScrollWidth": 844,
+      "pageWidth": 844,
+      "bodyScrollWidth": 844,
+      "contentBottom": 348,
+      "footerTop": 348,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "science",
+      "width": 844,
+      "height": 390,
+      "pageScrollWidth": 844,
+      "pageWidth": 844,
+      "bodyScrollWidth": 844,
+      "contentBottom": 348,
+      "footerTop": 348,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "opportunity",
+      "width": 844,
+      "height": 390,
+      "pageScrollWidth": 844,
+      "pageWidth": 844,
+      "bodyScrollWidth": 844,
+      "contentBottom": 348,
+      "footerTop": 348,
+      "fullscreenOwner": true
+    },
+    {
+      "id": "access",
+      "width": 844,
+      "height": 390,
+      "pageScrollWidth": 844,
+      "pageWidth": 844,
+      "bodyScrollWidth": 844,
+      "contentBottom": 348,
+      "footerTop": 348,
+      "fullscreenOwner": true
+    }
+  ]
+}

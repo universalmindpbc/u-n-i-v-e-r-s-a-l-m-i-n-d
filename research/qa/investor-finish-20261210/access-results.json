@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "Real browser Request access submits successfully, returns a receipt and clears contact fields",
+    "Duplicate submission returns the same receipt without a duplicate request",
+    "Missing consent rejected",
+    "Invalid email rejected",
+    "Invalid pathway rejected",
+    "Honeypot rejected",
+    "Invalid CSRF rejected",
+    "Cross-origin request rejected",
+    "Oversized request rejected",
+    "A forged QA header cannot enable the reserved test address",
+    "Persistent request rate limit blocks a sixth distinct request",
+    "Invitation access rotates a secure session and preserves fullscreen ownership",
+    "Sign out returns to invitation sign-in",
+    "Private invitations, access-request records and unlisted documents cannot be read publicly"
+  ],
+  "outboundNotificationsSuppressed": true,
+  "requestReference": "UM-C9D994EF63",
+  "privateStorageVerified": true,
+  "testRecordCount": 5,
+  "notificationLogUnchanged": true,
+  "originalPrivateConfigurationRestoredExactly": true,
+  "temporaryTestInvitationAndRecordsRemoved": true,
+  "emailDeliveryTested": false
+}

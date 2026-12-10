@@ -1,0 +1,182 @@
+{
+  "nativeFullscreenInvoked": false,
+  "audioDisabled": true,
+  "checks": [
+    {
+      "width": 1440,
+      "time": 11000,
+      "opacity": [
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "time": 21000,
+      "opacity": [
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "time": 31000,
+      "opacity": [
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "time": 41000,
+      "opacity": [
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "time": 11000,
+      "opacity": [
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "time": 21000,
+      "opacity": [
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "time": 31000,
+      "opacity": [
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "time": 41000,
+      "opacity": [
+        {
+          "opacity": 0.5,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0.5,
+          "loaded": true
+        }
+      ]
+    }
+  ]
+}
