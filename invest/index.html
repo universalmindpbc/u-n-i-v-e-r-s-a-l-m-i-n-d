@@ -1,67 +1,119 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive"><meta name="theme-color" content="#050505">
   <meta name="description" content="Invest in human potential. A public benefit corporation for mental health.">
-  <meta name="theme-color" content="#000"><title>Universal Mind — Invest in human potential.</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="portal.css?v=20261210-approved-2">
-  <script src="home-rain.js?v=20261210-approved-2" defer></script>
-  <script src="portal.js?v=20261210-approved-2" defer></script>
+  <title>Universal Mind — Invest in human potential.</title>
+  <link rel="icon" href="assets/entry-flower.png"><link rel="stylesheet" href="portal.css?v=20261210-finish-1">
+  <script src="home-rain.js?v=20261210-finish-1" defer></script><script src="portal.js?v=20261210-finish-1" defer></script>
 </head>
-<body>
-  <canvas class="rain-canvas" data-rain-canvas aria-hidden="true"></canvas>
-  <div class="cinematic-stills" aria-hidden="true"><img class="microscopy" src="assets/microscopy.jpg" alt=""><img class="humanity" src="assets/humanity.jpg" alt=""><img class="earth" src="assets/earth.jpg" alt=""></div>
-  <div class="rain-vignette" aria-hidden="true"></div>
+<body data-route="splash">
+  <div class="world" aria-hidden="true">
+    <div class="cinematic-stills">
+      <img class="still portrait portrait-one" src="assets/portrait-lidia.jpg" alt="" fetchpriority="low" decoding="async">
+      <img class="still biology biology-one" src="assets/neurons.jpg" alt="" decoding="async">
+      <img class="still portrait portrait-two" src="assets/portrait-gray.jpg" alt="" decoding="async">
+      <img class="still biology biology-two" src="assets/neural-field.jpg" alt="" decoding="async">
+    </div>
+    <canvas class="rain-canvas" data-rain-canvas></canvas>
+    <div class="world-shade"></div>
+  </div>
   <main id="entry" class="entry">
     <div class="access-shell">
-      <img class="access-flower" src="assets/entry-flower.png" alt="" aria-hidden="true" fetchpriority="high">
-      <p class="access-title">u n i v e r s a l&nbsp;&nbsp;m i n d</p>
-      <h1>Invest in<br>human potential.</h1>
-      <p class="corporate-descriptor">A public benefit corporation<br>for mental health</p>
-      <button class="access-submit" id="enter" type="button">enter</button>
+      <img class="access-flower" src="assets/entry-flower.png" alt="" fetchpriority="high">
+      <h1 class="access-title">u n i v e r s a l&nbsp;&nbsp;m i n d</h1>
+      <button class="access-submit" id="enter" type="button">invest</button>
     </div>
   </main>
   <div id="experience" class="experience" hidden>
-    <header class="masthead"><a class="wordmark" href="#home">universal/mind</a><button class="icon-button" id="fullscreen" type="button" aria-label="Enter fullscreen"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></header>
-    <main class="home" id="home" tabindex="-1">
-      <div class="home-copy"><p class="eyebrow">Universal Mind</p><h2>Invest in<br>human potential.</h2><p class="corporate-descriptor">A public benefit corporation<br>for mental health</p></div>
-      <nav class="destinations" aria-label="Investor portal">
-        <a href="#company"><span>01 / The Company</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></a>
-        <a href="#science"><span>02 / The Science</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></a>
-        <a href="#opportunity"><span>03 / The Opportunity</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></a>
-        <a href="#access"><span>04 / Investor Access</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M6 5h9v9"/></svg></a>
+    <header class="masthead">
+      <a class="brand" href="#home" aria-label="Universal Mind — home"><img src="assets/entry-flower.png" alt="" width="48" height="48"><span>universal/mind</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#company">The Company</a><a href="#science">The Science</a><a href="#opportunity">The Opportunity</a><a href="#access">Investor Access</a>
       </nav>
-    </main>
-    <footer class="footer"><span>invest.universalmind.tv</span><button class="icon-button" data-open="access" aria-label="Investor Access"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3M12 14v2"/></svg></button></footer>
-  </div>
-  <button class="icon-button motion-control" id="motion" type="button" aria-label="Pause" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-icon" d="M9 5v14M15 5v14"/><path class="play-icon" d="m8 5 10 7-10 7z"/></svg></button>
+      <div class="header-controls">
+        <button class="icon-button" id="fullscreen" type="button" aria-label="Enter fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+      </div>
+    </header>
+    <main id="content" class="content">
+      <section class="page home-page" id="home" data-page aria-labelledby="home-title">
+        <div class="home-copy"><p class="eyebrow">Universal Mind</p><h1 id="home-title" tabindex="-1">Invest in<br>human potential.</h1><p class="corporate-descriptor">A public benefit corporation<br>for mental health</p></div>
+        <nav class="chapter-index" aria-label="Explore Universal Mind">
+          <a href="#company"><span class="index-number">01</span><span>The Company</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a href="#science"><span class="index-number">02</span><span>The Science</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a href="#opportunity"><span class="index-number">03</span><span>The Opportunity</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a href="#access"><span class="index-number">04</span><span>Investor Access</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </nav>
+      </section>
 
-  <dialog class="chapter" id="company" aria-labelledby="company-title"><div class="chapter-inner">
-    <div class="chapter-top"><span class="eyebrow">01</span><button class="icon-button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
-    <div class="chapter-copy"><h2 id="company-title" tabindex="-1">The Company</h2><p class="lead">The mission, the /iam portal, Universal Informatics, Universal Light, the intellectual property portfolio and the future SDK and API ecosystem.</p><p class="chapter-caption">What we are building.</p></div>
-  </div></dialog>
-  <dialog class="chapter" id="science" aria-labelledby="science-title"><div class="chapter-inner">
-    <div class="chapter-top"><span class="eyebrow">02</span><button class="icon-button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
-    <div class="chapter-copy"><h2 id="science-title" tabindex="-1">The Science</h2><p class="lead">The proposed doctorate, three-phase RCT, peer-reviewed evidence, research methodology, scientific collaborators and validation milestones.</p><p class="chapter-caption">How we intend to prove it.</p><p class="qualification">Hyperspectral inference of neurotransmitter-related gene expression remains a research hypothesis pending validation.</p></div>
-  </div></dialog>
-  <dialog class="chapter" id="opportunity" aria-labelledby="opportunity-title"><div class="chapter-inner">
-    <div class="chapter-top"><span class="eyebrow">03</span><button class="icon-button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
-    <h2 id="opportunity-title" tabindex="-1">The Opportunity</h2><p class="lead">Government grants, scientific philanthropy, impact investment, equity participation and the long-term commercial applications of the technology.</p><p class="chapter-caption">What participation makes possible.</p>
-    <div class="funding-pathways"><h3>One entrance. Three funding pathways.</h3><p class="one-mission">universal/mind<br><span>One mission</span></p><svg class="pathway-branches" viewBox="0 0 320 35" aria-hidden="true"><path d="M160 0 V16 M53 35 V16 H267 V35 M160 16 V35"/></svg>
-      <div class="pathways"><div><h4>Government</h4><p>Grants &amp; research funding</p><ul><li>Genomics</li><li>Defence</li><li>Youth mental health</li></ul></div><div><h4>Impact</h4><p>Scientific philanthropy &amp; impact funds</p><ul><li>Doctoral research</li><li>Clinical trials</li><li>Social outcomes</li></ul></div><div><h4>Capital</h4><p>Private &amp; institutional investment</p><ul><li>Venture capital</li><li>Music industry</li><li>Strategic investors</li></ul></div></div>
-    </div>
-    <div class="figures"><div><p>Estimated rebuild cost</p><strong>A$4M</strong><p>Existing digital assets</p></div><div><p>Proposed funding target</p><strong>US$555,000</strong></div><div><p>Intellectual property</p><strong>900 pages</strong><p>Provisional patent documentation</p></div><div><p>Research programme</p><strong>3 phases</strong><p>Proposed clinical validation</p></div></div>
-    <div class="funding-release"><h3>11.1% share release cap</h3><p>Stage gated as per the three-phase randomized controlled trial and traction per the provisional patent and partnerships within media.</p></div>
-    <p class="qualification">The A$4 million estimated replacement cost is not necessarily the market value of the assets or the company. Likewise, the provisional patent is not a granted patent, and hyperspectral inference of neurotransmitter-related gene expression remains a research hypothesis pending validation.</p>
-  </div></dialog>
-  <dialog class="chapter" id="access" aria-labelledby="access-title"><div class="chapter-inner">
-    <div class="chapter-top"><span class="eyebrow">04</span><button class="icon-button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
-    <h2 id="access-title" tabindex="-1">Investor Access</h2><p class="lead">A private, permission-based data room containing the investment memorandum, financials, asset register, patent documentation, research protocols and due diligence materials.</p><p class="chapter-caption">Where serious conversations begin.</p>
-    <fieldset class="pathway-picker"><legend>How would you like to participate?</legend><label><input type="radio" name="pathway" value="government" checked><span>Government</span></label><label><input type="radio" name="pathway" value="impact"><span>Impact</span></label><label><input type="radio" name="pathway" value="capital"><span>Capital</span></label></fieldset>
-    <div class="data-room"><h3>Private data room</h3><ul><li>Corporate &amp; governance</li><li>Science &amp; clinical research</li><li>Intellectual property</li><li>Technology &amp; digital assets</li><li>Financials &amp; capital structure</li><li>Milestones &amp; deployment</li><li>Team &amp; partnerships</li></ul><button class="text-button" id="open-data-room" type="button">Authenticated access</button></div>
-  </div></dialog>
-  <dialog class="chapter" id="data-room" aria-label="Private data room"><div class="chapter-inner"><div class="chapter-top"><span class="eyebrow">Investor Access</span><button class="icon-button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div id="private-view" aria-live="polite"></div></div></dialog>
+      <section class="page chapter-page" id="company" data-page hidden aria-labelledby="company-title">
+        <div class="chapter-heading"><p class="eyebrow">01 / Universal Mind</p><h1 id="company-title" tabindex="-1">The Company</h1><p class="chapter-caption">What we are building.</p></div>
+        <div class="editorial-grid">
+          <div class="chapter-introduction"><p class="lead">I AM brings electronic music, fashion and human connection together as a safe refuge in the moment.</p><p>I AM is a free online mental health resource for young people, framed through the lens of electronic music, fashion and online support, together as one.</p></div>
+          <div class="ecosystem">
+            <details open><summary><span>I AM</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>Universal Mind’s technology is built for electronic music and fashion publications, platforms and the influencer or creator networks of DJs, artists and models.</p><p class="small">Opt In. Privacy First.</p></div></details>
+            <details><summary><span>Universal Informatics</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>Bioinformatics platform for mental health.</p><p>OXTR gene expression. From transcription to the research data.</p><p>Transcription factors bind to locations on DNA and help regulate gene expression. Explore the process, inspect the binding-site data and read the research.</p></div></details>
+            <details><summary><span>Universal Light</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>Hyperspectral analysis. Systems biology. Mental health.</p><p class="small">Hyperspectral inference of neurotransmitter-related gene expression remains a research hypothesis pending validation.</p></div></details>
+            <details><summary><span>Intellectual property</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>The intellectual property portfolio and the future SDK and API ecosystem.</p><p class="small">The provisional patent is not a granted patent. Patent documentation and due diligence materials are reserved for permission-based access.</p></div></details>
+          </div>
+        </div>
+        <a class="chapter-next" href="#science"><span>The Science</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </section>
+
+      <section class="page chapter-page" id="science" data-page hidden aria-labelledby="science-title">
+        <div class="chapter-heading"><p class="eyebrow">02 / Universal Mind</p><h1 id="science-title" tabindex="-1">The Science</h1><p class="chapter-caption">How we intend to prove it.</p></div>
+        <div class="research-question"><p class="eyebrow">Research question</p><p class="lead">Does a 10-minute online, group electronic music intervention combining EMDR, brain entrainment, and sub-audible mantra, produce measurable immediate reductions in stress and increases in felt connection, centered on OXTR transcription?</p><p class="small">OXTR: oxytocin receptor gene.</p></div>
+        <div class="study-progression" aria-label="Proposed three-phase research programme"><div><p class="eyebrow">Phase 1</p><p class="phase-number">10<span>participants</span></p></div><div><p class="eyebrow">Phase 2</p><p class="phase-number">50<span>participants</span></p></div><div><p class="eyebrow">Phase 3</p><p class="phase-number">100<span>participants</span></p></div></div>
+        <p class="programme-note">The three-to-four-year programme progresses to N=50 and N=100 against agreed milestones. Funding remains stage-gated even if secured upfront.</p>
+        <div class="detail-pair">
+          <details><summary><span>Feasibility</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>A 6–12-month period of near-zero-cost EEG and ECG prototyping will pressure-test feasibility before the funded trial.</p><p class="small">Proposed doctorate and three-phase randomized controlled trial. Clinical outcomes remain subject to validation.</p></div></details>
+          <details><summary><span>Peer-reviewed evidence</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><p>We prioritise clinical guidelines, systematic reviews, meta-analyses and randomised controlled trials.</p><p>Heterogeneity, risk of bias, small samples and indirect evidence appear beside positive findings.</p><a class="text-link" href="https://universalmind.tv/vogue/iam/science.html" target="_blank" rel="noopener noreferrer">Research record<span class="sr-only"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></details>
+        </div>
+        <a class="chapter-next" href="#opportunity"><span>The Opportunity</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </section>
+
+      <section class="page chapter-page" id="opportunity" data-page hidden aria-labelledby="opportunity-title">
+        <div class="chapter-heading"><p class="eyebrow">03 / Universal Mind</p><h1 id="opportunity-title" tabindex="-1">The Opportunity</h1><p class="chapter-caption">What participation makes possible.</p></div>
+        <div class="opportunity-intro"><div><p class="eyebrow">Combined funding target</p><p class="funding-total">US$555,000</p><p class="small">Government · Impact · Capital</p></div><div class="participation-vision"><p class="eyebrow">Our vision</p><p class="lead">People, business and government,<br>together as one.</p><p>An equal balance of participation.</p></div></div>
+        <div class="funding-pathways"><h2>One entrance. Three funding pathways.</h2><div class="pathways">
+          <div><p class="index-number">01</p><h3>Government</h3><p>Grants &amp; research funding</p><ul><li>Genomics</li><li>Defence</li><li>Youth mental health</li></ul><button class="text-link" data-participate="government">Request access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+          <div><p class="index-number">02</p><h3>Impact</h3><p>Scientific philanthropy &amp; impact funds</p><ul><li>Doctoral research</li><li>Clinical trials</li><li>Social outcomes</li></ul><button class="text-link" data-participate="impact">Request access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+          <div><p class="index-number">03</p><h3>Capital</h3><p>Private &amp; institutional investment</p><ul><li>Venture capital</li><li>Music industry</li><li>Strategic investors</li></ul><button class="text-link" data-participate="capital">Request access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+        </div></div>
+        <div class="capital-terms"><div><p class="eyebrow">Capital participation</p><p class="release-cap">11.1%<span>share release cap</span></p></div><p>Stage gated as per the three-phase randomized controlled trial and traction per the provisional patent and partnerships within media.</p></div>
+        <p class="qualification">The US$555,000 target combines government, impact and capital funding. The 11.1% share release cap relates to equity participation. The participation balance is a vision, not a fixed allocation.</p>
+        <a class="chapter-next" href="#access"><span>Investor Access</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </section>
+
+      <section class="page chapter-page access-page" id="access" data-page hidden aria-labelledby="access-title">
+        <div class="chapter-heading"><p class="eyebrow">04 / Universal Mind</p><h1 id="access-title" tabindex="-1">Investor Access</h1><p class="chapter-caption">Where serious conversations begin.</p></div>
+        <div class="access-grid">
+          <div class="access-introduction"><p class="lead">A private, permission-based data room containing the investment memorandum, financials, asset register, patent documentation, research protocols and due diligence materials.</p>
+            <details class="room-contents"><summary><span>Private data room</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary><div><ul><li>Corporate &amp; governance</li><li>Science &amp; clinical research</li><li>Intellectual property</li><li>Technology &amp; digital assets</li><li>Financials &amp; capital structure</li><li>Milestones &amp; deployment</li><li>Team &amp; partnerships</li></ul><p class="small">Documents are shared individually with authorised recipients.</p></div></details>
+          </div>
+          <div class="access-actions">
+            <div class="access-tabs" role="tablist" aria-label="Investor access"><button id="request-tab" role="tab" aria-selected="true" aria-controls="request-panel" data-access-view="request">Request access</button><button id="sign-in-tab" role="tab" aria-selected="false" aria-controls="sign-in-panel" tabindex="-1" data-access-view="sign-in">Invitation sign-in</button></div>
+            <div id="request-panel" role="tabpanel" aria-labelledby="request-tab">
+              <form id="request-form" method="post" action="request.php">
+                <div class="field-row"><div class="field"><label for="request-name">Name</label><input id="request-name" name="name" autocomplete="name" required maxlength="120"></div><div class="field"><label for="request-email">Email</label><input id="request-email" name="email" type="email" autocomplete="email" required maxlength="254"></div></div>
+                <div class="field"><label for="request-organisation">Organisation <span>(optional)</span></label><input id="request-organisation" name="organisation" autocomplete="organization" maxlength="160"></div>
+                <fieldset class="pathway-picker"><legend>Participation pathway</legend><label><input type="radio" name="pathway" value="government" required><span>Government</span></label><label><input type="radio" name="pathway" value="impact" required><span>Impact</span></label><label><input type="radio" name="pathway" value="capital" required><span>Capital</span></label></fieldset>
+                <div class="field"><label for="request-message">Your interest <span>(optional)</span></label><textarea id="request-message" name="message" rows="2" maxlength="1500"></textarea></div>
+                <div class="website-field" aria-hidden="true"><label for="request-website">Website</label><input id="request-website" name="website" tabindex="-1" autocomplete="off"></div>
+                <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Use my details to review and respond to this request.</span></label>
+                <button class="button-primary" id="request-submit" type="submit">Request access<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+                <p class="form-status" id="request-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+            <div id="sign-in-panel" role="tabpanel" aria-labelledby="sign-in-tab" hidden><div id="private-view" aria-live="polite"></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><a href="#home">invest.universalmind.tv</a><span class="footer-chapter" id="footer-chapter">Universal Mind</span><button class="icon-button" id="motion" type="button" aria-label="Pause background motion" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-icon" d="M9 6v12M15 6v12"/><path class="play-icon" d="m8 5 10 7-10 7z"/></svg></button></footer>
+  </div>
+  <dialog id="navigation" class="navigation-dialog" aria-label="Navigation"><div class="navigation-top"><img src="assets/entry-flower.png" alt="Universal Mind" width="48" height="48"><button class="icon-button" id="menu-close" aria-label="Close navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><nav aria-label="Mobile navigation"><a href="#company"><span>01</span>The Company</a><a href="#science"><span>02</span>The Science</a><a href="#opportunity"><span>03</span>The Opportunity</a><a href="#access"><span>04</span>Investor Access</a></nav><a class="navigation-home" href="#home">Universal Mind</a></dialog>
 </body>
 </html>

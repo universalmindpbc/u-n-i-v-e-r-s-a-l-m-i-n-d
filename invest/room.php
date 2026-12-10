@@ -62,7 +62,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
             header('Location: room.php', true, 303); exit;
         }
         http_response_code(403);
-        $error = 'password not recognised';
+        $error = 'Invitation code not recognised or expired.';
     }
 } elseif (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'GET' && ($_SERVER['REQUEST_METHOD'] ?? '') !== 'HEAD') {
     header('Allow: GET, HEAD, POST'); http_response_code(405); exit;
@@ -91,20 +91,19 @@ if (isset($_GET['document'])) {
 header('Content-Type: text/html; charset=UTF-8');
 ?>
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="portal.css?v=20261210-approved-2"><script src="home-rain.js?v=20261210-approved-2" defer></script><script src="portal.js?v=20261210-approved-2" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" href="assets/entry-flower.png"><link rel="stylesheet" href="portal.css?v=20261210-finish-1"><script src="home-rain.js?v=20261210-finish-1" defer></script><script src="portal.js?v=20261210-finish-1" defer></script></head>
 <body class="room-page">
-<canvas class="rain-canvas" data-rain-canvas aria-hidden="true"></canvas><div class="rain-vignette" aria-hidden="true"></div>
-<a class="room-home" href="./#access">universal/mind</a>
+<div class="world" aria-hidden="true"><canvas class="rain-canvas" data-rain-canvas></canvas><div class="world-shade"></div></div>
+<div class="standalone-room"><a class="brand" href="./#access?view=sign-in"><img src="assets/entry-flower.png" alt="" width="48" height="48"><span>universal/mind</span></a>
 <main data-private-view>
 <?php if ($record === null): ?>
-<h2 class="private-heading" tabindex="-1">Investor Access</h2><p class="private-caption">Where serious conversations begin.</p>
-<form class="invite-form" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><label for="invitation">password</label><input id="invitation" name="invitation" type="password" required maxlength="64" minlength="64" autocomplete="off" spellcheck="false" aria-describedby="access-error"><button class="access-submit" type="submit">enter</button></form>
-<?php if ($error !== ''): ?><p class="access-error" id="access-error" role="alert"><?= escape($error) ?></p><?php endif; ?>
+<h2 class="private-heading" tabindex="-1">Invitation sign-in</h2><p class="private-caption">Enter your invitation code to access the documents shared with you.</p>
+<form class="invite-form" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><label for="invitation">Invitation code</label><input id="invitation" name="invitation" type="password" required maxlength="64" minlength="64" autocomplete="off" spellcheck="false" aria-describedby="access-error"><button class="button-primary" type="submit">Sign in<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></form>
+<p class="access-error" id="access-error" role="alert" tabindex="-1"><?= escape($error) ?></p>
 <?php else: ?>
-<form class="private-exit" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><input type="hidden" name="action" value="logout"><button class="text-button" type="submit">exit</button></form>
 <h2 class="private-heading" tabindex="-1">Private data room</h2><p class="private-caption"><?= escape(ucfirst($record['pathway'])) ?></p>
-<?php if (count($documents) > 0): ?><ul class="document-list"><?php foreach ($documents as $id => $doc): if (!is_array($doc) || !is_string($doc['title'] ?? null) || !is_string($id) || preg_match('/\A[a-z0-9-]{1,80}\z/D', $id) !== 1) continue; ?><li><a download href="room.php?document=<?= escape(rawurlencode($id)) ?>"><?= escape($doc['title']) ?></a></li><?php endforeach; ?></ul><?php endif; ?>
+<?php if (count($documents) > 0): ?><ul class="document-list"><?php foreach ($documents as $id => $doc): if (!is_array($doc) || !is_string($doc['title'] ?? null) || !is_string($id) || preg_match('/\A[a-z0-9-]{1,80}\z/D', $id) !== 1) continue; ?><li><a download href="room.php?document=<?= escape(rawurlencode($id)) ?>"><?= escape($doc['title']) ?></a></li><?php endforeach; ?></ul>
+<?php else: ?><p class="small">Your invitation is active. No documents have been shared with this invitation yet.</p><?php endif; ?>
+<form class="private-exit" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><input type="hidden" name="action" value="logout"><button class="text-link" type="submit">Sign out<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></form>
 <?php endif; ?>
-</main>
-<button class="icon-button motion-control" id="motion" type="button" aria-label="Pause" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-icon" d="M9 5v14M15 5v14"/><path class="play-icon" d="m8 5 10 7-10 7z"/></svg></button>
-</body></html>
+</main></div></body></html>

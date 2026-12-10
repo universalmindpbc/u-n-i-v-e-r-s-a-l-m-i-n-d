@@ -2,126 +2,157 @@
   'use strict';
   const entry = document.querySelector('#entry');
   const experience = document.querySelector('#experience');
+  const pages = new Map([...document.querySelectorAll('[data-page]')].map(page => [page.id, page]));
   const fullscreen = document.querySelector('#fullscreen');
-  const dialogs = new Map([...document.querySelectorAll('dialog.chapter')].map(d => [d.id, d]));
-  let active = null;
-  let opener = null;
-  let requestSequence = 0;
-  const activeFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
-  const requestFullscreen = () => {
-    if (activeFullscreen()) return Promise.resolve(true);
+  const menu = document.querySelector('#navigation');
+  const menuToggle = document.querySelector('#menu-toggle');
+  const content = document.querySelector('#content');
+  const privateView = document.querySelector('#private-view');
+  const requestForm = document.querySelector('#request-form');
+  let privateSequence = 0;
+  let route = 'splash';
+  let accessView = 'request';
+  let requestPending = false;
+  const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  function updateFullscreen() {
+    if (fullscreen) fullscreen.hidden = isFullscreen() || !(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+  }
+  function requestFullscreen() {
     const enter = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen;
-    if (!enter) return Promise.resolve(false);
-    try { return Promise.resolve(enter.call(document.documentElement, { navigationUI: 'hide' })).then(() => true).catch(() => false); }
-    catch (_) { return Promise.resolve(false); }
-  };
-  const exitFullscreen = async () => {
-    try {
-      const leave = document.exitFullscreen || document.webkitExitFullscreen;
-      if (activeFullscreen() && leave) await leave.call(document);
-    } catch (_) { /* Fullscreen remains under visitor control. */ }
-  };
-  const updateFullscreen = () => {
-    if (!fullscreen) return;
-    fullscreen.setAttribute('aria-label', activeFullscreen() ? 'Exit fullscreen' : 'Enter fullscreen');
-    fullscreen.setAttribute('aria-pressed', String(activeFullscreen()));
-  };
-  function revealExperience() {
-    if (!experience) return;
-    entry.hidden = true;
-    experience.hidden = false;
-    document.body.classList.add('entered');
+    if (isFullscreen() || !enter) return;
+    try { Promise.resolve(enter.call(document.documentElement, {navigationUI:'hide'})).then(updateFullscreen).catch(updateFullscreen); }
+    catch (_) { updateFullscreen(); }
   }
-  function openChapter(id, record = true) {
-    if (!dialogs.has(id)) return;
-    revealExperience();
-    if (active && active !== dialogs.get(id)) active.close();
-    active = dialogs.get(id);
-    document.body.classList.add('chapter-open');
-    active.append(document.querySelector('#motion'));
-    if (!active.open) active.showModal();
-    active.scrollTop = 0;
-    active.querySelector('h2')?.focus({preventScroll:true});
-    if (record && location.hash !== '#' + id) history.pushState(null, '', '#' + id);
-  }
-  function showHome(record = true) {
-    if (active) active.close();
-    active = null;
-    document.body.classList.remove('chapter-open');
-    document.body.append(document.querySelector('#motion'));
-    revealExperience();
-    if (record) history.replaceState(null, '', '#home');
-    (opener && !opener.closest('dialog') ? opener : document.querySelector('.destinations a'))?.focus({preventScroll:true});
-  }
-  document.querySelector('#enter')?.addEventListener('click', () => {
-    // Same synchronous document-level fullscreen request as the main website's Enter control.
-    void requestFullscreen();
-    revealExperience();
-    history.replaceState(null, '', '#home');
-    document.querySelector('#home').focus({preventScroll:true});
-  });
-  fullscreen?.addEventListener('click', () => { if (activeFullscreen()) void exitFullscreen(); else void requestFullscreen(); });
+  fullscreen?.addEventListener('click', requestFullscreen);
   document.addEventListener('fullscreenchange', updateFullscreen);
   document.addEventListener('webkitfullscreenchange', updateFullscreen);
-  dialogs.forEach(dialog => dialog.addEventListener('cancel', e => { e.preventDefault(); if (dialog.id === 'data-room') openChapter('access'); else showHome(); }));
-  document.addEventListener('click', event => {
-    const target = event.target.closest('[data-close], [data-open], a[href^="#"]');
-    if (!target) return;
-    if (target.hasAttribute('data-close')) {
-      if (active?.id === 'data-room') openChapter('access'); else showHome();
-      return;
-    }
-    const id = target.dataset.open || target.getAttribute('href')?.slice(1);
-    if (id === 'home') { event.preventDefault(); showHome(); return; }
-    if (!dialogs.has(id)) return;
-    event.preventDefault();
-    if (!active) opener = target;
-    openChapter(id);
-  });
-  const restoreRoute = () => {
-    const id = location.hash.slice(1);
-    if (dialogs.has(id)) { openChapter(id, false); if (id === 'data-room') void loadPrivateView(); }
-    else if (id === 'home' || document.body.classList.contains('entered')) showHome(false);
-  };
-  window.addEventListener('popstate', restoreRoute);
-  window.addEventListener('hashchange', restoreRoute);
 
-  const privateView = document.querySelector('#private-view');
-  async function loadPrivateView(form = null) {
-    const sequence = ++requestSequence;
-    privateView.setAttribute('aria-busy', 'true');
-    try {
-      const response = await fetch('room.php', { method:form ? 'POST' : 'GET', credentials:'same-origin', cache:'no-store', ...(form ? { body:new FormData(form) } : {}) });
-      const html = await response.text();
-      if (sequence !== requestSequence) return;
-      const doc = new DOMParser().parseFromString(html, 'text/html');
-      const view = doc.querySelector('[data-private-view]');
-      if (!view) throw new Error('Private view unavailable');
-      privateView.replaceChildren(...[...view.childNodes].map(n => document.importNode(n, true)));
-      privateView.querySelector('input[type="password"], h2')?.focus({preventScroll:true});
-    } catch (_) {
-      if (sequence !== requestSequence) return;
-      const error = document.createElement('p');
-      error.className = 'private-view-error';
-      error.textContent = 'unable to verify — please try again';
-      privateView.replaceChildren(error);
-    } finally { if (sequence === requestSequence) privateView.removeAttribute('aria-busy'); }
+  function closeMenu(restoreFocus = false) {
+    if (menu?.open) menu.close();
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) menuToggle?.focus();
   }
-  document.querySelector('#open-data-room')?.addEventListener('click', () => { openChapter('data-room'); void loadPrivateView(); });
+  menuToggle?.addEventListener('click', () => { menu.showModal(); menuToggle.setAttribute('aria-expanded','true'); });
+  document.querySelector('#menu-close')?.addEventListener('click', () => closeMenu(true));
+  menu?.addEventListener('cancel', event => { event.preventDefault(); closeMenu(true); });
+  matchMedia('(min-width:901px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+
+  function setAccessView(view, record = false, focus = false) {
+    accessView = view === 'sign-in' ? 'sign-in' : 'request';
+    document.querySelectorAll('[data-access-view]').forEach(tab => {
+      const selected = tab.dataset.accessView === accessView;
+      tab.setAttribute('aria-selected', String(selected)); tab.tabIndex = selected ? 0 : -1;
+    });
+    const requestPanel = document.querySelector('#request-panel');
+    const signInPanel = document.querySelector('#sign-in-panel');
+    if (requestPanel) requestPanel.hidden = accessView !== 'request';
+    if (signInPanel) signInPanel.hidden = accessView !== 'sign-in';
+    if (record) history.replaceState(null, '', accessView === 'sign-in' ? '#access?view=sign-in' : '#access');
+    if (focus) document.querySelector(`[data-access-view="${accessView}"]`)?.focus();
+    if (accessView === 'sign-in') void loadPrivateView();
+  }
+  function showRoute(hash, focus = true) {
+    if (!experience) return;
+    closeMenu();
+    const [name, search = ''] = hash.replace(/^#/, '').split('?');
+    const next = pages.has(name) ? name : name ? 'home' : 'splash';
+    route = next;
+    document.body.dataset.route = next;
+    document.body.classList.toggle('entered', next !== 'splash');
+    entry.hidden = next !== 'splash'; experience.hidden = next === 'splash';
+    pages.forEach((page, id) => { page.hidden = id !== next; });
+    document.querySelectorAll('.desktop-nav a,.navigation-dialog nav a').forEach(link => {
+      if (link.hash === '#' + next) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
+    });
+    if (content) content.scrollTop = 0;
+    const title = pages.get(next)?.querySelector('h1');
+    const chapter = document.querySelector('#footer-chapter');
+    if (chapter) chapter.textContent = next === 'home' ? 'Universal Mind' : title?.textContent || '';
+    document.title = next === 'home' || next === 'splash' ? 'Universal Mind — Invest in human potential.' : `${title?.textContent} — Universal Mind`;
+    if (next === 'access') setAccessView(new URLSearchParams(search).get('view'));
+    else privateSequence++;
+    if (focus && next !== 'splash') title?.focus({preventScroll:true});
+    updateFullscreen();
+  }
+  function go(hash) {
+    if (location.hash !== hash) history.pushState(null,'',hash);
+    showRoute(hash);
+  }
+  document.querySelector('#enter')?.addEventListener('click', () => {
+    requestFullscreen();
+    go('#home');
+  });
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) { const hash = link.getAttribute('href'); if (pages.has(hash.slice(1).split('?')[0])) { event.preventDefault(); go(hash); } }
+    const pathway = event.target.closest('[data-participate]');
+    if (pathway) { go('#access'); const input = document.querySelector(`input[name="pathway"][value="${pathway.dataset.participate}"]`); if (input) input.checked = true; document.querySelector('#request-name')?.focus({preventScroll:true}); }
+    const tab = event.target.closest('[data-access-view]');
+    if (tab) setAccessView(tab.dataset.accessView, true);
+  });
+  document.querySelector('.access-tabs')?.addEventListener('keydown', event => {
+    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const next = event.key === 'Home' ? 'request' : event.key === 'End' ? 'sign-in' : accessView === 'request' ? 'sign-in' : 'request';
+    setAccessView(next, true, true);
+  });
+  window.addEventListener('hashchange', () => showRoute(location.hash));
+
+  async function loadPrivateView(form = null) {
+    if (!privateView) return;
+    const sequence = ++privateSequence;
+    privateView.setAttribute('aria-busy','true');
+    try {
+      const response = await fetch('room.php', {method:form ? 'POST' : 'GET', credentials:'same-origin', cache:'no-store', ...(form ? {body:new FormData(form)} : {})});
+      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+      if (sequence !== privateSequence) return;
+      const view = doc.querySelector('[data-private-view]');
+      if (!view) throw new Error('Private access unavailable');
+      privateView.replaceChildren(...[...view.childNodes].map(node => document.importNode(node, true)));
+      if (form) privateView.querySelector('[role="alert"],h2,input[type="password"]')?.focus({preventScroll:true});
+    } catch (_) {
+      if (sequence !== privateSequence) return;
+      const message = document.createElement('p'); message.className='private-view-error'; message.textContent='Unable to verify your invitation. Please try again.'; privateView.replaceChildren(message);
+    } finally { if (sequence === privateSequence) privateView.removeAttribute('aria-busy'); }
+  }
   privateView?.addEventListener('submit', event => { event.preventDefault(); void loadPrivateView(event.target); });
 
-  const motion = document.querySelector('#motion');
+  requestForm?.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (requestPending || !requestForm.reportValidity()) return;
+    requestPending = true;
+    const submit = document.querySelector('#request-submit');
+    const status = document.querySelector('#request-status');
+    const data = Object.fromEntries(new FormData(requestForm));
+    submit.disabled = true; status.textContent = 'Sending your request…';
+    try {
+      const tokenResponse = await fetch('request.php', {credentials:'same-origin',cache:'no-store'});
+      if (!tokenResponse.ok) throw new Error('Unable to prepare request');
+      const {csrf} = await tokenResponse.json();
+      const response = await fetch('request.php', {method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,csrf})});
+      const result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.message || 'Unable to send your request. Please try again.');
+      requestForm.reset();
+      status.textContent = `Your access request has been received. Reference: ${result.reference}.`;
+      status.dataset.state = 'success';
+    } catch (error) {
+      status.textContent = error.message === 'Failed to fetch' ? 'Unable to send your request. Please try again or contact bk@universalmind.tv.' : error.message;
+      status.dataset.state = 'error';
+    } finally { requestPending = false; submit.disabled = false; }
+  });
+
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const motion = document.querySelector('#motion');
   let paused = reduced.matches;
   function syncMotion() {
     document.body.classList.toggle('motion-paused', paused);
     document.body.classList.toggle('page-hidden', document.hidden);
     motion?.setAttribute('aria-pressed', String(paused));
-    motion?.setAttribute('aria-label', paused ? 'Play' : 'Pause');
-    document.dispatchEvent(new CustomEvent('um:rain-motion', {detail:{paused}}));
+    motion?.setAttribute('aria-label', paused ? 'Resume background motion' : 'Pause background motion');
+    document.dispatchEvent(new CustomEvent('um:rain-motion',{detail:{paused}}));
   }
   motion?.addEventListener('click', () => { paused = !paused; syncMotion(); });
   reduced.addEventListener('change', () => { paused = reduced.matches; syncMotion(); });
-  document.addEventListener('visibilitychange', syncMotion);
-  syncMotion(); updateFullscreen(); restoreRoute();
+  document.addEventListener('visibilitychange',syncMotion);
+  syncMotion(); updateFullscreen(); showRoute(location.hash, false);
 })();

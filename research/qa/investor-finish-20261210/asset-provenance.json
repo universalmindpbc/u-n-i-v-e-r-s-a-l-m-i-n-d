@@ -1,0 +1,11 @@
+{
+  "purpose": "User-supplied reference imagery for the authorised staging proof. Production publication rights are not asserted. No paid generation or purchases.",
+  "sequenceSeconds": 40,
+  "images": {
+    "portrait-lidia.jpg": "Lidia on film __ Behance.jpg",
+    "neurons.jpg": "X-Light V2.jpg",
+    "portrait-gray.jpg": "GRAY _ The Sonic Trees.jpg",
+    "neural-field.jpg": "How to see neurons in the dark _ Department of Chemistry and Chemical Biology.jpg"
+  },
+  "excluded": "The three digital-rain reference images are never slideshow frames. The live homepage renderer provides the rain; the flower is the only colour."
+}
