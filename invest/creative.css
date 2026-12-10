@@ -96,4 +96,4 @@
 
 /* Safari fullscreen editors retain the approved single-line field dimensions. */
 #access .field textarea.fullscreen-field{height:calc(45 * var(--u));min-height:0;max-height:none;resize:none;overflow:hidden;white-space:pre}
-@media(max-width:900px){#access .field textarea.fullscreen-field{height:44px}}
+@media(max-width:900px){#access .field textarea.fullscreen-field{height:46px}}
