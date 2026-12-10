@@ -85,8 +85,18 @@
   let route = 'splash';
   let accessView = 'request';
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  const safari = /Safari\//.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|Edg|OPR|FxiOS/.test(navigator.userAgent);
+  const emailAutocomplete = [...document.querySelectorAll('#access input[type="email"]')]
+    .map(input => ({input, value: input.getAttribute('autocomplete')}));
   function updateFullscreen() {
     if (fullscreen) fullscreen.hidden = isFullscreen() || !(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+    // Safari email suggestions can open browser UI during website fullscreen.
+    // Keep manual entry in place; restore the normal AutoFill hint outside it.
+    if (safari) emailAutocomplete.forEach(({input, value}) => {
+      if (isFullscreen()) input.setAttribute('autocomplete', 'off');
+      else if (value === null) input.removeAttribute('autocomplete');
+      else input.setAttribute('autocomplete', value);
+    });
   }
   function requestFullscreen() {
     const enter = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen;
@@ -183,7 +193,52 @@
   });
   window.addEventListener('hashchange', () => showRoute(location.hash));
 
-  // Canonical creative preview: validate locally without sending or retaining personal details.
+  // Send access requests in place, retaining the active route and fullscreen state.
+  const requestForm = document.querySelector('#request-form');
+  let requestPending = false;
+  requestForm?.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (requestPending || !requestForm.reportValidity()) return;
+    const status = requestForm.querySelector('[role="status"]');
+    const submit = requestForm.querySelector('[type="submit"]');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
+    const fallback = 'Unable to send your request. Please try again or email bk@universalmind.tv.';
+    requestPending = true;
+    submit.disabled = true;
+    requestForm.setAttribute('aria-busy', 'true');
+    status.textContent = 'Sending your request…';
+    try {
+      const tokenResponse = await fetch('request.php', {
+        credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
+        headers: {'Accept': 'application/json'}
+      });
+      const token = await tokenResponse.json();
+      if (!tokenResponse.ok || typeof token.csrf !== 'string') throw new Error(fallback);
+      const fields = Object.fromEntries(new FormData(requestForm));
+      const response = await fetch('request.php', {
+        method: 'POST', credentials: 'same-origin', cache: 'no-store', signal: controller.signal,
+        headers: {'Accept': 'application/json', 'Content-Type': 'application/json'},
+        body: JSON.stringify({...fields, csrf: token.csrf})
+      });
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) {
+        status.textContent = typeof result.message === 'string' ? result.message : fallback;
+        return;
+      }
+      if (typeof result.reference !== 'string' || !/^UM-[A-F0-9]{10}$/.test(result.reference)) throw new Error(fallback);
+      status.textContent = `Your request has been received. We will respond by email. Reference: ${result.reference}.`;
+    } catch (_) {
+      status.textContent = fallback;
+    } finally {
+      clearTimeout(timeout);
+      requestPending = false;
+      submit.disabled = false;
+      requestForm.removeAttribute('aria-busy');
+    }
+  });
+
+  // Invitation sign-in remains in creative preview until the private access handover.
   document.querySelectorAll('form[data-creative-preview]').forEach(form => {
     form.addEventListener('submit', event => {
       event.preventDefault();

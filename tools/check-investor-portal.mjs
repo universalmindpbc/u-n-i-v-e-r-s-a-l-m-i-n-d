@@ -37,7 +37,7 @@ assert.doesNotMatch(room,/<canvas|home-rain\.js|assets\/entry-flower/);
 assert.doesNotMatch(html+js,/<audio\b|new Audio\(|getUserMedia/);
 assert.match(html,/<video[^>]+preload="none"/);assert.doesNotMatch(html,/<video[^>]+(?:autoplay|src=)/);
 assert.match(js,/fullscreen\.hidden = isFullscreen\(\)/);assert.match(js,/enter\.call\(document\.documentElement/);
-assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(html,/method="dialog" data-creative-preview/);assert.match(js,/Creative preview — no information has been sent/);
+assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(html,/<form id="request-form" method="post" action="request\.php">/);assert.match(html,/<form id="email-signin-form" method="dialog" data-creative-preview/);assert.match(js,/Creative preview — no information has been sent/);
 const original=fs.readFileSync(path.join(root,'research/qa/investor-restore-20261210/reference-home-rain.js'),'utf8');
 const renderer=s=>s.slice(s.indexOf('const draw ='),s.indexOf('const render ='));
 assert.equal(renderer(rain),renderer(original),'Original homepage rain drawing is preserved');
