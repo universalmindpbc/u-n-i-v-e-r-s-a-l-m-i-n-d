@@ -1,0 +1,9 @@
+{
+  "reference": "UM-C6107C4C39",
+  "status": 201,
+  "recipient": "bk@universalmind.tv",
+  "source": "staging",
+  "message": "STAGING TEST: Investor access email delivery verification requested by Ben. This is an automated test, not an investment enquiry.",
+  "inboxDeliveryConfirmed": true,
+  "confirmation": "Ben provided a screenshot of the exact message in the bk@universalmind.tv inbox at 08:27 on 11 December 2026 (Australia/Sydney)."
+}

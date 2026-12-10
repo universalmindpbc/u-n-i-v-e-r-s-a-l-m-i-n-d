@@ -1,0 +1,25 @@
+[
+  {
+    "file": "index.html",
+    "sha256": "0840bc875b13dd33e041eac5170c55b8adb2b2a49642b290860642ee60de228a",
+    "stagingMatchesSource": true
+  },
+  {
+    "file": "portal.js",
+    "sha256": "9ae3e1e554f75642defb01134706d90a144d5bd38274c5cc88ba990d8913e988",
+    "stagingMatchesSource": true
+  },
+  {
+    "file": "creative.css",
+    "sha256": "14944cfa7af1c2b8aa7db679b0f23ec0fd72347ef6feca8b2a35f6b9a2ad1c11",
+    "stagingMatchesSource": true
+  },
+  {
+    "file": "portal.js",
+    "productionMatchesPriorApprovedCommit": true
+  },
+  {
+    "file": "creative.css",
+    "productionMatchesPriorApprovedCommit": true
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "base": "https://staging.universalmind.tv/invest/",
+  "sourceCommit": "32da1aa4b",
+  "reports": [
+    {
+      "engine": "webkit",
+      "checks": [
+        "Staging Access loads",
+        "Request form is connected to protected endpoint",
+        "Served request code matches committed source",
+        "Normal browser mode retains email AutoFill",
+        "standard fullscreen applies email hint only in Safari",
+        "standard typing keeps route and fullscreen state",
+        "webkit fullscreen applies email hint only in Safari",
+        "webkit typing keeps route and fullscreen state",
+        "Leaving fullscreen restores normal email AutoFill",
+        "Consent is required before sending",
+        "Pending submission prevents repeated clicks",
+        "In-place success confirms receipt and reference",
+        "Only one POST sent while pending",
+        "Payload contains all form fields, consent, honeypot and CSRF",
+        "Submission preserves fullscreen and page without reload",
+        "Server rejection is visible and fields remain available",
+        "Network failure offers retry and direct email",
+        "Live endpoint issues a private CSRF token",
+        "Invalid CSRF rejected",
+        "Cross-origin submission rejected",
+        "Missing consent rejected by server",
+        "Honeypot rejects bot submissions",
+        "Anonymous request log remains private",
+        "Mobile form fits without horizontal overflow",
+        "No JavaScript errors"
+      ],
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "checks": [
+        "Chromium audio disabled before navigation",
+        "Staging Access loads",
+        "Request form is connected to protected endpoint",
+        "Served request code matches committed source",
+        "Normal browser mode retains email AutoFill",
+        "standard fullscreen applies email hint only in Safari",
+        "standard typing keeps route and fullscreen state",
+        "webkit fullscreen applies email hint only in Safari",
+        "webkit typing keeps route and fullscreen state",
+        "Leaving fullscreen restores normal email AutoFill",
+        "Consent is required before sending",
+        "Pending submission prevents repeated clicks",
+        "In-place success confirms receipt and reference",
+        "Only one POST sent while pending",
+        "Payload contains all form fields, consent, honeypot and CSRF",
+        "Submission preserves fullscreen and page without reload",
+        "Server rejection is visible and fields remain available",
+        "Network failure offers retry and direct email",
+        "Live endpoint issues a private CSRF token",
+        "Invalid CSRF rejected",
+        "Cross-origin submission rejected",
+        "Missing consent rejected by server",
+        "Honeypot rejects bot submissions",
+        "Anonymous request log remains private",
+        "Real access test is accepted by the live staging endpoint",
+        "Real receipt displayed in the same fullscreen experience",
+        "Mobile form fits without horizontal overflow",
+        "No JavaScript errors"
+      ],
+      "errors": []
+    }
+  ],
+  "fullscreen": "Standard and Safari-prefixed DOM states simulated; native fullscreen disabled. Safari AutoFill UI still requires user proof.",
+  "media": "Playback disabled; all separate browser sessions closed. One clearly labelled live email test requested."
+}
