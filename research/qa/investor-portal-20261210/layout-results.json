@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "name": "Dedicated Chromium process has audio disabled",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Four destinations, keyboard focus, Escape and modal isolation",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Funding pathways select the matching email enquiry",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Menu navigation, history and direct destination links",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Motion control pauses canvas and still-image crossfades",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Reduced motion renders a still background without crossfades",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Responsive layouts at 320, 390, 768 and 1440 pixels; no horizontal overflow",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "No unexpected JavaScript, console or failed asset responses",
+      "passed": true,
+      "details": {
+        "blockedExistingAnalyticsBeacon": 1
+      }
+    },
+    {
+      "name": "Live crossfade sequence reaches microscopy and humanity",
+      "passed": true,
+      "details": true
+    }
+  ],
+  "errors": [
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+    "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092' violates the following Content Security Policy directive: \"script-src 'self'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+  ]
+}

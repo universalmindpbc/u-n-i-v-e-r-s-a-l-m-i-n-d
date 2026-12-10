@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Unauthenticated view exposes no private records; secure cookie and no-store headers",
+    "passed": true
+  },
+  {
+    "name": "Invalid CSRF and cross-origin submission rejected",
+    "passed": true
+  },
+  {
+    "name": "Expired, invalid and oversized invitation submissions rejected",
+    "passed": true
+  },
+  {
+    "name": "Valid invitation enters its assigned pathway and rotates the session",
+    "passed": true
+  },
+  {
+    "name": "Private files, directory listings, missing files and traversal are denied",
+    "passed": true
+  },
+  {
+    "name": "Separate invitations expose only their own document list",
+    "passed": true
+  },
+  {
+    "name": "Sign out removes authenticated access",
+    "passed": true
+  },
+  {
+    "name": "Repeated invalid attempts are throttled",
+    "passed": true
+  }
+]

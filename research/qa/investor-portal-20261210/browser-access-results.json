@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "Form submission with browser Origin and CSRF",
+    "Authorised empty data room",
+    "Secure HttpOnly SameSite Strict cookie scoped to /invest/",
+    "Sign out returns to invitation gate"
+  ]
+}

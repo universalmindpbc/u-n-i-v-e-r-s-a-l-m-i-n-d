@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1440,
+    "passed": true,
+    "raise": "US$555,000",
+    "shareReleaseCap": "11.1%",
+    "stageGates": true,
+    "oldAllocationRemoved": true
+  },
+  {
+    "width": 390,
+    "passed": true,
+    "raise": "US$555,000",
+    "shareReleaseCap": "11.1%",
+    "stageGates": true,
+    "oldAllocationRemoved": true
+  },
+  {
+    "width": 320,
+    "passed": true,
+    "raise": "US$555,000",
+    "shareReleaseCap": "11.1%",
+    "stageGates": true,
+    "oldAllocationRemoved": true
+  }
+]

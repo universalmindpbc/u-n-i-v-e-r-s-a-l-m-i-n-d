@@ -1,0 +1,62 @@
+[
+  {
+    "source": "invest/.htaccess",
+    "remote": "invest/.htaccess",
+    "sha256": "72cc0a711ab45cdebdd53d25cd9cf052cda3183746618ed1f87a7371dc55ba3e",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/assets/earth.jpg",
+    "remote": "invest/assets/earth.jpg",
+    "sha256": "8617e944adbf6e6f3a4f6d1f90c8fc0f41cc3a75f39a9120c6c10422df55d4d3",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/assets/humanity.jpg",
+    "remote": "invest/assets/humanity.jpg",
+    "sha256": "eb81f42deed0bfd911a75a32fe76ce4a265d5697787d6c41aaa00ca160fe4686",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/assets/mark.svg",
+    "remote": "invest/assets/mark.svg",
+    "sha256": "807b85b42219f8156dbd7c42e2f51bf8b722d5fe755038bc1248300e05e4607a",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/assets/microscopy.jpg",
+    "remote": "invest/assets/microscopy.jpg",
+    "sha256": "070a8545ed473e817aab4e210c30bc4d5e33bbead7eccc52d0326e0f3cb20d63",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/index.html",
+    "remote": "invest/index.html",
+    "sha256": "2baa3f6dbb1ddf0b1a8ff53506665a0cadda588ce2e2eb79f5f1eb66820a6339",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/portal.css",
+    "remote": "invest/portal.css",
+    "sha256": "e3dba7ae1cd45d207386cc768c0428d0e6c58ab61b6032516be2cb04c040af41",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/portal.js",
+    "remote": "invest/portal.js",
+    "sha256": "13c4539557b482745657b02357398d7d34d46205ea2f8af9886c0f3964a072b0",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/private-deny.htaccess",
+    "remote": "invest/.private/.htaccess",
+    "sha256": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
+    "matchesCommittedSource": true
+  },
+  {
+    "source": "invest/room.php",
+    "remote": "invest/room.php",
+    "sha256": "fe6edfba520bbd1d30adaaed2f0205facb5822cd29da3e05bd7b7d58c9e02e8c",
+    "matchesCommittedSource": true
+  }
+]
