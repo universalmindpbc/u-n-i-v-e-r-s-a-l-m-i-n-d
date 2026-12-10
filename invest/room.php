@@ -91,9 +91,9 @@ if (isset($_GET['document'])) {
 header('Content-Type: text/html; charset=UTF-8');
 ?>
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3"><link rel="stylesheet" href="portal.css?v=20261210-brand-1"><script src="portal.js?v=20261210-brand-1" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3"><link rel="stylesheet" href="portal.css?v=20261210-wordmark-1"><script src="portal.js?v=20261210-wordmark-1" defer></script></head>
 <body class="room-page">
-<div class="standalone-room"><a class="brand" href="./#access?view=sign-in"><span>universal mind</span></a>
+<div class="standalone-room"><a class="brand" href="./#access?view=sign-in" aria-label="Universal Mind — Investor Access"><span class="wordmark" data-wordmark aria-hidden="true"><span class="wordmark-language is-visible" lang="en" dir="ltr">universal<strong>mind</strong></span><span class="wordmark-language" lang="zh" dir="ltr">宇宙之心</span><span class="wordmark-language" lang="ar" dir="rtl">العقل الكلي</span></span></a>
 <main data-private-view>
 <?php if ($record === null): ?>
 <h2 class="private-heading" tabindex="-1">Invitation sign-in</h2><p class="private-caption">Enter your invitation code to access the documents shared with you.</p>

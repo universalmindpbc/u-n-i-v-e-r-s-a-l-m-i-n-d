@@ -1,5 +1,42 @@
 (() => {
   'use strict';
+  // Language strings and 9-second rhythm match the existing /iam/tv wordmark.
+  const wordmarks = [...document.querySelectorAll('[data-wordmark]')];
+  const reducedMotion = matchMedia('(prefers-reduced-motion:reduce)');
+  let wordmarkTimers = [];
+  let languageIndex = 0;
+  const clearWordmarkTimers = () => {
+    wordmarkTimers.forEach(clearTimeout);
+    wordmarkTimers = [];
+  };
+  const displayLanguage = index => {
+    wordmarks.forEach(mark => [...mark.children].forEach((language, i) => {
+      language.classList.toggle('is-visible', i === index);
+    }));
+  };
+  const scheduleWordmark = (callback, delay) => wordmarkTimers.push(setTimeout(callback, delay));
+  function cycleWordmark(first = false) {
+    if (first) displayLanguage(languageIndex);
+    else scheduleWordmark(() => displayLanguage(languageIndex), 1000);
+    scheduleWordmark(() => displayLanguage(-1), 7600);
+    scheduleWordmark(() => {
+      clearWordmarkTimers();
+      languageIndex = (languageIndex + 1) % 3;
+      cycleWordmark();
+    }, 9000);
+  }
+  function syncWordmark() {
+    clearWordmarkTimers();
+    languageIndex = 0;
+    displayLanguage(0);
+    if (wordmarks.length && !reducedMotion.matches && !document.hidden) cycleWordmark(true);
+  }
+  reducedMotion.addEventListener('change', syncWordmark);
+  document.addEventListener('visibilitychange', syncWordmark);
+  window.addEventListener('pagehide', clearWordmarkTimers);
+  window.addEventListener('pageshow', syncWordmark);
+  syncWordmark();
+
   const entry = document.querySelector('#entry');
   const experience = document.querySelector('#experience');
   const pages = new Map([...document.querySelectorAll('[data-page]')].map(page => [page.id, page]));

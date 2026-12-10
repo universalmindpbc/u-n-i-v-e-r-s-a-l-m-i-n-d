@@ -27,7 +27,7 @@ assert.match(html,/<img class="hero-flower" src="assets\/entry-flower\.png"/);
 assert.match(js,/function closeMenu/);
 assert.doesNotMatch(css,/chapter-index/);
 assert.doesNotMatch(html,/<footer|invest\.universalmind\.tv|universal\/mind|(?:0[1-4] \/ )?Universal Mind<\/p>/);
-assert.match(html,/<span>universal mind<\/span>/);
+for(const page of [html,room])assert.match(page,/universal<strong>mind<\/strong>/);
 assert.doesNotMatch(room,/universal\/mind/);
 assert.match(css,/\.entered \.world\{display:none\}/);
 assert.match(css,/\.home-page\{[^}]*text-align:center/);
