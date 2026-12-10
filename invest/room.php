@@ -91,7 +91,7 @@ if (isset($_GET['document'])) {
 header('Content-Type: text/html; charset=UTF-8');
 ?>
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Private access — Universal Mind</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="portal.css?v=20261210-1"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Private access — Universal Mind</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="portal.css?v=20261210-2"></head>
 <body class="room-page">
   <header class="room-top"><a class="wordmark" href="./#access">universal<span>/</span>mind</a>
   <?php if ($record !== null): ?><form method="post"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><input type="hidden" name="action" value="logout"><button class="text-button" type="submit">Sign out</button></form><?php endif; ?></header>
