@@ -10,4 +10,7 @@ DirectoryIndex index.html
   </FilesMatch>
 </IfModule>
 RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} ^(?:invest|staging)\.universalmind\.tv$ [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 RewriteRule (^|/)\.private(/|$) - [F,L]
