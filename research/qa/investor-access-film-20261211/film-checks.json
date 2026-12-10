@@ -1,0 +1,33 @@
+{
+  "base": "https://staging.universalmind.tv/invest/",
+  "sourceCommit": "d0af17c9b",
+  "checks": [
+    "Dedicated browser process has audio disabled",
+    "Expand control is available in normal browser mode",
+    "Film header reuses existing brand markup",
+    "Film wordmark uses light Helvetica Neue and bold mind",
+    "Film flower rotates",
+    "Film closes paused and unloaded",
+    "Already-fullscreen entry hides expand and retains close",
+    "Film brand cycles to Mandarin",
+    "Film brand cycles to Arabic",
+    "Expand returns when fullscreen ends",
+    "Safari fullscreen state hides expand",
+    "Film closes paused and unloaded",
+    "Closing film preserves pre-existing fullscreen state",
+    "Film opened in Safari fullscreen starts without expand",
+    "Mobile brand and close control remain within viewport",
+    "Reduced motion stops both flowers",
+    "Reduced motion retains the English wordmark",
+    "Film closes paused and unloaded",
+    "No JavaScript errors"
+  ],
+  "errors": [],
+  "font": {
+    "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "weight": "100",
+    "bold": "700"
+  },
+  "fullscreen": "DOM state simulation for standard and Safari-prefixed events; explicit desktop/mobile viewports; no native fullscreen invoked.",
+  "media": "Live film decoding and playback in a separate Chromium process with --mute-audio. Video paused/unloaded on close; browser closed after verification."
+}

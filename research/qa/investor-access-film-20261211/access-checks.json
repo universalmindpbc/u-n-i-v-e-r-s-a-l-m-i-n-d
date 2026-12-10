@@ -1,0 +1,25 @@
+{
+  "base": "https://staging.universalmind.tv/invest/#access",
+  "sourceCommit": "d0af17c9b",
+  "checks": [
+    "Dedicated browser process audio disabled",
+    "Staging returns 200",
+    "Served HTML matches source apart from existing edge analytics",
+    "Served navigation script matches committed source",
+    "Direct Investor Access entry starts closed",
+    "Visitor can expand all eight categories",
+    "Returning through desktop navigation closes the list",
+    "Keyboard opens the dropdown",
+    "Keyboard closes the dropdown",
+    "Request access entry closes the list",
+    "Impact participation remains preselected",
+    "Invitation sign-in remains available",
+    "Mobile Access navigation starts closed",
+    "Mobile visitor can expand the list",
+    "Returning through mobile navigation closes the list",
+    "No media starts",
+    "No JavaScript errors"
+  ],
+  "errors": [],
+  "media": "Dedicated muted Chromium; no media or native fullscreen; browser closed after verification."
+}
