@@ -1135,7 +1135,7 @@ remove_spacetime() {
 investor_target_guard() {
   case "$FTP_HOST|$FTP_USER|$REMOTE_ROOT|$MANIFEST_FILE" in
     "sh00023.pa.smartservers.com.au|stagingdeploy@universalmind.tv||$ROOT_DIR/.panthur-staging-deploy-manifest.tsv") return 0 ;;
-    "ftp.universalmind.tv|codexdeploy@universalmind.tv||$ROOT_DIR/.panthur-deploy-manifest.tsv")
+    "ftp.universalmind.tv|codexdeploy@universalmind.tv||$ROOT_DIR/.panthur-deploy-manifest.tsv"|"sh00023.pa.smartservers.com.au|codexdeploy@universalmind.tv||$ROOT_DIR/.panthur-deploy-manifest.tsv")
       [[ "${INVESTOR_PRODUCTION_HOST:-}" == "invest.universalmind.tv" ]] && return 0 ;;
   esac
   echo "Investor deployment requires the configured staging account or the explicitly selected invest.universalmind.tv production target." >&2
