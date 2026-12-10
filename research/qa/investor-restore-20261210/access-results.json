@@ -1,0 +1,9 @@
+{
+  "authenticatedAccess": true,
+  "rotatedSecureSession": true,
+  "fullscreenOwnerPreserved": true,
+  "confidentialDocumentsExposed": 0,
+  "logout": true,
+  "privateConfigurationBlocked": 403,
+  "unlistedDocumentsBlocked": 404
+}

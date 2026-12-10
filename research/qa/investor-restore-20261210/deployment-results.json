@@ -1,0 +1,80 @@
+{
+  "sourceCommit": "154d651f8ff4fc3e208d6269e035ade3fa83ef15",
+  "files": [
+    {
+      "path": "invest/.htaccess",
+      "sha256": "72cc0a711ab45cdebdd53d25cd9cf052cda3183746618ed1f87a7371dc55ba3e",
+      "bytes": 627
+    },
+    {
+      "path": "invest/assets/earth.jpg",
+      "sha256": "8617e944adbf6e6f3a4f6d1f90c8fc0f41cc3a75f39a9120c6c10422df55d4d3",
+      "bytes": 436973
+    },
+    {
+      "path": "invest/assets/entry-flower.png",
+      "sha256": "9265619edbd83d103f4408933ecdb9a02f7a5392075200c4000fa1ec8a14cdee",
+      "bytes": 485116
+    },
+    {
+      "path": "invest/assets/humanity.jpg",
+      "sha256": "eb81f42deed0bfd911a75a32fe76ce4a265d5697787d6c41aaa00ca160fe4686",
+      "bytes": 48285
+    },
+    {
+      "path": "invest/assets/mark.svg",
+      "sha256": "807b85b42219f8156dbd7c42e2f51bf8b722d5fe755038bc1248300e05e4607a",
+      "bytes": 175
+    },
+    {
+      "path": "invest/assets/microscopy.jpg",
+      "sha256": "070a8545ed473e817aab4e210c30bc4d5e33bbead7eccc52d0326e0f3cb20d63",
+      "bytes": 175388
+    },
+    {
+      "path": "invest/home-rain.js",
+      "sha256": "7dde26ab4cb3238ba4749cea30d961ae664ef4f38e55871439e1aeb5f25f53bb",
+      "bytes": 7966
+    },
+    {
+      "path": "invest/index.html",
+      "sha256": "a73819b950da297a47fbf4a693f5ae2f1a66e3817bd62ed1856153d607d705df",
+      "bytes": 9032
+    },
+    {
+      "path": "invest/portal.css",
+      "sha256": "ebcb28aad5f488df16ae2b66f61de375dcf6869143a03065ea8b194e6b27e0e6",
+      "bytes": 10287
+    },
+    {
+      "path": "invest/portal.js",
+      "sha256": "966c8bc550b6802e9fb8678e397fc53a50c483ea9cc9e1385e13b07fb6f69c5f",
+      "bytes": 6516
+    },
+    {
+      "path": "invest/.private/.htaccess",
+      "sha256": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
+      "bytes": 19
+    },
+    {
+      "path": "invest/room.php",
+      "sha256": "053a1638ee8a2e64284161c8649b9c9080c467c99895901f73ec9b362474858c",
+      "bytes": 7767
+    }
+  ],
+  "otherManifestEntriesUnchanged": true,
+  "httpPages": {
+    "home": {
+      "sha256": "19e2fbb75bf5efe2385ebc362599d4270575bf3c14a8ca0aadaf1f53fd4b4eba",
+      "bytes": 53296
+    },
+    "informatics": {
+      "sha256": "d629fb1139e8961ff02320caafc99895a36b8ba39eb44b741df153b51f482d9e",
+      "bytes": 603642
+    },
+    "investor": {
+      "sha256": "a73819b950da297a47fbf4a693f5ae2f1a66e3817bd62ed1856153d607d705df",
+      "bytes": 9032
+    }
+  }
+}
