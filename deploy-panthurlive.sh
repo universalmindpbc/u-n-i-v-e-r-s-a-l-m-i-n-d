@@ -1133,20 +1133,23 @@ remove_spacetime() {
 
 # Independent investor surface; same committed-source Panthur transport as Lab.
 investor_target_guard() {
-  if [[ "$FTP_HOST" != "sh00023.pa.smartservers.com.au" || "$FTP_USER" != "stagingdeploy@universalmind.tv" || -n "$REMOTE_ROOT" ]]; then
-    echo "Investor portal is restricted to the configured staging account." >&2
-    return 1
-  fi
+  case "$FTP_HOST|$FTP_USER|$REMOTE_ROOT|$MANIFEST_FILE" in
+    "sh00023.pa.smartservers.com.au|stagingdeploy@universalmind.tv||$ROOT_DIR/.panthur-staging-deploy-manifest.tsv") return 0 ;;
+    "ftp.universalmind.tv|codexdeploy@universalmind.tv||$ROOT_DIR/.panthur-deploy-manifest.tsv")
+      [[ "${INVESTOR_PRODUCTION_HOST:-}" == "invest.universalmind.tv" ]] && return 0 ;;
+  esac
+  echo "Investor deployment requires the configured staging account or the explicitly selected invest.universalmind.tv production target." >&2
+  return 1
 }
 
 deploy_investor() {
   investor_target_guard || return 1
   local relative remote manifest_tmp
-  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- invest tools/check-investor-portal.mjs deploy-panthur-staging.sh deploy-panthurlive.sh)" ]]; then
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- invest tools/check-investor-portal.mjs deploy-panthur-staging.sh deploy-panthurlive.sh "i  a m/favicon.png" "i  a m/apple-touch-icon.png")" ]]; then
     echo "Refusing to deploy uncommitted investor portal source." >&2
     return 1
   fi
-  git -C "$ROOT_DIR" ls-files --error-unmatch invest/index.html invest/room.php invest/portal.js invest/portal.css invest/.htaccess invest/private-deny.htaccess >/dev/null || return 1
+  git -C "$ROOT_DIR" ls-files --error-unmatch invest/index.html invest/room.php invest/portal.js invest/portal.css invest/.htaccess invest/private-deny.htaccess "i  a m/favicon.png" "i  a m/apple-touch-icon.png" >/dev/null || return 1
   manifest_tmp="$(mktemp)"
   if [[ -f "$MANIFEST_FILE" ]]; then
     awk -F '\t' '$2 !~ /^invest\//' "$MANIFEST_FILE" > "$manifest_tmp"
@@ -1160,19 +1163,28 @@ deploy_investor() {
     put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
     printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$remote" >> "$manifest_tmp"
   done < <(git -C "$ROOT_DIR" ls-files invest)
+  # Keep the shared brand icons at their approved absolute URLs when the
+  # production subdomain document root is public_html/invest.
+  for relative in favicon.png apple-touch-icon.png; do
+    remote="invest/vogue/iam/$relative"
+    put_file "$IAM_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    printf '%s\t%s\n' "$(file_hash "$IAM_DIR/$relative")" "$remote" >> "$manifest_tmp"
+  done
   put_file "$ROOT_DIR/invest/index.html" "invest/index.html" || { rm -f "$manifest_tmp"; return 1; }
   printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/invest/index.html")" "invest/index.html" >> "$manifest_tmp"
   mv "$manifest_tmp" "$MANIFEST_FILE"
-  echo "Investor portal: committed source published through Panthur staging FTP."
+  echo "Investor portal: committed source published through the configured Panthur FTP target."
 }
 
 configure_investor() {
   investor_target_guard || return 1
   [[ -n "${INVESTOR_CONFIG_FILE:-}" && -f "$INVESTOR_CONFIG_FILE" ]] || { echo "Provide the private investor invitation configuration." >&2; return 1; }
-  python3 - "$INVESTOR_CONFIG_FILE" <<'PYINVESTOR'
+  local config_host="staging.universalmind.tv"
+  [[ "$FTP_USER" == "codexdeploy@universalmind.tv" ]] && config_host="invest.universalmind.tv"
+  python3 - "$INVESTOR_CONFIG_FILE" "$config_host" <<'PYINVESTOR'
 import json,sys,re
 config=json.load(open(sys.argv[1]))
-assert config.get('host') == 'staging.universalmind.tv'
+assert config.get('host') == sys.argv[2]
 assert isinstance(config.get('invites'),dict)
 for key,record in config['invites'].items():
     assert re.fullmatch(r'[a-f0-9]{64}',key)

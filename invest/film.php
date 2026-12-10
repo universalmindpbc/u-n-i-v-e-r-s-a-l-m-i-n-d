@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// Public staging playback, approved 10 December 2026. Stream credentials remain server-side.
+// Public playback, approved 10 December 2026. Stream configuration remains server-side.
 header('Content-Type: application/json; charset=UTF-8');
 header('Cache-Control: private, no-store, max-age=0');
 header('X-Robots-Tag: noindex, nofollow, noarchive');
@@ -12,7 +12,7 @@ function reject_film(int $status): void {
     exit;
 }
 $host = (string) ($_SERVER['HTTP_HOST'] ?? '');
-if ($host !== 'staging.universalmind.tv') reject_film(403);
+if (!in_array($host, ['staging.universalmind.tv', 'invest.universalmind.tv'], true)) reject_film(403);
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET') { header('Allow: GET'); reject_film(405); }
 if (isset($_SERVER['HTTP_ORIGIN']) && $_SERVER['HTTP_ORIGIN'] !== 'https://' . $host) reject_film(403);
 $path = __DIR__ . '/.private/invitations.json';
