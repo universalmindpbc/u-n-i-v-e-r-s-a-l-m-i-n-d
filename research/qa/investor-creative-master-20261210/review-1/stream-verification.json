@@ -1,0 +1,9 @@
+{
+  "requireSignedURLs": false,
+  "allowedOrigins": [
+    "staging.universalmind.tv"
+  ],
+  "readyToStream": true,
+  "source_sha256": "a327b405231a386f2f5723ec7a59d4d37f1811fbaf5b3e7587d827c7340314bb",
+  "authorisation": "Public playback clearance confirmed by Ben on 10 December 2026."
+}

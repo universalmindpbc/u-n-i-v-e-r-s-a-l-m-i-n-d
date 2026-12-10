@@ -1,0 +1,428 @@
+{
+  "checks": [
+    "Dedicated Chromium process has audio disabled",
+    "Flower keeps one continuous animation across all chapters",
+    "Flower rotates at a constant rate without navigation resets",
+    "Flower retains linear three-second rotation with transform compositing enabled",
+    "All four Company accordions start closed",
+    "Universal Light opens on request",
+    "Universal Light link uses requested destination",
+    "Phase 01 and ten participants are the initial selection",
+    "Phase 01 narrative and bar match the selection",
+    "Keyboard can select Phase 02",
+    "Research record link uses requested destination",
+    "Reduced motion stops flower rotation",
+    "Mobile navigation closes after selecting a chapter",
+    "Mobile content has no horizontal overflow",
+    "Film playback is available without investor authentication",
+    "Public playback has no expiring token",
+    "Private configuration remains inaccessible",
+    "Data-room documents still require authorisation",
+    "Cross-origin playback-endpoint requests remain denied",
+    "Requested link responds: https://universalmind.tv/iam/research/computer-vision/",
+    "Requested link responds: https://universalmind.tv/informatics/research/",
+    "One click starts film playback without sign-in",
+    "Original portrait film fills the player without stretching",
+    "Closing film unloads media and restores focus",
+    "No JavaScript errors"
+  ],
+  "flower": {
+    "samples": [
+      {
+        "route": "home",
+        "same": true,
+        "time": 99.99400018969179,
+        "state": "running",
+        "matrix": "matrix(0.97815, 0.207899, -0.207899, 0.97815, 0, 0)",
+        "t": 311.80000019073486
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 166.6580001896918,
+        "state": "running",
+        "matrix": "matrix(0.939699, 0.342003, -0.342003, 0.939699, 0, 0)",
+        "t": 393.30000019073486
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 249.99400018969175,
+        "state": "running",
+        "matrix": "matrix(0.866032, 0.499989, -0.499989, 0.866032, 0, 0)",
+        "t": 474.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 333.2940001896918,
+        "state": "running",
+        "matrix": "matrix(0.766097, 0.642725, -0.642725, 0.766097, 0, 0)",
+        "t": 556.4000000953674
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 416.69400018969185,
+        "state": "running",
+        "matrix": "matrix(0.642744, 0.766081, -0.766081, 0.642744, 0, 0)",
+        "t": 637.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 499.8940001896918,
+        "state": "running",
+        "matrix": "matrix(0.500192, 0.865914, -0.865914, 0.500192, 0, 0)",
+        "t": 719
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 583.2940001896918,
+        "state": "running",
+        "matrix": "matrix(0.342098, 0.939664, -0.939664, 0.342098, 0, 0)",
+        "t": 799.9000000953674
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 666.5940001896918,
+        "state": "running",
+        "matrix": "matrix(0.173798, 0.984781, -0.984781, 0.173798, 0, 0)",
+        "t": 880.8000001907349
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 749.9940001896917,
+        "state": "running",
+        "matrix": "matrix(1.2566e-05, 1, -1, 1.2566e-05, 0, 0)",
+        "t": 964.3000001907349
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 833.2940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.173567, 0.984822, -0.984822, -0.173567, 0, 0)",
+        "t": 1045.3000001907349
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 899.9940001896917,
+        "state": "running",
+        "matrix": "matrix(-0.309005, 0.95106, -0.95106, -0.309005, 0, 0)",
+        "t": 1127.4000000953674
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 983.2940001896917,
+        "state": "running",
+        "matrix": "matrix(-0.469399, 0.882986, -0.882986, -0.469399, 0, 0)",
+        "t": 1209.7000002861023
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 1066.5940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.615542, 0.788104, -0.788104, -0.615542, 0, 0)",
+        "t": 1291.7000002861023
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 1149.9940001896919,
+        "state": "running",
+        "matrix": "matrix(-0.743136, 0.66914, -0.66914, -0.743136, 0, 0)",
+        "t": 1372.8000001907349
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 1233.2940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.848004, 0.529989, -0.529989, -0.848004, 0, 0)",
+        "t": 1454.4000000953674
+      },
+      {
+        "route": "company",
+        "same": true,
+        "time": 1316.5940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.927127, 0.374748, -0.374748, -0.927127, 0, 0)",
+        "t": 1536.3000001907349
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1399.9940001896919,
+        "state": "running",
+        "matrix": "matrix(-0.978145, 0.207924, -0.207924, -0.978145, 0, 0)",
+        "t": 1621.3000001907349
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1483.2940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.999388, 0.0349818, -0.0349818, -0.999388, 0, 0)",
+        "t": 1703.3000001907349
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1566.5940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.990289, -0.139022, 0.139022, -0.990289, 0, 0)",
+        "t": 1784.4000000953674
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1649.8940001896917,
+        "state": "running",
+        "matrix": "matrix(-0.951125, -0.308806, 0.308806, -0.951125, 0, 0)",
+        "t": 1865.4000000953674
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1733.2940001896918,
+        "state": "running",
+        "matrix": "matrix(-0.882986, -0.469399, 0.469399, -0.882986, 0, 0)",
+        "t": 1946.6000003814697
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1800.028000189692,
+        "state": "running",
+        "matrix": "matrix(-0.808983, -0.587833, 0.587833, -0.808983, 0, 0)",
+        "t": 2028.1000003814697
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1883.2940001896916,
+        "state": "running",
+        "matrix": "matrix(-0.694718, -0.719283, 0.719283, -0.694718, 0, 0)",
+        "t": 2108.800000190735
+      },
+      {
+        "route": "science",
+        "same": true,
+        "time": 1966.594000189692,
+        "state": "running",
+        "matrix": "matrix(-0.559319, -0.828952, 0.828952, -0.559319, 0, 0)",
+        "t": 2190.1000003814697
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2049.9940001896916,
+        "state": "running",
+        "matrix": "matrix(-0.406748, -0.91354, 0.91354, -0.406748, 0, 0)",
+        "t": 2273.4000000953674
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2133.294000189692,
+        "state": "running",
+        "matrix": "matrix(-0.242002, -0.970276, 0.970276, -0.242002, 0, 0)",
+        "t": 2355.800000190735
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2216.594000189692,
+        "state": "running",
+        "matrix": "matrix(-0.0699083, -0.997553, 0.997553, -0.0699083, 0, 0)",
+        "t": 2437
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2299.8940001896917,
+        "state": "running",
+        "matrix": "matrix(0.104308, -0.994545, 0.994545, 0.104308, 0, 0)",
+        "t": 2518.800000190735
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2383.330000189692,
+        "state": "running",
+        "matrix": "matrix(0.275631, -0.961264, 0.961264, 0.275631, 0, 0)",
+        "t": 2600.4000000953674
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2466.660000189692,
+        "state": "running",
+        "matrix": "matrix(0.438359, -0.8988, 0.8988, 0.438359, 0, 0)",
+        "t": 2681.800000190735
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2549.8940001896917,
+        "state": "running",
+        "matrix": "matrix(0.587606, -0.809147, 0.809147, 0.587606, 0, 0)",
+        "t": 2762.300000190735
+      },
+      {
+        "route": "opportunity",
+        "same": true,
+        "time": 2616.6280001896916,
+        "state": "running",
+        "matrix": "matrix(0.6946, -0.719396, 0.719396, 0.6946, 0, 0)",
+        "t": 2843.4000000953674
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 2699.694000189692,
+        "state": "running",
+        "matrix": "matrix(0.80864, -0.588304, 0.588304, 0.80864, 0, 0)",
+        "t": 2928.1000003814697
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 2783.294000189692,
+        "state": "running",
+        "matrix": "matrix(0.898758, -0.438445, 0.438445, 0.898758, 0, 0)",
+        "t": 3010
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 2866.594000189692,
+        "state": "running",
+        "matrix": "matrix(0.96122, -0.275784, 0.275784, 0.96122, 0, 0)",
+        "t": 3092.1000003814697
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 2949.8940001896917,
+        "state": "running",
+        "matrix": "matrix(0.994499, -0.104749, 0.104749, 0.994499, 0, 0)",
+        "t": 3174.300000190735
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 3033.294000189692,
+        "state": "running",
+        "matrix": "matrix(0.99757, 0.0696743, -0.0696743, 0.99757, 0, 0)",
+        "t": 3255.5
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 3116.594000189692,
+        "state": "running",
+        "matrix": "matrix(0.970333, 0.241774, -0.241774, 0.970333, 0, 0)",
+        "t": 3336.5
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 3199.8940001896917,
+        "state": "running",
+        "matrix": "matrix(0.913636, 0.406534, -0.406534, 0.913636, 0, 0)",
+        "t": 3418
+      },
+      {
+        "route": "access",
+        "same": true,
+        "time": 3283.294000189692,
+        "state": "running",
+        "matrix": "matrix(0.829084, 0.559125, -0.559125, 0.829084, 0, 0)",
+        "t": 3498.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3366.594000189692,
+        "state": "running",
+        "matrix": "matrix(0.719446, 0.694549, -0.694549, 0.719446, 0, 0)",
+        "t": 3580.9000000953674
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3449.8940001896917,
+        "state": "running",
+        "matrix": "matrix(0.587965, 0.808886, -0.808886, 0.587965, 0, 0)",
+        "t": 3661.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3516.6280001896916,
+        "state": "running",
+        "matrix": "matrix(0.469543, 0.88291, -0.88291, 0.469543, 0, 0)",
+        "t": 3743.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3599.994000189692,
+        "state": "running",
+        "matrix": "matrix(0.309029, 0.951053, -0.951053, 0.309029, 0, 0)",
+        "t": 3824.9000000953674
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3683.294000189692,
+        "state": "running",
+        "matrix": "matrix(0.139255, 0.990257, -0.990257, 0.139255, 0, 0)",
+        "t": 3906.300000190735
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3766.594000189692,
+        "state": "running",
+        "matrix": "matrix(-0.0347474, 0.999396, -0.999396, -0.0347474, 0, 0)",
+        "t": 3986.7000002861023
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3848.994000189692,
+        "state": "running",
+        "matrix": "matrix(-0.20585, 0.978583, -0.978583, -0.20585, 0, 0)",
+        "t": 4067.6000003814697
+      },
+      {
+        "route": "home",
+        "same": true,
+        "time": 3932.394000189692,
+        "state": "running",
+        "matrix": "matrix(-0.372782, 0.927919, -0.927919, -0.372782, 0, 0)",
+        "t": 4148.60000038147
+      }
+    ],
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 3000,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "none",
+      "iterationStart": 0,
+      "iterations": null
+    },
+    "willChange": "transform"
+  }
+}
