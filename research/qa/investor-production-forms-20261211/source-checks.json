@@ -1,0 +1,60 @@
+{
+  "approvedCommit": "90fb452d144fa44bcbff9f773cdd1211adde12cc",
+  "assets": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "93bb1d3d6d51e41cadf740ce375c9716686ff4580d31ff53d73a3b32abb4a7a3",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "portal.js",
+      "status": 200,
+      "sha256": "229df249c9a771a5a13c1d97d48bed0a7b7c7a61b5e6fd36f4757467b97c9dc3",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "creative.css",
+      "status": 200,
+      "sha256": "964567f5640561641e3fce5de10cc0273123cadd52a3be4e63ad59dbabb03d07",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "portal.css",
+      "status": 200,
+      "sha256": "471e0b3b1f577563bd296889dea12231487ba6b29e595d050cafa0e850f88b55",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "film.js",
+      "status": 200,
+      "sha256": "b42951ea02d0cd1bd7dd2f4e79d4fd00a18c0b236e71482d450afca16fb77118",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "film.css",
+      "status": 200,
+      "sha256": "d7a4a207d48d5b95c56b8abfb4c4083e93823215cfcde6a2d817c197dc17a6cf",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "charts.js",
+      "status": 200,
+      "sha256": "e97f146deb2a5d2ce5987cc660247745941b6d4768e474e63a355eb4be033616",
+      "matchesApprovedSource": true
+    },
+    {
+      "file": "home-rain.js",
+      "status": 200,
+      "sha256": "98bb7082f0d0da30347cdc4680ac7b3b36128067093d2d56a6f61acf4eb1b8b2",
+      "matchesApprovedSource": true
+    }
+  ],
+  "productionManifestChanges": [
+    "invest/creative.css",
+    "invest/index.html",
+    "invest/portal.js"
+  ],
+  "unrelatedManifestEntriesUnchanged": true,
+  "htmlNormalization": "Existing Cloudflare analytics script excluded"
+}

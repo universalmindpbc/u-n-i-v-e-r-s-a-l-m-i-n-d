@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "Audio disabled before navigation",
+    "Production entrance loads",
+    "Splash visible",
+    "Invest enters approved homepage",
+    "Funding target preserved",
+    "Theory of Change opens correct new tab",
+    "Impact participation remains preselected",
+    "Data room starts collapsed",
+    "Data room manually expands",
+    "Returning to access closes data room",
+    "No preview submit on request form",
+    "No JavaScript errors"
+  ],
+  "errors": [],
+  "media": "Blocked; native fullscreen suppressed; no form submitted"
+}

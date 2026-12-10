@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+const out=new URL('.',import.meta.url).pathname, checks=[];
+const server=await chromium.launchServer({headless:true,executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',args:['--mute-audio']});
+const browser=await chromium.connect(server.wsEndpoint());
+const ok=(name,result)=>{assert(result,name);checks.push(name)};
+try{
+ ok('Audio disabled before navigation',server.process().spawnargs.includes('--mute-audio'));
+ const context=await browser.newContext({viewport:{width:1920,height:1080}});
+ await context.addInitScript(()=>{Element.prototype.requestFullscreen=Element.prototype.webkitRequestFullscreen=()=>Promise.reject(new Error('Native fullscreen suppressed for release QA'));HTMLMediaElement.prototype.play=()=>{throw new Error('No media playback in form release QA')};});
+ await context.route('**/*',r=>r.request().resourceType()==='media'?r.abort():r.continue());
+ const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ ok('Production entrance loads',(await page.goto('https://invest.universalmind.tv/',{waitUntil:'networkidle'})).status()===200);
+ ok('Splash visible',await page.locator('#entry').isVisible());await page.locator('#enter').click();
+ ok('Invest enters approved homepage',await page.locator('#home').isVisible()&&new URL(page.url()).hash==='#home');
+ await page.locator('.primary-nav a[href="#opportunity"]').click();
+ ok('Funding target preserved',(await page.locator('#opportunity').innerText()).includes('$555,000'));
+ const theory=page.locator('.impact-theory a');ok('Theory of Change opens correct new tab',await theory.getAttribute('href')==='https://universalmind.tv/iam/impact/'&&await theory.getAttribute('target')==='_blank');
+ await page.locator('[data-participate="impact"]').click();
+ ok('Impact participation remains preselected',await page.locator('input[name="pathway"][value="impact"]').isChecked());
+ ok('Data room starts collapsed',await page.locator('.room-contents').evaluate(e=>!e.open));
+ await page.locator('.room-contents summary').click();ok('Data room manually expands',await page.locator('.room-contents').evaluate(e=>e.open));
+ await page.locator('.primary-nav a[href="#company"]').click();await page.locator('.primary-nav a[href="#access"]').click();
+ ok('Returning to access closes data room',await page.locator('.room-contents').evaluate(e=>!e.open));
+ ok('No preview submit on request form',await page.locator('#request-form').getAttribute('data-creative-preview')===null);
+ ok('No JavaScript errors',errors.length===0);
+ await page.screenshot({path:out+'desktop-live-access.png'});
+ await fs.writeFile(out+'visitor-checks.json',JSON.stringify({checks,errors,media:'Blocked; native fullscreen suppressed; no form submitted'},null,2));
+ console.log(JSON.stringify({passed:checks.length}));
+}finally{await browser.close();await server.close()}

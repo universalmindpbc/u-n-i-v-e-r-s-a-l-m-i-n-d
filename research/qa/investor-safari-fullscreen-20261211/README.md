@@ -31,3 +31,7 @@ Native Safari verification of the candidate remains pending. Do not mark the ori
 ## Publishing boundary
 
 Staging only, through the existing Panthur investor deployment scope. Production and its GitHub main/tag references were not modified.
+
+## User proof and publication approval
+
+On 11 December 2026 Ben confirmed that the change worked and explicitly requested production publication. This resolves the pending user proof for candidate `90fb452d144fa44bcbff9f773cdd1211adde12cc`. The agent's native Safari retest was not performed; the confirmation came from Ben's actual Safari use. Production release evidence is in `../investor-production-forms-20261211/README.md`.
