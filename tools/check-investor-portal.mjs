@@ -20,8 +20,12 @@ assert.doesNotMatch(html,/A\$500|\$185,000|Research\. Culture\. Technology|A sha
 assert.match(html,/Request access/);assert.match(html,/Invitation sign-in/);
 assert.match(html,/name="consent"[^>]*required/);
 for(const match of html.matchAll(/(?:src|href)="([^"#?]+)(?:[?#][^"]*)?"/g)){const ref=match[1];if(/^(https:|mailto:|\/vogue\/iam\/)/.test(ref))continue;assert(fs.existsSync(path.join(portal,ref)),'Missing local asset: '+ref);}
-assert.doesNotMatch(html,/cinematic-stills|class="still |desktop-nav|menu-toggle|chapter-next/);
+assert.doesNotMatch(html,/cinematic-stills|class="still |chapter-index|chapter-next/);
 assert.equal((html.match(/<nav /g)||[]).length,1,'One destination navigation');
+assert.match(html,/<header class="masthead">[\s\S]*?<nav class="primary-nav"[\s\S]*?<\/header>/);
+assert.match(html,/<img class="hero-flower" src="assets\/entry-flower\.png"/);
+assert.match(js,/function closeMenu/);
+assert.doesNotMatch(css,/chapter-index/);
 assert.match(css,/\.entered \.world\{display:none\}/);
 assert.match(css,/\.home-page\{[^}]*text-align:center/);
 assert.match(css,/prefers-reduced-motion/);
@@ -38,4 +42,4 @@ for(const php of [room,request]){assert.match(php,/hash_equals/);assert.match(ph
 assert.match(room,/session_regenerate_id\(true\)/);assert.match(room,/\$documents\[\$id\]/);
 assert.match(request,/LOCK_EX/);assert.match(request,/FILTER_VALIDATE_EMAIL/);assert.match(request,/\$recentPeer >= 5/);assert.match(request,/if \(!\$qa\)/);
 assert.match(read('private-deny.htaccess'),/Require all denied/);
-console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred monochrome layout, single navigation, shared favicon and private-access boundaries.');
+console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, shared favicon and private-access boundaries.');

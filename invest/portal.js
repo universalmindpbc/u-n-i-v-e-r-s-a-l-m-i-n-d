@@ -5,6 +5,10 @@
   const pages = new Map([...document.querySelectorAll('[data-page]')].map(page => [page.id, page]));
   const fullscreen = document.querySelector('#fullscreen');
   const content = document.querySelector('#content');
+  const masthead = document.querySelector('.masthead');
+  const navigation = document.querySelector('#primary-navigation');
+  const menuToggle = document.querySelector('#menu-toggle');
+  const compactMenu = matchMedia('(max-width:900px)');
   const privateView = document.querySelector('#private-view');
   const requestForm = document.querySelector('#request-form');
   let privateSequence = 0;
@@ -25,6 +29,27 @@
   document.addEventListener('fullscreenchange', updateFullscreen);
   document.addEventListener('webkitfullscreenchange', updateFullscreen);
 
+  function closeMenu(restoreFocus = false) {
+    masthead?.classList.remove('menu-open');
+    menuToggle?.setAttribute('aria-expanded','false');
+    menuToggle?.setAttribute('aria-label','Open navigation');
+    if (restoreFocus) menuToggle?.focus();
+  }
+  menuToggle?.addEventListener('click', () => {
+    if (masthead.classList.contains('menu-open')) return closeMenu(true);
+    masthead.classList.add('menu-open');
+    menuToggle.setAttribute('aria-expanded','true');
+    menuToggle.setAttribute('aria-label','Close navigation');
+    navigation.querySelector('a')?.focus();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && masthead?.classList.contains('menu-open')) { event.preventDefault(); closeMenu(true); }
+  });
+  for (const type of ['pointerdown','focusin']) document.addEventListener(type, event => {
+    if (masthead?.classList.contains('menu-open') && !masthead.contains(event.target)) closeMenu();
+  });
+  compactMenu.addEventListener('change', () => closeMenu());
+
   function setAccessView(view, record = false, focus = false) {
     accessView = view === 'sign-in' ? 'sign-in' : 'request';
     document.querySelectorAll('[data-access-view]').forEach(tab => {
@@ -41,6 +66,7 @@
   }
   function showRoute(hash, focus = true) {
     if (!experience) return;
+    closeMenu();
     const [name, search = ''] = hash.replace(/^#/, '').split('?');
     const next = pages.has(name) ? name : name ? 'home' : 'splash';
     route = next;
@@ -50,7 +76,7 @@
     document.dispatchEvent(new CustomEvent('um:rain-motion', {detail:{paused:next !== 'splash'}}));
     entry.hidden = next !== 'splash'; experience.hidden = next === 'splash';
     pages.forEach((page, id) => { page.hidden = id !== next; });
-    document.querySelectorAll('.chapter-index a').forEach(link => {
+    document.querySelectorAll('.primary-nav a').forEach(link => {
       if (link.hash === '#' + next) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
     });
     if (content) content.scrollTop = 0;
