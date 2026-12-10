@@ -19,13 +19,17 @@ assert.match(html,/People, business and government,<br>together as one\./);
 assert.doesNotMatch(html,/A\$500|\$185,000|Research\. Culture\. Technology|A shared future/);
 assert.match(html,/Request access/);assert.match(html,/Invitation sign-in/);
 assert.match(html,/name="consent"[^>]*required/);
-for(const match of html.matchAll(/(?:src|href)="([^"#?]+)(?:[?#][^"]*)?"/g)){const ref=match[1];if(/^(https:|mailto:)/.test(ref))continue;assert(fs.existsSync(path.join(portal,ref)),'Missing local asset: '+ref);}
-const stills=[...html.matchAll(/class="still [^"]*" src="([^"]+)"/g)].map(m=>m[1]);
-assert.equal(stills.length,4);assert(stills.every(p=>!/(rain|binary|earth)/i.test(p)));
-assert.match(css,/mix-blend-mode:screen/);assert.match(css,/still-dissolve 40s/);assert.match(css,/prefers-reduced-motion/);
+for(const match of html.matchAll(/(?:src|href)="([^"#?]+)(?:[?#][^"]*)?"/g)){const ref=match[1];if(/^(https:|mailto:|\/vogue\/iam\/)/.test(ref))continue;assert(fs.existsSync(path.join(portal,ref)),'Missing local asset: '+ref);}
+assert.doesNotMatch(html,/cinematic-stills|class="still |desktop-nav|menu-toggle|chapter-next/);
+assert.equal((html.match(/<nav /g)||[]).length,1,'One destination navigation');
+assert.match(css,/\.entered \.world\{display:none\}/);
+assert.match(css,/\.home-page\{[^}]*text-align:center/);
+assert.match(css,/prefers-reduced-motion/);
+for(const page of [html,room]){assert.match(page,/href="\/vogue\/iam\/favicon\.png\?v=iam-favicon-3"/);assert.match(page,/href="\/vogue\/iam\/apple-touch-icon\.png\?v=iam-favicon-3"/);}
+assert.doesNotMatch(room,/<canvas|home-rain\.js|assets\/entry-flower/);
 assert.doesNotMatch(html+js,/<video\b|<audio\b|new Audio\(|getUserMedia/);
 assert.match(js,/fullscreen\.hidden = isFullscreen\(\)/);assert.match(js,/enter\.call\(document\.documentElement/);
-assert.match(js,/hashchange/);assert.match(js,/closeMenu/);assert.match(js,/requestForm\.reset/);
+assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(js,/requestForm\.reset/);
 const original=fs.readFileSync(path.join(root,'research/qa/investor-restore-20261210/reference-home-rain.js'),'utf8');
 const renderer=s=>s.slice(s.indexOf('const draw ='),s.indexOf('const render ='));
 assert.equal(renderer(rain),renderer(original),'Original homepage rain drawing is preserved');
@@ -34,4 +38,4 @@ for(const php of [room,request]){assert.match(php,/hash_equals/);assert.match(ph
 assert.match(room,/session_regenerate_id\(true\)/);assert.match(room,/\$documents\[\$id\]/);
 assert.match(request,/LOCK_EX/);assert.match(request,/FILTER_VALIDATE_EMAIL/);assert.match(request,/\$recentPeer >= 5/);assert.match(request,/if \(!\$qa\)/);
 assert.match(read('private-deny.htaccess'),/Require all denied/);
-console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, original rain, photographic crossfades, reduced motion, navigation and private-access boundaries.');
+console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred monochrome layout, single navigation, shared favicon and private-access boundaries.');

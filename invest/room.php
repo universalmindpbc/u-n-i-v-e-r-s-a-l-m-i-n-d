@@ -91,10 +91,9 @@ if (isset($_GET['document'])) {
 header('Content-Type: text/html; charset=UTF-8');
 ?>
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" href="assets/entry-flower.png"><link rel="stylesheet" href="portal.css?v=20261210-finish-2"><script src="home-rain.js?v=20261210-finish-2" defer></script><script src="portal.js?v=20261210-finish-2" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3"><link rel="stylesheet" href="portal.css?v=20261210-centered-1"><script src="portal.js?v=20261210-centered-1" defer></script></head>
 <body class="room-page">
-<div class="world" aria-hidden="true"><canvas class="rain-canvas" data-rain-canvas></canvas><div class="world-shade"></div></div>
-<div class="standalone-room"><a class="brand" href="./#access?view=sign-in"><img src="assets/entry-flower.png" alt="" width="48" height="48"><span>universal/mind</span></a>
+<div class="standalone-room"><a class="brand" href="./#access?view=sign-in"><span>universal/mind</span></a>
 <main data-private-view>
 <?php if ($record === null): ?>
 <h2 class="private-heading" tabindex="-1">Invitation sign-in</h2><p class="private-caption">Enter your invitation code to access the documents shared with you.</p>

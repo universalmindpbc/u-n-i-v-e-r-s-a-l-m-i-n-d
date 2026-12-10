@@ -155,6 +155,11 @@
         const start = () => {
           window.cancelAnimationFrame(state.frame);
           state.lastTime = 0;
+          if (document.hidden || document.body.classList.contains("is-experience-shell")) {
+            state.frame = 0;
+            canvas.dataset.rainStatus = "paused";
+            return;
+          }
           if (motionQuery.matches || manuallyPaused) {
             draw(performance.now());
             window.cancelAnimationFrame(state.frame);

@@ -4,8 +4,6 @@
   const experience = document.querySelector('#experience');
   const pages = new Map([...document.querySelectorAll('[data-page]')].map(page => [page.id, page]));
   const fullscreen = document.querySelector('#fullscreen');
-  const menu = document.querySelector('#navigation');
-  const menuToggle = document.querySelector('#menu-toggle');
   const content = document.querySelector('#content');
   const privateView = document.querySelector('#private-view');
   const requestForm = document.querySelector('#request-form');
@@ -27,16 +25,6 @@
   document.addEventListener('fullscreenchange', updateFullscreen);
   document.addEventListener('webkitfullscreenchange', updateFullscreen);
 
-  function closeMenu(restoreFocus = false) {
-    if (menu?.open) menu.close();
-    menuToggle?.setAttribute('aria-expanded', 'false');
-    if (restoreFocus) menuToggle?.focus();
-  }
-  menuToggle?.addEventListener('click', () => { menu.showModal(); menuToggle.setAttribute('aria-expanded','true'); });
-  document.querySelector('#menu-close')?.addEventListener('click', () => closeMenu(true));
-  menu?.addEventListener('cancel', event => { event.preventDefault(); closeMenu(true); });
-  matchMedia('(min-width:901px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
-
   function setAccessView(view, record = false, focus = false) {
     accessView = view === 'sign-in' ? 'sign-in' : 'request';
     document.querySelectorAll('[data-access-view]').forEach(tab => {
@@ -53,21 +41,20 @@
   }
   function showRoute(hash, focus = true) {
     if (!experience) return;
-    closeMenu();
     const [name, search = ''] = hash.replace(/^#/, '').split('?');
     const next = pages.has(name) ? name : name ? 'home' : 'splash';
     route = next;
     document.body.dataset.route = next;
     document.body.classList.toggle('entered', next !== 'splash');
+    document.body.classList.toggle('is-experience-shell', next !== 'splash');
+    document.dispatchEvent(new CustomEvent('um:rain-motion', {detail:{paused:next !== 'splash'}}));
     entry.hidden = next !== 'splash'; experience.hidden = next === 'splash';
     pages.forEach((page, id) => { page.hidden = id !== next; });
-    document.querySelectorAll('.desktop-nav a,.navigation-dialog nav a').forEach(link => {
+    document.querySelectorAll('.chapter-index a').forEach(link => {
       if (link.hash === '#' + next) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
     });
     if (content) content.scrollTop = 0;
     const title = pages.get(next)?.querySelector('h1');
-    const chapter = document.querySelector('#footer-chapter');
-    if (chapter) chapter.textContent = next === 'home' ? 'Universal Mind' : title?.textContent || '';
     document.title = next === 'home' || next === 'splash' ? 'Universal Mind — Invest in human potential.' : `${title?.textContent} — Universal Mind`;
     if (next === 'access') setAccessView(new URLSearchParams(search).get('view'));
     else privateSequence++;
@@ -141,18 +128,5 @@
     } finally { requestPending = false; submit.disabled = false; }
   });
 
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const motion = document.querySelector('#motion');
-  let paused = reduced.matches;
-  function syncMotion() {
-    document.body.classList.toggle('motion-paused', paused);
-    document.body.classList.toggle('page-hidden', document.hidden);
-    motion?.setAttribute('aria-pressed', String(paused));
-    motion?.setAttribute('aria-label', paused ? 'Resume background motion' : 'Pause background motion');
-    document.dispatchEvent(new CustomEvent('um:rain-motion',{detail:{paused}}));
-  }
-  motion?.addEventListener('click', () => { paused = !paused; syncMotion(); });
-  reduced.addEventListener('change', () => { paused = reduced.matches; syncMotion(); });
-  document.addEventListener('visibilitychange',syncMotion);
-  syncMotion(); updateFullscreen(); showRoute(location.hash, false);
+  updateFullscreen(); showRoute(location.hash, false);
 })();
