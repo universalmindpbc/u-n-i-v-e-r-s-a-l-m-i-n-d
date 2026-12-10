@@ -1,0 +1,106 @@
+{
+  "base": "https://invest.universalmind.tv/",
+  "sourceCommit": "4148d48fd",
+  "checks": [
+    "Separate browser process has audio disabled",
+    "Production HTTPS document returns 200",
+    "Served document matches committed source apart from existing Cloudflare edge beacon",
+    "Served stylesheet matches committed source",
+    "Splash remains visible",
+    "No film playback starts",
+    "Invest opens homepage",
+    "Company accordions start closed",
+    "Science starts on phase one",
+    "Funding target remains $555,000 USD",
+    "Global section stays below the initial desktop viewport",
+    "Scroll cue is fully visible in the first desktop view",
+    "Theory of Change retains approved URL and new-tab protection",
+    "Every new text element matches approved Notion copy",
+    "No new navigation destination",
+    "Diagram is decorative with a dashed lower arc",
+    "New section follows existing funding pathways",
+    "Desktop has three equal columns on one row",
+    "Keyboard activation scrolls to the section and transfers focus",
+    "Scroll transition preserves the Opportunity route",
+    "Desktop section fits below the existing header",
+    "government access pathway remains preselected",
+    "impact access pathway remains preselected",
+    "capital access pathway remains preselected",
+    "Funding chart selection remains interactive",
+    "Funding chart resets to the combined target",
+    "Eight private data room categories remain",
+    "Header flower keeps rotating through navigation",
+    ".private/invitations.json denies anonymous access",
+    "room.php?document=unknown denies anonymous access",
+    "Mobile navigation selects Opportunity and closes",
+    "Mobile scroll cue opens the secondary section",
+    "Mobile pillars stack at a consistent width",
+    "320px layout has no horizontal overflow",
+    "320px layout keeps the secondary section below the initial viewport",
+    "390px layout has no horizontal overflow",
+    "390px layout keeps the secondary section below the initial viewport",
+    "768px layout has no horizontal overflow",
+    "768px layout keeps the secondary section below the initial viewport",
+    "1024px layout has no horizontal overflow",
+    "1024px layout keeps the secondary section below the initial viewport",
+    "1440px layout has no horizontal overflow",
+    "1440px layout keeps the secondary section below the initial viewport",
+    "1920px layout has no horizontal overflow",
+    "1920px layout keeps the secondary section below the initial viewport",
+    "Reduced motion still stops header flower",
+    "Reduced motion stops the scroll cue pulse",
+    "Reduced motion scrolls immediately to Global participation",
+    "No JavaScript errors"
+  ],
+  "errors": [],
+  "desktop": {
+    "width": 1920,
+    "height": 1080,
+    "section": {
+      "x": 170,
+      "y": 123,
+      "width": 1580,
+      "height": 927.171875
+    },
+    "columns": [
+      {
+        "x": 170,
+        "y": 1527.984375,
+        "width": 460
+      },
+      {
+        "x": 730,
+        "y": 1527.984375,
+        "width": 460
+      },
+      {
+        "x": 1290,
+        "y": 1527.984375,
+        "width": 460
+      }
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "fullCaptureHeight": 1447,
+    "columns": [
+      {
+        "x": 24,
+        "y": 344.515625,
+        "width": 342
+      },
+      {
+        "x": 24,
+        "y": 654.375,
+        "width": 342
+      },
+      {
+        "x": 24,
+        "y": 964.234375,
+        "width": 342
+      }
+    ]
+  },
+  "media": "Process audio disabled; native fullscreen suppressed; no media started; browser closed after checks."
+}

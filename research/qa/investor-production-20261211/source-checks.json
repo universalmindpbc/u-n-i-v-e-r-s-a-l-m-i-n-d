@@ -1,0 +1,54 @@
+{
+  "approved_candidate": "4148d48fd56a9c6d3827815aa2a611564a732ee4",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "edef19aa5922ee64b920a059a589b4989c528698f1c75f8707abd1dbdf65d866"
+    },
+    {
+      "path": "creative.css",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "78754105eb1dba967bed797481777d610ed231fda83efe060bafc75e838b8c54"
+    },
+    {
+      "path": "portal.js",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "8d6bcafee52de1579408c2205bcad0454e013e97cdf743704440ab671feb6ab8"
+    },
+    {
+      "path": "film.js",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "b42951ea02d0cd1bd7dd2f4e79d4fd00a18c0b236e71482d450afca16fb77118"
+    },
+    {
+      "path": "film.css",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "d7a4a207d48d5b95c56b8abfb4c4083e93823215cfcde6a2d817c197dc17a6cf"
+    },
+    {
+      "path": "portal.css",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "471e0b3b1f577563bd296889dea12231487ba6b29e595d050cafa0e850f88b55"
+    },
+    {
+      "path": "charts.js",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "e97f146deb2a5d2ce5987cc660247745941b6d4768e474e63a355eb4be033616"
+    },
+    {
+      "path": "assets/entry-flower.png",
+      "status": 200,
+      "source_matches": true,
+      "sha256": "9265619edbd83d103f4408933ecdb9a02f7a5392075200c4000fa1ec8a14cdee"
+    }
+  ],
+  "html_note": "Existing Cloudflare analytics injection excluded from comparison."
+}
