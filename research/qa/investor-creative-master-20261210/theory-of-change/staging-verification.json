@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "Dedicated browser has process-level audio disabled",
+    "Exact destination without a fragment",
+    "Separate tab with opener/referrer protection",
+    "Accessible new-tab indication",
+    "Link appears immediately above Impact request",
+    "Impact links form two aligned rows without overlap",
+    "Four existing navigation chapters retained",
+    "Combined financial target retained",
+    "Theory of Change opens at the approved URL",
+    "Investor journey remains on Opportunity",
+    "New tab has no opener",
+    "government participation preselection preserved",
+    "impact participation preselection preserved",
+    "capital participation preselection preserved",
+    "Eight categories in request",
+    "Category list exposes no document links in request",
+    "Eight categories in sign-in",
+    "Category list exposes no document links in sign-in",
+    "opportunity mobile has no horizontal overflow",
+    "Mobile Impact links remain vertically separated",
+    "access mobile has no horizontal overflow",
+    "Private configuration remains inaccessible",
+    "Unapproved document request remains denied",
+    "No JavaScript errors"
+  ]
+}
