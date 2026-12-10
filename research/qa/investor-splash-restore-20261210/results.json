@@ -1,0 +1,47 @@
+{
+  "checks": [
+    "Signed-off splash wording, Bodoni/Didot font stack, weight and responsive sizes restored on desktop and mobile",
+    "Splash has no multilingual wordmark; invest entry and simulated fullscreen still work",
+    "Top-left main-page wordmark still rotates; joined English and bold mind retained",
+    "All four navigation destinations and shared favicon retained",
+    "No JavaScript runtime errors"
+  ],
+  "layouts": [
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "19px",
+      "weight": "400",
+      "spacing": "6.84px",
+      "width": 1440,
+      "height": 1000,
+      "bodyWidth": 1440
+    },
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "15px",
+      "weight": "400",
+      "spacing": "4.2px",
+      "width": 390,
+      "height": 844,
+      "bodyWidth": 390
+    },
+    {
+      "html": "u n i v e r s a l&nbsp;&nbsp;m i n d",
+      "text": "u n i v e r s a l  m i n d",
+      "font": "\"Bodoni 72\", Didot, \"Times New Roman\", serif",
+      "size": "13px",
+      "weight": "400",
+      "spacing": "3.12px",
+      "width": 320,
+      "height": 740,
+      "bodyWidth": 320
+    }
+  ],
+  "errors": [],
+  "audioDisabled": true,
+  "nativeFullscreenInvoked": false
+}
