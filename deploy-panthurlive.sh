@@ -1131,6 +1131,60 @@ remove_spacetime() {
   echo "Spacetime removed from Panthur staging; unrelated manifest entries retained."
 }
 
+# Independent investor surface; same committed-source Panthur transport as Lab.
+investor_target_guard() {
+  if [[ "$FTP_HOST" != "sh00023.pa.smartservers.com.au" || "$FTP_USER" != "stagingdeploy@universalmind.tv" || -n "$REMOTE_ROOT" ]]; then
+    echo "Investor portal is restricted to the configured staging account." >&2
+    return 1
+  fi
+}
+
+deploy_investor() {
+  investor_target_guard || return 1
+  local relative remote manifest_tmp
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- invest tools/check-investor-portal.mjs deploy-panthur-staging.sh deploy-panthurlive.sh)" ]]; then
+    echo "Refusing to deploy uncommitted investor portal source." >&2
+    return 1
+  fi
+  git -C "$ROOT_DIR" ls-files --error-unmatch invest/index.html invest/room.php invest/portal.js invest/portal.css invest/.htaccess invest/private-deny.htaccess >/dev/null || return 1
+  manifest_tmp="$(mktemp)"
+  if [[ -f "$MANIFEST_FILE" ]]; then
+    awk -F '\t' '$2 !~ /^invest\//' "$MANIFEST_FILE" > "$manifest_tmp"
+  fi
+  put_file "$ROOT_DIR/invest/private-deny.htaccess" "invest/.private/.htaccess" || { rm -f "$manifest_tmp"; return 1; }
+  while IFS= read -r relative; do
+    [[ "$relative" == "invest/index.html" ]] && continue
+    [[ "$relative" == invest/.private/* ]] && { rm -f "$manifest_tmp"; return 1; }
+    remote="$relative"
+    [[ "$relative" == "invest/private-deny.htaccess" ]] && remote="invest/.private/.htaccess"
+    put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
+    printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$remote" >> "$manifest_tmp"
+  done < <(git -C "$ROOT_DIR" ls-files invest)
+  put_file "$ROOT_DIR/invest/index.html" "invest/index.html" || { rm -f "$manifest_tmp"; return 1; }
+  printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/invest/index.html")" "invest/index.html" >> "$manifest_tmp"
+  mv "$manifest_tmp" "$MANIFEST_FILE"
+  echo "Investor portal: committed source published through Panthur staging FTP."
+}
+
+configure_investor() {
+  investor_target_guard || return 1
+  [[ -n "${INVESTOR_CONFIG_FILE:-}" && -f "$INVESTOR_CONFIG_FILE" ]] || { echo "Provide the private investor invitation configuration." >&2; return 1; }
+  python3 - "$INVESTOR_CONFIG_FILE" <<'PYINVESTOR'
+import json,sys,re
+config=json.load(open(sys.argv[1]))
+assert config.get('host') == 'staging.universalmind.tv'
+assert isinstance(config.get('invites'),dict)
+for key,record in config['invites'].items():
+    assert re.fullmatch(r'[a-f0-9]{64}',key)
+    assert isinstance(record.get('expires'),int)
+    assert record.get('pathway') in ('government','impact','capital')
+    assert isinstance(record.get('documents',{}),dict)
+print('Private invitation configuration validated; values omitted.')
+PYINVESTOR
+  put_file "$ROOT_DIR/invest/private-deny.htaccess" "invest/.private/.htaccess" || return 1
+  put_file "$INVESTOR_CONFIG_FILE" "invest/.private/invitations.json"
+}
+
 DEPLOY_MODE="${1:-iam}"
 
 if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
@@ -1138,6 +1192,12 @@ if deployment_requires_owner_state_guard "$DEPLOY_MODE"; then
 fi
 
 case "$DEPLOY_MODE" in
+  investor)
+    deploy_investor
+    ;;
+  investor-configure)
+    configure_investor
+    ;;
   research-routing)
     deploy_research_routing
     ;;
