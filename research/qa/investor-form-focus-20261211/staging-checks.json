@@ -1,0 +1,63 @@
+{
+  "base": "https://staging.universalmind.tv/invest/#access",
+  "reports": [
+    {
+      "engine": "webkit",
+      "sourceCommit": "fbf72098f",
+      "checks": [
+        "Investor Access loads successfully",
+        "Page loads updated stylesheet version",
+        "Served stylesheet matches committed source",
+        "#request-name focus uses only a restrained grey border",
+        "#request-name focus preserves field dimensions",
+        "#request-email focus uses only a restrained grey border",
+        "#request-email focus preserves field dimensions",
+        "#request-organisation focus uses only a restrained grey border",
+        "#request-organisation focus preserves field dimensions",
+        "#request-message focus uses only a restrained grey border",
+        "#request-message focus preserves field dimensions",
+        "Keyboard navigation reaches Organisation with visible grey focus",
+        "Keyboard typing remains functional",
+        "Blur restores the original border",
+        "Invitation email uses the same restrained focus",
+        "Private data room remains closed",
+        "Submit button keeps its existing keyboard focus indicator",
+        "Mobile text-field focus stays inside its existing boundary",
+        "Mobile layout has no horizontal overflow",
+        "No film playback starts",
+        "No JavaScript errors"
+      ],
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "sourceCommit": "fbf72098f",
+      "checks": [
+        "Chromium process audio disabled",
+        "Investor Access loads successfully",
+        "Page loads updated stylesheet version",
+        "Served stylesheet matches committed source",
+        "#request-name focus uses only a restrained grey border",
+        "#request-name focus preserves field dimensions",
+        "#request-email focus uses only a restrained grey border",
+        "#request-email focus preserves field dimensions",
+        "#request-organisation focus uses only a restrained grey border",
+        "#request-organisation focus preserves field dimensions",
+        "#request-message focus uses only a restrained grey border",
+        "#request-message focus preserves field dimensions",
+        "Keyboard navigation reaches Organisation with visible grey focus",
+        "Keyboard typing remains functional",
+        "Blur restores the original border",
+        "Invitation email uses the same restrained focus",
+        "Private data room remains closed",
+        "Submit button keeps its existing keyboard focus indicator",
+        "Mobile text-field focus stays inside its existing boundary",
+        "Mobile layout has no horizontal overflow",
+        "No film playback starts",
+        "No JavaScript errors"
+      ],
+      "errors": []
+    }
+  ],
+  "browsers": "Separate headless WebKit and Chromium; no native Safari or fullscreen; media play disabled; no form submission; all sessions closed."
+}
