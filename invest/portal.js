@@ -46,6 +46,42 @@
   const navigation = document.querySelector('#primary-navigation');
   const menuToggle = document.querySelector('#menu-toggle');
   const compactMenu = matchMedia('(max-width:900px)');
+  // Update the header flower on the page timeline instead of a compositor-only
+  // CSS animation, retaining its angle when Safari changes fullscreen layers.
+  const brandFlower = document.querySelector('.brand-flower');
+  let flowerFrame = 0, flowerTime = null, flowerAngle = 0;
+  function stopFlowerMotion() {
+    cancelAnimationFrame(flowerFrame);
+    flowerFrame = 0;
+    flowerTime = null;
+  }
+  function drawFlower(time) {
+    if (flowerTime !== null) flowerAngle = (flowerAngle + (time - flowerTime) * .12) % 360;
+    flowerTime = time;
+    brandFlower.style.transform = `rotate(${flowerAngle}deg)`;
+    flowerFrame = requestAnimationFrame(drawFlower);
+  }
+  function syncFlowerMotion() {
+    if (!brandFlower) return;
+    if (reducedMotion.matches || document.hidden || experience.hidden) {
+      stopFlowerMotion();
+      if (reducedMotion.matches) {
+        flowerAngle = 0;
+        brandFlower.style.transform = 'rotate(0deg)';
+      }
+    } else if (!flowerFrame) flowerFrame = requestAnimationFrame(drawFlower);
+  }
+  function resumeFlowerMotion() {
+    stopFlowerMotion();
+    syncFlowerMotion();
+  }
+  reducedMotion.addEventListener('change', syncFlowerMotion);
+  document.addEventListener('visibilitychange', syncFlowerMotion);
+  window.addEventListener('pagehide', stopFlowerMotion);
+  window.addEventListener('pageshow', resumeFlowerMotion);
+  document.addEventListener('fullscreenchange', resumeFlowerMotion);
+  document.addEventListener('webkitfullscreenchange', resumeFlowerMotion);
+
   let route = 'splash';
   let accessView = 'request';
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
@@ -118,6 +154,7 @@
     if (next === 'access') setAccessView(new URLSearchParams(search).get('view'));
     if (focus && next !== 'splash') title?.focus({preventScroll:true});
     updateFullscreen();
+    syncFlowerMotion();
   }
   function go(hash) {
     if (location.hash !== hash) history.pushState(null,'',hash);

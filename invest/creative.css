@@ -25,3 +25,6 @@
 
 /* Keep the signed-off homepage typeface independent of the new chapter references. */
 .home-page{font-family:Helvetica,Arial,sans-serif}
+
+/* Approved incremental Impact pathway link. */
+.impact-theory .text-link{text-decoration:underline;text-underline-offset:3px}
