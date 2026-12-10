@@ -49,8 +49,8 @@ assert.match(read('private-deny.htaccess'),/Require all denied/);
 console.log('Investor Creative Master preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, single brand label, shared favicon and private-access boundaries.');
 
 const film=read('film.php'),player=read('film.js'),charts=read('charts.js');
-assert.match(film,/require|decl/);assert.match(film,/\$invite\['film'\]/);assert.match(film,/time\(\) \+ 300/);assert.match(film,/credential_expires/);assert.match(film,/film-audit\.jsonl/);assert.match(film,/private, no-store/);
+assert.match(film,/require|decl/);assert.doesNotMatch(film,/\$invite|\$_SESSION\['invite'\]/);assert.doesNotMatch(film,/session_start|credential_expires|curl_init|Bearer/);assert.match(film,/manifest\/video\.m3u8/);assert.match(film,/private, no-store/);
 assert.match(player,/fetch\('film.php'/);assert.doesNotMatch(player,/da48a54|41af23d6|Bearer/);
-assert.match(player,/response.status === 403/);assert.match(player,/opener.focus/);assert.match(player,/video.removeAttribute\("src"\)/);
+assert.doesNotMatch(player,/authorised invitation|data-film-access/);assert.match(player,/opener.focus/);assert.match(player,/video.removeAttribute\("src"\)/);
 assert.match(charts,/ArrowLeft/);assert.match(charts,/\$185,000/);assert.match(charts,/selected===index\?null:index/);
-assert.match(html,/class="room-contents" open/);assert.match(html,/id="phase-count">100/);
+assert.match(html,/class="room-contents" open/);assert.match(html,/id="phase-count">10/);

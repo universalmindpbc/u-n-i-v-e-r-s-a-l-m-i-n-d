@@ -3,7 +3,6 @@
         const hlsLibrary = "assets/hls-1.6.16.min.js";
         const dialog = document.querySelector("[data-film-dialog]");
         if (!dialog) return;
-        const access = dialog.querySelector("[data-film-access]");
         const video = dialog.querySelector("[data-film-video]");
         const opener = document.querySelector("[data-film-open]");
         const centre = dialog.querySelector("[data-film-centre-play]");
@@ -110,17 +109,12 @@
         };
         const start = async () => {
           stop(); const currentSession = session;
-          loading = true; retry.hidden = true; access.hidden = true; status.textContent = "Loading the film…";
+          loading = true; retry.hidden = true; status.textContent = "Loading the film…";
           updatePlayback(); updateTime();
           try {
             const response = await fetch('film.php', {credentials:'same-origin', cache:'no-store'});
             if (!dialog.open || currentSession !== session) return;
-            if (response.status === 403) {
-              failed = true; loading = false;
-              status.textContent = 'This film requires an authorised invitation.';
-              access.hidden = false; updatePlayback(); return;
-            }
-            if (!response.ok) throw new Error('Private film unavailable');
+            if (!response.ok) throw new Error('Film unavailable');
             const {url: streamUrl} = await response.json();
             if (!dialog.open || currentSession !== session) return;
             if (video.canPlayType("application/vnd.apple.mpegurl")) {
