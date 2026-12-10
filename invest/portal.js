@@ -85,7 +85,64 @@
   let route = 'splash';
   let accessView = 'request';
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  // Safari's contact AutoFill popover can dismiss DOM fullscreen. In that mode
+  // only, use native one-line textareas: no contact popover, same labels, values,
+  // validation and POST fields. Restore the original inputs and AutoFill on exit.
+  const desktopSafari = /Macintosh/.test(navigator.userAgent) &&
+    /Version\/[\d.]+.*Safari\//.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
+  const fullscreenFields = desktopSafari ? [...document.querySelectorAll('#access .field input')].map(input => {
+    const editor = document.createElement('textarea');
+    for (const {name, value} of input.attributes) {
+      if (!['type', 'autocomplete'].includes(name)) editor.setAttribute(name, value);
+    }
+    editor.classList.add('fullscreen-field');
+    editor.rows = 1;
+    editor.wrap = 'off';
+    editor.autocomplete = 'off';
+    editor.setAttribute('aria-multiline', 'false');
+    editor.spellcheck = false;
+    if (input.type === 'email') {
+      editor.inputMode = 'email';
+      editor.autocapitalize = 'none';
+    }
+    const syncValue = () => {
+      const start = editor.selectionStart, end = editor.selectionEnd;
+      input.value = editor.value.replace(/[\r\n]/g, '');
+      if (editor.value !== input.value) {
+        editor.value = input.value;
+        editor.setSelectionRange(Math.min(start, editor.value.length), Math.min(end, editor.value.length));
+      }
+      editor.setCustomValidity(input.validity.valid ? '' : input.validationMessage);
+    };
+    editor.addEventListener('input', event => { if (!event.isComposing) syncValue(); });
+    editor.addEventListener('compositionend', syncValue);
+    editor.addEventListener('keydown', event => {
+      if (event.key === 'Enter' && !event.isComposing) {
+        event.preventDefault();
+        syncValue();
+        editor.form?.requestSubmit();
+      }
+    });
+    return {input, editor, syncValue};
+  }) : [];
+  function syncFullscreenFields() {
+    const active = isFullscreen();
+    for (const {input, editor, syncValue} of fullscreenFields) {
+      const from = active ? input : editor, to = active ? editor : input;
+      if (!from.isConnected) continue;
+      const focused = document.activeElement === from;
+      const start = from.selectionStart, end = from.selectionEnd;
+      if (active) { editor.value = input.value; syncValue(); }
+      else syncValue();
+      from.replaceWith(to);
+      if (focused) {
+        to.focus({preventScroll: true});
+        if (start !== null && to.type !== 'email') to.setSelectionRange(start, end);
+      }
+    }
+  }
   function updateFullscreen() {
+    syncFullscreenFields();
     if (fullscreen) fullscreen.hidden = isFullscreen() || !(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
   }
   function requestFullscreen() {
