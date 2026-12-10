@@ -14,9 +14,9 @@ assert.match(html,/>Invest in<br>human potential\.<\/h1>/);
 assert.match(html,/A public benefit corporation<br>for mental health/);
 const titles=['The Company','The Science','The Opportunity','Investor Access'];
 for(const title of titles)assert(html.includes('>'+title+'</h1>'),'Agreed destination: '+title);
-assert.match(html,/Combined funding target/);assert.match(html,/US\$555,000/);assert.match(html,/11\.1%/);
-assert.match(html,/People, business and government,<br>together as one\./);
-assert.doesNotMatch(html,/A\$500|\$185,000|Research\. Culture\. Technology|A shared future/);
+assert.match(html,/Combined funding target/);assert.match(html,/\$555,000/);assert.match(html,/USD · TARGET/);assert.doesNotMatch(html,/11\.1%|207,300|207,200/);
+assert.match(html,/People, business and government, together as one\./);
+assert.doesNotMatch(html,/A\$500|Research\. Culture\. Technology|A shared future/);
 assert.match(html,/Request access/);assert.match(html,/Invitation sign-in/);
 assert.match(html,/name="consent"[^>]*required/);
 for(const match of html.matchAll(/(?:src|href)="([^"#?]+)(?:[?#][^"]*)?"/g)){const ref=match[1];if(/^(https:|mailto:|\/vogue\/iam\/)/.test(ref))continue;assert(fs.existsSync(path.join(portal,ref)),'Missing local asset: '+ref);}
@@ -34,15 +34,23 @@ assert.match(css,/\.home-page\{[^}]*text-align:center/);
 assert.match(css,/prefers-reduced-motion/);
 for(const page of [html,room]){assert.match(page,/href="\/vogue\/iam\/favicon\.png\?v=iam-favicon-3"/);assert.match(page,/href="\/vogue\/iam\/apple-touch-icon\.png\?v=iam-favicon-3"/);}
 assert.doesNotMatch(room,/<canvas|home-rain\.js|assets\/entry-flower/);
-assert.doesNotMatch(html+js,/<video\b|<audio\b|new Audio\(|getUserMedia/);
+assert.doesNotMatch(html+js,/<audio\b|new Audio\(|getUserMedia/);
+assert.match(html,/<video[^>]+preload="none"/);assert.doesNotMatch(html,/<video[^>]+(?:autoplay|src=)/);
 assert.match(js,/fullscreen\.hidden = isFullscreen\(\)/);assert.match(js,/enter\.call\(document\.documentElement/);
-assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(js,/requestForm\.reset/);
+assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(html,/method="dialog" data-creative-preview/);assert.match(js,/Creative preview — no information has been sent/);
 const original=fs.readFileSync(path.join(root,'research/qa/investor-restore-20261210/reference-home-rain.js'),'utf8');
 const renderer=s=>s.slice(s.indexOf('const draw ='),s.indexOf('const render ='));
 assert.equal(renderer(rain),renderer(original),'Original homepage rain drawing is preserved');
-for(const name of ['portal.js','home-rain.js'])execFileSync(process.execPath,['--check',path.join(portal,name)],{stdio:'inherit'});
+for(const name of ['portal.js','home-rain.js','charts.js','film.js'])execFileSync(process.execPath,['--check',path.join(portal,name)],{stdio:'inherit'});
 for(const php of [room,request]){assert.match(php,/hash_equals/);assert.match(php,/'secure' => true/);assert.match(php,/'samesite' => 'Strict'/);assert.match(php,/HTTP_ORIGIN/);}
 assert.match(room,/session_regenerate_id\(true\)/);assert.match(room,/\$documents\[\$id\]/);
 assert.match(request,/LOCK_EX/);assert.match(request,/FILTER_VALIDATE_EMAIL/);assert.match(request,/\$recentPeer >= 5/);assert.match(request,/if \(!\$qa\)/);
 assert.match(read('private-deny.htaccess'),/Require all denied/);
-console.log('Investor preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, single brand label, shared favicon and private-access boundaries.');
+console.log('Investor Creative Master preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, single brand label, shared favicon and private-access boundaries.');
+
+const film=read('film.php'),player=read('film.js'),charts=read('charts.js');
+assert.match(film,/require|decl/);assert.match(film,/\$invite\['film'\]/);assert.match(film,/time\(\) \+ 300/);assert.match(film,/credential_expires/);assert.match(film,/film-audit\.jsonl/);assert.match(film,/private, no-store/);
+assert.match(player,/fetch\('film.php'/);assert.doesNotMatch(player,/da48a54|41af23d6|Bearer/);
+assert.match(player,/response.status === 403/);assert.match(player,/opener.focus/);assert.match(player,/video.removeAttribute\("src"\)/);
+assert.match(charts,/ArrowLeft/);assert.match(charts,/\$185,000/);assert.match(charts,/selected===index\?null:index/);
+assert.match(html,/class="room-contents" open/);assert.match(html,/id="phase-count">100/);

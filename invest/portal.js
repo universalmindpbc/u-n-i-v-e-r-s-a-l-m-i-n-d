@@ -46,12 +46,8 @@
   const navigation = document.querySelector('#primary-navigation');
   const menuToggle = document.querySelector('#menu-toggle');
   const compactMenu = matchMedia('(max-width:900px)');
-  const privateView = document.querySelector('#private-view');
-  const requestForm = document.querySelector('#request-form');
-  let privateSequence = 0;
   let route = 'splash';
   let accessView = 'request';
-  let requestPending = false;
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
   function updateFullscreen() {
     if (fullscreen) fullscreen.hidden = isFullscreen() || !(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
@@ -99,7 +95,7 @@
     if (signInPanel) signInPanel.hidden = accessView !== 'sign-in';
     if (record) history.replaceState(null, '', accessView === 'sign-in' ? '#access?view=sign-in' : '#access');
     if (focus) document.querySelector(`[data-access-view="${accessView}"]`)?.focus();
-    if (accessView === 'sign-in') void loadPrivateView();
+
   }
   function showRoute(hash, focus = true) {
     if (!experience) return;
@@ -120,7 +116,6 @@
     const title = pages.get(next)?.querySelector('h1');
     document.title = next === 'home' || next === 'splash' ? 'Universal Mind — Invest in human potential.' : `${title?.textContent} — Universal Mind`;
     if (next === 'access') setAccessView(new URLSearchParams(search).get('view'));
-    else privateSequence++;
     if (focus && next !== 'splash') title?.focus({preventScroll:true});
     updateFullscreen();
   }
@@ -148,47 +143,13 @@
   });
   window.addEventListener('hashchange', () => showRoute(location.hash));
 
-  async function loadPrivateView(form = null) {
-    if (!privateView) return;
-    const sequence = ++privateSequence;
-    privateView.setAttribute('aria-busy','true');
-    try {
-      const response = await fetch('room.php', {method:form ? 'POST' : 'GET', credentials:'same-origin', cache:'no-store', ...(form ? {body:new FormData(form)} : {})});
-      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
-      if (sequence !== privateSequence) return;
-      const view = doc.querySelector('[data-private-view]');
-      if (!view) throw new Error('Private access unavailable');
-      privateView.replaceChildren(...[...view.childNodes].map(node => document.importNode(node, true)));
-      if (form) privateView.querySelector('[role="alert"],h2,input[type="password"]')?.focus({preventScroll:true});
-    } catch (_) {
-      if (sequence !== privateSequence) return;
-      const message = document.createElement('p'); message.className='private-view-error'; message.textContent='Unable to verify your invitation. Please try again.'; privateView.replaceChildren(message);
-    } finally { if (sequence === privateSequence) privateView.removeAttribute('aria-busy'); }
-  }
-  privateView?.addEventListener('submit', event => { event.preventDefault(); void loadPrivateView(event.target); });
-
-  requestForm?.addEventListener('submit', async event => {
-    event.preventDefault();
-    if (requestPending || !requestForm.reportValidity()) return;
-    requestPending = true;
-    const submit = document.querySelector('#request-submit');
-    const status = document.querySelector('#request-status');
-    const data = Object.fromEntries(new FormData(requestForm));
-    submit.disabled = true; status.textContent = 'Sending your request…';
-    try {
-      const tokenResponse = await fetch('request.php', {credentials:'same-origin',cache:'no-store'});
-      if (!tokenResponse.ok) throw new Error('Unable to prepare request');
-      const {csrf} = await tokenResponse.json();
-      const response = await fetch('request.php', {method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,csrf})});
-      const result = await response.json();
-      if (!response.ok || !result.ok) throw new Error(result.message || 'Unable to send your request. Please try again.');
-      requestForm.reset();
-      status.textContent = `Your access request has been received. Reference: ${result.reference}.`;
-      status.dataset.state = 'success';
-    } catch (error) {
-      status.textContent = error.message === 'Failed to fetch' ? 'Unable to send your request. Please try again or contact bk@universalmind.tv.' : error.message;
-      status.dataset.state = 'error';
-    } finally { requestPending = false; submit.disabled = false; }
+  // Canonical creative preview: validate locally without sending or retaining personal details.
+  document.querySelectorAll('form[data-creative-preview]').forEach(form => {
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      form.querySelector('[role="status"]').textContent = 'Creative preview — no information has been sent.';
+    });
   });
 
   updateFullscreen(); showRoute(location.hash, false);

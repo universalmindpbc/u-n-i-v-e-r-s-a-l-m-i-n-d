@@ -103,6 +103,7 @@ header('Content-Type: text/html; charset=UTF-8');
 <h2 class="private-heading" tabindex="-1">Private data room</h2><p class="private-caption"><?= escape(ucfirst($record['pathway'])) ?></p>
 <?php if (count($documents) > 0): ?><ul class="document-list"><?php foreach ($documents as $id => $doc): if (!is_array($doc) || !is_string($doc['title'] ?? null) || !is_string($id) || preg_match('/\A[a-z0-9-]{1,80}\z/D', $id) !== 1) continue; ?><li><a download href="room.php?document=<?= escape(rawurlencode($id)) ?>"><?= escape($doc['title']) ?></a></li><?php endforeach; ?></ul>
 <?php else: ?><p class="small">Your invitation is active. No documents have been shared with this invitation yet.</p><?php endif; ?>
+<?php if (($record['film'] ?? false) === true): ?><p><a class="text-link" href="./#home">Watch the brand film.</a></p><?php endif; ?>
 <form class="private-exit" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><input type="hidden" name="action" value="logout"><button class="text-link" type="submit">Sign out<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></form>
 <?php endif; ?>
 </main></div></body></html>
