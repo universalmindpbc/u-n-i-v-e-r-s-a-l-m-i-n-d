@@ -1,0 +1,31 @@
+{
+  "base": "https://invest.universalmind.tv/",
+  "checks": [
+    "Browser process has audio disabled",
+    "Portal HTTPS document returns 200",
+    "Splash is visible",
+    "No automatic film playback",
+    "Fullscreen is suppressed before entry",
+    "Invest opens main journey",
+    "Company starts with closed accordions",
+    "Universal Light URL preserved",
+    "Science starts on phase one",
+    "Funding target retained",
+    "Theory link retained",
+    "Impact preselection retained",
+    "Eight categories retained",
+    "Invitation view retained",
+    "Public film plays without investor login",
+    "Film is paused and unloaded on close",
+    ".private/invitations.json denies public access",
+    ".private/ denies public access",
+    "room.php?document=unknown denies public access",
+    "Film rejects foreign origin",
+    "Film rejects POST",
+    "Shared favicon.png available in subdomain folder",
+    "Shared apple-touch-icon.png available in subdomain folder",
+    "No JavaScript errors"
+  ],
+  "dns": "Cloudflare authoritative answer pinned in isolated QA only to bypass macOS negative DNS cache; TLS validation enabled",
+  "media": "Separate Chromium process --mute-audio; native fullscreen suppressed; film paused and unloaded; browser closed"
+}

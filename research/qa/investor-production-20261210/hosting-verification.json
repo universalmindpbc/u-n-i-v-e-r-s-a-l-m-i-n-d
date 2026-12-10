@@ -1,0 +1,39 @@
+{
+  "verified_at": "2026-12-10T19:58:02.080549+11:00",
+  "domain": "invest.universalmind.tv",
+  "document_root": "/home1/univers6/public_html/invest",
+  "cpanel_result": "Success: new domain created with exact document root",
+  "dns": {
+    "type": "A",
+    "name": "invest",
+    "origin": "116.90.59.224",
+    "proxy": true,
+    "ttl": "Auto",
+    "public_answers": [
+      "104.21.54.18",
+      "172.67.222.129"
+    ]
+  },
+  "tls": {
+    "public_https_status": 200,
+    "curl_certificate_verification": 0,
+    "origin_certificate": "Existing Cloudflare Origin certificate automatically installed by cPanel",
+    "origin_certificate_expiry": "2036-02-21",
+    "cloudflare_existing_mode": "Full, automatic",
+    "security_settings_modified": false,
+    "staging_http_redirect_status": 301,
+    "staging_http_redirect_destination": "https://staging.universalmind.tv/invest/",
+    "production_http_redirect_status": 301,
+    "production_http_redirect_destination": "https://invest.universalmind.tv/"
+  },
+  "production_config": {
+    "invitation_count": 0,
+    "downloadable_document_count": 0,
+    "temporary_stream_token_present": false
+  },
+  "transport": "Existing Panthur deployment script; FTPS TLS1.2 with hostname verification against sh00023.pa.smartservers.com.au",
+  "website_changes_since_approved_candidate": "HTTPS redirect only; approved HTML, CSS, JS, copy, navigation and player are byte-identical",
+  "deferred": "Approved-investor login scenarios and private downloadable assets deferred by Ben to 11 December 2026",
+  "verification_dns_note": "Authoritative Cloudflare, 1.1.1.1, 8.8.8.8 and default dig resolve the new hostname. macOS application DNS retained an NXDOMAIN cache, so isolated QA pinned the authoritative edge answer. Normal TLS validation remained enabled.",
+  "desktop_screenshot_sha256": "f7827754332b9a5d8a650355e576eaab1a86134699874388618f68aa7b2996dc"
+}

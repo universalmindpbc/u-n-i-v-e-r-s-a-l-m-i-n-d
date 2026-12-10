@@ -1,0 +1,66 @@
+[
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "stagingdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-staging-deploy-manifest.tsv",
+    "production_selected": false,
+    "accepted": true
+  },
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": true
+  },
+  {
+    "host": "ftp.universalmind.tv",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": true
+  },
+  {
+    "host": "wrong.invalid",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": false
+  },
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": false,
+    "accepted": false
+  },
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "other",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": false
+  },
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "codexdeploy@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-staging-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": false
+  },
+  {
+    "host": "sh00023.pa.smartservers.com.au",
+    "user": "other@universalmind.tv",
+    "root": "",
+    "manifest": ".panthur-deploy-manifest.tsv",
+    "production_selected": true,
+    "accepted": false
+  }
+]
