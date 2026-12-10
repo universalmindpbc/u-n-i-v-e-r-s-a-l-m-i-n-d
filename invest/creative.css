@@ -22,3 +22,6 @@
 @media(max-width:900px){.desktop-break{display:inline}.participation-vision>p:last-child{font-size:16px;margin-top:8px}}
 
 @media(min-width:901px){#access .chapter-heading{margin-bottom:calc(56 * var(--u))}.access-introduction .lead{margin-top:calc(16 * var(--u))}.access-description{margin-top:calc(18 * var(--u))}.access-footer{margin-top:calc(56 * var(--u))}}
+
+/* Keep the signed-off homepage typeface independent of the new chapter references. */
+.home-page{font-family:Helvetica,Arial,sans-serif}
