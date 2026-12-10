@@ -1,0 +1,14 @@
+{
+  "revokedSessionDenied": true,
+  "finalStylesheet": "creative.css?v=20261210-creative-master-2",
+  "desktopReferencesCompared": true,
+  "desktopViewport": [
+    1920,
+    1080
+  ],
+  "nativeFullscreenInvoked": false,
+  "audioDisabledAtProcessLaunch": true,
+  "filmPlaybackVerified": true,
+  "headlessRepaintWorkaround": "Fresh page per desktop route and viewport repaint",
+  "productionModified": false
+}

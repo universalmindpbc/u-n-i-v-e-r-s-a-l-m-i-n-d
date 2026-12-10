@@ -1,0 +1,106 @@
+{
+  "source_commit": "86309666b95fc71f7041da3a98a2f7b865cb2998",
+  "files": [
+    {
+      "path": "invest/.htaccess",
+      "sha256": "9b2f2b9b9d4d2c4ed6f03cbc62db4cafca775237ceb42a3bc0a435a0ef90a0a9"
+    },
+    {
+      "path": "invest/assets/earth.jpg",
+      "sha256": "8617e944adbf6e6f3a4f6d1f90c8fc0f41cc3a75f39a9120c6c10422df55d4d3"
+    },
+    {
+      "path": "invest/assets/entry-flower.png",
+      "sha256": "9265619edbd83d103f4408933ecdb9a02f7a5392075200c4000fa1ec8a14cdee"
+    },
+    {
+      "path": "invest/assets/film-phone-frame.png",
+      "sha256": "bf4f09df2b62f0d68f8dded23e3dc455a3e5a5be86f876fd468b692ae0e2e654"
+    },
+    {
+      "path": "invest/assets/hls-1.6.16.min.js",
+      "sha256": "442f599c34f103c3355b375a23bdff560592d7117d09a8c847242ea3de2d40e0"
+    },
+    {
+      "path": "invest/assets/hls-LICENSE.txt",
+      "sha256": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db"
+    },
+    {
+      "path": "invest/assets/humanity.jpg",
+      "sha256": "eb81f42deed0bfd911a75a32fe76ce4a265d5697787d6c41aaa00ca160fe4686"
+    },
+    {
+      "path": "invest/assets/mark.svg",
+      "sha256": "807b85b42219f8156dbd7c42e2f51bf8b722d5fe755038bc1248300e05e4607a"
+    },
+    {
+      "path": "invest/assets/microscopy.jpg",
+      "sha256": "070a8545ed473e817aab4e210c30bc4d5e33bbead7eccc52d0326e0f3cb20d63"
+    },
+    {
+      "path": "invest/assets/neural-field.jpg",
+      "sha256": "776b44ca701dc5c3ef20d1b1b70d40b2cdaa8a4e10107b9ce99385c1e378486c"
+    },
+    {
+      "path": "invest/assets/neurons.jpg",
+      "sha256": "070a8545ed473e817aab4e210c30bc4d5e33bbead7eccc52d0326e0f3cb20d63"
+    },
+    {
+      "path": "invest/assets/portrait-gray.jpg",
+      "sha256": "a5cfa5f4d5c169aa9a63ce97b09507a8bc21cf0cbb40e741746254c2323208ef"
+    },
+    {
+      "path": "invest/assets/portrait-lidia.jpg",
+      "sha256": "62e0de4c55a37b4c1cbc4222f5b856871dcff4162b1bb0106f4dea77fe91c592"
+    },
+    {
+      "path": "invest/charts.js",
+      "sha256": "e97f146deb2a5d2ce5987cc660247745941b6d4768e474e63a355eb4be033616"
+    },
+    {
+      "path": "invest/creative.css",
+      "sha256": "a705bdb61c473fe215622ee14c2ac0ee5017031e962cb643a917a318968ecdda"
+    },
+    {
+      "path": "invest/film.css",
+      "sha256": "6a74a7373f9987e27b06eaa2bace94a0e5e9446b8a87bdd1c53bf58540365bce"
+    },
+    {
+      "path": "invest/film.js",
+      "sha256": "bd82be961d00f3de8c608639d1274075fac68df129fb72bd639ac2207ed39bf2"
+    },
+    {
+      "path": "invest/film.php",
+      "sha256": "cf787a4494b52daa49f14cf53be6f0e7bcfa7f97581686aa6e8502a193643bed"
+    },
+    {
+      "path": "invest/home-rain.js",
+      "sha256": "98bb7082f0d0da30347cdc4680ac7b3b36128067093d2d56a6f61acf4eb1b8b2"
+    },
+    {
+      "path": "invest/index.html",
+      "sha256": "5be7bdb670c6d0cc8de174d5b96724248900fbb78c39f577a2d57d4022eb5a65"
+    },
+    {
+      "path": "invest/portal.css",
+      "sha256": "3bc5e8744381dceb155d6d08fbd5fc9fa45103a774ee110b61f7f0ed63770eda"
+    },
+    {
+      "path": "invest/portal.js",
+      "sha256": "6f80018271600a527140945cc88ad3d87842bf3da1b12c3809fe01bebe55d4a1"
+    },
+    {
+      "path": "invest/private-deny.htaccess",
+      "sha256": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934"
+    },
+    {
+      "path": "invest/request.php",
+      "sha256": "1de4faa93f266c0142d23afea900373f3d5c3a76655e6f6618e60695d4bf11fe"
+    },
+    {
+      "path": "invest/room.php",
+      "sha256": "96140d2671827239f28abc257b3f63683210a59031e89d4b046db7a75549d7c7"
+    }
+  ],
+  "unrelated_manifest_unchanged": true
+}
