@@ -181,4 +181,3 @@
         document.addEventListener("visibilitychange", () => { if (document.hidden && dialog.open) video.pause(); });
         window.addEventListener("pagehide", stop);
       })();
-    

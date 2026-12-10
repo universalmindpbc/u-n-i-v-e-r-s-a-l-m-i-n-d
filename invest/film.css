@@ -129,5 +129,5 @@
       @media (prefers-reduced-motion: reduce) {
         .film-trigger, .film-lightbox[open] { transition: none; animation: none; }
       }
-    
+
 .film-private-access{position:absolute;top:70%;left:50%;transform:translateX(-50%);padding:12px 18px;border:1px solid #777;font-size:14px;z-index:5}.film-centre-play .play-glyph{fill:currentColor;stroke:none}
