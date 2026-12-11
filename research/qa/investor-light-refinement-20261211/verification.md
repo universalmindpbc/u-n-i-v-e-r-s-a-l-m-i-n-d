@@ -20,3 +20,15 @@ Refined the private index, corporate disclosure, financial landing and four-chap
 - Early runs encountered intermittent navigation 403 responses; subsequent full live runs and both engine runs passed without authentication changes. No root cause is claimed.
 
 Screenshots and detailed logs are retained in the private local investor-data-room/light-refinement/staging review folder. Final visual approval remains pending. No production deployment.
+
+## Final diagram and sign-in amendments
+
+Final deployed source: `1f569fb1fd93f32a0bd9e2ad7dabec616de709e1`.
+Private release: `1f86a86595b59924cc118f749118932ffab25698`.
+
+- Both requested diagrams now share six sector symbols, a camera symbol, four gene symbols and the original brand flower. The supplied vector source remains byte-for-byte intact; only its rendered presentation is amended. The accessible organisation name and existing scientific qualifications remain.
+- Final live checks passed at all three viewport sizes. Six distribution icons, five flowchart icons, four gene symbols and the central flower are present. All section navigation, five calculator settings, document hashes/viewer, closed disclosures and sign-out denial passed again. Raw helper and asset routes remain inaccessible.
+- The intermittent sign-in loss was reproduced by delaying the initial session response: entry completed first, then a later navigation returned 403. The portal now awaits its initial session check before starting a sign-in request. The identical delayed-response test passes on deployed staging, with no local script override. Server-side permissions and authentication policy are unchanged.
+- The public portal's visible layout and wording remain unchanged; its only final edits are the session-check ordering and script cache version. This supersedes the earlier note about its JavaScript being unchanged.
+- The preserved source SVG's redundant inline color attribute is omitted from the rendered variant, removing that policy warning. Injected external analytics remains blocked by the existing policy. No application JavaScript errors were recorded.
+- Final visual screenshots are indexed in the private local `light-refinement/REVIEW.md`. Production remains unchanged; visual review is pending.
