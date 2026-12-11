@@ -49,3 +49,21 @@ Private release: `4db41aa088f34c7a5f14b44f12dbde103aa0bb35`.
 - No application JavaScript errors were recorded. The existing staging deployment method and server-side access controls are unchanged. Production has not been modified.
 
 Evidence is retained privately under `light-refinement/chapters-staging/results.json`, `light-refinement/all-staging/results.json` and `light-refinement/staging/fullscreen-preserve-live.json`. Screenshots are indexed in `light-refinement/ALL-SECTIONS-REVIEW.md`. ECD visual review remains pending.
+
+## Review corrections: research, resource directory and milestone navigation
+
+Deployed source: `8e3c6ddb3479456bbe96c453719d7ea8e63fa27f`.
+Private release: `dd62340256cddbc2bca36091d285956be582d1b4`.
+
+- Unified the requested study destinations and amended the two research summaries. Two legacy authenticated methodology URLs redirect to the existing full study after permission checks. Original research files are retained.
+- Replaced the long ethics extract with four requested external resources. Removed only the requested financial amount sentence; pending-resolution and verification wording remain.
+- Corrected explicit spaces in all eleven journey headings. Milestones now uses three independent chapters and minimal right-side controls. The dated journey and both parallel research tracks are retained.
+- The shared chapter controller accepts scrolling from content and empty margins, advances at the end of a chapter, and limits momentum to one topic. Horizontal swipes also advance topics, while the mobile timeline retains its own horizontal scrolling. Calculator controls are excluded from chapter gestures.
+- PHP 8.3 checks passed for eight sections and the 37-entry catalogue, including both redirects. Original document hashes, invitation scope, expiry/revocation, CSRF and rate-limit checks passed.
+- Live Chromium and WebKit checks passed at 1470 x 956, 1920 x 1080 and 390 x 844: four resource links, research destinations, three milestone chapters, eleven spaced titles, all seven research stages, keyboard/deep links, scroll cue, independent content scrolling, momentum guard, state retention and route cleanup. Chromium used real wheel input; WebKit used dispatched wheel events.
+- All four commercial chapters, five original licensing settings, fixed allocation, retained model state and the previously approved preliminary-stage budget passed live regression checks. The public research destination returned 200 and contains the requested molecular-research content.
+- All eight live section routes passed simulated fullscreen-event and top-layer continuity checks in both engines. Route, document identity, active chapter, reading position and open PDF iframe persist. Native browser/macOS fullscreen was not operated.
+- Live room JavaScript and CSS hashes match the candidate. Unchanged public portal HTML, JavaScript and CSS also match. Every original private document response matches its catalogue hash. Anonymous document/fragment/raw-private-source access is denied. Both approved email identities entered through the normal staging sign-in flow; sign-out denies access.
+- No application JavaScript errors were recorded. Production remains unchanged. Final visual approval is pending.
+
+Evidence: private local `light-refinement/review-corrections-staging/results.json`, `light-refinement/chapters-staging/results.json`, and `light-refinement/staging/fullscreen-preserve-live.json`. The linked inventory and desktop screenshots are indexed in `light-refinement/REVIEW-CORRECTIONS.md`.
