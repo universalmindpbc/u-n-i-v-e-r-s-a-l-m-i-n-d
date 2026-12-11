@@ -186,7 +186,7 @@
 .room-refined[data-room-layout="financial"] .doc-row > a, .room-refined[data-room-layout="financial"] .doc-row > .unshared { font-size: 16px; padding: 16px 0; }
 .room-refined[data-room-layout="financial"] .doc-row > a > span { font-size: 12px; }
 
-/* Four successive editorial chapters, never fixed-height or scroll-snapped. */
+/* Approved chapter proportions; enhanced navigation is scoped below. */
 .room-refined .native-document[data-item="light"] { padding: 72px 0 40px; }
 .room-refined .light-chapter { width: 68%; max-width: 1200px; margin: 0 auto; }
 .room-refined .light-chapter + .light-chapter { margin-top: 160px; }
@@ -364,3 +364,181 @@
 .room-refined .gene-pathways .sector-icon { width: 25px; height: 25px; flex: none; color: #eee; }
 .room-refined .gene-pathways .gene-label { display: block; min-width: 0; min-height: 0; padding: 0; border: 0; font: inherit; }
 @media(max-width:1100px) { .room-refined .gene-pathways > span { flex-direction: column; gap: 10px; } }
+
+/* One active topic, retaining the approved scale and all supporting detail. */
+body.light-deck { height: 100dvh; overflow: hidden; }
+.light-deck #room-main { height: calc(100dvh - var(--room-header-height)); min-height: 0; display: grid; grid-template-rows: 44px minmax(0,1fr) 26px; }
+.light-deck .room-back { position: relative; align-self: start; justify-self: start; }
+.light-deck .native-document[data-item="light"] { display: flex; flex-direction: column; min-height: 0; padding: 0; margin: 0; max-width: none; }
+.light-deck .light-chapter-viewport { flex: 1; min-height: 0; overflow: hidden; }
+.light-deck .light-chapter-panel { height: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #555 #080808; padding: 28px 0 48px; }
+.light-deck .light-chapter-panel[hidden] { display: none; }
+.light-deck .light-chapter-panel:focus-visible { outline-offset: -3px; }
+.light-deck .light-chapter-control { flex: none; display: flex; align-items: center; gap: 24px; width: 68%; max-width: 1200px; margin: 0 auto; padding: 10px 0 4px; background: #080808; }
+.light-deck .light-chapter-tabs { flex: 1; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.light-deck .light-chapter-tabs button { position: relative; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 0; text-align: left; font-size: 12px; line-height: 1.4; color: #999; border-top: 1px solid #444; }
+.light-deck .light-chapter-tabs button[aria-selected="true"] { color: #eee; border-top-color: #eee; }
+.light-deck .chapter-number { font-size: 10px; letter-spacing: .1em; }
+.light-deck .light-chapter-arrow { flex: none; display: grid; place-items: center; width: 44px; height: 44px; }
+.light-deck .light-chapter-arrow svg { width: 18px; height: 18px; }
+.light-deck .light-chapter-arrow:disabled { opacity: .25; cursor: default; }
+.light-deck .room-footer { font-size: 9px; line-height: 16px; padding: 0 20px 10px; }
+.light-deck .light-technology .api-core > p { display: none; }
+.phase-zero-budget { margin: 48px 0; border-block: 1px solid #333; padding: 28px 0; }
+.phase-zero-budget .phase-zero-total { font-size: 36px; margin: 16px 0; color: #eee; }
+@media (max-width:900px) {
+ .light-deck .light-chapter-control { width: calc(100% - 32px); gap: 6px; }
+ .light-deck .light-chapter-tabs { gap: 8px; }
+ .light-deck .light-chapter-tabs button { flex-direction: column; align-items: flex-start; gap: 4px; font-size: 10px; }
+ .light-deck .light-chapter-panel { padding-top: 24px; }
+ .light-deck .light-chapter-arrow { width: 44px; }
+ .light-deck .room-footer { font-size: 8px; }
+}
+
+/* Discreet right-hand chapter dots, as directed by the ECD. */
+.light-deck .light-chapter-control { position: fixed; right: var(--room-header-inset); top: 50%; translate: 0 -50%; width: 44px; max-width: none; margin: 0; padding: 0; background: transparent; z-index: 3; }
+.light-deck .light-chapter-tabs { display: flex; flex-direction: column; gap: 4px; }
+.light-deck .light-chapter-tabs button { display: grid; place-items: center; width: 44px; height: 44px; min-height: 44px; padding: 0; border: 0; }
+.light-deck .chapter-dot { display: block; width: 5px; height: 5px; border-radius: 50%; background: #888; }
+.light-deck .light-chapter-tabs button[aria-selected="true"] .chapter-dot { width: 8px; height: 8px; background: #eee; }
+@media (max-width:600px) {
+ .light-deck .light-chapter-control { right: 0; }
+ .light-deck .light-chapter { width: calc(100% - 72px); margin-left: 24px; margin-right: 48px; }
+}
+/* The approved editorial system across the remaining six sections and documents. */
+.room-refined:is([data-room-layout^="section-"],[data-room-layout="document"]) .room-heading { margin-bottom: 60px; }
+.room-refined[data-room-layout^="section-"] .section-upper { width: 68%; max-width: 1344px; padding: 0; margin: auto; min-height: 0; }
+.room-refined[data-room-layout^="section-"] .pillars { gap: 48px; min-height: 0; padding: 28px 0 32px; }
+.room-refined[data-room-layout^="section-"] .pillar-graphic { display: block; width: 100%; height: 164px; object-fit: contain; }
+.room-refined[data-room-layout^="section-"] .pillar .eyebrow { margin-top: 24px; font-size: 11px; line-height: 1.5; letter-spacing: .14em; }
+.room-refined[data-room-layout="section-08"] .pillar > .eyebrow:first-child { margin: 0 0 24px; }
+.room-refined[data-room-layout^="section-"] .pillar h2 { font-size: var(--room-section-size); line-height: 1.3; margin: 14px 0 12px; }
+.room-refined[data-room-layout^="section-"] .pillar-copy { font-size: 16px; line-height: 1.6; min-height: 104px; max-width: 32ch; }
+.room-refined[data-room-layout^="section-"] .pillar-link { border-top: 1px solid var(--room-rule); padding-top: 18px; margin-top: 22px; font-size: 16px; }
+.room-refined[data-room-layout^="section-"] .pillar-link a { display: flex; align-items: center; min-height: 44px; }
+.room-refined[data-room-layout^="section-"] .pillar .micro { font-size: 12px; line-height: 1.6; margin: 8px 0 0; }
+.room-refined[data-room-layout^="section-"] .room-statement { margin: 56px auto 0; width: 90%; }
+.room-refined[data-room-layout^="section-"] .room-statement h2 { font-size: 24px; line-height: 1.5; }
+.room-refined[data-room-layout^="section-"] .room-statement p { font-size: 16px; }
+.room-refined[data-room-layout^="section-"] .scroll-cue { font-size: 12px; margin-top: 36px; min-height: 44px; }
+.room-refined[data-room-layout^="section-"] .supporting { width: 68%; max-width: 1344px; margin: 100px auto 0; padding: 0; }
+.room-refined .room-support-disclosure > summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 64px; padding: 20px 0; cursor: pointer; list-style: none; font-size: 11px; letter-spacing: .12em; line-height: 1.6; text-transform: uppercase; }
+.room-refined .room-support-disclosure > summary::-webkit-details-marker { display: none; }
+.room-refined .room-support-disclosure > summary > span:last-child { white-space: nowrap; }
+.room-refined .room-support-disclosure[open] > summary .disclosure-arrow { display: inline-block; transform: rotate(90deg); }
+.room-refined .supporting .doc-row { min-height: 56px; }
+.room-refined .doc-row > a, .room-refined .doc-row > .unshared { font-size: 16px; min-height: 44px; padding: 16px 0; line-height: 1.5; }
+.room-refined .doc-row > a > span { font-size: 12px; }
+.room-refined .doc-row small { font-size: 12px; }
+.room-refined .supporting .subheading { margin: 44px 0 20px; }
+.room-refined .privacy-line { font-size: 16px; line-height: 1.6; margin-top: 40px; }
+.room-refined .qualification { font-size: 12px; line-height: 1.7; }
+.room-refined .inline-links { gap: 32px; font-size: 16px; line-height: 1.6; }
+.room-refined .inline-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Keep the original eleven-node journey and both parallel research tracks. */
+.room-refined :is(.milestone-top,.research-tracks,.deployment,.team-section,.network-section) { width: 68%; max-width: 1344px; margin: 0 auto; padding: 40px 0; min-height: 0; }
+.room-refined :is(.milestone-top,.research-tracks,.deployment) > h2,
+.room-refined .team-section h2 { font-size: 24px; line-height: 1.4; margin: 20px 0 32px; }
+.room-refined .journey-track { margin: 40px 0 48px; padding-bottom: 16px; }
+.room-refined .journey-track__line { top: 43px; }
+.room-refined .journey-node { min-width: 88px; gap: 16px; padding: 0 4px; }
+.room-refined .journey-node > span { font-size: 10px; line-height: 1.5; }
+.room-refined .journey-node i { width: 10px; height: 10px; }
+.room-refined .journey-node strong { font-size: 12px; line-height: 1.5; }
+.room-refined .journey-panels { min-height: 150px; }
+.room-refined .journey-panel { grid-template-columns: 1fr 2.7fr; gap: 20px 30px; }
+.room-refined .journey-panel > p { font-size: 11px; line-height: 1.6; }
+.room-refined .journey-panel > h3 { font-size: 24px; line-height: 1.4; }
+.room-refined .journey-panel > span { font-size: 16px; line-height: 1.7; max-width: 65ch; }
+.room-refined .journey-qualification { max-width: 86ch; margin-top: 32px; }
+.room-refined .research-tracks { margin-top: 96px; }
+.room-refined .research-tracks > div { margin: 48px 0; }
+.room-refined .track-nodes { margin: 32px 0 24px; }
+.room-refined .track-nodes > button { min-height: 64px; padding: 22px 12px 8px; font-size: 14px; line-height: 1.5; }
+.room-refined .track-copy { font-size: 16px; line-height: 1.7; max-width: 70ch; margin: 24px 0; }
+.room-refined .research-tracks > .qualification { max-width: 85ch; }
+.room-refined .deployment { margin-top: 96px; }
+.room-refined .deployment .api-diagram { max-width: 1000px; margin: 48px auto; }
+.room-refined .deployment .api-core { max-width: 560px; padding: 24px; }
+.room-refined .deployment .api-core h3 { font-size: 24px; }
+.room-refined .deployment .api-core p { font-size: 14px; }
+.room-refined .deployment .api-channels { font-size: 16px; }
+.room-refined .deployment > .qualification { max-width: 85ch; margin: 32px auto; text-align: center; }
+.room-refined .deployment > a { font-size: 16px; min-height: 44px; }
+
+/* Original team and network hierarchy, with clear status distinctions. */
+.room-refined .team-section { padding-bottom: 64px; }
+.room-refined .team-section > a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; }
+.room-refined .network-section { margin-top: 32px; }
+.room-refined .network-section > h2 { font-size: 11px; margin: 0; }
+.room-refined .network-columns { gap: 48px; margin-top: 40px; }
+.room-refined .network-columns h3 { font-size: 20px; line-height: 1.4; margin-bottom: 28px; }
+.room-refined .person { margin-bottom: 28px; }
+.room-refined .person h4 { font-size: 16px; line-height: 1.5; }
+.room-refined .person p { font-size: 14px; line-height: 1.5; margin-top: 6px; }
+.room-refined .network-section .qualification { max-width: 90ch; margin-top: 32px; }
+
+/* Supporting pages inherit the same readable measure and type hierarchy. */
+.room-refined[data-room-layout="document"] .native-document { width: 68%; max-width: 1200px; margin: 0 auto; padding: 72px 0 40px; }
+.room-refined .native-heading { margin-bottom: 56px; }
+.room-refined .native-heading h1 { font-size: var(--room-hero-size); line-height: 1.25; letter-spacing: normal; max-width: 36ch; margin: 20px auto 0; }
+.room-refined[data-room-layout="document"] .reading-copy { max-width: 70ch; margin: 0 auto; font-size: 16px; line-height: 1.75; }
+.room-refined .reading-copy p { margin: 0 0 24px; }
+.room-refined .reading-copy h2 { font-size: 24px; line-height: 1.4; margin: 36px 0 20px; }
+.room-refined .reading-copy h3 { font-size: 20px; line-height: 1.4; margin: 28px 0 16px; }
+.room-refined .reading-copy .qualification { font-size: 12px; }
+.room-refined .model-total { font-size: 42px!important; line-height: 1.2; }
+.room-refined .allocation-bars { margin: 40px 0; }
+.room-refined .allocation-bars > div { padding: 24px 0; font-size: 20px; }
+.room-refined .allocation-bars strong { font-size: 22px; }
+.room-refined .allocation-bars small { font-size: 12px; }
+.room-refined .allocation-bars progress { height: 6px; margin: 18px 0 12px; }
+.room-refined .register-tabs { gap: 32px; margin-bottom: 48px; }
+.room-refined .register-tabs button { font-size: 15px; padding: 12px 8px; min-height: 44px; }
+.room-refined .register-list { grid-template-columns: 1fr 1.8fr; gap: 22px 32px; font-size: 16px; line-height: 1.7; }
+.room-refined .funding-split { gap: 32px; margin: 48px 0; }
+.room-refined .funding-split h2 { font-size: 22px; }
+.room-refined .funding-split p { font-size: 24px; }
+.room-refined .funding-split small { font-size: 12px; line-height: 1.6; }
+.room-refined .equity-model { max-width: 680px; margin: auto; font-size: 16px; }
+.room-refined .equity-ring { width: 240px; height: 240px; margin: 32px auto; }
+.room-refined .equity-ring output { top: 82px; font-size: 38px; }
+.room-refined .equity-ring span { top: 132px; font-size: 12px; }
+.room-refined .team-concept-profile-section, .room-refined .team-concept-mission, .room-refined .team-concept-clients { margin: 48px auto; padding-top: 28px; }
+.room-refined .team-concept-profile { gap: 48px; }
+.room-refined .team-concept-section-index { font-size: 11px; gap: 20px; margin-bottom: 32px; }
+.room-refined .team-concept-profile h2 { font-size: 32px; line-height: 1.25; }
+.room-refined .team-concept-kicker, .room-refined .team-concept-credential { font-size: 12px; }
+.room-refined .team-concept-profile-copy, .room-refined .team-concept-mission-copy { font-size: 16px; line-height: 1.75; }
+.room-refined .team-concept-clients-heading h2 { font-size: 24px; }
+.room-refined .team-concept-client-grid { gap: 28px; }
+.room-refined .team-concept-client-grid li { font-size: 18px; }
+.room-refined .team-concept-client-grid span { font-size: 12px; }
+@media(max-width:900px) {
+ .room-refined[data-room-layout^="section-"] .section-upper,
+ .room-refined[data-room-layout^="section-"] .supporting,
+ .room-refined :is(.milestone-top,.research-tracks,.deployment,.team-section,.network-section),
+ .room-refined[data-room-layout="document"] .native-document { width: calc(100% - 48px); max-width: 650px; }
+ .room-refined[data-room-layout^="section-"] .pillars { gap: 48px; }
+ .room-refined[data-room-layout^="section-"] .pillar { display: block; padding: 0 0 32px; }
+ .room-refined[data-room-layout^="section-"] .pillar-copy { min-height: 0; max-width: none; }
+ .room-refined .network-columns { grid-template-columns: 1fr; gap: 24px; }
+ .room-refined .journey-panel { grid-template-columns: 1fr; }
+ .room-refined .journey-panel > span { grid-column: 1; }
+ .room-refined .track-nodes { overflow-x: auto; }
+ .room-refined .track-nodes > button { flex: 1 0 150px; }
+ .room-refined .register-tabs { gap: 12px; }
+ .room-refined .register-tabs button { font-size: 13px; }
+ .room-refined .funding-split { grid-template-columns: 1fr; gap: 16px; }
+ .room-refined .register-list { grid-template-columns: 1fr; gap: 8px; }
+ .room-refined .register-list dd { margin-bottom: 20px; }
+ .room-refined .room-support-disclosure > summary { font-size: 10px; gap: 12px; }
+ .room-refined .team-concept-profile { grid-template-columns: 1fr; gap: 28px; }
+}
+/* Original detailed impact diagram: responsive viewport, unchanged source. */
+.room-refined .impact-component { width: min(1600px, calc(100vw - 96px)); margin-inline: calc(50% - min(800px, calc(50vw - 48px))); }
+.room-refined .impact-component .toc-stage { width: 100%; min-width: 1100px; height: auto; aspect-ratio: 16 / 9; }
+@media(max-width:900px) {
+ .room-refined .impact-component { width: 100%; margin-inline: 0; }
+}
