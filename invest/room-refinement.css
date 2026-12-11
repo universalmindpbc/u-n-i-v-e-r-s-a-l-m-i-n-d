@@ -195,7 +195,7 @@
 .room-refined .light-chapter-heading .lead { color: #aaa; font-size: 18px; line-height: 1.5; max-width: 65ch; margin: auto; }
 .room-refined .light-objective { font-size: 14px; line-height: 1.5; color: #999; margin-top: 20px; }
 .room-refined .gene-pathways { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 40px; margin: 0; }
-.room-refined .gene-pathways span { display: grid; place-content: center; min-height: 55px; padding: 14px 8px; font-size: 16px; line-height: 1.5; text-align: center; }
+.room-refined .gene-pathways > span { display: grid; place-content: center; min-height: 55px; padding: 14px 8px; font-size: 16px; line-height: 1.5; text-align: center; }
 .room-refined .light-technology .api-diagram { margin: 44px auto 0; }
 .room-refined .light-technology .api-core { max-width: 600px; padding: 18px 20px; }
 .room-refined .light-technology .api-core h3 { font-size: 24px; line-height: 1.4; }
@@ -246,7 +246,7 @@
 
 @media (max-width: 1100px) {
   .room-refined .gene-pathways { gap: 20px; }
-  .room-refined .gene-pathways span { font-size: 14px; }
+  .room-refined .gene-pathways > span { font-size: 14px; }
   .room-refined .prospective-partners { font-size: 22px; gap: 40px 20px; }
   .room-refined .participation-levels { font-size: 16px; gap: 20px; }
 }
@@ -359,3 +359,8 @@
  .room-refined .api-diagram-icons .api-identity h3 { font-size: 21px; }
  .room-refined .api-diagram-icons .sector-icon { width: 30px; height: 30px; }
 }
+
+.room-refined .gene-pathways > span { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.room-refined .gene-pathways .sector-icon { width: 25px; height: 25px; flex: none; color: #eee; }
+.room-refined .gene-pathways .gene-label { display: block; min-width: 0; min-height: 0; padding: 0; border: 0; font: inherit; }
+@media(max-width:1100px) { .room-refined .gene-pathways > span { flex-direction: column; gap: 10px; } }

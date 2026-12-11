@@ -297,6 +297,8 @@
     roomReady.hidden = !active;
   }
   async function roomRequest(fields) {
+    // Finish the initial session check before a sign-in can rotate its cookie.
+    await roomSessionReady;
     const tokenResponse = await fetch('room.php?action=csrf', {credentials:'same-origin', cache:'no-store'});
     if (!tokenResponse.ok) throw new Error('Access is temporarily unavailable. Please try again.');
     const token = await tokenResponse.json();
@@ -368,7 +370,7 @@
     } catch (error) { status.textContent = error.message; }
     finally { button.disabled = false; emailForm.removeAttribute('aria-busy'); }
   });
-  fetch('room.php?action=session', {credentials:'same-origin', cache:'no-store'})
+  const roomSessionReady = fetch('room.php?action=session', {credentials:'same-origin', cache:'no-store'})
     .then(response => response.ok ? response.json() : null)
     .then(session => { if (session?.authenticated && !emailForm.hasAttribute('aria-busy')) setRoomAccess(true); })
     .catch(() => {});
