@@ -1,0 +1,38 @@
+{
+  "assets.json": {
+    "sha256": "6610252991a0c6d822a5041e7df7ccd32c97096353cd0fbd8ba84eadba36188d",
+    "bytes": 4016
+  },
+  "configuration-verification.json": {
+    "sha256": "844cb9797c0ed262e7161814d4be1d1ce302f3689e67b12fd0e9ab7758c6558e",
+    "bytes": 173
+  },
+  "live-chromium/results.json": {
+    "sha256": "b4212551ab675dd5606180f75d746539502049bac032617faf5ba1bd3cc3111e",
+    "bytes": 205727
+  },
+  "live-webkit/results.json": {
+    "sha256": "e354cd74a45801543350cd9b7f94766528028920ad136ad7619fbcf690a35057",
+    "bytes": 67328
+  },
+  "public-journeys-live/results.json": {
+    "sha256": "329fffb696d9d658e5effcd6d5e45f7b4a9f593ab2feedf31e75ffc96f2d99e4",
+    "bytes": 1887
+  },
+  "regression-live/results.json": {
+    "sha256": "d15ba5b4dd8ad2f7099aba1d7b4ded072ff88d5ea55439788e0b9d93d06a5736",
+    "bytes": 1927
+  },
+  "chapters-live/results.json": {
+    "sha256": "80ca2dd8e207e6c74ea5b808e092fa7a25971fc25ea7305afbcaf9890834c998",
+    "bytes": 1206
+  },
+  "fullscreen-preserve-live.json": {
+    "sha256": "3e83e2b2ec245ed7d16be91ae8fd156e7f8b0357535d17a98ef912f06e5e6a0f",
+    "bytes": 936
+  },
+  "motion-live.json": {
+    "sha256": "5fd0fd54d922139f72d5992317f60163ce433e27f32fb3933cd1ade488ca5f2c",
+    "bytes": 386
+  }
+}
