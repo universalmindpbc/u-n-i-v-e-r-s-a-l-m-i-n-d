@@ -8,7 +8,6 @@
  if(embedded && document.body.dataset.authenticated!=='true')notifyParent('um:room:expired');
  document.querySelector('.room-masthead .brand')?.addEventListener('click',event=>{if(embedded){event.preventDefault();notifyParent('um:room:close');}});
  addEventListener('message',event=>{if(embedded&&event.origin===location.origin&&event.source===parent&&event.data?.type==='um:room:fullscreen')syncFullscreen();});
- document.addEventListener('keydown',event=>{if(embedded&&event.key==='Escape'&&!document.querySelector('dialog[open]')){event.preventDefault();notifyParent('um:room:close');}});
   // Safari's contact AutoFill popover can dismiss DOM fullscreen. In that mode
   // only, use native one-line textareas: no contact popover, same labels, values,
   // validation and POST fields. Restore the original inputs and AutoFill on exit.

@@ -290,7 +290,7 @@
   const roomReady = document.querySelector('#room-ready');
   const privateRoom = document.querySelector('#private-room');
   const privateFrame = document.querySelector('#private-room-frame');
-  let roomAuthenticated = false, roomOpener = null;
+  let roomAuthenticated = false, roomOpener = null, roomFullscreenElement = null;
   function setRoomAccess(active) {
     roomAuthenticated = active;
     emailForm.hidden = active;
@@ -309,18 +309,35 @@
     if (!roomAuthenticated || privateRoom.open) return;
     roomOpener = document.activeElement;
     privateFrame.src = 'room.php';
+    roomFullscreenElement = document.fullscreenElement || document.webkitFullscreenElement || null;
     privateRoom.showModal();
     privateFrame.focus();
   }
   function closePrivateRoom() {
     if (privateRoom.open) privateRoom.close();
   }
+  // Escape belongs to the browser's fullscreen exit, not room navigation.
+  // Return to Investor Access through the room's existing brand link.
+  privateRoom.addEventListener('cancel', event => event.preventDefault());
   privateRoom.addEventListener('close', () => {
+    // Fullscreen layer repair reopens the same dialog before this queued event.
+    if (privateRoom.open) return;
     privateFrame.removeAttribute('src');
     (roomOpener?.isConnected && !roomOpener.closest('[hidden]') ? roomOpener : document.querySelector('#sign-in-tab'))?.focus({preventScroll:true});
   });
   function syncRoomFullscreen() {
-    if (privateRoom.open) privateFrame.contentWindow?.postMessage({type:'um:room:fullscreen'}, location.origin);
+    if (!privateRoom.open) return;
+    const active = document.fullscreenElement || document.webkitFullscreenElement || null;
+    if (active !== roomFullscreenElement) {
+      roomFullscreenElement = active;
+      // The fullscreen root is added above an already-open modal in the top
+      // layer. Raise this dialog again without removing or reloading its iframe.
+      const focused = document.activeElement;
+      privateRoom.close();
+      privateRoom.showModal();
+      if (privateRoom.contains(focused)) focused.focus({preventScroll:true});
+    }
+    privateFrame.contentWindow?.postMessage({type:'um:room:fullscreen'}, location.origin);
   }
   privateFrame.addEventListener('load', syncRoomFullscreen);
   document.addEventListener('fullscreenchange', syncRoomFullscreen);
