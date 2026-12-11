@@ -67,7 +67,7 @@ $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 $action = is_string($_GET['action'] ?? null) ? $_GET['action'] : '';
 if ($method === 'GET' && $action === 'csrf') room_json(['csrf' => $_SESSION['csrf']]);
 $error = '';
-if ($method === 'POST') {
+if ($method === 'POST' && !defined('UM_ROOM_SERVICE')) {
     if ((int)($_SERVER['CONTENT_LENGTH'] ?? 0) > 4096) room_json(['message' => 'Unable to verify. Please try again.'], 413);
     $jsonRequest = stripos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json') === 0;
     $input = $_POST;
@@ -105,7 +105,7 @@ if ($method === 'POST') {
         if ($candidate) { room_login($key, $candidate); header('Location: room.php', true, 303); exit; }
         http_response_code($allowed ? 403 : 429); $error = 'Invitation code not recognised or expired.';
     } else { room_json(['message' => 'Unable to verify. Please try again.'], 400); }
-} elseif (!in_array($method, ['GET','HEAD'], true)) { header('Allow: GET, HEAD, POST'); http_response_code(405); exit; }
+} elseif (!in_array($method, ['GET','HEAD'], true) && !($method === 'POST' && defined('UM_ROOM_SERVICE'))) { header('Allow: GET, HEAD, POST'); http_response_code(405); exit; }
 $record = active_invite($invites, is_string($_SESSION['invite'] ?? null) ? $_SESSION['invite'] : '');
 if (!is_int($_SESSION['expires'] ?? null) || $_SESSION['expires'] <= time() || ($_SESSION['last_seen'] ?? 0) < time() - 1200) $record = null;
 if ($record === null) unset($_SESSION['invite'], $_SESSION['expires'], $_SESSION['last_seen']);

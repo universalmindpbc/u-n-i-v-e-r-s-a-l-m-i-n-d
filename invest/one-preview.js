@@ -1,11 +1,57 @@
-(()=>{'use strict';
-const requested=new URLSearchParams(location.search).get('one');if(!['blue','charcoal','green','compare'].includes(requested))return;
-const available=['blue','charcoal','green'],preferenceKey='universal-one-colour';let saved=null;try{saved=localStorage.getItem(preferenceKey);}catch{}
-// A future authenticated client or campaign can provide a server-rendered default.
-const configured=document.documentElement.dataset.oneDefaultColour;
-const theme=available.includes(saved)?saved:available.includes(requested)?requested:available.includes(configured)?configured:'green';
-const root=document.createElement('aside');root.className='one-preview';root.dataset.colour=theme;root.setAttribute('aria-label','Universal One appearance preview');root.innerHTML='<button class="one-summon" type="button" aria-label="Open Universal One appearance preview" aria-expanded="false" aria-controls="one-panel"><span class="one-planet" aria-hidden="true"><canvas class="one-surface" width="512" height="128"></canvas><span class="one-atmosphere"></span></span></button><section id="one-panel" class="one-panel" aria-labelledby="one-title" hidden><header><div><h2 id="one-title">Universal One</h2><p>Research companion</p></div><button class="one-close" type="button" aria-label="Close Universal One">×</button></header><div class="one-log"><p>Explore the science.<br>Understand the possibilities.</p><span>Appearance preview · AI responses are not connected.</span></div><div class="one-compose"><label for="one-question">Ask Universal One</label><textarea id="one-question" placeholder="Ask a research question…" disabled></textarea><div class="one-actions"><button type="button" disabled>New chat</button><button type="button" disabled>Dictate</button><button type="button" data-one-voice disabled>Voice chat</button><button type="button" disabled>Send ↑</button></div></div><fieldset class="one-colours"><legend>Universal One</legend><button type="button" data-colour="blue">Blue</button><button type="button" data-colour="charcoal">Charcoal</button><button type="button" data-colour="green">Military green</button></fieldset></section>';
-document.body.append(root);const colours=root.querySelector('.one-colours');root.append(colours);colours.querySelector('legend').textContent='Universal One';const canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d');
-function draw(name){root.dataset.colour=name;const palettes={blue:['#0d6380','#071f42','#3d9a70','rgba(228,190,123,.62)'],charcoal:['#454b50','#101315','#777e80','rgba(188,192,190,.62)'],green:['#596448','#1d271d','#929c69','rgba(186,176,123,.62)']},p=palettes[name];for(let repeat=0;repeat<2;repeat++){ctx.save();ctx.translate(repeat*256,0);const ocean=ctx.createLinearGradient(0,0,256,128);ocean.addColorStop(0,p[0]);ocean.addColorStop(1,p[1]);ctx.fillStyle=ocean;ctx.fillRect(0,0,256,128);ctx.fillStyle=p[2];[[.08,.32,.2,.19],[.32,.56,.26,.24],[.59,.24,.22,.22],[.76,.62,.28,.2]].forEach(([x,y,w,h],i)=>{ctx.beginPath();ctx.ellipse(x*256,y*128,w*256,h*128,i*.42,0,Math.PI*2);ctx.fill();});ctx.strokeStyle=p[3];ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,128*.48);ctx.bezierCurveTo(256*.27,128*.32,256*.63,128*.66,256,128*.44);ctx.stroke();ctx.restore();}root.querySelectorAll('[data-colour]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.colour===name)));}
-const summon=root.querySelector('.one-summon'),panel=root.querySelector('.one-panel');function close(){panel.hidden=true;summon.setAttribute('aria-expanded','false');summon.focus();}summon.addEventListener('click',()=>{panel.hidden=!panel.hidden;summon.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)root.querySelector('.one-close').focus();});root.querySelector('.one-close').addEventListener('click',close);root.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){e.stopPropagation();close();}});root.querySelectorAll('[data-colour]').forEach(b=>b.addEventListener('click',()=>{draw(b.dataset.colour);try{localStorage.setItem(preferenceKey,b.dataset.colour);}catch{}const url=new URL(location.href);url.searchParams.set('one',b.dataset.colour);history.replaceState(null,'',url);}));draw(theme);const presentation=document.querySelector('ul-defence');if(presentation)new MutationObserver(()=>{root.dataset.paused=presentation.dataset.paused||'false';}).observe(presentation,{attributes:true,attributeFilter:['data-paused']});
+'use strict';
+// Adapter only: the widget, WebRTC engine and real microphone analyser are
+// the unchanged Universal Informatics modules in one-software/.
+(() => {
+ const colours=['blue','charcoal','green'],names={blue:'Blue',charcoal:'Charcoal',green:'Military green'};
+ const query=new URLSearchParams(location.search),view=query.get('view')||'defence';
+ let saved;try{saved=localStorage.getItem('universal-one-colour');}catch{}
+ let colour=colours.includes(saved)?saved:colours.includes(query.get('one'))?query.get('one'):colours.includes(document.documentElement.dataset.oneDefaultColour)?document.documentElement.dataset.oneDefaultColour:'green';
+ let identity=null,root=null,blocked=false;
+ const endpoint=route=>`one.php?route=${encodeURIComponent(route)}&view=${encodeURIComponent(view)}`;
+ function clearAccess(){
+  blocked=true;window.UniversalOneResearch?.close();
+  if(window.UniversalOneConversation)window.UniversalOneConversation.length=0;
+  root?.querySelector('.uo-log')?.replaceChildren();
+  if(root?.querySelector('textarea'))root.querySelector('textarea').value='';
+  if(root){root.querySelectorAll('.uo-status,.uo-dock-status').forEach(el=>el.textContent='Access changed. Refresh this page to continue.');root.querySelectorAll('button,textarea').forEach(el=>el.disabled=true);}
+ }
+ async function access(signal){
+  const response=await fetch(endpoint('status'),{credentials:'same-origin',cache:'no-store',signal});
+  if(!response.ok){clearAccess();throw Error('Refresh this page and sign in again.');}
+  const next=await response.json();
+  if(identity&&identity.scope!==next.scope){clearAccess();throw Error('Access changed. Refresh this page to continue.');}
+  identity=next;return next;
+ }
+ window.UniversalOneTransport=async(path,body,signal)=>{
+  if(blocked)throw Error('Refresh this page to continue.');
+  if(!['/research','/voice-session','/transcribe','/speech'].includes(path))throw Error('This assistant operation is unavailable.');
+  const session=await access(signal),form=body instanceof FormData;
+  const headers={'X-One-CSRF':session.csrf,'X-One-Scope':session.scope};
+  if(!form)headers['Content-Type']='application/json';
+  const payload=form?body:path==='/research'?{question:body.question,history:body.history}:body;
+  const response=await fetch(endpoint(path.slice(1)),{method:'POST',credentials:'same-origin',cache:'no-store',headers,body:form?payload:JSON.stringify(payload),signal});
+  if([401,403,409].includes(response.status))clearAccess();
+  return response;
+ };
+ document.addEventListener('DOMContentLoaded',()=>{
+  root=document.querySelector('.uo');if(!root)return;
+  root.setAttribute('aria-label','Universal One assistant');
+  root.querySelector('.uo-header p').textContent='Your guide to Universal Mind';
+  root.querySelector('.uo-welcome').textContent='Ask about Universal Light, the research or strategic participation.';
+  root.querySelector('textarea').placeholder='Ask Universal One…';
+  root.querySelector('[data-mode="voice"]').textContent='Voice chat';
+  root.querySelector('.iam-realtime-voice__summon').setAttribute('aria-label','Open Universal One');
+  root.querySelector('.iam-realtime-voice__invitation span').textContent='Ask Universal One';
+  const field=document.createElement('fieldset');field.className='one-colours';
+  const legend=document.createElement('legend');legend.textContent='Appearance';field.append(legend);
+  for(const value of colours){const button=document.createElement('button');button.type='button';button.dataset.colour=value;button.textContent=names[value];button.onclick=()=>setColour(value,true);field.append(button);}
+  root.querySelector('.uo-header').append(field);
+  function setColour(value,persist){colour=value;root.dataset.colour=value;field.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.colour===value)));if(persist)try{localStorage.setItem('universal-one-colour',value);}catch{}}
+  setColour(colour,false);
+  const caption=document.createElement('p');caption.className='one-access';caption.textContent='AI assistant · Uses the information shared with your invitation.';root.querySelector('.uo-compose').append(caption);
+  access().then(s=>{caption.textContent=s.visibility==='private'?'AI assistant · Uses the information shared with your invitation.':'AI assistant · Public information only.';}).catch(()=>{});
+  const timer=setInterval(()=>{if(!blocked&&(root.dataset.mode==='voice'||!root.querySelector('.uo-panel').hidden))access().catch(()=>clearAccess());},15000);
+  window.addEventListener('pagehide',()=>{clearInterval(timer);window.UniversalOneResearch?.stop();});
+  window.addEventListener('pageshow',event=>{if(event.persisted)access().catch(()=>clearAccess());});
+ });
 })();

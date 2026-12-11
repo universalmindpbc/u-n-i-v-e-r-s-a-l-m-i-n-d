@@ -1,0 +1,51 @@
+{
+  "sourceCommit": "a562ca080db99377b362cc7173538a62e6c906a9",
+  "purpose": "Exact Universal Informatics software reused by the investor portal. Integration and palette changes live outside these files.",
+  "files": [
+    {
+      "file": "universal-one.js",
+      "source": "Informatics/universal-one.js",
+      "sha256": "0f83cccc5b443783928a4fe505d871af7fffa3ffce350d07c4510a163f2cdf53"
+    },
+    {
+      "file": "universal-one-live.js",
+      "source": "Informatics/universal-one-live.js",
+      "sha256": "aa42dd713823f05009e68cd43b8263d3a2f6b7a52a255df7ab93b4a272e10e83"
+    },
+    {
+      "file": "universal-one-waveform.js",
+      "source": "Informatics/universal-one-waveform.js",
+      "sha256": "edc471ab2576bd46bc9743c3bb4c1485a869720c65dd52d3e852417e9109660d"
+    },
+    {
+      "file": "universal-one-character.js",
+      "source": "Informatics/universal-one-character.js",
+      "sha256": "2840af3f8bb86465920540171971d8409f50aab6c0377f08d6ed854999375b31"
+    },
+    {
+      "file": "universal-one-audio.js",
+      "source": "Informatics/universal-one-audio.js",
+      "sha256": "38bae647336cc4d8543d2cf37802ef237238bc2ebadf64c96622cec519b6ca79"
+    },
+    {
+      "file": "universal-one-context.js",
+      "source": "Informatics/universal-one-context.js",
+      "sha256": "b6c7c3be31c13cbba82a1da5cb39d13e513313b46273e4c28dd856edb1488464"
+    },
+    {
+      "file": "universal-one-routing.js",
+      "source": "Informatics/universal-one-routing.js",
+      "sha256": "a45e3a5787e18b1b84e8c82ac7c304a2a959323e1c7b0ef449c92663c8730308"
+    },
+    {
+      "file": "universal-one.css",
+      "source": "Informatics/universal-one.css",
+      "sha256": "89afff1e41f8505b9d8db9f6e7ebd5a3d7f33c78d80c0d430f1d394a15446eb1"
+    },
+    {
+      "file": "realtime-voice-assistant.css",
+      "source": "i  a m/realtime-voice-assistant.css",
+      "sha256": "66ef986e1dc38e52b9addcb237e82580597ed831229a1db0173f4a657ddc9aef"
+    }
+  ]
+}
