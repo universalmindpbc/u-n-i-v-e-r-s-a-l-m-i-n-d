@@ -38,3 +38,17 @@ html:fullscreen,html:-webkit-full-screen{width:100%;height:100%;background:#0505
 #private-room::backdrop{background:#080808}
 #private-room-frame{display:block;width:100%;height:100%;border:0;background:#080808}
 #room-ready .text-link{display:block;margin-top:14px}
+
+/* Preserve each approved composition and keep its navigation inside the viewport. */
+.portal-scroll-control { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); translate: -50% 0; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; border: 0; background: #080808; color: #b4b4b4; }
+.portal-scroll-control:hover { color: #fff; }
+.portal-scroll-control[data-direction="up"] svg { rotate: 180deg; }
+.has-scroll-navigation .global-discover { visibility: hidden; pointer-events: none; }
+.has-scroll-navigation .chapter-page { padding-bottom: 76px; }
+
+html:has(.has-scroll-navigation), body.has-scroll-navigation { overflow: clip; }
+.has-scroll-navigation .experience::after { content: ""; position: fixed; inset: auto 0 0; height: 64px; background: #080808; pointer-events: none; z-index: 2; }
+
+/* Only the chart strokes take pointer input; its empty bounds leave the legend reachable. */
+.has-scroll-navigation .funding-donut { pointer-events: none; }
+.has-scroll-navigation .funding-segment { pointer-events: stroke; }

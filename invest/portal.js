@@ -383,5 +383,43 @@
     content.scrollTo({top, behavior:reducedMotion.matches ? 'instant' : 'smooth'});
   });
 
-  updateFullscreen(); showRoute(location.hash, false);
+  // The same small chevron stays inside the viewport on every public chapter.
+  const scrollControl = document.createElement('button');
+  scrollControl.type = 'button'; scrollControl.className = 'portal-scroll-control';
+  scrollControl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>';
+  experience.append(scrollControl); document.body.classList.add('has-scroll-navigation');
+  let scrollAction = () => {}, scrollFrame = 0;
+  const routeOrder = ['home', 'company', 'science', 'opportunity', 'access'];
+  function updateScrollControl() {
+    scrollFrame = 0;
+    const hidden = route === 'splash' || Boolean(document.querySelector('dialog[open]'));
+    if (scrollControl.hidden !== hidden) scrollControl.hidden = hidden;
+    const more = content.scrollTop + content.clientHeight < content.scrollHeight - 3;
+    let label, up = false;
+    const behavior = reducedMotion.matches ? 'instant' : 'smooth';
+    if (more) {
+      label = 'Scroll for more';
+      scrollAction = () => content.scrollBy({top:content.clientHeight * .75, behavior});
+    } else if (content.scrollTop > 3) {
+      label = 'Back to top'; up = true;
+      scrollAction = () => content.scrollTo({top:0, behavior});
+    } else {
+      const next = routeOrder[(routeOrder.indexOf(route) + 1) % routeOrder.length];
+      label = 'Next: ' + (pages.get(next)?.querySelector('h1')?.textContent || 'Home');
+      scrollAction = () => go('#' + next);
+    }
+    scrollControl.setAttribute('aria-label', label); scrollControl.title = label;
+    scrollControl.dataset.direction = up ? 'up' : 'down';
+  }
+  function queueScrollControl() { if (!scrollFrame) scrollFrame = requestAnimationFrame(updateScrollControl); }
+  scrollControl.addEventListener('click', () => { scrollAction(); queueScrollControl(); });
+  content.addEventListener('scroll', queueScrollControl, {passive:true});
+  document.addEventListener('toggle', queueScrollControl, true);
+  addEventListener('resize', queueScrollControl);
+  const scrollChanges = new MutationObserver(queueScrollControl);
+  scrollChanges.observe(experience, {subtree:true, attributes:true, attributeFilter:['hidden','open']});
+  document.querySelectorAll('dialog').forEach(dialog => scrollChanges.observe(dialog, {attributes:true, attributeFilter:['open']}));
+  const scrollSizes = new ResizeObserver(queueScrollControl);
+  scrollSizes.observe(content); pages.forEach(page => scrollSizes.observe(page));
+  updateFullscreen(); showRoute(location.hash, false); queueScrollControl();
 })();

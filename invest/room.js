@@ -155,9 +155,51 @@
   addEventListener('hashchange',()=>{const i=requested();if(i>=0)show(i,{updateHash:false});},{signal});
   show(Math.max(0,requested()),{updateHash:false});
   disposers.push(()=>{abort.abort();document.body.classList.remove('light-deck');});
+  return {panel:()=>panels[active],nextLabel:()=>labels[active+1],next:()=>show(active+1),restart:()=>{show(0);panels[0].scrollTop=0;}};
  }
 
- function init(){const disposers=[];
+ // A viewport-anchored cue remains discoverable while the full page stays readable.
+ function initScrollControl(disposers,chapters){
+  const abort=new AbortController(),signal=abort.signal;
+  const control=document.createElement('button');control.type='button';control.className='room-scroll-control';
+  control.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg><span></span>';
+  document.body.append(control);
+  const label=control.querySelector('span');let action=()=>{},frame=0;
+  const behavior=()=>reduced.matches?'instant':'smooth';
+  const support=main.querySelector('.supporting,.corporate-documents');
+  function update(){
+   frame=0;let text='',up=false;
+   const panel=chapters?.panel();
+   if(panel){
+    if(panel.scrollTop+panel.clientHeight<panel.scrollHeight-3){text='Scroll for more';action=()=>panel.scrollBy({top:Math.max(160,panel.clientHeight*.75),behavior:behavior()});}
+    else if(chapters.nextLabel()){text='Next: '+chapters.nextLabel();action=chapters.next;}
+    else{text='Back to the first chapter';up=true;action=chapters.restart;}
+   }else if(support&&scrollY<4&&support.getBoundingClientRect().top<innerHeight+200){
+    text=support.matches('.corporate-documents')?'Corporate documentation':'Supporting documentation';
+    action=()=>{const details=support.matches('details')?support:support.querySelector('details');if(details)details.open=true;support.scrollIntoView({block:'start',behavior:behavior()});};
+   }else if(scrollY+innerHeight<document.documentElement.scrollHeight-3){
+    text='Scroll for more';action=()=>scrollBy({top:Math.max(160,innerHeight*.75),behavior:behavior()});
+   }else if(scrollY>3){text='Back to top';up=true;action=()=>scrollTo({top:0,behavior:behavior()});}
+   else{
+    const destination=main.querySelector('.featured-light,.room-back');
+    text=destination?.matches('.featured-light')?'Explore Universal Light':destination?.textContent.trim().replace(/^←\s*/, '')||'All documentation';
+    up=!destination?.matches('.featured-light');action=()=>destination?destination.click():navigate('room.php');
+   }
+   label.textContent=text;control.setAttribute('aria-label',text);control.dataset.direction=up?'up':'down';
+   control.hidden=Boolean(document.querySelector('#document-viewer[open]'));
+  }
+  function schedule(){if(!frame)frame=requestAnimationFrame(update);}
+  control.addEventListener('click',()=>{action();schedule();},{signal});
+  document.addEventListener('scroll',schedule,{capture:true,passive:true,signal});
+  document.addEventListener('toggle',schedule,{capture:true,signal});
+  addEventListener('resize',schedule,{signal});
+  const observer=new MutationObserver(schedule);observer.observe(main,{subtree:true,attributes:true,attributeFilter:['hidden','open']});const viewer=document.querySelector('#document-viewer');if(viewer)observer.observe(viewer,{attributes:true,attributeFilter:['open']});
+  const resize=new ResizeObserver(schedule);resize.observe(main);main.querySelectorAll('.light-chapter-panel,.light-chapter-panel > section').forEach(e=>resize.observe(e));
+  update();disposers.push(()=>{abort.abort();observer.disconnect();resize.disconnect();cancelAnimationFrame(frame);control.remove();});
+ }
+
+ function init(){const disposers=[];let chapterNavigation;
+
  const layout=main.querySelector(':scope > .index-heading')?'index':main.querySelector(':scope > .corporate-content')?'corporate':main.querySelector(':scope > .native-document[data-item=light]')?'light':main.querySelector(':scope > .section-05')?'financial':main.querySelector(':scope > .native-document')?'document':main.querySelector('[data-room-section]')?'section-'+main.querySelector('[data-room-section]').dataset.roomSection:'';
  document.body.dataset.roomLayout=layout;
  document.body.classList.toggle('room-refined',Boolean(layout));
@@ -170,14 +212,14 @@
  section.dataset.recommendationState=reduced.matches?'complete':'ready';button.hidden=reduced.matches;[...section.querySelectorAll('.recommendation-connection')].at(-1)?.querySelector('.recommendation-arrow')?.addEventListener('animationend',finish);button.addEventListener('click',()=>{if(reduced.matches)return;section.dataset.recommendationState='ready';void section.offsetWidth;sync();});const observer=new IntersectionObserver(entries=>{visible=entries[0].intersectionRatio>=(innerWidth<=700?.05:.5);sync();},{threshold:[0,.05,.5]});observer.observe(section);reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);disposers.push(()=>{observer.disconnect();reduced.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);});}
  main.querySelectorAll('.supporting').forEach(section=>{if(section.querySelector('.room-support-disclosure'))return;const heading=section.querySelector(':scope > h2');if(!heading)return;const details=document.createElement('details');details.className='room-support-disclosure';const summary=document.createElement('summary'),title=document.createElement('span'),count=document.createElement('span');title.textContent=heading.textContent;count.textContent=section.querySelectorAll('.doc-row').length+' documents ';const arrow=document.createElement('span');arrow.className='disclosure-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';count.append(arrow);summary.append(title,count);heading.remove();details.append(summary,...section.childNodes);section.append(details);});
  const light=main.querySelector('.native-document[data-item="light"]');
- if(light)initChapters(light,[...light.querySelectorAll(':scope > .light-chapter')],['Technology','Distribution','Commercial model','Participation'],'Universal Light chapters',disposers);
+ if(light)chapterNavigation=initChapters(light,[...light.querySelectorAll(':scope > .light-chapter')],['Technology','Distribution','Commercial model','Participation'],'Universal Light chapters',disposers);
  if(layout==='section-06'){
   const heading=main.querySelector(':scope > .room-heading'),traction=main.querySelector('.milestone-top'),research=main.querySelector('.research-tracks'),deployment=main.querySelector('.deployment');
   if(heading&&traction&&research&&deployment){
    const deck=document.createElement('article');deck.className='milestone-deck';heading.before(deck);
    const first=document.createElement('section');first.id='milestones-traction';first.className='milestone-introduction';first.append(heading,traction);
    deployment.id='global-deployment';deck.append(first,research,deployment);
-   initChapters(deck,[first,research,deployment],['Traction','Research & development','Global deployment'],'Milestones & deployment chapters',disposers);
+   chapterNavigation=initChapters(deck,[first,research,deployment],['Traction','Research & development','Global deployment'],'Milestones & deployment chapters',disposers);
    const frame=requestAnimationFrame(()=>{
     const rail=deck.querySelector('.journey-track'),selected=rail?.querySelector('[aria-selected="true"]');
     if(selected)rail.scrollLeft=selected.offsetLeft-(rail.clientWidth-selected.offsetWidth)/2;
@@ -185,6 +227,7 @@
    disposers.push(()=>cancelAnimationFrame(frame));
   }
  }
+ if(layout)initScrollControl(disposers,chapterNavigation);
  cleanup=()=>disposers.forEach(f=>f());
  }
  init();

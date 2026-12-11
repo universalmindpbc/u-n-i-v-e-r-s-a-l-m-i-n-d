@@ -24,6 +24,7 @@
       if(target!==undefined){e.preventDefault();selectPhase(target,true);}
     });
   });
+  selectPhase(2);
   const names=['Government','Impact','Capital'];
   const items=[...document.querySelectorAll('[data-funding]')];
   let selected=null,preview=null;
