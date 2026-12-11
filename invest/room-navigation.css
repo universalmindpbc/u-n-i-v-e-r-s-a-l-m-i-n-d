@@ -1,0 +1,26 @@
+/* ECD approved 1440 x 900 private data room composition. */
+.room-refined[data-room-layout=index] { --room-header-height:92px; }
+.room-refined[data-room-layout=index]::after { display:none; }
+.room-refined[data-room-layout=index] #room-main { min-height:calc(100dvh - 92px); padding-bottom:0; }
+.room-refined[data-room-layout=index] .index-heading { padding:52px 24px 0; margin:0 auto 54px; }
+.room-refined[data-room-layout=index] .index-heading .eyebrow { margin:0; font-size:11px; line-height:16px; letter-spacing:.1em; }
+.room-refined[data-room-layout=index] .index-heading h1 { font-size:38px; line-height:46px; margin:7px 0 3px; }
+.room-refined[data-room-layout=index] .index-heading>p:last-child { font-size:16px; line-height:24px; margin:0; }
+.room-refined .strategic-opportunities { width:min(960px,calc(100% - 80px)); margin:0 auto; }
+.room-refined .strategic-opportunities>h2 { font-size:11px; font-weight:300; line-height:16px; letter-spacing:.1em; margin:0 0 22px; }
+.strategic-opportunity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:45px; }
+.strategic-opportunity { position:relative; display:flex; flex-direction:column; border-top:1px solid #333; padding:17px 0 0; color:#ddd; }
+.strategic-opportunity:hover { text-decoration:none; }
+.strategic-opportunity:hover .opportunity-title { text-decoration:underline; text-underline-offset:5px; }
+.opportunity-title { font-size:23px; line-height:28px; font-weight:300; letter-spacing:-.025em; padding-right:22px; white-space:nowrap; }
+.opportunity-description { font-size:14px; line-height:21px; color:#bbb; margin-top:12px; }
+.opportunity-detail { font-size:12px; line-height:18px; color:#888; margin-top:3px; }
+.opportunity-arrow { position:absolute; right:0; top:19px; width:18px; height:18px; color:#aaa; }
+.room-refined[data-room-layout=index] .documentation-label { width:min(960px,calc(100% - 80px)); font-size:11px; line-height:16px; letter-spacing:.1em; font-weight:300; margin:75px auto 22px; }
+.room-refined[data-room-layout=index] .documentation-index { width:min(960px,calc(100% - 80px)); max-width:none; column-gap:60px; margin:0 auto 0; }
+.room-refined[data-room-layout=index] .documentation-index>a,.room-refined[data-room-layout=index] .documentation-index>.unshared { min-height:55px; padding:15px 0; gap:17px; font-size:17px; line-height:24px; border-color:#333; }
+.room-refined[data-room-layout=index] .documentation-index>:nth-last-child(-n+2) { border-bottom:0; }
+.room-refined[data-room-layout=index] .documentation-index .index-number { font-size:12px; min-width:18px; color:#888; }
+.room-refined[data-room-layout=index] .room-footer { padding:30px 24px 39px; margin-top:auto; font-size:11px; line-height:16px; text-transform:none; letter-spacing:normal; }
+@media(max-width:1100px) { .strategic-opportunity-grid { gap:28px; }.opportunity-title { font-size:20px; white-space:normal; }.opportunity-detail { font-size:11px; } }
+@media(max-width:800px) { .room-refined[data-room-layout=index] { --room-header-height:76px; }.room-refined[data-room-layout=index] .index-heading { padding-top:32px; margin-bottom:40px; }.room-refined[data-room-layout=index] .index-heading h1 { font-size:32px; }.room-refined .strategic-opportunities,.room-refined[data-room-layout=index] .documentation-label,.room-refined[data-room-layout=index] .documentation-index { width:calc(100% - 48px); }.strategic-opportunity-grid { grid-template-columns:1fr; gap:25px; }.strategic-opportunity { padding-top:20px; }.opportunity-arrow { top:23px; }.opportunity-title { font-size:23px; }.opportunity-detail { font-size:12px; }.room-refined[data-room-layout=index] .documentation-label { margin-top:44px; }.room-refined[data-room-layout=index] .documentation-index { grid-template-columns:1fr; }.room-refined[data-room-layout=index] .documentation-index>a { font-size:15px; }.room-refined[data-room-layout=index] .room-footer { padding-top:48px; padding-bottom:110px; } }

@@ -1,0 +1,64 @@
+/* ECD Chapter 01 additions. Native scroll; four existing chapters remain intact. */
+.room-refined[data-room-layout="light"] .light-chapter { scroll-margin-top: 56px; }
+.horizon-heading { display:flex; align-items:center; gap:28px; max-width:760px; margin:0 auto 32px; padding-top:30px; border-top:1px solid #333; }
+.horizon-summary-icon { display:block; flex:none; width:44px; height:44px; color:#ddd; }
+.horizon-summary-icon > svg { display:block; width:100%; height:100%; }
+.horizon-heading h2 { font-size:24px; line-height:1.3; font-weight:300; margin:0; letter-spacing:normal; }
+.horizon-heading p { font-size:14px; line-height:1.6; color:#999; margin:8px 0 0; }
+.horizon-heading .eyebrow { font-size:10px; margin:0 0 10px; }
+.horizon-biomedical { margin-bottom:44px; }
+.horizon-moment { margin:144px auto 0; scroll-margin-top:40px; }
+.horizon-figure { margin:0 auto; }
+.horizon-canvas { width:100%; overflow-x:auto; scrollbar-width:thin; scrollbar-color:#555 #080808; }
+.horizon-canvas:focus-visible { outline:1px solid #777; outline-offset:6px; }
+.horizon-oxtr { display:block; width:min(100%,510px); height:auto; margin:0 auto; }
+.horizon-figure figcaption { font-size:12px; line-height:1.7; color:#999; text-align:center; max-width:75ch; margin:16px auto 0; }
+.horizon-pan-hint { display:none; }
+.horizon-activity { color:#ad92ff; }
+.horizon-signal { display:block; width:100%; height:auto; max-width:620px; margin:12px auto 0; }
+.horizon-question { font-size:18px; line-height:1.6; max-width:56ch; margin:36px auto 0; text-align:center; color:#ddd; }
+.horizon-funding { max-width:760px; margin:80px auto 0; padding-top:28px; border-top:1px solid #333; }
+.horizon-pathways { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin:30px 0; }
+.horizon-pathways h3 { font-size:21px; line-height:1.4; margin:0 0 14px; font-weight:300; }
+.horizon-pathways p { font-size:16px; line-height:1.7; color:#aaa; margin:0; }
+.horizon-funding .qualification { max-width:80ch; }
+.horizon-support { display:flex; align-items:center; gap:28px; max-width:760px; margin:80px auto 0; padding:28px 0; border-block:1px solid #333; }
+.horizon-support .horizon-summary-icon { width:36px; height:36px; margin-inline:4px; color:#999; }
+.horizon-support h3 { font-size:18px; font-weight:300; line-height:1.5; margin:0; }
+.horizon-support p { font-size:12px; color:#999; line-height:1.7; margin:8px 0 0; }
+.horizon-moment .reading-copy ol { padding-left:22px; }
+.horizon-moment .reading-copy li { margin-bottom:16px; }
+.light-natural-nav { position:fixed; z-index:3; right:var(--room-header-inset); top:50%; translate:0 -50%; display:flex; flex-direction:column; gap:4px; }
+.light-natural-nav a { display:grid; place-items:center; width:44px; height:44px; }
+.light-natural-nav a span { width:5px; height:5px; background:#888; border-radius:50%; }
+.light-natural-nav a[aria-current="location"] span { width:8px; height:8px; background:#eee; }
+.horizon-moment[data-horizon-visible="true"] .horizon-scientific-icons { animation:horizon-luminance 4s ease-in-out 1; }
+.horizon-moment[data-horizon-visible="true"] .horizon-roi { animation:horizon-roi-flow 4s linear 1; }
+.horizon-moment[data-horizon-visible="true"] .horizon-waveform { animation:horizon-luminance 4s ease-in-out 1; }
+@keyframes horizon-luminance { 0%,100% { opacity:1; } 40% { opacity:.65; } 70% { opacity:1; } }
+@keyframes horizon-roi-flow { to { stroke-dashoffset:-32; } }
+@media(min-width:1600px) { .horizon-oxtr { width:620px; } }
+@media(max-height:800px) and (min-width:701px) { .horizon-oxtr { width:450px; } .horizon-heading { margin-bottom:24px; } }
+@media(max-width:900px) { .horizon-pathways { gap:28px; } .light-natural-nav { right:0; } }
+@media(max-width:700px) {
+ .horizon-heading { gap:18px; align-items:flex-start; }
+ .horizon-heading h2 { font-size:22px; }
+ .horizon-heading p { font-size:13px; }
+ .horizon-summary-icon { width:36px; height:36px; }
+ .horizon-moment { margin-top:96px; scroll-margin-top:24px; }
+ .horizon-pan-hint { display:block; color:#aaa; font-size:11px; margin:0 0 16px; }
+ .horizon-oxtr { width:620px; max-width:none; margin:0; }
+ .horizon-signal { min-width:0; }
+ .horizon-question { font-size:16px; }
+ .horizon-pathways { grid-template-columns:1fr; }
+ .horizon-support { gap:18px; align-items:flex-start; }
+ .horizon-support h3 { font-size:16px; }
+ .horizon-funding .inline-links { flex-direction:column; gap:8px; }
+ .room-refined[data-room-layout="light"] .light-chapter { width:calc(100% - 72px); margin-left:24px; margin-right:48px; }
+ .light-natural-nav a { width:32px; }
+}
+@media(prefers-reduced-motion:reduce) { .horizon-moment * { animation:none!important; } }
+
+.horizon-oxtr, .horizon-signal { stroke:none; }
+
+.room-refined[data-room-layout="light"]::after { display:none; }

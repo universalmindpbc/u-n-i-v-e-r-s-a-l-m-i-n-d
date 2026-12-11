@@ -181,12 +181,12 @@
     text='Scroll for more';action=()=>scrollBy({top:Math.max(160,innerHeight*.75),behavior:behavior()});
    }else if(scrollY>3){text='Back to top';up=true;action=()=>scrollTo({top:0,behavior:behavior()});}
    else{
-    const destination=main.querySelector('.featured-light,.room-back');
-    text=destination?.matches('.featured-light')?'Explore Universal Light':destination?.textContent.trim().replace(/^←\s*/, '')||'All documentation';
-    up=!destination?.matches('.featured-light');action=()=>destination?destination.click():navigate('room.php');
+    const destination=main.querySelector('.strategic-opportunity,.featured-light,.room-back');
+    text=destination?.matches('.strategic-opportunity,.featured-light')?'Explore Universal Light':destination?.textContent.trim().replace(/^←\s*/, '')||'All documentation';
+    up=!destination?.matches('.strategic-opportunity,.featured-light');action=()=>destination?destination.click():navigate('room.php');
    }
    label.textContent=text;control.setAttribute('aria-label',text);control.dataset.direction=up?'up':'down';
-   control.hidden=Boolean(document.querySelector('#document-viewer[open]'));
+   control.hidden=Boolean(document.querySelector('#document-viewer[open]'))||(document.body.dataset.roomLayout==='index'&&document.documentElement.scrollHeight<=innerHeight+3);
   }
   function schedule(){if(!frame)frame=requestAnimationFrame(update);}
   control.addEventListener('click',()=>{action();schedule();},{signal});
@@ -196,6 +196,26 @@
   const observer=new MutationObserver(schedule);observer.observe(main,{subtree:true,attributes:true,attributeFilter:['hidden','open']});const viewer=document.querySelector('#document-viewer');if(viewer)observer.observe(viewer,{attributes:true,attributeFilter:['open']});
   const resize=new ResizeObserver(schedule);resize.observe(main);main.querySelectorAll('.light-chapter-panel,.light-chapter-panel > section').forEach(e=>resize.observe(e));
   update();disposers.push(()=>{abort.abort();observer.disconnect();resize.disconnect();cancelAnimationFrame(frame);control.remove();});
+ }
+
+ // Universal Light retains four chapters in one native scrolling document.
+ function initNaturalLight(article,disposers){
+  const chapters=[...article.querySelectorAll(':scope > .light-chapter')];
+  const labels=['Technology','Distribution','Commercial model','Participation'];
+  const abort=new AbortController(),signal=abort.signal;
+  const nav=document.createElement('nav');nav.className='light-natural-nav';nav.setAttribute('aria-label','Universal Light chapters');
+  const links=chapters.map((chapter,i)=>{const a=document.createElement('a');a.href='#'+chapter.id;a.setAttribute('aria-label','0'+(i+1)+' / '+labels[i]);a.title=labels[i];a.innerHTML='<span aria-hidden="true"></span>';nav.append(a);return a;});
+  article.append(nav);
+  nav.addEventListener('click',event=>{const a=event.target.closest('a');if(!a)return;event.preventDefault();const url=new URL(location.href);url.hash=a.hash;history.replaceState(history.state,'',url);document.getElementById(a.hash.slice(1))?.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});},{signal});
+  const scrollToHash=()=>{const id=location.hash.slice(1),target=id&&document.getElementById(id);if(target&&article.contains(target))target.scrollIntoView({block:'start',behavior:'instant'});};
+  let frame=0;
+  const update=()=>{frame=0;let active=0;chapters.forEach((chapter,i)=>{if(chapter.getBoundingClientRect().top<innerHeight*.45)active=i;});links.forEach((link,i)=>{if(i===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});};
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(update);};
+  addEventListener('scroll',schedule,{passive:true,signal});addEventListener('resize',schedule,{signal});addEventListener('hashchange',scrollToHash,{signal});
+  const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.dataset.horizonVisible='true';observer.unobserve(entry.target);}});},{threshold:.15});
+  article.querySelectorAll('.horizon-moment').forEach(el=>observer.observe(el));
+  const first=requestAnimationFrame(()=>{scrollToHash();update();});
+  disposers.push(()=>{abort.abort();observer.disconnect();cancelAnimationFrame(frame);cancelAnimationFrame(first);nav.remove();});
  }
 
  function init(){const disposers=[];let chapterNavigation;
@@ -212,7 +232,7 @@
  section.dataset.recommendationState=reduced.matches?'complete':'ready';button.hidden=reduced.matches;[...section.querySelectorAll('.recommendation-connection')].at(-1)?.querySelector('.recommendation-arrow')?.addEventListener('animationend',finish);button.addEventListener('click',()=>{if(reduced.matches)return;section.dataset.recommendationState='ready';void section.offsetWidth;sync();});const observer=new IntersectionObserver(entries=>{visible=entries[0].intersectionRatio>=(innerWidth<=700?.05:.5);sync();},{threshold:[0,.05,.5]});observer.observe(section);reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);disposers.push(()=>{observer.disconnect();reduced.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);});}
  main.querySelectorAll('.supporting').forEach(section=>{if(section.querySelector('.room-support-disclosure'))return;const heading=section.querySelector(':scope > h2');if(!heading)return;const details=document.createElement('details');details.className='room-support-disclosure';const summary=document.createElement('summary'),title=document.createElement('span'),count=document.createElement('span');title.textContent=heading.textContent;count.textContent=section.querySelectorAll('.doc-row').length+' documents ';const arrow=document.createElement('span');arrow.className='disclosure-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';count.append(arrow);summary.append(title,count);heading.remove();details.append(summary,...section.childNodes);section.append(details);});
  const light=main.querySelector('.native-document[data-item="light"]');
- if(light)chapterNavigation=initChapters(light,[...light.querySelectorAll(':scope > .light-chapter')],['Technology','Distribution','Commercial model','Participation'],'Universal Light chapters',disposers);
+ if(light)initNaturalLight(light,disposers);
  if(layout==='section-06'){
   const heading=main.querySelector(':scope > .room-heading'),traction=main.querySelector('.milestone-top'),research=main.querySelector('.research-tracks'),deployment=main.querySelector('.deployment');
   if(heading&&traction&&research&&deployment){
