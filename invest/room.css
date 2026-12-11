@@ -140,3 +140,5 @@
 
 .pillar-graphic{stroke:none}
 @media(min-width:901px){.corporate-content .geographies{padding-bottom:15px}.corporate-content .mission{padding-top:22px;padding-bottom:22px}.corporate-content .ownership{padding-top:20px;padding-bottom:20px}.corporate-documents{padding-top:15px}.corporate-documents h2{margin-bottom:5px}.corporate-documents .doc-row{min-height:27px}.corporate-documents .doc-row>a{padding:1.5px 0;line-height:1.25}.corporate-content+.room-footer{padding-top:35px;padding-bottom:30px}}
+
+.recommendation-section{position:relative;padding-bottom:60px}.recommendation-section .recommendation-footer{bottom:8px}.recommendation-section .recommendation-footer p{color:#777}.toc-stage .impact-partner{display:block;object-fit:contain;position:absolute;right:1.05%;bottom:1.85%;width:9.05%}
