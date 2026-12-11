@@ -1,0 +1,37 @@
+{
+  "sourceCommit": "da4d0d1d0f9251982db9760e37880947faf9c8dd",
+  "checks": [
+    {
+      "file": "live-chromium/results.json",
+      "sha256": "b4212551ab675dd5606180f75d746539502049bac032617faf5ba1bd3cc3111e"
+    },
+    {
+      "file": "live-webkit/results.json",
+      "sha256": "e354cd74a45801543350cd9b7f94766528028920ad136ad7619fbcf690a35057"
+    },
+    {
+      "file": "regression-live/results.json",
+      "sha256": "fae4e84434047cf79ff41a5743f8ec3ec00762bfa0923bc72a0f4ef0c0842438"
+    },
+    {
+      "file": "chapters-live/results.json",
+      "sha256": "80ca2dd8e207e6c74ea5b808e092fa7a25971fc25ea7305afbcaf9890834c998"
+    },
+    {
+      "file": "public-journeys-live/results.json",
+      "sha256": "329fffb696d9d658e5effcd6d5e45f7b4a9f593ab2feedf31e75ffc96f2d99e4"
+    },
+    {
+      "file": "fullscreen-preserve-live.json",
+      "sha256": "13a92a3b6cfc7d7c096ac9e77d30568b274b804f08167e3c9fd8eda306343e9d"
+    },
+    {
+      "file": "motion-live.json",
+      "sha256": "5fd0fd54d922139f72d5992317f60163ce433e27f32fb3933cd1ade488ca5f2c"
+    },
+    {
+      "file": "public-live/results.json",
+      "sha256": "b0f3165c495e41cfa67905a18364ebfd0958a61ff807cc48cedd885096d91c86"
+    }
+  ]
+}
