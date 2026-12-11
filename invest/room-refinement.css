@@ -314,4 +314,36 @@
 
 .room-refined .partner-logo svg { stroke: none; fill: #fff; }
 
-.room-refined .partner-logos{position:relative;row-gap:232px}.room-refined .partner-bridge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:10px;text-align:center}.room-refined .partner-bridge img{width:180px;height:180px;object-fit:contain}.room-refined .partner-bridge span{font-size:12px;line-height:1.5;letter-spacing:.08em;white-space:nowrap;color:#aaa}@media(max-width:600px){.room-refined .partner-logos{row-gap:48px}.room-refined .partner-bridge{position:static;transform:none;grid-column:1/-1;grid-row:3;padding:8px 0}.room-refined .partner-bridge img{width:156px;height:156px}}
+.room-refined .partner-logos{position:relative;row-gap:48px}.room-refined .partner-bridge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:10px;text-align:center}.room-refined .partner-bridge img{width:80px;height:80px;object-fit:contain}.room-refined .partner-bridge span{font-size:12px;line-height:1.5;letter-spacing:.08em;white-space:nowrap;color:#aaa}@media(max-width:600px){.room-refined .partner-logos{row-gap:48px}.room-refined .partner-bridge{position:static;transform:none;grid-column:1/-1;grid-row:3;padding:8px 0}.room-refined .partner-bridge img{width:66px;height:66px}}
+
+/* Two compact arrangements share the splash-page flower scale. */
+.room-refined .partner-logos { max-width: 1000px; margin-inline: auto; row-gap: 48px; }
+.room-refined .partner-bridge img { width: 80px; height: 80px; }
+.room-refined .partner-logos[data-partner-layout="circle"] { display: block; width: min(100%, 640px); height: 500px; }
+.room-refined [data-partner-layout="circle"] > .partner-logo { position: absolute; width: 220px; transform: translate(-50%, -50%); }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(1) { left: 50%; top: 10%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(2) { left: 72.1%; top: 21.72%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(3) { left: 81.25%; top: 50%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(4) { left: 72.1%; top: 78.28%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(5) { left: 50%; top: 90%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(6) { left: 27.9%; top: 78.28%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(7) { left: 18.75%; top: 50%; }
+.room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(8) { left: 27.9%; top: 21.72%; }
+@media(max-width:600px) {
+ .room-refined .partner-bridge img { width: 66px; height: 66px; }
+ .room-refined .partner-logos[data-partner-layout="circle"] { width: 100%; max-width: 342px; height: 380px; }
+ .room-refined [data-partner-layout="circle"] > .partner-bridge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo svg { max-width: 94px; max-height: 34px; }
+ .room-refined [data-partner-layout="circle"] > [data-logo-shape="wide"] svg { width: 78px; }
+ .room-refined [data-partner-layout="circle"] > [data-logo-shape="emblem"] svg { width: 44px; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo { width: 120px; gap: 5px; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo small { font-size: 10px; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(1) { top: 18%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(2) { left: 74%; top: 28%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(3) { left: 83%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(4) { left: 74%; top: 72%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(5) { top: 82%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(6) { left: 26%; top: 72%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(7) { left: 17%; }
+ .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(8) { left: 26%; top: 28%; }
+}

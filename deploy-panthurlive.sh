@@ -1150,7 +1150,7 @@ deploy_investor_private_release() {
   python3 "$ROOT_DIR/tools/check-investor-private-release.py" "$ROOT_DIR/invest/private-release.json" "$private_root" || return 1
   put_file "$ROOT_DIR/invest/private-deny.htaccess" "invest/.private/.htaccess" || return 1
   while IFS= read -r relative; do
-    case "$relative" in content/*.php|documents/*) ;; *) continue ;; esac
+    case "$relative" in content/*.php|content/*.svg|documents/*) ;; *) continue ;; esac
     put_file "$private_root/$relative" "invest/.private/releases/$private_commit/$relative" || return 1
   done < <(git -C "$private_root" ls-files)
   echo "Private data-room release uploaded behind the existing deny boundary."
