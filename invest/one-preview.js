@@ -39,6 +39,8 @@
   root.querySelector('.uo-header p').textContent='Your guide to Universal Mind';
   root.querySelector('.uo-welcome').textContent='Ask about Universal Light, the research or strategic participation.';
   root.querySelector('textarea').placeholder='Ask Universal One…';
+  const portalCopy=()=>{const welcome=root.querySelector('.uo-welcome');if(welcome&&welcome.textContent!=='Ask about Universal Light, the research or strategic participation.')welcome.textContent='Ask about Universal Light, the research or strategic participation.';root.querySelector('textarea').placeholder='Ask Universal One…';};
+  new MutationObserver(portalCopy).observe(root.querySelector('.uo-panel'),{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
   root.querySelector('[data-mode="voice"]').textContent='Voice chat';
   root.querySelector('.iam-realtime-voice__summon').setAttribute('aria-label','Open Universal One');
   root.querySelector('.iam-realtime-voice__invitation span').textContent='Ask Universal One';
