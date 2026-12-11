@@ -33,17 +33,17 @@ assert.match(css,/\.entered \.world\{display:none\}/);
 assert.match(css,/\.home-page\{[^}]*text-align:center/);
 assert.match(css,/prefers-reduced-motion/);
 for(const page of [html,room]){assert.match(page,/href="\/vogue\/iam\/favicon\.png\?v=iam-favicon-3"/);assert.match(page,/href="\/vogue\/iam\/apple-touch-icon\.png\?v=iam-favicon-3"/);}
-assert.doesNotMatch(room,/<canvas|home-rain\.js|assets\/entry-flower/);
+assert.doesNotMatch(room,/<canvas|home-rain\.js/);assert.match(room,/brand-flower/);
 assert.doesNotMatch(html+js,/<audio\b|new Audio\(|getUserMedia/);
 assert.match(html,/<video[^>]+preload="none"/);assert.doesNotMatch(html,/<video[^>]+(?:autoplay|src=)/);
 assert.match(js,/fullscreen\.hidden = isFullscreen\(\)/);assert.match(js,/enter\.call\(document\.documentElement/);
-assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(html,/<form id="request-form" method="post" action="request\.php">/);assert.match(html,/<form id="email-signin-form" method="dialog" data-creative-preview/);assert.match(js,/Creative preview — no information has been sent/);
+assert.match(js,/hashchange/);assert.match(js,/is-experience-shell/);assert.match(html,/<form id="request-form" method="post" action="request\.php">/);assert.match(html,/<form id="email-signin-form" method="post" action="room\.php"/);assert.match(js,/action:'email'/);assert.doesNotMatch(js,/Creative preview — no information has been sent/);
 const original=fs.readFileSync(path.join(root,'research/qa/investor-restore-20261210/reference-home-rain.js'),'utf8');
 const renderer=s=>s.slice(s.indexOf('const draw ='),s.indexOf('const render ='));
 assert.equal(renderer(rain),renderer(original),'Original homepage rain drawing is preserved');
-for(const name of ['portal.js','home-rain.js','charts.js','film.js'])execFileSync(process.execPath,['--check',path.join(portal,name)],{stdio:'inherit'});
-for(const php of [room,request]){assert.match(php,/hash_equals/);assert.match(php,/'secure' => true/);assert.match(php,/'samesite' => 'Strict'/);assert.match(php,/HTTP_ORIGIN/);}
-assert.match(room,/session_regenerate_id\(true\)/);assert.match(room,/\$documents\[\$id\]/);
+for(const name of ['portal.js','home-rain.js','charts.js','film.js','room.js'])execFileSync(process.execPath,['--check',path.join(portal,name)],{stdio:'inherit'});
+const auth=read('room-auth.php');for(const php of [auth,request]){assert.match(php,/hash_equals/);assert.match(php,/'secure' => true/);assert.match(php,/'samesite' => 'Strict'/);assert.match(php,/HTTP_ORIGIN/);}
+assert.match(auth,/session_regenerate_id\(true\)/);assert.match(room,/room_can\('document:'/);assert.match(room,/\.private\/releases\//);assert.match(auth,/room_limit/);assert.match(auth,/room_audit/);
 assert.match(request,/LOCK_EX/);assert.match(request,/FILTER_VALIDATE_EMAIL/);assert.match(request,/\$recentPeer >= 5/);assert.match(request,/if \(!\$qa\)/);
 assert.match(read('private-deny.htaccess'),/Require all denied/);
 console.log('Investor Creative Master preflight passed: splash, locked headings, combined target, two access routes, splash-only rain, centred flower, compact header navigation, single brand label, shared favicon and private-access boundaries.');

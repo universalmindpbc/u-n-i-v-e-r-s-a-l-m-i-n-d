@@ -285,13 +285,23 @@
     }
   });
 
-  // Invitation sign-in remains in creative preview until the private access handover.
-  document.querySelectorAll('form[data-creative-preview]').forEach(form => {
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      form.querySelector('[role="status"]').textContent = 'Creative preview — no information has been sent.';
-    });
+  // Invitation-only email authentication; access remains server-authorised.
+  document.querySelector('#email-signin-form')?.addEventListener('submit', async event => {
+    event.preventDefault();
+    const form = event.currentTarget, status = form.querySelector('[role="status"]'), button = form.querySelector('button[type="submit"]');
+    if (!form.reportValidity() || button.disabled) return;
+    button.disabled = true; form.setAttribute('aria-busy', 'true');
+    status.textContent = 'Requesting a sign-in code…';
+    try {
+      const tokenResponse = await fetch('room.php?action=csrf', {credentials:'same-origin', cache:'no-store'});
+      if (!tokenResponse.ok) throw new Error();
+      const token = await tokenResponse.json();
+      const response = await fetch('room.php', {method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'email', csrf:token.csrf, email:form.elements.email.value})});
+      const result = await response.json();
+      status.textContent = result.message || 'Unable to request a code. Please try again.';
+      if (response.ok && result.next === 'room.php?verify=1') location.assign(result.next);
+    } catch (_) { status.textContent = 'Unable to request a code. Please try again.'; }
+    finally {button.disabled = false; form.removeAttribute('aria-busy');}
   });
 
   document.querySelector('[data-global-discover]')?.addEventListener('click', () => {

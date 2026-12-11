@@ -1142,14 +1142,29 @@ investor_target_guard() {
   return 1
 }
 
+deploy_investor_private_release() {
+  local private_root="${INVESTOR_PRIVATE_DIR:-}" private_commit relative
+  [[ -d "$private_root/.git" ]] || { echo "A committed private data-room source record is required." >&2; return 1; }
+  [[ -z "$(git -C "$private_root" status --porcelain --untracked-files=all)" ]] || { echo "Private source contains uncommitted files." >&2; return 1; }
+  private_commit="$(git -C "$private_root" rev-parse HEAD)"
+  python3 "$ROOT_DIR/tools/check-investor-private-release.py" "$ROOT_DIR/invest/private-release.json" "$private_root" || return 1
+  put_file "$ROOT_DIR/invest/private-deny.htaccess" "invest/.private/.htaccess" || return 1
+  while IFS= read -r relative; do
+    case "$relative" in content/*.php|documents/*) ;; *) continue ;; esac
+    put_file "$private_root/$relative" "invest/.private/releases/$private_commit/$relative" || return 1
+  done < <(git -C "$private_root" ls-files)
+  echo "Private data-room release uploaded behind the existing deny boundary."
+}
+
 deploy_investor() {
   investor_target_guard || return 1
   local relative remote manifest_tmp
-  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- invest tools/check-investor-portal.mjs deploy-panthur-staging.sh deploy-panthurlive.sh "i  a m/favicon.png" "i  a m/apple-touch-icon.png")" ]]; then
+  if [[ -n "$(git -C "$ROOT_DIR" status --porcelain --untracked-files=all -- invest tools/check-investor-portal.mjs tools/check-investor-private-release.py deploy-panthur-staging.sh deploy-panthurlive.sh "i  a m/favicon.png" "i  a m/apple-touch-icon.png")" ]]; then
     echo "Refusing to deploy uncommitted investor portal source." >&2
     return 1
   fi
   git -C "$ROOT_DIR" ls-files --error-unmatch invest/index.html invest/room.php invest/portal.js invest/portal.css invest/.htaccess invest/private-deny.htaccess "i  a m/favicon.png" "i  a m/apple-touch-icon.png" >/dev/null || return 1
+  if [[ -f "$ROOT_DIR/invest/private-release.json" ]]; then deploy_investor_private_release || return 1; fi
   manifest_tmp="$(mktemp)"
   if [[ -f "$MANIFEST_FILE" ]]; then
     awk -F '\t' '$2 !~ /^invest\//' "$MANIFEST_FILE" > "$manifest_tmp"

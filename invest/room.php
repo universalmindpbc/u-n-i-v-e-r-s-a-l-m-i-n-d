@@ -1,109 +1,53 @@
 <?php
 declare(strict_types=1);
-
-header('Cache-Control: no-store, max-age=0');
-header('X-Robots-Tag: noindex, nofollow, noarchive');
-header('Referrer-Policy: same-origin');
-header('X-Content-Type-Options: nosniff');
-header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'");
-
-$host = (string) ($_SERVER['HTTP_HOST'] ?? '');
-if (!in_array($host, ['staging.universalmind.tv', 'invest.universalmind.tv'], true)) {
-    http_response_code(403);
-    exit('unable to verify — please try again');
+define('UM_ROOM_ENTRY', true);
+require __DIR__.'/room-auth.php';
+$section = is_string($_GET['section'] ?? null) ? $_GET['section'] : '';
+$item = is_string($_GET['item'] ?? null) ? $_GET['item'] : '';
+$document = is_string($_GET['document'] ?? null) ? $_GET['document'] : '';
+$partial = isset($_GET['fragment']);
+if ($record === null && ($document !== '' || $partial)) { http_response_code(403); exit('Please sign in to continue.'); }
+if ($record !== null) {
+ define('UM_ROOM_AUTHENTICATED',true);
+ $release=json_decode((string)@file_get_contents(__DIR__.'/private-release.json'),true);
+ $commit=is_array($release)?($release['commit']??''):'';
+ if(!is_string($commit)||preg_match('/\A[a-f0-9]{40}\z/D',$commit)!==1){http_response_code(503);exit('Documentation is temporarily unavailable.');}
+ $roomRoot=__DIR__.'/.private/releases/'.$commit;
+ if(!is_file($roomRoot.'/content/room-catalog.php')){http_response_code(503);exit('Documentation is temporarily unavailable.');}
+ require $roomRoot.'/content/room-catalog.php';
+ if ($document !== '') {
+  $doc = preg_match('/\A[a-z0-9-]{1,80}\z/D',$document)===1 ? ($catalog[$document]??null) : null;
+  if (!$doc || !isset($doc['file']) || !room_can('document:'.$document)) {room_audit('document-denied',(string)$_SESSION['invite']);http_response_code(404);exit('Document unavailable.');}
+  $base=realpath($roomRoot.'/documents');$file=$base!==false?realpath($base.'/'.$doc['file']):false;
+  if (!$base || !$file || strpos($file,$base.DIRECTORY_SEPARATOR)!==0 || !is_file($file) || filesize($file)!==$doc['bytes']){http_response_code(404);exit('Document unavailable.');}
+  room_audit(isset($_GET['inline'])?'document-view':'document-download',(string)$_SESSION['invite'],$document);
+  header('Content-Type: '.$doc['mime']);header('Content-Disposition: '.(isset($_GET['inline'])?'inline':'attachment').'; filename="'.$doc['file'].'"');
+  header('Content-Length: '.filesize($file));session_write_close();if($method!=='HEAD')readfile($file);exit;
+ }
+ require $roomRoot.'/content/room-content.php';require $roomRoot.'/content/room-graphics.php';require $roomRoot.'/content/room-components.php';require $roomRoot.'/content/room-methodology.php';require __DIR__.'/room-fx.php';require $roomRoot.'/content/room-items.php';
+ if ($section!=='' && (!isset($sections[$section]) || !room_can('section:'.$section))) {http_response_code(403);exit('This section is not shared with your invitation.');}
+ if ($item!=='' && (!isset($catalog[$item]) || $catalog[$item]['section']!==$section || !room_can('document:'.$item) || isset($catalog[$item]['file']))) {http_response_code(403);exit('This document is not shared with your invitation.');}
+ room_audit($item!==''?'item-view':($section!==''?'section-view':'room-index'),(string)$_SESSION['invite'],$item?:$section);
 }
-$cookiePath = rtrim(str_replace('\\', '/', dirname((string) $_SERVER['SCRIPT_NAME'])), '/') . '/';
-session_name('UM_INVESTOR');
-ini_set('session.use_strict_mode', '1');
-ini_set('session.use_only_cookies', '1');
-session_set_cookie_params(['lifetime' => 0, 'path' => $cookiePath, 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']);
-session_start();
-if (!isset($_SESSION['csrf'])) $_SESSION['csrf'] = bin2hex(random_bytes(32));
-$config = [];
-$configPath = __DIR__ . '/.private/invitations.json';
-if (is_file($configPath) && filesize($configPath) < 1048576) {
-    $decoded = json_decode((string) file_get_contents($configPath), true);
-    if (is_array($decoded) && ($decoded['host'] ?? '') === $host) $config = $decoded;
-}
-$invites = is_array($config['invites'] ?? null) ? $config['invites'] : [];
-function active_invite(array $invites, string $key): ?array {
-    $record = $invites[$key] ?? null;
-    if (!is_array($record) || !is_int($record['expires'] ?? null) || $record['expires'] <= time()) return null;
-    if (!in_array($record['pathway'] ?? '', ['government', 'impact', 'capital'], true)) return null;
-    return $record;
-}
-function escape(string $value): string { return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
-$error = '';
-if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
-    if ((int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 2048) { http_response_code(413); exit('unable to verify — please try again'); }
-    $origin = (string) ($_SERVER['HTTP_ORIGIN'] ?? '');
-    $csrf = is_string($_POST['csrf'] ?? null) ? $_POST['csrf'] : '';
-    if ($origin !== 'https://' . $host || !hash_equals($_SESSION['csrf'], $csrf)) {
-        http_response_code(403); exit('unable to verify — please try again');
-    }
-    if (($_POST['action'] ?? '') === 'logout') {
-        $_SESSION = [];
-        setcookie(session_name(), '', ['expires' => time() - 3600, 'path' => $cookiePath, 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']);
-        session_destroy();
-        header('Location: room.php', true, 303); exit;
-    }
-    $attempts = array_filter(is_array($_SESSION['attempts'] ?? null) ? $_SESSION['attempts'] : [], static function ($at) { return is_int($at) && $at > time() - 600; });
-    if (count($attempts) >= 10) {
-        http_response_code(429); header('Retry-After: 600');
-        $error = 'unable to verify — please try again';
-    } else {
-        $attempts[] = time(); $_SESSION['attempts'] = $attempts;
-        $code = is_string($_POST['invitation'] ?? null) ? trim($_POST['invitation']) : '';
-        $key = hash('sha256', $code);
-        $record = preg_match('/\A[a-f0-9]{64}\z/D', $code) === 1 ? active_invite($invites, $key) : null;
-        if ($record !== null) {
-            session_regenerate_id(true);
-            $_SESSION = ['csrf' => bin2hex(random_bytes(32)), 'invite' => $key, 'expires' => min(time() + 3600, $record['expires'])];
-            header('Location: room.php', true, 303); exit;
-        }
-        http_response_code(403);
-        $error = 'Invitation code not recognised or expired.';
-    }
-} elseif (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'GET' && ($_SERVER['REQUEST_METHOD'] ?? '') !== 'HEAD') {
-    header('Allow: GET, HEAD, POST'); http_response_code(405); exit;
-}
-$record = active_invite($invites, is_string($_SESSION['invite'] ?? null) ? $_SESSION['invite'] : '');
-if (!is_int($_SESSION['expires'] ?? null) || $_SESSION['expires'] <= time()) $record = null;
-if ($record === null) unset($_SESSION['invite'], $_SESSION['expires']);
-$documents = $record !== null && is_array($record['documents'] ?? null) ? $record['documents'] : [];
-
-if (isset($_GET['document'])) {
-    $id = is_string($_GET['document']) ? $_GET['document'] : '';
-    $doc = preg_match('/\A[a-z0-9-]{1,80}\z/D', $id) === 1 ? ($documents[$id] ?? null) : null;
-    if ($record === null || !is_array($doc) || !is_string($doc['file'] ?? null) || preg_match('/\A[a-zA-Z0-9_-]+\.pdf\z/D', $doc['file']) !== 1) {
-        http_response_code(404); exit('unable to verify — please try again');
-    }
-    $base = realpath(__DIR__ . '/.private/documents');
-    $file = $base !== false ? realpath($base . '/' . $doc['file']) : false;
-    if ($base === false || $file === false || strpos($file, $base . DIRECTORY_SEPARATOR) !== 0 || !is_file($file)) {
-        http_response_code(404); exit('unable to verify — please try again');
-    }
-    header('Content-Type: application/pdf');
-    header('Content-Disposition: attachment; filename="' . $doc['file'] . '"');
-    header('Content-Length: ' . filesize($file));
-    session_write_close(); readfile($file); exit;
+function render_room_main():void {global $record,$section,$item,$sections,$error;
+ if($record===null){ ?>
+ <section class="room-signin"><p class="eyebrow">Private access</p><h1 tabindex="-1">Invitation sign-in</h1>
+ <?php if(isset($_GET['verify']) || ($_POST['action']??'')==='verify'){ ?>
+ <p>If your email has an active invitation, a sign-in code is on its way. The code expires in 10 minutes.</p><form method="post" action="room.php?verify=1"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="verify"><label for="code">Sign-in code</label><input id="code" name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required><button type="submit">Sign in →</button></form><a href="room.php">Request a new code</a>
+ <?php }else{ ?>
+ <p>Sign in using your authorised email address.</p><form data-room-email method="post" action="room.php"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required><button type="submit">Continue →</button><p role="status"></p></form><p class="qualification">Access is by invitation only.</p><details class="legacy-invite"><summary>Use an invitation code</summary><form method="post" action="room.php"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><label for="invitation">Invitation code</label><input id="invitation" name="invitation" type="password" minlength="64" maxlength="64" autocomplete="off" required><button type="submit">Sign in →</button></form></details>
+ <?php } ?><p role="alert" class="access-error"><?=escape($error)?></p></section>
+ <?php return; }
+ if($section===''){ ?><header class="room-heading index-heading"><p class="eyebrow">Authorised access</p><h1 tabindex="-1">Private data room</h1><p>Documentation shared with you.</p></header><nav class="documentation-index" aria-label="Private documentation"><?php foreach($sections as $n=>$s){if(room_can('section:'.$n))echo '<a data-room-link href="room.php?section='.$n.'"><span class="index-number">'.$n.'</span><span>'.escape($s[0]).'</span><span aria-hidden="true">↗</span></a>';else echo '<div class="unshared"><span>'.$n.' / '.escape($s[0]).'</span><small>Not shared with this invitation</small></div>';}?></nav><?php }
+ else{echo '<a class="room-back" data-room-link href="room.php'.($item!==''?'?section='.$section:'').'">← '.($item!==''?'Back to '.escape($sections[$section][0]):'All documentation').'</a>';if($item!=='')room_item($item);else room_section($section);}
+ echo '<footer class="room-footer">Confidential · Authorised recipients only</footer>';
 }
 header('Content-Type: text/html; charset=UTF-8');
+if($partial){render_room_main();exit;}
 ?>
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Investor Access — Universal Mind</title><link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3"><link rel="stylesheet" href="portal.css?v=20261210-wordmark-1"><script src="portal.js?v=20261210-wordmark-1" defer></script></head>
-<body class="room-page">
-<div class="standalone-room"><a class="brand" href="./#access?view=sign-in" aria-label="Universal Mind — Investor Access"><span class="wordmark" data-wordmark aria-hidden="true"><span class="wordmark-language is-visible" lang="en" dir="ltr">universal<strong>mind</strong></span><span class="wordmark-language" lang="zh" dir="ltr">宇宙之心</span><span class="wordmark-language" lang="ar" dir="rtl">العقل الكلي</span></span></a>
-<main data-private-view>
-<?php if ($record === null): ?>
-<h2 class="private-heading" tabindex="-1">Invitation sign-in</h2><p class="private-caption">Enter your invitation code to access the documents shared with you.</p>
-<form class="invite-form" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><label for="invitation">Invitation code</label><input id="invitation" name="invitation" type="password" required maxlength="64" minlength="64" autocomplete="off" spellcheck="false" aria-describedby="access-error"><button class="button-primary" type="submit">Sign in<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></form>
-<p class="access-error" id="access-error" role="alert" tabindex="-1"><?= escape($error) ?></p>
-<?php else: ?>
-<h2 class="private-heading" tabindex="-1">Private data room</h2><p class="private-caption"><?= escape(ucfirst($record['pathway'])) ?></p>
-<?php if (count($documents) > 0): ?><ul class="document-list"><?php foreach ($documents as $id => $doc): if (!is_array($doc) || !is_string($doc['title'] ?? null) || !is_string($id) || preg_match('/\A[a-z0-9-]{1,80}\z/D', $id) !== 1) continue; ?><li><a download href="room.php?document=<?= escape(rawurlencode($id)) ?>"><?= escape($doc['title']) ?></a></li><?php endforeach; ?></ul>
-<?php else: ?><p class="small">Your invitation is active. No documents have been shared with this invitation yet.</p><?php endif; ?>
-<?php if (($record['film'] ?? false) === true): ?><p><a class="text-link" href="./#home">Watch the brand film.</a></p><?php endif; ?>
-<form class="private-exit" method="post" action="room.php"><input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>"><input type="hidden" name="action" value="logout"><button class="text-link" type="submit">Sign out<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></form>
-<?php endif; ?>
-</main></div></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>Private data room — Universal Mind</title><link rel="icon" type="image/png" sizes="32x32" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="shortcut icon" type="image/png" href="/vogue/iam/favicon.png?v=iam-favicon-3"><link rel="apple-touch-icon" sizes="180x180" href="/vogue/iam/apple-touch-icon.png?v=iam-favicon-3"><link rel="stylesheet" href="room.css?v=20261211-private-1"><link rel="stylesheet" href="team-component.css?v=20261211-private-1"><link rel="stylesheet" href="recommendations.css?v=20261211-private-1"><link rel="stylesheet" href="room-component-values.css?v=20261211-private-1"><script src="room.js?v=20261211-private-1" defer></script></head>
+<body><a class="skip-link" href="#room-main">Skip to documentation</a><header class="room-masthead"><a class="brand" href="./#access" aria-label="Universal Mind — Investor Access"><img class="brand-flower" src="assets/entry-flower.png" alt="" width="36" height="36"><span class="wordmark" data-wordmark aria-hidden="true"><span class="wordmark-language is-visible" lang="en" dir="ltr">universal<strong>mind</strong></span><span class="wordmark-language" lang="zh" dir="ltr">宇宙之心</span><span class="wordmark-language" lang="ar" dir="rtl">العقل الكلي</span></span></a><div class="room-header-right"><a data-room-link href="room.php">Private data room</a><button class="icon-button" type="button" data-fullscreen aria-label="Enter fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button><?php if($record!==null){?><form method="post" action="room.php"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="logout"><button class="signout" type="submit">Sign out</button></form><?php }?></div></header>
+<main id="room-main" data-private-view><?php render_room_main(); ?></main>
+<dialog id="document-viewer" aria-labelledby="document-title"><header><h2 id="document-title"></h2><div class="viewer-tools"><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="reset">Fit</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button><a id="document-download" download>Download ↗</a><button type="button" data-close-viewer aria-label="Close document viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></header><p id="document-context"></p><div class="viewer-stage" tabindex="0" aria-label="Document. Scroll to pan or use the zoom controls."></div></dialog>
+<?php if($record!==null){$meta=[];foreach($catalog as $id=>$d)if(isset($d['file'])&&room_can('document:'.$id))$meta[$id]=['title'=>$d['title'],'context'=>$d['context']??'','mime'=>$d['mime']];echo '<script type="application/json" id="document-metadata">'.json_encode($meta,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT).'</script>';}?>
+</body></html>
