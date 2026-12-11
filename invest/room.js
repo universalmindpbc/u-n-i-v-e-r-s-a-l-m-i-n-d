@@ -85,7 +85,7 @@
  // Original journey selection and keyboard behaviour, reused with the approved default.
  function tabs(buttons,activate){buttons.forEach((b,i)=>{b.addEventListener('click',()=>activate(b));b.addEventListener('keydown',e=>{let n=null;if(['ArrowRight','ArrowDown'].includes(e.key))n=(i+1)%buttons.length;if(['ArrowLeft','ArrowUp'].includes(e.key))n=(i-1+buttons.length)%buttons.length;if(e.key==='Home')n=0;if(e.key==='End')n=buttons.length-1;if(n===null)return;e.preventDefault();activate(buttons[n]);buttons[n].focus({preventScroll:true});});});}
  function init(){const disposers=[];
- const layout=main.querySelector(':scope > .index-heading')?'index':main.querySelector(':scope > .corporate-content')?'corporate':'';
+ const layout=main.querySelector(':scope > .index-heading')?'index':main.querySelector(':scope > .corporate-content')?'corporate':main.querySelector(':scope > .native-document[data-item=light]')?'light':main.querySelector(':scope > .section-05')?'financial':'';
  document.body.dataset.roomLayout=layout;
  document.body.classList.toggle('room-refined',Boolean(layout));
  const journey=main.querySelector('[data-journey-tabs]');if(journey){const buttons=[...journey.querySelectorAll('[data-journey-tab]')],panels=[...journey.querySelectorAll('[data-journey-panel]')];const activate=b=>{buttons.forEach(c=>{const active=c===b;c.classList.toggle('is-active',active);c.setAttribute('aria-selected',String(active));c.tabIndex=active?0:-1;});panels.forEach(p=>{const active=p.dataset.journeyPanel===b.dataset.journeyTab;p.classList.toggle('is-active',active);p.hidden=!active;});b.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'nearest',inline:'center'});};tabs(buttons,activate);}

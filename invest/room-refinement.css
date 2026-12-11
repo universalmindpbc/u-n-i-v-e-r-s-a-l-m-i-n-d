@@ -1,4 +1,4 @@
-/* Stage-one creative review: index and Corporate & governance only.
+/* Scoped creative refinement: index, corporate, Financials and Universal Light.
    The header dimensions match the public investor portal. Content uses its own
    editorial hierarchy and bounded widths, without scaling the rendered page. */
 .room-refined {
@@ -138,4 +138,176 @@
   .room-refined .ownership-ring strong { font-size: 23px; }
   .room-refined .corporate-documents .doc-row a { font-size: 14px; }
   .room-refined .room-footer { letter-spacing: .08em; }
+}
+
+/* A single featured destination precedes the original eight-category index. */
+.room-refined[data-room-layout="index"] .index-heading { padding-top: 52px; margin-bottom: 50px; }
+.room-refined[data-room-layout="index"] .index-heading h1 { margin: 16px 0 8px; }
+.room-refined[data-room-layout="index"] .index-heading > p:last-child { font-size: 16px; line-height: 1.5; }
+.room-refined .featured-light,
+.room-refined .documentation-label,
+.room-refined .documentation-index { width: 64%; max-width: 1120px; }
+.room-refined .featured-light { position: relative; display: grid; gap: 10px; padding: 20px 52px 24px 0; margin: 0 auto; border-block: 1px solid #444; }
+.room-refined .featured-light:hover { text-decoration: none; }
+.room-refined .featured-light:hover .featured-title { text-decoration: underline; text-underline-offset: 6px; }
+.room-refined .featured-title { font-size: 29px; line-height: 1.2; }
+.room-refined .featured-description { font-size: 15px; line-height: 1.5; color: #aaa; }
+.room-refined .featured-arrow { position: absolute; right: 0; top: 50%; margin-top: -17px; font-size: 25px; line-height: 34px; color: #ddd; }
+.room-refined .documentation-label { margin: 44px auto 28px; }
+.room-refined .documentation-index { margin-bottom: 36px; }
+.room-refined .documentation-index > a, .room-refined .documentation-index > .unshared { min-height: 64px; }
+
+/* Original corporate files stay tucked away until the reader opens the row. */
+.room-refined .corporate-documents { padding-top: 0; }
+.room-refined .corporate-documents > summary { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 64px; padding: 20px 0; cursor: pointer; list-style: none; font-size: 11px; letter-spacing: .16em; line-height: 1.6; text-transform: uppercase; }
+.room-refined .corporate-documents > summary::-webkit-details-marker { display: none; }
+.room-refined .corporate-documents > summary > span:last-child { white-space: nowrap; }
+.room-refined .corporate-documents[open] .disclosure-arrow { display: inline-block; transform: rotate(90deg); }
+.room-refined .corporate-document-list { padding: 16px 0 24px; }
+
+/* Preserve the financial landing composition, with the shared editorial scale. */
+.room-refined[data-room-layout="financial"] .room-heading { margin-bottom: 60px; }
+.room-refined[data-room-layout="financial"] .section-upper { width: 68%; max-width: 1344px; padding: 0; margin: auto; min-height: 0; }
+.room-refined[data-room-layout="financial"] .pillars { gap: 48px; min-height: 0; padding: 28px 0 32px; }
+.room-refined[data-room-layout="financial"] .pillar-graphic { height: 164px; }
+.room-refined[data-room-layout="financial"] .graphic-value { top: 76px; font-size: 28px; }
+.room-refined[data-room-layout="financial"] .pillar .eyebrow { margin-top: 24px; font-size: 11px; line-height: 1.5; letter-spacing: .14em; }
+.room-refined[data-room-layout="financial"] .pillar h2 { font-size: var(--room-section-size); line-height: 1.3; margin: 14px 0 12px; }
+.room-refined[data-room-layout="financial"] .pillar-copy { font-size: 16px; line-height: 1.6; min-height: 52px; max-width: 32ch; }
+.room-refined[data-room-layout="financial"] .pillar-link { border-top: 1px solid var(--room-rule); padding-top: 18px; margin-top: 22px; font-size: 16px; }
+.room-refined[data-room-layout="financial"] .pillar-link a { display: flex; align-items: center; min-height: 44px; }
+.room-refined[data-room-layout="financial"] .pillar .micro { font-size: 12px; line-height: 1.6; margin: 8px 0 0; }
+.room-refined[data-room-layout="financial"] .room-statement { margin-top: 56px; }
+.room-refined[data-room-layout="financial"] .room-statement h2 { font-size: 24px; line-height: 1.5; }
+.room-refined[data-room-layout="financial"] .room-statement p { font-size: 16px; }
+.room-refined[data-room-layout="financial"] .scroll-cue { font-size: 12px; margin-top: 36px; min-height: 44px; }
+.room-refined[data-room-layout="financial"] .supporting { width: 68%; max-width: 1344px; margin: 100px auto 0; padding: 32px 0; }
+.room-refined[data-room-layout="financial"] .doc-row { min-height: 56px; }
+.room-refined[data-room-layout="financial"] .doc-row > a, .room-refined[data-room-layout="financial"] .doc-row > .unshared { font-size: 16px; padding: 16px 0; }
+.room-refined[data-room-layout="financial"] .doc-row > a > span { font-size: 12px; }
+
+/* Four successive editorial chapters, never fixed-height or scroll-snapped. */
+.room-refined .native-document[data-item="light"] { padding: 72px 0 40px; }
+.room-refined .light-chapter { width: 68%; max-width: 1200px; margin: 0 auto; }
+.room-refined .light-chapter + .light-chapter { margin-top: 160px; }
+.room-refined .light-chapter-heading { text-align: center; margin-bottom: 64px; }
+.room-refined .light-chapter-heading h1, .room-refined .light-chapter-heading h2 { font-size: var(--room-hero-size); line-height: 1.25; letter-spacing: normal; margin: 20px 0 14px; }
+.room-refined .light-chapter-heading .lead { color: #aaa; font-size: 18px; line-height: 1.5; max-width: 65ch; margin: auto; }
+.room-refined .light-objective { font-size: 14px; line-height: 1.5; color: #999; margin-top: 20px; }
+.room-refined .gene-pathways { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 40px; margin: 0; }
+.room-refined .gene-pathways span { display: grid; place-content: center; min-height: 55px; padding: 14px 8px; font-size: 16px; line-height: 1.5; text-align: center; }
+.room-refined .light-technology .api-diagram { margin: 44px auto 0; }
+.room-refined .light-technology .api-core { max-width: 600px; padding: 18px 20px; }
+.room-refined .light-technology .api-core h3 { font-size: 24px; line-height: 1.4; }
+.room-refined .light-technology .api-core p { font-size: 14px; margin-top: 8px; }
+.room-refined .light-technology .api-channels { margin-top: 46px; font-size: 16px; line-height: 1.5; padding-top: 28px; border-top: 0; }
+.room-refined .light-technology .api-channels::before { top: -46px; height: 46px; }
+.room-refined .light-technology .api-channels::after { content: ""; position: absolute; left: 12.5%; right: 12.5%; top: 0; border-top: 1px solid #444; }
+.room-refined .light-technology .api-channels span { position: relative; }
+.room-refined .light-technology .api-channels span::before { left: 50%; top: -28px; height: 18px; }
+.room-refined .light-principles { text-align: center; color: #aaa; font-size: 14px; line-height: 1.7; margin-top: 44px; }
+.room-refined .light-material { text-align: center; max-width: 85ch; margin: 18px auto 0; font-size: 12px; line-height: 1.7; }
+.room-refined .light-detail { max-width: 760px; margin: 48px auto 0; border-top: 1px solid var(--room-rule); }
+.room-refined .light-detail + .light-detail { margin-top: 0; }
+.room-refined .light-detail summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 16px 0; font-size: 14px; color: #bbb; list-style: none; cursor: pointer; }
+.room-refined .light-detail summary::-webkit-details-marker { display: none; }
+.room-refined .light-detail[open] summary > span { transform: rotate(45deg); }
+.room-refined .light-detail .reading-copy { max-width: 70ch; margin: 12px 0 32px; font-size: 16px; line-height: 1.75; }
+.room-refined .light-detail .reading-copy p { margin: 0 0 24px; }
+.room-refined .light-distribution .light-chapter-heading { margin-bottom: 48px; }
+.room-refined .distribution-diagram { margin: 0; text-align: center; }
+.room-refined .distribution-diagram > div { max-width: 560px; width: 100%; margin: auto; }
+.room-refined .distribution-diagram svg { display: block; width: 100%; height: auto; stroke: none; }
+.room-refined .distribution-diagram figcaption { font-size: 12px; line-height: 1.7; margin-top: 40px; }
+.room-refined .commercial-model { width: 90%; max-width: 1080px; margin: 0 auto; padding: 0; border: 0; }
+.room-refined .light-commercial .light-chapter-heading { margin-bottom: 48px; }
+.room-refined .population-control { padding-top: 0; }
+.room-refined .population-control label { display: block; }
+.room-refined .population-control output { font-size: 42px; line-height: 1.2; letter-spacing: normal; margin: 14px 0 16px; }
+.room-refined .commercial-model input[type="range"] { height: 32px; margin: 0 0 6px; }
+.room-refined .commercial-model .range-labels { font-size: 12px; }
+.room-refined .model-pair { gap: 64px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.room-refined .model-pair output { font-size: 28px; margin-top: 12px; letter-spacing: normal; }
+.room-refined .fees { margin-top: 36px; }
+.room-refined .population-bar { height: 7px; margin: 28px 0 20px; }
+.room-refined .people .eyebrow { font-size: 11px; }
+.room-refined .people > div:last-child { text-align: right; }
+.room-refined .people output { font-size: 16px; line-height: 1.5; margin-top: 6px; }
+.room-refined .revenue { border-top: 1px solid var(--room-rule); padding-top: 28px; margin-top: 28px; }
+.room-refined .revenue output { font-size: 36px; line-height: 1.25; }
+.room-refined .revenue > div + div output { font-size: 30px; }
+.room-refined #commercial-caveat { text-align: center; max-width: 90ch; font-size: 12px; line-height: 1.7; margin: 28px auto 0; }
+.room-refined .light-participation .light-chapter-heading { margin-bottom: 80px; }
+.room-refined .prospective-partners { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 56px 40px; text-align: center; font-size: 26px; line-height: 1.3; margin: 0 0 48px; }
+.room-refined .participation-levels { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); text-align: center; gap: 32px; border-top: 1px solid var(--room-rule); padding-top: 40px; font-size: 18px; line-height: 1.5; }
+.room-refined .light-participation .light-material { margin-top: 32px; }
+.room-refined .light-licensing-principle { text-align: center; font-size: 20px; line-height: 1.6; max-width: 60ch; margin: 80px auto 0; }
+.room-refined[data-room-layout="light"] .room-footer { padding-top: 80px; }
+
+@media (max-width: 1100px) {
+  .room-refined .gene-pathways { gap: 20px; }
+  .room-refined .gene-pathways span { font-size: 14px; }
+  .room-refined .prospective-partners { font-size: 22px; gap: 40px 20px; }
+  .room-refined .participation-levels { font-size: 16px; gap: 20px; }
+}
+@media (max-width: 900px) {
+  .room-refined .featured-light, .room-refined .documentation-label, .room-refined .documentation-index,
+  .room-refined .light-chapter, .room-refined[data-room-layout="financial"] .section-upper,
+  .room-refined[data-room-layout="financial"] .supporting { width: calc(100% - 48px); max-width: 650px; }
+  .room-refined .light-chapter + .light-chapter { margin-top: 112px; }
+  .room-refined .light-chapter-heading { margin-bottom: 48px; }
+  .room-refined .gene-pathways { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .room-refined .commercial-model { width: 100%; }
+  .room-refined .model-pair { gap: 32px; }
+  .room-refined .revenue output { font-size: 30px; }
+  .room-refined .revenue > div + div output { font-size: 26px; }
+  .room-refined[data-room-layout="financial"] .pillars { gap: 40px; }
+  .room-refined[data-room-layout="financial"] .pillar { display: block; padding: 0; }
+  .room-refined[data-room-layout="financial"] .pillar-copy { max-width: none; min-height: 0; }
+  .room-refined[data-room-layout="financial"] .graphic-value { width: 100%; }
+}
+@media (max-width: 600px) {
+  .room-refined[data-room-layout="index"] .index-heading { padding-top: 44px; margin-bottom: 40px; }
+  .room-refined .featured-light { padding-right: 32px; }
+  .room-refined .featured-title { font-size: 26px; }
+  .room-refined .featured-description { font-size: 14px; }
+  .room-refined .corporate-documents > summary { font-size: 10px; letter-spacing: .1em; gap: 12px; }
+  .room-refined .light-chapter-heading .lead { font-size: 16px; }
+  .room-refined .light-chapter-heading h1, .room-refined .light-chapter-heading h2 { font-size: 28px; }
+  .room-refined .light-objective { font-size: 12px; }
+  .room-refined .light-technology .api-channels { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; font-size: 14px; }
+  .room-refined .light-technology .api-channels span:nth-child(n+3)::before { display: none; }
+  .room-refined .light-technology .api-channels::after { left: 25%; right: 25%; }
+  .room-refined .population-control output { font-size: 34px; }
+  .room-refined .fees { gap: 16px; }
+  .room-refined .model-pair .eyebrow { font-size: 10px; }
+  .room-refined .model-pair output { font-size: 24px; }
+  .room-refined .people output { font-size: 14px; }
+  .room-refined .revenue { grid-template-columns: 1fr; gap: 28px; }
+  .room-refined .revenue output, .room-refined .revenue > div + div output { font-size: 30px; }
+  .room-refined .prospective-partners { grid-template-columns: repeat(2,minmax(0,1fr)); font-size: 22px; }
+  .room-refined .participation-levels { grid-template-columns: 1fr; gap: 24px; }
+  .room-refined .light-licensing-principle { font-size: 18px; margin-top: 56px; }
+  .room-refined .light-detail .reading-copy { font-size: 15px; }
+  .room-refined[data-room-layout="financial"] .room-statement h2 { font-size: 22px; }
+}
+
+/* Optional, authenticated logo comparison; the canonical page keeps names. */
+.room-refined .partner-logos { row-gap: 48px; }
+.room-refined .partner-logo { min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.room-refined .partner-logo img { display: block; width: 140px; max-height: 46px; max-width: 100%; object-fit: contain; filter: brightness(0) invert(1); }
+.room-refined [data-partner="alphabet"] img { width: 126px; }
+.room-refined [data-partner="openai"] img { width: 118px; }
+.room-refined [data-partner="spacex"] img { width: 155px; }
+.room-refined [data-partner="anthropic"] img { width: 160px; }
+.room-refined [data-partner="nvidia"] img { width: 146px; }
+.room-refined [data-partner="apple"] img { width: 34px; height: 42px; }
+.room-refined [data-partner="meta"] img { width: 124px; }
+.room-refined [data-partner="huawei"] img { width: 60px; }
+.room-refined .partner-logo small { font-size: 14px; white-space: nowrap; color: #aaa; }
+@media(max-width:600px) {
+ .room-refined .partner-logo img { max-width: 120px; }
+ .room-refined [data-partner="spacex"] img { width: 100px; }
+ .room-refined .partner-logo { gap: 8px; }
+ .room-refined .partner-logo small { font-size: 12px; }
 }
