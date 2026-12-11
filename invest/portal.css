@@ -32,3 +32,9 @@ html:fullscreen,html:-webkit-full-screen{width:100%;height:100%;background:#0505
 
 /* Main investor header only; the signed-off splash remains independent. */
 .masthead .brand{gap:12px}.brand-flower{display:block;flex:none;width:28px;height:28px;object-fit:contain;transform-origin:50% 50%}
+
+/* The private room shares the existing fullscreen document. */
+#private-room{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#080808;color:#eee;overflow:hidden}
+#private-room::backdrop{background:#080808}
+#private-room-frame{display:block;width:100%;height:100%;border:0;background:#080808}
+#room-ready .text-link{display:block;margin-top:14px}

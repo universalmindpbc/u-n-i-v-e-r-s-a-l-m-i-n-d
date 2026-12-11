@@ -285,24 +285,76 @@
     }
   });
 
-  // Invitation-only email authentication; access remains server-authorised.
-  document.querySelector('#email-signin-form')?.addEventListener('submit', async event => {
-    event.preventDefault();
-    const form = event.currentTarget, status = form.querySelector('[role="status"]'), button = form.querySelector('button[type="submit"]');
-    if (!form.reportValidity() || button.disabled) return;
-    button.disabled = true; form.setAttribute('aria-busy', 'true');
-    status.textContent = 'Requesting a sign-in code…';
-    try {
-      const tokenResponse = await fetch('room.php?action=csrf', {credentials:'same-origin', cache:'no-store'});
-      if (!tokenResponse.ok) throw new Error();
-      const token = await tokenResponse.json();
-      const response = await fetch('room.php', {method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'email', csrf:token.csrf, email:form.elements.email.value})});
-      const result = await response.json();
-      status.textContent = result.message || 'Unable to request a code. Please try again.';
-      if (response.ok && result.next === 'room.php?verify=1') location.assign(result.next);
-    } catch (_) { status.textContent = 'Unable to request a code. Please try again.'; }
-    finally {button.disabled = false; form.removeAttribute('aria-busy');}
+  // Approved-email entry remains within the public document and its fullscreen session.
+  const emailForm = document.querySelector('#email-signin-form');
+  const roomReady = document.querySelector('#room-ready');
+  const privateRoom = document.querySelector('#private-room');
+  const privateFrame = document.querySelector('#private-room-frame');
+  let roomAuthenticated = false, roomOpener = null;
+  function setRoomAccess(active) {
+    roomAuthenticated = active;
+    emailForm.hidden = active;
+    roomReady.hidden = !active;
+  }
+  async function roomRequest(fields) {
+    const tokenResponse = await fetch('room.php?action=csrf', {credentials:'same-origin', cache:'no-store'});
+    if (!tokenResponse.ok) throw new Error('Access is temporarily unavailable. Please try again.');
+    const token = await tokenResponse.json();
+    const response = await fetch('room.php', {method:'POST', credentials:'same-origin', cache:'no-store', headers:{'Content-Type':'application/json', 'Accept':'application/json'}, body:JSON.stringify({...fields, csrf:token.csrf})});
+    const result = await response.json();
+    if (!response.ok || result.ok !== true) throw new Error(result.message || 'Unable to continue. Please try again.');
+    return result;
+  }
+  function openPrivateRoom() {
+    if (!roomAuthenticated || privateRoom.open) return;
+    roomOpener = document.activeElement;
+    privateFrame.src = 'room.php';
+    privateRoom.showModal();
+    privateFrame.focus();
+  }
+  function closePrivateRoom() {
+    if (privateRoom.open) privateRoom.close();
+  }
+  privateRoom.addEventListener('close', () => {
+    privateFrame.removeAttribute('src');
+    (roomOpener?.isConnected && !roomOpener.closest('[hidden]') ? roomOpener : document.querySelector('#sign-in-tab'))?.focus({preventScroll:true});
   });
+  function syncRoomFullscreen() {
+    if (privateRoom.open) privateFrame.contentWindow?.postMessage({type:'um:room:fullscreen'}, location.origin);
+  }
+  privateFrame.addEventListener('load', syncRoomFullscreen);
+  document.addEventListener('fullscreenchange', syncRoomFullscreen);
+  document.addEventListener('webkitfullscreenchange', syncRoomFullscreen);
+  window.addEventListener('message', event => {
+    if (event.origin !== location.origin || event.source !== privateFrame.contentWindow) return;
+    if (event.data?.type === 'um:room:close') closePrivateRoom();
+    if (event.data?.type === 'um:room:signed-out' || event.data?.type === 'um:room:expired') {
+      setRoomAccess(false); closePrivateRoom();
+      emailForm.querySelector('[role="status"]').textContent = event.data.type === 'um:room:expired' ? 'Your session has ended. Enter your approved email to continue.' : '';
+    }
+  });
+  document.querySelector('[data-open-room]')?.addEventListener('click', openPrivateRoom);
+  document.querySelector('[data-room-signout]')?.addEventListener('click', async event => {
+    const button = event.currentTarget; button.disabled = true;
+    try { await roomRequest({action:'logout'}); setRoomAccess(false); }
+    catch (error) { roomReady.querySelector('[role="status"]').textContent = error.message; }
+    finally { button.disabled = false; }
+  });
+  emailForm?.addEventListener('submit', async event => {
+    event.preventDefault();
+    const status = emailForm.querySelector('[role="status"]'), button = emailForm.querySelector('button[type="submit"]');
+    if (!emailForm.reportValidity() || button.disabled) return;
+    button.disabled = true; emailForm.setAttribute('aria-busy', 'true'); status.textContent = 'Opening private access…';
+    try {
+      await roomRequest({action:'email', email:emailForm.elements.email.value});
+      status.textContent = ''; setRoomAccess(true); openPrivateRoom();
+    } catch (error) { status.textContent = error.message; }
+    finally { button.disabled = false; emailForm.removeAttribute('aria-busy'); }
+  });
+  fetch('room.php?action=session', {credentials:'same-origin', cache:'no-store'})
+    .then(response => response.ok ? response.json() : null)
+    .then(session => { if (session?.authenticated && !emailForm.hasAttribute('aria-busy')) setRoomAccess(true); })
+    .catch(() => {});
 
   document.querySelector('[data-global-discover]')?.addEventListener('click', () => {
     const section = document.querySelector('#global-participation');

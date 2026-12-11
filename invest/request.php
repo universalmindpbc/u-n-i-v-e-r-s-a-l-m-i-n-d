@@ -75,7 +75,7 @@ if ($written !== strlen($line)) reply(503, ['ok' => false, 'message' => 'Unable 
 session_write_close();
 if (!$qa) {
     $body = "Investor access request: $reference\n\nName: $name\nEmail: $email\nOrganisation: $organisation\nPathway: $pathway\n\n$message\n\nConsent to review and respond: yes\n";
-    $accepted = function_exists('mail') && @mail('bk@universalmind.tv', 'Universal Mind investor access — ' . $reference, $body, ['From' => 'Universal Mind <bk@universalmind.tv>', 'Reply-To' => $email, 'Content-Type' => 'text/plain; charset=UTF-8']);
+    $accepted = function_exists('mail') && @mail('bk@universalmind.tv', '=?UTF-8?B?' . base64_encode('Universal Mind investor access —') . '?= ' . $reference, $body, ['From' => 'Universal Mind <bk@universalmind.tv>', 'Reply-To' => $email, 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => '8bit']);
     @file_put_contents($directory . '/notification-status.jsonl', json_encode(['reference' => $reference, 'time' => time(), 'accepted' => $accepted]) . "\n", FILE_APPEND | LOCK_EX);
     @chmod($directory . '/notification-status.jsonl', 0600);
 }
