@@ -15,7 +15,7 @@ The owner explicitly selected entry by an approved email address alone. No passw
 - Anonymous public/API/storage requests deny private content. Served public assets match the source candidate using a release-specific verification URL.
 - Public desktop/mobile regressions passed: form editing, access tabs, closed company defaults, phase-one default, funding target, Theory of Change URL and participation preselection.
 - Desktop/mobile screenshots saved in the private local review folder. No private screenshots, document content or prospective partner information included in this public Git record.
-- Notification subject now uses a valid RFC 2047 encoded word and ASCII reference, with MIME headers. This addresses the observed outgoing-relay rejection of raw non-ASCII subject bytes. Destination inbox delivery remains unverified pending destination-mailbox access.
+- Notification subject now uses a valid RFC 2047 encoded word and ASCII reference, with MIME headers. This addresses the observed outgoing-relay rejection of raw non-ASCII subject bytes. On 11 December 2026, corrected website test UM-CF9978A575 reached the owner’s destination inbox through the existing forwarder; the owner confirmed receipt and supplied the matching screenshot. No forwarding-setting change was needed.
 
 ## Scope
 
