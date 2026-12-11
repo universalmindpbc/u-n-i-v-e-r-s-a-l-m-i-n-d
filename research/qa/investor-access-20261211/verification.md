@@ -1,0 +1,22 @@
+# Investor access staging verification — 11 December 2026
+
+Source candidate: 438e86041. Permanent staging: https://staging.universalmind.tv/invest/#access?view=sign-in
+
+## Approved access policy
+
+The owner explicitly selected entry by an approved email address alone. No password, email code or invitation-link confirmation is required. The address is self-reported, not verified ownership. Existing active-invitation and document-level permissions remain enforced on the server. Two owner review addresses have matching full permissions in private configuration. Configuration and activity logs are excluded from Git.
+
+## Completed checks
+
+- PHP runtime tests: email entry, JSON entry/sign-out, unknown email denial, section/document grants, expired and revoked invitations, CSRF/origin rejection, logout, path traversal, persistent rate limiting and activity records.
+- Chromium on staging, launched headless with process audio muted: real email-entry journey, all eight sections, all 37 catalogue entries, original-file SHA-256 checks, all five revenue scenarios, embedded PDF viewer, return to public portal, sign-out and unauthorised denial. The top-level document never navigated during entry, private navigation or sign-out.
+- WebKit on staging: the second approved address has full access; the existing Safari one-line field workaround and parent fullscreen control state pass explicit simulated-layout checks. Native Safari/macOS fullscreen was not invoked.
+- Server audit verified both owner sign-ins, section visits and document-view events with the self-reported identity qualifier.
+- Anonymous public/API/storage requests deny private content. Served public assets match the source candidate using a release-specific verification URL.
+- Public desktop/mobile regressions passed: form editing, access tabs, closed company defaults, phase-one default, funding target, Theory of Change URL and participation preselection.
+- Desktop/mobile screenshots saved in the private local review folder. No private screenshots, document content or prospective partner information included in this public Git record.
+- Notification subject now uses a valid RFC 2047 encoded word and ASCII reference, with MIME headers. This addresses the observed outgoing-relay rejection of raw non-ASCII subject bytes. Destination inbox delivery remains unverified pending destination-mailbox access.
+
+## Scope
+
+Staging only. Public production source and private production configuration were not modified. Fullscreen layout validation does not certify physical Safari native-fullscreen behaviour.
