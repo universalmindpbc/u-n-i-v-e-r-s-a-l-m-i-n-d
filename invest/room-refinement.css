@@ -295,19 +295,21 @@
 /* Optional, authenticated logo comparison; the canonical page keeps names. */
 .room-refined .partner-logos { row-gap: 48px; }
 .room-refined .partner-logo { min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 12px; }
-.room-refined .partner-logo img { display: block; width: 140px; max-height: 46px; max-width: 100%; object-fit: contain; filter: brightness(0) invert(1); }
-.room-refined [data-partner="alphabet"] img { width: 126px; }
-.room-refined [data-partner="openai"] img { width: 118px; }
-.room-refined [data-partner="spacex"] img { width: 155px; }
-.room-refined [data-partner="anthropic"] img { width: 160px; }
-.room-refined [data-partner="nvidia"] img { width: 146px; }
-.room-refined [data-partner="apple"] img { width: 34px; height: 42px; }
-.room-refined [data-partner="meta"] img { width: 124px; }
-.room-refined [data-partner="huawei"] img { width: 60px; }
+.room-refined .partner-logo svg { display: block; width: 140px; max-height: 46px; max-width: 100%; object-fit: contain; filter: brightness(0) invert(1); }
+.room-refined [data-partner="alphabet"] svg { width: 126px; }
+.room-refined [data-partner="openai"] svg { width: 118px; }
+.room-refined [data-partner="spacex"] svg { width: 155px; }
+.room-refined [data-partner="anthropic"] svg { width: 160px; }
+.room-refined [data-partner="nvidia"] svg { width: 146px; }
+.room-refined [data-partner="apple"] svg { width: 34px; height: 42px; }
+.room-refined [data-partner="meta"] svg { width: 124px; }
+.room-refined [data-partner="huawei"] svg { width: 60px; }
 .room-refined .partner-logo small { font-size: 14px; white-space: nowrap; color: #aaa; }
 @media(max-width:600px) {
- .room-refined .partner-logo img { max-width: 120px; }
- .room-refined [data-partner="spacex"] img { width: 100px; }
+ .room-refined .partner-logo svg { max-width: 120px; }
+ .room-refined [data-partner="spacex"] svg { width: 100px; }
  .room-refined .partner-logo { gap: 8px; }
  .room-refined .partner-logo small { font-size: 12px; }
 }
+
+.room-refined .partner-logo svg { stroke: none; fill: #fff; }
