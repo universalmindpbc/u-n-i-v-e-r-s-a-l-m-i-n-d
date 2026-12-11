@@ -20,3 +20,17 @@ The owner explicitly selected entry by an approved email address alone. No passw
 ## Scope
 
 Staging only. Public production source and private production configuration were not modified. Fullscreen layout validation does not certify physical Safari native-fullscreen behaviour.
+
+## Fullscreen state correction
+
+Source candidate: d474caa2c. Staged through the existing Panthur investor deployment.
+
+- Fullscreen transitions raise the existing room dialog above the fullscreen root without replacing its iframe. Queued layer-repair close events no longer unload the private document.
+- Escape no longer navigates from the room back to Investor Access. The existing brand link remains the explicit return control.
+- Browser layering reference: https://fullscreen.spec.whatwg.org/#fullscreen-an-element
+- Original Escape regression reproduced on staging before the fix.
+- Local candidate and deployed staging tested in silent background Chromium and WebKit at 1920 x 1080, with a 390 x 844 responsive check. Fullscreen calls were replaced by explicit state/event simulations plus a real top-layer overlay to test ordering. Native browser or macOS fullscreen was not invoked for this regression suite.
+- All eight sections retained their URL, heading, document identity and scroll across enter/exit events, both standard and WebKit events, and Escape/cancel delivery. The open PDF retained its original viewer iframe. A non-default revenue-model selection and scrolled document position survived repeated transitions.
+- Explicit return, reopen, sign-out, subsequent document denial and existing public navigation/forms passed. No JavaScript errors. Public files matched the committed candidate by SHA-256; anonymous private routes/storage remained denied.
+- Initial deployed test recorded document identity before the initial deferred script finished loading; the corrected test waits for document load before recording state.
+- Graphic sizes, approved copy, brand assets, access grants and production were not changed. Native Safari fullscreen remains an owner review check.
