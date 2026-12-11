@@ -8,3 +8,5 @@
 .one-preview>.one-colours [data-colour=green]::before { background:#6d7957; }
 .one-preview .one-panel { bottom:166px; height:min(570px,calc(100dvh - 210px)); }
 @media(max-width:600px) { .one-preview>.one-colours { bottom:62px; width:276px; }.one-preview .one-panel { bottom:144px; height:min(570px,calc(100dvh - 175px)); } }
+
+.one-actions{flex-wrap:wrap}.one-actions button{padding-inline:9px}.one-actions [data-one-voice]{white-space:nowrap}
