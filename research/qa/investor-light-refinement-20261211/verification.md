@@ -32,3 +32,20 @@ Private release: `1f86a86595b59924cc118f749118932ffab25698`.
 - The public portal's visible layout and wording remain unchanged; its only final edits are the session-check ordering and script cache version. This supersedes the earlier note about its JavaScript being unchanged.
 - The preserved source SVG's redundant inline color attribute is omitted from the rendered variant, removing that policy warning. Injected external analytics remains blocked by the existing policy. No application JavaScript errors were recorded.
 - Final visual screenshots are indexed in the private local `light-refinement/REVIEW.md`. Production remains unchanged; visual review is pending.
+
+## All-section refinement and focused chapter navigation
+
+Deployed source: `ba229e57d27fd13437363c2541aae7728dc88d56`.
+Private release: `4db41aa088f34c7a5f14b44f12dbde103aa0bb35`.
+
+- Ben approved extending the established corporate, financial and commercial-document scale to all eight sections. Shared type, content widths, original graphics, document indexes, timelines and native supporting pages now follow that system. Supporting indexes remain closed until opened. The original document catalogue and technical source assets are preserved.
+- Ben's latest navigation amendment replaces the earlier natural-scrolling commercial chapters with one active chapter, four minimal right-side dots and deliberate single-chapter scroll transitions. Expanded detail scrolls within the active chapter; continuing wheel momentum cannot skip chapters. Keyboard controls and deep links remain available.
+- The visible tagline and the separate preliminary-stage budget now use Ben's latest confirmed wording and amount. Existing clinical research calculations remain separate. Original clinical and genomic prose was split into shorter paragraphs with an identical normalized-text check.
+- Live source hashes match the committed room scripts and stylesheet. The unchanged public portal HTML, stylesheet and script also match the candidate. Both approved email identities entered through the real staging sign-in flow without an email code.
+- Chromium and WebKit live chapter tests passed: one visible topic, four controls, keyboard/deep-link navigation, expanded details, all five original licensing settings, retained calculator values, chapter state and reading position. Chromium wheel tests confirm one deliberate advance with no momentum skipping.
+- All eight sections and every native supporting page passed laptop 1470 x 956, desktop 1920 x 1080 and phone 390 x 844 layout checks at 100% scale, with no page-level horizontal overflow. Closed indexes open via keyboard; scroll cues open their target indexes. All 11 timeline nodes, parallel research tracks, register tabs, equity controls and the original animation's reduced-motion fallback passed.
+- Every original document response matched its recorded hash. The document viewer, Escape dismissal and unauthenticated document/private-fragment denial passed. Local PHP checks also cover section/catalogue rendering, invitation scope, expiry/revocation, CSRF and rate limits.
+- Chromium and WebKit simulated fullscreen event and top-layer checks passed across all eight sections, the commercial model and an open PDF. Route, document identity, current chapter, reading position and model values persist. Native Safari/macOS fullscreen was not operated or verified during this update.
+- No application JavaScript errors were recorded. The existing staging deployment method and server-side access controls are unchanged. Production has not been modified.
+
+Evidence is retained privately under `light-refinement/chapters-staging/results.json`, `light-refinement/all-staging/results.json` and `light-refinement/staging/fullscreen-preserve-live.json`. Screenshots are indexed in `light-refinement/ALL-SECTIONS-REVIEW.md`. ECD visual review remains pending.
