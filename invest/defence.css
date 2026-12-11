@@ -5,3 +5,5 @@
 [data-experience=defence] .experience-header,.defence-heading,.defence-footer{text-shadow:0 1px 3px #000b}
 .defence-navigation .ui-icon{filter:drop-shadow(0 1px 1px #000b)}
 .defence-navigation [role=tab] span{box-shadow:0 0 1px 1px #0006}
+
+.defence-shade{position:fixed;inset:0;z-index:0;background:rgb(0 0 0 / 33%);pointer-events:none}
