@@ -1,0 +1,143 @@
+{
+  "environment": "https://staging.universalmind.tv/invest/",
+  "verified_at": "2026-12-11T21:54:05.255402+00:00",
+  "public_source_commit": "32cbb2f666487946b9b4aeef1759f563a2cc3eea",
+  "private_source_commit": "332fc58f0d5845ffedb6a98bf41c9823e5bee27e",
+  "production_modified": false,
+  "browser": {
+    "engine": "Chromium",
+    "headless": true,
+    "process_audio_disabled": true,
+    "device_scale_factor": 2,
+    "browser_zoom": 1,
+    "native_fullscreen_invoked": false
+  },
+  "groups": {
+    "scientific_compositions": {
+      "checks": [
+        "Four original chapters; natural scrolling; four chapter links; original face and camera artwork.",
+        "Native wheel scroll in both directions and fixed visible scroll control advance through the scientific content.",
+        "Existing commercial model retains all five population stops, pricing and fixed 90:10 allocation.",
+        "Direct scientific anchors resolve; validation disclosure expands without leaving the page.",
+        "Small-screen diagram retains the complete composition with keyboard-accessible horizontal exploration.",
+        "Reduced-motion preference disables all new animation.",
+        "Scientific artwork requires the existing authenticated document permission."
+      ],
+      "errors": []
+    },
+    "private_navigation": {
+      "checks": [
+        "Three approved canonical destinations and all eight documentation categories in row-major order.",
+        "Full-screen desktop composition at 100% browser zoom; responsive layout checked down to 320px.",
+        "Each feature opens from the real data room journey; fullscreen user-action handlers verified with the native API stubbed, without changing the desktop display.",
+        "Anonymous response exposes no private feature navigation. Existing permission checks remain server-side."
+      ],
+      "errors": []
+    },
+    "interactive_network": {
+      "checks": [
+        "Animated network invitation opens the live graph; default directory retains 54 entries.",
+        "Canvas occupies available viewport and clips at all four edges. Header, search, filters and controls remain clickable at maximum zoom and extreme pan.",
+        "Capital filter retains 27 avenues; search, keyboard zoom/reset and profile selection work.",
+        "Desktop and mobile widths have no page overflow; mobile labels reveal with zoom and selection, with touch-operated category and organisation profiles.",
+        "All three Universal One colour studies render directly on the black website, with the popup visible. AI remains disconnected for appearance review."
+      ],
+      "errors": []
+    },
+    "defence_treatment": {
+      "checks": [
+        "Approved 33% black overlay is active by default over the original adaptive video.",
+        "Silent playback confirmed; active rendition is capped at 1080p.",
+        "Three orb and popup colour studies captured on the same paused Defence background.",
+        "Fullscreen control, stage navigation and colour controls remain in the viewport at 320px and 390px."
+      ],
+      "errors": []
+    },
+    "universal_one_preferences": {
+      "checks": [
+        "Military green is the default for a fresh visitor.",
+        "Blue, charcoal and military green remain selectable; the selected colour persists across reloads and new page visits.",
+        "The selector reads Universal One; Dictate and Voice chat are both present.",
+        "The popup and controls fit at 320px and 390px. This remains an appearance preview with AI and microphone controls disconnected."
+      ],
+      "errors": []
+    },
+    "canonical_journeys_and_served_assets": {
+      "checks": [
+        "Research links from categories 02 and 04 open the canonical Horizon 3 composition.",
+        "All ten changed public scripts and styles match the committed source byte for byte.",
+        "Private navigation typography uses the existing public Company font family; both inspected at 100% zoom."
+      ],
+      "errors": [],
+      "assets": [
+        {
+          "name": "experience.js",
+          "sha256": "4134453841c91f223f6084c9f5bff580bc6eb687fc37b50bf3ea4719afd51456"
+        },
+        {
+          "name": "experience.css",
+          "sha256": "75ce31248950962811cdf0a7e2ded2172588ff89f31657d42ab6837050cf8bcb"
+        },
+        {
+          "name": "participation.js",
+          "sha256": "e8f68e16951236ab64222a3ae5395c6bab7ea9a497b552cb794b913263878230"
+        },
+        {
+          "name": "participation.css",
+          "sha256": "333367306c52778713745633fa26667af0cba83c14b9384a86a608b8d0a8022d"
+        },
+        {
+          "name": "one-preview.js",
+          "sha256": "ecb73878b384ec7de8993b5f8257f42839b58737ccec0411efa9e6f34e2010d4"
+        },
+        {
+          "name": "one-preview.css",
+          "sha256": "82527086ee39d23b2c589542e149ed086c8d72445628a35728533fcef94e54e2"
+        },
+        {
+          "name": "defence.js",
+          "sha256": "ef223fb88706db32808b742df353ddfa7af131031f4c58271b5b3d470bd4f1fa"
+        },
+        {
+          "name": "room.js",
+          "sha256": "4a1251ff5ec93756fd2a7cbfe36289015ff46a225447dacbc3c8bf93f2adb072"
+        },
+        {
+          "name": "room-navigation.css",
+          "sha256": "bc7194b8f6a16e0ab0c2ad4ab056ee3809a5c0d6369c8bb2e79dfbf7b1ad59c4"
+        },
+        {
+          "name": "horizon.css",
+          "sha256": "6a481d0ae8026592e9c909599d458c4b4484c5e58d9f20f3f29c5d6be15ba9bb"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Defence animation redesign remains deferred for the requested strategy session.",
+    "Universal One remains an appearance preview; AI and microphone features are disconnected.",
+    "Fullscreen button handlers were verified with a stubbed native API; native fullscreen was not invoked."
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "width": 1366,
+      "height": 768
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ]
+}
