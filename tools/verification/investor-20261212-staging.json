@@ -1,7 +1,7 @@
 {
   "environment": "https://staging.universalmind.tv/invest/",
-  "verified_at": "2026-12-11T21:54:05.255402+00:00",
-  "public_source_commit": "32cbb2f666487946b9b4aeef1759f563a2cc3eea",
+  "verified_at": "2026-12-11T22:14:29.559698+00:00",
+  "public_source_commit": "5a8dacf7095ad887314d94f558f7a5c5a7a3307e",
   "private_source_commit": "332fc58f0d5845ffedb6a98bf41c9823e5bee27e",
   "production_modified": false,
   "browser": {
@@ -50,15 +50,6 @@
         "Silent playback confirmed; active rendition is capped at 1080p.",
         "Three orb and popup colour studies captured on the same paused Defence background.",
         "Fullscreen control, stage navigation and colour controls remain in the viewport at 320px and 390px."
-      ],
-      "errors": []
-    },
-    "universal_one_preferences": {
-      "checks": [
-        "Military green is the default for a fresh visitor.",
-        "Blue, charcoal and military green remain selectable; the selected colour persists across reloads and new page visits.",
-        "The selector reads Universal One; Dictate and Voice chat are both present.",
-        "The popup and controls fit at 320px and 390px. This remains an appearance preview with AI and microphone controls disconnected."
       ],
       "errors": []
     },
@@ -111,12 +102,153 @@
           "sha256": "6a481d0ae8026592e9c909599d458c4b4484c5e58d9f20f3f29c5d6be15ba9bb"
         }
       ]
+    },
+    "universal_one_live_voice": {
+      "checks": [
+        "Dedicated Chromium confirmed with --mute-audio and fake microphone flags before navigation.",
+        "The original live widget has enabled Text, Dictate and Voice chat; all three palettes work on the black website.",
+        "Typed question sent through the authenticated server, answered by OpenAI and rendered with source links.",
+        "Interrupt stops the current voice response and returns to listening.",
+        "Synthetic speech produced real microphone waveform activity, transcription, source retrieval, OpenAI speech and a visible transcript.",
+        "Mute/unmute gates the input track. End releases the microphone, peer connection and waveform analyser.",
+        "Popup, palette selector, Voice chat and Dictate fit at 320px and 390px without horizontal overflow.",
+        "A separate logout invalidates the assistant, clears the conversation and disables further private requests."
+      ],
+      "errors": [],
+      "api_results": [
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "research",
+          "status": 200
+        },
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "voice-session",
+          "status": 200
+        },
+        {
+          "route": "/v1/realtime/calls",
+          "status": 201
+        },
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "status",
+          "status": 200
+        },
+        {
+          "route": "research",
+          "status": 200
+        },
+        {
+          "route": "status",
+          "status": 200
+        }
+      ],
+      "text": {
+        "model": "gpt-6-astra",
+        "sourceCount": 1,
+        "visibility": "private",
+        "rendered": true
+      },
+      "microphone_waveform": {
+        "maxLevel": 0.37679795495150853,
+        "inputActive": true
+      },
+      "assets": [
+        {
+          "name": "one-preview.js",
+          "sha256": "08504cf1f98afa7a58ac5ad691a8bf4af6e9ceeb1432ddcb6c7f7354d0f24b60"
+        },
+        {
+          "name": "one-preview.css",
+          "sha256": "01293d4da7e35c697807e9172d2d7f2becef325363cf9204e5cd6f599f59514a"
+        },
+        {
+          "name": "one-software/universal-one.js",
+          "sha256": "0f83cccc5b443783928a4fe505d871af7fffa3ffce350d07c4510a163f2cdf53"
+        },
+        {
+          "name": "one-software/universal-one-live.js",
+          "sha256": "aa42dd713823f05009e68cd43b8263d3a2f6b7a52a255df7ab93b4a272e10e83"
+        },
+        {
+          "name": "one-software/universal-one-waveform.js",
+          "sha256": "edc471ab2576bd46bc9743c3bb4c1485a869720c65dd52d3e852417e9109660d"
+        },
+        {
+          "name": "one-software/universal-one-character.js",
+          "sha256": "2840af3f8bb86465920540171971d8409f50aab6c0377f08d6ed854999375b31"
+        },
+        {
+          "name": "one-software/universal-one-audio.js",
+          "sha256": "38bae647336cc4d8543d2cf37802ef237238bc2ebadf64c96622cec519b6ca79"
+        },
+        {
+          "name": "one-software/universal-one-context.js",
+          "sha256": "b6c7c3be31c13cbba82a1da5cb39d13e513313b46273e4c28dd856edb1488464"
+        },
+        {
+          "name": "one-software/universal-one-routing.js",
+          "sha256": "a45e3a5787e18b1b84e8c82ac7c304a2a959323e1c7b0ef449c92663c8730308"
+        },
+        {
+          "name": "one-software/universal-one.css",
+          "sha256": "89afff1e41f8505b9d8db9f6e7ebd5a3d7f33c78d80c0d430f1d394a15446eb1"
+        },
+        {
+          "name": "one-software/realtime-voice-assistant.css",
+          "sha256": "66ef986e1dc38e52b9addcb237e82580597ed831229a1db0173f4a657ddc9aef"
+        }
+      ]
+    },
+    "universal_one_access": {
+      "checks": [
+        "Anonymous sessions receive public scope only. Missing CSRF, forged scope, cross-origin requests and unavailable feature permissions are rejected.",
+        "Private knowledge helpers cannot run directly; private model configuration remains blocked by the web server.",
+        "A live OpenAI answer for an anonymous visitor uses public sources only and ignores a forged private-access claim in the request.",
+        "A private conversation token stops working immediately after logout."
+      ],
+      "errors": []
+    },
+    "universal_one_audio_controls": {
+      "checks": [
+        "Defence background video remains muted during and after the voice session.",
+        "An interrupted connection releases the microphone and analyser. The existing Reconnect control starts a real new OpenAI WebRTC connection. End closes it.",
+        "Dictate captures synthetic speech through the original microphone analyser, transcribes it through OpenAI and places the words into the editable draft."
+      ],
+      "errors": []
+    },
+    "universal_one_preferences": {
+      "checks": [
+        "Military green default; Blue and Charcoal remain selectable. Visitor choice persists across reload.",
+        "All nine reused Universal Informatics software files match their original source byte for byte.",
+        "Original Voice chat, real microphone analyser, Dictate, Mute, Interrupt, Reconnect, End and transcript controls are active.",
+        "The obsolete colour-study label has been removed."
+      ],
+      "errors": []
     }
   },
   "limitations": [
     "Defence animation redesign remains deferred for the requested strategy session.",
-    "Universal One remains an appearance preview; AI and microphone features are disconnected.",
-    "Fullscreen button handlers were verified with a stubbed native API; native fullscreen was not invoked."
+    "Fullscreen button handlers were verified with a stubbed native API; native fullscreen was not invoked.",
+    "Voice and dictation QA used synthetic microphone input in a dedicated Chromium process with --mute-audio. Ben's microphone and speakers were not used."
   ],
   "viewports": [
     {
@@ -138,6 +270,10 @@
     {
       "width": 320,
       "height": 568
+    },
+    {
+      "width": 320,
+      "height": 844
     }
   ]
 }
