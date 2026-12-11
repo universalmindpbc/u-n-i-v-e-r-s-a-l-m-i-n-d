@@ -1,0 +1,171 @@
+{
+  "verified": "2026-12-12",
+  "environment": "https://staging.universalmind.tv",
+  "sourceCommit": "cda1d15094d22a95fbe33f710b5c83329e5208ed",
+  "privateCommit": "b7ebad4144eefcd88419c8dcab6377e08f1a59c4",
+  "browser": "Playwright Chromium; headless; process-level --mute-audio",
+  "viewportSizes": [
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "zoom": 1,
+  "defence": {
+    "checks": [
+      "Anonymous page, direct private source and media access remain protected.",
+      "Original background plays silently with no tint, filter or opacity treatment.",
+      "Signed adaptive HLS manifest has multiple renditions and a maximum 1080p resolution.",
+      "1440\u00d7900: five stages, no horizontal clipping, visible navigation and explicit overflow cue.",
+      "1920\u00d71080: five stages, no horizontal clipping, visible navigation and explicit overflow cue.",
+      "1366\u00d7768: five stages, no horizontal clipping, visible navigation and explicit overflow cue.",
+      "390\u00d7844: five stages, no horizontal clipping, visible navigation and explicit overflow cue.",
+      "320\u00d7568: five stages, no horizontal clipping, visible navigation and explicit overflow cue.",
+      "Real wheel, touch and keyboard navigate forward and back between stages.",
+      "Light visibly travels along official Lucide geometry.",
+      "Pause motion stops both the background and icon animation.",
+      "Blue, charcoal and military green orb studies open and close the Informatics-style pop-up; no AI requests or capture.",
+      "Reduced-motion preference starts with animation and media paused."
+    ],
+    "errors": [],
+    "hlsResolutions": [
+      [
+        852,
+        480
+      ],
+      [
+        1920,
+        1080
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        640,
+        360
+      ],
+      [
+        426,
+        240
+      ]
+    ]
+  },
+  "participation": {
+    "checks": [
+      "Anonymous visitors receive only the sign-in form; artwork remains protected.",
+      "All 54 prospective avenues render from the private curated snapshot.",
+      "All 54 protected marks load, mapped to 49 reusable assets; overlay-only white conversion is present.",
+      "Category filters, organisation search, empty state, profile selection, Escape and focus return work.",
+      "The living graph moves gently and Pause motion freezes its layout.",
+      "Real pointer selection opens profiles; dragging moves nodes; canvas drag, wheel zoom and reset work.",
+      "Touch pinch zoom, keyboard sector exploration and shared graph filters work.",
+      "1920\u00d71080: directory and network fit width, with visible directory scroll cue.",
+      "1366\u00d7768: directory and network fit width, with visible directory scroll cue.",
+      "390\u00d7844: directory and network fit width, with visible directory scroll cue.",
+      "320\u00d7568: directory and network fit width, with visible directory scroll cue.",
+      "Reduced-motion mode starts with a stable interactive graph."
+    ],
+    "errors": []
+  },
+  "artwork": {
+    "avenues": 54,
+    "reusableMarks": 49,
+    "originalFlowerAndLogoImagesPreserved": true,
+    "flowerDiameter": 28,
+    "directoryRowHeight": 59
+  },
+  "overlayComparison": {
+    "33": {
+      "time": 3,
+      "paused": true,
+      "muted": true,
+      "filter": "none",
+      "opacity": "1"
+    },
+    "clean": {
+      "time": 3,
+      "paused": true,
+      "muted": true,
+      "filter": "none",
+      "opacity": "1"
+    }
+  },
+  "servedSource": [
+    {
+      "file": "experience.css",
+      "status": 200,
+      "sha256": "14ec753354a960b5b92b1eb3ea21d6c99584243f226477af58c4600477211117"
+    },
+    {
+      "file": "experience.js",
+      "status": 200,
+      "sha256": "6d7e013ab0c2a4bb4c42bdd8d1ae274ac5b075d64b4def43b34b3f9cfd22708c"
+    },
+    {
+      "file": "defence.css",
+      "status": 200,
+      "sha256": "35ea517f01b86b8853864ad293052b74cfe9194341c9993a9a64fb5d52a4ecc4"
+    },
+    {
+      "file": "defence.js",
+      "status": 200,
+      "sha256": "a2acac5a36f1fcf8d7f9c4cb8945e8f4d68da575463258017fbda2907906fc86"
+    },
+    {
+      "file": "participation.css",
+      "status": 200,
+      "sha256": "9523ecd5ef90987ff5ba0a80417189db4f4984835ea526c697a64e61eb4e87ce"
+    },
+    {
+      "file": "participation.js",
+      "status": 200,
+      "sha256": "bcadb784c3b7d56ab2fd06e7daef1a698f2db05e048cd9edc4dff1ce74665445"
+    },
+    {
+      "file": "one-preview.css",
+      "status": 200,
+      "sha256": "d8ae19a010fec26f2c821a653de86a35570190ea33570bba93d6b18022af6218"
+    },
+    {
+      "file": "one-preview.js",
+      "status": 200,
+      "sha256": "24fe7e81db0ebbf70eeaddcd239a0521d3e349b058edd29b35cb874c03c01fc5"
+    },
+    {
+      "file": "private-release.json",
+      "status": 200,
+      "sha256": "fbbbbd543d0e4c3d84817c462c78b8fa582bc5d2329491360586b31e465b472c"
+    }
+  ],
+  "expectedBlockedAnalytics": "Cloudflare analytics remains blocked by the existing restrictive portal content policy.",
+  "boundaries": [
+    "Owner-only staging feature permissions",
+    "No new homepage navigation",
+    "Eight documentation categories preserved",
+    "No live AI connection in orb appearance studies",
+    "No automatic Sheet-to-site publishing",
+    "No production deployment"
+  ],
+  "limitations": [
+    "Disclosure and artwork usage approval remain pending.",
+    "Existing Stream credential expires 2026-12-17T00:00:00Z.",
+    "A new persistent signing key was not created."
+  ]
+}
