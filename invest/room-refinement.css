@@ -348,3 +348,14 @@
  .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(1) { left: 17%; }
  .room-refined [data-partner-layout="circle"] > .partner-logo:nth-child(7) { left: 26%; top: 28%; }
 }
+
+/* Shared sector symbols enhance the technology and distribution diagrams. */
+.room-refined .api-diagram-icons .api-identity { display: flex; align-items: center; justify-content: center; gap: 16px; }
+.room-refined .api-diagram-icons .sector-icon { display: block; flex: none; width: 34px; height: 34px; color: #eee; }
+.room-refined .api-diagram-icons .api-core { padding-block: 24px; }
+.room-refined .api-diagram-icons .api-channels > span { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+@media(max-width:600px) {
+ .room-refined .api-diagram-icons .api-identity { gap: 12px; }
+ .room-refined .api-diagram-icons .api-identity h3 { font-size: 21px; }
+ .room-refined .api-diagram-icons .sector-icon { width: 30px; height: 30px; }
+}
