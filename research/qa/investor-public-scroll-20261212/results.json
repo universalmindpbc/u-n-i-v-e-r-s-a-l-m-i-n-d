@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "chromium 1920x1080: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention.",
+    "chromium 1366x768: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention.",
+    "chromium 390x844: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention, two-way touch and menu isolation.",
+    "chromium 320x568: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention, two-way touch and menu isolation.",
+    "webkit 1920x1080: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention.",
+    "webkit 1366x768: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention.",
+    "webkit 390x844: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention, two-way touch and menu isolation.",
+    "webkit 320x568: complete arrow round trip, two-way wheel, long-page boundary, momentum guard, zoom/horizontal exclusion, keyboard, form retention, two-way touch and menu isolation."
+  ],
+  "errors": [],
+  "nativeFullscreen": false,
+  "mediaPlayed": false
+}
