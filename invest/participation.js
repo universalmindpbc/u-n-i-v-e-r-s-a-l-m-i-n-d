@@ -16,7 +16,7 @@ addNode(config){const n={...config,hx:config.x,hy:config.y,vx:0,vy:0,visible:tru
 addEdge(a,b){const line=el('line',{class:'network-edge'});this.querySelector('[data-edges]').append(line);this.edges.push({a,b,length:Math.hypot(a.x-b.x,a.y-b.y),element:line});}
 activate(n,g){if(n.type==='leaf')this.openProfile(n.id,g);else if(n.type==='center')this.reset();else{this.selectedSector=n.id;this.highlight(n);const box=this.querySelector('[data-sector-selection]');box.hidden=false;this.querySelector('[data-sector-title]').textContent=n.label;const list=this.querySelector('[data-sector-list]');list.replaceChildren();this.items.filter(i=>i.sector===n.id&&this.matching(i)).forEach(i=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=i.name;b.addEventListener('click',()=>this.openProfile(i.id,b));li.append(b);list.append(li);});this.updateScroll();}}
 clearSector(){this.selectedSector=null;this.querySelector('[data-sector-selection]').hidden=true;this.updateScroll();}
-highlight(n){const linked=new Set(n?[n.id]:[]);this.edges.forEach(e=>{const active=!!n&&(e.a===n||e.b===n||(n.type==='leaf'&&e.a.id===n.sector&&e.b.type==='center'));e.element.classList.toggle('active',active);e.element.classList.toggle('dimmed',!!n&&!active);if(active){linked.add(e.a.id);linked.add(e.b.id);}});this.nodes.forEach(x=>{x.element.classList.toggle('active',linked.has(x.id));x.element.classList.toggle('dimmed',!!n&&!linked.has(x.id));});}
+highlight(n){this.highlighted=n;const linked=new Set(n?[n.id]:[]);this.edges.forEach(e=>{const active=!!n&&(e.a===n||e.b===n||(n.type==='leaf'&&e.a.id===n.sector&&e.b.type==='center'));e.element.classList.toggle('active',active);e.element.classList.toggle('dimmed',!!n&&!active);if(active){linked.add(e.a.id);linked.add(e.b.id);}});this.nodes.forEach(x=>{x.element.classList.toggle('active',linked.has(x.id));x.element.classList.toggle('dimmed',!!n&&!linked.has(x.id));});if(this.mode==='network')this.draw();}
 motionControl(){const b=this.querySelector('[data-network-motion]');b.textContent=this.paused?'Play motion':'Pause motion';b.setAttribute('aria-pressed',String(this.paused));}
 reset(){this.camera={x:0,y:0,k:1};this.nodes.forEach(n=>{n.x=n.hx;n.y=n.hy;n.vx=n.vy=0;n.pinned=false;});this.clearSector();this.highlight(null);this.draw();this.animate();}
 point(e){const pt=this.svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(this.svg.getScreenCTM().inverse());}
@@ -39,7 +39,24 @@ settleLabels(){
  for(const e of this.edges)e.length=Math.hypot(e.a.x-e.b.x,e.a.y-e.b.y);
 }
 step(now){const moving=this.nodes.filter(n=>n.visible&&n.type!=='center'&&!n.pinned&&n!==this.gesture?.node);for(const n of moving){const phase=this.nodes.indexOf(n)*1.71;n.vx+=(n.hx+Math.sin(now*.00035+phase)*3-n.x)*.007;n.vy+=(n.hy+Math.cos(now*.0003+phase)*3-n.y)*.007;}for(const e of this.edges){if(!e.a.visible||!e.b.visible)continue;const dx=e.b.x-e.a.x,dy=e.b.y-e.a.y,d=Math.hypot(dx,dy)||1,force=(d-e.length)*.0009;if(moving.includes(e.b)){e.b.vx-=dx/d*force;e.b.vy-=dy/d*force;}if(moving.includes(e.a)){e.a.vx+=dx/d*force;e.a.vy+=dy/d*force;}}for(let i=0;i<moving.length;i++)for(let j=i+1;j<moving.length;j++){const a=moving[i],b=moving[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;if(d<31){const f=(31-d)*.008;a.vx-=dx/d*f;a.vy-=dy/d*f;b.vx+=dx/d*f;b.vy+=dy/d*f;}}for(const n of moving){n.vx*=.83;n.vy*=.83;n.x+=n.vx;n.y+=n.vy;}this.draw();}
-draw(){const matrix=this.svg.getScreenCTM();const scale=matrix?.a||1;for(const n of this.nodes){const text=n.element.querySelector('text');if(text)text.setAttribute('font-size',String(Math.max(n.type==='sector'?18:14,(n.type==='sector'?15:12)/scale)));}this.world.setAttribute('transform',`translate(${this.camera.x} ${this.camera.y}) scale(${this.camera.k})`);for(const n of this.nodes)n.element.setAttribute('transform',`translate(${n.x.toFixed(2)} ${n.y.toFixed(2)})`);for(const e of this.edges){e.element.setAttribute('x1',e.a.x);e.element.setAttribute('y1',e.a.y);e.element.setAttribute('x2',e.b.x);e.element.setAttribute('y2',e.b.y);}}
+draw(){
+ const matrix=this.svg.getScreenCTM(),scale=matrix?.a||1,effectiveScale=scale*this.camera.k,compact=scale<.6;
+ const mobileY={research:-50,technology:-17,capital:40,music:48,philanthropy:40,defence:-17};
+ this.world.setAttribute('transform',`translate(${this.camera.x} ${this.camera.y}) scale(${this.camera.k})`);
+ for(const n of this.nodes){
+  n.element.setAttribute('transform',`translate(${n.x.toFixed(2)} ${n.y.toFixed(2)})`);
+  const text=n.element.querySelector('text');if(!text)continue;
+  text.setAttribute('font-size',String(Math.max(n.type==='sector'?18:14,(n.type==='sector'?(compact?14:15):12)/effectiveScale)));
+  text.setAttribute('y',String(compact&&n.type==='sector'?mobileY[n.id]:n.labelY));
+  text.style.display=compact&&n.type==='leaf'&&effectiveScale<.8&&!this.query&&this.highlighted!==n?'none':'';
+ }
+ // Prioritise selected and sector labels, then omit collisions in the narrow overview.
+ if(compact){const occupied=[],texts=this.nodes.filter(n=>n.visible&&n.type!=='center').sort((a,b)=>(a===this.highlighted?-1:b===this.highlighted?1:a.type==='sector'&&b.type!=='sector'?-1:b.type==='sector'&&a.type!=='sector'?1:0));
+  for(const n of texts){const text=n.element.querySelector('text');if(text.style.display==='none')continue;const r=text.getBBox(),box={x:n.x+r.x,y:n.y+r.y,w:r.width,h:r.height};const collides=occupied.some(b=>box.x<b.x+b.w+8/effectiveScale&&box.x+box.w>b.x-8/effectiveScale&&box.y<b.y+b.h+3/effectiveScale&&box.y+box.h>b.y-3/effectiveScale);if(collides&&n.type==='leaf'&&n!==this.highlighted&&!this.query)text.style.display='none';else occupied.push(box);}
+ }
+ this.querySelector('.network-instructions').textContent=compact?'Tap a field to explore · Pinch to zoom · Select an organisation':'Drag to explore · Scroll or pinch to zoom · Select an organisation';
+ for(const e of this.edges){e.element.setAttribute('x1',e.a.x);e.element.setAttribute('y1',e.a.y);e.element.setAttribute('x2',e.b.x);e.element.setAttribute('y2',e.b.y);}
+}
 animate(){cancelAnimationFrame(this.frame);this.frame=null;if(this.mode!=='network'||this.paused||document.hidden||this.dialog.open)return;const tick=t=>{this.step(t);this.frame=requestAnimationFrame(tick);};this.frame=requestAnimationFrame(tick);}
 }
 customElements.define('um-participation',Participation);
