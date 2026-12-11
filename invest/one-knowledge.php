@@ -23,8 +23,8 @@ function one_sources(): array {
  require_once __DIR__.'/room-fx.php';
  foreach($sections as $id=>$section){if(!room_can('section:'.str_pad((string)$id,2,'0',STR_PAD_LEFT)))continue;$id=str_pad((string)$id,2,'0',STR_PAD_LEFT);ob_start();room_section($id);$html=ob_get_clean();$add($section[0],'https://'.$host.'/invest/room.php?section='.$id,$html);}
  foreach($catalog as $id=>$item){
-  if(isset($item['file'])||!empty($item['pending'])||!room_can('document:'.$id)||!room_can('section:'.$item['section'])||in_array($id,['clinical','genomic'],true))continue;
-  ob_start();room_item($id);$html=ob_get_clean();$add($item['title'],'https://'.$host.'/invest/room.php?section='.$item['section'].'&item='.rawurlencode($id),$html);
+  if(isset($item['file'])||!empty($item['pending'])||!room_can_item($id)||in_array($id,['clinical','genomic'],true))continue;
+  ob_start();room_item($id);$html=ob_get_clean();$add($item['title'],'https://'.$host.'/invest/'.room_item_url($id),$html);
  }
  require_once $content.'/experience-icons.php';
  foreach(['participation'=>'Strategic participation','defence'=>'Universal Light / Defence'] as $feature=>$title){

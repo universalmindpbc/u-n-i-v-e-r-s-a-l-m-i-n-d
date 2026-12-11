@@ -105,6 +105,7 @@
   function show(index,{focus=false,edge='top',updateHash=true}={}){
    if(index<0||index>=panels.length||index===active)return;
    active=index;
+   if(chapters[index].classList.contains('horizon-moment'))chapters[index].dataset.horizonVisible='true';
    panels.forEach((panel,i)=>{panel.hidden=i!==index;buttons[i].setAttribute('aria-selected',String(i===index));buttons[i].tabIndex=i===index?0:-1;});
    panels[index].scrollTop=edge==='bottom'?panels[index].scrollHeight:0;
    if(updateHash){const url=new URL(location.href);url.hash=chapters[index].id;history.replaceState(history.state,'',url);}
@@ -130,6 +131,7 @@
    const horizontal=Math.abs(event.deltaX)>Math.abs(event.deltaY),delta=horizontal?event.deltaX:event.deltaY;
    if(!delta)return;
    const rail=horizontal&&event.target.closest('.journey-track');
+   if(horizontal && event.target.closest('.horizon-canvas'))return;
    if(rail&&rail.scrollWidth>rail.clientWidth+1){event.preventDefault();rail.scrollLeft+=delta;return;}
    const now=performance.now(),direction=Math.sign(delta),panel=panels[active];
    if(now-lastWheel>180||direction!==wheelDirection){gestureUsed=false;wheelSum=0;}
@@ -198,29 +200,9 @@
   update();disposers.push(()=>{abort.abort();observer.disconnect();resize.disconnect();cancelAnimationFrame(frame);control.remove();});
  }
 
- // Universal Light retains four chapters in one native scrolling document.
- function initNaturalLight(article,disposers){
-  const chapters=[...article.querySelectorAll(':scope > .light-chapter')];
-  const labels=['Technology','Distribution','Commercial model','Participation'];
-  const abort=new AbortController(),signal=abort.signal;
-  const nav=document.createElement('nav');nav.className='light-natural-nav';nav.setAttribute('aria-label','Universal Light chapters');
-  const links=chapters.map((chapter,i)=>{const a=document.createElement('a');a.href='#'+chapter.id;a.setAttribute('aria-label','0'+(i+1)+' / '+labels[i]);a.title=labels[i];a.innerHTML='<span aria-hidden="true"></span>';nav.append(a);return a;});
-  article.append(nav);
-  nav.addEventListener('click',event=>{const a=event.target.closest('a');if(!a)return;event.preventDefault();const url=new URL(location.href);url.hash=a.hash;history.replaceState(history.state,'',url);document.getElementById(a.hash.slice(1))?.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});},{signal});
-  const scrollToHash=()=>{const id=location.hash.slice(1),target=id&&document.getElementById(id);if(target&&article.contains(target))target.scrollIntoView({block:'start',behavior:'instant'});};
-  let frame=0;
-  const update=()=>{frame=0;let active=0;chapters.forEach((chapter,i)=>{if(chapter.getBoundingClientRect().top<innerHeight*.45)active=i;});links.forEach((link,i)=>{if(i===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});};
-  const schedule=()=>{if(!frame)frame=requestAnimationFrame(update);};
-  addEventListener('scroll',schedule,{passive:true,signal});addEventListener('resize',schedule,{signal});addEventListener('hashchange',scrollToHash,{signal});
-  const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.dataset.horizonVisible='true';observer.unobserve(entry.target);}});},{threshold:.15});
-  article.querySelectorAll('.horizon-moment').forEach(el=>observer.observe(el));
-  const first=requestAnimationFrame(()=>{scrollToHash();update();});
-  disposers.push(()=>{abort.abort();observer.disconnect();cancelAnimationFrame(frame);cancelAnimationFrame(first);nav.remove();});
- }
-
  function init(){const disposers=[];let chapterNavigation;
 
- const layout=main.querySelector(':scope > .index-heading')?'index':main.querySelector(':scope > .corporate-content')?'corporate':main.querySelector(':scope > .native-document[data-item=light]')?'light':main.querySelector(':scope > .section-05')?'financial':main.querySelector(':scope > .native-document')?'document':main.querySelector('[data-room-section]')?'section-'+main.querySelector('[data-room-section]').dataset.roomSection:'';
+ const layout=main.querySelector(':scope > .index-heading')?'index':main.querySelector(':scope > .corporate-content')?'corporate':main.querySelector(':scope > .native-document:is([data-item=light],[data-item=light-research])')?'light':main.querySelector(':scope > .section-05')?'financial':main.querySelector(':scope > .native-document')?'document':main.querySelector('[data-room-section]')?'section-'+main.querySelector('[data-room-section]').dataset.roomSection:'';
  document.body.dataset.roomLayout=layout;
  document.body.classList.toggle('room-refined',Boolean(layout));
  const journey=main.querySelector('[data-journey-tabs]');if(journey){const buttons=[...journey.querySelectorAll('[data-journey-tab]')],panels=[...journey.querySelectorAll('[data-journey-panel]')];const activate=b=>{buttons.forEach(c=>{const active=c===b;c.classList.toggle('is-active',active);c.setAttribute('aria-selected',String(active));c.tabIndex=active?0:-1;});panels.forEach(p=>{const active=p.dataset.journeyPanel===b.dataset.journeyTab;p.classList.toggle('is-active',active);p.hidden=!active;});b.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'nearest',inline:'center'});};tabs(buttons,activate);}
@@ -232,7 +214,13 @@
  section.dataset.recommendationState=reduced.matches?'complete':'ready';button.hidden=reduced.matches;[...section.querySelectorAll('.recommendation-connection')].at(-1)?.querySelector('.recommendation-arrow')?.addEventListener('animationend',finish);button.addEventListener('click',()=>{if(reduced.matches)return;section.dataset.recommendationState='ready';void section.offsetWidth;sync();});const observer=new IntersectionObserver(entries=>{visible=entries[0].intersectionRatio>=(innerWidth<=700?.05:.5);sync();},{threshold:[0,.05,.5]});observer.observe(section);reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);disposers.push(()=>{observer.disconnect();reduced.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);});}
  main.querySelectorAll('.supporting').forEach(section=>{if(section.querySelector('.room-support-disclosure'))return;const heading=section.querySelector(':scope > h2');if(!heading)return;const details=document.createElement('details');details.className='room-support-disclosure';const summary=document.createElement('summary'),title=document.createElement('span'),count=document.createElement('span');title.textContent=heading.textContent;count.textContent=section.querySelectorAll('.doc-row').length+' documents ';const arrow=document.createElement('span');arrow.className='disclosure-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';count.append(arrow);summary.append(title,count);heading.remove();details.append(summary,...section.childNodes);section.append(details);});
  const light=main.querySelector('.native-document[data-item="light"]');
- if(light)initNaturalLight(light,disposers);
+ if(light)chapterNavigation=initChapters(light,[...light.querySelectorAll(':scope > .light-chapter')],['Technology','Distribution','Commercial model','Participation'],'Universal Light chapters',disposers);
+ const research=main.querySelector('.native-document[data-item="light-research"]');
+ if(research){
+  const chapters=[...research.querySelectorAll(':scope > .light-chapter')];
+  const labels=chapters.map(chapter=>chapter.querySelector('h1,h2').textContent);
+  chapterNavigation=initChapters(research,chapters,labels,'Universal Light research',disposers);
+ }
  if(layout==='section-06'){
   const heading=main.querySelector(':scope > .room-heading'),traction=main.querySelector('.milestone-top'),research=main.querySelector('.research-tracks'),deployment=main.querySelector('.deployment');
   if(heading&&traction&&research&&deployment){
@@ -249,6 +237,9 @@
  }
  if(layout)initScrollControl(disposers,chapterNavigation);
  cleanup=()=>disposers.forEach(f=>f());
+ }
+ if(main.querySelector('[data-item="light"]') && ['#light-biomedical','#light-multimodal','#light-signal','#light-proposal'].includes(location.hash)){
+  location.replace('room.php?section=02&item=light-research'+location.hash);return;
  }
  init();
  document.querySelector('[data-room-email]')?.addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget,status=form.querySelector('[role=status]'),button=form.querySelector('button');if(!form.reportValidity()||button.disabled)return;button.disabled=true;status.textContent='Opening private access…';try{const t=await fetch('room.php?action=csrf',{credentials:'same-origin',cache:'no-store'});const token=await t.json();const r=await fetch('room.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'email',csrf:token.csrf,email:form.elements.email.value})});const data=await r.json();if(r.ok&&data.ok)location.replace('./#access?view=sign-in');else status.textContent=data.message||'Unable to continue. Please try again.';}catch{status.textContent='Unable to continue. Please try again.';}finally{button.disabled=false;}});

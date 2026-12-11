@@ -15,7 +15,8 @@ DirectoryIndex index.html
     Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
   </Files>
   <Files "experience.php">
-    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; media-src 'self' blob: https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; media-src 'self' blob: https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
+    Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Permissions-Policy "microphone=(self), camera=()"
   </Files>
   <FilesMatch "^(experience-art|room-science-art)\.php$">
