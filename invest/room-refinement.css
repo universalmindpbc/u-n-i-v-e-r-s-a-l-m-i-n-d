@@ -369,7 +369,7 @@
 body.light-deck { height: 100dvh; overflow: hidden; }
 .light-deck #room-main { height: calc(100dvh - var(--room-header-height)); min-height: 0; display: grid; grid-template-rows: 44px minmax(0,1fr) 26px; }
 .light-deck .room-back { position: relative; align-self: start; justify-self: start; }
-.light-deck .native-document[data-item="light"] { display: flex; flex-direction: column; min-height: 0; padding: 0; margin: 0; max-width: none; }
+.light-deck .room-chapter-deck { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 0; margin: 0; max-width: none; }
 .light-deck .light-chapter-viewport { flex: 1; min-height: 0; overflow: hidden; }
 .light-deck .light-chapter-panel { height: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #555 #080808; padding: 28px 0 48px; }
 .light-deck .light-chapter-panel[hidden] { display: none; }
@@ -541,4 +541,29 @@ body.light-deck { height: 100dvh; overflow: hidden; }
 .room-refined .impact-component .toc-stage { width: 100%; min-width: 1100px; height: auto; aspect-ratio: 16 / 9; }
 @media(max-width:900px) {
  .room-refined .impact-component { width: 100%; margin-inline: 0; }
+}
+
+/* A compact directory of the three requested governance resources. */
+.room-refined .governance-directory { max-width: 740px; margin: 0 auto; }
+.room-refined .governance-links { border-top: 1px solid #333; }
+.room-refined .governance-links a { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 0; min-height: 88px; border-bottom: 1px solid #333; text-decoration: none; }
+.room-refined .governance-links strong { display: block; font-size: 22px; line-height: 1.35; font-weight: 400; }
+.room-refined .governance-links small { display: block; color: #aaa; font-size: 13px; line-height: 1.5; margin-top: 7px; }
+.room-refined .governance-links a > span:last-child { font-size: 22px; }
+.room-refined .governance-links a:hover strong { color: #fff; }
+.room-refined .governance-directory > .qualification { margin: 28px 0 0; font-size: 12px; line-height: 1.6; }
+@media(max-width:600px) {
+ .room-refined .governance-links a { padding: 22px 0; }
+ .room-refined .governance-links strong { font-size: 20px; }
+}
+
+/* Three independent milestone chapters share the quiet right-hand navigation. */
+.room-refined.light-deck .milestone-introduction .room-heading { padding-top: 12px; margin-bottom: 44px; }
+.room-refined.light-deck .milestone-deck :is(.research-tracks,.deployment) { margin-top: 0; border-top: 0; padding-top: 12px; }
+.room-refined.light-deck .milestone-top { padding-top: 32px; padding-bottom: 0; }
+.room-refined.light-deck .milestone-top .scroll-cue { margin-top: 20px; }
+.room-refined.light-deck .room-footer { padding-top: 0; padding-bottom: 10px; font-size: 9px; line-height: 16px; }
+@media(max-width:700px) {
+ .room-refined.light-deck .milestone-deck :is(.milestone-top,.research-tracks,.deployment) { width: calc(100% - 72px); margin-left: 24px; margin-right: 48px; }
+ .room-refined.light-deck .milestone-introduction .room-heading { padding-left: 24px; padding-right: 48px; margin-bottom: 32px; }
 }
