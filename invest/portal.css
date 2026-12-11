@@ -40,7 +40,8 @@ html:fullscreen,html:-webkit-full-screen{width:100%;height:100%;background:#0505
 #room-ready .text-link{display:block;margin-top:14px}
 
 /* Preserve each approved composition and keep its navigation inside the viewport. */
-.portal-scroll-control { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); translate: -50% 0; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; border: 0; background: #080808; color: #b4b4b4; }
+.portal-scroll-navigation { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); translate: -50% 0; z-index: 3; display: flex; gap: 4px; }
+.portal-scroll-control { display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; border: 0; background: #080808; color: #b4b4b4; }
 .portal-scroll-control:hover { color: #fff; }
 .portal-scroll-control[data-direction="up"] svg { rotate: 180deg; }
 .has-scroll-navigation .global-discover { visibility: hidden; pointer-events: none; }

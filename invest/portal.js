@@ -383,41 +383,125 @@
     content.scrollTo({top, behavior:reducedMotion.matches ? 'instant' : 'smooth'});
   });
 
-  // The same small chevron stays inside the viewport on every public chapter.
-  const scrollControl = document.createElement('button');
-  scrollControl.type = 'button'; scrollControl.className = 'portal-scroll-control';
-  scrollControl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>';
-  experience.append(scrollControl); document.body.classList.add('has-scroll-navigation');
-  let scrollAction = () => {}, scrollFrame = 0;
+  // Read each chapter in either direction, then move to its neighbour.
+  const scrollNavigation = document.createElement('div');
+  scrollNavigation.className = 'portal-scroll-navigation';
+  scrollNavigation.setAttribute('role', 'group');
+  scrollNavigation.setAttribute('aria-label', 'Page navigation');
+  const scrollControls = [-1, 1].map(direction => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'portal-scroll-control';
+    button.dataset.direction = direction < 0 ? 'up' : 'down';
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>';
+    button.addEventListener('click', () => moveThroughPages(direction));
+    scrollNavigation.append(button);
+    return button;
+  });
+  experience.append(scrollNavigation); document.body.classList.add('has-scroll-navigation');
+  let scrollFrame = 0;
   const routeOrder = ['home', 'company', 'science', 'opportunity', 'access'];
+  const navigationBlocked = () => route === 'splash' ||
+    Boolean(document.querySelector('dialog[open]')) || masthead.classList.contains('menu-open');
+  const canRead = direction => direction < 0 ? content.scrollTop > 3 :
+    content.scrollTop + content.clientHeight < content.scrollHeight - 3;
+  const neighbour = direction => routeOrder[routeOrder.indexOf(route) + direction];
+  function changeChapter(direction) {
+    const next = neighbour(direction);
+    if (!next) return;
+    go('#' + next);
+    if (direction < 0) content.scrollTop = content.scrollHeight;
+    queueScrollControl();
+  }
+  function moveThroughPages(direction) {
+    if (navigationBlocked()) return;
+    if (canRead(direction)) content.scrollBy({top:direction * content.clientHeight * .75,
+      behavior:reducedMotion.matches ? 'instant' : 'smooth'});
+    else changeChapter(direction);
+    queueScrollControl();
+  }
   function updateScrollControl() {
     scrollFrame = 0;
-    const hidden = route === 'splash' || Boolean(document.querySelector('dialog[open]'));
-    if (scrollControl.hidden !== hidden) scrollControl.hidden = hidden;
-    const more = content.scrollTop + content.clientHeight < content.scrollHeight - 3;
-    let label, up = false;
-    const behavior = reducedMotion.matches ? 'instant' : 'smooth';
-    if (more) {
-      label = 'Scroll for more';
-      scrollAction = () => content.scrollBy({top:content.clientHeight * .75, behavior});
-    } else if (content.scrollTop > 3) {
-      label = 'Back to top'; up = true;
-      scrollAction = () => content.scrollTo({top:0, behavior});
-    } else {
-      const next = routeOrder[(routeOrder.indexOf(route) + 1) % routeOrder.length];
-      label = 'Next: ' + (pages.get(next)?.querySelector('h1')?.textContent || 'Home');
-      scrollAction = () => go('#' + next);
-    }
-    scrollControl.setAttribute('aria-label', label); scrollControl.title = label;
-    scrollControl.dataset.direction = up ? 'up' : 'down';
+    const hidden = navigationBlocked();
+    if (scrollNavigation.hidden !== hidden) scrollNavigation.hidden = hidden;
+    scrollControls.forEach((button, index) => {
+      const direction = index === 0 ? -1 : 1, next = neighbour(direction);
+      const reading = canRead(direction), unavailable = !reading && !next;
+      if (button.hidden !== unavailable) button.hidden = unavailable;
+      const label = reading ? (direction < 0 ? 'Scroll up' : 'Scroll for more') :
+        next === 'home' ? 'Back to the brand film' :
+        (direction < 0 ? 'Previous: ' : 'Next: ') + (pages.get(next)?.querySelector('h1')?.textContent || '');
+      button.setAttribute('aria-label', label); button.title = label;
+    });
   }
   function queueScrollControl() { if (!scrollFrame) scrollFrame = requestAnimationFrame(updateScrollControl); }
-  scrollControl.addEventListener('click', () => { scrollAction(); queueScrollControl(); });
+  const gestureControl = target => target.closest('input,textarea,select,button,a,summary,[role="slider"],[role="tab"],[role="button"],[contenteditable]');
+  function nestedReading(target, direction) {
+    for (let node = target; node && node !== content && node !== experience; node = node.parentElement) {
+      if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY)) continue;
+      if (direction < 0 ? node.scrollTop > 3 : node.scrollTop + node.clientHeight < node.scrollHeight - 3) return true;
+    }
+    return false;
+  }
+  // One wheel/trackpad gesture advances at most one chapter. A gesture that
+  // starts inside a long page finishes reading before a fresh gesture advances.
+  let lastWheel = 0, wheelDirection = 0, wheelDistance = 0, wheelUsed = false, wheelAtEdge = false;
+  experience.addEventListener('wheel', event => {
+    if (navigationBlocked() || event.ctrlKey || event.metaKey || event.target.closest('input,textarea,select,[role="slider"],[contenteditable]') ||
+        Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+    const direction = Math.sign(event.deltaY), now = performance.now();
+    if (!direction) return;
+    const distance = Math.abs(event.deltaY) * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? content.clientHeight : 1);
+    if (now - lastWheel > 220 || direction !== wheelDirection) {
+      wheelDistance = 0; wheelUsed = false; wheelAtEdge = !canRead(direction);
+    }
+    lastWheel = now; wheelDirection = direction;
+    if (nestedReading(event.target, direction)) { wheelAtEdge = false; return; }
+    event.preventDefault();
+    if (wheelUsed) return;
+    if (canRead(direction)) {
+      content.scrollTop += direction * distance;
+      wheelAtEdge = false;
+      return;
+    }
+    if (!wheelAtEdge) return;
+    wheelDistance += distance;
+    if (wheelDistance >= 56 && neighbour(direction)) {
+      wheelUsed = true;
+      changeChapter(direction);
+    }
+  }, {passive:false});
+  let touch = null;
+  experience.addEventListener('touchstart', event => {
+    if (navigationBlocked() || event.touches.length !== 1 || event.target.closest('input,textarea,select,[role="slider"],[contenteditable]')) { touch = null; return; }
+    const point = event.touches[0];
+    touch = {x:point.clientX, y:point.clientY, route, top:!canRead(-1), bottom:!canRead(1), target:event.target};
+  }, {passive:true});
+  experience.addEventListener('touchmove', event => {
+    if (!touch || event.touches.length !== 1) { touch = null; return; }
+    const point = event.touches[0], dy = touch.y - point.clientY, dx = touch.x - point.clientX;
+    if (Math.abs(dy) > 16 && Math.abs(dy) > Math.abs(dx) * 1.5 &&
+        (dy > 0 ? touch.bottom : touch.top) && !nestedReading(touch.target, Math.sign(dy)) && event.cancelable) event.preventDefault();
+  }, {passive:false});
+  experience.addEventListener('touchend', event => {
+    const start = touch; touch = null;
+    if (!start || navigationBlocked() || start.route !== route || event.changedTouches.length !== 1) return;
+    const point = event.changedTouches[0], dy = start.y - point.clientY, dx = start.x - point.clientX;
+    const direction = Math.sign(dy);
+    if (Math.abs(dy) > 64 && Math.abs(dy) > Math.abs(dx) * 1.5 &&
+        (direction > 0 ? start.bottom : start.top) && !nestedReading(start.target, direction)) changeChapter(direction);
+  }, {passive:true});
+  experience.addEventListener('touchcancel', () => { touch = null; }, {passive:true});
+  experience.addEventListener('keydown', event => {
+    if (navigationBlocked() || event.altKey || event.ctrlKey || event.metaKey || gestureControl(event.target)) return;
+    const direction = ['ArrowDown','PageDown'].includes(event.key) ? 1 : ['ArrowUp','PageUp'].includes(event.key) ? -1 : 0;
+    if (!direction || event.repeat) return;
+    event.preventDefault(); moveThroughPages(direction);
+  });
   content.addEventListener('scroll', queueScrollControl, {passive:true});
   document.addEventListener('toggle', queueScrollControl, true);
   addEventListener('resize', queueScrollControl);
   const scrollChanges = new MutationObserver(queueScrollControl);
-  scrollChanges.observe(experience, {subtree:true, attributes:true, attributeFilter:['hidden','open']});
+  scrollChanges.observe(experience, {subtree:true, attributes:true, attributeFilter:['hidden','open','class']});
   document.querySelectorAll('dialog').forEach(dialog => scrollChanges.observe(dialog, {attributes:true, attributeFilter:['open']}));
   const scrollSizes = new ResizeObserver(queueScrollControl);
   scrollSizes.observe(content); pages.forEach(page => scrollSizes.observe(page));
