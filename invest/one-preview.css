@@ -20,3 +20,12 @@
 .uo .uo-message[data-role=user]{background:color-mix(in srgb,var(--uo-accent) 7%,transparent);border-color:var(--uo-line)}
 .uo .uo-modes button[aria-pressed=true]{background:color-mix(in srgb,var(--uo-accent) 7%,transparent)}
 @media(max-width:600px){.uo .uo-panel{width:calc(var(--uo-space-width,100vw) - 28px)}.uo .uo-header{min-height:160px}.uo .one-colours{margin-right:-65px}.uo .uo-actions{flex-wrap:wrap}.uo .uo-log{min-height:70px}.uo .uo-compose textarea{height:55px}.uo .uo-actions button{min-height:36px}}
+
+/* Leave a clear space for the assistant beside the network controls. */
+.participation-network-active .network-utility { padding-inline-end:88px; }
+@media(max-width:520px) {
+ .participation-network-active .network-utility { padding-inline-end:0; }
+ .participation-network-active .network-controls { justify-content:center; }
+ .participation-network-active .network-explanation,
+ .participation-network-active .participation-disclosure { padding-inline:60px; }
+}
