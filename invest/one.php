@@ -5,21 +5,26 @@ if(isset($_GET['action'])){http_response_code(400);exit;}
 require __DIR__.'/room-auth.php';
 header('Content-Type: application/json; charset=UTF-8');
 function one_reply(array $value,int $code=200): void {http_response_code($code);echo json_encode($value,JSON_UNESCAPED_SLASHES|JSON_INVALID_UTF8_SUBSTITUTE);exit;}
+// The browser origin remains the investor host. The authenticated PHP service
+// uses the Informatics installation in the same Panthur environment.
+define('ONE_SERVICE_ORIGIN', $host==='staging.universalmind.tv' ? 'https://staging.universalmind.tv' : 'https://universalmind.tv');
+define('ONE_SERVICE_URL', $host==='staging.universalmind.tv' ? 'https://informatics-universal-one-staging.universalmind.workers.dev' : 'https://informatics-universal-one.universalmind.workers.dev');
 function one_model(string $operation,array $payload): array {
- global $host;
  $key=trim((string)(getenv('OPENAI_API_KEY')?:($_SERVER['OPENAI_API_KEY']??'')));
  $file=getenv('IAM_OPENAI_API_KEY_FILE');if($key===''&&is_string($file)&&is_readable($file))$key=trim((string)file_get_contents($file));
  $cfg=json_decode((string)@file_get_contents(__DIR__.'/.private/one-ai.json'),true);
- // The staging host already has the shared Universal Informatics model relay.
- // Reuse its server-only credential; production requires its own configuration.
- if(!is_array($cfg)&&$host==='staging.universalmind.tv')$cfg=json_decode((string)@file_get_contents(dirname(__DIR__).'/patent/.private/ai-config.json'),true);
+ // Share only the local relay credential. Never import another application's API key.
+ if(!is_array($cfg)&&$key===''){
+  $shared=json_decode((string)@file_get_contents(dirname(__DIR__).'/patent/.private/ai-config.json'),true);
+  $cfg=['relay_secret'=>$shared['relay_secret']??''];
+ }
  if($key==='')$key=(string)($cfg['api_key']??'');
  if($key!==''){$url='https://api.openai.com/v1/'.$operation;$raw=json_encode($payload,JSON_INVALID_UTF8_SUBSTITUTE);$headers=['Content-Type: application/json','Authorization: Bearer '.$key];}
  else{
   $secret=(string)($cfg['relay_secret']??'');if(strlen($secret)<32)throw new RuntimeException('Universal One is not connected on this environment.');
-  $url='https://informatics-universal-one'.($host==='staging.universalmind.tv'?'-staging':'').'.universalmind.workers.dev/patent/model';
+  $url=ONE_SERVICE_URL.'/patent/model';
   $raw=json_encode(['operation'=>$operation,'payload'=>$payload],JSON_INVALID_UTF8_SUBSTITUTE);$time=(string)time();
-  $headers=['Content-Type: application/json','Origin: https://'.$host,'X-Patent-Time: '.$time,'X-Patent-Signature: '.hash_hmac('sha256',$time.'.'.$raw,$secret)];
+  $headers=['Content-Type: application/json','Origin: '.ONE_SERVICE_ORIGIN,'X-Patent-Time: '.$time,'X-Patent-Signature: '.hash_hmac('sha256',$time.'.'.$raw,$secret)];
  }
  $c=curl_init($url);curl_setopt_array($c,[CURLOPT_POST=>true,CURLOPT_RETURNTRANSFER=>true,CURLOPT_CONNECTTIMEOUT=>15,CURLOPT_TIMEOUT=>100,CURLOPT_HTTPHEADER=>$headers,CURLOPT_POSTFIELDS=>$raw]);
  $raw=curl_exec($c);$code=curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);
@@ -47,8 +52,8 @@ try{
  require __DIR__.'/one-knowledge.php';
  if($route==='transcribe'||$route==='speech'){
   // Preserve the existing Informatics transcription and read-aloud services.
-  $url='https://informatics-universal-one'.($host==='staging.universalmind.tv'?'-staging':'').'.universalmind.workers.dev/'.$route;
-  $headers=['Origin: https://'.$host];
+  $url=ONE_SERVICE_URL.'/'.$route;
+  $headers=['Origin: '.ONE_SERVICE_ORIGIN];
   if($route==='transcribe'){
    $upload=$_FILES['file']??null;if(!is_array($upload)||$upload['error']!==UPLOAD_ERR_OK||!is_uploaded_file($upload['tmp_name'])||$upload['size']<1||$upload['size']>12000000)one_reply(['error'=>'Record a question first.'],400);
    $type=(new finfo(FILEINFO_MIME_TYPE))->file($upload['tmp_name']);if(!in_array($type,['audio/webm','video/webm','audio/mp4','video/mp4','audio/ogg','application/ogg'],true))one_reply(['error'=>'Unsupported recording format.'],415);
