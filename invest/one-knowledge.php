@@ -7,12 +7,13 @@ function one_text(string $html): string {
  return trim(preg_replace('/[ \t]+/u',' ',html_entity_decode(strip_tags($html),ENT_QUOTES|ENT_HTML5,'UTF-8')));
 }
 function one_sources(): array {
- global $record,$host,$catalog,$sections;
+ global $record,$host,$cookiePath,$catalog,$sections;
+ $base='https://'.$host.$cookiePath;
  $sources=[];
  $add=static function(string $title,string $url,string $html)use(&$sources){$text=one_text($html);if($text!=='')$sources[]=['title'=>$title,'url'=>$url,'text'=>$text];};
  $public=(string)file_get_contents(__DIR__.'/index.html');
- foreach(['company'=>'The Company','science'=>'The Science','opportunity'=>'The Opportunity'] as $id=>$title){
-  if(preg_match('/<section\b[^>]*id="'.$id.'"[^>]*>(.*?)<\/section>/s',$public,$match))$add($title,'https://'.$host.'/invest/#'.$id,$match[1]);
+ foreach(['home'=>'Invest in human potential','access'=>'Investor Access','company'=>'The Company','science'=>'The Science','opportunity'=>'The Opportunity'] as $id=>$title){
+  if(preg_match('/<section\b[^>]*id="'.$id.'"[^>]*>(.*?)<\/section>/s',$public,$match))$add($title,$base.'#'.$id,$match[1]);
  }
  if($record===null)return $sources;
  define('UM_ROOM_AUTHENTICATED',true);
@@ -21,15 +22,15 @@ function one_sources(): array {
  $content=__DIR__.'/.private/releases/'.$commit.'/content';
  foreach(['room-catalog','room-content','room-graphics','room-components','room-methodology','room-items'] as $file)require_once $content.'/'.$file.'.php';
  require_once __DIR__.'/room-fx.php';
- foreach($sections as $id=>$section){if(!room_can('section:'.str_pad((string)$id,2,'0',STR_PAD_LEFT)))continue;$id=str_pad((string)$id,2,'0',STR_PAD_LEFT);ob_start();room_section($id);$html=ob_get_clean();$add($section[0],'https://'.$host.'/invest/room.php?section='.$id,$html);}
+ foreach($sections as $id=>$section){if(!room_can('section:'.str_pad((string)$id,2,'0',STR_PAD_LEFT)))continue;$id=str_pad((string)$id,2,'0',STR_PAD_LEFT);ob_start();room_section($id);$html=ob_get_clean();$add($section[0],$base.'room.php?section='.$id,$html);}
  foreach($catalog as $id=>$item){
   if(isset($item['file'])||!empty($item['pending'])||!room_can_item($id)||in_array($id,['clinical','genomic'],true))continue;
-  ob_start();room_item($id);$html=ob_get_clean();$add($item['title'],'https://'.$host.'/invest/'.room_item_url($id),$html);
+  ob_start();room_item($id);$html=ob_get_clean();$add($item['title'],$base.room_item_url($id),$html);
  }
  require_once $content.'/experience-icons.php';
  foreach(['participation'=>'Strategic participation','defence'=>'Universal Light / Defence'] as $feature=>$title){
   if(!room_can('feature:'.$feature))continue;
-  ob_start();require $content.'/experience-'.$feature.'.php';$html=ob_get_clean();$add($title,'https://'.$host.'/invest/experience.php?view='.$feature,$html);
+  ob_start();require $content.'/experience-'.$feature.'.php';$html=ob_get_clean();$add($title,$base.'experience.php?view='.$feature,$html);
  }
  return $sources;
 }

@@ -4,7 +4,10 @@ DirectoryIndex index.html
   Header always set X-Robots-Tag "noindex, nofollow, noarchive"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "same-origin"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; media-src 'self' blob: https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; media-src 'self' blob: https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+  <FilesMatch "^(index\.html|room\.php)$">
+    Header always set Permissions-Policy "microphone=(self), camera=()"
+  </FilesMatch>
   <FilesMatch "\.(html|php)$">
     Header always set Cache-Control "no-store, max-age=0"
   </FilesMatch>
@@ -12,7 +15,7 @@ DirectoryIndex index.html
     Header always set Cache-Control "private, no-store, max-age=0"
     Header always set Referrer-Policy "same-origin"
     Header always set X-Frame-Options "SAMEORIGIN"
-    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com; media-src 'self' blob:; frame-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
   </Files>
   <Files "experience.php">
     Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; media-src 'self' blob: https://customer-1vpwglz3v6fiyaas.cloudflarestream.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"

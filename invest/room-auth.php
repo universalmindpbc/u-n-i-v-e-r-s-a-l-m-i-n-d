@@ -109,6 +109,6 @@ if ($method === 'POST' && !defined('UM_ROOM_SERVICE')) {
 $record = active_invite($invites, is_string($_SESSION['invite'] ?? null) ? $_SESSION['invite'] : '');
 if (!is_int($_SESSION['expires'] ?? null) || $_SESSION['expires'] <= time() || ($_SESSION['last_seen'] ?? 0) < time() - 1200) $record = null;
 if ($record === null) unset($_SESSION['invite'], $_SESSION['expires'], $_SESSION['last_seen']);
-else $_SESSION['last_seen'] = time();
+elseif (!(defined('UM_ROOM_SERVICE') && ($_GET['route'] ?? '') === 'status')) $_SESSION['last_seen'] = time();
 if ($method === 'GET' && $action === 'session') room_json(['authenticated' => $record !== null]);
 function room_can(string $permission): bool { global $record; return $record !== null && in_array($permission, is_array($record['permissions'] ?? null) ? $record['permissions'] : [], true); }

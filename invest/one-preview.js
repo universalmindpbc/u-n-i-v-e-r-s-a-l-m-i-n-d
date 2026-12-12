@@ -1,36 +1,58 @@
 'use strict';
-// Adapter only: the widget, WebRTC engine and real microphone analyser are
-// the unchanged Universal Informatics modules in one-software/.
 (() => {
  const colours=['blue','charcoal','green'],names={blue:'Blue',charcoal:'Charcoal',green:'Military green'};
- const query=new URLSearchParams(location.search),view=query.get('view')||'defence';
+ const query=new URLSearchParams(location.search);
+ const page=location.pathname.split('/').pop();
+ const view=page==='experience.php' && ['participation','defence'].includes(document.body.dataset.experience)
+  ? document.body.dataset.experience : page==='room.php'?'room':'portal';
  let saved;try{saved=localStorage.getItem('universal-one-colour');}catch{}
- let colour=colours.includes(saved)?saved:colours.includes(query.get('one'))?query.get('one'):colours.includes(document.documentElement.dataset.oneDefaultColour)?document.documentElement.dataset.oneDefaultColour:'green';
- let identity=null,root=null,blocked=false;
- const endpoint=route=>`one.php?route=${encodeURIComponent(route)}&view=${encodeURIComponent(view)}`;
+ let colour=colours.includes(saved)?saved:colours.includes(query.get('one'))?query.get('one'):'green';
+ let identity=null,root=null,caption=null,generation=0,pending=null;
+ const signalKey='investor-access-change';
+ const endpoint=route=>'one.php?route='+encodeURIComponent(route)+'&view='+encodeURIComponent(view);
+ const changed=()=>new DOMException('Access changed. Please ask again.','AbortError');
+ function showScope(){
+  if(caption)caption.textContent=identity?.visibility==='private'?'AI assistant · Uses the information shared with your invitation.':
+    identity?.visibility==='public'?'AI assistant · Public information only.':'Checking access…';
+ }
  function clearAccess(){
-  blocked=true;window.UniversalOneResearch?.close();
-  if(window.UniversalOneConversation)window.UniversalOneConversation.length=0;
-  root?.querySelector('.uo-log')?.replaceChildren();
-  if(root?.querySelector('textarea'))root.querySelector('textarea').value='';
-  if(root){root.querySelectorAll('.uo-status,.uo-dock-status').forEach(el=>el.textContent='Access changed. Refresh this page to continue.');root.querySelectorAll('button,textarea').forEach(el=>el.disabled=true);}
+  generation++;pending=null;identity=null;
+  window.UniversalOneResearch?.resetAccess();showScope();
  }
- async function access(signal){
-  const response=await fetch(endpoint('status'),{credentials:'same-origin',cache:'no-store',signal});
-  if(!response.ok){clearAccess();throw Error('Refresh this page and sign in again.');}
-  const next=await response.json();
-  if(identity&&identity.scope!==next.scope){clearAccess();throw Error('Access changed. Refresh this page to continue.');}
-  identity=next;return next;
+ function access(){
+  if(pending)return pending;
+  const revision=generation;
+  const request=(async()=>{
+   await window.investorSessionReady;
+   const response=await fetch(endpoint('status'),{credentials:'same-origin',cache:'no-store'});
+   if(!response.ok)throw Error('Unable to confirm access. Please retry.');
+   const next=await response.json();
+   if(revision!==generation)throw changed();
+   if(!['private','public'].includes(next.visibility)||!next.scope||!next.csrf)throw Error('Unable to confirm access.');
+   if(identity&&identity.scope!==next.scope)clearAccess();
+   identity=next;showScope();return next;
+  })().catch(error=>{if(revision===generation)clearAccess();throw error;});
+  pending=request;request.finally(()=>{if(pending===request)pending=null;}).catch(()=>{});
+  return request;
  }
+ function refresh(){access().catch(()=>{});}
+ function invalidate(){clearAccess();refresh();}
+ window.addEventListener('investor:access-changed',()=>{
+  try{localStorage.setItem(signalKey,crypto.randomUUID());}catch{}
+  invalidate();
+ });
+ window.addEventListener('storage',event=>{if(event.key===signalKey)invalidate();});
  window.UniversalOneTransport=async(path,body,signal)=>{
-  if(blocked)throw Error('Refresh this page to continue.');
   if(!['/research','/voice-session','/transcribe','/speech'].includes(path))throw Error('This assistant operation is unavailable.');
-  const session=await access(signal),form=body instanceof FormData;
+  const revision=generation,session=await access(),form=body instanceof FormData;
+  if(generation!==revision||signal?.aborted)throw changed();
   const headers={'X-One-CSRF':session.csrf,'X-One-Scope':session.scope};
   if(!form)headers['Content-Type']='application/json';
   const payload=form?body:path==='/research'?{question:body.question,history:body.history}:body;
   const response=await fetch(endpoint(path.slice(1)),{method:'POST',credentials:'same-origin',cache:'no-store',headers,body:form?payload:JSON.stringify(payload),signal});
-  if([401,403,409].includes(response.status))clearAccess();
+  if([401,403,409].includes(response.status)){invalidate();throw changed();}
+  const verified=await access();
+  if(revision!==generation||session.scope!==verified.scope||signal?.aborted)throw changed();
   return response;
  };
  document.addEventListener('DOMContentLoaded',()=>{
@@ -50,10 +72,12 @@
   root.querySelector('.uo-header').append(field);
   function setColour(value,persist){colour=value;root.dataset.colour=value;field.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.colour===value)));if(persist)try{localStorage.setItem('universal-one-colour',value);}catch{}}
   setColour(colour,false);
-  const caption=document.createElement('p');caption.className='one-access';caption.textContent='AI assistant · Uses the information shared with your invitation.';root.querySelector('.uo-compose').append(caption);
-  access().then(s=>{caption.textContent=s.visibility==='private'?'AI assistant · Uses the information shared with your invitation.':'AI assistant · Public information only.';}).catch(()=>{});
-  const timer=setInterval(()=>{if(!blocked&&(root.dataset.mode==='voice'||!root.querySelector('.uo-panel').hidden))access().catch(()=>clearAccess());},15000);
-  window.addEventListener('pagehide',()=>{clearInterval(timer);window.UniversalOneResearch?.stop();});
-  window.addEventListener('pageshow',event=>{if(event.persisted)access().catch(()=>clearAccess());});
+  caption=document.createElement('p');caption.className='one-access';root.querySelector('.uo-compose').append(caption);showScope();refresh();
+  const check=()=>{if(!document.hidden&&(root.dataset.mode==='voice'||!root.querySelector('.uo-panel').hidden))refresh();};
+  setInterval(check,15000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+  window.addEventListener('focus',refresh);
+  window.addEventListener('pagehide',clearAccess);
+  window.addEventListener('pageshow',event=>{if(event.persisted)invalidate();});
  });
 })();

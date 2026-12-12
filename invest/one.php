@@ -30,7 +30,8 @@ function one_model(string $operation,array $payload): array {
 try{
  $route=is_string($_GET['route']??null)?$_GET['route']:'';$view=is_string($_GET['view']??null)?$_GET['view']:'';
  if(!in_array($route,['status','research','voice-session','transcribe','speech'],true))one_reply(['error'=>'Unknown operation.'],404);
- if($record!==null&&(!in_array($view,['defence','participation'],true)||!room_can('feature:'.$view)))one_reply(['error'=>'This experience is not shared with your invitation.'],403);
+ if(!in_array($view,['portal','room','defence','participation'],true))one_reply(['error'=>'Unknown page.'],400);
+ if($record!==null&&in_array($view,['defence','participation'],true)&&!room_can('feature:'.$view))one_reply(['error'=>'This experience is not shared with your invitation.'],403);
  $private=$record!==null;
  $scope=hash_hmac('sha256',json_encode([$private?$_SESSION['invite']:'public',$private?($record['permissions']??[]):[],$private?($_SESSION['expires']??0):0]),$_SESSION['csrf']);
  if($route==='status'&&$method==='GET')one_reply(['scope'=>$scope,'csrf'=>$_SESSION['csrf'],'visibility'=>$private?'private':'public']);

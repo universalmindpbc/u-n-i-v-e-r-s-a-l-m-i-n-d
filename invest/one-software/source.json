@@ -1,11 +1,12 @@
 {
   "sourceCommit": "a562ca080db99377b362cc7173538a62e6c906a9",
-  "purpose": "Exact Universal Informatics software reused by the investor portal. Integration and palette changes live outside these files.",
+  "purpose": "Universal Informatics assistant, with a portal-specific permission reset and server-only transport in universal-one.js.",
   "files": [
     {
       "file": "universal-one.js",
       "source": "Informatics/universal-one.js",
-      "sha256": "0f83cccc5b443783928a4fe505d871af7fffa3ffce350d07c4510a163f2cdf53"
+      "sha256": "235d3dca8e094318ecd1f69cc0411d971c3782fda67fc3275c98b5afa855907f",
+      "upstreamSha256": "0f83cccc5b443783928a4fe505d871af7fffa3ffce350d07c4510a163f2cdf53"
     },
     {
       "file": "universal-one-live.js",

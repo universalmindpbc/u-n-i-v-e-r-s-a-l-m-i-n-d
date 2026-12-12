@@ -292,7 +292,9 @@
   const privateFrame = document.querySelector('#private-room-frame');
   let roomAuthenticated = false, roomOpener = null, roomFullscreenElement = null;
   function setRoomAccess(active) {
+    const changed = active !== roomAuthenticated;
     roomAuthenticated = active;
+    if (changed) window.dispatchEvent(new Event('investor:access-changed'));
     emailForm.hidden = active;
     roomReady.hidden = !active;
   }
@@ -370,7 +372,7 @@
     } catch (error) { status.textContent = error.message; }
     finally { button.disabled = false; emailForm.removeAttribute('aria-busy'); }
   });
-  const roomSessionReady = fetch('room.php?action=session', {credentials:'same-origin', cache:'no-store'})
+  const roomSessionReady = window.investorSessionReady = fetch('room.php?action=session', {credentials:'same-origin', cache:'no-store'})
     .then(response => response.ok ? response.json() : null)
     .then(session => { if (session?.authenticated && !emailForm.hasAttribute('aria-busy')) setRoomAccess(true); })
     .catch(() => {});
