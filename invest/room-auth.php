@@ -77,8 +77,16 @@ if ($method === 'POST' && !defined('UM_ROOM_SERVICE')) {
     $action = is_string($input['action'] ?? null) ? $input['action'] : 'invitation';
     if ($action === 'logout') {
         room_audit('sign-out', (string)($_SESSION['invite'] ?? ''));
-        $_SESSION = []; session_destroy();
-        setcookie(session_name(), '', ['expires' => time() - 3600, 'path' => $cookiePath, 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']);
+        // End the private session and establish one anonymous session before
+        // other tabs refresh. Concurrent status requests then share one scope.
+        $_SESSION = [];
+        if (session_regenerate_id(true)) {
+            $_SESSION['csrf'] = bin2hex(random_bytes(32));
+            session_write_close();
+        } else {
+            session_destroy();
+            setcookie(session_name(), '', ['expires' => time() - 3600, 'path' => $cookiePath, 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']);
+        }
         if ($jsonRequest) room_json(['ok' => true]);
         header('Location: ./#access?view=sign-in', true, 303); exit;
     }
