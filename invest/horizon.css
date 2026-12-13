@@ -59,6 +59,9 @@
 .room-chapter-deck .horizon-moment { margin-block:0; }
 .horizon-moment .horizon-funding { margin-top:32px; }
 .section-02 .pillar-link:has(a + a) { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+.section-02 .pillar-link a[data-document="research-full"] { max-width:100%; flex-wrap:wrap; column-gap:12px; }
+.section-02 .pillar-link a[data-document="research-full"] small { color:#969696; font-size:12px; white-space:nowrap; }
+.section-02 .pillar-link + .micro:empty { display:none; }
 
 .horizon-download { display:inline-flex; align-items:center; gap:.4em; min-height:44px; color:#eee; text-decoration:underline; text-underline-offset:4px; }
 .horizon-file-info { display:inline-block; margin-inline-start:.75em; }
