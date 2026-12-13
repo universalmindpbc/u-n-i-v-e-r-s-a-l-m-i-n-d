@@ -62,12 +62,14 @@
 .section-02 .pillar-link a[data-document="research-full"] { max-width:100%; flex-wrap:wrap; column-gap:12px; }
 .section-02 .pillar-link a[data-document="research-full"] small { color:#969696; font-size:12px; white-space:nowrap; }
 .section-02 .pillar-link + .micro:empty { display:none; }
+/* Each viewBox shows one crop of a shared illustration. Keep adjacent panels out of the crop. */
+.room-refined .section-02 .pillar-graphic { width:auto; max-width:100%; margin-inline:auto; aspect-ratio:480 / 220; }
 /* Leave room above the fixed footer for the briefing on phones. */
 @media (max-width:600px) {
   .room-refined[data-room-layout="section-02"] .room-heading { padding-top:50px; margin-bottom:24px; }
   .room-refined[data-room-layout="section-02"] .room-heading h1 { margin-top:12px; }
   .room-refined .section-02 .pillars { padding-top:12px; }
-  .room-refined .section-02 .pillar-graphic { width:auto; max-width:100%; margin-inline:auto; aspect-ratio:480 / 220; height:clamp(64px, 40svh - 224px, 124px); }
+  .room-refined .section-02 .pillar-graphic { height:clamp(64px, 40svh - 224px, 124px); }
   .room-refined .section-02 .pillar .eyebrow { margin-top:12px; }
   .room-refined .section-02 .pillar h2 { margin-block:8px; }
   .room-refined .section-02 .pillar-link { padding-top:8px; margin-top:14px; gap:0; }
