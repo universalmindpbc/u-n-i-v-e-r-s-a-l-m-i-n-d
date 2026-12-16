@@ -8,7 +8,7 @@ preview_urls = false
 
 [vars]
 ALLOWED_ORIGIN = "https://universalmind.tv"
-RESEARCH_MODEL = "gpt-6-astra"
+RESEARCH_MODEL = "gpt-6.3-astra"
 DATASET_VERSION = "research-20261026-daytab-v1"
 CONNECTORS_ENABLED = "true"
 QUANTUM_PLANNING_ENABLED = "true"
