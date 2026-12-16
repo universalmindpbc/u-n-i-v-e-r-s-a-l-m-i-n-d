@@ -6,9 +6,14 @@ compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 preview_urls = false
 
+[[rules]]
+type = "Text"
+globs = ["**/*.txt"]
+fallthrough = true
+
 [vars]
 ALLOWED_ORIGIN = "https://staging.universalmind.tv"
-RESEARCH_MODEL = "gpt-6-astra"
+RESEARCH_MODEL = "gpt-6.3-astra"
 RESEARCH_REASONING_EFFORT = "max"
 DATASET_VERSION = "research-20261026-daytab-v1"
 CONNECTORS_ENABLED = "true"

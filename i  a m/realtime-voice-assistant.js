@@ -477,6 +477,11 @@
       if (!sdpResponse.ok || !answerSdp) throw new Error("OpenAI did not complete the live voice connection.");
       await peerConnection.setRemoteDescription({ type: "answer", sdp: answerSdp });
       await dataChannelReady;
+      // Keep speech, turn detection and the existing voice. Send the question to the portal guide.
+      sendRealtimeEvent({type:'session.update',session:{type:'realtime',tools:[{
+        type:'function',name:'ask_portal',description:'Ask Universal One for a self-contained version of the visitor’s question, preserving relevant follow-up context without personal details.',
+        parameters:{type:'object',properties:{question:{type:'string'}},required:['question'],additionalProperties:false}
+      }],tool_choice:'required'}});
 
       active = true;
       starting = false;
@@ -500,6 +505,7 @@
         sendRealtimeEvent({
           type: "response.create",
           response: {
+            tool_choice: "none",
             instructions: "Welcome the visitor in one short, natural sentence, introduce yourself as Universal One, then ask what they would like to chat about.",
           },
         });
@@ -531,6 +537,33 @@
     return true;
   }
 
+  let pendingGuide;
+  async function speakPortalAnswer(call) {
+    const channel=dataChannel;
+    pendingGuide?.abort();
+    const controller=new AbortController();
+    pendingGuide=controller;
+    let answer;
+    try {
+      const {question}=JSON.parse(call.arguments);
+      const host=location.hostname==='staging.universalmind.tv'?'informatics-universal-one-staging':'informatics-universal-one';
+      const reply=await fetch('https://'+host+'.universalmind.workers.dev/iam-question',{
+        method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({question,page:document.title,title:document.querySelector('[data-now-playing-title]')?.textContent||''}),
+        signal:AbortSignal.any([controller.signal,AbortSignal.timeout(65000)])
+      });
+      if(!reply.ok)throw Error();
+      answer=(await reply.json()).answer;
+      if(!answer)throw Error();
+    } catch {
+      answer='I can’t reach the guide right now. Please try again shortly.';
+    }
+    if(channel!==dataChannel||controller.signal.aborted)return;
+    pendingGuide=null;
+    sendRealtimeEvent({type:'conversation.item.create',item:{type:'function_call_output',call_id:call.call_id,output:JSON.stringify({answer})}});
+    sendRealtimeEvent({type:'response.create',response:{tool_choice:'none',instructions:'Read the answer from ask_portal faithfully, without adding any claims. Maintain the existing voice and wellbeing safeguards.'}});
+  }
+
   function handleRealtimeEvent(message) {
     let event;
     try {
@@ -545,6 +578,7 @@
         if (active && !muted && !startupInputGate && !assistantOutputGate) setState("listening", "I'm listening");
         break;
       case "input_audio_buffer.speech_started":
+        pendingGuide?.abort();
         if (startupInputGate || assistantOutputGate) break;
         root.dataset.pose = "listen";
         setState("listening", "I'm listening");
@@ -599,6 +633,14 @@
         break;
       }
       case "response.done":
+        {
+        const call=event.response?.output?.find(item=>item.type==='function_call'&&item.name==='ask_portal');
+        if(call && event.response.status==='completed'){
+          setState('thinking','Thinking…');
+          void speakPortalAnswer(call);
+          break;
+        }
+        }
         {
           const completedTranscript = transcriptFromRealtimePayload(event.response);
           if (completedTranscript && completedTranscript !== lastAssistantTranscript.trim()) {
@@ -929,6 +971,7 @@
     permissionRecovery.cancelActivation(microphoneFullscreenRecovery);
     microphoneFullscreenRecovery = null;
     voiceRecoveryPresenter.hide();
+    pendingGuide?.abort(); pendingGuide=null;
     try { dataChannel?.close(); } catch {}
     dataChannel = null;
     try { peerConnection?.close(); } catch {}

@@ -1,7 +1,7 @@
 // Optional staging QA ceiling; no access or quota privilege. Normal requests unchanged.
-// Standard short-context prices verified 2 November 2026:
-// https://developers.openai.com/api/docs/models/gpt-6-astra
-// Use $12.50/M (cache-write rate) for every input token and $50/M output.
+// Conservative short-context ceilings retained on 17 December 2026:
+// https://developers.openai.com/api/docs/models/gpt-6.3-astra
+// The existing $12.50/M input and $50/M output ceilings exceed the standard rates.
 const knownInputs=new WeakMap(),pendingInputs=new WeakMap();
 const bytes=value=>new TextEncoder().encode(JSON.stringify(value)).length;
 export function qaSpendLedger(limit){
@@ -9,7 +9,7 @@ export function qaSpendLedger(limit){
 }
 export function reserveQACall(ledger,path,body){
  if(!ledger)return null;
- if(!['/responses','/embeddings'].includes(path)||path==='/responses'&&body.model!=='gpt-6-astra')throw Object.assign(new Error('This model operation is outside the bounded QA test.'),{status:422,publicMessage:true});
+ if(!['/responses','/embeddings'].includes(path)||path==='/responses'&&body.model!=='gpt-6.3-astra')throw Object.assign(new Error('This model operation is outside the bounded QA test.'),{status:422,publicMessage:true});
  let inputUpper=bytes(body)+8192,boundMethod='UTF-8 bytes plus framing';
  const previous=knownInputs.get(ledger);
  // Reuse only provider-reported input usage for an unchanged, exact input prefix.

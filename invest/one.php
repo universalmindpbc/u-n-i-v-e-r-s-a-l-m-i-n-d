@@ -72,9 +72,9 @@ try{
  $history=[];foreach(array_slice(is_array($body['history']??null)?$body['history']:[],-8) as $m)if(is_array($m)&&in_array($m['role']??null,['user','assistant'],true)&&is_string($m['content']??null))$history[]=['role'=>$m['role'],'content'=>substr($m['content'],0,3000)];
  $question=trim($body['question']);$sources=one_retrieve($question,$history);
  $input=$history;$input[]=['role'=>'user','content'=>json_encode(['question'=>$question,'permitted_sources'=>$sources],JSON_INVALID_UTF8_SUBSTITUTE)];
- $result=one_model('responses',['model'=>'gpt-6-astra','instructions'=>one_instructions($private),'input'=>$input,'tools'=>[],'store'=>false,'max_output_tokens'=>1800,'reasoning'=>['effort'=>'low']]);
+ $result=one_model('responses',['model'=>'gpt-6.3-astra','instructions'=>one_instructions($private),'input'=>$input,'tools'=>[],'store'=>false,'max_output_tokens'=>2600,'reasoning'=>['effort'=>'medium']]);
  $answer='';foreach($result['output']??[] as $o)foreach($o['content']??[] as $c)if(($c['type']??'')==='output_text')$answer.=$c['text']."\n";
  if(trim($answer)===''||($result['status']??'')==='incomplete')throw new RuntimeException('No complete answer was returned. Please retry with a shorter question.');
  preg_match_all('/\bS\d+\b/',$answer,$refs);$available=array_column($sources,null,'label');$cited=[];foreach(array_unique($refs[0]) as $ref)if(isset($available[$ref]))$cited[]=$available[$ref];else throw new RuntimeException('A source reference failed validation. Please retry.');
- one_reply(['answer'=>trim($answer),'sources'=>$cited,'model'=>'gpt-6-astra','version'=>'investor-permission-scope-v1','visibility'=>$private?'private':'public','usage'=>['totalTokens'=>$result['usage']['total_tokens']??0]]);
+ one_reply(['answer'=>trim($answer),'sources'=>$cited,'model'=>'gpt-6.3-astra','version'=>'investor-permission-scope-v1','visibility'=>$private?'private':'public','usage'=>['totalTokens'=>$result['usage']['total_tokens']??0]]);
 }catch(Throwable $error){while(ob_get_level())ob_end_clean();one_reply(['error'=>$error instanceof RuntimeException?$error->getMessage():'Universal One is temporarily unavailable. Please retry.'],503);}
