@@ -6,6 +6,13 @@ $unlock = ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && isset($_POST['matrix_
 if ($unlock || defined('UM_MATRIX_API')) define('UM_ROOM_SERVICE', true);
 require dirname(__DIR__).'/room-auth.php';
 
+// During a rolling upload the previous portal helper may still be active.
+if (!function_exists('room_matrix_credentials')) {
+    if (defined('UM_MATRIX_API')) room_json(['message'=>'Please refresh in a moment.'], 503);
+    http_response_code(503);
+    header('Retry-After: 30');
+    exit('Matrix is updating. Please refresh in a moment.');
+}
 $credentials = room_matrix_credentials();
 $allowed = $credentials !== null;
 function matrix_csrf(string $csrf): void {

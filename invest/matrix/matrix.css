@@ -315,3 +315,7 @@
 #um-matrix-studio .request-link { display:flex; justify-content:space-between; border-block:1px solid var(--line); padding:14px 0; color:var(--accent); }
 #um-matrix-studio .matrix-request a:hover { text-decoration:underline; text-underline-offset:4px; }
 #um-matrix-studio .matrix-request .back { justify-self:start; font-size:13px; }
+#um-matrix-studio .matrix-identity { display:grid; justify-items:start; gap:2px; margin-bottom:24px; font-size:14px; color:var(--dim); }
+#um-matrix-studio .matrix-identity bdi { color:var(--ink); overflow-wrap:anywhere; }
+#um-matrix-studio .matrix-identity button { min-height:34px; color:var(--accent); cursor:pointer; }
+#um-matrix-studio .matrix-identity button:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:4px; }

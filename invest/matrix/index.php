@@ -12,7 +12,7 @@ require __DIR__.'/access.php';
   <title>Matrix — Universal Mind</title>
   <link rel="icon" href="assets/entry-flower.png">
   <link rel="stylesheet" href="experience.css?v=20261212-room-return-2">
-  <link rel="stylesheet" href="matrix/matrix.css?v=3">
+  <link rel="stylesheet" href="matrix/matrix.css?v=4">
   <script src="experience.js?v=portal-access-1" defer></script>
   <?php if ($unlocked) { ?>
   <script src="matrix/matrix.js?v=2" defer></script>
@@ -27,7 +27,7 @@ require __DIR__.'/access.php';
       <?php if ($record) { ?>
       <div class="cluster">
         <?php if (room_can('feature:participation')) { ?><a class="back" href="experience.php?view=participation">← Strategic participation</a><?php } ?>
-        <button type="button" class="experience-fullscreen" data-experience-fullscreen aria-label="Enter fullscreen" title="Enter fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span class="sr-only" data-fullscreen-status role="status"></span></button><form data-experience-logout method="post" action="room.php"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="logout"><button type="submit">Sign out</button></form>
+        <button type="button" class="experience-fullscreen" data-experience-fullscreen aria-label="Enter fullscreen" title="Enter fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span class="sr-only" data-fullscreen-status role="status"></span></button><form id="matrix-signout" data-experience-logout method="post" action="room.php"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="logout"><button type="submit">Sign out</button></form>
       </div>
       <?php } ?>
     </header>
@@ -35,6 +35,12 @@ require __DIR__.'/access.php';
     <section class="gate">
       <p class="kicker">Universal Mind &nbsp; / &nbsp; Fundraising</p>
       <h1>Matrix<span class="violet">.</span></h1>
+      <?php if ($record) { ?>
+      <div class="matrix-identity">
+        <span>Signed in as <bdi><?=escape((string)($record['email'] ?? 'an invited investor'))?></bdi></span>
+        <button type="submit" form="matrix-signout">Switch account</button>
+      </div>
+      <?php } ?>
       <?php if (!$record) { ?>
       <form data-experience-signin method="post"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"><button class="solid" type="submit">Continue <span aria-hidden="true">→</span></button><p role="status"></p></form>
       <?php } elseif (!$allowed) { ?>
