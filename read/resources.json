@@ -1,7 +1,7 @@
 {
   "title": "Universal Mind · Wiki For AI / LLMs",
   "canonical_url": "https://universalmind.tv/read/",
-  "updated": "2026-11-06",
+  "updated": "2026-12-19",
   "introduction": [
     "Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.",
     "Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with festival partnerships welcoming more than 60,000 patrons across two weekends.",
@@ -26,7 +26,7 @@
       "context": [
         "The full About page identifies proposed care and fulfilment partners as invitations that are not yet confirmed. The public Science record contains evidence assessments and research limitations."
       ],
-      "source_sha256": "56ab61e1d0a428b6a185808017d7e126e56b0006e0c44984e2f66af62d627e8d"
+      "source_sha256": "179ff51445e53759938101c8a29161a62eff30ae5dfcdffbd726140a35ca863d"
     },
     {
       "id": "events",
@@ -66,7 +66,7 @@
       "context": [
         "Artists, festival partners and mental health partners are proposed and not confirmed."
       ],
-      "source_sha256": "f7a1b11061d428cbc9b4a46465a8a9a7e4d81e1a9cc4cbfd2be3300f98b4a4e0"
+      "source_sha256": "6050e46f774d311af7eed15e45e3f462e78a14c9f990d0b12d62d0346f32ecca"
     },
     {
       "id": "happiness",
@@ -201,7 +201,7 @@
         }
       ],
       "context": [],
-      "source_sha256": "cc10fcd3027456a1e863505bc5946dc026948bdd8e960f553a681c1a6c58b9c2"
+      "source_sha256": "d629fb1139e8961ff02320caafc99895a36b8ba39eb44b741df153b51f482d9e"
     }
   ],
   "resources": [
@@ -220,6 +220,14 @@
       "format": "HTML",
       "access": "Public directory",
       "description": ""
+    },
+    {
+      "title": "Investor portal",
+      "url": "https://invest.universalmind.tv/",
+      "project": "Universal Mind",
+      "format": "HTML",
+      "access": "Public overview",
+      "description": "Explore Universal Mind’s work in electronic music and mental health, its research plans and the investment opportunity. Investors can request access to the private data room."
     },
     {
       "title": "Wiki For AI / LLMs",
@@ -447,7 +455,7 @@
     },
     {
       "title": "Quantum Atlas agent guide and chart data",
-      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.json?v=2026-11-01-topic-focus-2",
+      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.json?v=2026-11-09-live-research-1",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",
@@ -455,7 +463,7 @@
     },
     {
       "title": "Quantum Atlas agent guide and chart data CSV",
-      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.csv?v=2026-11-01-topic-focus-2",
+      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.csv?v=2026-11-09-live-research-1",
       "project": "Universal Informatics",
       "format": "CSV",
       "access": "Public",
@@ -463,7 +471,7 @@
     },
     {
       "title": "Quantum Atlas purpose, features and participation",
-      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.md?v=2026-11-01-topic-focus-2",
+      "url": "https://universalmind.tv/informatics/quantum/reading/quantum-atlas.md?v=2026-11-09-live-research-1",
       "project": "Universal Informatics",
       "format": "Markdown",
       "access": "Public",
@@ -543,7 +551,7 @@
     },
     {
       "title": "Complete dataset manifest",
-      "url": "https://universalmind.tv/informatics/exports/manifest-ef9ea1424443061bff06c722cedac0d1d9a4acb855c012ba1ca14e53d026d7e0.json",
+      "url": "https://universalmind.tv/informatics/exports/manifest-88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0.json",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",

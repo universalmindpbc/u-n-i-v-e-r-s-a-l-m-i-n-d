@@ -67,6 +67,16 @@ for route in ['/patent/','/events/private/example.json','/vogue/iam/api/example.
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 from sitemap_urls import sitemap_urls
 urls=sitemap_urls(ROOT)
+investor='https://invest.universalmind.tv/'
+assert sitemap_urls(ROOT, 'sitemaps/invest.xml') == {investor}
+assert {url for url in urls if url.startswith(investor)} == {investor}
+entry, = [item for item in data['resources'] if item['url'].startswith(investor)]
+assert entry['url'] == investor and entry['description']
+assert f"[{entry['title']}]({investor})" in llms and entry['description'] in llms
+for page in [html, (ROOT/'sitemap/index.html').read_text()]:
+    document=Document(); document.feed(page)
+    assert [a['href'] for a in document.links if a.get('href','').startswith(investor)] == [investor]
+    assert 'invest' in document.ids and entry['description'] in unescape(page)
 for path in ['/','/home/','/read/','/lab/','/lab/research.html']:
     assert 'https://universalmind.tv'+path in urls
 # The retired medical dossiers remain absent from every public guide format.
