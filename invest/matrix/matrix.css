@@ -260,9 +260,7 @@
 #um-matrix-studio .roles{margin-bottom:22px}
 #um-matrix-studio .work{overflow-wrap:anywhere}
 #um-matrix-studio .end{padding-right:65px}
-#um-matrix-studio .stake-logo{flex-shrink:0}
-#um-matrix-studio .artist-mark{display:inline-grid;place-items:center;flex:none;border-radius:50%;font:400 13px/1 "Helvetica Neue",Arial;width:26px;height:26px;color:#d8c7f6;border:1px solid #594e6d}
-#um-matrix-studio .proTitle .artist-mark{width:54px;height:54px;font-size:25px}
+#um-matrix-studio :is(.stake-logo,.artist-mark){flex-shrink:0}
 #um-matrix-studio .address{margin:12px 0;display:grid;gap:4px;user-select:text}
 #um-matrix-studio :is(.split .list,.directory,.mailList){overflow:auto;scrollbar-width:thin;scrollbar-color:#474747 transparent;max-height:clamp(360px,100dvh - 460px,710px);overscroll-behavior:contain}
 #um-matrix-studio .directory{max-height:clamp(360px,100dvh - 400px,880px)}

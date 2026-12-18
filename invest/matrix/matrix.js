@@ -39,7 +39,7 @@
     const mark=(i,size=26)=>{
       const r=roster[i];
       if(r.brand)return '<img class="stake-logo" alt="" width="'+size+'" height="'+size+'" src="experience-art.php?view=participation&amp;id='+encodeURIComponent(r.key)+'">';
-      return '<span class="artist-mark" aria-hidden="true">'+safe(Array.from(r.raw)[0])+'</span>';
+      return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf}){
       token=csrf;
