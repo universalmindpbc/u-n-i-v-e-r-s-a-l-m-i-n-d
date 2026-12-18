@@ -68,6 +68,7 @@ def page(title,body,url):
 def items(entries):
  return '<ul>'+''.join('<li><a href="'+escape(e['url'],quote=True)+'"'+(' target="_blank" rel="noopener noreferrer"'if e.get('target')=='_blank'else'')+'>'+escape(e['label'])+'</a>'+ (items(e['children'])if e.get('children')else'')+'</li>'for e in entries)+'</ul>'
 def business_sitemap():
+    map_version = hashlib.sha256((ROOT/'sitemap/map.css').read_bytes()).hexdigest()[:12]
     iam, events = portals['iam'], portals['events']
     happiness, inf = portals['festivals'], portals['informatics']
     iam_labels = {
@@ -105,7 +106,7 @@ def business_sitemap():
 <title>Website sitemap · Universal Mind</title>
 <meta name="description" content="Find I AM, athousandminds, Universal Mind Lab, Happiness and Universal Informatics.">
 <link rel="canonical" href="https://universalmind.tv/sitemap/">
-<link rel="stylesheet" href="/read/wiki.css"><link rel="stylesheet" href="/sitemap/map.css">
+<link rel="stylesheet" href="/read/wiki.css"><link rel="stylesheet" href="/sitemap/map.css?v=''' + map_version + '''">
 </head><body><header><nav aria-label="Universal Mind"><a href="/home/">Universal Mind home</a><a href="/read/">Wiki for AI / LLMs</a></nav></header>
 <main><h1>Website sitemap</h1><div class="projects">''' + '\n'.join(sections) + '</div></main></body></html>\n'
 
