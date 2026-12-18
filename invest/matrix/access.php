@@ -19,12 +19,23 @@ function matrix_csrf(string $csrf): void {
 if ($unlock && $allowed && !defined('UM_MATRIX_API')) {
     matrix_csrf((string)($_POST['csrf'] ?? ''));
     $password = $_POST['matrix_password'];
-    $withinLimit = room_state(static function(array &$state): bool {
+    // Reserve attempts under the shared lock. Separate colleagues on the same network.
+    $attempt = room_state(static function(array &$state): ?array {
         $id = 'matrix:'.hash('sha256', $_SESSION['invite']);
-        $state['limits'][$id] = $state['limits'][$id] ?? ['n'=>0,'until'=>time()+900];
-        return room_limit($state, 'matrix', 8, 900) && ++$state['limits'][$id]['n'] <= 12;
+        $peer = $id.':'.hash_hmac('sha256', (string)($_SERVER['REMOTE_ADDR'] ?? 'unknown'), $state['salt']);
+        $limits = [$id=>12, $peer=>6];
+        foreach ($limits as $key=>$max) {
+            if (($state['limits'][$key]['n'] ?? 0) >= $max) return null;
+        }
+        $reservation = [];
+        foreach ($limits as $key=>$max) {
+            $state['limits'][$key] = $state['limits'][$key] ?? ['n'=>0, 'until'=>time()+900];
+            $state['limits'][$key]['n']++;
+            $reservation[$key] = $state['limits'][$key]['until'];
+        }
+        return $reservation;
     });
-    if (!$withinLimit) {
+    if (!$attempt) {
         http_response_code(429);
         $error = 'Please wait 15 minutes before trying again.';
     } elseif (is_string($password) && strlen($password) <= 128 &&
@@ -32,8 +43,11 @@ if ($unlock && $allowed && !defined('UM_MATRIX_API')) {
         if (!session_regenerate_id(true)) { http_response_code(503); exit; }
         $_SESSION['matrix'] = hash_hmac('sha256', $_SESSION['invite'], $credentials['hash']);
         room_audit('matrix-unlock', $_SESSION['invite']);
-        room_state(static function(array &$s) {
-            unset($s['limits']['matrix:'.hash('sha256', $_SESSION['invite'])]);
+        room_state(static function(array &$s) use ($attempt) {
+            foreach ($attempt as $key=>$expiry) {
+                if (($s['limits'][$key]['until'] ?? 0) !== $expiry) continue;
+                if (--$s['limits'][$key]['n'] <= 0) unset($s['limits'][$key]);
+            }
         });
         header('Location: ./', true, 303); exit;
     } else {

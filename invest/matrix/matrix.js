@@ -160,7 +160,7 @@
         const a=Math.PI/3*i-Math.PI/2;
         const x=200+121*Math.cos(a),y=200+121*Math.sin(a);
         return '<g transform="translate('+x+' '+y+')" class="'+(i===state.circle?'selected':'')+'">'+
-        '<circle r="65" class="rim"/><circle r="52" stroke-dasharray="1 5" stroke-opacity=".6"/><circle r="4" fill="currentColor" stroke="none"/></g>';
+        '<circle r="65" class="rim"/><circle r="52" stroke-dasharray="1 5" stroke-opacity=".6"/></g>';
       }).join("");
       const tabs=circles.map(([title],i)=>button("circle-"+i,'<span>'+title+'</span><small>Unassigned</small>',"circle",pressed(i===state.circle))).join("");
       const active=circles[state.circle];
