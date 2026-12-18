@@ -8,7 +8,7 @@ header('Referrer-Policy: same-origin');
 header('X-Content-Type-Options: nosniff');
 $host = (string) ($_SERVER['HTTP_HOST'] ?? '');
 if (!in_array($host, ['staging.universalmind.tv', 'invest.universalmind.tv'], true)) { http_response_code(403); exit; }
-$cookiePath = rtrim(str_replace('\\', '/', dirname((string) $_SERVER['SCRIPT_NAME'])), '/') . '/';
+$cookiePath = rtrim(str_replace('\\', '/', dirname((string) $_SERVER['SCRIPT_NAME'], defined('UM_MATRIX_ENTRY') ? 2 : 1)), '/') . '/';
 session_name('UM_INVESTOR');
 ini_set('session.use_strict_mode', '1');
 ini_set('session.use_only_cookies', '1');

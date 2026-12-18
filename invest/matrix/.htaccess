@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+<IfModule mod_headers.c>
+  <Files "index.php">
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.openai.com; media-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Permissions-Policy "microphone=(self), camera=()"
+  </Files>
+</IfModule>

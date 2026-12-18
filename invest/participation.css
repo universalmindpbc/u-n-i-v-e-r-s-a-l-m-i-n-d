@@ -68,3 +68,7 @@ um-participation[data-mode=network] .network-invitation { display:none; }
 .invitation-node .core { fill:#ac83ff; }
 .invitation-node .node-hit { fill:none; stroke:none; }
 .invitation-node.center circle:not(.node-hit) { fill:#080908; stroke:#b79ce6; stroke-width:1; }
+
+.participation-switch #matrix-launch{display:inline-flex;align-items:center;gap:7px;margin-left:10px;padding:4px 0 4px 14px;border-left:1px solid #454047;color:#eee;white-space:nowrap;text-decoration:none}
+#matrix-launch :is(svg,span),.participation-switch #matrix-launch:hover{color:#c4a7ff}
+@media(max-width:680px){um-participation:has(#matrix-launch) .participation-switch{justify-content:space-between;flex:1 1 100%} .participation-switch #matrix-launch{margin-left:auto}}
