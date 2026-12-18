@@ -41,17 +41,28 @@
       if(r.brand)return '<img class="stake-logo" alt="" width="'+size+'" height="'+size+'" src="experience-art.php?view=participation&amp;id='+encodeURIComponent(r.key)+'">';
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
-    function load({items,artists,edits,csrf}){
+    function load({items,artists,edits,csrf,research={}}){
+      // Look up research independently of the editable workflow. Do not export it to Broadcast.
+      const evidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
+      const addrKeys=new Map();
+      for(const addresses of [...artists.map(a=>a.addresses.map(r=>r[0])),...Object.values(research.organisations||{}).map(org=>org.contacts.map(c=>c.email))]){
+        for(const email of new Set(addresses.filter(Boolean).map(e=>e.toLowerCase())))addrKeys.set(email,(addrKeys.get(email)||0)+1);
+      }
+      const suppressed=new Set(artists.flatMap(a=>a.addresses.filter(row=>a.stop||row[2]).map(row=>row[0].toLowerCase())));
       token=csrf;
       const contacts=new Map(artists.map(a=>[normal(a.name),a]));
       function add(d,a){
         const key=d?.id||'rm-'+a.key, raw=d?.short||a.name;
-        const addresses=a?.addresses||[], team=a?.roles||[], contact=team[0]||addresses[0]?.[0]||"To confirm";
-        const r={key,raw,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
-          name:safe(raw),sector:sectors[d?.sector||"music"],org:safe(d?.name||raw),artist:!!a,addresses,team,stop:!!a?.stop,
+        const intel=(a?evidence.get(normal(a.name)):research.organisations?.[key])||{};
+        const sources=(intel.contacts||[]).map(c=>({...c,stop:a?.stop||suppressed.has(c.email.toLowerCase())}));
+        const sourced=new Set(sources.map(c=>c.email.toLowerCase()));
+        const addresses=(a?.addresses||[]).filter(([address])=>!sourced.has(address.toLowerCase()));
+        const team=a?.roles||[], contact=team[0]||sources[0]?.name||addresses[0]?.[0]||"To confirm";
+        const r={key,raw,intel,sources,checked:research.checked,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
+          name:safe(raw),sector:sectors[d?.sector||"music"],org:safe(d?.name||raw),artist:!!a,addresses:addresses.map(([email,role,stop])=>[email,role,stop||suppressed.has(email.toLowerCase()),addrKeys.get(email.toLowerCase())]),team,stop:!!a?.stop,
           contact:safe(contact.replace(/^(Live|Management) · /,"")),who:a?"Re-Model":"Universal Mind",
           route:safe(d?.route||"Participation to explore"),alignment:safe(d?.alignment||"Music & culture"),
-          terms:normal([raw,d?.name,d?.alignment,d?.category,d?.route,a?.name,...team,...addresses.flat()].join(" ")),
+          terms:normal([raw,d?.name,d?.alignment,d?.category,d?.route,a?.name,...team,...addresses.flat(),...sources.flatMap(c=>[c.name,c.email,c.role]),...(intel.facts||[]).flatMap(f=>[f.label,f.value])].join(" ")),
           stage:0,amount:0,action:"",owner:"Unassigned",date:"",done:false,include:false,held:false,revision:0,...edits[key]};
         roster.push(r);
       }
@@ -75,11 +86,50 @@
     const due=r=>r.done?"Done":r.date?new Intl.DateTimeFormat("en-AU",{day:"numeric",month:"short"}).format(new Date(r.date+"T12:00:00")):"—";
     const amount=r=>r.amount?"US"+fmt(r.amount):"Unpriced";
     const nextStep=r=>'<div><p class="kicker">Next action &nbsp; / &nbsp; '+r.owner+'</p><p class="next">'+(r.stop?"Do not contact":safe(r.action)||(r.artist?"Review representation and remit.":"Review strategic fit."))+'</p></div>';
+    function source(url,title="Source"){
+      if(!/^https:\/\//i.test(url))return "";
+      return '<a class="evidenceLink" href="'+safe(url)+'" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">'+safe(title)+' '+icon("up",12)+'</a>';
+    }
+    function routeCard(c){
+      return '<article class="researchRow"><div class="researchTop"><h4>'+safe(c.name)+'</h4>'+source(c.url,c.email?"Source":"View route")+'</div>'+
+        '<p class="researchMeta">'+safe(c.role)+'</p>'+
+        (c.email?'<p class="publishedMail" dir="ltr">'+safe(c.email)+'</p>':"")+
+        (c.stop?'<p class="warning">Do not email</p>':"")+
+        (c.shared>1?'<p class="researchMeta">Shared inbox · '+c.shared+' profiles</p>':"")+
+        '<p class="researchNote">'+safe(c.note)+'</p>'+(c.evidence?source(c.evidence,"Representation history"):"")+'</article>';
+    }
+    function evidenceCard(f){
+      return '<article class="researchRow"><div class="researchTop"><p class="researchMeta">'+safe(f.label)+'</p>'+source(f.url,f.confidence)+'</div>'+
+        '<h4>'+safe(f.value)+'</h4><p class="researchNote">'+safe(f.note)+'</p></article>';
+    }
+    const feeRange=(intel,qty=1)=>{
+      const code=intel.currency||"USD",symbol=({GBP:"£",USD:"US$",EUR:"€"})[code];
+      return intel.fee.map(value=>symbol+(value*qty).toLocaleString("en-US")).join(" – ")+(intel.open?"+":"");
+    };
+    function booking(intel){
+      const available=!!intel.fee;
+      const note=available?(intel.feeNote||"Third-party event estimate. Confirm format, territory, production and travel costs with the agent."):"No reliable performance range found. Request a current quote.";
+      const perShow=evidenceCard({label:intel.feeType||"Per show · Booking estimate",value:available?feeRange(intel):"Quote required",
+        confidence:intel.feeSource||"Booking guide",url:intel.feeURL||"",note});
+      return perShow+'<article class="researchRow scenario"><p class="researchMeta">Annual gross bookings · Scenario</p>'+
+        (available?"":'<label>Your fee assumption · US$<input type="number" min="1" max="100000000" step="1" inputmode="numeric" placeholder="Per show" data-fee></label>')+
+        '<label>Shows per year<input type="number" min="1" max="366" step="1" inputmode="numeric" placeholder="Enter count" data-shows></label>'+
+        '<output data-forecast aria-live="polite">Enter a show count to model annual gross.</output>'+
+        '<p class="researchNote">Fee × shows per year, before costs and splits. Personal earnings and investment capacity remain unknown.</p>'+'</article>';
+    }
+    function financialDetails(r){
+      return '<section class="infoBlock financial" id="profile-finance" tabindex="-1"><h3 class="kicker">Financial intelligence</h3>'+
+        '<p class="researchMeta">'+(r.checked?'Reviewed '+safe(r.checked)+' · ':'')+'Separate from proposed funding</p>'+
+        (r.artist?booking(r.intel):"")+(r.intel.facts||[]).map(evidenceCard).join("")+
+        (r.intel.note?'<p class="researchNote guidance">'+safe(r.intel.note)+'</p>':"")+'</section>';
+    }
     function contactDetails(r){
       const credits=r.team.map(t=>'<p class="lede">'+safe(t)+'</p>').join("");
-      const list=r.addresses.map(([address,role,stop])=>'<div class="address"><span class="compact">'+(stop||r.stop?'Do not email':safe(role)+' · Verify first')+'</span><span>'+safe(address)+'</span></div>').join("");
-      return '<section class="infoBlock"><h3 class="kicker">Contacts &nbsp; / &nbsp; '+r.who+'</h3><h2 class="minor">'+r.org+'</h2>'+
-        (r.stop?'<p class="warning">Do not contact</p>':"")+credits+list+(!list?'<p class="lede">No email address on file.</p>':"")+
+      const list=r.addresses.map(([address,role,stop,shared])=>'<div class="address"><span class="compact">'+(stop||r.stop?'Do not email':safe(role)+' · Verify first'+(shared>1?' · Shared across profiles':''))+'</span><span>'+safe(address)+'</span></div>').join("");
+      return '<section class="infoBlock" id="profile-contacts" tabindex="-1"><h3 class="kicker">Contacts &nbsp; / &nbsp; '+r.who+'</h3><h2 class="minor">'+r.org+'</h2>'+
+        (r.stop?'<p class="warning">Do not contact</p>':"") +
+        (r.sources.length?'<p class="researchMeta">Sources checked '+safe(r.checked)+' · Delivery untested</p>'+r.sources.map(routeCard).join(""):"")+
+        (credits||list?'<h3 class="kicker imported">Re-Model · Imported</h3>'+credits+list:"")+(!list&&!r.sources.some(c=>c.email)?'<p class="lede">No email address on file.</p>':"")+
         '<div class="trail">'+(!r.stop?button("compose",icon("mail")+" Preview email","solid"):"")+button("task","Next actions "+icon("up"),"thin")+'</div></section>';
     }
     const options=(arr,chosen)=>arr.map((v,i)=>'<option '+(chosen===v?'selected':'')+'>'+v+'</option>').join("");
@@ -89,12 +139,13 @@
       const intro='<div class="rail fbar">'+button("return",icon("back")+" "+screens[state.screen],"thin")+'<span class="kicker">'+labels[r.group]+' &nbsp; / &nbsp; '+r.sector+'</span></div>'+
         '<div class="proTitle">'+mark(i,56)+'<div><h2 class="sectionTitle">'+r.name+'</h2><p class="lede">'+r.alignment+'</p></div></div>';
       const context=state.focus===1?"Performance fees are separate from research funding.":state.focus===2?"Investment interest is unconfirmed.":"Proposed study and PhD · Interest unconfirmed.";
-      return intro+segment+'<div class="detailGrid"><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
+      const jumps='<nav class="profileJumps" aria-label="Profile sections"><a href="#profile-finance">Financial intelligence ↓</a><a href="#profile-contacts">Contacts ↓</a></nav>';
+      return intro+jumps+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
         '<p class="lede">'+context+'</p>'+(state.focus===0?
         '<form class="editor"><label>Stage<select name="stage">'+options(stages,stages[r.stage])+'</select></label><label>Lead<select name="owner">'+options(names,r.owner)+'</select></label>'+
         '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label><label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
         '<label class="full">Next action<input maxlength="150" name="action" value="'+safe(r.action)+'" placeholder="Add a next action"></label><button type="submit" class="solid">Save changes</button></form>':"")+
-        '</section>'+contactDetails(r)+'</div>';
+        '</section>'+financialDetails(r)+'</div>'+contactDetails(r)+'</div>';
     }
     function plan(){
       const target=555000,total=roster.reduce((sum,r)=>sum+(r.include?r.amount:0),0);
@@ -117,7 +168,7 @@
     }
     function filterBar(){
       const category=labels.map((label,i)=>button("cat-"+i,label+'<small>'+roster.filter(d=>matchesGroup(d,i)).length+'</small>',"",pressed(i===groups()))).join("");
-      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div><label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="60" aria-label="Search participants" type="search" placeholder="Search participants" data-type="search" value="'+safe(query())+'"></label></div>';
+      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div><label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="180" aria-label="Search participants or contacts" type="search" placeholder="Search names or email" data-type="search" value="'+safe(query())+'"></label></div>';
     }
     const noResults=()=>'<div class="empty">No matches. '+button("reset","Clear filters","actionLink")+'</div>';
     function pipeline(){
@@ -257,6 +308,14 @@
     });
     const setScreen=i=>{state.profile=false;state.screen=i;state.branch=0;state.focus=0;state.page=0;state.actions=false};
     root.addEventListener("click",e=>{
+      const jump=e.target.closest(".profileJumps a");
+      if(jump){
+        e.preventDefault();
+        const section=$(jump.hash);
+        section.scrollIntoView({block:"start"});
+        section.focus({preventScroll:true});
+        return;
+      }
       const trigger=e.target.closest("button[data-go]");
       if(!trigger||busy)return;
       status.textContent="";
@@ -293,6 +352,13 @@
       target?.focus({preventScroll:true});
     });
     root.addEventListener("input",e=>{
+      if(e.target.matches("[data-shows],[data-fee]")){
+        const count=$("[data-shows]").valueAsNumber, fee=$("[data-fee]"), output=$("[data-forecast]");
+        if(!Number.isInteger(count)||count<1||count>366)output.textContent="Enter a whole number from 1 to 366.";
+        else if(fee)output.textContent=fee.value&&fee.validity.valid?"US"+fmt(fee.valueAsNumber*count)+" · Your assumption":"Enter a whole-dollar estimate up to US$100m.";
+        else output.textContent=feeRange(roster[state.id].intel,count);
+        return;
+      }
       if(e.target.dataset.type!=="search")return;
       state.search=e.target.value;
       $("[data-body]").innerHTML=state.screen===2?directory():pipeline();

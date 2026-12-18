@@ -23,7 +23,11 @@ $edits = is_file($path) ? json_decode((string)file_get_contents($path),true) : [
 if (!is_array($edits)) room_json([],503);
 if ($method === 'GET') {
     room_audit('matrix-view', $_SESSION['invite']);
-    room_json(['items'=>$items,'artists'=>$artists,'edits'=>$edits,'csrf'=>$_SESSION['csrf']]);
+    // Only reached after the invitation and Matrix password checks in access.php.
+    $file = $base.'/.private/releases/'.$commit.'/content/matrix-research.php';
+    $research = is_file($file) ? require $file : [];
+    room_json(['items'=>$items,'artists'=>$artists,'edits'=>$edits,'csrf'=>$_SESSION['csrf'],
+        'research'=>$research]);
 }
 // Only Universal Mind workflow fields are editable. Contact imports are read-only.
 if (($_SERVER['CONTENT_LENGTH'] ?? 0)>4096 || strpos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json')!==0) room_json([],400);

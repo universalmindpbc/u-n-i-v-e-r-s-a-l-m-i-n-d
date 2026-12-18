@@ -72,3 +72,14 @@ um-participation[data-mode=network] .network-invitation { display:none; }
 .participation-switch #matrix-launch{display:inline-flex;align-items:center;gap:7px;margin-left:10px;padding:4px 0 4px 14px;border-left:1px solid #454047;color:#eee;white-space:nowrap;text-decoration:none}
 #matrix-launch :is(svg,span),.participation-switch #matrix-launch:hover{color:#c4a7ff}
 @media(max-width:680px){um-participation:has(#matrix-launch) .participation-switch{justify-content:space-between;flex:1 1 100%} .participation-switch #matrix-launch{margin-left:auto}}
+
+.participation-filters button{white-space:nowrap}
+.participation-filters{flex-wrap:wrap;row-gap:0}
+.participation-table img[src$="entry-flower.png"],[data-profile-mark][src$="entry-flower.png"]{object-fit:contain;filter:none}
+[data-profile-source][hidden]{display:none!important}
+.network-stage svg{overflow:hidden}
+@media(max-width:680px){
+ .participation-filters{column-gap:8px}
+ .participation-filters button{display:grid;justify-items:center;gap:4px;font-size:clamp(10px,2.8vw,12px)}
+ .participation-filters span{margin-left:0}
+}
