@@ -126,7 +126,7 @@
     function contactDetails(r){
       const credits=r.team.map(t=>'<p class="lede">'+safe(t)+'</p>').join("");
       const list=r.addresses.map(([address,role,stop,shared])=>'<div class="address"><span class="compact">'+(stop||r.stop?'Do not email':safe(role)+' · Verify first'+(shared>1?' · Shared across profiles':''))+'</span><span>'+safe(address)+'</span></div>').join("");
-      return '<section class="infoBlock" id="profile-contacts" tabindex="-1"><h3 class="kicker">Contacts &nbsp; / &nbsp; '+r.who+'</h3><h2 class="minor">'+r.org+'</h2>'+
+      return '<section class="infoBlock" id="profile-contacts" tabindex="-1"><h3 class="kicker">Contacts &nbsp; / &nbsp; '+(r.sources.length?'Published routes':r.who)+'</h3><h2 class="minor">'+r.org+'</h2>'+
         (r.stop?'<p class="warning">Do not contact</p>':"") +
         (r.sources.length?'<p class="researchMeta">Sources checked '+safe(r.checked)+' · Delivery untested</p>'+r.sources.map(routeCard).join(""):"")+
         (credits||list?'<h3 class="kicker imported">Re-Model · Imported</h3>'+credits+list:"")+(!list&&!r.sources.some(c=>c.email)?'<p class="lede">No email address on file.</p>':"")+

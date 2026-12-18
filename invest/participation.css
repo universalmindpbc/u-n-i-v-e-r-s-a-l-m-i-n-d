@@ -83,3 +83,12 @@ um-participation[data-mode=network] .network-invitation { display:none; }
  .participation-filters button{display:grid;justify-items:center;gap:4px;font-size:clamp(10px,2.8vw,12px)}
  .participation-filters span{margin-left:0}
 }
+
+.network-stage .network-node text{pointer-events:visiblePainted;cursor:pointer}
+.network-stage .network-node.leaf text{pointer-events:visible}
+.network-stage svg:focus:not(:focus-visible){outline:none}
+@media(max-width:680px){
+ um-participation[data-mode=network] :is(.network-explanation,.participation-disclosure){padding-inline:4px 64px;text-align:left;justify-content:flex-start}
+ .network-utility .network-instructions{align-self:flex-start}
+ .network-utility .network-controls{justify-content:center}
+}
