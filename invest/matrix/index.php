@@ -12,7 +12,7 @@ require __DIR__.'/access.php';
   <title>Matrix — Universal Mind</title>
   <link rel="icon" href="assets/entry-flower.png">
   <link rel="stylesheet" href="experience.css?v=20261212-room-return-2">
-  <link rel="stylesheet" href="matrix/matrix.css?v=2">
+  <link rel="stylesheet" href="matrix/matrix.css?v=3">
   <script src="experience.js?v=portal-access-1" defer></script>
   <?php if ($unlocked) { ?>
   <script src="matrix/matrix.js?v=2" defer></script>
@@ -38,8 +38,12 @@ require __DIR__.'/access.php';
       <?php if (!$record) { ?>
       <form data-experience-signin method="post"><input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>"><input type="hidden" name="action" value="email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"><button class="solid" type="submit">Continue <span aria-hidden="true">→</span></button><p role="status"></p></form>
       <?php } elseif (!$allowed) { ?>
-      <p>Matrix is restricted to the fundraising team.</p>
-      <a class="back" href="room.php">← Private data room</a>
+      <div class="matrix-request">
+        <p>Matrix CRM is Universal Mind’s fundraising workspace. Access requires separate credentials.</p>
+        <p>To request access, email <a href="mailto:bk@universalmind.tv?subject=Matrix%20CRM%20access%20request">bk@universalmind.tv</a> from your investor portal address.</p>
+        <a class="request-link" href="mailto:bk@universalmind.tv?subject=Matrix%20CRM%20access%20request">Request credentials <span aria-hidden="true">↗</span></a>
+        <a class="back" href="room.php">← Private data room</a>
+      </div>
       <?php } else { ?>
       <form method="post" action="matrix/">
         <input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>">

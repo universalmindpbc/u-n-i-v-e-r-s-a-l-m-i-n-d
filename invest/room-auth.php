@@ -120,3 +120,15 @@ if ($record === null) unset($_SESSION['invite'], $_SESSION['expires'], $_SESSION
 elseif (!(defined('UM_ROOM_SERVICE') && ($_GET['route'] ?? '') === 'status')) $_SESSION['last_seen'] = time();
 if ($method === 'GET' && $action === 'session') room_json(['authenticated' => $record !== null]);
 function room_can(string $permission): bool { global $record; return $record !== null && in_array($permission, is_array($record['permissions'] ?? null) ? $record['permissions'] : [], true); }
+
+// A shared Matrix account supplies only the password. Each portal invitation
+// still needs its own active access and retains its own audit identity.
+function room_matrix_credentials(): ?array {
+    global $record, $config;
+    if (!room_can('feature:participation') || !room_can('feature:matrix')) return null;
+    $account = $record['matrix_account'] ?? null;
+    $credentials = is_string($account) ? ($config['matrix_accounts'][$account] ?? null) : ($record['matrix'] ?? null);
+    if (!is_array($credentials) || !preg_match('/^[0-9a-f]{48}$/D', $credentials['salt'] ?? '')
+        || !preg_match('/^[0-9a-f]{64}$/D', $credentials['hash'] ?? '')) return null;
+    return $credentials;
+}
