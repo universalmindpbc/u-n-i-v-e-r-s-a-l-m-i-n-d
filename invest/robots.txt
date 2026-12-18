@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /.private/
+Disallow: /private-release.json
+Disallow: /room.php?
+Disallow: /request.php
+Disallow: /one.php
+Disallow: /experience.php
+
+Sitemap: https://universalmind.tv/sitemaps/invest.xml

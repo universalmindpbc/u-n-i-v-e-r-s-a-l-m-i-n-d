@@ -26,7 +26,16 @@ assert.match(html,/<header class="masthead">[\s\S]*?<nav class="primary-nav"[\s\
 assert.match(html,/<img class="hero-flower" src="assets\/entry-flower\.png"/);
 assert.match(js,/function closeMenu/);
 assert.doesNotMatch(css,/chapter-index/);
-assert.doesNotMatch(html,/<footer|invest\.universalmind\.tv|universal\/mind|(?:0[1-4] \/ )?Universal Mind<\/p>/);
+const canonical='<link rel="canonical" href="https://invest.universalmind.tv/">';
+assert.ok(html.includes(canonical));
+assert.doesNotMatch(html.replace(canonical,''),/<footer|invest\.universalmind\.tv|universal\/mind|(?:0[1-4] \/ )?Universal Mind<\/p>/);
+assert.doesNotMatch(html,/\b(?:noindex|nofollow|noarchive)\b/i);
+const headers=read('.htaccess');
+assert.ok(headers.includes('SetEnvIfNoCase Host "^invest\\.universalmind\\.tv$" um_invest_public'));
+assert.ok(headers.includes('Header always set X-Robots-Tag "noindex, nofollow, noarchive"'));
+assert.ok(headers.includes('<FilesMatch "^(index\\.html|robots\\.txt)$">\n    Header always unset X-Robots-Tag env=um_invest_public'));
+assert.match(room,/name="robots" content="noindex, nofollow, noarchive"/);
+assert.match(read('robots.txt'),/^Sitemap: https:\/\/universalmind\.tv\/sitemaps\/invest\.xml$/m);
 for(const page of [html,room])assert.match(page,/universal<strong>mind<\/strong>/);
 assert.doesNotMatch(room,/universal\/mind/);
 assert.match(css,/\.entered \.world\{display:none\}/);

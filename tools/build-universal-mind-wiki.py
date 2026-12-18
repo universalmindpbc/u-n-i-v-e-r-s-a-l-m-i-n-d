@@ -3,13 +3,14 @@ from pathlib import Path
 from html import escape
 from html.parser import HTMLParser
 import hashlib
+import investor_portal
 import json
 import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://universalmind.tv'
-DATE = '2026-11-06'
+DATE = '2026-12-19'
 
 class Text(HTMLParser):
     def __init__(self):
@@ -86,6 +87,8 @@ quantum_downloads=json.loads((ROOT/'Informatics/quantum/reading/quantum-atlas.js
 resources = [
     resource('Universal Mind', '/', 'Universal Mind', access='Invitation entry; wiki link is public'),
     resource('Four project paths', '/home/', 'Universal Mind', access='Public directory'),
+    resource(investor_portal.TITLE, investor_portal.URL, 'Universal Mind',
+             access='Public overview', description=investor_portal.SUMMARY),
     resource('Wiki For AI / LLMs', '/read/', 'Universal Mind'),
     resource('AI reading guide', '/llms.txt', 'Universal Mind', 'Plain text'),
     resource('Structured guide and resource directory', '/read/resources.json', 'Universal Mind', 'JSON'),
@@ -175,7 +178,7 @@ html = '''<!doctype html>
 <link rel="icon" href="/vogue/iam/favicon.png"><link rel="stylesheet" href="wiki.css?v=1">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="AI reading guide"><link rel="alternate" type="application/json" href="resources.json" title="Structured guide">
 </head><body><header><a href="/home/">Universal Mind</a><p>Wiki For AI / LLMs</p>
-<nav aria-label="Wiki navigation"><a href="#organisation">Organisation</a><a href="#iam">I AM</a><a href="#events">athousandminds</a><a href="#lab">Universal Mind Lab</a><a href="#happiness">Happiness</a><a href="#informatics">Informatics</a><a href="#resources">Resources</a><a href="#access">AI access</a></nav></header>
+<nav aria-label="Wiki navigation"><a href="#organisation">Organisation</a><a href="#iam">I AM</a><a href="#events">athousandminds</a><a href="#lab">Universal Mind Lab</a><a href="#happiness">Happiness</a><a href="#informatics">Informatics</a><a href="#invest">Investors</a><a href="#resources">Resources</a><a href="#access">AI access</a></nav></header>
 <main><section id="organisation"><h1>Universal Mind</h1>'''+paragraphs(INTRO)+'</section>\n'
 for project in projects:
     html += '<section id="'+project['id']+'"><p class="eyebrow">'+escape(project['route'])+'</p><h2>'+escape(project['name'])+'</h2>\n'
@@ -188,7 +191,8 @@ for project in projects:
     html += '<p>'+escape(project['access'])+'</p><p><a href="'+project['url'].removeprefix(ORIGIN)+'">'+escape(project['route'])+' →</a></p></section>\n'
 html += '<section id="resources"><h2>Resource directory</h2><p>Use the public reading pages for text, the original experiences for participation, and the Informatics connection guide for research tools and downloads.</p><dl class="resources">'
 for item in resources:
-    html += '<dt><a href="'+escape(item['url'].removeprefix(ORIGIN), quote=True)+'">'+escape(item['title'])+'</a></dt><dd>'+escape(item['project']+' · '+item['format']+' · '+item['access'])+(('<br>'+escape(item['description'])) if item['description'] else '')+'</dd>\n'
+    anchor = ' id="invest"' if item['url'] == investor_portal.URL else ''
+    html += '<dt'+anchor+'><a href="'+escape(item['url'].removeprefix(ORIGIN), quote=True)+'">'+escape(item['title'])+'</a></dt><dd>'+escape(item['project']+' · '+item['format']+' · '+item['access'])+(('<br>'+escape(item['description'])) if item['description'] else '')+'</dd>\n'
 html += '</dl></section><section id="access"><h2>AI access and reuse</h2>'+paragraphs(access)+'</section></main><footer><p>Updated '+DATE+' · Original source pages retain their own dates and evidence assessments.</p><p><a href="/llms.txt">Plain-text guide</a> · <a href="resources.json">JSON guide</a> · <a href="/home/">Universal Mind</a></p></footer></body></html>\n'
 markdown = '# Universal Mind\n\n'+'\n\n'.join(INTRO)+'\n\nOfficial wiki: '+ORIGIN+'/read/\nUpdated: '+DATE+'\n'
 for project in projects:

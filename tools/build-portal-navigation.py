@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape, unescape
 import json,re,hashlib,sys,xml.etree.ElementTree as ET
 from urllib.parse import urljoin
+import investor_portal
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://universalmind.tv'
 config=json.loads((ROOT/'site-navigation/portals.json').read_text())
@@ -67,6 +68,7 @@ def page(title,body,url):
 def items(entries):
  return '<ul>'+''.join('<li><a href="'+escape(e['url'],quote=True)+'"'+(' target="_blank" rel="noopener noreferrer"'if e.get('target')=='_blank'else'')+'>'+escape(e['label'])+'</a>'+ (items(e['children'])if e.get('children')else'')+'</li>'for e in entries)+'</ul>'
 def business_sitemap():
+    map_version = hashlib.sha256((ROOT/'sitemap/map.css').read_bytes()).hexdigest()[:12]
     iam, events = portals['iam'], portals['events']
     happiness, inf = portals['festivals'], portals['informatics']
     iam_labels = {
@@ -96,16 +98,28 @@ def business_sitemap():
         sections.append('<section id="' + portal['id'] + '"><h2><a href="' + escape(portal['url'], quote=True)
                         + '">' + name + '</a></h2><p>' + escape(portal['description']) + '</p>'
                         + items(links) + more + '</section>')
+    sections.append('<section id="invest"><h2><a href="' + escape(investor_portal.URL, quote=True)
+                    + '">' + escape(investor_portal.TITLE) + '</a></h2><p>'
+                    + escape(investor_portal.SUMMARY) + '</p></section>')
     return '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Website sitemap · Universal Mind</title>
 <meta name="description" content="Find I AM, athousandminds, Universal Mind Lab, Happiness and Universal Informatics.">
 <link rel="canonical" href="https://universalmind.tv/sitemap/">
-<link rel="stylesheet" href="/read/wiki.css"><link rel="stylesheet" href="/sitemap/map.css">
+<link rel="stylesheet" href="/read/wiki.css"><link rel="stylesheet" href="/sitemap/map.css?v=''' + map_version + '''">
 </head><body><header><nav aria-label="Universal Mind"><a href="/home/">Universal Mind home</a><a href="/read/">Wiki for AI / LLMs</a></nav></header>
 <main><h1>Website sitemap</h1><div class="projects">''' + '\n'.join(sections) + '</div></main></body></html>\n'
 
+ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+def xml_urls(paths):return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="'+ns+'">\n'+''.join('  <url><loc>'+escape(u if u.startswith('http')else ORIGIN+u)+'</loc></url>\n'for u in dict.fromkeys(paths))+'</urlset>\n'
+files=['portals','informatics','iam','informatics-records','informatics-publications','other-public-pages','invest']
+def write_sitemap_index():
+    # The investor host references its single-host URL set from its robots.txt.
+    write('sitemaps/invest.xml', xml_urls([investor_portal.URL]))
+    write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="'+ns+'">\n'+''.join('  <sitemap><loc>'+ORIGIN+'/sitemaps/'+name+'.xml</loc></sitemap>\n'for name in files)+'</sitemapindex>\n')
+
 if sys.argv[1:] == ['--business-sitemap']:
+    write_sitemap_index()
     write('sitemap/index.html', business_sitemap())
     sys.exit(0)
 runtime='window.UniversalPortalNavigation='+json.dumps(config,ensure_ascii=False,separators=(',',':'))+';\n'+(ROOT/'site-navigation/runtime.js').read_text()
@@ -200,8 +214,6 @@ for e in flat(portals['iam']):
  if not e.get('source')or e['url']in seen:continue
  seen.add(e['url']);write(e['url'].strip('/')+'/index.html',chapter((ROOT/'i  a m'/e['source']).read_text(),e,'/vogue/iam/'))
 # Sitemap index separates navigation pages from research records.
-ns='http://www.sitemaps.org/schemas/sitemap/0.9'
-def xml_urls(paths):return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="'+ns+'">\n'+''.join('  <url><loc>'+escape(u if u.startswith('http')else ORIGIN+u)+'</loc></url>\n'for u in dict.fromkeys(paths))+'</urlset>\n'
 write('sitemaps/portals.xml',xml_urls(['/sitemap/','/home/','/read/',*[p['url']for p in config['portals']]]))
 for name in ['iam','informatics']:
  p=portals[name];urls=[e['url']for e in flat(p)if e['url'].startswith('/')]+[p['map'],'/informatics/read/'if name=='informatics'else'/read/#iam']
@@ -213,6 +225,5 @@ write('sitemaps/informatics-records.xml',xml_urls(['/informatics/'+p for p in re
 write('sitemaps/informatics-publications.xml',xml_urls(['/informatics/'+p for p in records if '/publications/'in p]))
 extra=json.loads((ROOT/'tools/website-extra-urls.json').read_text())
 write('sitemaps/other-public-pages.xml',xml_urls(extra))
-files=['portals','informatics','iam','informatics-records','informatics-publications','other-public-pages']
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="'+ns+'">\n'+''.join('  <sitemap><loc>'+ORIGIN+'/sitemaps/'+name+'.xml</loc></sitemap>\n'for name in files)+'</sitemapindex>\n')
+write_sitemap_index()
 print(json.dumps({'maps':3,'informatics_chapters':len(portals['informatics']['entries']),'iam_chapters':len(seen),'sitemap_files':len(files),'runtime_version':runtime_hash}))
