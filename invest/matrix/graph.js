@@ -9,7 +9,105 @@ class MatrixNetwork extends customElements.get("um-participation") {
   }
   updateScroll() {}
   openProfile(id) {
-    this.onProfile(id,{filter:this.filter,query:this.query,search:this.querySelector('input').value,camera:{...this.camera},sector:this.selectedSector,paused:this.paused});
+    this.showConnections(id);
+  }
+  visitProfile(id){
+    this.onProfile(id,{filter:this.filter,query:this.query,search:this.querySelector('input').value,
+      camera:{...this.camera},sector:this.selectedSector,paused:this.paused,trail:this.trail.slice()});
+  }
+  animate(){
+    if(this.trail?.length){cancelAnimationFrame(this.frame);this.frame=null;return}
+    super.animate();
+  }
+  leaveFocus(all=false){
+    if(!this.trail.length)return;
+    this.trail.pop();
+    if(all)this.trail=[];
+    if(this.trail.length){this.paintConnections();return}
+    this.removeAttribute("data-exploring");
+    this.querySelector("[data-results]").textContent=this.resultCount+" participant"+(this.resultCount===1?"":"s");
+    this.focusView.hidden=true;
+    this.focusView.replaceChildren();
+    this.querySelector("[data-network]").hidden=false;
+    this.svg.focus({preventScroll:true});
+    this.lastSize=null;this.draw();this.animate();
+  }
+  showConnections(id){
+    const item=this.items.find(x=>x.id===id);
+    if(!item)return;
+    this.hideSearch?.();
+    const index=this.trail.findIndex(x=>x.id===id);
+    if(index>=0)this.trail.length=index+1;
+    else this.trail.push({id,filter:"All"});
+    this.paintConnections();
+  }
+  paintConnections(){
+    const current=this.trail.at(-1);
+    const item=this.items.find(x=>x.id===current.id);
+    const edges=this.relations(current.id);
+    const view=this.focusView;
+    this.animate();
+    this.setAttribute("data-exploring","");
+    this.querySelector("[data-results]").textContent="Relationships";
+    this.querySelector("[data-network]").hidden=true;
+    view.hidden=false;
+    view.replaceChildren();
+    const make=(tag,parent,text,style)=>{
+      const element=document.createElement(tag);
+      if(style)element.className=style;
+      if(text)element.textContent=text;
+      parent.append(element);return element;
+    };
+    function action(parent,text,click,style){
+      const button=make("button",parent,text,style);button.type="button";
+      button.addEventListener("click",click);return button;
+    }
+    const bar=make("div",view,"","relationBar");
+    const back=action(bar,"All participants",()=>this.leaveFocus(true),"actionLink");
+    if(this.trail.length>1){
+      const parent=this.items.find(x=>x.id===this.trail.at(-2).id);
+      action(bar,"Back to "+parent.short,()=>this.leaveFocus(),"actionLink");
+    }
+    const buttons=make("div",bar,"","filters");
+    const types=[...new Set(edges.flatMap(edge=>edge.links.map(l=>l.type)))];
+    if(!types.includes(current.filter))current.filter="All";
+    const visible=edge=>current.filter==="All"||edge.links.some(l=>l.type===current.filter);
+    if(types.length>1)for(const filter of ["All",...types]){
+      const b=action(buttons,filter,()=>{
+        current.filter=filter;this.paintConnections();
+        view.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+      });
+      b.setAttribute("aria-pressed",String(filter===current.filter));
+    }
+    const rows=edges.filter(visible);
+    const canvas=make("div",view,"","relationScene");
+    const hub=make("div",canvas,"","relationHub");
+    make("small",hub,rows.length+" connection"+(rows.length===1?"":"s"),"compact");
+    make("h2",hub,item.short);
+    action(hub,"Open profile",()=>this.visitProfile(item.id),"actionLink");
+    const nodes=make("div",canvas,"","relationNodes");
+    if(!rows.length)make("p",nodes,"No connections recorded for this profile.","compact");
+    rows.forEach((row,i)=>{
+      const branch=make("div",nodes,"","relationBranch");
+      const links=row.links.filter(l=>current.filter==="All"||l.type===current.filter);
+      const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+      svg.setAttribute("viewBox","0 0 100 100");svg.setAttribute("preserveAspectRatio","none");
+      svg.setAttribute("aria-hidden","true");
+      const start=50+(rows.length-1-2*i)*50;
+      const d="M0 "+start+" C42 "+start+" 58 50 100 50";
+      for(const layer of ["routeWire","matrix-pulse"]){
+        const path=document.createElementNS(svg.namespaceURI,"path");
+        path.setAttribute("d",d);path.setAttribute("class",layer);path.setAttribute("pathLength","100");
+        path.setAttribute("vector-effect","non-scaling-stroke");
+        if(links.every(l=>l.type==="Shared inboxes"))path.setAttribute("stroke-dasharray","4 5");
+        svg.append(path);
+      }
+      branch.append(svg);
+      const node=row.id?action(branch,"",()=>this.showConnections(row.id),"relatedNode"):make("div",branch,"","relatedNode");
+      make("strong",node,row.name);make("small",node,links.map(l=>l.text).join(" · "));
+      if(row.id)node.title="Explore "+row.name;
+    });
+    view.scrollTop=0;back.focus({preventScroll:true});
   }
   addEdge(a,b) {
     super.addEdge(a,b);
@@ -22,6 +120,7 @@ class MatrixNetwork extends customElements.get("um-participation") {
     edge.pulse=pulse;
   }
   draw() {
+    if(this.trail?.length)return;
     super.draw();
     for(const {a,b,pulse} of this.edges){
       pulse.setAttribute("visibility",a.visible&&b.visible?"visible":"hidden");
@@ -58,9 +157,11 @@ class MatrixNetwork extends customElements.get("um-participation") {
     panel.append(utility.querySelector(".network-instructions"),this.querySelector(".network-explanation"));
     utility.remove();
     const show=flag=>{
+      if(flag&&this.trail.length)this.leaveFocus(true);
       panel.hidden=!flag;toggle.setAttribute("aria-expanded",String(flag));
       if(flag){this.clearSector();this.highlight(null);search.focus();search.select()}
     };
+    this.hideSearch=()=>show(false);
     toggle.addEventListener("click",()=>show(panel.hidden));
     this.addEventListener("pointerdown",e=>{
       if(!panel.hidden&&!panel.contains(e.target)&&!toggle.contains(e.target))show(false);
@@ -79,6 +180,7 @@ class MatrixNetwork extends customElements.get("um-participation") {
       if(e.key==="Escape"){
         e.preventDefault();e.stopPropagation();
         if(!panel.hidden){show(false);toggle.focus()}
+        else if(this.trail.length)this.leaveFocus();
         else if(this.selectedSector){this.clearSector();this.highlight(null);this.svg.focus({preventScroll:true})}
         else bar.querySelector("[data-leave-map]").click();
       }else if(e.key==="/"&&e.target!==search&&!e.metaKey&&!e.ctrlKey&&!e.altKey){
@@ -86,7 +188,11 @@ class MatrixNetwork extends customElements.get("um-participation") {
       }
     },{capture:true,signal:this.controller.signal});
   }
-  mount(items,sectors,labels,open,restore) {
+  mount(items,sectors,labels,open,restore,relations) {
+    this.relations=relations;this.trail=[];
+    this.focusView=document.createElement("section");this.focusView.hidden=true;
+    this.focusView.setAttribute("aria-label","Participant relationships");
+    this.focusView.className="relationView";this.append(this.focusView);
     this.items=items;this.data={items,sectors};this.onProfile=open;
     this.query=restore?.query||"";this.filter=restore?.filter||"All";
     this.mode="network";this.dialog={open:false};this.rows=[];
@@ -112,6 +218,7 @@ class MatrixNetwork extends customElements.get("um-participation") {
       const n=this.nodes.find(n=>n.type==="sector"&&n.id===restore.sector);
       if(n)this.activate(n,n.element);
     }
+    if(restore?.trail?.length){this.trail=restore.trail;this.paintConnections()}
     this.observer=new ResizeObserver(()=>{this.lastSize=null;this.draw()});
     this.observer.observe(this.svg);
     document.addEventListener("visibilitychange",()=>this.animate(),{signal:this.controller.signal});

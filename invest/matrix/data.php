@@ -43,22 +43,57 @@ function gate_read(): ?array {
         return $out;
     }catch(Throwable $e){error_log('Matrix evidence unavailable');return null;}
 }
+function assessment_read(): ?array {
+    try {
+        return funding_sql("SELECT phase,kind,link,revision,metric,outcome,target,observed,reason,
+            assessed::date::text AS assessed FROM research_gate.staff_assessments
+            ORDER BY assessed DESC NULLS LAST, proposed_at DESC, id DESC",[],true);
+    } catch(Throwable $e){error_log('Matrix assessments unavailable');return null;}
+}
 function gate_submit(array $req): void {
     $phase=$req['phase']??null;$kind=$req['kind']??null;$link=$req['link']??null;$revision=$req['revision']??null;
     if(!is_int($phase)||$phase<0||$phase>4||!is_string($kind)||!is_string($link)||!is_string($revision)||
        !preg_match('/\A[A-Za-z0-9._-]{1,32}\z/D',$revision)||!gate_link($kind,$link)||
-       array_diff(array_keys($req),['phase','kind','link','revision']))room_json(['message'=>'Use a study record link and a version number.'],422);
-    funding_sql('INSERT INTO research_gate.records(phase,kind,link,revision) VALUES($1,$2,$3,$4) ON CONFLICT DO NOTHING',[$phase,$kind,$link,$revision],true);
+       array_diff(array_keys($req),['phase','kind','link','revision','finding']))room_json(['message'=>'Use a study record link and a version number.'],422);
+    $params=[$phase,$kind,$link,$revision];
+    $record='INSERT INTO research_gate.records(phase,kind,link,revision) VALUES($1,$2,$3,$4) ON CONFLICT DO NOTHING';
+    if(array_key_exists('finding',$req)) {
+        $f=$req['finding'];
+        $allowed=[['prototype'],['validation','stress','connection'],['stress','connection'],['repeatability','stress','connection'],['vision']];
+        if(!is_array($f)||array_diff(array_keys($f),['metric','outcome','target','observed','reason'])||
+            !in_array($kind,['synapse','publication'],true)||!in_array($f['metric']??null,$allowed[$phase],true)||
+            !in_array($f['outcome']??null,['success','mixed','failure'],true))room_json([],422);
+        foreach(['target'=>240,'observed'=>240,'reason'=>300] as $key=>$max){
+            if(!is_string($f[$key]??null)||!trim($f[$key])||preg_match('/[\x00-\x1f]/',$f[$key])||
+               preg_match_all('/./us',$f[$key])>$max)room_json([],422);
+        }
+        // One transaction. No caller can mark a result reviewed, publish it or release funds.
+        funding_sql("WITH linked AS ($record) INSERT INTO research_gate.assessments
+            (phase,kind,link,revision,metric,outcome,target,observed,reason)
+            VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9) ON CONFLICT DO NOTHING",
+            array_merge($params,[$f['metric'],$f['outcome'],$f['target'],$f['observed'],$f['reason']]),true);
+        $matches=funding_sql('SELECT outcome,target,observed,reason FROM research_gate.staff_assessments WHERE phase=$1 AND kind=$2 AND link=$3 AND revision=$4 AND metric=$5',array_merge($params,[$f['metric']]),true);
+        if(!$matches||array_diff_assoc($matches[0],$f))room_json(['message'=>'This version already has a different assessment or is retired. Check the record version.'],409);
+    }else funding_sql($record,$params,true);
     room_audit('matrix-evidence',$_SESSION['invite'],'phase-'.$phase);
-    room_json(['evidence'=>gate_read()]);
+    room_json(['evidence'=>gate_read(),'assessments'=>assessment_read()]);
 }
+
 
 try {
     if ($method==='POST' && ($_GET['route']??'')==='evidence') {
-        if(($_SERVER['CONTENT_LENGTH']??0)>1500||!str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json'))room_json([],400);
-        $proposal=json_decode(file_get_contents('php://input',false,null,0,1501),true);
+        if(($_SERVER['CONTENT_LENGTH']??0)>5000||!str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json'))room_json([],400);
+        $proposal=json_decode(file_get_contents('php://input',false,null,0,5001),true);
         if(!is_array($proposal))room_json([],400);
         gate_submit($proposal);
+    }
+    require_once __DIR__.'/grants.php';
+    if($method==='POST'&&in_array($_GET['route']??'',['grant-draft','grant-save'],true)){
+        if(($_SERVER['CONTENT_LENGTH']??0)>14000||!str_starts_with($_SERVER['CONTENT_TYPE']??'','application/json'))room_json([],400);
+        $request=json_decode(file_get_contents('php://input',false,null,0,14001),true);
+        if(!is_array($request))room_json([],400);
+        if($_GET['route']==='grant-draft')grant_draft($request);
+        grant_save($request);
     }
     $db=funding_private();
     if ($method==='GET') {
@@ -118,11 +153,11 @@ try {
         require_once $base.'/room-fx.php';
         $fx=room_fx();
         $budget=['usd'=>array_merge([33000],array_map(static fn($aud)=>(int)round($aud*$fx['rate']),[35150,81300,154450,48000])),'rate'=>$fx['rate'],'date'=>$fx['date'],'source'=>$fx['source']];
-        $evidence=gate_read();
+        $evidence=gate_read();$assessments=assessment_read();$savedGrants=grant_list();
         // ECB 18 December 2026, kept as a dated cross-rate for offline comparison.
         $live=isset($fx['gbpUSD'],$fx['eurUSD'])&&$fx['gbpUSD']>0.5&&$fx['gbpUSD']<3;
         $comparison=['date'=>$live?$fx['date']:'2026-12-18','GBP'=>$live?$fx['gbpUSD']:1.0704/0.83648,'EUR'=>$live?$fx['eurUSD']:1.0704,'USD'=>1];
-        room_json(compact('publications','delivery','comparison','evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
+        room_json(compact('savedGrants','assessments','publications','delivery','comparison','evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);

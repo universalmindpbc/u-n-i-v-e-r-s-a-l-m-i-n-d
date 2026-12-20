@@ -35,7 +35,7 @@
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
     let fx,delivery=null,publications=[];
-    let token="",busy=false,terms=[],links=[],reviews=[],evidence=null;
+    let token="",busy=false,terms=[],links=[],reviews=[],assessments=null,evidence=null;
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
       const r=roster[i];
@@ -43,7 +43,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      publications=meta.publications||[];delivery=meta.delivery;fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
+      publications=meta.publications||[];delivery=meta.delivery;fx=meta.comparison;assessments=meta.assessments;evidence=meta.evidence;reviews=meta.reviews||[];savedGrants=meta.savedGrants;notes=reviews.flatMap(r=>r.notes);terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const artistEvidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -142,7 +142,7 @@
         '<div class="proTitle">'+mark(i,56)+'<div><h2 class="sectionTitle">'+r.name+'</h2><p class="lede">'+r.alignment+'</p></div></div>';
       const context=state.focus===1?"Performance fees are separate from research funding.":state.focus===2?"Investment interest is unconfirmed.":"Proposed study and PhD · Interest unconfirmed.";
       const jumps='<nav class="profileJumps" aria-label="Profile sections"><a href="#profile-finance">Financial intelligence ↓</a><a href="#profile-contacts">Contacts ↓</a></nav>';
-      return intro+jumps+'<div class="profileBrief"><p>'+safe(r.brief.why||r.fit)+' '+source(r.brief.url,"Evidence")+'</p><p class="opStep">'+safe(step(r))+'</p><div class="trail">'+button("screen-1","Open network "+icon("next"),"actionLink")+(eligible(r)?button("use-"+i,"Use suggested action","actionLink"):"")+'</div>'+introductions()+'</div>'+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
+      return intro+jumps+'<div class="profileBrief"><p>'+safe(r.brief.why||r.fit)+' '+source(r.brief.url,"Evidence")+'</p><p class="opStep">'+safe(step(r))+'</p><div class="trail">'+button("map-"+i,"See connections "+icon("next"),"actionLink")+(eligible(r)?button("use-"+i,"Use suggested action","actionLink"):"")+'</div>'+introductions()+'</div>'+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
         '<p class="lede">'+context+'</p>'+(state.focus!==1?
         '<form class="editor"><label>Stage<select name="stage">'+options(stages,stages[r.stage])+'</select></label><label>Lead<select name="owner">'+options(names,r.owner)+'</select></label>'+
         '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label>'+extraFields(r)+'<label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
@@ -224,10 +224,75 @@
         '<div class="cluster">'+button('profile-'+indexOf(r),'Open profile '+icon("next"),'actionLink')+
         source(fact?.url||b.url||r.intel.facts?.find(f=>f.url)?.url||"","Check source")+'</div>';
     }
+    let savedGrants=[],notes=[];
+    function addFinding(f){
+      const saved=savedGrants?.findIndex(row=>row.url===f.url&&normal(row.title)===normal(f.title))??-1;
+      return saved>=0?button("savedgrant-"+saved,"View saved","actionLink"):
+        button("addgrant-"+notes.indexOf(f),"Add","actionLink",'aria-label="Add '+safe(f.title)+'"');
+    }
+    function grantShelf(){
+      if(!Array.isArray(savedGrants))return '<p role="status">Saved grants are unavailable. Refresh before adding a grant.</p>';
+      if(!savedGrants.length)return "";
+      return '<details class="savedGrants"><summary>Saved grants · '+savedGrants.length+'</summary>'+
+        savedGrants.map((r,i)=>button("savedgrant-"+i,'<span>'+safe(r.title)+'<small>'+safe([r.funder,r.amount].filter(Boolean).join(" · "))+'</small></span><small>'+safe(r.stage)+(r.deadline?' · '+safe(r.deadline):'')+'</small>'+icon("next"),"savedEntry")).join("")+'</details>';
+    }
+    function grantEditor(note,existing){
+      const d=document.createElement("dialog");d.className="grantEditor";
+      d.setAttribute("aria-labelledby","grantTitle");
+      const original=existing||{title:note?.title||"",url:note?.url||"",action:note?.action||""};
+      const input=(key,label,limit,type="text",required=false)=>'<label>'+label+'<input type="'+type+'" name="'+key+'" maxlength="'+limit+'" '+(required?"required":"")+' value="'+safe(original[key]||"")+'"></label>';
+      d.innerHTML='<form class="grantForm"><div class="rail full"><h2 id="grantTitle">'+(existing?"Edit grant":"Add grant")+'</h2><button type="button" data-cancel aria-label="Close">'+icon("close",21)+'</button></div>'+
+        input("title","Grant title",220,"text",true)+input("url","Official source",1024,"url",true)+
+        (existing?"":'<label class="full">Public grant description<textarea name="excerpt" rows="3" maxlength="7000" placeholder="Paste the eligibility, amount and closing date from the funder.">'+safe(note?[note.title,note.note,note.action].join("\n"):"")+'</textarea></label>'+
+          '<div class="full rail"><button type="button" data-draft class="actionLink">Fill with AI '+icon("next")+'</button><small>Uses the text above. Check against the official source.</small></div>')+
+        input("funder","Funder",150)+input("amount","Award and currency",100)+input("deadline","Closing date",10,"date")+
+        '<label>Stage<select name="stage">'+options(["Review","Preparing","Submitted","Awarded","Closed"],original.stage||"Review")+'</select></label>'+
+        '<label class="full">Eligibility<textarea name="eligibility" rows="2" maxlength="500">'+safe(original.eligibility||"")+'</textarea></label>'+
+        '<label class="full">Next step<textarea name="action" rows="2" maxlength="300">'+safe(original.action||"")+'</textarea></label>'+
+        '<div class="full rail"><output role="status"></output><button type="submit" class="solid">Save grant</button></div></form>';
+      studio.append(d);
+      const form=d.querySelector("form"),out=form.querySelector("output"),fill=form.querySelector("[data-draft]");
+      const fields=form.elements,controller=new AbortController();
+      let waiting=false;
+      const request=async(drafting)=>{
+        if(waiting)return;
+        const body=Object.fromEntries(new FormData(form));
+        const text=[body.title,body.excerpt].filter(Boolean).join("\n").trim();
+        delete body.excerpt;
+        if(drafting&&!text){out.textContent="Paste the public grant text first.";return}
+        if(existing){body.id=existing.id;body.revision=existing.revision}
+        waiting=true;out.textContent=drafting?"Preparing draft…":"Saving…";
+        for(const field of fields)if(!field.hasAttribute("data-cancel")&&field.tagName!=="OUTPUT")field.disabled=true;
+        try{
+          const res=await fetch(endpoint+'?route=grant-'+(drafting?'draft':'save'),{method:"POST",signal:controller.signal,
+            headers:{"Content-Type":"application/json","X-Matrix-Token":token},body:JSON.stringify(drafting?{text}:body)});
+          if(res.status===403){clear();return}
+          const value=await res.json();
+          if(!res.ok)throw Error(value.message||(drafting?"Draft unavailable. Enter details manually.":"Unable to save this entry."));
+          if(drafting){
+            for(const key of ["title","funder","eligibility","amount","deadline","action"]){
+              if(!fields[key].value.trim()&&value.draft[key])fields[key].value=value.draft[key];
+            }
+            out.textContent="AI draft ready. Review before saving.";
+          }else{
+            savedGrants=[value.saved,...savedGrants.filter(x=>x.id!==value.saved.id)].sort((a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"));
+            d.close();render();$(".savedGrants").open=true;
+            $(".savedGrants summary").focus({preventScroll:true});status.textContent="Grant saved.";
+          }
+        }catch(err){if(!controller.signal.aborted)out.textContent=err.message}
+        finally{waiting=false;for(const field of fields)field.disabled=false}
+      };
+      form.addEventListener("submit",e=>{e.preventDefault();request(false)});
+      form.querySelector("[data-cancel]").addEventListener("click",()=>d.close());
+      d.addEventListener("close",()=>{controller.abort();d.remove()},{once:true});
+      fill?.addEventListener("click",()=>request(true));
+      d.showModal();if(note)request(true);
+    }
+
     function agentHeader(){
       const line=delivery?.checked?("Last automatic check · "+delivery.checked+" Sydney"):"No completed automatic check recorded";
       const items=(delivery?.feeds||[]).map(d=>'<span class="'+(d.ok?"":"warning")+'">'+safe(d.name)+(d.ok?" · checked":" · unavailable")+'</span>').join("");
-      return '<header class="agentHeader"><div class="rail"><h2 class="minor">Grant agent</h2><span class="compact">Runs daily · '+safe(line)+'</span></div><div class="agentFeeds">'+items+'</div></header>';
+      return '<header class="agentHeader"><div class="rail"><div class="cluster"><h2 class="minor">Grant agent</h2>'+button("newgrant","Add grant "+icon("next"),"actionLink")+'</div><span class="compact">Runs daily · '+safe(line)+'</span></div><div class="agentFeeds">'+items+'</div></header>';
     }
     function sinceYesterday(){
       if(!reviews.length)return '<p class="watchLine">Daily grant check unavailable. Review dates at the source.</p>';
@@ -238,12 +303,12 @@
       const renderNote=f=>{
         const i=roster.findIndex(r=>r.key===f.profile&&eligible(r));
         if(f.profile&&i===-1)return "";
-        return '<article><span class="compact">'+safe(f.kind)+'</span><h4>'+safe(f.title)+'</h4><p>'+safe(f.note)+'</p><p class="opStep">'+safe(f.action)+'</p><div class="cluster">'+source(f.url,"Official source")+(i>=0?button("profile-"+i,"Open profile "+icon("next"),"actionLink"):"")+'</div></article>';
+        return '<article><span class="compact">'+safe(f.kind)+'</span><h4>'+safe(f.title)+'</h4><p>'+safe(f.note)+'</p><p class="opStep">'+safe(f.action)+'</p><div class="cluster">'+source(f.url,"Official source")+addFinding(f)+(i>=0?button("profile-"+i,"Open profile "+icon("next"),"actionLink"):"")+'</div></article>';
       };
       const prev=reviews.slice(1).filter(x=>x.notes.length);
       const heading=fresh?"Since yesterday":"Last grant check";
       const first=d.notes[0];
-      const lead=first?'<div class="latestGrant"><div><span class="compact">'+safe(heading)+' · '+safe(first.kind)+'</span><strong>'+safe(first.title)+'</strong><p>'+safe(first.action)+'</p></div>'+source(first.url,"Official source")+'</div>':"";
+      const lead=first?'<div class="latestGrant"><div><span class="compact">'+safe(heading)+' · '+safe(first.kind)+'</span><strong>'+safe(first.title)+'</strong><p>'+safe(first.action)+'</p></div>'+'<div class="cluster">'+source(first.url,"Official source")+addFinding(first)+'</div>'+'</div>':"";
       return lead+'<details class="watchLine"><summary><span>'+heading+'</span><small>'+safe(d.status==="baseline"?"First review · "+n+" items":status)+' · '+safe(stamp(d))+'</small></summary>'+
         '<p class="compact">'+(fresh?'':'No check recorded today. ')+(d.status==="failed"?"The search did not finish.":d.status==="partial"?"Some sources were unavailable.":safe(d.source_count)+" references in this review.")+' Review these findings before acting.</p>'+
         (n?'<div class="newsGrid">'+d.notes.map(renderNote).join("")+'</div>':'')+
@@ -318,7 +383,7 @@
         let n=0;
         return summary+window.matrixGlobal.replaceAll("</article>",()=>button("region-"+n,"Review "+regions[n++]+" priorities "+icon("next"),"actionLink")+"</article>");
       }
-      if(f===2)return agentHeader()+sinceYesterday()+grantField(grantRows());
+      if(f===2)return agentHeader()+grantShelf()+sinceYesterday()+grantField(grantRows());
       const sources=funding().map((l,i)=>{
         const sum=roster.filter(r=>r.bucket===l).reduce((t,r)=>t+r.committed,0);
         return button("lens-"+(6+i),'<span>'+l+'</span><strong>US$185,000</strong><small>'+fmt(Math.max(0,185000-sum))+' to secure</small>',"target",pressed(f===6+i));
@@ -384,62 +449,68 @@
     const recordStates={verified:"Verified",review:"In review",attention:"Needs attention"};
     const decisions={unlocked:"Unlocked",pending:"Pending",hold:"On hold"};
     const phaseRows=i=>(evidence||[]).filter(x=>Number(x.phase)===i);
+    function resultLabel(key){
+      return '<span class="phaseSignal '+key+'">'+MatrixInsights.labels[key]+'</span>';
+    }
+    function measured(phaseIndex){
+      return MatrixInsights.performance(assessments,phaseIndex);
+    }
     function evidencePanel(){
-      if(!Array.isArray(evidence))return '<p class="lede">Evidence unavailable. Check the register before reporting a decision.</p>';
-      const entries=phaseRows(phase),decision=entries.find(x=>x.kind==="decision");
-      const decisionLabel=decisions[decision?.status]||"No decision recorded";
-      const groups=[
-        ["synapse","Sage Bionetworks · Synapse","https://www.synapse.org/Synapse:syn78380796","Restricted project"],
-        ["desci","DeSci Publish · IPFS","https://universalmind.tv/informatics/read/provenance.html#desci","Archive record"],
-        ["protocol","Study plan"],["registration","Trial registration"],["publication","Other publications"],["proof","Archive proof"]
-      ];
-      const rows=groups.map(([kind,title,href,label])=>{
-        const scan=publications.find(entry=>entry.provider===kind);
-        const check=scan?'<small class="feedCheck">'+safe(scan.checked)+' Sydney · '+(scan.status==='complete'?Number(scan.eligible)+' matching public records':scan.status==='partial'?'Partial check':'Feed unavailable')+'</small>':"";
-        const matches=entries.filter(x=>{
-          const provider=x.link?.startsWith("https://publish.desci.com/")?"desci":/^https:\/\/(?:www\.)?synapse\.org\//.test(x.link)?"synapse":x.kind;
-          return provider===kind;
-        });
-        return '<div class="evRow"><span>'+title+check+(href?'<small>'+source(href,label)+source("https://universalmind.tv/informatics/read/archive/20261026/"+kind+"-verification.json.txt","Archive receipt")+'</small>':'')+'</span><div>'+(matches.length?matches.map(x=>
-          '<div class="evItem"><span class="evFlag '+safe(x.status)+'">'+safe(recordStates[x.status])+'</span>'+
-          source(x.link,"Version "+x.revision)+'<small>'+safe(x.day)+' · '+(Number(x.shared)?"Cleared for investors":"Internal")+'</small></div>'
-        ).join(""):'<span class="evFlag emptyRecord">No link yet</span>')+'</div></div>';
+      const {measures,status:overall}=measured(phase);
+      const performance=measures.map(({question,row,status})=>
+        '<div class="resultLine"><span>'+question+'</span>'+resultLabel(status)+
+        (row?'<p>'+safe(row.observed)+' · Target '+safe(row.target)+'</p><small>'+safe(row.reason)+' '+source(row.link,"Results · "+row.revision)+'</small>':"")+'</div>'
+      ).join("");
+      const pending=(assessments||[]).filter(r=>Number(r.phase)===phase&&!r.assessed);
+      const entries=phaseRows(phase),decision=entries.find(r=>r.kind==="decision");
+      const title=phase===0?"Prototype performance":phase===4?"Computer vision performance":phase===2?"Intervention efficacy":phase===1?"Validation and participant outcomes":"Repeatability and participant outcomes";
+      const heading='<div class="phasePerformance"><h5>'+title+'</h5>'+performance+
+        (phase===2&&measures.every(m=>m.row)&&overall==="unknown"?'<small>Compare both measures from the same study version for an overall result.</small>':'')+'</div>';
+      if(!Array.isArray(evidence))return heading+'<p class="compact">Study links unavailable.</p>';
+      const files=entries.filter(x=>x.kind!=="decision").map(x=>
+        '<p class="evItem">'+source(x.link,(recordTypes[x.kind]||"Record")+" · "+x.revision)+'<small>'+safe(recordStates[x.status]||"Check review")+' · '+safe(x.day)+' · '+(Number(x.shared)?"Cleared for investors":"Internal")+'</small></p>').join("");
+      const providers=[
+        ["synapse","Sage Bionetworks · Synapse","https://www.synapse.org/Synapse:syn78380796"],
+        ["desci","DeSci Publish · IPFS","https://universalmind.tv/informatics/read/provenance.html#desci"]
+      ].map(([kind,title,url])=>{
+        const scan=publications.find(x=>x.provider===kind);
+        return '<div class="evItem">'+source(url,title)+
+          (scan?'<small class="feedCheck">'+safe(scan.checked)+' Sydney · '+(scan.status==="complete"?Number(scan.eligible)+" public matches":scan.status==="partial"?"Partial check":"Feed unavailable")+'</small>':"")+
+          source("https://universalmind.tv/informatics/read/archive/20261026/"+kind+"-verification.json.txt","Archive receipt")+'</div>';
       }).join("");
-      const next=entries.some(x=>x.status==="attention")?"Check the flagged record with the research lead.":
-        entries.some(x=>x.status==="review")?"Ask the research lead to verify the linked record.":
-        !entries.some(x=>x.status==="verified")?"Ask the research lead for the study plan or a versioned record.":"Check the funding decision separately before discussing a release.";
-      const controls=gates.map((g,i)=>{
-        const items=phaseRows(i).filter(x=>x.kind!=="decision");
-        const mark=["attention","review","verified"].find(k=>items.some(x=>x.status===k));
-        return button("record-"+i,'<span>'+(i===4?"Computer vision":g[0])+'</span><small class="evFlag '+(mark||"emptyRecord")+'">'+
-          (mark?recordStates[mark]:"No records")+'</small>',"evChoice",pressed(i===phase));
-      }).join("");
-      return '<section class="evPanel" aria-label="Evidence by phase"><div class="rail"><div><p class="kicker">Research register</p><h3 class="minor" tabindex="-1" id="evHeading">Evidence register</h3></div>'+
-        '<p class="compact">Funding · '+safe(decisionLabel)+(decision?' · '+safe(decision.day):'')+'</p></div>'+
-        '<p class="lede fine">This register stays separate from the scenario. Green confirms a reviewed record. Funding requires its own decision. The archive receipts cover the Informatics snapshot of 26 October 2026.</p>'+
-        '<div class="evTabs">'+controls+'</div><div class="evTitle" aria-live="polite">'+gates[phase][3]+'</div>'+rows+
-        '<p class="lede fine">Daily checks look for Universal Mind and a phase number or computer vision in public Synapse DOI titles and recent DeSci publications. New links enter staff review. Private drafts stay private.</p>'+
-        '<p class="next">'+next+'</p><details class="evAdd"><summary>Link evidence for review</summary>'+
-        '<p class="lede fine">Use a permanent link from Synapse, DeSci Publish, a trial registry, OSF, PubMed, Informatics or a DOI. Keep participant information, passwords and access tokens out of this form.</p>'+
-        '<form class="evForm"><label>Record type<select name="kind">'+Object.entries(recordTypes).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join("")+'</select></label>'+
+      const options=measures.map(m=>'<option value="'+m.key+'">'+m.question+'</option>').join("");
+      const panelTitle=phase===0?"Prototype results":phase===4?"Computer vision results":"RCT results";
+      return heading+'<details class="evPanel"><summary>'+panelTitle+' · evidence and review'+(pending.length?' ('+pending.length+' awaiting review)':'')+'</summary>'+
+        '<p class="compact">Only reviewed outcomes set the colours. Funding · '+safe(decisions[decision?.status]||"No decision recorded")+'</p>'+
+        pending.map(r=>'<p class="evItem">'+safe(MatrixInsights.measures[r.metric])+' · '+safe(MatrixInsights.labels[r.outcome])+' · '+source(r.link,"Version "+r.revision)+' · Awaiting review</p>').join("")+files+
+        '<details class="evAdd"><summary>Add results or a study link</summary>'+
+        '<p class="fine">Use aggregate findings only. Leave out participant details and private access codes.</p>'+
+        '<form class="evForm"><label class="full">Outcome to assess<select name="metric"><option value="">Study link only</option>'+options+'</select></label>'+
+        '<fieldset class="findingFields full" hidden disabled><label>Result<select name="outcome" required><option value="">Choose an outcome</option><option value="success">Success</option><option value="mixed">Mixed or inconclusive</option><option value="failure">Failure</option></select></label>'+
+        '<label>Agreed target<input name="target" required maxlength="240"></label><label>Observed result<input name="observed" required maxlength="240"></label>'+
+        '<label class="full">What does it mean?<input name="reason" required maxlength="300"></label></fieldset>'+
+        '<label>Source<select name="kind">'+["publication","synapse","protocol","registration","proof"].map(k=>'<option value="'+k+'">'+recordTypes[k]+'</option>').join("")+'</select></label>'+
         '<label>Study record URL<input type="url" required name="link" maxlength="480" placeholder="https://" autocomplete="off"></label>'+
         '<label>Version<input required name="revision" pattern="[A-Za-z0-9._\\-]{1,32}" maxlength="32" placeholder="v1"></label>'+
         '<button type="submit" class="solid">Save for review</button><output role="status"></output></form></details>'+
-        '<div class="cluster">'+source("https://publish.desci.com/","DeSci Publish")+
-        source("https://universalmind.tv/informatics/read/provenance.html","Archive history")+'</div></section>';
+        '<details class="evAdd"><summary>Synapse and DeSci source checks</summary>'+providers+'</details></details>';
     }
+
     async function submitEvidence(form){
       if(busy)return;
       const output=form.querySelector("output");
-      const data={phase,...Object.fromEntries(new FormData(form))};
+      const {metric,kind,link,revision,...fields}=Object.fromEntries(new FormData(form));
+      const data={phase,kind,link,revision,...(metric?{finding:{metric,...fields}}:{})};
       busy=true;output.textContent="Saving…";form.querySelector("button").disabled=true;
       try{
         const res=await fetch(endpoint+"?route=evidence",{method:"POST",headers:{"Content-Type":"application/json","X-Matrix-Token":token},body:JSON.stringify(data)});
         if(res.status===403){clear();return}
         const reply=await res.json();
-        if(!res.ok||!Array.isArray(reply.evidence))throw Error();
+        if(!res.ok||!Array.isArray(reply.evidence)){output.textContent=reply.message||"Check the source, version and assessment fields.";return}
+        assessments=reply.assessments;
         evidence=reply.evidence;render();
-        status.textContent="Evidence register refreshed";
+        $(".evPanel").open=true;
+        status.textContent="Saved for review";
         $(".evPanel").scrollIntoView({block:"nearest"});
       }catch{output.textContent="Unable to confirm the record. Check the link, type and version, then try again."}
       finally{busy=false;form.querySelector("button").disabled=false;}
@@ -450,19 +521,18 @@
 
       const selected=gates[phase], amount=costs.slice(1,vision?5:4).reduce((a,b)=>a+b,0);
       const next=phase===1?2:phase===2?3:null;
-      const gate=(g,i)=>button("gate-"+i,'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="'+g[5]+'"/></svg><small>'+g[0]+'</small><strong>'+g[1]+'</strong><span>'+(i===4?'Phase 1 subset':'N = '+g[2])+'</span><b>'+price(i)+'</b><small>'+(passed[i]?'Modelled pass':eligibleGate(i)?'For review':i===4?'Optional':'Pending prior gate')+'</small>',"fundGate g"+i,pressed(i===phase));
+      const gate=(g,i)=>button("gate-"+i,'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="'+g[5]+'"/></svg><small>'+g[0]+'</small><strong>'+g[1]+'</strong><span>'+(i===4?'Phase 1 subset':'N = '+g[2])+'</span><b>'+price(i)+'</b>'+resultLabel(measured(i).status),"fundGate g"+i,pressed(i===phase));
       return '<section class="funnel" aria-label="Research funding stage gates"><div class="rail"><div><p class="kicker">Research budget · planning scenario</p><h3 class="minor">Research stage gates</h3></div>'+
         '<label class="optionCam"><input class="box" type="checkbox" data-vision '+(vision?'checked':'')+'>Include optional computer vision</label></div>'+
         '<p class="lede">Select a phase to explore its budget and review criteria. The funnel widens as the clinical study progresses. Phase 0 is separate corporate research.</p>'+
-        '<div class="registerJump">'+button("evidence","Evidence register "+icon("next"),"actionLink")+'<small>Synapse · DeSci Publish</small></div>'+
         '<div class="gateScroll"><div class="gateFlow">'+gates.slice(0,4).map(gate).join("")+'</div></div>'+
-        '<div class="gateInfo">'+gate(gates[4],4)+'<div class="gateText" aria-live="polite"><h4>'+selected[3]+' · '+price(phase)+'</h4><p>'+selected[4]+'</p>'+
+        '<div class="gateInfo">'+gate(gates[4],4)+'<div class="gateText" aria-live="polite"><h4>'+selected[3]+' · '+price(phase)+'</h4>'+evidencePanel()+'<p>'+selected[4]+'</p>'+
         (phase===4&&!vision?'<p>Include the option above to model its cost.</p>':!eligibleGate(phase)?'<p>Review Phase '+(phase-1)+' first. Count and milestone review are both required.</p>':
         '<div class="cluster">'+(phase===4?'':'<label>Participants in scenario <input data-count type="number" min="0" max="10000" step="1" value="'+counts[phase]+'"></label>')+
         '<label><input type="checkbox" class="box" data-pass '+(passed[phase]?'checked ':'')+(ok(phase)?'':'disabled')+'>'+(phase===4?'Model a reliable signal':'Model successful review')+'</label></div>'+
         '<p class="outcome">'+(passed[phase]?(next?'Next proposed release · '+price(next)+' for Phase '+next:phase===4?'Further funding review · amount to confirm':phase===0?'Prototype review complete in this scenario. Clinical funding has its own approvals.':'Final review in this scenario.'):(next?'A successful review opens '+price(next)+' for Phase '+next+'.':'Awaiting review in this scenario.'))+'</p>')+'</div></div>'+
         '<div class="rail"><div><p class="kicker">Clinical research'+(vision?' + computer vision':'')+'</p><h3 class="minor">US'+fmt(amount)+'</h3></div><div><p class="kicker">Including Phase 0</p><h3 class="minor">US'+fmt(amount+costs[0])+' of US$555,000</h3></div>'+button("resetgates","Reset scenario","thin")+'</div>'+
-        '<p class="lede fine">Illustrative estimates within the raise. Clinical release requires funding, ethics, protocol and milestone approvals. This simulation saves no decisions. '+safe(budget.source)+' · '+safe(budget.date)+' · US$'+Number(budget.rate).toFixed(6)+' per A$1. Phase 0 is budgeted in USD.</p></section>'+evidencePanel();
+        '<p class="lede fine">Illustrative estimates within the raise. Clinical release requires funding, ethics, protocol and milestone approvals. This simulation saves no decisions. '+safe(budget.source)+' · '+safe(budget.date)+' · US$'+Number(budget.rate).toFixed(6)+' per A$1. Phase 0 is budgeted in USD.</p></section>';
     }
 
     function mail(){
@@ -541,24 +611,15 @@
     }
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
     let stopped=false;
+    function related(id){
+      return MatrixInsights.connections(roster,roster.find(r=>r.key===id),eligible);
+    }
     function introductions(){
-      const r=roster[state.id], routes=new Map(), list=[];
-      const addresses=d=>new Set([...d.addresses.filter(x=>!x[2]).map(x=>x[0]),...d.sources.filter(s=>!s.stop).map(s=>s.email)].filter(Boolean).map(v=>v.toLowerCase()));
-      const own=addresses(r),rel=r.brief.connections||{};
-      if(eligible(r)){
-        if(["Jo","Ben"].includes(r.via))list.push({name:r.via,note:r.relationship,known:true});
-        for(const d of roster){
-          if(d===r||!eligible(d))continue;
-          const via=r.via===d.key,reverse=d.via===r.key,common=rel[d.key]||rel[d.raw];
-          const shared=[...addresses(d)].some(a=>own.has(a));
-          if(via||reverse||common||shared){
-            const note=via?"Via · "+r.relationship:reverse?"Onward · "+d.relationship:common||"Shared inbox";
-            routes.set(d,{name:d.name,note:safe(note),i:indexOf(d),known:via||reverse,rank:via?0:reverse?1:common?2:3});
-          }
-        }
-      }
-      list.push(...[...routes.values()].sort((a,b)=>a.rank-b.rank));
-      return list.length?'<details class="matrixRoutes"><summary>Introductions · '+list.length+'</summary><p class="fine">Check shared inboxes and affiliations before requesting an introduction.</p><div class="routeList">'+list.map(c=>c.i==null?'<p>'+c.name+' · '+safe(c.note)+'</p>':button("profile-"+c.i,c.name+' · '+c.note+" "+icon("up",14),"actionLink")).join("")+'</div></details>':"";
+      const list=related(roster[state.id].key);
+      return list.length?'<details class="matrixRoutes"><summary>Introductions · '+list.length+'</summary><div class="routeList">'+list.map(c=>{
+        const note=safe(c.name+" · "+c.links.map(l=>l.text).join(" · "));
+        return c.id?button("profile-"+roster.findIndex(r=>r.key===c.id),note+" "+icon("up",14),"actionLink"):"<p>"+note+"</p>";
+      }).join("")+'</div></details>':"";
     }
     let graphState=null, graphOrigin={screen:7,lens:0,profile:false};
     function exitGraph(){
@@ -581,7 +642,7 @@
           <div data-empty hidden>No matches. <button type="button" class="actionLink">Clear filters</button></div>
           <div data-hits></div>
         </div>
-        <section class="participation-network" data-network aria-label="Interactive prospective strategic ecosystem"><span data-network-count hidden></span><div class="network-stage"><svg data-network-svg viewBox="0 0 1200 660" role="group" aria-label="Interactive participant network. Drag nodes or the canvas, scroll to zoom, or select a participant to open its profile." tabindex="0"><defs><radialGradient id="sector-halo"><stop offset="0" stop-color="#b398ff" stop-opacity=".52"/><stop offset=".35" stop-color="#9454ff" stop-opacity=".2"/><stop offset="1" stop-color="#9454ff" stop-opacity="0"/></radialGradient></defs><g data-world><g data-edges></g><g data-nodes></g></g></svg><div class="network-controls" role="group" aria-label="Network controls"><button data-zoom="in" title="Zoom in" aria-label="Zoom in"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M8 2v12" stroke="currentColor"/></svg></button><button data-zoom="out" title="Zoom out" aria-label="Zoom out"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" stroke="currentColor"/></svg></button><button data-fit title="Fit whole graph" aria-label="Fit whole graph">${icon("zen",19)}</button><button data-network-motion aria-pressed="false">Pause motion</button></div></div><p class="network-instructions">Drag to explore · Scroll or pinch to zoom · Select a participant</p><p class="network-explanation">Connections show prospective alignment with Universal Mind and shared categories.</p><div class="network-sector-selection" data-sector-selection hidden><div><h2 data-sector-title></h2><button data-clear-sector aria-label="Clear sector selection">Show all</button></div><ul data-sector-list></ul></div></section>
+        <section class="participation-network" data-network aria-label="Interactive prospective strategic ecosystem"><span data-network-count hidden></span><div class="network-stage"><svg data-network-svg viewBox="0 0 1200 660" role="group" aria-label="Interactive participant network. Drag nodes or the canvas, scroll to zoom, or select a participant to explore relationships." tabindex="0"><defs><radialGradient id="sector-halo"><stop offset="0" stop-color="#b398ff" stop-opacity=".52"/><stop offset=".35" stop-color="#9454ff" stop-opacity=".2"/><stop offset="1" stop-color="#9454ff" stop-opacity="0"/></radialGradient></defs><g data-world><g data-edges></g><g data-nodes></g></g></svg><div class="network-controls" role="group" aria-label="Network controls"><button data-zoom="in" title="Zoom in" aria-label="Zoom in"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M8 2v12" stroke="currentColor"/></svg></button><button data-zoom="out" title="Zoom out" aria-label="Zoom out"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" stroke="currentColor"/></svg></button><button data-fit title="Fit whole graph" aria-label="Fit whole graph">${icon("zen",19)}</button><button data-network-motion aria-pressed="false">Pause motion</button></div></div><p class="network-instructions">Drag to explore · Scroll or pinch to zoom · Select a participant</p><p class="network-explanation">Connections show prospective alignment with Universal Mind and shared categories.</p><div class="network-sector-selection" data-sector-selection hidden><div><h2 data-sector-title></h2><button data-clear-sector aria-label="Clear sector selection">Show all</button></div><ul data-sector-list></ul></div></section>
       </um-matrix-network>`;
     }
     function mountGraph(){
@@ -620,7 +681,7 @@
     window.addEventListener("pagehide",()=>{delete window.matrixLocalAnswer;window.UniversalOneResearch?.resetAccess()});
     const guide=[
       "See where each conversation stands, who is responsible and when to follow up.",
-      "Explore all six sectors. Select a participant to see their profile and introductions.",
+      "Explore all six sectors. Select a name to see its relationships and open the profile.",
       "Search everyone in the CRM and compare profiles, funding amounts and contact details.",
       "See how much we need, what is committed and what each research phase costs.",
       "Preview a personalised email for a contact. Sending is disabled.",
@@ -667,20 +728,61 @@
       if(!state.profile&&s===3)pos=phase;
       const graph=$("um-matrix-network"),resume=graph&&!graph.paused;
       if(resume){graph.paused=true;graph.animate()}
+      let overview=false, destination=null;
+      const dueNext=roster.filter(r=>eligible(r)&&r.action&&!r.done&&r.date).sort((a,b)=>compare(a,b,"due"))[0];
+      const priority=dueNext||roster.filter(eligible).sort((a,b)=>compare(a,b,"priority"))[0];
+      const showSnapshot=()=>{
+        const sum=(key,rows=roster)=>rows.reduce((v,r)=>v+(Number(r[key])||0),0);
+        const parts=funding().map(name=>{
+          const value=sum("committed",roster.filter(r=>r.bucket===name));
+          return '<div><span>'+safe(name)+'</span><progress aria-label="'+safe(name)+' committed" value="'+Math.min(value,185000)+'" max="185000"></progress><small>'+fmt(value)+' of $185,000</small></div>';
+        }).join("");
+        const research=gates.map((gate,i)=>'<div><span>'+(i===4?"Computer vision":gate[0])+'</span>'+resultLabel(measured(i).status)+'</div>').join("");
+        return '<section class="quietSummary" aria-label="Project overview"><img src="'+flower+'" alt="" width="38" height="38"><p class="kicker">Universal Mind</p>'+
+          '<h2>US'+fmt(Math.max(0,555000-sum("committed")))+' to secure</h2>'+
+          '<p>'+fmt(sum("committed"))+' committed toward US$555,000 · '+fmt(sum("received"))+' received</p>'+
+          '<div class="quietShares">'+parts+'</div><div class="quietResearch">'+research+'</div>'+
+          (priority?'<p class="kicker">'+(dueNext?'Next follow-up · '+safe(priority.date):'Next priority')+'</p><h3>'+priority.name+'</h3><p>'+safe(step(priority))+'</p>'+
+          '<button class="actionLink" data-priority>Open next step '+icon("next")+'</button>':'')+'</section>';
+      };
       const draw=()=>{
         const r=list[pos];
         const title=!r?"Nothing pending":Array.isArray(r)?safe(r[1]):r.name;
         const copy=!r?"":Array.isArray(r)?safe(r[4]):safe(r.action&&!r.done?r.action:step(r));
         const label=!r?"":Array.isArray(r)?r[0]+" · US"+fmt(budget.usd[pos]):safe(r.bucket)+(r.date&&!r.done?" · "+safe(r.date):"");
-        panel.innerHTML='<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button>'+
-          '<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p></article>'+
-          (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':"");
+        const url=grants&&r&&!Array.isArray(r)?grantFact(r)?.url||r.brief.url:"";
+        const action=!r?"":url?source(url,"Check eligibility"):'<button class="actionLink" type="button" data-zen-act>'+
+          (Array.isArray(r)?"Review this phase":!eligible(r)?"View profile":r.action&&!r.done?"Review follow-up":"Plan next step")+' '+icon("next")+'</button>';
+        panel.innerHTML='<div class="quietHead"><button data-overview aria-pressed="'+overview+'">'+(overview?icon("back")+' Back':'Overview')+'</button><button type="button" class="quietExit" data-exit autofocus>Exit Zen</button></div>'+
+          (overview?showSnapshot():'<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p><div class="zenAct">'+action+'</div></article>'+
+          (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':""));
       };
-      function move(delta){if(list.length<2)return;pos=(pos+list.length+delta)%list.length;draw();d.querySelector('[data-shift="'+delta+'"]').focus({preventScroll:true})}
+      function move(delta){if(overview||list.length<2)return;pos=(pos+list.length+delta)%list.length;draw();d.querySelector('[data-shift="'+delta+'"]').focus({preventScroll:true})}
       d.addEventListener("click",e=>{
         if(e.target.closest("[data-exit]"))d.close();
+        if(e.target.closest("[data-overview]")){
+          overview=!overview;draw();d.scrollTop=0;panel.querySelector("[data-overview]").focus({preventScroll:true});return;
+        }
+        if(e.target.closest("[data-zen-act],[data-priority]")){
+          const r=overview?priority:list[pos];
+          destination=()=>{
+            if(Array.isArray(r)){
+              phase=pos;render();$(".gateInfo").scrollIntoView({block:"center"});
+              $(".fundGate[aria-pressed=true]")?.focus({preventScroll:true});
+            }else{
+              if(!state.profile||current!==r){state.profile=true;state.id=indexOf(r);state.focus=0;render()}
+              const target=$(".editor [name=action]")||$(".proTitle h2");
+              if(target){
+                if(target.name==="action"&&!target.value&&eligible(r))target.value=step(r).slice(0,150);
+                target.scrollIntoView({block:"center"});target.focus({preventScroll:true});
+              }
+            }
+          };
+          d.close();return;
+        }
         const nav=e.target.closest("[data-shift]");if(nav)move(+nav.dataset.shift);
       });
+
       d.addEventListener("keydown",e=>{
         e.stopPropagation();
         if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();move(e.key==="ArrowRight"?1:-1)}
@@ -689,7 +791,7 @@
       d.addEventListener("close",()=>{
         d.remove();document.body.classList.remove("matrixQuiet");btn.setAttribute("aria-pressed","false");
         if(resume&&graph.isConnected){graph.paused=false;graph.animate()}
-        resizeCanvas();
+        resizeCanvas();destination?.();
       },{once:true});
       hideHelp();draw();studio.append(d);document.body.classList.add("matrixQuiet");
       btn.setAttribute("aria-pressed","true");d.showModal();
@@ -767,8 +869,12 @@
       }
       if(action==="screen"){graphState=null;setScreen(i===8?7:i);state.lens=i===8?2:0;}
       else if(action==="lens"||action==="region"){setScreen(7);state.lens=action==="region"?9+i:i;window.scrollTo(0,0)}
+      else if(["newgrant","addgrant","savedgrant"].includes(action)){
+        if(!Array.isArray(savedGrants)){status.textContent="Refresh to load saved grants.";return}
+        grantEditor(action==="addgrant"?notes[i]:null,action==="savedgrant"?savedGrants[i]:null);return
+      }
       else if(action==="grantlist"){showGrantList=!showGrantList}
-      else if(action==="map"){graphState=null;setScreen(1);state.id=i;window.scrollTo(0,0)}
+      else if(action==="map"){graphState={trail:[{id:roster[i].key,filter:"All"}]};setScreen(1);state.id=i;window.scrollTo(0,0)}
       else if(action==="use"){
         const field=$(".editor [name=action]");
         if(!field){state.focus=0;render();return}
@@ -776,8 +882,7 @@
         field.focus();return;
       }
       else if(action==="gates"){setScreen(3);render();$(".funnel").scrollIntoView({block:"start"});return}
-      else if(action==="evidence"){const title=$("#evHeading")||$(".evPanel");if(title){title.focus({preventScroll:true});title.scrollIntoView({block:"start"})}return}
-      else if(action==="record"||action==="gate"){phase=i}
+      else if(action==="gate"){phase=i}
       else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
       else if(action==="zen"){quietMode();return}
       else if(action==="cat"){state.group=i;state.id=ids()[0]??state.id;}
@@ -828,6 +933,13 @@
       $("[data-body]").innerHTML=state.screen===6?patterns():state.screen===2?directory():pipeline();
     });
     root.addEventListener("change",e=>{
+      if(e.target.matches(".evForm [name=metric]")){
+        const {form,value}=e.target,group=form.querySelector(".findingFields"),kind=form.elements.kind;
+        group.hidden=group.disabled=!value;
+        for(const option of kind.options)option.disabled=!!value&&!["publication","synapse"].includes(option.value);
+        if(kind.selectedOptions[0]?.disabled)kind.value="publication";
+        return;
+      }
       if(e.target.matches("[data-sort]")){state.sort=e.target.value;state.id=ids()[0]??state.id;render();$("[data-sort]").focus({preventScroll:true});return}
       if(e.target.matches("[data-count],[data-vision],[data-pass]")){
         if(e.target.matches("[data-count]")){
@@ -837,7 +949,7 @@
         if(e.target.matches("[data-vision]")){vision=e.target.checked;passed[4]=false;phase=4}
         if(e.target.matches("[data-pass]")){passed[phase]=e.target.checked&&ok(phase);if(!passed[phase]&&phase===1)passed[2]=false;if(!passed[2])passed[3]=false;}
         if(e.target.matches("[data-count]")&&ok(phase))return;
-        const left=$(".gateScroll").scrollLeft;$(".evPanel")?.remove();$(".funnel").outerHTML=funnel();$(".gateScroll").scrollLeft=left;return;
+        const left=$(".gateScroll").scrollLeft;const panel=$(".evPanel"),open=panel?.open;$(".funnel").outerHTML=funnel();if(open)$(".evPanel")?.replaceWith(panel);$(".gateScroll").scrollLeft=left;return;
       }
       const {field,index}=e.target.dataset;
       if(field)save(Number(index),{[field]:e.target.checked});
