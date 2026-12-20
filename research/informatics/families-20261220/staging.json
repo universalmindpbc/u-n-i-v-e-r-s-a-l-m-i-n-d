@@ -1,0 +1,392 @@
+{
+  "proof": "https://staging.universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Afrontiers",
+  "recent": "https://staging.universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Anature&period=recent",
+  "mute": true,
+  "checks": [
+    {
+      "width": 390,
+      "count": "80 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 362,
+      "liveSelections": 50,
+      "modelRequested": true,
+      "response": {
+        "answer": "Your selection contains **80 distinct papers**, including **29** published in *Frontiers in Psychology*.\n\nExample: Denninger et al. (2025), a randomized trial comparing meditation, yoga, and stress education [S1].",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "sources": [
+          "pmid-41020112"
+        ],
+        "usage": {
+          "totalTokens": 17781,
+          "qaSpend": {
+            "limitUSD": 1.65,
+            "chargedUpperUSD": 0.2440875,
+            "calls": [
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 28491,
+                "outputTokenUpper": 16384,
+                "boundMethod": "UTF-8 bytes plus framing",
+                "reservedUSD": 1.1753375,
+                "chargedUpperUSD": 0.06065,
+                "usage": {
+                  "input_tokens": 4360,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 3528
+                  },
+                  "output_tokens": 123,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 91
+                  },
+                  "total_tokens": 4483
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 17116,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.03315,
+                "chargedUpperUSD": 0.058987500000000005,
+                "usage": {
+                  "input_tokens": 4519,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 159,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 159
+                    },
+                    "cached_tokens": 3528
+                  },
+                  "output_tokens": 50,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 4569
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 31504,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.213,
+                "chargedUpperUSD": 0.12444999999999999,
+                "usage": {
+                  "input_tokens": 8320,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 3801,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 3801
+                    },
+                    "cached_tokens": 3615
+                  },
+                  "output_tokens": 409,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 356
+                  },
+                  "total_tokens": 8729
+                }
+              }
+            ]
+          }
+        },
+        "graph": {
+          "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+          "scoped": true,
+          "total": 80,
+          "filters": {
+            "journal": [
+              "family:frontiers"
+            ]
+          },
+          "query": "",
+          "includeRelated": false,
+          "sort": "genomics",
+          "queries": [
+            {
+              "total": 80,
+              "groupBy": "collection",
+              "ids": [
+                "pmid-27790154",
+                "hsi-a6d1ba2316c08d",
+                "pmid-36618821",
+                "pmid-33071746",
+                "pmid-35572539",
+                "pmid-22303405"
+              ]
+            },
+            {
+              "total": 29,
+              "groupBy": "journal",
+              "ids": [
+                "pmid-41020112",
+                "dv-vision-42529059",
+                "youth-pmid-42389090",
+                "youth-pmid-38939220",
+                "youth-pmid-36844353",
+                "dv-mindbody-37484072"
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": true
+    },
+    {
+      "width": 1440,
+      "count": "51 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 520,
+      "modelRequested": true,
+      "response": {
+        "answer": "Your recent Nature Portfolio selection contains **51 distinct publication records**.\n\n**Example:** Hwang A. et al. (2025). “Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD.” *Nature* [S1].",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "sources": [
+          "pmid-40533550"
+        ],
+        "usage": {
+          "totalTokens": 20045,
+          "qaSpend": {
+            "limitUSD": 2.25,
+            "chargedUpperUSD": 0.265525,
+            "calls": [
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 29185,
+                "outputTokenUpper": 16384,
+                "boundMethod": "UTF-8 bytes plus framing",
+                "reservedUSD": 1.1840125000000001,
+                "chargedUpperUSD": 0.0608375,
+                "usage": {
+                  "input_tokens": 4339,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 3507,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 3507
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 132,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 92
+                  },
+                  "total_tokens": 4471
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 29933,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.1933625,
+                "chargedUpperUSD": 0.09471249999999999,
+                "usage": {
+                  "input_tokens": 7361,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 3022,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 3022
+                    },
+                    "cached_tokens": 3507
+                  },
+                  "output_tokens": 54,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 28
+                  },
+                  "total_tokens": 7415
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 21589,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.0890625,
+                "chargedUpperUSD": 0.10997499999999999,
+                "usage": {
+                  "input_tokens": 7946,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 585,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 585
+                    },
+                    "cached_tokens": 6457
+                  },
+                  "output_tokens": 213,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 157
+                  },
+                  "total_tokens": 8159
+                }
+              }
+            ]
+          }
+        },
+        "graph": {
+          "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+          "scoped": true,
+          "total": 51,
+          "filters": {
+            "journal": [
+              "family:nature"
+            ],
+            "period": [
+              "recent"
+            ]
+          },
+          "query": "",
+          "includeRelated": false,
+          "sort": "genomics",
+          "queries": [
+            {
+              "total": 51,
+              "groupBy": "collection",
+              "ids": [
+                "hsi-aecb6ce44b1875",
+                "masked-language-katlowitz2026",
+                "hsi-cc72c20d20ad93",
+                "hsi-30eaacfb450209",
+                "nature-fibonacci-s41598-026-66284-9",
+                "youth-pmid-40789917"
+              ]
+            },
+            {
+              "total": 51,
+              "groupBy": "collection",
+              "ids": [
+                "pmid-40281224",
+                "pmid-40533550",
+                "pmid-39060246",
+                "pmid-36658116",
+                "pmid-37938765",
+                "pmid-38040763"
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": true
+    }
+  ],
+  "errors": [],
+  "health": {
+    "records": 1621,
+    "chapters": 37,
+    "topics": 155,
+    "placements": 1933,
+    "outsideChapters": 128,
+    "multipleCollections": 247,
+    "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+    "coverage": {
+      "collection": 1621,
+      "topic": 1493,
+      "journal": 1362,
+      "category": 391,
+      "physiology": 833,
+      "target": 316,
+      "condition": 537,
+      "community": 343,
+      "age": 1621,
+      "kind": 736,
+      "period": 1313,
+      "trust": 1099,
+      "jadad": 1621,
+      "chapter": 1493,
+      "related": 80,
+      "classification": 1617,
+      "neurotransmitter": 14,
+      "approach": 132,
+      "family": 467,
+      "measuredGene": 23
+    }
+  },
+  "request": {
+    "collection": "all",
+    "chapter": "0",
+    "view": "search",
+    "sort": "genomics",
+    "record": "",
+    "query": "",
+    "filters": {
+      "topic": [],
+      "journal": [
+        "family:nature"
+      ],
+      "category": [],
+      "physiology": [],
+      "target": [],
+      "condition": [],
+      "community": [],
+      "age": [],
+      "kind": [],
+      "period": [
+        "recent"
+      ],
+      "trust": [],
+      "jadad": []
+    },
+    "includeRelated": false,
+    "overflow": false
+  },
+  "http": 200,
+  "elapsedMs": 9749,
+  "passed": true,
+  "candidate": "ab30c8b67dd637d784de4434fe1eaaae78d621d4",
+  "serviceVersion": "4378892e-2779-498c-ac47-f45e8e3221af",
+  "panthur": {
+    "files": 21307,
+    "uploads": 457
+  }
+}
