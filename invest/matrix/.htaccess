@@ -6,3 +6,7 @@ DirectoryIndex index.php
     Header always set Permissions-Policy "microphone=(self), camera=()"
   </Files>
 </IfModule>
+
+RewriteEngine On
+RewriteRule ^\.well-known/openid-configuration$ oauth.php?metadata=issuer [END]
+SetEnvIfNoCase Authorization "^(Bearer .+)$" HTTP_AUTHORIZATION=$1

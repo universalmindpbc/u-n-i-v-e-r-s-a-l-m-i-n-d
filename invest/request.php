@@ -29,7 +29,7 @@ $email = is_string($input['email'] ?? null) ? trim($input['email']) : '';
 $organisation = is_string($input['organisation'] ?? null) ? trim($input['organisation']) : '';
 $message = is_string($input['message'] ?? null) ? trim($input['message']) : '';
 $pathway = is_string($input['pathway'] ?? null) ? $input['pathway'] : '';
-if ($name === '' || strlen($name) > 480 || strlen($organisation) > 640 || strlen($message) > 6000 || strlen($email) > 254 || !filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n\x00]/', $name . $email . $organisation) || !in_array($pathway, ['government', 'impact', 'capital'], true) || ($input['consent'] ?? '') !== 'yes' || ($input['website'] ?? '') !== '') reply(422, ['ok' => false, 'message' => 'Please check your name, email and participation pathway, and confirm permission to respond.']);
+if ($name === '' || strlen($name) > 480 || strlen($organisation) > 640 || strlen($message) > 6000 || strlen($email) > 254 || !filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n\x00]/', $name . $email . $organisation) || !in_array($pathway, ['people', 'business', 'government'], true) || ($input['consent'] ?? '') !== 'yes' || ($input['website'] ?? '') !== '') reply(422, ['ok' => false, 'message' => 'Please check your name, email and participation pathway, and confirm permission to respond.']);
 
 // Staging verification can suppress notifications only with a short-lived secret in private configuration.
 $qa = false;

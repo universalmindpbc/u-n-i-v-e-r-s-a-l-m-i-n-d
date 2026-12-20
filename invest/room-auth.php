@@ -9,6 +9,8 @@ header('X-Content-Type-Options: nosniff');
 $host = (string) ($_SERVER['HTTP_HOST'] ?? '');
 if (!in_array($host, ['staging.universalmind.tv', 'invest.universalmind.tv'], true)) { http_response_code(403); exit; }
 $cookiePath = rtrim(str_replace('\\', '/', dirname((string) $_SERVER['SCRIPT_NAME'], defined('UM_MATRIX_ENTRY') ? 2 : 1)), '/') . '/';
+// OAuth bearer requests load permissions independently of browser sessions.
+if (defined('UM_BEARER_ENTRY')) return;
 session_name('UM_INVESTOR');
 ini_set('session.use_strict_mode', '1');
 ini_set('session.use_only_cookies', '1');
@@ -27,7 +29,7 @@ function room_json(array $data, int $status = 200): void { http_response_code($s
 function active_invite(array $invites, string $key): ?array {
     $r = $invites[$key] ?? null;
     if (!is_array($r) || ($r['revoked'] ?? false) || !is_int($r['expires'] ?? null) || $r['expires'] <= time()) return null;
-    return in_array($r['pathway'] ?? '', ['government', 'impact', 'capital'], true) ? $r : null;
+    return in_array($r['pathway'] ?? '', ['people', 'business', 'government', 'impact', 'capital'], true) ? $r : null;
 }
 function room_audit(string $event, string $subject = '', string $object = ''): void {
     global $invites;

@@ -11,49 +11,34 @@ $base = dirname(__DIR__);
 $release = json_decode((string)file_get_contents($base.'/private-release.json'),true);
 $commit = $release['commit'] ?? '';
 if (!preg_match('/^[a-f0-9]{40}$/D',$commit)) room_json([],503);
-$items = (require $base.'/.private/releases/'.$commit.'/content/participation-data.php')['items'];
-$artists = $config['matrix_import'] ?? null;
-if (!$items || !is_array($artists) || !$artists) room_json(['message'=>'The contact register is unavailable.'],503);
-$ids = array_column($items,'id');
-foreach ($artists as $artist) $ids[] = 'rm-'.$artist['key'];
-$path = $base.'/.private/matrix-fundraising.json';
-$lock = fopen($path.'.lock','c');
-if (!$lock || !flock($lock, $method==='GET' ? LOCK_SH : LOCK_EX)) room_json([],503);
-$edits = is_file($path) ? json_decode((string)file_get_contents($path),true) : [];
-if (!is_array($edits)) room_json([],503);
-if ($method === 'GET') {
-    room_audit('matrix-view', $_SESSION['invite']);
-    // Only reached after the invitation and Matrix password checks in access.php.
-    $file = $base.'/.private/releases/'.$commit.'/content/matrix-research.php';
-    $research = is_file($file) ? require $file : [];
-    room_json(['items'=>$items,'artists'=>$artists,'edits'=>$edits,'csrf'=>$_SESSION['csrf'],
-        'research'=>$research]);
-}
-// Only Universal Mind workflow fields are editable. Contact imports are read-only.
-if (($_SERVER['CONTENT_LENGTH'] ?? 0)>4096 || strpos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json')!==0) room_json([],400);
-$req = json_decode(file_get_contents('php://input',false,null,0,4097),true);
-$id = $req['id'] ?? '';
-if (!in_array($id,$ids,true)) room_json([],422);
-$entry = $edits[$id] ?? [];
-if (($req['revision'] ?? null)!==($entry['revision'] ?? 0)) room_json(['message'=>'This record changed. Refresh to see the latest version.'],409);
-$patch = $req['patch'] ?? null;
-if (!is_array($patch) || !$patch) room_json([],422);
-foreach ($patch as $field=>$v) {
-    $valid = false;
-    switch ((string)$field) {
-        case 'amount': $valid = is_int($v) && $v>=0 && $v<=100000000; break;
-        case 'stage': $valid = is_int($v) && $v>=0 && $v<=3; break;
-        case 'owner': $valid = in_array($v,['Unassigned','Jo','Ben'],true); break;
-        case 'action': $valid = is_string($v) && strlen($v)<=640; break;
-        case 'date': $valid = is_string($v) && ($v==='' || (preg_match('/^(\d{4})-(\d{2})-(\d{2})$/D',$v,$d) && checkdate((int)$d[2],(int)$d[3],(int)$d[1]))); break;
-        case 'done': case 'held': case 'include': $valid=is_bool($v); break;
+$content=$base.'/.private/releases/'.$commit.'/content';
+require_once $content.'/funding-store.php';
+try {
+    $db=funding_private();
+    if ($method==='GET') {
+        room_audit('matrix-view', $_SESSION['invite']);
+        $rows=funding_rows($db);
+        $items=$artists=$edits=$briefs=[];
+        $research=['checked'=>$db['checked'],'artists'=>[],'organisations'=>[]];
+        foreach ($rows as $id=>$r) {
+            $items[]=$r['profile']; $edits[$id]=$r['workflow']; $briefs[$id]=$r['brief'];
+            if ($r['artist']) {
+                $artists[]=$r['artist'];
+                $research['artists'][$r['artist']['name']]=$r['research'];
+            } else $research['organisations'][$id]=$r['research'];
+        }
+        require_once $base.'/room-fx.php';
+        $fx=room_fx();
+        $budget=['usd'=>array_merge([33000],array_map(static fn($aud)=>(int)round($aud*$fx['rate']),[35150,81300,154450,48000])),'rate'=>$fx['rate'],'date'=>$fx['date'],'source'=>$fx['source']];
+        room_json(compact('budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
-    if (!$valid) room_json([],422);
-    $entry[$field]=$v;
+    if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
+    $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);
+    if (!is_array($req)) room_json([],400);
+    $saved=funding_save($db,$req);
+    room_audit('matrix-update',$_SESSION['invite'],$req['id']);
+    room_json(['saved'=>$saved]);
+} catch (Throwable $e) {
+    error_log('Matrix storage failure '.get_class($e).' at '.basename($e->getFile()).':'.$e->getLine());
+    room_json(['message'=>'The register is temporarily unavailable.'],503);
 }
-$entry['revision']=$req['revision']+1;
-$edits[$id]=$entry;
-$tmp=tempnam(dirname($path),'mx-');
-if (!$tmp || !file_put_contents($tmp,json_encode($edits,JSON_THROW_ON_ERROR)) || !rename($tmp,$path)) room_json([],503);
-room_audit('matrix-update',$_SESSION['invite'],$id);
-room_json(['saved'=>$entry]);

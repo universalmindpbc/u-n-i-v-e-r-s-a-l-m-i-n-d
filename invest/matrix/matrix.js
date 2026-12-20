@@ -3,8 +3,8 @@
     const root = document.getElementById("um-matrix-studio");
     const $ = selector => root.querySelector(selector);
     const work=$(".work"), studio=$(".studio");
-    const labels=["All","Government","Impact","Capital","Artists"];
-    const screens=["Pipeline","Network","Directory","Plan","Broadcast","Task Force","Patterns"];
+    const labels=["All","People","Business","Government","Artists"];
+    const screens=["Pipeline","Network","Directory","Plan","Broadcast","Task Force","Patterns","Strategy"];
     const stages=["Research","Introduction","Meeting","Proposal"];
     const icons = {
       back:'<path d="M20 12H4m6-6-6 6 6 6"/>',
@@ -30,18 +30,19 @@
     const settings={accent:"#c2a5ff",spacing:54,motion:true,art:"Wave"};
 
     const flower="assets/entry-flower.png";
-    const roster=[], state={screen:0,profile:false,id:0,group:0,zen:false,search:"",branch:0,page:0,focus:0,actions:false,circle:-1};
+    const roster=[], state={screen:7,lens:0,sort:"priority",profile:false,id:0,group:0,zen:false,search:"",branch:0,page:0,focus:0,actions:false,circle:-1};
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
-    const roles=["Research sponsorship","Performance","Investment"];
-    let token="",busy=false;
+    const roles=["Funding","Performance","Investment"];
+    let token="",busy=false,terms=[],links=[];
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
       const r=roster[i];
       if(r.brand)return '<img class="stake-logo" alt="" width="'+size+'" height="'+size+'" src="experience-art.php?view=participation&amp;id='+encodeURIComponent(r.key)+'">';
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
-    function load({items,artists,edits,csrf,research={}}){
+    function load({items,artists,edits,csrf,research={},briefs,...meta}){
+      terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const evidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -58,13 +59,13 @@
         const sourced=new Set(sources.map(c=>c.email.toLowerCase()));
         const addresses=(a?.addresses||[]).filter(([address])=>!sourced.has(address.toLowerCase()));
         const team=a?.roles||[], contact=team[0]||sources[0]?.name||addresses[0]?.[0]||"To confirm";
-        const r={key,raw,intel,sources,checked:research.checked,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
+        const r={key,raw,brief:briefs[key]||{},fit:d?.alignment||"Review alignment",intel,sources,checked:research.checked,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
           name:safe(raw),sector:sectors[d?.sector||"music"],org:safe(d?.name||raw),artist:!!a,addresses:addresses.map(([email,role,stop])=>[email,role,stop||suppressed.has(email.toLowerCase()),addrKeys.get(email.toLowerCase())]),team,stop:!!a?.stop,
           contact:safe(contact.replace(/^(Live|Management) · /,"")),who:a?"Re-Model":"Universal Mind",
           route:safe(d?.route||"Participation to explore"),alignment:safe(d?.alignment||"Music & culture"),
           terms:normal([raw,d?.name,d?.alignment,d?.category,d?.route,a?.name,...team,...addresses.flat(),...sources.flatMap(c=>[c.name,c.email,c.role]),...(intel.facts||[]).flatMap(f=>[f.label,f.value])].join(" ")),
           stage:0,amount:0,action:"",owner:"Unassigned",date:"",done:false,include:false,held:false,revision:0,...edits[key]};
-        roster.push(r);
+        r.group=labels.indexOf(r.bucket);roster.push(r);
       }
       for(const d of items){
         const id=normal(d.short),a=contacts.get(id);
@@ -72,20 +73,20 @@
         contacts.delete(id);
       }
       for(const a of contacts.values())add(null,a);
-      if(!roster.length)throw Error("Empty register");
+      if(!roster.length)throw Error("Empty register");state.id=indexOf(roster.filter(eligible).sort((a,b)=>compare(a,b))[0]||roster[0]);
     }
     function matchesGroup(d,i){return !i||d.group===i||(i===4&&d.artist)}
     function ids(){
       const term=normal(state.search);
       return roster.map((_,i)=>i).filter(i=>{
         const r=roster[i];
-        return matchesGroup(r,state.group)&&(!term||r.terms.includes(term)||normal(r.sector+r.owner+stages[r.stage]).includes(term));
-      });
+        return matchesGroup(r,state.group)&&(!term||r.terms.includes(term)||normal([r.sector,r.owner,r.bucket,r.relationship,r.instrument,r.brief.kind||"",r.action,stages[r.stage]].join(" ")).includes(term));
+      }).sort((a,b)=>compare(roster[a],roster[b],state.sort));
     }
     const query=()=>state.search, groups=()=>state.group;
     const due=r=>r.done?"Done":r.date?new Intl.DateTimeFormat("en-AU",{day:"numeric",month:"short"}).format(new Date(r.date+"T12:00:00")):"—";
     const amount=r=>r.amount?"US"+fmt(r.amount):"Unpriced";
-    const nextStep=r=>'<div><p class="kicker">Next action &nbsp; / &nbsp; '+r.owner+'</p><p class="next">'+(r.stop?"Do not contact":safe(r.action)||(r.artist?"Review representation and remit.":"Review strategic fit."))+'</p></div>';
+    const nextStep=r=>'<div><p class="kicker">Next action &nbsp; / &nbsp; '+r.owner+'</p><p class="next">'+(r.stop?"Do not contact":safe(step(r)))+'</p></div>';
     function source(url,title="Source"){
       if(!/^https:\/\//i.test(url))return "";
       return '<a class="evidenceLink" href="'+safe(url)+'" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">'+safe(title)+' '+icon("up",12)+'</a>';
@@ -140,22 +141,214 @@
         '<div class="proTitle">'+mark(i,56)+'<div><h2 class="sectionTitle">'+r.name+'</h2><p class="lede">'+r.alignment+'</p></div></div>';
       const context=state.focus===1?"Performance fees are separate from research funding.":state.focus===2?"Investment interest is unconfirmed.":"Proposed study and PhD · Interest unconfirmed.";
       const jumps='<nav class="profileJumps" aria-label="Profile sections"><a href="#profile-finance">Financial intelligence ↓</a><a href="#profile-contacts">Contacts ↓</a></nav>';
-      return intro+jumps+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
-        '<p class="lede">'+context+'</p>'+(state.focus===0?
+      return intro+jumps+'<div class="profileBrief"><p>'+safe(r.brief.why||r.fit)+' '+source(r.brief.url,"Evidence")+'</p><p class="opStep">'+safe(step(r))+'</p><div class="trail">'+button("map-"+i,"Explore introductions "+icon("next"),"actionLink")+(eligible(r)?button("use-"+i,"Use suggested action","actionLink"):"")+'</div></div>'+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
+        '<p class="lede">'+context+'</p>'+(state.focus!==1?
         '<form class="editor"><label>Stage<select name="stage">'+options(stages,stages[r.stage])+'</select></label><label>Lead<select name="owner">'+options(names,r.owner)+'</select></label>'+
-        '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label><label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
+        '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label>'+extraFields(r)+'<label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
         '<label class="full">Next action<input maxlength="150" name="action" value="'+safe(r.action)+'" placeholder="Add a next action"></label><button type="submit" class="solid">Save changes</button></form>':"")+
         '</section>'+financialDetails(r)+'</div>'+contactDetails(r)+'</div>';
     }
-    function plan(){
-      const target=555000,total=roster.reduce((sum,r)=>sum+(r.include?r.amount:0),0);
-      const list=roster.map((r,i)=>r.amount?'<label class="planline"><input type="checkbox" class="box" data-field="include" data-index="'+i+'" '+(r.include?'checked':'')+'>'+participant(i)+'<span>'+fmt(r.amount)+'</span></label>':"").join("");
-      return '<div class="rail section"><div><h2 class="sectionTitle">Funding plan.</h2><p class="lede">Three-phase study and proposed PhD</p></div><span class="kicker">Scenario &nbsp; / &nbsp; USD</span></div>'+
-        '<dl class="chartRow"><div><dt>Overall target</dt><dd>'+fmt(target)+'</dd></div><div><dt>Selected opportunities</dt><dd class="violet">'+fmt(total)+'</dd></div><div><dt>Remaining in scenario</dt><dd>'+fmt(Math.max(0,target-total))+'</dd></div></dl>'+
-        '<div class="detailGrid"><section><h3 class="kicker">Include in scenario</h3>'+(list||'<p class="next">Set a proposed amount in a participant profile to model its contribution.</p>'+button("screen-2","Open directory "+icon("next"),"actionLink"))+
-        '</section><section><h3 class="kicker">Share of target</h3><h2 class="sectionTitle">'+(total/target*100).toFixed(1)+'%</h2><div class="track"><span data-percent="'+Math.min(100,total/target*100)+'"></span></div><dl>'+
-        labels.slice(1).map((l,j)=>detail(l,fmt(roster.reduce((sum,r)=>sum+(r.group===j+1&&r.include?r.amount:0),0)))).join("")+'</dl></section></div>';
+    const funding=()=>labels.slice(1,4),theory=()=>source("https://universalmind.tv/iam/impact/","Theory of Change");
+    const today=()=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Australia/Sydney"}).format(new Date());
+    const eligible=r=>!r.stop&&!r.held;
+    const activeDue=r=>eligible(r)&&!r.done&&r.date&&r.date<=today();
+    const score=r=>(r.brief.priority||0)+[0,0,4,12,16][links.indexOf(r.relationship)]+[0,2,4,6][r.stage];
+    const soon=r=>r.date&&!r.done?r.date:"9999";
+    const step=r=>!eligible(r)?"Review the contact restriction.":r.action&&!r.done?r.action:r.done?"Review the outcome and set the next action.":r.brief.step||"Check the current remit and confirm a suitable introduction.";
+    const indexOf=r=>roster.indexOf(r);
+    const bookValue=r=>r.intel.fee?.[0]||0;
+    const earn=r=>(r.intel.facts||[]).find(f=>f.label==="Historical earnings")?.value;
+    const annual=r=>bookValue(r)*r.shows;
+    const orderings={"priority":"Funding priority","amount":"Proposed USD","committed":"Committed USD","relationship":"Relationship","due":"Next due","fee":"Estimated fee","annual":"Annual gross estimate","earn":"Historical earnings","name":"Name A–Z"};
+    function compare(a,b,by="priority"){
+      const name=a.raw.localeCompare(b.raw);
+      if(by==="name")return name;
+      if(by==="due")return soon(a).localeCompare(soon(b))||name;
+      if(by==="relationship")return links.indexOf(b.relationship)-links.indexOf(a.relationship)||name;
+      if(by==="earn")return (parseFloat(earn(b)?.replace(/^US\$/,""))||0)-(parseFloat(earn(a)?.replace(/^US\$/,""))||0)||name;
+      if(by==="annual"||by==="fee"){
+        const fn=by==="annual"?annual:bookValue;
+        return Number(!!fn(b))-Number(!!fn(a))||((a.intel.currency||"USD").localeCompare(b.intel.currency||"USD"))||fn(b)-fn(a)||name;
+      }
+      if(by!=="priority")return b[by]-a[by]||name;
+      return Number(eligible(b))-Number(eligible(a))||score(b)-score(a)||name;
     }
+    function metric(r){
+      switch(state.sort){
+        case "relationship":return r.relationship;
+        case "amount":case "committed":return "US"+fmt(r[state.sort]);
+        case "annual":return annual(r)?feeRange(r.intel,r.shows):"—";
+        case "fee":return bookValue(r)?feeRange(r.intel):"—";
+        case "earn":return safe(earn(r)||"—");
+        case "due":return due(r);
+        default:return !eligible(r)?(r.stop?"Contact stop":"On hold"):r.brief.priority?"Review · "+r.bucket:r.bucket;
+      }
+    }
+    function priorityLine(r,n){
+      const i=indexOf(r),b=r.brief;
+      return '<article class="opLine"><div class="opTitle"><span class="violet">'+String(n+1).padStart(2,"0")+'</span>'+
+        button("profile-"+i,participant(i)+icon("up",14),"openProfile")+'<small>'+safe(r.bucket)+' · '+safe(r.instrument)+'</small></div>'+
+        '<div><p>'+safe(b.why||r.fit)+'</p><p class="opStep">'+safe(step(r))+'</p></div><div class="opMeta">'+
+        safe(r.owner)+' · '+(r.date?due(r):"No date")+'<br>'+safe(r.relationship)+'<br>'+amount(r)+'</div></article>';
+    }
+    const grantLead=r=>r.brief.kind==="Philanthropy"||r.bucket==="Government"&&["Grant","Scholarship","Research sponsorship"].includes(r.instrument);
+    const heat=r=>r.brief.closed||score(r)<50?2:score(r)>=85?0:1;
+    const heatNames=["Check first","Explore","Monitor"];
+    const grantRank=(a,b)=>heat(a)-heat(b)||score(b)-score(a)||a.raw.localeCompare(b.raw);
+    const grantRows=()=>roster.filter(r=>eligible(r)&&grantLead(r)&&(!r.committed||r.action&&!r.done)).sort(grantRank);
+    function grantFact(r){return r.intel.facts?.find(x=>x.label===r.brief.award?.[1]);}
+    const grantAmount=r=>grantFact(r)?r.brief.award[0]:0;
+    let grantSelection=null,showGrantList=false;
+    function grantInfo(r){
+      const b=r.brief, fact=grantFact(r);
+      return '<div class="heat h'+heat(r)+'">'+heatNames[heat(r)]+' · '+safe(r.bucket)+'</div><h4>'+r.name+'</h4>'+
+        '<p class="grantAmount">'+(fact?safe(fact.value):"Award size to confirm")+'</p>'+
+        '<p class="grantNote">'+(fact?safe(fact.label)+' · ':'')+(b.closed?'Past round · ':'')+safe(r.relationship)+'</p>'+
+        '<p>'+safe(b.why||r.fit)+'</p><p class="opStep">'+safe(step(r))+'</p>'+
+        '<div class="cluster">'+button('profile-'+indexOf(r),'Open profile '+icon("next"),'actionLink')+
+        source(fact?.url||b.url||r.intel.facts?.find(f=>f.url)?.url||"","Check source")+'</div>';
+    }
+    function grantField(rows){
+      if(!rows.length)return '<p class="lede">No active grant or philanthropy prospects.</p>';
+      if(!rows.includes(grantSelection))grantSelection=rows[0];
+      const pts=[[0,0]],dirs=[[.5,.866],[1,0],[.5,-.866],[-.5,-.866],[-1,0],[-.5,.866]];
+      let layer=0;
+      while(pts.length<rows.length){
+        layer++;let x=-layer,y=0;
+        for(const [dx,dy] of dirs)for(let n=0;n<layer;n++){pts.push([x,y]);x+=dx;y+=dy}
+      }
+      const w=2*(layer*86+88),h=2*(layer*75+84);
+      const flowers=pts.slice(0,rows.length).map(([x,y])=>'<circle cx="'+(w/2+86*x)+'" cy="'+(h/2+86*y)+'" r="86"/>').join("");
+      const cells=rows.map((r,i)=>{
+        const [x,y]=pts[i],a=grantAmount(r);
+        const radius=a?Math.min(76,28+19*Math.log10(1+a/20000)):32;
+        const label=String(i+1).padStart(2,'0'),n=indexOf(r);
+        return '<g role="button" tabindex="0" class="bud h'+heat(r)+'" data-bud="'+n+'" aria-pressed="'+(r===grantSelection)+'" aria-label="'+safe(label+' '+r.raw+', '+heatNames[heat(r)]+', '+(grantFact(r)?.value||'amount unknown'))+'" transform="translate('+(w/2+86*x)+' '+(h/2+86*y)+')">'+
+        '<circle r="'+radius+'" class="orb" '+(a?'':'stroke-dasharray="4 4"')+'/>'+
+        '<circle r="26" class="core"/><text y="1">'+label+'</text><circle r="38" class="hit"/></g>';
+      }).join("");
+      return '<div class="grantHeader rail"><div><h3 class="minor">Grants</h3><p class="compact">'+rows.length+' grant, scholarship and philanthropy prospects · reviewed '+safe(rows[0].checked)+'</p></div><div class="cluster">'+
+        '<details class="legend"><summary>How to read this</summary><p>Start at 01. Colour combines mission fit, relationship and progress. A closed round stays red. Larger circles show larger published Australian dollar amounts on a compressed scale. A dashed circle means we lack a comparable amount. Check the award basis and current round before acting. The petals are decorative.</p></details>'+
+        button("grantlist",showGrantList?"Show circles":"Ranked list","actionLink")+'</div></div>'+
+        '<div class="grantKey">'+heatNames.map((s,i)=>'<span class="heat h'+i+'">'+s+'</span>').join("")+'<small>Check eligibility and dates before applying.</small></div>'+
+        (showGrantList?rows.map(priorityLine).join(""):'<div class="grantCanvas"><svg role="group" aria-label="Grant priorities. Focus or select a numbered circle to read its details." viewBox="0 0 '+w+' '+h+'"><g class="petals">'+flowers+'</g>'+cells+'</svg><section class="grantInfo" aria-live="polite">'+grantInfo(grantSelection)+'</section></div>');
+    }
+    root.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&e.target.closest(".legend"))e.target.closest(".legend").open=true});
+    root.addEventListener("pointerout",e=>{const d=e.target.closest(".legend");if(d&&e.pointerType==="mouse"&&!d.contains(e.relatedTarget)&&!d.matches(":focus-within"))d.open=false});
+    function chooseGrant(e){
+      const node=e.target.closest("[data-bud]");if(!node)return;
+      if(e.type==="keydown"){if(!["Enter"," "].includes(e.key))return;e.preventDefault()}
+      const r=roster[Number(node.dataset.bud)];if(!r)return;
+      grantSelection=r;
+      root.querySelectorAll("[data-bud]").forEach(el=>el.setAttribute("aria-pressed",String(el===node)));
+      $(".grantInfo").innerHTML=grantInfo(r);
+    }
+    for(const type of ["pointerover","focusin","click","keydown"])root.addEventListener(type,chooseGrant);
+    function fundingAnswer(q){
+      if(/\b(send|email|update|message|address|phone|assign|invite|delete|export|edit|remove)\b/i.test(q))return null;
+      if(/\b(grants?|scholarships?)\b/i.test(q)&&/\b(first|priorit\w*|next|which|today|top|matrix|recommend\w*)\b/i.test(q)){
+        const rows=grantRows();
+        return rows.length?"Check these first. Confirm eligibility and current dates before applying.\n\n"+rows.slice(0,3).map((r,i)=>(i+1)+". "+r.raw+" · "+heatNames[heat(r)]+". "+(r.brief.why||r.fit)+" "+step(r)).join("\n\n"):"There are no active grant prospects in Matrix.";
+      }
+      if(/\b(matrix|funding plan|fundraising)\b/i.test(q)&&/\b(balance|targets?|gap|committed|remaining|progress|raised)\b/i.test(q))
+        return "US$555,000 target. "+funding().map(b=>b+" · US"+fmt(roster.filter(r=>r.bucket===b).reduce((s,r)=>s+r.committed,0))+" committed against US$185,000.").join(" ");
+      return null;
+    }
+    const sections=["Today","Global participation","Grants","Impact & VC","DJs","Research sponsorship","People","Business","Government"];
+    const regions=["AU","US","EU"];
+    function strategy(){
+      const f=state.lens,ordered=roster.filter(eligible).sort((a,b)=>compare(a,b));
+      const active=ordered.filter(r=>r.committed===0||r.action&&!r.done);
+      const dueNow=ordered.filter(activeDue).sort((a,b)=>compare(a,b,"due"));
+      const menu=sections.slice(0,6).map((l,i)=>button("lens-"+i,l,"",pressed(i===f))).join("");
+      const summary='<div class="rail intro"><h2 class="sectionTitle">Strategy<span class="violet">.</span></h2><div class="cluster">'+button("screen-6","View patterns","actionLink")+theory()+button("gates","Research stage gates "+icon("next"),"actionLink")+button("screen-3","Funding plan "+icon("next"),"actionLink")+'</div></div>'+
+        '<div class="filters subnav" aria-label="Strategy views">'+menu+'</div>';
+      if(f===1){
+        let n=0;
+        return summary+window.matrixGlobal.replaceAll("</article>",()=>button("region-"+n,"Review "+regions[n++]+" priorities "+icon("next"),"actionLink")+"</article>");
+      }
+      if(f===2)return summary+grantField(grantRows());
+      const sources=funding().map((l,i)=>{
+        const sum=roster.filter(r=>r.bucket===l).reduce((t,r)=>t+r.committed,0);
+        return button("lens-"+(6+i),'<span>'+l+'</span><strong>US$185,000</strong><small>'+fmt(Math.max(0,185000-sum))+' to secure</small>',"target",pressed(f===6+i));
+      }).join("");
+      let list,heading,help;
+      if(f===0){
+        const picks=funding().map(l=>active.find(r=>r.bucket===l&&r.brief.priority&&!r.done&&!r.action)).filter(Boolean);
+        const assigned=ordered.filter(r=>!r.done&&r.action&&!r.date);
+        list=[...new Set([...dueNow,...assigned,...picks])];
+        heading="Today in Sydney · "+new Intl.DateTimeFormat("en-AU",{dateStyle:"long",timeZone:"Australia/Sydney"}).format(new Date());
+        help=dueNow.length?dueNow.length+" actions are due. Start with the earliest date.":"No actions are due. Start with an unassigned opportunity or review a follow-up.";
+        help+=" Open a name to choose a lead and set the next action.";
+      }else{
+        const match=[null,null,r=>r.brief.kind==="Philanthropy"||r.bucket==="Government"&&["Grant","Scholarship","Research sponsorship"].includes(r.instrument),r=>r.brief.kind==="Capital",r=>r.brief.kind==="DJ",r=>/sponsorship|scholarship/i.test(r.instrument)||r.brief.kind==="Philanthropy"][f];
+        list=active.filter(r=>f>=9?r.brief.focus?.split(" ").includes(regions[f-9]):f>=6?r.bucket===funding()[f-6]:match(r)).slice(0,10);
+        heading=(f>=9?["Australia","United States","Europe"][f-9]:sections[f])+" · "+list.length+" priorities";
+        help=f>=9?"These are strategic areas of work. A participant can support more than one region.":"Review these prospects before outreach. Check grant windows and eligibility in each profile.";
+      }
+      const group=(title,rows)=>rows.length?'<h3 class="kicker groupTitle">'+title+'</h3>'+rows.map(priorityLine).join(""):"";
+      const queue=f===0?group("Due today or overdue",dueNow)+group("Saved actions without a due date",list.filter(r=>r.action&&!activeDue(r)))+group("Suggested next steps",list.filter(r=>!r.action&&!activeDue(r)))+group("Coming up",ordered.filter(r=>r.date>today()&&!r.done&&r.action).sort((a,b)=>compare(a,b,"due")).slice(0,3)):list.map(priorityLine).join("");
+      return summary+'<div class="targets">'+sources+'</div><div class="briefTitle"><h3>'+heading+'</h3><p>'+safe(help)+'</p></div>'+
+        (queue||'<p class="next">No active opportunities in this selection.</p>')+
+        '<details class="basis"><summary>How these priorities work</summary><p>Research fit, documented activity and access inform the initial review order. Saved relationships and progress can lift a prospect. Holds and contact stops are excluded. Grant dates need verification. These are research priorities, not funding probabilities. Artist fees and historical earnings do not establish net worth or investment intent.</p></details>';
+    }
+    function plan(){
+      const total=(rows,key)=>rows.reduce((sum,r)=>sum+r[key],0);
+      const remaining=(rows)=>Math.max(0,185000-total(rows,"committed"));
+      const cards=funding().map((label,i)=>{
+        const rows=roster.filter(r=>r.bucket===label);
+        const pledged=total(rows,"committed"),inHand=total(rows,"received"),scenario=rows.filter(r=>r.include&&eligible(r)).reduce((sum,r)=>sum+Math.max(0,r.amount-r.committed),0);
+        return '<article><p class="kicker">'+label+'</p><h3>US$185,000</h3><progress aria-label="'+label+' committed" value="'+Math.min(185000,pledged)+'" max="185000"></progress><dl>'+
+          detail("Proposed",fmt(total(rows,"amount")))+detail("Committed",fmt(pledged))+detail("Received",fmt(inHand))+detail("To secure",fmt(remaining(rows)))+
+          detail("Scenario gap",fmt(Math.max(0,remaining(rows)-scenario)))+'</dl>'+button("lens-"+(6+i),"Review "+label+" "+icon("next"),"actionLink")+'</article>';
+      }).join("");
+      const rows=roster.filter(r=>r.amount||r.committed);
+      return '<div class="rail intro"><div><p class="kicker">Funding plan · USD</p><h2 class="sectionTitle">US$555,000</h2></div><p class="lede">Three equal funding targets · '+fmt(total(roster,"received"))+' received</p></div>'+
+        '<div class="targets planTargets">'+cards+'</div><p class="lede">Commitments include funds already received. Each source has its own target. Proposed shares are capped at 11.1% across the raise, subject to review.</p>'+funnel()+
+        '<div class="rail section"><h3 class="minor">Model a scenario</h3>'+button("screen-2","Open directory "+icon("next"),"actionLink")+'</div>'+
+        '<p class="lede">Select a proposal to see the gap if it succeeds. Only the amount above its existing commitment counts. Holds and contact stops are excluded from scenarios.</p>'+
+        (rows.map(r=>'<div class="planline"><input class="box" type="checkbox" aria-label="Include '+r.name+'" data-field="include" data-index="'+indexOf(r)+'" '+(r.include?'checked ':'')+(!eligible(r)||!r.amount?'disabled':'')+'>'+button("profile-"+indexOf(r),r.name+" · "+r.bucket,"actionLink")+'<span>'+amount(r)+'</span></div>').join("")||'<p class="next">Set a proposed amount in a profile to start modelling.</p>')+
+        '<div class="trail">'+button("lens-5","PhD &amp; scientific research sponsorship "+icon("next"),"actionLink")+theory()+'</div>';
+    }
+    function extraFields(r){
+      const select=(key,label,list)=>'<label>'+label+'<select name="'+key+'">'+options(list,r[key])+'</select></label>';
+      const number=(key,label,max=100000000)=>'<label>'+label+'<input type="number" name="'+key+'" min="0" max="'+max+'" value="'+(r[key]||"")+'" placeholder="0"></label>';
+      const choices=[["","No route recorded"],["Jo","Jo"],["Ben","Ben"],...roster.filter(d=>d!==r).sort((a,b)=>compare(a,b,"name")).map(d=>[d.key,d.raw])];
+      return select("bucket","Funding source",funding())+select("instrument","Proposed terms",terms)+number("committed","Committed USD incl. received")+number("received","Received USD")+
+        select("relationship","Relationship",links)+'<label>Introduction via<select name="via">'+choices.map(([k,v])=>'<option value="'+safe(k)+'" '+(k===r.via?'selected':'')+'>'+safe(v)+'</option>').join("")+'</select></label>'+
+        (r.artist?number("shows","Shows per year · scenario",366):"");
+    }
+
+    // Local what-if model. No study data, approvals or payment instructions are persisted.
+    let budget,phase=0,vision=false,passed=[false,false,false,false,false],counts=[0,0,0,0];
+    const gates=[
+      ["Phase 0","Prototyping","50–100","Phase 0 · Prototyping","Can we build a working, non-invasive prototype that uses cardiovascular signals to personalise music? Assess integration and technical feasibility. N = 50–100 is provisional. Doctoral preparation runs in parallel.","M2 12h4l3-8 5 16 3-8h5"],
+      ["Phase 1","Validation","10","Phase 1 · Validation","Can we deliver the experience safely and collect reliable measurements? Review full workflow completion, safety and data quality before considering Phase 2.","M9 3h6M10 3v7L4 20h16l-6-10V3M7 15h10"],
+      ["Phase 2","Efficacy","50","Phase 2 · Efficacy","Is there early evidence of a difference between the four groups? This pilot informs the larger trial. Review the agreed statistical and signal criteria with the research team before progressing.","M3 20V4m0 16h18M6 16l5-6 4 2 6-8"],
+      ["Phase 3","Scalability & repeatability","100","Phase 3 · Scalability & repeatability","Does the effect hold in a larger group, and can we deliver the study consistently? The trial assesses efficacy. Wider adoption and independent replication require further evidence. N = 100 is a planning target, subject to a formal power calculation. Review the final evidence, safety and outcomes.","M5 3h14v18H5zM8 8h8m-8 4h5m-5 4h7"],
+      ["Optional","Computer vision","Subset","Hyperspectral imaging · optional Phase 1 research","If hyperspectral imaging shows a signal above noise that supports accurate, repeatable inference of OXTR gene transcription, the team can review the next investment. We will look first to available funds within the US$555,000 target, then explore additional funding if needed.","M2 12Q12-3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"]
+    ];
+    const ok=i=>i===4||Number.isInteger(counts[i])&&counts[i]>=[50,10,50,100][i]&&counts[i]<=10000;
+    function funnel(){
+      const costs=budget.usd,price=i=>"US"+fmt(costs[i]);
+      const eligibleGate=i=>i===0||i===1||i===4&&vision||i===2&&passed[1]||i===3&&passed[1]&&passed[2];
+
+      const selected=gates[phase], amount=costs.slice(1,vision?5:4).reduce((a,b)=>a+b,0);
+      const next=phase===1?2:phase===2?3:null;
+      const gate=(g,i)=>button("gate-"+i,'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="'+g[5]+'"/></svg><small>'+g[0]+'</small><strong>'+g[1]+'</strong><span>'+(i===4?'Phase 1 subset':'N = '+g[2])+'</span><b>'+price(i)+'</b><small>'+(passed[i]?'Modelled pass':eligibleGate(i)?'For review':i===4?'Optional':'Pending prior gate')+'</small>',"fundGate g"+i,pressed(i===phase));
+      return '<section class="funnel" aria-label="Research funding stage gates"><div class="rail"><div><p class="kicker">Research budget · planning scenario</p><h3 class="minor">Research stage gates</h3></div>'+
+        '<label class="optionCam"><input class="box" type="checkbox" data-vision '+(vision?'checked':'')+'>Include optional computer vision</label></div>'+
+        '<p class="lede">Select a phase to explore its budget and review criteria. The funnel widens as the clinical study progresses. Phase 0 is separate corporate research.</p>'+
+        '<div class="gateScroll"><div class="gateFlow">'+gates.slice(0,4).map(gate).join("")+'</div></div>'+
+        '<div class="gateInfo">'+gate(gates[4],4)+'<div class="gateText" aria-live="polite"><h4>'+selected[3]+' · '+price(phase)+'</h4><p>'+selected[4]+'</p>'+
+        (phase===4&&!vision?'<p>Include the option above to model its cost.</p>':!eligibleGate(phase)?'<p>Review Phase '+(phase-1)+' first. Count and milestone review are both required.</p>':
+        '<div class="cluster">'+(phase===4?'':'<label>Participants in scenario <input data-count type="number" min="0" max="10000" step="1" value="'+counts[phase]+'"></label>')+
+        '<label><input type="checkbox" class="box" data-pass '+(passed[phase]?'checked ':'')+(ok(phase)?'':'disabled')+'>'+(phase===4?'Model a reliable signal':'Model successful review')+'</label></div>'+
+        '<p class="outcome">'+(passed[phase]?(next?'Next proposed release · '+price(next)+' for Phase '+next:phase===4?'Further funding review · amount to confirm':phase===0?'Prototype review complete in this scenario. Clinical funding has its own approvals.':'Final review in this scenario.'):(next?'A successful review opens '+price(next)+' for Phase '+next+'.':'Awaiting review in this scenario.'))+'</p>')+'</div></div>'+
+        '<div class="rail"><div><p class="kicker">Clinical research'+(vision?' + computer vision':'')+'</p><h3 class="minor">US'+fmt(amount)+'</h3></div><div><p class="kicker">Including Phase 0</p><h3 class="minor">US'+fmt(amount+costs[0])+' of US$555,000</h3></div>'+button("resetgates","Reset scenario","thin")+'</div>'+
+        '<p class="lede fine">Illustrative estimates within the raise. Clinical release requires funding, ethics, protocol and milestone approvals. This simulation saves no decisions. '+safe(budget.source)+' · '+safe(budget.date)+' · US$'+Number(budget.rate).toFixed(6)+' per A$1. Phase 0 is budgeted in USD.</p></section>';
+    }
+
     function mail(){
       const i=state.id,r=roster[i];
       return '<div class="rail section"><div><h2 class="sectionTitle">Broadcast.</h2><p class="lede">Universal Mind · Research funding</p></div><span class="kicker">Draft preview &nbsp; / &nbsp; Sending off</span></div>'+
@@ -168,7 +361,8 @@
     }
     function filterBar(){
       const category=labels.map((label,i)=>button("cat-"+i,label+'<small>'+roster.filter(d=>matchesGroup(d,i)).length+'</small>',"",pressed(i===groups()))).join("");
-      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div><label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="180" aria-label="Search participants or contacts" type="search" placeholder="Search names or email" data-type="search" value="'+safe(query())+'"></label></div>';
+      const sorter='<label class="sorter">Sort by <select data-sort>'+Object.entries(orderings).map(([v,l])=>'<option value="'+v+'" '+(state.sort===v?'selected':'')+'>'+l+'</option>').join("")+'</select></label>';
+      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div>'+(state.screen===6?"":sorter)+'<label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="180" aria-label="Search participants or contacts" type="search" placeholder="Search names or email" data-type="search" value="'+safe(query())+'"></label></div>'+(["annual","fee"].includes(state.sort)?'<p class="lede fine">Grouped by currency, highest lower estimate first. Set shows per year in a funding profile to compare gross bookings before costs. Figures do not estimate personal wealth.</p>':"");
     }
     const noResults=()=>'<div class="empty">No matches. '+button("reset","Clear filters","actionLink")+'</div>';
     function pipeline(){
@@ -178,10 +372,10 @@
       const r=roster[state.id],i=state.id;
       let rows=matches.map(n=>{
         const d=roster[n];
-        return button("pick-"+n,participant(n)+'<span>'+stages[d.stage]+'</span><span>'+(due(d))+'</span>',"line",pressed(n===i));
+        return button("pick-"+n,participant(n)+'<span>'+metric(d)+'<small>'+stages[d.stage]+'</small>'+'</span><span>'+(due(d))+'</span>',"line",pressed(n===i));
       }).join("");
       const pager=state.zen?'<div class="pager">'+button("prev",icon("back"),"",'aria-label="Previous participant"')+'<span class="compact">'+(matches.indexOf(i)+1)+' / '+matches.length+'</span>'+button("next",icon("next"),"",'aria-label="Next participant"')+'</div>':"";
-      return '<div class="split">'+(state.zen?"":'<div class="list"><div class="line tHead"><span>Participant</span><span>Stage</span><span>Due</span></div>'+rows+'</div>')+
+      return '<div class="split">'+(state.zen?"":'<div class="list"><div class="line tHead"><span>Participant</span><span>'+orderings[state.sort]+'</span><span>Due</span></div>'+rows+'</div>')+
         '<article class="side" aria-live="polite"><div class="rail"><p class="kicker"><span class="violet">'+labels[r.group]+'</span> &nbsp; / &nbsp; '+r.sector+'</p>'+pager+'</div>'+
         '<h2>'+r.name+'</h2><p class="lede">'+r.contact+' · '+r.who+'</p>'+
         '<dl class="facts"><div><dt>Participation</dt><dd>'+r.route+'</dd></div><div><dt>Proposed amount</dt><dd>'+amount(r)+'</dd></div></dl>'+
@@ -189,10 +383,10 @@
     }
     function directory(){
       if(!ids().length)return noResults();
-      return '<div class="list directory"><div class="allrow tHead"><span>Participant</span><span>Contact</span><span>Participation</span><span></span></div>'+
+      return '<div class="list directory"><div class="allrow tHead"><span>Participant</span><span>'+orderings[state.sort]+'</span><span>Participation</span><span></span></div>'+
         ids().map(i=>{
           const r=roster[i];
-          const summary='<span>'+r.contact+'<small>'+r.who+'</small></span><span>'+labels[r.group]+'<small>'+r.route+(r.artist?' · Performance':'')+'</small></span>';
+          const summary='<span>'+metric(r)+'<small>'+r.contact+'</small></span><span>'+labels[r.group]+'<small>'+r.route+(r.artist?' · Performance':'')+'</small></span>';
           return button("profile-"+i,participant(i)+summary+icon("up",15),"allrow");
         }).join("")+'</div>';
     }
@@ -232,38 +426,42 @@
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
     let stopped=false;
     function network(){
-      const active=state.branch;
-      const narrow=root.clientWidth<530;
-      const centre=[50,53], branches=[null,[50,24],[narrow?19:25,55],[narrow?81:75,55]];
-      const leaves=narrow?[[15,32],[17,84],[85,32],[22,9],[83,84],[78,9]]:[[11,27],[16,83],[89,27],[29,8],[84,83],[71,8]];
-      let lines="",nodes="";
-      const loc=(p,alpha=1)=>'data-x="'+p[0]+'" data-y="'+p[1]+'" data-alpha="'+alpha+'"';
-      const list=roster.map((r,i)=>i).filter(i=>matchesGroup(roster[i],active));
-      const pages=Math.ceil(list.length/6);
-      const page=list.slice(state.page*6,state.page*6+6);
-      const pager=button("page-"+((state.page+pages-1)%pages),icon("back"),"quiet",'aria-label="Previous profiles"')+
-        '<span class="compact">'+(state.page+1)+' / '+pages+'</span>'+button("page-"+((state.page+1)%pages),icon("next"),"quiet",'aria-label="Next profiles"');
-      branches.push([50,80]);
-      function line(p,q,alpha,k){
-        const d="M"+p.join(" ")+"Q"+((p[0]+q[0])/2)+" "+((p[1]+q[1])/2+(k%2===1?3:-3))+" "+q.join(" ");
-        let s='<path d="'+d+'" stroke="var(--accent)" stroke-width=".9" fill="none" opacity="'+(.62*alpha)+'" vector-effect="non-scaling-stroke"/>';
-        if(!stopped&&settings.motion&&!reduce.matches&&alpha===1)s+='<path d="'+d+'" pathLength="100" fill="none" stroke="var(--accent)" stroke-width="1.65" stroke-linecap="round" vector-effect="non-scaling-stroke" stroke-dasharray="3 97"><animate attributeName="stroke-dashoffset" from="0" to="-100" dur="'+(4+k*.25)+'s" begin="-'+(k*.72)+'s" repeatCount="indefinite"/></path>';
-        return s;
+      const r=roster[state.id], routes=new Map(), list=[];
+      const addresses=d=>new Set([...d.addresses.filter(x=>!x[2]).map(x=>x[0]),...d.sources.filter(s=>!s.stop).map(s=>s.email)].filter(Boolean).map(v=>v.toLowerCase()));
+      const own=addresses(r),rel=r.brief.connections||{};
+      if(eligible(r)){
+        if(["Jo","Ben"].includes(r.via))list.push({name:r.via,note:r.relationship,known:true});
+        for(const d of roster){
+          if(d===r||!eligible(d))continue;
+          const via=r.via===d.key,reverse=d.via===r.key,common=rel[d.key]||rel[d.raw];
+          const shared=[...addresses(d)].some(a=>own.has(a));
+          if(via||reverse||common||shared){
+            const note=via?"Via · "+r.relationship:reverse?"Onward · "+d.relationship:common||"Shared inbox";
+            routes.set(d,{name:d.name,note:safe(note),i:indexOf(d),known:via||reverse,rank:via?0:reverse?1:common?2:3});
+          }
+        }
       }
-      for(let j=1;j<=4;j++){
-        const alpha=(!active||j===active)?1:.46;
-        lines+=line(centre,branches[j],alpha,j);
-        nodes+=button("branch-"+j,'<i></i><span>'+labels[j]+'</span>',"node branch",loc(branches[j],alpha)+' '+pressed(active===j));
-      }
-      page.forEach((i,n)=>{ const r=roster[i];
-        const alpha=(!active||active===r.group)?1:.46;
-        lines+=line(branches[r.group],leaves[n],alpha,i+1);
-        nodes+=button("profile-"+i,mark(i,narrow?20:26)+'<span>'+r.name+'</span>',"node",loc(leaves[n],alpha));
+      list.push(...[...routes.values()].sort((a,b)=>a.rank-b.rank));
+      const choices=roster.slice().sort((a,b)=>compare(a,b,"name")).map(d=>'<option value="'+indexOf(d)+'" '+(r===d?'selected':'')+'>'+d.name+'</option>').join("");
+      const narrow=root.clientWidth<650;
+      const visible=list.slice(0,narrow?4:8);
+      let nodes="",lines="";
+      visible.forEach((c,j)=>{
+        const theta=2*Math.PI*j/visible.length-Math.PI/2, x=50+37*Math.cos(theta),y=50+37*Math.sin(theta);
+        const path="M50 50 Q"+(46+x)/2+" "+(43+y)/2+" "+x+" "+y;
+        lines+='<path d="'+path+'" stroke="var(--accent)" stroke-opacity=".62" stroke-width="1.2" vector-effect="non-scaling-stroke" fill="none" '+(c.known?'':'stroke-dasharray="4 4"')+'/>';
+        if(!stopped&&!reduce.matches)lines+='<path d="'+path+'" pathLength="100" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-dasharray="3 97"><animate attributeName="stroke-dashoffset" from="0" to="-100" dur="4s" repeatCount="indefinite"/></path>';
+        const attrs='data-x="'+x+'" data-y="'+y+'" data-alpha="1"';
+        const content='<span>'+c.name+'</span><small>'+c.note+'</small>';
+        nodes+=c.i==null?'<div class="routeNode" '+attrs+'>'+content+'</div>':button("map-"+c.i,content,"routeNode",attrs);
       });
-      return '<div class="rail" ><span class="kicker">'+(active?labels[active]:'Participation')+' &nbsp; / &nbsp; '+list.length+' profiles</span>'+
-        '<div class="cluster">'+pager+(active?button("branch-0","Show all","thin"):"")+(settings.motion&&!reduce.matches?button("motion",icon(stopped?"play":"pause",15)+(stopped?"Resume motion":"Pause motion"),"quiet"):"")+'</div></div>'+
-        '<section class="netarea" aria-label="Prospective participation network"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+lines+'</svg>'+nodes+
-        button("branch-0",'<img data-central alt="" width="'+(narrow?36:46)+'" height="'+(narrow?36:46)+'">',"node hub",loc(centre)+' aria-label="Universal Mind · Show all groups"')+'</section>';
+      return '<div class="rail intro"><h2 class="sectionTitle">Introductions.</h2><div class="cluster"><label class="sorter">Explore <select data-map>'+choices+'</select></label>'+
+        (!reduce.matches?button("motion",icon(stopped?"play":"pause",15)+(stopped?"Resume motion":"Pause motion"),"quiet"):"")+'</div></div>'+
+        '<p class="lede">Solid lines show recorded routes. Dotted lines show shared inboxes or affiliations to check. Select a connection to explore it.</p>'+
+        '<section class="netarea mapArea" aria-label="Relationship map"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+lines+'</svg>'+nodes+
+        button("profile-"+state.id,mark(state.id,34)+'<span>'+r.name+'</span><small>Open profile</small>',"routeNode anchorNode",'data-x="50" data-y="50" data-alpha="1"')+'</section>'+
+        (list.length?'<p class="kicker">All routes · '+list.length+'</p><div class="routeList">'+list.map(c=>c.i==null?'<p>'+c.name+' · '+c.note+'</p>':button("profile-"+c.i,c.name+" · "+c.note+icon("up",13),"actionLink")).join("")+'</div>':'<p class="next">'+(eligible(r)?"No shared route recorded. Open the profile to record an introduction.":"This contact is restricted.")+'</p>')+
+        '<p class="lede">'+safe(r.relationship)+' · '+safe(step(r))+'</p>';
     }
 
     const selectedPatterns=()=>window.MatrixPatterns.segments(ids().map(i=>roster[i]),
@@ -274,13 +472,13 @@
       const group=(name,members)=>'<details class="patternGroup"><summary>'+safe(name)+'<b>'+members.length+'</b></summary>'+
         members.map(r=>button('profile-'+roster.indexOf(r),r.name+'<small>'+safe(r.owner)+' · '+stages[r.stage]+'</small>','patternMember')).join('')+'</details>';
       const column=(label,groups)=>'<section><h3 class="kicker">'+label+'</h3>'+groups.map(([name,members])=>group(name,members)).join('')+'</section>';
-      return '<section class="matrixPatterns"><h2 class="sectionTitle">Patterns.</h2><p class="lede">'+s.active.length+' of '+s.all.length+' selected profiles after excluding holds and contact stops.</p>'+
+      return '<section class="matrixPatterns">'+button("screen-7","Back to Strategy","actionLink")+'<h2 class="sectionTitle">Patterns.</h2><p class="lede">'+s.active.length+' of '+s.all.length+' selected profiles after excluding holds and contact stops.</p>'+
        '<div class="detailGrid">'+column('Follow-up',[['Due today or overdue',s.due],['No lead assigned',s.unassigned],['No open next action',s.missing],['Shared contact route',s.shares]])+
        column('Sector and stage',s.pairs)+column('Lead',s.byOwner)+column('Shared routes',s.routes.map(([,members],i)=>['Route '+(i+1),members]))+'</div>'+
        '<p class="next">Profiles can appear in several groups. A shared inbox alone does not confirm an introduction.</p></section>';
     }
     window.matrixLocalAnswer=async question=>{
-      const answer=window.MatrixPatterns.answer(question,selectedPatterns());
+      const answer=fundingAnswer(question)||window.MatrixPatterns.answer(question,selectedPatterns());
       if(!answer)return null;
       const ok=await fetch(endpoint+'?route=status',{cache:'no-store'}).then(r=>r.ok?r.json():null);
       if(!ok?.active){clear();throw Error('Matrix access has ended.')}
@@ -291,11 +489,12 @@
       const s=state.screen;
       studio.classList.toggle("zen",state.zen);
       studio.classList.toggle("inside",state.profile||s!==0);
-      $(".tabs nav").innerHTML=screens.map((label,i)=>button("screen-"+i,label,"",i===s?'aria-current="page"':"")).join("");
+      $(".tabs nav").innerHTML=[7,0,1,2,3,4,5].map(i=>button("screen-"+i,screens[i],"",i===(s===6?7:s)?'aria-current="page"':"")).join("");
       const zen=$(".tabs .quiet");
       zen.innerHTML=icon("zen",17)+(state.zen?"Exit Zen":"Zen mode");
       zen.setAttribute("aria-pressed",String(state.zen));
-      work.innerHTML=state.profile?profile():s===0||s===2||s===6?filterBar()+'<div data-body>'+(s===6?patterns():s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
+      work.innerHTML=state.profile?profile():s===7?strategy():s===0||s===2||s===6?filterBar()+'<div data-body>'+(s===6?patterns():s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
+      if(state.profile&&$("[data-shows]")&&roster[state.id].shows){$("[data-shows]").value=roster[state.id].shows;$("[data-shows]").dispatchEvent(new Event("input",{bubbles:true}));}
       if($("[data-central]"))$("[data-central]").src=flower;
       const bar=$('[data-percent]');
       if(bar)bar.style.width=bar.dataset.percent+"%";
@@ -314,8 +513,8 @@
       try{
         const res=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json","X-Matrix-Token":token},body:JSON.stringify({id:r.key,revision:r.revision,patch})});
         if(res.status===403){location.replace("matrix/");return}
-        if(!res.ok)throw Error(res.status===409?"This record changed. Refresh to see the latest version.":"Unable to save. Please try again.");
-        Object.assign(r,(await res.json()).saved);
+        if(!res.ok)throw Error(res.status===422?"Review amounts and terms. Received cannot exceed committed. In-kind support and introductions carry no cash.":res.status===409?"This record changed. Refresh to see the latest version.":"Unable to save. Please try again.");
+        Object.assign(r,(await res.json()).saved);r.group=labels.indexOf(r.bucket);
         status.textContent="Saved";
         render();
       }catch(err){status.textContent=err.message; if(!state.profile)render()}
@@ -325,6 +524,7 @@
       if(!e.target.matches(".editor"))return;
       e.preventDefault();
       const fields=Object.fromEntries(new FormData(e.target)),r=roster[state.id];
+      for(const k of ["committed","received","shows"])if(k in fields)fields[k]=Number(fields[k]);
       save(state.id,{...fields,stage:stages.indexOf(fields.stage),amount:Number(fields.amount),done:r.action===fields.action&&r.done,include:!!Number(fields.amount)&&r.include});
     });
     const setScreen=i=>{state.profile=false;state.screen=i;state.branch=0;state.focus=0;state.page=0;state.actions=false};
@@ -343,7 +543,19 @@
       const [action,index]=trigger.dataset.go.split("-"),i=Number(index);
       let focus=trigger.dataset.go;
       const scroll=$(".split .list,.mailList,.directory")?.scrollTop;
-      if(action==="screen")setScreen(i);
+      if(action==="screen"){setScreen(i);state.lens=0;}
+      else if(action==="lens"||action==="region"){setScreen(7);state.lens=action==="region"?9+i:i;window.scrollTo(0,0)}
+      else if(action==="grantlist"){showGrantList=!showGrantList}
+      else if(action==="map"){setScreen(1);state.id=i;window.scrollTo(0,0)}
+      else if(action==="use"){
+        const field=$(".editor [name=action]");
+        if(!field){state.focus=0;render();return}
+        if(!field.value){field.value=step(roster[i]).slice(0,150)}
+        field.focus();return;
+      }
+      else if(action==="gates"){setScreen(3);render();$(".funnel").scrollIntoView({block:"start"});return}
+      else if(action==="gate"){phase=i}
+      else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
       else if(action==="zen")state.zen=!state.zen;
       else if(action==="cat")state.group=i;
       else if(action==="pick"){
@@ -380,11 +592,27 @@
         else output.textContent=feeRange(roster[state.id].intel,count);
         return;
       }
+      if(e.target.matches("[data-count]")){
+        counts[phase]=Number(e.target.value);if($("[data-pass]"))$("[data-pass]").disabled=!ok(phase)||!e.target.validity.valid;
+        return;
+      }
       if(e.target.dataset.type!=="search")return;
       state.search=e.target.value;
       $("[data-body]").innerHTML=state.screen===6?patterns():state.screen===2?directory():pipeline();
     });
     root.addEventListener("change",e=>{
+      if(e.target.matches("[data-map]")){state.id=Number(e.target.value);render();return}
+      if(e.target.matches("[data-sort]")){state.sort=e.target.value;render();$("[data-sort]").focus({preventScroll:true});return}
+      if(e.target.matches("[data-count],[data-vision],[data-pass]")){
+        if(e.target.matches("[data-count]")){
+          counts[phase]=e.target.validity.valid?Number(e.target.value):0;
+          if(!ok(phase)){passed[phase]=false;if(phase===1)passed[2]=false;if(phase===1||phase===2)passed[3]=false;}
+        }
+        if(e.target.matches("[data-vision]")){vision=e.target.checked;passed[4]=false;phase=4}
+        if(e.target.matches("[data-pass]")){passed[phase]=e.target.checked&&ok(phase);if(!passed[phase]&&phase===1)passed[2]=false;if(!passed[2])passed[3]=false;}
+        if(e.target.matches("[data-count]")&&ok(phase))return;
+        const left=$(".gateScroll").scrollLeft;$(".funnel").outerHTML=funnel();$(".gateScroll").scrollLeft=left;return;
+      }
       const {field,index}=e.target.dataset;
       if(field)save(Number(index),{[field]:e.target.checked});
     });
@@ -476,6 +704,8 @@
       if(response.status===403){clear();return}
       if(!response.ok)throw Error();
       load(await response.json());
+      const requested=new URLSearchParams(location.search).get("profile"), found=roster.findIndex(r=>r.key===requested);
+      if(found>=0){state.id=found;state.profile=true;}
       status.textContent="";
       applyDesign();
     }).catch(()=>{status.textContent="The register is unavailable. Refresh to try again."});

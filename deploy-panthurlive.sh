@@ -56,7 +56,11 @@ put_file() {
   local encoded_path
 
   encoded_path="$(encode_path "$(remote_target "$remote_path")")"
-  curl --globoff --fail --silent --show-error --ftp-create-dirs \
+  local -a transfer_options=()
+  if [[ "$remote_path" == invest/* && "$FTP_HOST" == sh00023.pa.smartservers.com.au && "$FTP_USER" == stagingdeploy@universalmind.tv ]]; then
+    transfer_options=(--ssl-reqd --tls-max 1.2)
+  fi
+  curl ${transfer_options[@]+"${transfer_options[@]}"} --globoff --fail --silent --show-error --ftp-create-dirs \
     --retry 5 --retry-delay 2 --retry-max-time 180 --retry-all-errors \
     --user "$FTP_USER:$FTP_PASS" \
     --upload-file "$source_file" \
@@ -1204,7 +1208,7 @@ assert isinstance(config.get('invites'),dict)
 for key,record in config['invites'].items():
     assert re.fullmatch(r'[a-f0-9]{64}',key)
     assert isinstance(record.get('expires'),int)
-    assert record.get('pathway') in ('government','impact','capital')
+    assert record.get('pathway') in ('people','business','government','impact','capital')
     assert isinstance(record.get('documents',{}),dict)
 print('Private invitation configuration validated; values omitted.')
 PYINVESTOR

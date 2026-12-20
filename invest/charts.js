@@ -25,7 +25,7 @@
     });
   });
   selectPhase(2);
-  const names=['Government','Impact','Capital'];
+  const names=['People','Business','Government'];
   const items=[...document.querySelectorAll('[data-funding]')];
   let selected=null,preview=null;
   function renderFunding(){
