@@ -184,12 +184,12 @@
         default:return !eligible(r)?(r.stop?"Contact stop":"On hold"):r.brief.priority?"Review · "+r.bucket:r.bucket;
       }
     }
-    function priorityLine(r,n){
+    function priorityLine(r,n,award){
       const i=indexOf(r),b=r.brief;
       return '<article class="opLine"><div class="opTitle"><span class="violet">'+String(n+1).padStart(2,"0")+'</span>'+
         button("profile-"+i,participant(i)+icon("up",14),"openProfile")+'<small>'+safe(r.bucket)+' · '+safe(r.instrument)+'</small></div>'+
         '<div><p>'+safe(b.why||r.fit)+'</p><p class="opStep">'+safe(step(r))+'</p></div><div class="opMeta">'+
-        safe(r.owner)+' · '+(r.date?due(r):"No date")+'<br>'+safe(r.relationship)+'<br>'+amount(r)+'</div></article>';
+        safe(r.owner)+' · '+(r.date?due(r):"No date")+'<br>'+safe(r.relationship)+'<br>'+(typeof award==='string'?safe(award):amount(r))+'</div></article>';
     }
     const grantLead=r=>r.brief.kind==="Philanthropy"||r.bucket==="Government"&&["Grant","Scholarship","Research sponsorship"].includes(r.instrument);
     const heat=r=>r.brief.closed||score(r)<50?2:score(r)>=85?0:1;
@@ -200,8 +200,8 @@
     const grantAmount=r=>grantFact(r)?r.brief.award[0]:0;
     let grantSelection=null,showGrantList=false;
     function grantInfo(r){
-      const b=r.brief, fact=grantFact(r);
-      return '<div class="heat h'+heat(r)+'">'+heatNames[heat(r)]+' · '+safe(r.bucket)+'</div><h4>'+r.name+'</h4>'+
+      const b=r.brief, fact=grantFact(r),rank=grantRows().indexOf(r)+1;
+      return '<div class="heat h'+heat(r)+'">'+String(rank).padStart(2,'0')+' / '+heatNames[heat(r)]+' · '+safe(r.bucket)+'</div><h4>'+r.name+'</h4>'+
         '<p class="grantAmount">'+(fact?safe(fact.value):"Award size to confirm")+'</p>'+
         '<p class="grantNote">'+(fact?safe(fact.label)+' · ':'')+(b.closed?'Past round · ':'')+safe(r.relationship)+'</p>'+
         '<p>'+safe(b.why||r.fit)+'</p><p class="opStep">'+safe(step(r))+'</p>'+
@@ -217,21 +217,23 @@
         layer++;let x=-layer,y=0;
         for(const [dx,dy] of dirs)for(let n=0;n<layer;n++){pts.push([x,y]);x+=dx;y+=dy}
       }
-      const w=2*(layer*86+88),h=2*(layer*75+84);
-      const flowers=pts.slice(0,rows.length).map(([x,y])=>'<circle cx="'+(w/2+86*x)+'" cy="'+(h/2+86*y)+'" r="86"/>').join("");
+      const used=pts.slice(0,rows.length), xs=used.map(p=>p[0]),ys=used.map(p=>p[1]);
+      const w=86*(Math.max(...xs)-Math.min(...xs))+176,h=86*(Math.max(...ys)-Math.min(...ys))+176;
+      const cx=88-86*Math.min(...xs),cy=88-86*Math.min(...ys);
+      const flowers=pts.slice(0,rows.length).map(([x,y])=>'<circle cx="'+(cx+86*x)+'" cy="'+(cy+86*y)+'" r="86"/>').join("");
       const cells=rows.map((r,i)=>{
         const [x,y]=pts[i],a=grantAmount(r);
-        const radius=a?Math.min(76,28+19*Math.log10(1+a/20000)):32;
+        const radius=a?Math.min(80,22+22*Math.log10(1+a/20000)):32;
         const label=String(i+1).padStart(2,'0'),n=indexOf(r);
-        return '<g role="button" tabindex="0" class="bud h'+heat(r)+'" data-bud="'+n+'" aria-pressed="'+(r===grantSelection)+'" aria-label="'+safe(label+' '+r.raw+', '+heatNames[heat(r)]+', '+(grantFact(r)?.value||'amount unknown'))+'" transform="translate('+(w/2+86*x)+' '+(h/2+86*y)+')">'+
+        return '<g role="button" tabindex="0" class="bud h'+heat(r)+'" data-bud="'+n+'" aria-pressed="'+(r===grantSelection)+'" aria-label="'+safe(label+' '+r.raw+', '+heatNames[heat(r)]+', '+(grantFact(r)?.value||'amount unknown'))+'" transform="translate('+(cx+86*x)+' '+(cy+86*y)+')">'+
         '<circle r="'+radius+'" class="orb" '+(a?'':'stroke-dasharray="4 4"')+'/>'+
         '<circle r="26" class="core"/><text y="1">'+label+'</text><circle r="38" class="hit"/></g>';
       }).join("");
       return '<div class="grantHeader rail"><div><h3 class="minor">Grants</h3><p class="compact">'+rows.length+' grant, scholarship and philanthropy prospects · reviewed '+safe(rows[0].checked)+'</p></div><div class="cluster">'+
-        '<details class="legend"><summary>How to read this</summary><p>Start at 01. Colour combines mission fit, relationship and progress. A closed round stays red. Larger circles show larger published Australian dollar amounts on a compressed scale. A dashed circle means we lack a comparable amount. Check the award basis and current round before acting. The petals are decorative.</p></details>'+
+        '<details class="legend"><summary>How to read this</summary><p>Start at 01. Colour combines mission fit, relationship and progress. Red includes closed rounds. Green marks the first leads to check. Larger circles show larger published Australian dollar amounts on a compressed scale. A dashed circle means we lack a comparable amount. Check the award basis and current round before acting. Select one circle for its next step.</p></details>'+
         button("grantlist",showGrantList?"Show circles":"Ranked list","actionLink")+'</div></div>'+
-        '<div class="grantKey">'+heatNames.map((s,i)=>'<span class="heat h'+i+'">'+s+'</span>').join("")+'<small>Check eligibility and dates before applying.</small></div>'+
-        (showGrantList?rows.map(priorityLine).join(""):'<div class="grantCanvas"><svg role="group" aria-label="Grant priorities. Focus or select a numbered circle to read its details." viewBox="0 0 '+w+' '+h+'"><g class="petals">'+flowers+'</g>'+cells+'</svg><section class="grantInfo" aria-live="polite">'+grantInfo(grantSelection)+'</section></div>');
+        '<div class="grantKey">'+heatNames.map((s,i)=>'<span class="heat h'+i+'">'+s+'</span>').join("")+'<small>Size shows the published amount in A$. Dashed circles need an amount.</small></div>'+
+        (showGrantList?rows.map((r,i)=>priorityLine(r,i,grantFact(r)?.value||"Award size to confirm")).join(""):'<div class="grantCanvas"><svg role="group" aria-label="Grant priorities. Focus or select a numbered circle to read its details." viewBox="0 0 '+w+' '+h+'"><g class="petals">'+flowers+'</g>'+cells+'</svg><section class="grantInfo" aria-live="polite">'+grantInfo(grantSelection)+'</section></div>');
     }
     root.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&e.target.closest(".legend"))e.target.closest(".legend").open=true});
     root.addEventListener("pointerout",e=>{const d=e.target.closest(".legend");if(d&&e.pointerType==="mouse"&&!d.contains(e.relatedTarget)&&!d.matches(":focus-within"))d.open=false});
@@ -239,6 +241,7 @@
       const node=e.target.closest("[data-bud]");if(!node)return;
       if(e.type==="keydown"){if(!["Enter"," "].includes(e.key))return;e.preventDefault()}
       const r=roster[Number(node.dataset.bud)];if(!r)return;
+      if(grantSelection===r)return;
       grantSelection=r;
       root.querySelectorAll("[data-bud]").forEach(el=>el.setAttribute("aria-pressed",String(el===node)));
       $(".grantInfo").innerHTML=grantInfo(r);
@@ -706,6 +709,8 @@
       load(await response.json());
       const requested=new URLSearchParams(location.search).get("profile"), found=roster.findIndex(r=>r.key===requested);
       if(found>=0){state.id=found;state.profile=true;}
+      else if(location.hash==="#grants")state.lens=2;
+      else if(location.hash==="#plan")state.screen=3;
       status.textContent="";
       applyDesign();
     }).catch(()=>{status.textContent="The register is unavailable. Refresh to try again."});
