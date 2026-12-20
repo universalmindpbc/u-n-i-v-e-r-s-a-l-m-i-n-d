@@ -229,6 +229,10 @@
    choices.forEach((choice,i)=>choice.addEventListener('click',()=>{
     choices.forEach(x=>x.setAttribute('aria-pressed',String(x===choice)));
     panels.forEach((x,k)=>{x.hidden=k!==i;});
+    const panel=panels[i];
+    if(panel && panel.getBoundingClientRect().bottom>window.innerHeight-75){
+     panel.scrollIntoView({block:"center",behavior:reduced.matches?"instant":"smooth"});
+    }
    }));
   }
   const heading=main.querySelector(':scope > .room-heading'),traction=main.querySelector('.milestone-top'),research=main.querySelector('.research-tracks'),deployment=main.querySelector('.deployment');

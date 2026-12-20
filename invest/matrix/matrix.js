@@ -44,7 +44,7 @@
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
       evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
-      const evidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
+      const artistEvidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
       for(const addresses of [...artists.map(a=>a.addresses.map(r=>r[0])),...Object.values(research.organisations||{}).map(org=>org.contacts.map(c=>c.email))]){
         for(const email of new Set(addresses.filter(Boolean).map(e=>e.toLowerCase())))addrKeys.set(email,(addrKeys.get(email)||0)+1);
@@ -54,7 +54,7 @@
       const contacts=new Map(artists.map(a=>[normal(a.name),a]));
       function add(d,a){
         const key=d?.id||'rm-'+a.key, raw=d?.short||a.name;
-        const intel=(a?evidence.get(normal(a.name)):research.organisations?.[key])||{};
+        const intel=(a?artistEvidence.get(normal(a.name)):research.organisations?.[key])||{};
         const sources=(intel.contacts||[]).map(c=>({...c,stop:a?.stop||suppressed.has(c.email.toLowerCase())}));
         const sourced=new Set(sources.map(c=>c.email.toLowerCase()));
         const addresses=(a?.addresses||[]).filter(([address])=>!sourced.has(address.toLowerCase()));
