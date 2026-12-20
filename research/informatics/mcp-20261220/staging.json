@@ -1,0 +1,792 @@
+{
+  "stage": true,
+  "base": "https://informatics-universal-one-staging.universalmind.workers.dev",
+  "checkedAt": "2026-12-20T03:49:40.930Z",
+  "checks": [
+    {
+      "id": 1,
+      "question": "Which studies examine heart rhythms during the recitation of a mantra?",
+      "total": 6,
+      "digest": "d6864d4a7c339da0",
+      "sources": [
+        "pmid-11751348",
+        "masked-language-meditation2015",
+        "pmid-23847555",
+        "masked-language-wahbeh2026",
+        "masked-language-gao2019",
+        "pmid-28497544"
+      ],
+      "matches": true
+    },
+    {
+      "id": 2,
+      "question": "What did the masked audio experiments measure?",
+      "total": 9,
+      "digest": "0db295da46c2e156",
+      "sources": [
+        "masked-language-egermann2006",
+        "masked-language-greenwald1991",
+        "masked-language-khalilpour2025",
+        "masked-language-aarabi2023",
+        "masked-language-funk2022",
+        "pmid-2608414"
+      ],
+      "matches": true
+    },
+    {
+      "id": 3,
+      "question": "Which human studies connect oxytocin to IL-6?",
+      "total": 8,
+      "digest": "c75db517522968f5",
+      "sources": [
+        "pmid-36058418",
+        "pmid-18593851",
+        "pmid-42156189",
+        "pmid-41806102",
+        "pmid-41222549",
+        "oxtr-il6-boutin2025"
+      ],
+      "matches": true
+    },
+    {
+      "id": 4,
+      "question": "What does the research report about IL-6 and anxiety?",
+      "total": 7,
+      "digest": "a0d31b52bc6032c0",
+      "sources": [
+        "pmid-38725444",
+        "pmid-30199144",
+        "pmid-34758380",
+        "pmid-23612048",
+        "pmid-31163212",
+        "pmid-34908836"
+      ],
+      "matches": true
+    },
+    {
+      "id": 5,
+      "question": "How many references are background sources?",
+      "total": 3,
+      "digest": "d87ed7dd87b4d79f",
+      "sources": [
+        "masked-language-emotiv",
+        "masked-language-brainfm",
+        "masked-language-video"
+      ],
+      "matches": true
+    },
+    {
+      "id": 6,
+      "question": "What outcomes are reported for anxiety or depression?",
+      "total": 195,
+      "digest": "d4e549cdec36b8e9",
+      "sources": [
+        "youth-pmid-38192586",
+        "youth-pmid-33264098",
+        "youth-pmid-32554380",
+        "youth-pmid-32232017",
+        "youth-pmid-36964523",
+        "youth-pmid-35976180"
+      ],
+      "matches": true
+    },
+    {
+      "id": 7,
+      "question": "Which trials cover trauma and PTSD?",
+      "total": 75,
+      "digest": "aa3a88b6dbc39c87",
+      "sources": [
+        "pmid-39916551",
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-34589887",
+        "pmid-37882058",
+        "pmid-40706348"
+      ],
+      "matches": true
+    },
+    {
+      "id": 8,
+      "question": "How many reviews focus on sleep?",
+      "total": 1,
+      "digest": "9000e6728d7d4261",
+      "sources": [
+        "youth-pmid-39946428"
+      ],
+      "matches": true
+    },
+    {
+      "id": 9,
+      "question": "What research includes bipolar disorder or mania?",
+      "total": 19,
+      "digest": "4df60e90f0304210",
+      "sources": [
+        "pmid-25451609",
+        "pmid-19251324",
+        "pmid-17845274",
+        "pmid-23419545",
+        "pmid-34332041",
+        "pmid-32871531"
+      ],
+      "matches": true
+    },
+    {
+      "id": 10,
+      "question": "How many records cover anxiety in young people?",
+      "total": 46,
+      "digest": "70926a452bcd9722",
+      "sources": [
+        "youth-pmid-38090786",
+        "youth-pmid-36964523",
+        "youth-pmid-34927592",
+        "youth-pmid-39813032",
+        "youth-pmid-40504611",
+        "pmid-28588005"
+      ],
+      "matches": true
+    },
+    {
+      "id": 11,
+      "question": "What do trials tell us about adolescents and depression?",
+      "total": 4,
+      "digest": "4365ea46a35480ca",
+      "sources": [
+        "youth-pmid-38192586",
+        "pmid-17573044",
+        "pmid-11955466",
+        "src-11c37f0b338c"
+      ],
+      "matches": true
+    },
+    {
+      "id": 12,
+      "question": "What findings are relevant to older adults?",
+      "total": 95,
+      "digest": "d42ec93a26488946",
+      "sources": [
+        "pmid-38319068",
+        "pmid-32412916",
+        "pmid-37982547",
+        "pmid-27002445",
+        "pmid-29900257",
+        "pmid-22820409"
+      ],
+      "matches": true
+    },
+    {
+      "id": 13,
+      "question": "Which randomised studies include children?",
+      "total": 25,
+      "digest": "50a8e235ef4a1c14",
+      "sources": [
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-24965797",
+        "dv-children-21199975",
+        "pmid-28660669",
+        "youth-pmid-22893815"
+      ],
+      "matches": true
+    },
+    {
+      "id": 14,
+      "question": "Where is the age range unspecified?",
+      "total": 53,
+      "digest": "34fe78eec51af14b",
+      "sources": [
+        "pmid-35572539",
+        "pmid-28049625",
+        "pmid-23899661",
+        "pmid-31519790",
+        "pmid-33564880",
+        "pmid-31159306"
+      ],
+      "matches": true
+    },
+    {
+      "id": 15,
+      "question": "Which studies include children or adolescents?",
+      "total": 25,
+      "digest": "ac6609d008f94a0e",
+      "sources": [
+        "pmid-41340540",
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-42703195",
+        "pmid-40243164",
+        "youth-pmid-29066991"
+      ],
+      "matches": true
+    },
+    {
+      "id": 16,
+      "question": "Which papers cover people affected by displacement?",
+      "total": 104,
+      "digest": "8eca4e3b2445b954",
+      "sources": [
+        "pmid-17938152",
+        "pmid-19654388",
+        "src-0d942853ac35",
+        "pmid-17450451",
+        "pmid-16476137",
+        "pmid-28222713"
+      ],
+      "matches": true
+    },
+    {
+      "id": 17,
+      "question": "How many additional contexts are included for displaced people?",
+      "total": 140,
+      "digest": "39fe6e2f240d334c",
+      "sources": [
+        "pmid-26256140",
+        "src-1617cb359767",
+        "src-d36d191de4e3",
+        "pmid-20440550",
+        "src-35bb6dff46f4",
+        "src-0d942853ac35"
+      ],
+      "matches": true
+    },
+    {
+      "id": 18,
+      "question": "What do the records say about housing insecurity?",
+      "total": 38,
+      "digest": "d8609d6553042658",
+      "sources": [
+        "pmid-28481610",
+        "doi-0e7b54c332697f06",
+        "pmid-25046280",
+        "pmid-24001876",
+        "src-e697165c619f",
+        "src-c31d71bab531"
+      ],
+      "matches": true
+    },
+    {
+      "id": 19,
+      "question": "Which findings concern veterans and trauma?",
+      "total": 31,
+      "digest": "a477b40da2219e9e",
+      "sources": [
+        "src-473becc5048a",
+        "src-757129132fdc",
+        "pmid-18833581",
+        "src-eea02e5f3c8d",
+        "pmid-9479673",
+        "pmid-25397817"
+      ],
+      "matches": true
+    },
+    {
+      "id": 20,
+      "question": "Which records discuss Indigenous communities?",
+      "total": 25,
+      "digest": "8960edc983f4aea0",
+      "sources": [
+        "doi-7bca5becd0049aeb",
+        "src-7e41f0e25b55",
+        "youth-pmid-38693527",
+        "youth-pmid-38584397",
+        "youth-pmid-37393283",
+        "pmid-27225519"
+      ],
+      "matches": true
+    },
+    {
+      "id": 21,
+      "question": "Which approaches are studied in family violence research?",
+      "total": 115,
+      "digest": "011b21b08ba05509",
+      "sources": [
+        "dv-adult-therapy-31715628",
+        "dv-adult-therapy-33303427",
+        "dv-adult-therapy-23598181",
+        "dv-adult-therapy-34143803",
+        "dv-adult-therapy-34584851",
+        "dv-children-32077730"
+      ],
+      "matches": true
+    },
+    {
+      "id": 22,
+      "question": "Which records discuss conflict-related trauma, including indirect links?",
+      "total": 80,
+      "digest": "1560bce01318b289",
+      "sources": [
+        "doi-14a5c17359f1dfcb",
+        "pmid-35070159",
+        "pmid-42773467",
+        "pmid-30858808",
+        "pmid-39916551",
+        "pmid-33709117"
+      ],
+      "matches": true
+    },
+    {
+      "id": 23,
+      "question": "Which records are in Frontiers journals?",
+      "total": 80,
+      "digest": "e75adf18002fcc83",
+      "sources": [
+        "dv-vision-42529059",
+        "pmid-25071612",
+        "pmid-29075623",
+        "youth-pmid-29066991",
+        "hsi-a6d1ba2316c08d",
+        "pmid-25324790"
+      ],
+      "matches": true
+    },
+    {
+      "id": 24,
+      "question": "What did the Nature family publish recently?",
+      "total": 51,
+      "digest": "2a96762569d9713f",
+      "sources": [
+        "hsi-aecb6ce44b1875",
+        "pmid-36658116",
+        "masked-language-katlowitz2026",
+        "hsi-cc72c20d20ad93",
+        "pmid-36351891",
+        "pmid-40533550"
+      ],
+      "matches": true
+    },
+    {
+      "id": 25,
+      "question": "Which studies are in Frontiers in Psychology?",
+      "total": 29,
+      "digest": "45af2b57d0148cf0",
+      "sources": [
+        "youth-pmid-38939220",
+        "youth-pmid-36844353",
+        "youth-pmid-29066991",
+        "pmid-34512458",
+        "youth-pmid-36186313",
+        "pmid-21716581"
+      ],
+      "matches": true
+    },
+    {
+      "id": 26,
+      "question": "What is the newest paper from these journals?",
+      "total": 20,
+      "digest": "05796dc1f3e9729d",
+      "sources": [
+        "masked-language-katlowitz2026",
+        "dv-adult-therapy-23598181",
+        "pmid-40533550",
+        "pmid-30760920",
+        "hsi-10ecf2c046f745",
+        "pmid-25907157"
+      ],
+      "matches": true
+    },
+    {
+      "id": 27,
+      "question": "Which expression studies cover oxytocin receptors?",
+      "total": 6,
+      "digest": "f7572e2fe8af3475",
+      "sources": [
+        "pmid-36127701",
+        "pmid-25593022",
+        "pmid-32313029",
+        "pmid-30737392",
+        "pmid-37938765",
+        "pmid-40749778"
+      ],
+      "matches": true
+    },
+    {
+      "id": 28,
+      "question": "Which epigenetic records concern DOCK2?",
+      "total": 17,
+      "digest": "6771fdd36b555707",
+      "sources": [
+        "dock2-qut2025",
+        "dock2-inheritance2024",
+        "dock2-frontiers2022",
+        "dock2-rats2022",
+        "dock2-konstanz2022",
+        "dock2-susceptibility2021"
+      ],
+      "matches": true
+    },
+    {
+      "id": 29,
+      "question": "How many sources cover genetics and genomics?",
+      "total": 44,
+      "digest": "f3150a6492090170",
+      "sources": [
+        "pmid-25935637",
+        "pmid-22123970",
+        "pmid-21896752",
+        "pmid-32795360",
+        "pmid-31521905",
+        "pmid-28526450"
+      ],
+      "matches": true
+    },
+    {
+      "id": 30,
+      "question": "Which biomarkers are measured in these trials?",
+      "total": 82,
+      "digest": "c3d7efd30a1cddee",
+      "sources": [
+        "pmid-31541874",
+        "pmid-22407663",
+        "pmid-30256277",
+        "src-e9b23a765f28",
+        "pmid-29090685",
+        "pmid-42160062"
+      ],
+      "matches": true
+    },
+    {
+      "id": 31,
+      "question": "What are the main autonomic outcomes?",
+      "total": 47,
+      "digest": "610df237152f1acd",
+      "sources": [
+        "pmid-11792664",
+        "src-ae3dc0d94fef",
+        "doi-70f1db616203b86f",
+        "src-4bfecb06eee8",
+        "src-2b28c61a6dab",
+        "pmid-12531722"
+      ],
+      "matches": true
+    },
+    {
+      "id": 32,
+      "question": "Which outcomes involve the central nervous system?",
+      "total": 10,
+      "digest": "108cbf8cee6e0d60",
+      "sources": [
+        "pmid-30760920",
+        "pmid-27698453",
+        "vision-hexadirectional-2018",
+        "vision-retinal-orientation-2011",
+        "pmid-39103336",
+        "pmid-36085433"
+      ],
+      "matches": true
+    },
+    {
+      "id": 33,
+      "question": "How many papers include self-report outcomes?",
+      "total": 244,
+      "digest": "1d06e22d50cade44",
+      "sources": [
+        "youth-pmid-41806311",
+        "youth-pmid-38192586",
+        "youth-pmid-37261464",
+        "youth-pmid-36995752",
+        "pmid-42640862",
+        "pmid-25397817"
+      ],
+      "matches": true
+    },
+    {
+      "id": 34,
+      "question": "Which studies cover molecular biomarkers and clinical outcomes?",
+      "total": 24,
+      "digest": "888a8b188f096e9d",
+      "sources": [
+        "pmid-40706348",
+        "pmid-35707677",
+        "pmid-42307797",
+        "pmid-22407663",
+        "pmid-31352130",
+        "sound528-ravikumar2026"
+      ],
+      "matches": true
+    },
+    {
+      "id": 35,
+      "question": "What does the research report about the OXTR or OXT targets?",
+      "total": 116,
+      "digest": "0a6f149d43ee2766",
+      "sources": [
+        "pmid-36618821",
+        "pmid-27425032",
+        "oxtr-il6-sun2015",
+        "pmid-22824810",
+        "pmid-31521905",
+        "pmid-28890000"
+      ],
+      "matches": true
+    },
+    {
+      "id": 36,
+      "question": "How many IL-6 trials are in the library?",
+      "total": 47,
+      "digest": "925c5ae5cfabb769",
+      "sources": [
+        "pmid-38677624",
+        "pmid-42160062",
+        "pmid-34937590",
+        "pmid-33504955",
+        "pmid-31141465",
+        "pmid-29090685"
+      ],
+      "matches": true
+    },
+    {
+      "id": 37,
+      "question": "How many studies examine BDNF or the serotonin transporter?",
+      "total": 6,
+      "digest": "231a80e901a37578",
+      "sources": [
+        "pmid-39295112",
+        "pmid-30279666",
+        "pmid-28694775",
+        "pmid-38671329",
+        "pmid-36819725",
+        "pmid-30944474"
+      ],
+      "matches": true
+    },
+    {
+      "id": 38,
+      "question": "Which double-blind trials are included?",
+      "total": 84,
+      "digest": "060313321e41f529",
+      "sources": [
+        "pmid-30153598",
+        "pmid-30322824",
+        "pmid-30388595",
+        "pmid-30205379",
+        "pmid-22516310",
+        "pmid-40630018"
+      ],
+      "matches": true
+    },
+    {
+      "id": 39,
+      "question": "What are the limitations of single-blind studies?",
+      "total": 56,
+      "digest": "ab8fa923a953caa2",
+      "sources": [
+        "pmid-42518933",
+        "pmid-38227442",
+        "pmid-27002445",
+        "youth-pmid-42389090",
+        "pmid-37882058",
+        "pmid-25907157"
+      ],
+      "matches": true
+    },
+    {
+      "id": 40,
+      "question": "How many recent meta-analyses are there?",
+      "total": 37,
+      "digest": "fcead5e7533de8b5",
+      "sources": [
+        "youth-pmid-40504611",
+        "youth-pmid-40033658",
+        "youth-pmid-36373473",
+        "youth-pmid-39150513",
+        "youth-pmid-37147732",
+        "youth-pmid-36596239"
+      ],
+      "matches": true
+    },
+    {
+      "id": 41,
+      "question": "Which preclinical studies predate 2022?",
+      "total": 58,
+      "digest": "de36565101c589e3",
+      "sources": [
+        "pmid-30414050",
+        "pmid-29949770",
+        "pmid-30801661",
+        "hsi-2bdd395b380845",
+        "pmid-32313029",
+        "pmid-31195163"
+      ],
+      "matches": true
+    },
+    {
+      "id": 42,
+      "question": "How many papers have three Trust Factor marks?",
+      "total": 84,
+      "digest": "060313321e41f529",
+      "sources": [
+        "pmid-41222549",
+        "youth-pmid-36995752",
+        "pmid-36058418",
+        "pmid-38461957",
+        "pmid-42160062",
+        "pmid-38677624"
+      ],
+      "matches": true
+    },
+    {
+      "id": 43,
+      "question": "Which studies have a paper Trust Factor of two?",
+      "total": 170,
+      "digest": "6c9356b5939be4d9",
+      "sources": [
+        "dv-children-21199975",
+        "dv-adult-therapy-32993831",
+        "dv-adult-therapy-34143803",
+        "dv-adult-therapy-34584851",
+        "dv-adult-therapy-23598181",
+        "pmid-21035949"
+      ],
+      "matches": true
+    },
+    {
+      "id": 44,
+      "question": "Which papers have one or two marks?",
+      "total": 505,
+      "digest": "24f3eb909c228e35",
+      "sources": [
+        "youth-pmid-38090786",
+        "pmid-36618821",
+        "youth-pmid-32572961",
+        "pmid-24485481",
+        "pmid-22820409",
+        "youth-pmid-41806311"
+      ],
+      "matches": true
+    },
+    {
+      "id": 45,
+      "question": "How many Jadad scores are pending?",
+      "total": 1419,
+      "digest": "627b3c8893704fa5",
+      "sources": [
+        "pmid-38319068",
+        "pmid-39680432",
+        "pmid-37560036",
+        "pmid-29900257",
+        "pmid-41534731",
+        "pmid-39088370"
+      ],
+      "matches": true
+    },
+    {
+      "id": 46,
+      "question": "What records are outside the Jadad scale?",
+      "total": 202,
+      "digest": "0c33b671ce350ccb",
+      "sources": [
+        "youth-pmid-32527236",
+        "youth-pmid-25537785",
+        "youth-pmid-41262946",
+        "youth-pmid-38362237",
+        "youth-pmid-37390108",
+        "youth-pmid-36373473"
+      ],
+      "matches": true
+    },
+    {
+      "id": 47,
+      "question": "How many assessed studies have a score from zero to five?",
+      "total": 0,
+      "digest": "4f53cda18c2baa0c",
+      "sources": [],
+      "matches": true
+    },
+    {
+      "id": 48,
+      "question": "What is the first title about interleukin-6?",
+      "total": 190,
+      "digest": "45ee3e7559e60e06",
+      "sources": [
+        "pmid-36351891",
+        "pmid-11121117",
+        "pmid-38677624",
+        "pmid-33719920",
+        "pmid-31513981",
+        "pmid-24888477"
+      ],
+      "matches": true
+    },
+    {
+      "id": 49,
+      "question": "Which paper is associated with this bibliography number?",
+      "total": 1,
+      "digest": "fc00d8700d6f4c68",
+      "sources": [
+        "hsi-33a52b5cee68bb"
+      ],
+      "matches": true
+    },
+    {
+      "id": 50,
+      "question": "What does the literature say about the serotonin transporter?",
+      "total": 16,
+      "digest": "770227184302c4b8",
+      "sources": [
+        "pmid-39295112",
+        "pmid-30279666",
+        "pmid-38671329",
+        "pmid-36819725",
+        "hsi-10ecf2c046f745",
+        "pmid-30944474"
+      ],
+      "matches": true
+    }
+  ],
+  "examples": [],
+  "tools": [
+    "get_research_chapter",
+    "get_quantum_study",
+    "search",
+    "fetch",
+    "get_inventory",
+    "search_publications",
+    "graph_vocabulary",
+    "graph_search",
+    "graph_atlas",
+    "graph_patterns",
+    "graph_publication",
+    "get_publication",
+    "get_passages",
+    "list_atlas_records",
+    "get_atlas_record"
+  ],
+  "counts": {
+    "publications": 1621,
+    "atlas": 1001,
+    "full_texts": 149,
+    "public_full_texts": 146,
+    "m9_family": 111
+  },
+  "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+  "atlas": {
+    "records": 1001,
+    "periodGroups": 310,
+    "version": "m1-m1001-v1",
+    "register": "oxtr-phase1-literature",
+    "registerVersion": "2026-10-18.1",
+    "exactDoiLinks": 3
+  },
+  "patternExample": {
+    "first": [
+      "music",
+      "music",
+      10
+    ],
+    "second": [
+      "hrv",
+      "hrv",
+      26
+    ],
+    "joint": 6,
+    "examples": [
+      "pmid-24883104",
+      "pmid-23847555",
+      "doi-70f1db616203b86f"
+    ]
+  },
+  "allRecords": 1621,
+  "unique": 1621,
+  "orderedDigest": "21ecb1945e092c45",
+  "requests": 247,
+  "passed": true
+}

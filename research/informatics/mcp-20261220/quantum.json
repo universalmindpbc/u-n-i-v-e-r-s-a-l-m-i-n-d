@@ -1,0 +1,19 @@
+{
+  "readCalls": 39,
+  "anonymousMemory": 401,
+  "verifiedNativeRecords": 1001,
+  "totals": {
+    "Equilateral triangle": 428,
+    "Hexagon": 284,
+    "2D stellated octahedron": 284,
+    "Chevron": 2,
+    "Unicursal hexagram": 1
+  },
+  "source": "oxtr-qrc-01-qualification",
+  "revision": "r1",
+  "phase": "Completed measurement qualification plus an exploratory classical prediction continuation. Quantum binding prediction has not yet been tested.",
+  "measurementRowsChecked": 2,
+  "period": 24,
+  "oxtrRecords": 71,
+  "scope": "Separate read-only calls for the stored study, Atlas and publication graph. No study started and no causal inference."
+}

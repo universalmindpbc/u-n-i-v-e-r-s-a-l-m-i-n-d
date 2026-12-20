@@ -1,0 +1,21 @@
+{
+  "url": "https://informatics-universal-one-staging.universalmind.workers.dev/mcp",
+  "geometry": "e8-m9-p24-2026-11-10-v5",
+  "records": 1001,
+  "periodsMatched": 1001,
+  "sourceHashesMatched": 1001,
+  "samples": [
+    {
+      "modulus": 1,
+      "pisano_period": 1
+    },
+    {
+      "modulus": 9,
+      "pisano_period": 24
+    },
+    {
+      "modulus": 1001,
+      "pisano_period": 560
+    }
+  ]
+}

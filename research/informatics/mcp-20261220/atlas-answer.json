@@ -1,0 +1,109 @@
+{
+  "mute": true,
+  "errors": [],
+  "url": "https://staging.universalmind.tv/informatics/connect/",
+  "question": "Using the Fibonacci Atlas, list the M numbers that share the Pisano period of M9. How many match, and does this establish a link with OXTR? Give a concise answer and cite the Atlas.",
+  "sent": true,
+  "modelRequested": true,
+  "http": 200,
+  "elapsedMs": 14331,
+  "response": {
+    "answer": "M9 has a Pisano period of **24**.\n\nThe Fibonacci Atlas lists **10 matching records** (including M9):\n\n**M6, M9, M12, M16, M18, M24, M36, M48, M72, M144.** [S1]\n\n**Does this establish a link with OXTR?** No. The shared period is a mathematical property. The Atlas identifies OXTR gene expression as a research hypothesis, with biological and statistical significance not yet assessed. [S2]",
+    "model": "gpt-6.3-astra",
+    "provider": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "sources": [
+      "atlas-period-24-all-0",
+      "fibonacci-m9-p24"
+    ],
+    "usage": {
+      "totalTokens": 23786,
+      "qaSpend": {
+        "limitUSD": 1.65,
+        "chargedUpperUSD": 0.3157000000000001,
+        "calls": [
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 40969,
+            "outputTokenUpper": 16384,
+            "boundMethod": "UTF-8 bytes plus framing",
+            "reservedUSD": 1.3313125000000001,
+            "chargedUpperUSD": 0.075825,
+            "usage": {
+              "input_tokens": 5950,
+              "input_tokens_details": {
+                "cache_write_tokens": 2541,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 2541
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 29,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 5979
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 22440,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.0997000000000001,
+            "chargedUpperUSD": 0.10096250000000001,
+            "usage": {
+              "input_tokens": 7949,
+              "input_tokens_details": {
+                "cache_write_tokens": 1999,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 1999
+                },
+                "cached_tokens": 2541
+              },
+              "output_tokens": 32,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 7981
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 20939,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.0809375,
+            "chargedUpperUSD": 0.1389125,
+            "usage": {
+              "input_tokens": 9397,
+              "input_tokens_details": {
+                "cache_write_tokens": 1448,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 1448
+                },
+                "cached_tokens": 4468
+              },
+              "output_tokens": 429,
+              "output_tokens_details": {
+                "reasoning_tokens": 313
+              },
+              "total_tokens": 9826
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rendered": true,
+  "passed": true
+}

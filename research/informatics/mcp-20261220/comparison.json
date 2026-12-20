@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "matched": 50,
+    "saved": 48,
+    "newPublisherChecks": 2,
+    "universalOneCitations": 71,
+    "briefCitations": 87,
+    "resultIdentities": 279
+  },
+  "rows": [
+    {
+      "id": 1,
+      "comparison": "archived full-filter answer",
+      "count": 6,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-11751348",
+        "pmid-23847555"
+      ],
+      "briefReferences": [
+        "pmid-11751348",
+        "pmid-23847555"
+      ]
+    },
+    {
+      "id": 2,
+      "comparison": "archived full-filter answer",
+      "count": 9,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-2608414",
+        "masked-language-greenwald1991"
+      ],
+      "briefReferences": [
+        "masked-language-egermann2006",
+        "masked-language-greenwald1991"
+      ]
+    },
+    {
+      "id": 3,
+      "comparison": "archived full-filter answer",
+      "count": 8,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-18593851",
+        "pmid-36058418"
+      ],
+      "briefReferences": [
+        "pmid-36058418",
+        "pmid-18593851"
+      ]
+    },
+    {
+      "id": 4,
+      "comparison": "archived full-filter answer",
+      "count": 7,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-23612048",
+        "pmid-34908836"
+      ],
+      "briefReferences": [
+        "pmid-38725444",
+        "pmid-30199144"
+      ]
+    },
+    {
+      "id": 5,
+      "comparison": "archived full-filter answer",
+      "count": 3,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "masked-language-emotiv",
+        "masked-language-brainfm"
+      ]
+    },
+    {
+      "id": 6,
+      "comparison": "archived full-filter answer",
+      "count": 195,
+      "matched": true,
+      "universalOneReferences": [
+        "youth-pmid-38192586",
+        "pmid-40281224"
+      ],
+      "briefReferences": [
+        "youth-pmid-38192586",
+        "youth-pmid-33264098"
+      ]
+    },
+    {
+      "id": 7,
+      "comparison": "archived full-filter answer",
+      "count": 75,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-42324567",
+        "dv-adult-therapy-41065656"
+      ],
+      "briefReferences": [
+        "pmid-39916551",
+        "pmid-42324567"
+      ]
+    },
+    {
+      "id": 8,
+      "comparison": "archived full-filter answer",
+      "count": 1,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "youth-pmid-39946428"
+      ]
+    },
+    {
+      "id": 9,
+      "comparison": "archived full-filter answer",
+      "count": 19,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-25451609",
+        "pmid-39128677"
+      ],
+      "briefReferences": [
+        "pmid-25451609",
+        "pmid-19251324"
+      ]
+    },
+    {
+      "id": 10,
+      "comparison": "archived full-filter answer",
+      "count": 46,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "youth-pmid-38090786",
+        "youth-pmid-36964523"
+      ]
+    },
+    {
+      "id": 11,
+      "comparison": "archived full-filter answer",
+      "count": 4,
+      "matched": true,
+      "universalOneReferences": [
+        "youth-pmid-38192586",
+        "pmid-17573044"
+      ],
+      "briefReferences": [
+        "youth-pmid-38192586"
+      ]
+    },
+    {
+      "id": 12,
+      "comparison": "archived full-filter answer",
+      "count": 95,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-25686304",
+        "pmid-38319068"
+      ],
+      "briefReferences": [
+        "pmid-38319068",
+        "pmid-32412916"
+      ]
+    },
+    {
+      "id": 13,
+      "comparison": "archived full-filter answer",
+      "count": 25,
+      "matched": true,
+      "universalOneReferences": [
+        "dv-children-21199975",
+        "pmid-42324567"
+      ],
+      "briefReferences": [
+        "pmid-42324567",
+        "pmid-33709117"
+      ]
+    },
+    {
+      "id": 14,
+      "comparison": "archived full-filter answer",
+      "count": 53,
+      "matched": true,
+      "universalOneReferences": [
+        "dock2-hummel2022",
+        "pmid-32313029"
+      ],
+      "briefReferences": [
+        "pmid-35572539",
+        "pmid-28049625"
+      ]
+    },
+    {
+      "id": 15,
+      "comparison": "archived full-filter answer",
+      "count": 25,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-42324567",
+        "pmid-40243164"
+      ],
+      "briefReferences": [
+        "pmid-41340540",
+        "pmid-42324567"
+      ]
+    },
+    {
+      "id": 16,
+      "comparison": "archived full-filter answer",
+      "count": 104,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-19654388",
+        "pmid-28222713"
+      ],
+      "briefReferences": [
+        "pmid-17938152",
+        "pmid-19654388"
+      ]
+    },
+    {
+      "id": 17,
+      "comparison": "archived full-filter answer",
+      "count": 140,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": []
+    },
+    {
+      "id": 18,
+      "comparison": "archived full-filter answer",
+      "count": 38,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-27417882",
+        "src-47a527b4dc03"
+      ],
+      "briefReferences": [
+        "pmid-28481610",
+        "doi-0e7b54c332697f06"
+      ]
+    },
+    {
+      "id": 19,
+      "comparison": "archived full-filter answer",
+      "count": 31,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-33734493",
+        "pmid-31645664"
+      ],
+      "briefReferences": [
+        "src-eea02e5f3c8d"
+      ]
+    },
+    {
+      "id": 20,
+      "comparison": "archived full-filter answer",
+      "count": 25,
+      "matched": true,
+      "universalOneReferences": [
+        "youth-pmid-38584397",
+        "youth-pmid-38693527"
+      ],
+      "briefReferences": [
+        "doi-7bca5becd0049aeb",
+        "src-7e41f0e25b55"
+      ]
+    },
+    {
+      "id": 21,
+      "comparison": "archived full-filter answer",
+      "count": 115,
+      "matched": true,
+      "universalOneReferences": [
+        "dv-children-37750224",
+        "dv-mindbody-40552233"
+      ],
+      "briefReferences": [
+        "dv-adult-therapy-31715628",
+        "dv-adult-therapy-33303427"
+      ]
+    },
+    {
+      "id": 22,
+      "comparison": "archived full-filter answer",
+      "count": 80,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-28103407",
+        "pmid-33709117"
+      ],
+      "briefReferences": [
+        "doi-14a5c17359f1dfcb",
+        "pmid-35070159"
+      ]
+    },
+    {
+      "id": 23,
+      "comparison": "publisher retest",
+      "count": 80,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-41020112"
+      ],
+      "briefReferences": [
+        "pmid-25071612"
+      ]
+    },
+    {
+      "id": 24,
+      "comparison": "publisher retest",
+      "count": 51,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-40533550"
+      ],
+      "briefReferences": [
+        "hsi-aecb6ce44b1875",
+        "pmid-36658116"
+      ]
+    },
+    {
+      "id": 25,
+      "comparison": "archived full-filter answer",
+      "count": 29,
+      "matched": true,
+      "universalOneReferences": [
+        "youth-pmid-36186313",
+        "youth-pmid-36844353"
+      ],
+      "briefReferences": [
+        "youth-pmid-38939220",
+        "youth-pmid-36844353"
+      ]
+    },
+    {
+      "id": 26,
+      "comparison": "archived full-filter answer",
+      "count": 20,
+      "matched": true,
+      "universalOneReferences": [
+        "masked-language-katlowitz2026"
+      ],
+      "briefReferences": [
+        "masked-language-katlowitz2026"
+      ]
+    },
+    {
+      "id": 27,
+      "comparison": "archived full-filter answer",
+      "count": 6,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-32313029",
+        "pmid-30737392"
+      ],
+      "briefReferences": [
+        "pmid-36127701",
+        "pmid-25593022"
+      ]
+    },
+    {
+      "id": 28,
+      "comparison": "archived full-filter answer",
+      "count": 17,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-34239411",
+        "pmid-32171335"
+      ],
+      "briefReferences": [
+        "dock2-qut2025",
+        "dock2-inheritance2024"
+      ]
+    },
+    {
+      "id": 29,
+      "comparison": "archived full-filter answer",
+      "count": 44,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "pmid-25935637",
+        "pmid-22123970"
+      ]
+    },
+    {
+      "id": 30,
+      "comparison": "archived full-filter answer",
+      "count": 82,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-41974356",
+        "pmid-25749595"
+      ],
+      "briefReferences": [
+        "pmid-31541874",
+        "pmid-22407663"
+      ]
+    },
+    {
+      "id": 31,
+      "comparison": "archived full-filter answer",
+      "count": 47,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-25452734",
+        "hsi-c2e2e55e945231"
+      ],
+      "briefReferences": [
+        "pmid-11792664",
+        "doi-70f1db616203b86f"
+      ]
+    },
+    {
+      "id": 32,
+      "comparison": "archived full-filter answer",
+      "count": 10,
+      "matched": true,
+      "universalOneReferences": [
+        "vision-hexadirectional-2018",
+        "pmid-30760920"
+      ],
+      "briefReferences": [
+        "pmid-30760920",
+        "pmid-27698453"
+      ]
+    },
+    {
+      "id": 33,
+      "comparison": "archived full-filter answer",
+      "count": 244,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "youth-pmid-41806311",
+        "youth-pmid-38192586"
+      ]
+    },
+    {
+      "id": 34,
+      "comparison": "archived full-filter answer",
+      "count": 24,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-31352130",
+        "sound528-ravikumar2026"
+      ],
+      "briefReferences": [
+        "pmid-40706348",
+        "pmid-35707677"
+      ]
+    },
+    {
+      "id": 35,
+      "comparison": "archived full-filter answer",
+      "count": 116,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-26121678",
+        "pmid-36127701"
+      ],
+      "briefReferences": [
+        "pmid-36618821",
+        "pmid-27425032"
+      ]
+    },
+    {
+      "id": 36,
+      "comparison": "archived full-filter answer",
+      "count": 47,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "pmid-38677624",
+        "pmid-42160062"
+      ]
+    },
+    {
+      "id": 37,
+      "comparison": "archived full-filter answer",
+      "count": 6,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "pmid-39295112",
+        "pmid-30279666"
+      ]
+    },
+    {
+      "id": 38,
+      "comparison": "archived full-filter answer",
+      "count": 84,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-41020112",
+        "pmid-42307797"
+      ],
+      "briefReferences": [
+        "pmid-30153598",
+        "pmid-30322824"
+      ]
+    },
+    {
+      "id": 39,
+      "comparison": "archived full-filter answer",
+      "count": 56,
+      "matched": true,
+      "universalOneReferences": [
+        "youth-pmid-42389090",
+        "youth-pmid-36877740"
+      ],
+      "briefReferences": [
+        "pmid-42518933",
+        "pmid-38227442"
+      ]
+    },
+    {
+      "id": 40,
+      "comparison": "archived full-filter answer",
+      "count": 37,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "youth-pmid-40504611",
+        "youth-pmid-40033658"
+      ]
+    },
+    {
+      "id": 41,
+      "comparison": "archived full-filter answer",
+      "count": 58,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-29949770",
+        "pmid-32313029"
+      ],
+      "briefReferences": [
+        "pmid-30414050",
+        "pmid-29949770"
+      ]
+    },
+    {
+      "id": 42,
+      "comparison": "archived full-filter answer",
+      "count": 84,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": [
+        "pmid-41222549",
+        "youth-pmid-36995752"
+      ]
+    },
+    {
+      "id": 43,
+      "comparison": "archived full-filter answer",
+      "count": 170,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-33393484",
+        "pmid-29900257"
+      ],
+      "briefReferences": [
+        "dv-children-21199975",
+        "dv-adult-therapy-32993831"
+      ]
+    },
+    {
+      "id": 44,
+      "comparison": "archived full-filter answer",
+      "count": 505,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-40281224",
+        "pmid-40414454"
+      ],
+      "briefReferences": [
+        "youth-pmid-38090786",
+        "pmid-36618821"
+      ]
+    },
+    {
+      "id": 45,
+      "comparison": "archived full-filter answer",
+      "count": 1419,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": []
+    },
+    {
+      "id": 46,
+      "comparison": "archived full-filter answer",
+      "count": 202,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-37546047",
+        "dv-sound-42298885"
+      ],
+      "briefReferences": [
+        "youth-pmid-32527236",
+        "youth-pmid-25537785"
+      ]
+    },
+    {
+      "id": 47,
+      "comparison": "archived full-filter answer",
+      "count": 0,
+      "matched": true,
+      "universalOneReferences": [],
+      "briefReferences": []
+    },
+    {
+      "id": 48,
+      "comparison": "archived full-filter answer",
+      "count": 190,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-26903267"
+      ],
+      "briefReferences": [
+        "pmid-26903267"
+      ]
+    },
+    {
+      "id": 49,
+      "comparison": "archived full-filter answer",
+      "count": 1,
+      "matched": true,
+      "universalOneReferences": [
+        "hsi-33a52b5cee68bb"
+      ],
+      "briefReferences": [
+        "hsi-33a52b5cee68bb"
+      ]
+    },
+    {
+      "id": 50,
+      "comparison": "archived full-filter answer",
+      "count": 16,
+      "matched": true,
+      "universalOneReferences": [
+        "pmid-38671329",
+        "pmid-30279666"
+      ],
+      "briefReferences": [
+        "pmid-30279666",
+        "pmid-38671329"
+      ]
+    }
+  ]
+}

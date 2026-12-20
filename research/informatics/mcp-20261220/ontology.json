@@ -1,0 +1,86 @@
+{
+  "scope": "Offline route with synthetic access, embeddings and database responses. Real publication and geometry index, real runner excerpt function. No study or hardware request.",
+  "preservedMemories": 6,
+  "preservedPassages": 2,
+  "originalStimulus": true,
+  "protected": true,
+  "publications": 1621,
+  "oxtr": 71,
+  "moduli": 1001,
+  "periods": 310,
+  "recordsWithNativeShape": {
+    "Equilateral triangle": 428,
+    "Hexagon": 284,
+    "2D stellated octahedron": 284,
+    "Chevron": 2,
+    "Unicursal hexagram": 1
+  },
+  "nativeShapeExamples": {
+    "Equilateral triangle": [
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "Hexagon": [
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "2D stellated octahedron": [
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "Chevron": [
+      9,
+      18
+    ],
+    "Unicursal hexagram": [
+      9
+    ]
+  },
+  "sample": [
+    {
+      "modulus": 9,
+      "period": 24,
+      "shapes": {
+        "Equilateral triangle": 2,
+        "Hexagon": 1,
+        "2D stellated octahedron": 1,
+        "Chevron": 1,
+        "Unicursal hexagram": 1
+      }
+    },
+    {
+      "modulus": 18,
+      "period": 24,
+      "shapes": {
+        "Equilateral triangle": 2,
+        "Hexagon": 1,
+        "2D stellated octahedron": 1,
+        "Chevron": 1,
+        "Unicursal hexagram": 0
+      }
+    },
+    {
+      "modulus": 1001,
+      "period": 560,
+      "shapes": {
+        "Equilateral triangle": 0,
+        "Hexagon": 0,
+        "2D stellated octahedron": 0,
+        "Chevron": 0,
+        "Unicursal hexagram": 0
+      }
+    }
+  ],
+  "experiment": "oxtr-qrc-01",
+  "bytes": 4779,
+  "passed": true
+}

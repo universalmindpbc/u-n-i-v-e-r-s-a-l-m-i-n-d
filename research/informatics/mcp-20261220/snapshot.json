@@ -1,0 +1,20 @@
+{
+  "snapshot": "c125caab43f18e81277fc83a736e5e3605c66c2ace13ab857268400780c43124",
+  "sha256": {
+    "research": "21c8dfa431976223e3091a948505ad1db73e11662663ef2ae65dec03b006c0ab",
+    "atlasManifest": "2c217f87bb29aa36285f2c74463a833a5a21afbeca711fdaff5b7c9892d86a1f",
+    "atlasArchive": "d862d86d27b03440c6aa933fbcdcc79cb070a9578b83060096af18ef3567537e",
+    "register": "8c8cc60d7f75a87796c23457b9bb978c56a705e62f5f6e341d2122ba4f468a66"
+  },
+  "publicDownloads": 4,
+  "records": 1621,
+  "verifiedAtlasFiles": 1001,
+  "localPartitions": 1000,
+  "smallest": 1622,
+  "largest": 1623,
+  "assignedPairs": 1622621,
+  "duplicateAssignments": 0,
+  "unassigned": 0,
+  "agentLaunches": 0,
+  "scope": "Local allocation test only. No biomedical inference or simultaneous agent load test."
+}

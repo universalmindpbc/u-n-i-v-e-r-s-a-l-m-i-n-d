@@ -1,0 +1,82 @@
+{
+  "url": "https://staging.universalmind.tv/informatics/connect/",
+  "mute": true,
+  "errors": [],
+  "checks": [
+    {
+      "width": 390,
+      "calls": [
+        [
+          "initialize",
+          200
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_inventory",
+          200
+        ],
+        [
+          "graph_search",
+          200
+        ],
+        [
+          "graph_atlas",
+          200
+        ]
+      ],
+      "result": "Research graph verified across 1,621 publications. MCP offers 15 read-only tools and 1,001 Atlas records. Complete account setup in your chosen AI.",
+      "search": "19 matching publications · first 8 shown",
+      "source": "pmid-42615937",
+      "layout": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "width": 1440,
+      "calls": [
+        [
+          "initialize",
+          200
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_inventory",
+          200
+        ],
+        [
+          "graph_search",
+          200
+        ],
+        [
+          "graph_atlas",
+          200
+        ]
+      ],
+      "result": "Research graph verified across 1,621 publications. MCP offers 15 read-only tools and 1,001 Atlas records. Complete account setup in your chosen AI.",
+      "search": "19 matching publications · first 8 shown",
+      "source": "pmid-42615937",
+      "layout": {
+        "width": 1440,
+        "scroll": 1440
+      }
+    }
+  ],
+  "assets": {
+    "connect.html": {
+      "url": "https://staging.universalmind.tv/informatics/connect.html?embedded=1",
+      "sha256": "a83c1d69861634c608dab58aca6e0936d8045a9c3f7a096b8945b5c995faabd3"
+    },
+    "connect.js": {
+      "url": "https://staging.universalmind.tv/informatics/connect.js?v=graph-atlas-6",
+      "sha256": "5f8681e3257e4c1ffd53e354c416cb018eafaf93574e45cd3fd3e69f3a0f0084"
+    }
+  },
+  "passed": true
+}

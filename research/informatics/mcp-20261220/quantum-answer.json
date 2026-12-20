@@ -1,0 +1,153 @@
+{
+  "mute": true,
+  "errors": [],
+  "url": "https://staging.universalmind.tv/informatics/?area=quantum&entry=research",
+  "portalUI": true,
+  "question": "How many publications are tagged OXTR in Informatics? Compare M9 and M18 on Pisano period, native chevrons and the unicursal hexagram. Does our recorded quantum experiment establish a biological effect? Cite the index, Atlas and experiment. Answer in under 150 words.",
+  "commandSent": true,
+  "sent": true,
+  "area": "quantum",
+  "modelRequested": true,
+  "http": 200,
+  "elapsedMs": 24452,
+  "response": {
+    "answer": "**Informatics index:** 71 of 1,621 publications are tagged OXTR. This is an indexing count, not evidence of measured gene expression. [S1]\n\n**Mathematical Atlas:** Both share a Pisano period of **24**. [S2]\n\n- **M9:** 1 native chevron and 1 unicursal hexagram. [S3]\n- **M18:** 1 native chevron and 0 unicursal hexagrams. [S4]\n\n**Quantum experiment: No biological effect has been established.** The experiment used two unchanged DNA samples, each represented through eight numerical preparations. CUDA-Q simulated atomic excitation, while Aquila measured physical atomic excitation. Responses varied with preparation, but quantum prediction of protein binding near OXTR remains untested. The separate classical prediction pilot was inconclusive. [S5]\n\nThe proposed geometry-to-OXTR relationship remains a hypothesis.",
+    "model": "gpt-6.3-astra",
+    "provider": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "sources": [
+      "publication-index-743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+      "atlas-period-24-all-0",
+      "fibonacci-m9-p24",
+      "fibonacci-m18-p24",
+      "oxtr-qrc-01"
+    ],
+    "usage": {
+      "totalTokens": 37089,
+      "qaSpend": {
+        "limitUSD": 1.65,
+        "chargedUpperUSD": 0.5034375000000001,
+        "calls": [
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 56304,
+            "outputTokenUpper": 16384,
+            "boundMethod": "UTF-8 bytes plus framing",
+            "reservedUSD": 1.5230000000000001,
+            "chargedUpperUSD": 0.1229,
+            "usage": {
+              "input_tokens": 9308,
+              "input_tokens_details": {
+                "cache_write_tokens": 4901,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4901
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 131,
+              "output_tokens_details": {
+                "reasoning_tokens": 81
+              },
+              "total_tokens": 9439
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 34966,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.256275,
+            "chargedUpperUSD": 0.1566,
+            "usage": {
+              "input_tokens": 12400,
+              "input_tokens_details": {
+                "cache_write_tokens": 3092,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 3092
+                },
+                "cached_tokens": 4901
+              },
+              "output_tokens": 32,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 12432
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 27001,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.1567125,
+            "chargedUpperUSD": 0.22393749999999998,
+            "usage": {
+              "input_tokens": 14319,
+              "input_tokens_details": {
+                "cache_write_tokens": 1919,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 1919
+                },
+                "cached_tokens": 7921
+              },
+              "output_tokens": 899,
+              "output_tokens_details": {
+                "reasoning_tokens": 706
+              },
+              "total_tokens": 15218
+            }
+          }
+        ]
+      }
+    },
+    "graph": {
+      "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+      "scoped": false,
+      "total": 1621,
+      "filters": {},
+      "query": "",
+      "includeRelated": false,
+      "sort": "genomics",
+      "queries": [
+        {
+          "total": 71,
+          "groupBy": "collection",
+          "filters": {
+            "target": [
+              "OXTR"
+            ]
+          },
+          "ids": [
+            "src-f509442c9ca1",
+            "pmid-42156189",
+            "pmid-26903384"
+          ]
+        },
+        {
+          "total": 71,
+          "groupBy": "target",
+          "ids": [
+            "pmid-40749778",
+            "pmid-37938765",
+            "pmid-36127701",
+            "dock2-hummel2022",
+            "pmid-32795360",
+            "pmid-32313029"
+          ]
+        }
+      ]
+    }
+  },
+  "rendered": true,
+  "visibleSources": 5,
+  "passed": true
+}

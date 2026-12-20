@@ -1,0 +1,386 @@
+{
+  "proof": "https://staging.universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Afrontiers",
+  "recent": "https://staging.universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Anature&period=recent",
+  "mute": true,
+  "checks": [
+    {
+      "width": 390,
+      "count": "80 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 362,
+      "liveSelections": 50,
+      "modelRequested": true,
+      "response": {
+        "answer": "Your selection contains **80 distinct papers**, of which **29** are published in *Frontiers in Psychology*.\n\nExample: Denninger et al. (2025), a randomized controlled trial comparing meditation, yoga, and stress education [S1].",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "sources": [
+          "pmid-41020112"
+        ],
+        "usage": {
+          "totalTokens": 17613,
+          "qaSpend": {
+            "limitUSD": 1.65,
+            "chargedUpperUSD": 0.23846250000000024,
+            "calls": [
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 28491,
+                "outputTokenUpper": 16384,
+                "boundMethod": "UTF-8 bytes plus framing",
+                "reservedUSD": 1.1753375,
+                "chargedUpperUSD": 0.05875,
+                "usage": {
+                  "input_tokens": 4360,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 3528
+                  },
+                  "output_tokens": 85,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 53
+                  },
+                  "total_tokens": 4445
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 16584,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.0265,
+                "chargedUpperUSD": 0.0585625,
+                "usage": {
+                  "input_tokens": 4481,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 121,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 121
+                    },
+                    "cached_tokens": 3528
+                  },
+                  "output_tokens": 51,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 4532
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 31472,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.2126000000000001,
+                "chargedUpperUSD": 0.12115000000000001,
+                "usage": {
+                  "input_tokens": 8284,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 3803,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 3803
+                    },
+                    "cached_tokens": 3577
+                  },
+                  "output_tokens": 352,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 296
+                  },
+                  "total_tokens": 8636
+                }
+              }
+            ]
+          }
+        },
+        "graph": {
+          "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+          "scoped": true,
+          "total": 80,
+          "filters": {
+            "journal": [
+              "family:frontiers"
+            ]
+          },
+          "query": "",
+          "includeRelated": false,
+          "sort": "genomics",
+          "queries": [
+            {
+              "total": 80,
+              "groupBy": "collection",
+              "ids": [
+                "pmid-27790154",
+                "hsi-a6d1ba2316c08d",
+                "pmid-36618821",
+                "pmid-33071746",
+                "pmid-35572539",
+                "pmid-22303405"
+              ]
+            },
+            {
+              "total": 29,
+              "groupBy": "journal",
+              "ids": [
+                "pmid-41020112",
+                "dv-vision-42529059",
+                "youth-pmid-42389090",
+                "youth-pmid-38939220",
+                "youth-pmid-36844353",
+                "dv-mindbody-37484072"
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": true
+    },
+    {
+      "width": 1440,
+      "count": "51 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 520,
+      "modelRequested": true,
+      "response": {
+        "answer": "Your recent Nature Portfolio selection contains **51 distinct records**.\n\n**Example:** Hwang et al. (2025). “Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD.” *Nature* [S1].",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "sources": [
+          "pmid-40533550"
+        ],
+        "usage": {
+          "totalTokens": 20045,
+          "qaSpend": {
+            "limitUSD": 2.25,
+            "chargedUpperUSD": 0.26541250000000005,
+            "calls": [
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 29185,
+                "outputTokenUpper": 16384,
+                "boundMethod": "UTF-8 bytes plus framing",
+                "reservedUSD": 1.1840125000000001,
+                "chargedUpperUSD": 0.0610375,
+                "usage": {
+                  "input_tokens": 4339,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 3507
+                  },
+                  "output_tokens": 136,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 96
+                  },
+                  "total_tokens": 4475
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 29973,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.1938625,
+                "chargedUpperUSD": 0.0945125,
+                "usage": {
+                  "input_tokens": 7365,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 3026,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 3026
+                    },
+                    "cached_tokens": 3507
+                  },
+                  "output_tokens": 49,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 23
+                  },
+                  "total_tokens": 7414
+                }
+              },
+              {
+                "path": "/responses",
+                "model": "gpt-6.3-astra",
+                "inputTokenUpper": 21549,
+                "outputTokenUpper": 16384,
+                "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+                "reservedUSD": 1.0885625,
+                "chargedUpperUSD": 0.1098625,
+                "usage": {
+                  "input_tokens": 7945,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 580,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 580
+                    },
+                    "cached_tokens": 6461
+                  },
+                  "output_tokens": 211,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 158
+                  },
+                  "total_tokens": 8156
+                }
+              }
+            ]
+          }
+        },
+        "graph": {
+          "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+          "scoped": true,
+          "total": 51,
+          "filters": {
+            "journal": [
+              "family:nature"
+            ],
+            "period": [
+              "recent"
+            ]
+          },
+          "query": "",
+          "includeRelated": false,
+          "sort": "genomics",
+          "queries": [
+            {
+              "total": 51,
+              "groupBy": "collection",
+              "ids": [
+                "hsi-aecb6ce44b1875",
+                "masked-language-katlowitz2026",
+                "hsi-cc72c20d20ad93",
+                "hsi-30eaacfb450209",
+                "nature-fibonacci-s41598-026-66284-9",
+                "youth-pmid-40789917"
+              ]
+            },
+            {
+              "total": 51,
+              "groupBy": "collection",
+              "ids": [
+                "pmid-40281224",
+                "pmid-40533550",
+                "pmid-39060246",
+                "pmid-36658116",
+                "pmid-37938765",
+                "pmid-38040763"
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": true
+    }
+  ],
+  "errors": [],
+  "health": {
+    "records": 1621,
+    "chapters": 37,
+    "topics": 155,
+    "placements": 1933,
+    "outsideChapters": 128,
+    "multipleCollections": 247,
+    "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+    "coverage": {
+      "collection": 1621,
+      "topic": 1493,
+      "journal": 1362,
+      "category": 391,
+      "physiology": 833,
+      "target": 316,
+      "condition": 537,
+      "community": 343,
+      "age": 1621,
+      "kind": 736,
+      "period": 1313,
+      "trust": 1099,
+      "jadad": 1621,
+      "chapter": 1493,
+      "related": 80,
+      "classification": 1617,
+      "neurotransmitter": 14,
+      "approach": 132,
+      "family": 467,
+      "measuredGene": 23
+    }
+  },
+  "request": {
+    "collection": "all",
+    "chapter": "0",
+    "view": "search",
+    "sort": "genomics",
+    "record": "",
+    "query": "",
+    "filters": {
+      "topic": [],
+      "journal": [
+        "family:nature"
+      ],
+      "category": [],
+      "physiology": [],
+      "target": [],
+      "condition": [],
+      "community": [],
+      "age": [],
+      "kind": [],
+      "period": [
+        "recent"
+      ],
+      "trust": [],
+      "jadad": []
+    },
+    "includeRelated": false,
+    "overflow": false
+  },
+  "http": 200,
+  "elapsedMs": 11545,
+  "passed": true
+}

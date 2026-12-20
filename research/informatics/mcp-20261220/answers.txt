@@ -1,0 +1,50 @@
+0,2|Bernardi studied prayer and mantra recitation. Vickhoff studied group singing and heart rhythms. Both involved active vocalisation, which matters when comparing them with passive listening.
+0,1|The experiments measured outcomes including choices, memory and self-esteem. These examples found no reliable benefit specific to the hidden content.
+0,1|One study measured cytokines in wound fluid during a couple interaction. Another studied the systemic response to experimental inflammation. They addressed different questions.
+0,1|Symptom changes and inflammatory measures did not always move together. The diagnostic mix also mattered, particularly the contribution of PTSD.
+0,1|All three belong to the background section. They provide context for interpreting the experiments.
+0,1|An arts-literacy trial reported changes in depression and anxiety. A student mindfulness trial reported lower perceived stress without significant group differences in those two symptoms.
+0,1|Examples include the IREM childhood-trauma trial and a comparison of EMDR and KIDNET in displaced children. The trauma and PTSD categories overlap.
+0|One review matched the sleep filter. It compared psychological approaches including CBT for insomnia and mindfulness.
+0,1|Two examples compared cytokines across mood states. One pooled mania and hypomania, limiting conclusions specific to mania.
+0,1|The youth filter includes mixed-age studies. These records cover smartphone support and peer support, among other approaches.
+0|The adolescent arts-literacy trial reported short-term symptom changes. The adolescent tag can also appear on mixed-age samples.
+0,1|One study examined sleep in long-term care. Another investigated postoperative pain medication in older adults. Those outcomes need separate interpretation.
+0,1|The selection includes refugee children and previously hospitalised children. The trials used different comparison conditions and reported different results.
+0,1|The selected OXTR records lack a classified age range in the index. The underlying papers may contain further age information.
+0,1|A review and a refugee youth trial are examples. A record covering both children and adolescents counts once.
+0,1|The selected literature includes detention and mental health, and research on torture and other potentially traumatic events.
+-|Including related contexts adds 36 records to the 104 in the narrower search. Five other community categories appear in the expanded selection. Their memberships overlap.
+0,1|Examples cover access to technology-based services and a humanitarian technology hackathon. The latter is a project description and cannot establish treatment efficacy.
+3|One record examines combat, PTSD and health among Australian Vietnam veteran conscripts. The index supports identification of the study, with further detail needed to assess outcomes.
+0,1|Examples include work with Indigenous families and a study of music therapy for asthma symptoms in young Indigenous people. The settings are distinct.
+0,1|Examples concern doctor support, self-efficacy and primary-care counselling. The WEAVE follow-up found no advantage in its primary or secondary outcomes at two years.
+0,1|Related results include gene expression and microRNA reports from overlapping participants. They cannot be counted as two independent replications in people exposed to conflict.
+1|The Frontiers family includes a meta-analysis of anxiety disorders and heart-rate variability. Frontiers in Psychology accounts for 29 of the 80 records.
+0,1|The 2022–2026 selection includes receptor structure research and an analysis of NR3C1 methylation in relation to traumatic stress.
+0,1|The journal includes work on school mindfulness and a review of online mindfulness. The population and delivery method differ.
+0|The newest result in the two selected journals is “Plasticity and language in the anaesthetized human hippocampus” from 2026.
+0,1|Examples include OXTR in mouse retinal amacrine cells and oxytocin signalling in the posterior retina. Tissue-level evidence has a different scope from clinical outcomes.
+0,1|One thesis includes a twin study. A separate review discusses DOCK2 in a wider epigenetic context. The result count includes background material.
+0,1|The genetics and genomics category includes research on cognitive empathy and oxytocin receptor variation.
+0,1|The trials assessed measures including inflammatory markers and telomerase activity. Assay detection limits mattered for interpreting the cytokine results.
+0,2|Examples cover heart-rate regulation, baroreflexes and heart-rate variability. The recorded methods differ across studies.
+0,1|The Vision selection includes neural circuits in fear extinction and research on neural activity during a memory recall procedure.
+0,1|This is the combined clinical and self-report category for adults. A separate manual review is needed to count self-report instruments alone.
+0,1|Examples include work on stress reactivity and on endocannabinoids in PTSD. Measuring a biomarker does not establish its ability to predict treatment response.
+0,1|Examples include oxytocin receptor complexes and their interactions with dopamine D2 receptors. The search counts a publication tagged with both OXT and OXTR once.
+0,1|These trial records include studies of IL-6 signalling and treatment targeting IL-6. The search includes secondary reports and biomarkers.
+0,1|Examples include BDNF methylation in parent–infant pairs and SLC6A4 methylation in veterans. These targets serve different research questions.
+0,1|Examples include a ketamine trial measuring inflammation and a minocycline trial studying schizophrenia symptoms. Blinding describes the design and leaves the result open.
+0,1|A blinded assessor can limit assessment bias while participants or clinicians still know the intervention. A small feasibility study also limits conclusions about efficacy.
+0,1|The recent meta-analysis selection includes work on digital interventions for social anxiety and for university students.
+0,1|Examples include sound exposure in rats and laboratory work on synaptic plasticity and fear extinction. The animal filter excludes claims of demonstrated human benefit.
+0,1|All selected papers carry three paper-level Trust Factor marks. This rating describes study design and is separate from chapter ratings.
+0,1|The pre-2022 selection includes trauma-focused CBT for children and work on culturally adapted guided self-help.
+0,1|The Language selection includes a smartphone intervention and a review of oxytocin receptor complexes. The filter accepts either one or two marks.
+-|These publication records are unassessed on the Jadad scale. A pending assessment has no numeric score.
+0,1|A review of help-seeking barriers and a cross-sectional study are examples marked outside the scale.
+-|No publications in this snapshot have an assessed numeric Jadad score from zero to five. Unassessed and inapplicable records remain separate.
+first|Alphabetical order puts “A meta-analysis of blood cytokine network alterations in psychiatric patients” first. Its full title continues with a comparison across psychiatric diagnoses.
+0|NPL-222 identifies “Medicine — Guiding machine vision with hyperspectral images”.
+1,2|Examples examine SLC6A4 methylation and genotype in veterans. The reports also discuss FKBP5, so the two genes need separate attribution.

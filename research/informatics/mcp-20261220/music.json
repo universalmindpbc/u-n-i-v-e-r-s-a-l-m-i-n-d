@@ -1,0 +1,170 @@
+{
+  "audit": {
+    "sourceRecords": 68,
+    "notionProperties": 187,
+    "linked": 67,
+    "selected": {
+      "DJ Set": 30,
+      "Music Video": 2,
+      "Radio Station": 12
+    },
+    "excluded": {
+      "review": 23,
+      "no_mirror": 1
+    },
+    "compared": {
+      "Gold Review": 791,
+      "Approved": 1338
+    },
+    "differences": {
+      "Gold Review": 7
+    },
+    "profileKeys": {
+      "DJ Set": 115,
+      "Music Video": 77,
+      "Radio Station": 37
+    },
+    "scoreFields": 37
+  },
+  "patterns": {
+    "DJ Set": {
+      "records": 30,
+      "fieldsWithPairedValues": 37,
+      "calmRecovery": {
+        "n": 30,
+        "r": 0.924
+      },
+      "tested": 666,
+      "examples": [
+        {
+          "fields": [
+            "Avoidance",
+            "Emotional Numbing"
+          ],
+          "n": 30,
+          "r": 0.994
+        },
+        {
+          "fields": [
+            "Arousal",
+            "Calm"
+          ],
+          "n": 30,
+          "r": -0.993
+        },
+        {
+          "fields": [
+            "Belonging",
+            "Connection"
+          ],
+          "n": 30,
+          "r": 0.992
+        }
+      ],
+      "distinctCalmRecoveryPairs": {
+        "n": 12,
+        "r": 0.871
+      },
+      "byCreditedArtist": {
+        "n": 23,
+        "r": 0.912
+      }
+    },
+    "Music Video": {
+      "records": 2,
+      "fieldsWithPairedValues": 37,
+      "calmRecovery": {
+        "n": 2,
+        "r": null
+      },
+      "tested": 0,
+      "examples": []
+    },
+    "Radio Station": {
+      "records": 12,
+      "fieldsWithPairedValues": 31,
+      "calmRecovery": {
+        "n": 7,
+        "r": null
+      },
+      "tested": 8,
+      "examples": [
+        {
+          "fields": [
+            "Arousal",
+            "Recovery"
+          ],
+          "n": 11,
+          "r": -0.961
+        },
+        {
+          "fields": [
+            "Arousal",
+            "Stress"
+          ],
+          "n": 10,
+          "r": -0.933
+        },
+        {
+          "fields": [
+            "Recovery",
+            "Stress"
+          ],
+          "n": 9,
+          "r": 0.919
+        }
+      ]
+    }
+  },
+  "research": {
+    "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+    "musicMentions": 132,
+    "musicAndHrvMentions": 7,
+    "musicAndAnxietyIndex": 18,
+    "sampleChecks": [
+      {
+        "selection": "autonomic",
+        "id": "pmid-23847555",
+        "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00334/full",
+        "design": "",
+        "limitationAvailable": true
+      },
+      {
+        "selection": "anxiety",
+        "id": "youth-pmid-40109696",
+        "source": "https://doi.org/10.1002/hsr2.70590",
+        "design": "Randomized controlled trial report · double blinding not verified",
+        "limitationAvailable": true
+      }
+    ],
+    "hypotheses": [
+      {
+        "fields": [
+          "Calm",
+          "Recovery"
+        ],
+        "search": "autonomic",
+        "basis": "HRV is a research question only. No catalogue score measures HRV."
+      },
+      {
+        "fields": [
+          "Anxiety"
+        ],
+        "search": "anxiety",
+        "basis": "Anxiety is an editorial label and a separate research index term."
+      }
+    ],
+    "atlasPeriod": 24,
+    "sharedPeriodCount": 10,
+    "registerRelationship": "background_context"
+  },
+  "validation": {
+    "role": "Exploratory links between editorial music descriptors and research themes.",
+    "comparison": "Within each medium, Pearson correlation on observed and matching values only, at least eight pairs. No missing-value substitution.",
+    "interpretation": "Scores describe editorial judgements. Screening many pairs can produce chance matches. No observed listener outcomes, clinical inference or inferred Atlas effect.",
+    "humanReviewRequired": true,
+    "personalDataSent": false,
+    "catalogueDataSent": false,
+    "writeback": false
+  }
+}
