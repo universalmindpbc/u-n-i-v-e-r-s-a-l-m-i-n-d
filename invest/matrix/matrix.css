@@ -547,27 +547,59 @@
 #um-matrix-studio .evRow{grid-template-columns:minmax(200px,1fr) 1.5fr}
 @container matrix (max-width:575px){#um-matrix-studio .evRow{grid-template-columns:minmax(0,1fr)}}
 
-#um-matrix-studio um-matrix-network{display:block;min-width:0}
-#um-matrix-studio um-matrix-network .network-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;color:var(--dim);font-size:13px}
-#um-matrix-studio um-matrix-network .network-heading p{margin:0}
-#um-matrix-studio um-matrix-network .network-stage{height:clamp(360px,min(47cqw,64svh),810px);isolation:isolate;overflow:hidden;border-block:1px solid var(--line)}
+/* The Network replaces the workspace while open. Keep the entire SVG within the visual viewport. */
+body.matrixExploring{margin:0;overflow:hidden;overscroll-behavior:none}
+body.matrixExploring :is(.uo,.iam-realtime-voice__summon){visibility:hidden!important;pointer-events:none}
+body.matrixExploring #um-matrix-studio{width:100%;min-height:0;padding:0;margin:0}
+body.matrixExploring #um-matrix-studio .studio{width:100%;max-width:none;min-height:0;margin:0;padding:0}
+body.matrixExploring #um-matrix-studio .studio>:is(.mast,.hero,.tabs,.end,#feedback,.tabHelp){display:none}
+body.matrixExploring #um-matrix-studio .work{margin:0;padding:0;min-width:0;min-height:0}
+#um-matrix-studio um-matrix-network{
+ display:grid;position:relative;grid-template-rows:auto minmax(0,1fr);min-width:0;
+ height:100vh;height:100dvh;overflow:hidden;background:var(--bg);
+ padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+#um-matrix-studio um-matrix-network .mapBar{display:flex;align-items:center;gap:16px;height:54px;padding:0 clamp(12px,2vw,36px);border-bottom:1px solid var(--line);font-size:14px}
+#um-matrix-studio um-matrix-network .mapBar button{min-height:42px;color:var(--ink)}
+#um-matrix-studio um-matrix-network .mapBar [data-results]{font-size:13px;color:var(--dim);border-left:1px solid var(--line);padding-left:16px}
+#um-matrix-studio um-matrix-network .network-controls{margin-left:auto;display:flex;align-items:center;padding:0;gap:2px;position:static;flex-wrap:nowrap}
+#um-matrix-studio um-matrix-network .network-controls button{width:42px;padding:0}
+#um-matrix-studio um-matrix-network .mapBar button:is(:hover,:focus-visible,.filtered,[aria-expanded=true]){color:var(--accent)}
+#um-matrix-studio um-matrix-network [data-find-map]{min-width:42px}
+#um-matrix-studio um-matrix-network .participation-network{width:100%;min-width:0;min-height:0;margin:0;padding:0;position:relative}
+#um-matrix-studio um-matrix-network .network-stage{width:100%;height:100%;min-height:0;isolation:isolate;overflow:hidden;border:0}
 #um-matrix-studio um-matrix-network .network-stage svg{width:100%;height:100%;max-width:none;display:block;touch-action:none}
-#um-matrix-studio um-matrix-network .network-utility{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 0}
-#um-matrix-studio um-matrix-network .network-controls{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:16px;transform:none}
-#um-matrix-studio um-matrix-network .network-controls button{min-height:36px;padding:4px;color:var(--accent);display:flex;align-items:center;font-size:14px}
-#um-matrix-studio um-matrix-network .network-explanation,#um-matrix-studio um-matrix-network .network-instructions{font-size:13px;margin:0;text-align:left;color:var(--dim)}
+#um-matrix-studio um-matrix-network :is(#mapSearch,.network-sector-selection){
+ position:absolute;z-index:3;right:12px;top:calc(62px + env(safe-area-inset-top));max-height:calc(100% - 80px - env(safe-area-inset-top));
+ width:min(365px,100% - 24px);margin:0;overflow:auto;overscroll-behavior:contain;background:#111112fa;
+ border:1px solid #38343f;border-radius:12px;padding:18px;box-shadow:0 12px 48px #0009;
+}
+#um-matrix-studio um-matrix-network #mapSearch .finder{width:100%}
+#um-matrix-studio um-matrix-network #mapSearch input{font-size:16px;min-height:42px;width:100%}
+#um-matrix-studio um-matrix-network #mapSearch .filters{gap:3px 16px;margin-block:12px}
+#um-matrix-studio um-matrix-network #mapSearch .filters button{min-height:40px}
+#um-matrix-studio um-matrix-network #mapSearch [data-hits] button{display:flex;width:100%;justify-content:start;min-height:42px;border-top:1px solid var(--line)}
+#um-matrix-studio um-matrix-network #mapSearch :is(.network-instructions,.network-explanation){font-size:12px;color:var(--dim);margin:10px 0 0;text-align:left}
+#um-matrix-studio um-matrix-network .network-sector-selection{top:10px;max-height:calc(100% - 20px);padding:0 18px 15px}
+#um-matrix-studio um-matrix-network .network-sector-selection>div{position:sticky;top:0;background:#111112;border-bottom:1px solid var(--line);min-height:52px;gap:10px}
+#um-matrix-studio um-matrix-network .network-sector-selection h2{font-size:18px}
+#um-matrix-studio um-matrix-network .network-sector-selection [data-clear-sector]{font-size:14px;color:var(--accent);min-height:42px}
+#um-matrix-studio um-matrix-network .network-sector-selection ul{display:block}
+#um-matrix-studio um-matrix-network .network-sector-selection li button{width:100%;justify-content:start;font-size:15px;min-height:42px}
+@media(max-width:660px){
+ #um-matrix-studio um-matrix-network .mapBar{gap:2px;height:48px;padding:0 8px}
+ #um-matrix-studio um-matrix-network .mapBar :is([data-results],[data-find-map] span){display:none}
+ #um-matrix-studio um-matrix-network .network-controls{gap:0}
+ #um-matrix-studio um-matrix-network .network-controls button{width:clamp(36px,11vw,44px)}
+ #um-matrix-studio um-matrix-network .network-sector-selection{top:auto;bottom:10px;max-height:46%}
+}
 #um-matrix-studio um-matrix-network .matrix-pulse{pointer-events:none;stroke:var(--accent);stroke-width:1.65;stroke-linecap:round;stroke-dasharray:2 98;animation:matrixFlow 4s linear infinite;fill:none}
 #um-matrix-studio um-matrix-network[data-still] .matrix-pulse{animation-play-state:paused;visibility:hidden}
 #um-matrix-studio um-matrix-network .network-edge.dimmed+.matrix-pulse{opacity:.08}
 #um-matrix-studio um-matrix-network .network-edge.active+.matrix-pulse{stroke:white}
-#um-matrix-studio um-matrix-network .network-sector-selection{max-height:240px;overflow:auto;margin-top:10px}
 #um-matrix-studio .matrixRoutes{margin-top:18px}
 #um-matrix-studio .matrixRoutes summary{cursor:pointer;color:var(--accent)}
 @keyframes matrixFlow{to{stroke-dashoffset:-100}}
-@container matrix (max-width:690px){#um-matrix-studio um-matrix-network .network-stage{height:clamp(340px,56svh,580px)}#um-matrix-studio um-matrix-network .network-heading .eyebrow{display:none}}
-
-#um-matrix-studio um-matrix-network .participation-network{width:100%;margin:0}
-#um-matrix-studio um-matrix-network .network-utility{padding-inline-end:32px}
 body.matrixQuiet{overflow:hidden}
 body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hidden!important;pointer-events:none}
 #um-matrix-studio dialog.quietRoom{box-sizing:border-box;color:var(--ink);background:var(--bg);width:100vw;height:100dvh;max-height:none;max-width:none;border:0;padding:0;margin:0;overflow:auto}

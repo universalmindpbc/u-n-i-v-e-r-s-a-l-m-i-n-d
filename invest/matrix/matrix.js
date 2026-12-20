@@ -560,14 +560,28 @@
       list.push(...[...routes.values()].sort((a,b)=>a.rank-b.rank));
       return list.length?'<details class="matrixRoutes"><summary>Introductions · '+list.length+'</summary><p class="fine">Check shared inboxes and affiliations before requesting an introduction.</p><div class="routeList">'+list.map(c=>c.i==null?'<p>'+c.name+' · '+safe(c.note)+'</p>':button("profile-"+c.i,c.name+' · '+c.note+" "+icon("up",14),"actionLink")).join("")+'</div></details>':"";
     }
-    let graphState=null;
+    let graphState=null, graphOrigin={screen:7,lens:0,profile:false};
+    function exitGraph(){
+      Object.assign(state,graphOrigin);
+      graphState=null;
+      render();
+      $(".tabs [data-go=screen-1]").focus({preventScroll:true});
+      window.scrollTo(0,0);
+    }
     function network(){
       return `<um-matrix-network data-mode="network">
-        <div class="rail fbar"><div class="filters" role="group" aria-label="Participation"></div>
-        <label class="finder">${icon("search",15)}<input type="search" placeholder="Search participants" aria-label="Search participants" maxlength="160"></label></div>
-        <div data-empty hidden>No matches. <button type="button" class="actionLink">Clear filters</button></div>
-        <span data-results hidden></span>
-        <section class="participation-network" data-network aria-label="Interactive prospective strategic ecosystem"><div class="network-heading"><p class="eyebrow">Strategic participation / Ecosystem</p><p data-network-count role="status"></p></div><div class="network-stage"><svg data-network-svg viewBox="0 0 1200 660" role="group" aria-label="Interactive participant network. Drag nodes or the canvas, scroll to zoom, or select a participant to open its profile." tabindex="0"><defs><radialGradient id="sector-halo"><stop offset="0" stop-color="#b398ff" stop-opacity=".52"/><stop offset=".35" stop-color="#9454ff" stop-opacity=".2"/><stop offset="1" stop-color="#9454ff" stop-opacity="0"/></radialGradient></defs><g data-world><g data-edges></g><g data-nodes></g></g></svg><div class="network-controls" role="group" aria-label="Network controls"><button data-zoom="in" aria-label="Zoom in"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M8 2v12" stroke="currentColor"/></svg></button><button data-zoom="out" aria-label="Zoom out"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" stroke="currentColor"/></svg></button><button data-fit>Reset view</button><button data-network-motion aria-pressed="false">Pause motion</button></div></div><p class="network-instructions">Drag to explore · Scroll or pinch to zoom · Select a participant</p><p class="network-explanation">Connections show prospective alignment with Universal Mind and shared categories.</p><div class="network-sector-selection" data-sector-selection hidden><div><h2 data-sector-title></h2><button data-clear-sector aria-label="Clear sector selection">Show all</button></div><ul data-sector-list></ul></div></section>
+        <div class="mapBar">
+          <button type="button" data-leave-map aria-label="Back to Matrix" title="Back to Matrix (Esc)">${icon("back",19)}Matrix</button>
+          <span data-results role="status"></span>
+          <button type="button" data-find-map aria-label="Search and filter participants" aria-expanded="false" aria-controls="mapSearch" title="Search and filter participants (/)">${icon("search",18)}<span>Search &amp; filter</span></button>
+        </div>
+        <div id="mapSearch" hidden>
+          <label class="finder">${icon("search",17)}<input type="search" placeholder="Search participants" aria-label="Search participants" maxlength="160"></label>
+          <div class="filters" role="group" aria-label="Participation"></div>
+          <div data-empty hidden>No matches. <button type="button" class="actionLink">Clear filters</button></div>
+          <div data-hits></div>
+        </div>
+        <section class="participation-network" data-network aria-label="Interactive prospective strategic ecosystem"><span data-network-count hidden></span><div class="network-stage"><svg data-network-svg viewBox="0 0 1200 660" role="group" aria-label="Interactive participant network. Drag nodes or the canvas, scroll to zoom, or select a participant to open its profile." tabindex="0"><defs><radialGradient id="sector-halo"><stop offset="0" stop-color="#b398ff" stop-opacity=".52"/><stop offset=".35" stop-color="#9454ff" stop-opacity=".2"/><stop offset="1" stop-color="#9454ff" stop-opacity="0"/></radialGradient></defs><g data-world><g data-edges></g><g data-nodes></g></g></svg><div class="network-controls" role="group" aria-label="Network controls"><button data-zoom="in" title="Zoom in" aria-label="Zoom in"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M8 2v12" stroke="currentColor"/></svg></button><button data-zoom="out" title="Zoom out" aria-label="Zoom out"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" stroke="currentColor"/></svg></button><button data-fit title="Fit whole graph" aria-label="Fit whole graph">${icon("zen",19)}</button><button data-network-motion aria-pressed="false">Pause motion</button></div></div><p class="network-instructions">Drag to explore · Scroll or pinch to zoom · Select a participant</p><p class="network-explanation">Connections show prospective alignment with Universal Mind and shared categories.</p><div class="network-sector-selection" data-sector-selection hidden><div><h2 data-sector-title></h2><button data-clear-sector aria-label="Clear sector selection">Show all</button></div><ul data-sector-list></ul></div></section>
       </um-matrix-network>`;
     }
     function mountGraph(){
@@ -579,6 +593,8 @@
         graphState=view;state.id=roster.findIndex(r=>r.key===id);state.focus=0;state.profile=true;
         render();$(".proTitle h2").setAttribute("tabindex","-1");$(".proTitle h2").focus({preventScroll:true});window.scrollTo(0,0);
       },graphState);
+      graph.querySelector("[data-leave-map]").addEventListener("click",exitGraph);
+      graph.svg.focus({preventScroll:true});
     }
 
     const selectedPatterns=()=>window.MatrixPatterns.segments(ids().map(i=>roster[i]),
@@ -688,6 +704,7 @@
         next.searchParams.set("view",s===7&&state.lens===2?"grants":s===6?"strategy":screens[s].toLowerCase().replace(" ","-"));
         if(next.href!==location.href)history.replaceState(null,"",next);
       }
+      document.body.classList.toggle("matrixExploring",s===1&&!state.profile);
       studio.classList.toggle("zen",state.zen);
       studio.classList.toggle("inside",state.profile||s!==0);
       $(".tabs nav").innerHTML=[7,8,0,1,2,3,4,5].map(i=>button("screen-"+i,screens[i],"",i===(s===7&&state.lens===2?8:s===6?7:s)?'aria-current="page"':"")).join("");
@@ -745,6 +762,9 @@
       const [action,index]=trigger.dataset.go.split("-"),i=Number(index);
       let focus=trigger.dataset.go;
       const scroll=$(".split .list,.mailList,.directory")?.scrollTop;
+      if((action==="screen"&&i===1||action==="map")&&state.screen!==1){
+        graphOrigin={screen:state.screen,lens:state.lens,profile:state.profile,id:state.id,focus:state.focus,branch:state.branch,page:state.page,actions:state.actions};
+      }
       if(action==="screen"){graphState=null;setScreen(i===8?7:i);state.lens=i===8?2:0;}
       else if(action==="lens"||action==="region"){setScreen(7);state.lens=action==="region"?9+i:i;window.scrollTo(0,0)}
       else if(action==="grantlist"){showGrantList=!showGrantList}
@@ -786,7 +806,7 @@
       if(action==="profile"||action==="screen"||state.profile&&action==="pick")window.scrollTo(0,0);
       if(["return","compose","screen"].includes(action))$(".list [aria-pressed=true],.mailList [aria-pressed=true],.directory [data-go='profile-"+state.id+"']")?.scrollIntoView({block:"nearest"});
       target?.focus({preventScroll:true});
-      if(action==="screen"&&touchTab){
+      if(action==="screen"&&i!==1&&touchTab){
         describe(target);dismiss=setTimeout(hideHelp,4300);
       }
       touchTab=false;
@@ -877,7 +897,7 @@
       ctx.globalAlpha=1;
     }
     function paint(now){
-      if(document.body.classList.contains("matrixQuiet")||!visible||document.hidden||reduce.matches||!settings.motion||stopped){raf=0;return}
+      if(document.body.classList.contains("matrixExploring")||document.body.classList.contains("matrixQuiet")||!visible||document.hidden||reduce.matches||!settings.motion||stopped){raf=0;return}
       if(now-last>55){
         t+=Math.min(.12,(now-last)*.001);last=now;
         if(w>0)wave(t);
