@@ -23,6 +23,7 @@ function showGuide(provider,button){
  opener=button;$('#guide-title').textContent=provider.name;$('#guide-kind').textContent=provider.kind;$('#guide-note').textContent=provider.note;
  $('#guide-steps').replaceChildren(...provider.steps.map(x=>create('li',x)));
  $('#guide-endpoint').textContent=base+(provider.endpoint||'/mcp');$('#guide-prompt').value='Use Universal Informatics to find studies of music making and gene expression. Cite the publication IDs and distinguish measured findings from hypotheses. Then retrieve the M9 Atlas summary and list its available analysis sections.';
+ if(!provider.endpoint)$('#guide-prompt').value='Use graph_vocabulary and graph_search to explore music and heart rate variability. Use graph_patterns to identify shared topics. Check two relevant papers with graph_publication. Cite each paper and distinguish measured findings from hypotheses.';
  $('#guide-open').href=provider.open;$('#guide-open').textContent=provider.label;$('#guide-docs').href=provider.docs;$('#guide-status').textContent='';dialog.showModal();$('#guide-close').focus();
 }
 for(const p of providers){const a=create('article',null,'provider-card');a.append(create('h3',p.name),create('p',p.kind));const b=create('button','Set up connection');b.onclick=()=>showGuide(p,b);a.append(b);$('#providers').append(a);}
@@ -40,7 +41,23 @@ catch(e){$('#inventory').textContent=e.message;}
 $('#a2a-example').textContent=`POST ${base}/a2a/v1\nContent-Type: application/json\nA2A-Version: 1.0\n\n`+JSON.stringify({jsonrpc:'2.0',id:1,method:'SendMessage',params:{message:{messageId:'research-question-1',role:'ROLE_USER',parts:[{text:'Explain the M9 probability model and cite its assumptions.'}]}}},null,2);
 for(const b of document.querySelectorAll('[data-copy-code]'))b.onclick=()=>copy(document.getElementById(b.dataset.copyCode).textContent,$('#mcp-result'));
 async function mcp(method,params={}){const r=await fetch(base+'/mcp',{signal:AbortSignal.timeout(20000),method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json, text/event-stream','MCP-Protocol-Version':'2025-11-25'},body:JSON.stringify({jsonrpc:'2.0',id:crypto.randomUUID(),method,params})});const d=await r.json();if(!r.ok||d.error)throw Error(d.error?.message||d.error||'MCP request failed.');return d.result;}
-$('#test-mcp').onclick=async()=>{const b=$('#test-mcp'),s=$('#mcp-result');b.disabled=true;s.textContent='Checking MCP and the research inventory…';try{await mcp('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'informatics-connection-test',version:'1.0'}});const list=await mcp('tools/list');const r=await mcp('tools/call',{name:'get_inventory',arguments:{}});if(r.isError)throw Error(r.content[0].text);const d=r.structuredContent;$('#tool-list').replaceChildren(...list.tools.map(t=>create('code',t.name)));s.textContent=`Endpoint verified: ${list.tools.length} read-only tools, ${d.counts.publications} publications and ${d.counts.atlas} Atlas records. Complete account setup in your chosen AI.`;}catch(e){s.textContent=e.message;}finally{b.disabled=false;}};
+$('#test-mcp').onclick=async()=>{
+ const b=$('#test-mcp'),s=$('#mcp-result');
+ b.disabled=true;s.textContent='Checking MCP and the research graph…';$('#tool-list').replaceChildren();
+ try{
+  await mcp('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'informatics-connection-test',version:'1.1'}});
+  const list=await mcp('tools/list');
+  const call=async(name,args={})=>{
+   const r=await mcp('tools/call',{name,arguments:args});
+   if(r.isError)throw Error(r.content[0].text);
+   return r.structuredContent;
+  };
+  const d=await call('get_inventory'),g=await call('graph_search',{groupBy:'collection',order:'reader'});
+  if(!g.records.length||g.selection.version!==d.graph?.version||g.total!==d.counts.publications)throw Error('The research graph and inventory differ. Please try again.');
+  $('#tool-list').replaceChildren(...list.tools.map(t=>create('code',t.name)));
+  s.textContent=`Research graph verified across ${g.total.toLocaleString('en-US')} publications. MCP offers ${list.tools.length} read-only tools and ${d.counts.atlas.toLocaleString('en-US')} Atlas records. Complete account setup in your chosen AI.`;
+ }catch(e){s.textContent=e.message;}finally{b.disabled=false;}
+};
 $('#api-query').onsubmit=async e=>{e.preventDefault();const s=$('#api-result-status');s.textContent='Searching…';$('#api-results').replaceChildren();try{const r=await get('/api/v1/publications?limit=8&query='+encodeURIComponent($('#api-query-input').value));s.textContent=`${r.page.total} matching publications${r.page.nextOffset!==null?' · first 8 shown':''}`;for(const p of r.records){const article=create('article');const link=create('a',p.title);link.href=base+'/api/v1/publications/'+encodeURIComponent(p.id);link.target='_blank';link.rel='noopener';article.append(link,create('p',[p.journal,p.year,p.id].filter(Boolean).join(' · ')));$('#api-results').append(article);}}catch(err){s.textContent=err.message;}};
 function download(name,text,type='application/json'){const u=URL.createObjectURL(new Blob([text],{type}));const a=create('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
 const csv=v=>{let s=typeof v==='object'&&v!==null?JSON.stringify(v):String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};

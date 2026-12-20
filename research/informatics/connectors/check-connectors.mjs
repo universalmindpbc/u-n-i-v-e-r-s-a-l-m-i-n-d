@@ -11,7 +11,7 @@ const base='https://connector.example';
 async function run(path,body,headers={}){const r=await connectors(new Request(base+path,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json',...headers},...(body!==undefined?{body:typeof body==='string'?body:JSON.stringify(body)}:{})}),env,db,research);return {status:r.status,headers:r.headers,data:await r.json().catch(()=>null)};}
 const rpc=(method,params={})=>({jsonrpc:'2.0',id:1,method,params});
 assert.equal((await run('/mcp',rpc('initialize',{protocolVersion:'2025-11-25'}))).data.result.protocolVersion,'2025-11-25');
-assert.equal((await run('/mcp',rpc('tools/list'))).data.result.tools.length,9);
+assert.equal((await run('/mcp',rpc('tools/list'))).data.result.tools.length,14);
 assert.equal((await run('/mcp')).status,405);
 assert.equal((await run('/mcp','{')).data.error.code,-32700);
 assert.equal((await run('/mcp',rpc('ping',null))).data.error.code,-32602);
@@ -36,8 +36,10 @@ const comparison=(await run('/api/v1/quantum/oxtr-qrc-01?section=comparison')).d
 assert.ok((await repository(db,env,base).search({query:'our quantum experiment'})).results.some(x=>x.id==='quantum:oxtr-qrc-01'));
 assert.equal((await repository(db,env,base).fetchRecord({id:'quantum:oxtr-qrc-01'})).id,'quantum:oxtr-qrc-01');
 await run('/api/v1/publications?collections=sound&collections=general&query='+encodeURIComponent("';DROP TABLE research.publications;--"));
-assert.ok(queries.some(q=>q.args?.[0]?.includes('sound')&&q.args[0].includes('general')));assert.ok(!queries.some(q=>q.sql.includes('DROP TABLE')));
-await repository(db,env,base).passages({id:'paper'});assert.ok(queries.some(q=>q.sql.includes("s.kind='full-text'")||q.sql.includes("kind='full-text'")));assert.ok(queries.some(q=>q.sql.includes('creativecommons.org')));
+const joint=(await run('/api/v1/publications?collections=sound&collections=general&limit=1')).data;
+assert.deepEqual(joint.selection.filters.collection,['sound','general']);
+assert.equal(joint.records.length,1);assert.ok(!queries.some(q=>q.sql.includes('DROP TABLE')));
+await repository(db,env,base).passages({id:'23847555'});assert.ok(queries.some(q=>q.sql.includes("s.kind='full-text'")||q.sql.includes("kind='full-text'")));assert.ok(queries.some(q=>q.sql.includes('creativecommons.org')));
 assert.ok(recordsCSV([{id:'=FORMULA',data:{title:'line\nquote"',nested:{keep:true}}}],'publications').includes("'=FORMULA"));
 const message={messageId:'1',role:'ROLE_USER',parts:[{text:'Explain M9.'}]};
 assert.equal((await run('/a2a/v1',rpc('SendMessage',{message}))).data.error.code,-32009);

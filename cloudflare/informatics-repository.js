@@ -1,13 +1,13 @@
-import {sound528Records,sound528Record,sound528Search,sound528Knowledge,sound528Version} from './informatics-sound528-knowledge.js';
-import {inflammationRecords,inflammationRecord,inflammationSearch,inflammationKnowledge,inflammationVersion} from './informatics-inflammation-knowledge.js';
-import {biofeedbackRecords,biofeedbackRecord,biofeedbackSearch,biofeedbackVersion} from './informatics-biofeedback-knowledge.js';
+import {RepositoryError,graphCall,selection,citation} from './informatics-connector-graph.js';
+import {inventory as graphInventory,resolve,graphRecord} from './informatics-graph.js';
+export {RepositoryError};
+import {sound528Records,sound528Knowledge,sound528Version} from './informatics-sound528-knowledge.js';
+import {inflammationRecords,inflammationKnowledge,inflammationVersion} from './informatics-inflammation-knowledge.js';
+import {biofeedbackRecords,biofeedbackVersion} from './informatics-biofeedback-knowledge.js';
 import {quantumKnowledge,quantumRelevant} from './informatics-quantum-knowledge.js';
-import {youthRecords,youthRecord,youthMatches,youthSearch,youthVersion} from './informatics-youth-knowledge.js';
+import {youthRecords,youthVersion} from './informatics-youth-knowledge.js';
 // Shared, read-only data service for REST, MCP and export clients.
 // Approved fields remain intact. No model generation or write credentials here.
-export class RepositoryError extends Error {
- constructor(message,status=400){super(message);this.status=status;}
-}
 export function textArg(value,name,max=800,fallback=''){
  if(value===undefined)return fallback;
  if(typeof value!=='string'||value.length>max)throw new RepositoryError(`${name} must be text of at most ${max} characters.`);
@@ -18,32 +18,16 @@ export function integerArg(value,name,max=10000,fallback=0){
  if(!/^\d+$/.test(String(value))||Number(value)>max)throw new RepositoryError(`Invalid ${name}.`);
  return Number(value);
 }
-function filters(value={}){
- if(!value||typeof value!=='object'||Array.isArray(value))throw new RepositoryError('Invalid filters.');
- const out={};
- for(const k of ['collections','targets','conditions','journals']){
-  const a=value[k]??[];
-  if(!Array.isArray(a)||a.length>12)throw new RepositoryError(`Invalid ${k} filter.`);
-  out[k]=a.map(x=>textArg(x,k,200));
- }
- if(out.collections.some(x=>!['sound','vision','language','general'].includes(x)))throw new RepositoryError('Unknown collection.');
- return out;
-}
-const where=`(cardinality($1::text[])=0 OR p.data->'collections' ?| $1::text[])
- AND (cardinality($2::text[])=0 OR p.data->'targets' ?| $2::text[])
- AND (cardinality($3::text[])=0 OR p.data->'conditions' ?| $3::text[])
- AND (cardinality($4::text[])=0 OR p.data->>'journal'=ANY($4::text[]))`;
 // Public passage access is narrower than AI-use permission. Keep licence and attribution.
 const reusable=`(s.rights->>'license' ~* '^https?://creativecommons.org/(licenses/by/[0-9.]+/?|publicdomain/zero/[0-9.]+/?)$'
  OR s.rights->>'license' ~* '^CC BY( [0-9.]+| \\(version not specified in article\\))?$'
  OR s.rights->>'license' ~* '^CC0( [0-9.]+)?$')`;
 const overlayRecords=[...new Map([...biofeedbackRecords,...youthRecords,...inflammationRecords,...sound528Records].map(r=>[r.id,r])).values()];
-const overlayIdentities=[
- [...new Set(overlayRecords.flatMap(r=>[r.id,...r.aliases]))],
- [...new Set(overlayRecords.map(r=>String(r.doi||'').toLowerCase()).filter(Boolean))],
- [...new Set(overlayRecords.map(r=>String(r.pmid||'')).filter(Boolean))]
-];
-const overlayDuplicate=(first=1)=>`(p.id=ANY($${first}::text[]) OR regexp_replace(lower(coalesce(p.data->>'doi','')),'^https?://(dx\\.)?doi\\.org/','')=ANY($${first+1}::text[]) OR coalesce(p.data->>'pmid','')=ANY($${first+2}::text[]))`;
+const approved=new Map();
+for(const record of overlayRecords){
+ const paper=resolve(record.id)||resolve(record.doi)||resolve(record.pmid);
+ if(paper)approved.set(paper.id,record);
+}
 export const csvCell=value=>{
  let s=typeof value==='object'&&value!==null?JSON.stringify(value):String(value??'');
  if(/^[\s]*[=+@-]/.test(s))s="'"+s;
@@ -54,8 +38,8 @@ export function recordsCSV(records,kind){
  return headers.join(',')+'\r\n'+records.map(r=>headers.map(k=>csvCell(k==='record_json'?r.data??r:r[k]??r.data?.[k])).join(',')).join('\r\n')+'\r\n';
 }
 export function repository(db,env,base){
- const version=env.DATASET_VERSION+'+youth-'+youthVersion.sourceSHA256.slice(0,12)+'+'+biofeedbackVersion.version+'+'+inflammationVersion.version+'-'+inflammationVersion.sourceSHA256.slice(0,12)+'+'+sound528Version.version+'-'+sound528Version.sourceSHA256.slice(0,12),site=env.ALLOWED_ORIGIN+'/informatics/';
- const wrap=data=>({schemaVersion:'1.0',datasetVersion:version,sourceVersions:{publicationDatabase:env.DATASET_VERSION,approvedYouth:youthVersion,biofeedback:biofeedbackVersion,inflammation:inflammationVersion,sound528:sound528Version},...data});
+ const version=env.DATASET_VERSION+'+youth-'+youthVersion.sourceSHA256.slice(0,12)+'+'+biofeedbackVersion.version+'+'+inflammationVersion.version+'-'+inflammationVersion.sourceSHA256.slice(0,12)+'+'+sound528Version.version+'-'+sound528Version.sourceSHA256.slice(0,12)+'+graph-'+graphInventory.version.slice(0,12),site=env.ALLOWED_ORIGIN+'/informatics/';
+ const wrap=data=>({schemaVersion:'1.0',datasetVersion:version,sourceVersions:{researchGraph:graphInventory.version,publicationDatabase:env.DATASET_VERSION,approvedYouth:youthVersion,biofeedback:biofeedbackVersion,inflammation:inflammationVersion,sound528:sound528Version},...data});
  const page=(offset,limit,total)=>({offset,limit,total,nextOffset:offset+limit<total?offset+limit:null});
  const recordURL=(kind,id)=>`${base}/api/v1/${kind}/${encodeURIComponent(id)}`;
  async function inventory(){
@@ -65,32 +49,49 @@ export function repository(db,env,base){
    (SELECT count(DISTINCT publication_id)::int FROM research.passages WHERE kind='full-text') full_texts,
    (SELECT count(DISTINCT s.publication_id)::int FROM research.passages s WHERE s.kind='full-text' AND ${reusable}) public_full_texts,
    (SELECT count(*)::int FROM research.atlas WHERE data->'family'->>'m9'='true') m9_family`,[]);
-  const [duplicates]=await db.query(`SELECT count(*)::int total FROM research.publications p WHERE ${overlayDuplicate()}`,overlayIdentities);
-  return wrap({counts:{...r,publications:r.publications-duplicates.total+overlayRecords.length},coverage:{databasePublications:r.publications,approvedYouthPublications:youthRecords.length,biofeedbackPublications:biofeedbackRecords.length,inflammationSourceRecords:inflammationRecords.length,sound528SourceRecords:sound528Records.length,replacedDatabaseRows:duplicates.total,note:'Read-only union of the publication database and youth, biofeedback and General inflammation and 528 Hz source appraisals. Other browser-only collections can have different coverage. No new full text is indexed.'},access:{records:'Public publication metadata, approved summaries and quotations; complete Atlas records and commentary.',passages:'CC BY and CC0 passages only, with source, attribution and licence. Other full texts remain outside public exports.',writing:false},links:{researchChapters:[...inflammationVersion.chapters.map(c=>base+'/api/v1/research-chapters/'+c.id),base+'/api/v1/research-chapters/528hz-sound-tuning'],publications:base+'/api/v1/publications',atlas:base+'/api/v1/atlas',openapi:base+'/api/v1/openapi.json',mcp:base+'/mcp',agentCard:base+'/.well-known/agent-card.json',guide:site+'connect.html',quantum:base+'/api/v1/quantum/oxtr-qrc-01',completeDataset:site+'exports/manifest.json'}});
+  return wrap({counts:{...r,publications:graphInventory.records},graph:graphInventory,
+   coverage:{databasePublications:r.publications,approvedYouthPublications:youthRecords.length,biofeedbackPublications:biofeedbackRecords.length,inflammationSourceRecords:inflammationRecords.length,sound528SourceRecords:sound528Records.length,note:'The public reader graph defines the publication inventory. Only eligible passages from the indexed subset are available.'},
+   access:{records:'Public publication metadata, approved summaries and quotations; complete Atlas records and commentary.',passages:'CC BY and CC0 passages only, with source, attribution and licence. Other full texts remain outside public exports.',writing:false},links:{researchChapters:[...inflammationVersion.chapters.map(c=>base+'/api/v1/research-chapters/'+c.id),base+'/api/v1/research-chapters/528hz-sound-tuning'],publications:base+'/api/v1/publications',atlas:base+'/api/v1/atlas',openapi:base+'/api/v1/openapi.json',mcp:base+'/mcp',agentCard:base+'/.well-known/agent-card.json',guide:site+'connect.html',quantum:base+'/api/v1/quantum/oxtr-qrc-01',completeDataset:site+'exports/manifest.json'}});
+ }
+ // Use the reader for identity, order and totals. Enrich only the selected IDs
+ // with approved metadata. Legacy database rows never extend a selection.
+ async function details(papers){
+  const ids=[...new Set(papers.flatMap(p=>[p.id,...p.aliases]))];
+  const loaded=ids.length?await db.query('SELECT id,data FROM research.publications WHERE id=ANY($1::text[])',[ids]):[];
+  const stored=new Map(loaded.map(r=>[r.id,r.data]));
+  return papers.map(p=>{
+   const alias=p.aliases.find(id=>stored.has(id));
+   const prior=approved.get(p.id)||stored.get(p.id)||stored.get(alias)||{};
+   const c=citation(p,env.ALLOWED_ORIGIN);
+   return {...prior,id:p.id,aliases:p.aliases,title:p.title,journal:p.journal,year:p.year,authors:prior.authors||p.authors,
+    doi:p.doi,pmid:p.pmid,urls:[...new Set([c.url,...(prior.urls||[])])],collections:p.edges.collection,
+    targets:p.edges.target,conditions:p.edges.condition,categories:p.edges.classification,ageGroups:p.edges.age,
+    summary:prior.summary||p.summary,limitation:prior.limitation||p.limitation,design:p.design||prior.design,
+    quotes:prior.quotes||p.quotes,evidence:prior.evidence||p.evidence,citationCount:p.citations,
+    research:{...graphRecord(p),citation:c}};
+  });
  }
  async function publications(args={}){
-  const f=filters(args.filters),q=textArg(args.query,'query'),offset=integerArg(args.offset,'offset'),limit=integerArg(args.limit,'limit',100,20);
+  const query=textArg(args.query,'query'),offset=integerArg(args.offset,'offset'),limit=integerArg(args.limit,'limit',100,20);
   if(!limit)throw new RepositoryError('limit must be positive.');
-  const values=[f.collections,f.targets,f.conditions,f.journals,q,...overlayIdentities];
-  const additions=q ? [...new Map([...sound528Search(q,f,sound528Records.length),...inflammationSearch(q,f,inflammationRecords.length),...youthSearch(q,f,youthRecords.length),...biofeedbackSearch(q,f,biofeedbackRecords.length)].map(r=>[r.id,r])).values()] : overlayRecords.filter(r=>youthMatches(r,f)).sort((a,b)=>a.id.localeCompare(b.id));
-  const selected=additions.slice(offset,offset+limit),remaining=limit-selected.length;
-  const clause=where+` AND ($5='' OR p.search @@ websearch_to_tsquery('english',$5) OR p.data->>'title' ILIKE '%'||$5||'%') AND NOT ${overlayDuplicate(6)}`;
-  const [count]=await db.query(`SELECT count(*)::int total FROM research.publications p WHERE ${clause}`,values);
-  const rows=remaining?await db.query(`SELECT p.id,p.data FROM research.publications p WHERE ${clause} ORDER BY ts_rank(p.search,websearch_to_tsquery('english',$5)) DESC,p.id LIMIT $9 OFFSET $10`,[...values,remaining,Math.max(0,offset-additions.length)]):[];
-  return wrap({records:[...selected,...rows.map(r=>({...r.data,id:r.id}))],page:page(offset,limit,count.total+additions.length),filters:f,query:q});
+  const g=selection({...args,query});
+  const slice=g.rows.slice(offset,offset+limit);
+  const records=args.format==='ids'?slice.map(p=>({id:p.id})):await details(slice);
+  return wrap({records,page:page(offset,limit,g.info.total),filters:args.filters||{},selection:g.info,query});
  }
  async function publication(id){
-  id=textArg(id,'id',250);
-  const approved=sound528Record(id)||inflammationRecord(id)||youthRecord(id)||biofeedbackRecord(id);if(approved)return wrap({record:approved,url:recordURL('publications',approved.id)});
-  const rows=await db.query(`SELECT id,data FROM research.publications WHERE id=$1 OR lower(data->>'doi')=lower($1) OR data->>'pmid'=$1 LIMIT 1`,[id]);
-  if(!rows.length)throw new RepositoryError('Publication not found.',404);
-  return wrap({record:{...rows[0].data,id:rows[0].id},url:recordURL('publications',rows[0].id)});
+  const key=textArg(id,'id',250).replace(/^publication:/,'');
+  const p=resolve(key);
+  if(!p)throw new RepositoryError('Publication not found.',404);
+  const [record]=await details([p]);
+  return wrap({record,url:recordURL('publications',p.id)});
  }
  async function passages(args){
   const p=await publication(args.id),id=p.record.id,q=textArg(args.query,'query'),offset=integerArg(args.offset,'offset',100000),limit=integerArg(args.limit,'limit',20,5);
   if(!limit)throw new RepositoryError('limit must be positive.');
-  const [count]=await db.query(`SELECT count(*)::int total FROM research.passages s WHERE publication_id=$1 AND kind='full-text' AND ${reusable}`,[id]);
-  const rows=await db.query(`SELECT s.id,s.section,s.text,s.source_url,s.rights,s.sha256 FROM research.passages s WHERE publication_id=$1 AND kind='full-text' AND ${reusable} ORDER BY ts_rank(s.search,websearch_to_tsquery('english',$2)) DESC,s.id LIMIT $3 OFFSET $4`,[id,q,limit,offset]);
+  const candidates=[...new Set([id,...(p.record.aliases||[])])];
+  const [count]=await db.query(`SELECT count(*)::int total FROM research.passages s WHERE publication_id=ANY($1::text[]) AND kind='full-text' AND ${reusable}`,[candidates]);
+  const rows=await db.query(`SELECT s.id,s.section,s.text,s.source_url,s.rights,s.sha256 FROM research.passages s WHERE publication_id=ANY($1::text[]) AND kind='full-text' AND ${reusable} ORDER BY ts_rank(s.search,websearch_to_tsquery('english',$2)) DESC,s.id LIMIT $3 OFFSET $4`,[candidates,q,limit,offset]);
   return wrap({publication:{id,title:p.record.title,authors:p.record.authors,journal:p.record.journal,year:p.record.year,doi:p.record.doi},passages:rows,page:page(offset,limit,count.total),availability:count.total?'Reusable full-text passages':'No publicly reusable full text indexed. Consult the publication record and publisher.',reuse:'Retain attribution, source URLs, licence and copyright statements with every reused passage.'});
  }
  async function atlas(args={}){
@@ -129,6 +130,7 @@ export function repository(db,env,base){
   return {id,title,text:JSON.stringify(result),url:result.url,metadata:{datasetVersion:version}};
  }
  async function call(name,args={}){
+  if(name.startsWith('graph_'))return graphCall(name,args,env.ALLOWED_ORIGIN);
   if(name==='get_quantum_study')return quantumKnowledge(args,env.ALLOWED_ORIGIN);
   if(name==='get_research_chapter'){const result=(args.id==='528hz-sound-tuning'?sound528Knowledge:inflammationKnowledge)({id:textArg(args.id,'id',100),topic:textArg(args.topic,'topic',100),query:textArg(args.query,'query'),offset:integerArg(args.offset,'offset',500)},env.ALLOWED_ORIGIN);if(!result)throw new RepositoryError('Research chapter or topic not found.',404);return wrap(result);}
   if(name==='get_inventory')return inventory();

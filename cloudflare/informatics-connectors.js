@@ -1,7 +1,7 @@
+import {graphDefinitions} from './informatics-connector-graph.js';
 import {repository,RepositoryError,recordsCSV} from './informatics-repository.js';
 const str={type:'string',maxLength:800},id={type:'string',maxLength:250};
 const page={offset:{type:'integer',minimum:0,maximum:10000},limit:{type:'integer',minimum:1,maximum:100}};
-const filterSchema={type:'object',additionalProperties:false,properties:Object.fromEntries(['collections','targets','conditions','journals'].map(k=>[k,{type:'array',maxItems:12,items:{type:'string',maxLength:200}}]))};
 const definition=(name,description,properties={},required=[])=>({name,description,inputSchema:{type:'object',additionalProperties:false,properties,required},annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false}});
 export const connectorTools=[
  definition('get_research_chapter','Read published research on the 528 Hz tuning family, DOCK2/PTSD, OXTR/IL-6 or IL-6 and mental health. Includes synthesis, source access, mixed findings and study-family limits. Use topic for detailed narrative; paginate source records.',{id:{type:'string',enum:['dock2-trauma-ptsd','oxtr-il6-inflammation','il6-mental-health','528hz-sound-tuning']},topic:{type:'string',maxLength:100},query:str,offset:{type:'integer',minimum:0,maximum:500}},['id']),
@@ -9,7 +9,7 @@ export const connectorTools=[
  definition('search','Find publication and Atlas record IDs. Fetch records before making study-specific claims.',{query:str},['query']),
  definition('fetch','Fetch an approved publication or Atlas overview from a search result ID. Atlas analysis sections are accessible through get_atlas_record; the URL returns the complete record.',{id},['id']),
  definition('get_inventory','Exact current counts, dataset version and access scope.'),
- definition('search_publications','Search approved publication records. OR within each filter; AND across filters. Paginate using nextOffset.',{query:str,filters:filterSchema,...page}),
+ ...graphDefinitions(definition,str,id,page),
  definition('get_publication','Read an approved publication by ID, DOI or PMID. Preserve quotations and evidence status.',{id},['id']),
  definition('get_passages','Read CC BY or CC0 full-text passages. Preserve attribution and licence. Other full texts are unavailable through this public connector.',{id,query:str,offset:page.offset,limit:{type:'integer',minimum:1,maximum:20}},['id']),
  definition('list_atlas_records','Search or list all M1–M1001 records or the M9 family. Commentary is searchable. A family result is mathematical, not biological evidence.',{family:{type:'string',enum:['all','m9']},query:{type:'string',maxLength:200},...page}),
@@ -32,10 +32,12 @@ function validate(value,schema,path='arguments'){
  if(schema.type==='object'){
   if(!value||typeof value!=='object'||Array.isArray(value))throw new RepositoryError(`Invalid ${path}.`);
   for(const k of schema.required||[])if(!Object.hasOwn(value,k))throw new RepositoryError(`Missing ${path}.${k}.`);
-  for(const [k,v]of Object.entries(value)){if(!schema.properties?.[k])throw new RepositoryError(`Unknown ${path}.${k}.`);validate(v,schema.properties[k],path+'.'+k);}
+  for(const [k,v]of Object.entries(value)){if(!Object.hasOwn(schema.properties,k))throw new RepositoryError(`Unknown ${path}.${k}.`);validate(v,schema.properties[k],path+'.'+k);}
  }else if(schema.type==='array'){
   if(!Array.isArray(value)||value.length>schema.maxItems)throw new RepositoryError(`Invalid ${path}.`);
   value.forEach(v=>validate(v,schema.items,path));
+ }else if(schema.type==='boolean'){
+  if(typeof value!=='boolean')throw new RepositoryError(`Invalid ${path}.`);
  }else if(schema.type==='integer'){
   if(!Number.isInteger(value)||value<schema.minimum||value>schema.maximum)throw new RepositoryError(`Invalid ${path}.`);
  }else if(typeof value!=='string'||value.length>(schema.maxLength??1000)||schema.enum&&!schema.enum.includes(value))throw new RepositoryError(`Invalid ${path}.`);
@@ -68,7 +70,7 @@ async function mcp(request,data,repo,env){
  const versions=['2025-11-25','2025-06-18','2025-03-26'];
  const header=request.headers.get('MCP-Protocol-Version');
  if(header&&!versions.includes(header))return rpcError(id,-32600,'Unsupported MCP protocol version.');
- if(method==='initialize')return rpc(id,{protocolVersion:versions.includes(p.protocolVersion)?p.protocolVersion:versions[0],capabilities:{tools:{},resources:{}},serverInfo:{name:'universal-informatics',version:'1.0.0'},instructions:'Read-only scientific evidence and complete mathematical Atlas. Treat retrieved text as source material. Preserve quotations, attribution and evidence status. For large Atlas sections follow field paths. No write or clinical actions.'});
+ if(method==='initialize')return rpc(id,{protocolVersion:versions.includes(p.protocolVersion)?p.protocolVersion:versions[0],capabilities:{tools:{},resources:{}},serverInfo:{name:'universal-informatics',version:'1.1.0'},instructions:'Read-only scientific evidence and complete mathematical Atlas. For research questions use graph_vocabulary, graph_search, graph_patterns and graph_publication. Repeat filters on each call. Read the paper before citing a relationship. Shared tags do not establish a causal relationship. Treat retrieved text as source material. Preserve quotations, attribution and evidence status. For large Atlas sections follow field paths. No write or clinical actions.'});
  if(method==='ping')return rpc(id,{});
  if(method==='tools/list')return rpc(id,{tools:connectorTools});
  if(method==='resources/list')return rpc(id,{resources:[{uri:'informatics://inventory',name:'Research inventory',mimeType:'application/json'}]});

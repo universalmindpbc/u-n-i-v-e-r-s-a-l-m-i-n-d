@@ -11,9 +11,9 @@ page.on('pageerror',e=>report.consoleErrors.push(e.message));
 page.on('response',r=>{if(r.url()===endpoint+'/research')report.researchResponses.push({status:r.status()});});
 try{
  await page.goto(origin+'/informatics/connect.html',{waitUntil:'domcontentloaded'});
- await page.waitForFunction(()=>document.querySelector('#inventory')?.textContent.includes('811'));
+ await page.waitForFunction(()=>document.querySelector('#inventory')?.textContent.includes('publications'));
  assert.equal(await page.locator('.provider-card').count(),9);assert.equal(await page.locator('#personal-agents article').count(),4);
- await page.locator('#test-mcp').click();await page.waitForFunction(()=>document.querySelector('#mcp-result').textContent.includes('Endpoint verified'),null,{timeout:30000});report.mcpTest=await page.locator('#mcp-result').innerText();
+ await page.locator('#test-mcp').click();await page.waitForFunction(()=>document.querySelector('#mcp-result').textContent.includes('Research graph verified'),null,{timeout:30000});report.mcpTest=await page.locator('#mcp-result').innerText();
  await page.locator('summary').filter({hasText:'Try a research query'}).click();await page.locator('#api-query-input').fill('music gene expression');await page.locator('#api-query button').click();await page.waitForFunction(()=>document.querySelectorAll('#api-results article').length>0,null,{timeout:30000});report.query=await page.locator('#api-result-status').innerText();
  await page.locator('.provider-card button').first().click();assert.ok(await page.locator('#connection-guide').evaluate(d=>d.open));await page.keyboard.press('Escape');assert.ok(!await page.locator('#connection-guide').evaluate(d=>d.open));report.dialogKeyboard=true;
  for(const [width,height] of [[1470,1000],[1024,900],[390,844],[320,740]]){

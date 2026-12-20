@@ -33,6 +33,12 @@ for(const p of papers){
  const terms=norm([...p.edges.topic.map(t=>topics[t].title),...p.edges.target,...p.edges.condition,...p.edges.kind,...p.edges.age,...p.edges.measurement,...p.edges.approach].join(' '));
  nodeData.set(p,{title,terms,edges});
 }
+// Public concept codes are derived only from the published research projection.
+export const conceptLabels={...labels};
+for(const k of patternFields)if(!Object.hasOwn(labels,k)){
+ const codes=new Set(papers.flatMap(p=>p.edges[k]));
+ conceptLabels[k]=Object.fromEntries([...codes].sort().map(code=>[code,code]));
+}
 export const resolve=id=>idMap.get(String(id).toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,''))||null;
 const display=(k,v)=>labels[k]?.[v]||v;
 const stop=new Set('have when from were what which with have that this about between studies study papers describe relate tell please these their there clinical research records been shown publications compare evidence results their does using than answer where find into trial trials library show selected groups what many different paper list'.split(' '));
@@ -107,7 +113,7 @@ function rank(rows,query,seeds,focus,offset,order){
  return candidates.slice(offset,offset+6).map(p=>({p,path:paths.get(p)}));
 }
 export function createGraph(library={},question='',seeds=[]){
- const filters=Object.fromEntries(researchFacets.filter(k=>library.filters?.[k]?.length).map(k=>[k,library.filters[k]]));
+ const filters=Object.fromEntries(patternFields.filter(k=>library.filters?.[k]?.length).map(k=>[k,library.filters[k]]));
  const searching=library.view==='search'||Object.keys(filters).length>0||!!library.query;
  if(searching&&library.collection&&library.collection!=='all')filters.collection=[library.collection];
  const related=library.includeRelated===true;
@@ -166,7 +172,7 @@ export function graphRecord(p){
   mentions:{intervention:p.edges.intervention,measurement:p.edges.measurement,mechanism:p.edges.mechanism}};
 }
 export function options(field,text='',offset=0){
- if(!fields.includes(field))return {error:'Unknown facet'};
- const results=Object.entries(labels[field]).filter(([id,label])=>norm(id+' '+label).includes(norm(text)));
+ if(!patternFields.includes(field))return {error:'Unknown facet'};
+ const results=Object.entries(conceptLabels[field]).filter(([id,label])=>norm(id+' '+label).includes(norm(text)));
  return {field,total:results.length,options:results.slice(offset,offset+40)};
 }
