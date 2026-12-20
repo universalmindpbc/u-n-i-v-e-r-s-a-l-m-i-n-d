@@ -12,12 +12,12 @@ require __DIR__.'/access.php';
   <title>Matrix — Universal Mind</title>
   <link rel="icon" href="assets/entry-flower.png">
   <link rel="stylesheet" href="experience.css?v=20261212-room-return-2">
-  <link rel="stylesheet" href="matrix/matrix.css?v=9">
+  <link rel="stylesheet" href="matrix/matrix.css?v=11">
   <script src="experience.js?v=portal-access-1" defer></script>
   <?php if ($unlocked) { ?>
   <script src="matrix/patterns.js?v=1" defer></script>
   <script src="matrix/global.js?v=1" defer></script>
-  <script src="matrix/matrix.js?v=10" defer></script>
+  <script src="matrix/matrix.js?v=11" defer></script>
   <link rel="stylesheet" href="one-software/realtime-voice-assistant.css?v=1"><link rel="stylesheet" href="one-software/universal-one.css?v=1"><link rel="stylesheet" href="one-preview.css?v=20261212-directory-1"><script src="one-preview.js?v=portal-access-1" defer></script><script src="one-software/universal-one-live.js?v=1" defer></script><script src="one-software/universal-one-waveform.js?v=1" defer></script><script src="one-software/universal-one-character.js?v=1" defer></script><script src="one-software/universal-one-audio.js?v=1" defer></script><script src="one-software/universal-one.js?v=matrix-2" defer></script>
   <?php } ?>
 </head>
@@ -55,6 +55,7 @@ require __DIR__.'/access.php';
       <?php } else { ?>
       <form method="post" action="matrix/">
         <input type="hidden" name="csrf" value="<?=escape($_SESSION['csrf'])?>">
+        <input type="hidden" name="return_view" value="<?=in_array($_GET['view']??'',['grants','funding'],true)?$_GET['view']:''?>">
         <input type="text" name="username" value="<?=escape($record['email'])?>" autocomplete="username" hidden>
         <label for="matrix-password">Matrix password</label>
         <input id="matrix-password" type="password" name="matrix_password" required maxlength="128" autocomplete="current-password">

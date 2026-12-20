@@ -54,7 +54,8 @@ if ($unlock && $allowed && !defined('UM_MATRIX_API')) {
                 if (--$s['limits'][$key]['n'] <= 0) unset($s['limits'][$key]);
             }
         });
-        header('Location: ./', true, 303); exit;
+        $returnView=$_POST['return_view']??'';
+        header('Location: ./'.(in_array($returnView,['grants','funding'],true)?'?view='.$returnView:''), true, 303); exit;
     } else {
         room_audit('matrix-denied', $_SESSION['invite']);
         http_response_code(403);

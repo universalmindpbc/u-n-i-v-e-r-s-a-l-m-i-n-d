@@ -8,5 +8,5 @@ DirectoryIndex index.php
 </IfModule>
 
 RewriteEngine On
-RewriteRule ^\.well-known/openid-configuration$ oauth.php?metadata=issuer [END]
+RewriteRule ^\.well-known/openid-configuration/?$ .well-known/openid-configuration/index.php [L]
 SetEnvIfNoCase Authorization "^(Bearer .+)$" HTTP_AUTHORIZATION=$1

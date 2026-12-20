@@ -4,7 +4,7 @@
     const $ = selector => root.querySelector(selector);
     const work=$(".work"), studio=$(".studio");
     const labels=["All","People","Business","Government","Artists"];
-    const screens=["Pipeline","Network","Directory","Plan","Broadcast","Task Force","Patterns","Strategy"];
+    const screens=["Pipeline","Network","Directory","Funding","Broadcast","Task Force","Patterns","Strategy"];
     const stages=["Research","Introduction","Meeting","Proposal"];
     const icons = {
       back:'<path d="M20 12H4m6-6-6 6 6 6"/>',
@@ -34,7 +34,7 @@
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
-    let token="",busy=false,terms=[],links=[];
+    let token="",busy=false,terms=[],links=[],reviews=[];
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
       const r=roster[i];
@@ -42,7 +42,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      terms=meta.terms;links=meta.links;budget=meta.budget;
+      reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const evidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -208,6 +208,30 @@
         '<div class="cluster">'+button('profile-'+indexOf(r),'Open profile '+icon("next"),'actionLink')+
         source(fact?.url||b.url||r.intel.facts?.find(f=>f.url)?.url||"","Check source")+'</div>';
     }
+    function sinceYesterday(){
+      if(!reviews.length)return '<p class="watchLine">Daily grant check unavailable. Review dates at the source.</p>';
+      const d=reviews[0],fresh=d.day===today(),n=d.notes.length;
+      const when=x=>new Date(x.day+"T12:00:00").toLocaleDateString("en-AU",{day:"numeric",month:"short"});
+      const stamp=x=>when(x)+" · "+x.checked+" Sydney";
+      const status=d.status==="failed"?"Check failed":d.status==="partial"?"Partial check":d.status==="baseline"?"First review":n?n+" update"+(n>1?"s":""):"No material changes";
+      const renderNote=f=>{
+        const i=roster.findIndex(r=>r.key===f.profile&&eligible(r));
+        if(f.profile&&i===-1)return "";
+        return '<article><span class="compact">'+safe(f.kind)+'</span><h4>'+safe(f.title)+'</h4><p>'+safe(f.note)+'</p><p class="opStep">'+safe(f.action)+'</p><div class="cluster">'+source(f.url,"Official source")+(i>=0?button("profile-"+i,"Open profile "+icon("next"),"actionLink"):"")+'</div></article>';
+      };
+      const prev=reviews.slice(1).filter(x=>x.notes.length);
+      const heading=fresh?"Since yesterday":"Last grant check";
+      return '<details class="watchLine"><summary><span>'+heading+'</span><small>'+safe(d.status==="baseline"?"First review · "+n+" items":status)+' · '+safe(stamp(d))+'</small></summary>'+
+        '<p class="compact">'+(fresh?'':'No check recorded today. ')+(d.status==="failed"?"The search did not finish.":d.status==="partial"?"Some sources were unavailable.":safe(d.source_count)+" public sources checked.")+' Review these findings before acting.</p>'+
+        (n?'<div class="newsGrid">'+d.notes.map(renderNote).join("")+'</div>':'')+
+        prev.map(x=>'<details><summary>Earlier review · '+safe(stamp(x))+'</summary><div class="newsGrid">'+x.notes.map(renderNote).join("")+'</div></details>').join("")+'</details>';
+    }
+    function grantUpdatesAnswer(){
+      if(!reviews.length)return "No grant check is available.";
+      const d=reviews[0];
+      return "Grant check · "+d.day+" · "+d.status+". "+(d.notes.length?d.notes.map(f=>f.title+". "+f.note+" "+f.action).join(" "):d.status==="complete"?"No material changes.":"Check the official sources.");
+    }
+
     function grantField(rows){
       if(!rows.length)return '<p class="lede">No active grant or philanthropy prospects.</p>';
       if(!rows.includes(grantSelection))grantSelection=rows[0];
@@ -249,6 +273,7 @@
     for(const type of ["pointerover","focusin","click","keydown"])root.addEventListener(type,chooseGrant);
     function fundingAnswer(q){
       if(/\b(send|email|update|message|address|phone|assign|invite|delete|export|edit|remove)\b/i.test(q))return null;
+      if(/grant/i.test(q)&&/new|update|yesterday|changed|latest/i.test(q))return grantUpdatesAnswer();
       if(/\b(grants?|scholarships?)\b/i.test(q)&&/\b(first|priorit\w*|next|which|today|top|matrix|recommend\w*)\b/i.test(q)){
         const rows=grantRows();
         return rows.length?"Check these first. Confirm eligibility and current dates before applying.\n\n"+rows.slice(0,3).map((r,i)=>(i+1)+". "+r.raw+" · "+heatNames[heat(r)]+". "+(r.brief.why||r.fit)+" "+step(r)).join("\n\n"):"There are no active grant prospects in Matrix.";
@@ -264,13 +289,13 @@
       const active=ordered.filter(r=>r.committed===0||r.action&&!r.done);
       const dueNow=ordered.filter(activeDue).sort((a,b)=>compare(a,b,"due"));
       const menu=sections.slice(0,6).map((l,i)=>button("lens-"+i,l,"",pressed(i===f))).join("");
-      const summary='<div class="rail intro"><h2 class="sectionTitle">Strategy<span class="violet">.</span></h2><div class="cluster">'+button("screen-6","View patterns","actionLink")+theory()+button("gates","Research stage gates "+icon("next"),"actionLink")+button("screen-3","Funding plan "+icon("next"),"actionLink")+'</div></div>'+
+      const summary='<div class="rail intro"><h2 class="sectionTitle">Strategy<span class="violet">.</span></h2><div class="cluster">'+button("screen-6","View patterns","actionLink")+theory()+button("gates","Research stage gates "+icon("next"),"actionLink")+button("screen-3","Funding "+icon("next"),"actionLink")+'</div></div>'+
         '<div class="filters subnav" aria-label="Strategy views">'+menu+'</div>';
       if(f===1){
         let n=0;
         return summary+window.matrixGlobal.replaceAll("</article>",()=>button("region-"+n,"Review "+regions[n++]+" priorities "+icon("next"),"actionLink")+"</article>");
       }
-      if(f===2)return summary+grantField(grantRows());
+      if(f===2)return summary+sinceYesterday()+grantField(grantRows());
       const sources=funding().map((l,i)=>{
         const sum=roster.filter(r=>r.bucket===l).reduce((t,r)=>t+r.committed,0);
         return button("lens-"+(6+i),'<span>'+l+'</span><strong>US$185,000</strong><small>'+fmt(Math.max(0,185000-sum))+' to secure</small>',"target",pressed(f===6+i));
@@ -306,7 +331,7 @@
           detail("Scenario gap",fmt(Math.max(0,remaining(rows)-scenario)))+'</dl>'+button("lens-"+(6+i),"Review "+label+" "+icon("next"),"actionLink")+'</article>';
       }).join("");
       const rows=roster.filter(r=>r.amount||r.committed);
-      return '<div class="rail intro"><div><p class="kicker">Funding plan · USD</p><h2 class="sectionTitle">US$555,000</h2></div><p class="lede">Three equal funding targets · '+fmt(total(roster,"received"))+' received</p></div>'+
+      return '<div class="rail intro"><div><p class="kicker">Funding · USD</p><h2 class="sectionTitle">US$555,000</h2></div><p class="lede">Three equal funding targets · '+fmt(total(roster,"received"))+' received</p></div>'+
         '<div class="targets planTargets">'+cards+'</div><p class="lede">Commitments include funds already received. Each source has its own target. Proposed shares are capped at 11.1% across the raise, subject to review.</p>'+funnel()+
         '<div class="rail section"><h3 class="minor">Model a scenario</h3>'+button("screen-2","Open directory "+icon("next"),"actionLink")+'</div>'+
         '<p class="lede">Select a proposal to see the gap if it succeeds. Only the amount above its existing commitment counts. Holds and contact stops are excluded from scenarios.</p>'+
@@ -488,7 +513,41 @@
       return {answer,sources:[],local:true};
     };
     window.addEventListener("pagehide",()=>{delete window.matrixLocalAnswer;window.UniversalOneResearch?.resetAccess()});
+    const guide=[
+      "See where each conversation stands, who is responsible and when to follow up.",
+      "Find a route to someone through a shared contact or a confirmed introduction.",
+      "Search everyone in the CRM and compare profiles, funding amounts and contact details.",
+      "See how much we need, what is committed and what each research phase costs.",
+      "Preview a personalised email for a contact. Sending is disabled.",
+      "See team roles and follow-up tasks, who owns them and when they are due.",
+      "Look for shared contacts, overdue actions and gaps in the current selection.",
+      "Start with Today. See who to approach next, why they fit and what to do."
+    ];
+    const tabBar=$(".tabs");
+    const tip=document.createElement("div");
+    tip.className="tabHelp";tip.id="matrix-tab-help";tip.hidden=true;tip.setAttribute("role","tooltip");
+    tabBar.append(tip);
+    let dismiss, touchTab=false;
+    function hideHelp(){
+      clearTimeout(dismiss);tip.hidden=true;
+      tabBar.querySelector("[aria-describedby=matrix-tab-help]")?.removeAttribute("aria-describedby");
+    }
+    function describe(el){
+      if(!el)return;
+      const idx=Number(el.dataset.go.split("-")[1]);
+      hideHelp();tip.textContent=guide[idx];tip.hidden=false;
+      el.setAttribute("aria-describedby",tip.id);
+      tip.style.left=Math.max(0,Math.min(el.offsetLeft,tabBar.clientWidth-tip.offsetWidth))+"px";
+    }
+    const tabOf=e=>e.target.closest("nav [data-go^=screen]");
+    tabBar.addEventListener("pointerover",e=>{if(e.pointerType==="mouse")describe(tabOf(e))});
+    tabBar.addEventListener("pointerout",e=>{if(e.pointerType==="mouse"&&tabOf(e)&&!tabOf(e).contains(e.relatedTarget))hideHelp()});
+    tabBar.addEventListener("focusin",e=>{if(e.target.matches(":focus-visible"))describe(tabOf(e))});
+    tabBar.addEventListener("focusout",hideHelp);
+    root.addEventListener("pointerdown",e=>{hideHelp();touchTab=e.pointerType==="touch"&&!!tabOf(e)});
+    root.addEventListener("keydown",e=>{touchTab=false;if(e.key==="Escape")hideHelp()});
     function render(){
+      hideHelp();
       const s=state.screen;
       studio.classList.toggle("zen",state.zen);
       studio.classList.toggle("inside",state.profile||s!==0);
@@ -586,6 +645,10 @@
       if(action==="profile"||action==="screen"||state.profile&&action==="pick")window.scrollTo(0,0);
       if(["return","compose","screen"].includes(action))$(".list [aria-pressed=true],.mailList [aria-pressed=true],.directory [data-go='profile-"+state.id+"']")?.scrollIntoView({block:"nearest"});
       target?.focus({preventScroll:true});
+      if(action==="screen"&&touchTab){
+        describe(target);dismiss=setTimeout(hideHelp,4300);
+      }
+      touchTab=false;
     });
     root.addEventListener("input",e=>{
       if(e.target.matches("[data-shows],[data-fee]")){
@@ -709,8 +772,8 @@
       load(await response.json());
       const requested=new URLSearchParams(location.search).get("profile"), found=roster.findIndex(r=>r.key===requested);
       if(found>=0){state.id=found;state.profile=true;}
-      else if(location.hash==="#grants")state.lens=2;
-      else if(location.hash==="#plan")state.screen=3;
+      else if(location.hash==="#grants"||new URLSearchParams(location.search).get("view")==="grants")state.lens=2;
+      else if(location.hash==="#plan"||new URLSearchParams(location.search).get("view")==="funding")state.screen=3;
       status.textContent="";
       applyDesign();
     }).catch(()=>{status.textContent="The register is unavailable. Refresh to try again."});

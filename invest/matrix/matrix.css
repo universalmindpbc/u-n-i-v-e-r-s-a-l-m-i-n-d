@@ -486,3 +486,23 @@
  & .grantInfo{min-height:0}
  }
 }
+
+#um-matrix-studio .tabs{position:relative}
+#um-matrix-studio .tabHelp{position:absolute;top:calc(100% + 6px);z-index:12;width:min(286px,100%);padding:13px 16px;background:#211d27;color:#fff;box-shadow:0 10px 28px #0008;border:1px solid #4d425f;border-radius:8px;font-size:14px;line-height:1.45;pointer-events:none}
+#um-matrix-studio .watchLine{margin:12px 0 20px;border-block:1px solid var(--line);font-size:15px}
+#um-matrix-studio .watchLine summary{cursor:pointer;padding:13px 0;color:var(--accent)}
+#um-matrix-studio .watchLine summary small{padding-left:14px;color:var(--dim);font-size:13px}
+#um-matrix-studio .watchLine .compact{color:var(--dim);padding-bottom:12px}
+#um-matrix-studio .newsGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px;padding:8px 0 23px}
+#um-matrix-studio .newsGrid h4{margin:5px 0;font-size:21px;font-weight:400}
+#um-matrix-studio .newsGrid p{margin:7px 0;color:#cfcfcf}
+#um-matrix-studio .newsGrid .cluster{margin-top:12px}
+#um-matrix-studio .grantHeader{margin:16px 0}
+#um-matrix-studio .grantCanvas{margin-top:12px}
+#um-matrix-studio .grantCanvas svg[role=group]{max-height:51vh}
+#um-matrix-studio .grantInfo .grantNote{color:#bbb}
+@media(max-width:640px){
+ #um-matrix-studio .watchLine summary small{display:block;padding:4px 0 0 17px}
+ #um-matrix-studio .grantInfo{padding-bottom:56px}
+ #um-matrix-studio .grantInfo h4{font-size:24px}
+}

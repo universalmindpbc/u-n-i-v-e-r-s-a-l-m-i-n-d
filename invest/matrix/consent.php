@@ -48,7 +48,7 @@ if ($unlocked) $_SESSION['matrix_consent']=hash('sha256',$_SERVER['REQUEST_URI']
 <?php if ($manage) {
     $q=connection_store()->prepare("SELECT count(*) FROM grants WHERE subject=? AND kind='refresh_token' AND until>?");
     $q->execute([$_SESSION['invite'],time()]);$count=(int)$q->fetchColumn();?>
-<p>If your ChatGPT workspace supports custom apps, add this MCP server with OAuth. Use automatic client registration.</p>
+<p>Connection testing is in progress. Access requires a compatible ChatGPT workspace and your own approval.</p>
 <code><?=escape($resource)?></code>
 <p><?= $count ?> active connections. Access renews for up to seven days between uses, subject to your invitation. Disconnect here to end access immediately.</p>
 <?php if($count){ ?><button class="solid" name="disconnect" value="yes">Disconnect ChatGPT</button><?php } ?>

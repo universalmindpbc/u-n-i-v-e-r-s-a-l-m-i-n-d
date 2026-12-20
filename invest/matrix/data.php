@@ -27,10 +27,32 @@ try {
                 $research['artists'][$r['artist']['name']]=$r['research'];
             } else $research['organisations'][$id]=$r['research'];
         }
+        // The grant agent writes only public-source findings into its own schema.
+        // No grant research result can change a workflow or trigger outreach.
+        $reviews=[];
+        try {
+            $days=funding_sql("SELECT review_day::text AS day, status, to_char(checked_at AT TIME ZONE 'Australia/Sydney','HH24:MI') AS checked, jsonb_array_length(sources) AS source_count, findings::text AS entries FROM grant_watch.reviews ORDER BY review_day DESC LIMIT 7",[],true);
+            foreach ($days as $day) {
+                $notes=[];
+                foreach(json_decode($day['entries'],true,16,JSON_THROW_ON_ERROR) as $f) {
+                    if(!is_array($f) || !in_array($f['kind']??'', ['New','Deadline','Eligibility','Upcoming','Closed','Changed'],true)) continue;
+                    foreach(['title','url','note','action'] as $field) {
+                        if(!is_string($f[$field]??null)||trim($f[$field])===''||strlen($f[$field])>1024)continue 2;
+                    }
+                    $parsed=parse_url($f['url']);
+                    if(!filter_var($f['url'],FILTER_VALIDATE_URL)||($parsed['scheme']??'')!=='https'||isset($parsed['user'])||isset($parsed['pass']))continue;
+                    $ref=is_string($f['profile']??null)?$f['profile']:'';
+                    if (isset($edits[$ref]) && ($edits[$ref]['held']||!empty($rows[$ref]['artist']['stop']))) continue;
+                    $notes[]=array_intersect_key($f,array_flip(['kind','title','url','note','action']))+['profile'=>isset($edits[$ref])?$ref:''];
+                }
+                unset($day['entries']);
+                $reviews[]=$day+['notes'=>$notes];
+            }
+        } catch (Throwable $err) {error_log('Grant review unavailable');}
         require_once $base.'/room-fx.php';
         $fx=room_fx();
         $budget=['usd'=>array_merge([33000],array_map(static fn($aud)=>(int)round($aud*$fx['rate']),[35150,81300,154450,48000])),'rate'=>$fx['rate'],'date'=>$fx['date'],'source'=>$fx['source']];
-        room_json(compact('budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
+        room_json(compact('reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);
