@@ -73,3 +73,18 @@
  .room-refined .rg-flow button[data-rg="4"]{grid-column:1/-1;min-height:66px}
  .room-refined .rg-flow button[data-rg="4"]::after{display:none}
 }
+.room-refined .rg-register{margin-top:2px}
+.room-refined .rg-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;column-gap:20px}
+.room-refined .rg-heading span{font-size:14px;color:#ddd}
+.room-refined .rg-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px;margin:15px 0 12px}
+.room-refined .rg-source{border-top:1px solid #515151;padding-top:12px}
+.room-refined .rg-source h5{margin:0 0 4px;font-size:17px;line-height:1.3;font-weight:400;letter-spacing:-.015em;color:#ececec}
+.room-refined .rg-source p{font-size:14px;margin:0}
+.room-refined .rg-source a{margin:7px 16px 2px 0;font-size:14px;gap:5px}
+.room-refined .rg-register .rg-record{display:flex;width:fit-content;overflow-wrap:anywhere}
+.room-refined .rg-register .rg-note{color:#acacac;font-size:13px;margin:0 0 7px;line-height:1.5}
+.room-refined .rg-reference{display:flex;align-items:center;flex-wrap:wrap}
+@media(max-width:760px){
+ .room-refined .rg-sources{grid-template-columns:minmax(0,1fr)}
+ .room-refined .rg-heading{margin-bottom:10px}
+}

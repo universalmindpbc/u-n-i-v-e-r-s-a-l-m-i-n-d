@@ -357,7 +357,7 @@
       ["Optional","Computer vision","Subset","Hyperspectral imaging · optional Phase 1 research","If hyperspectral imaging shows a signal above noise that supports accurate, repeatable inference of OXTR gene transcription, the team can review the next investment. We will look first to available funds within the US$555,000 target, then explore additional funding if needed.","M2 12Q12-3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"]
     ];
     const ok=i=>i===4||Number.isInteger(counts[i])&&counts[i]>=[50,10,50,100][i]&&counts[i]<=10000;
-    const recordTypes={protocol:"Study plan",registration:"Trial registration",synapse:"Synapse dataset",publication:"Publication",proof:"Archive proof"};
+    const recordTypes={protocol:"Study plan",registration:"Trial registration",synapse:"Synapse dataset",publication:"DeSci Publish or journal",proof:"Archive proof"};
     const recordStates={verified:"Verified",review:"In review",attention:"Needs attention"};
     const decisions={unlocked:"Unlocked",pending:"Pending",hold:"On hold"};
     const phaseRows=i=>(evidence||[]).filter(x=>Number(x.phase)===i);
@@ -365,9 +365,17 @@
       if(!Array.isArray(evidence))return '<p class="lede">Evidence unavailable. Check the register before reporting a decision.</p>';
       const entries=phaseRows(phase),decision=entries.find(x=>x.kind==="decision");
       const decisionLabel=decisions[decision?.status]||"No decision recorded";
-      const rows=Object.entries(recordTypes).map(([kind,title])=>{
-        const matches=entries.filter(x=>x.kind===kind);
-        return '<div class="evRow"><span>'+title+'</span><div>'+(matches.length?matches.map(x=>
+      const groups=[
+        ["synapse","Sage Bionetworks · Synapse","https://www.synapse.org/Synapse:syn78380796","Restricted project"],
+        ["desci","DeSci Publish · IPFS","https://universalmind.tv/informatics/read/provenance.html#desci","Archive record"],
+        ["protocol","Study plan"],["registration","Trial registration"],["publication","Other publications"],["proof","Archive proof"]
+      ];
+      const rows=groups.map(([kind,title,href,label])=>{
+        const matches=entries.filter(x=>{
+          const provider=x.link?.startsWith("https://publish.desci.com/")?"desci":/^https:\/\/(?:www\.)?synapse\.org\//.test(x.link)?"synapse":x.kind;
+          return provider===kind;
+        });
+        return '<div class="evRow"><span>'+title+(href?'<small>'+source(href,label)+source("https://universalmind.tv/informatics/read/archive/20261026/"+kind+"-verification.json.txt","Archive receipt")+'</small>':'')+'</span><div>'+(matches.length?matches.map(x=>
           '<div class="evItem"><span class="evFlag '+safe(x.status)+'">'+safe(recordStates[x.status])+'</span>'+
           source(x.link,"Version "+x.revision)+'<small>'+safe(x.day)+' · '+(Number(x.shared)?"Cleared for investors":"Internal")+'</small></div>'
         ).join(""):'<span class="evFlag emptyRecord">No link yet</span>')+'</div></div>';
@@ -381,9 +389,9 @@
         return button("record-"+i,'<span>'+(i===4?"Computer vision":g[0])+'</span><small class="evFlag '+(mark||"emptyRecord")+'">'+
           (mark?recordStates[mark]:"No records")+'</small>',"evChoice",pressed(i===phase));
       }).join("");
-      return '<section class="evPanel" aria-label="Evidence by phase"><div class="rail"><div><p class="kicker">Research register</p><h3 class="minor">Evidence</h3></div>'+
+      return '<section class="evPanel" aria-label="Evidence by phase"><div class="rail"><div><p class="kicker">Research register</p><h3 class="minor" tabindex="-1" id="evHeading">Evidence register</h3></div>'+
         '<p class="compact">Funding · '+safe(decisionLabel)+(decision?' · '+safe(decision.day):'')+'</p></div>'+
-        '<p class="lede fine">This register stays separate from the scenario. Green confirms a reviewed record. Funding requires its own decision.</p>'+
+        '<p class="lede fine">This register stays separate from the scenario. Green confirms a reviewed record. Funding requires its own decision. The archive receipts cover the Informatics snapshot of 26 October 2026.</p>'+
         '<div class="evTabs">'+controls+'</div><div class="evTitle" aria-live="polite">'+gates[phase][3]+'</div>'+rows+
         '<p class="next">'+next+'</p><details class="evAdd"><summary>Link evidence for review</summary>'+
         '<p class="lede fine">Use a permanent link from Synapse, DeSci Publish, a trial registry, OSF, PubMed, Informatics or a DOI. Keep participant information, passwords and access tokens out of this form.</p>'+
@@ -391,7 +399,7 @@
         '<label>Study record URL<input type="url" required name="link" maxlength="480" placeholder="https://" autocomplete="off"></label>'+
         '<label>Version<input required name="revision" pattern="[A-Za-z0-9._\\-]{1,32}" maxlength="32" placeholder="v1"></label>'+
         '<button type="submit" class="solid">Save for review</button><output role="status"></output></form></details>'+
-        '<div class="cluster">'+source("https://www.synapse.org/Synapse:syn78380796","Synapse archive")+source("https://publish.desci.com/","DeSci Publish")+
+        '<div class="cluster">'+source("https://publish.desci.com/","DeSci Publish")+
         source("https://universalmind.tv/informatics/read/provenance.html","Archive history")+'</div></section>';
     }
     async function submitEvidence(form){
@@ -420,6 +428,7 @@
       return '<section class="funnel" aria-label="Research funding stage gates"><div class="rail"><div><p class="kicker">Research budget · planning scenario</p><h3 class="minor">Research stage gates</h3></div>'+
         '<label class="optionCam"><input class="box" type="checkbox" data-vision '+(vision?'checked':'')+'>Include optional computer vision</label></div>'+
         '<p class="lede">Select a phase to explore its budget and review criteria. The funnel widens as the clinical study progresses. Phase 0 is separate corporate research.</p>'+
+        '<div class="registerJump">'+button("evidence","Evidence register "+icon("next"),"actionLink")+'<small>Synapse · DeSci Publish</small></div>'+
         '<div class="gateScroll"><div class="gateFlow">'+gates.slice(0,4).map(gate).join("")+'</div></div>'+
         '<div class="gateInfo">'+gate(gates[4],4)+'<div class="gateText" aria-live="polite"><h4>'+selected[3]+' · '+price(phase)+'</h4><p>'+selected[4]+'</p>'+
         (phase===4&&!vision?'<p>Include the option above to model its cost.</p>':!eligibleGate(phase)?'<p>Review Phase '+(phase-1)+' first. Count and milestone review are both required.</p>':
@@ -670,6 +679,7 @@
         field.focus();return;
       }
       else if(action==="gates"){setScreen(3);render();$(".funnel").scrollIntoView({block:"start"});return}
+      else if(action==="evidence"){const title=$("#evHeading")||$(".evPanel");if(title){title.focus({preventScroll:true});title.scrollIntoView({block:"start"})}return}
       else if(action==="record"||action==="gate"){phase=i}
       else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
       else if(action==="zen")state.zen=!state.zen;

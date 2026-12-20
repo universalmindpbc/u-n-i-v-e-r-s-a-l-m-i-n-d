@@ -539,3 +539,10 @@
  #um-matrix-studio .evRow{grid-template-columns:minmax(0,1fr);gap:5px}
  #um-matrix-studio button.evChoice{font-size:14px;padding:10px}
 }
+#um-matrix-studio .evRow>span small,#um-matrix-studio .registerJump{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}
+#um-matrix-studio .evRow>span small{margin-top:5px}
+#um-matrix-studio .evRow>span small a{font-size:13px}
+#um-matrix-studio .registerJump{margin:14px 0;color:var(--dim)}
+#um-matrix-studio #evHeading{scroll-margin-top:135px}
+#um-matrix-studio .evRow{grid-template-columns:minmax(200px,1fr) 1.5fr}
+@container matrix (max-width:575px){#um-matrix-studio .evRow{grid-template-columns:minmax(0,1fr)}}
