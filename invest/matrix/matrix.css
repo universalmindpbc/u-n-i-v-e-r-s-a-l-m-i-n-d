@@ -584,3 +584,5 @@ body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hid
 #um-matrix-studio .latestGrant{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:20px 0}
 #um-matrix-studio .latestGrant strong{display:block;font-weight:400;font-size:clamp(18px,1.6cqw,24px);margin:6px 0}
 #um-matrix-studio .latestGrant p{color:var(--dim)}
+
+#um-matrix-studio .quietPanel{display:contents}

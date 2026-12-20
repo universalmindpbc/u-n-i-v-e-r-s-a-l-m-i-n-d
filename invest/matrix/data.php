@@ -75,6 +75,10 @@ try {
         }
         // The grant agent writes only public-source findings into its own schema.
         // No grant research result can change a workflow or trigger outreach.
+        $publications=[];
+        try {
+            $publications=funding_sql("SELECT DISTINCT ON(provider) provider, status, eligible, to_char(checked_at AT TIME ZONE 'Australia/Sydney','DD Mon HH24:MI') AS checked FROM research_ingest.checks ORDER BY provider,checked_at DESC",[],true);
+        } catch (Throwable $err) {error_log('Publication feed status unavailable');}
         $delivery=null;
         try {
             $latest=funding_sql("SELECT to_char(checked_at AT TIME ZONE 'Australia/Sydney','DD Mon HH24:MI') AS checked,successful::text AS sources,failed::text AS failures FROM grant_watch.deliveries WHERE checked_at IS NOT NULL ORDER BY checked_at DESC LIMIT 1",[],true);
@@ -118,7 +122,7 @@ try {
         // ECB 18 December 2026, kept as a dated cross-rate for offline comparison.
         $live=isset($fx['gbpUSD'],$fx['eurUSD'])&&$fx['gbpUSD']>0.5&&$fx['gbpUSD']<3;
         $comparison=['date'=>$live?$fx['date']:'2026-12-18','GBP'=>$live?$fx['gbpUSD']:1.0704/0.83648,'EUR'=>$live?$fx['eurUSD']:1.0704,'USD'=>1];
-        room_json(compact('delivery','comparison','evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
+        room_json(compact('publications','delivery','comparison','evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);

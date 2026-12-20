@@ -34,7 +34,7 @@
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
-    let fx,delivery=null;
+    let fx,delivery=null,publications=[];
     let token="",busy=false,terms=[],links=[],reviews=[],evidence=null;
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
@@ -43,7 +43,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      delivery=meta.delivery;fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
+      publications=meta.publications||[];delivery=meta.delivery;fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const artistEvidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -394,11 +394,13 @@
         ["protocol","Study plan"],["registration","Trial registration"],["publication","Other publications"],["proof","Archive proof"]
       ];
       const rows=groups.map(([kind,title,href,label])=>{
+        const scan=publications.find(entry=>entry.provider===kind);
+        const check=scan?'<small class="feedCheck">'+safe(scan.checked)+' Sydney · '+(scan.status==='complete'?Number(scan.eligible)+' matching public records':scan.status==='partial'?'Partial check':'Feed unavailable')+'</small>':"";
         const matches=entries.filter(x=>{
           const provider=x.link?.startsWith("https://publish.desci.com/")?"desci":/^https:\/\/(?:www\.)?synapse\.org\//.test(x.link)?"synapse":x.kind;
           return provider===kind;
         });
-        return '<div class="evRow"><span>'+title+(href?'<small>'+source(href,label)+source("https://universalmind.tv/informatics/read/archive/20261026/"+kind+"-verification.json.txt","Archive receipt")+'</small>':'')+'</span><div>'+(matches.length?matches.map(x=>
+        return '<div class="evRow"><span>'+title+check+(href?'<small>'+source(href,label)+source("https://universalmind.tv/informatics/read/archive/20261026/"+kind+"-verification.json.txt","Archive receipt")+'</small>':'')+'</span><div>'+(matches.length?matches.map(x=>
           '<div class="evItem"><span class="evFlag '+safe(x.status)+'">'+safe(recordStates[x.status])+'</span>'+
           source(x.link,"Version "+x.revision)+'<small>'+safe(x.day)+' · '+(Number(x.shared)?"Cleared for investors":"Internal")+'</small></div>'
         ).join(""):'<span class="evFlag emptyRecord">No link yet</span>')+'</div></div>';
@@ -416,6 +418,7 @@
         '<p class="compact">Funding · '+safe(decisionLabel)+(decision?' · '+safe(decision.day):'')+'</p></div>'+
         '<p class="lede fine">This register stays separate from the scenario. Green confirms a reviewed record. Funding requires its own decision. The archive receipts cover the Informatics snapshot of 26 October 2026.</p>'+
         '<div class="evTabs">'+controls+'</div><div class="evTitle" aria-live="polite">'+gates[phase][3]+'</div>'+rows+
+        '<p class="lede fine">Daily checks look for Universal Mind and a phase number or computer vision in public Synapse DOI titles and recent DeSci publications. New links enter staff review. Private drafts stay private.</p>'+
         '<p class="next">'+next+'</p><details class="evAdd"><summary>Link evidence for review</summary>'+
         '<p class="lede fine">Use a permanent link from Synapse, DeSci Publish, a trial registry, OSF, PubMed, Informatics or a DOI. Keep participant information, passwords and access tokens out of this form.</p>'+
         '<form class="evForm"><label>Record type<select name="kind">'+Object.entries(recordTypes).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join("")+'</select></label>'+
@@ -637,6 +640,8 @@
     function quietMode(){
       const d=document.createElement("dialog");
       d.className="quietRoom";
+      // Universal One follows the active dialog. Redraw only this panel, never its siblings.
+      const panel=document.createElement("div");panel.className="quietPanel";d.append(panel);
       d.setAttribute("aria-label","Zen mode");
       const s=state.screen, current=roster[state.id];
       const grants=s===7&&state.lens===2;
@@ -651,7 +656,7 @@
         const title=!r?"Nothing pending":Array.isArray(r)?safe(r[1]):r.name;
         const copy=!r?"":Array.isArray(r)?safe(r[4]):safe(r.action&&!r.done?r.action:step(r));
         const label=!r?"":Array.isArray(r)?r[0]+" · US"+fmt(budget.usd[pos]):safe(r.bucket)+(r.date&&!r.done?" · "+safe(r.date):"");
-        d.innerHTML='<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button>'+
+        panel.innerHTML='<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button>'+
           '<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p></article>'+
           (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':"");
       };

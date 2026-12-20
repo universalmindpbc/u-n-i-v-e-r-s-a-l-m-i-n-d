@@ -14,3 +14,5 @@ GRANT USAGE ON SCHEMA research_ingest,research_gate TO um_research_sync;
 GRANT SELECT,INSERT,UPDATE ON research_ingest.checks TO um_research_sync;
 GRANT INSERT(phase,kind,link,revision) ON research_gate.records TO um_research_sync;
 GRANT SELECT(day,started_at,checked_at,successful,failed) ON grant_watch.deliveries TO um_matrix;
+GRANT USAGE ON SCHEMA research_ingest TO um_matrix;
+GRANT SELECT ON research_ingest.checks TO um_matrix;
