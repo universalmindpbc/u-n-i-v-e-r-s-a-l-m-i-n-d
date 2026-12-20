@@ -75,7 +75,7 @@ require __DIR__.'/access.php';
     <div class="tabs"><nav aria-label="Matrix"></nav><button class="quiet cursor-interaction" data-go="zen" aria-pressed="false"></button></div>
     <p role="status" id="feedback">Opening contacts…</p><div class="work"></div>
 
-    <footer class="end rail"><span class="compact">Prospective participation · No funding commitments implied</span><a class="actionLink" target="_blank" rel="noopener noreferrer" href="matrix/consent.php?manage=1">ChatGPT connection</a></footer>
+    <footer class="end rail"><span class="compact">Prospective participation · No funding commitments implied</span></footer>
     <?php } ?>
   </div>
 </main>
