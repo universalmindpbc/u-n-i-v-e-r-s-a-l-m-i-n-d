@@ -13,14 +13,14 @@ test('requires the platform invocation, expected schedule and current Sydney day
   assert.equal(scheduledDay(request,body,new Date('2026-12-22T10:20:00Z')),null);
 });
 const us=closeDate=>JSON.stringify({errorcode:0,data:{oppHits:[{id:122,title:'Music and mental health',oppStatus:'posted',closeDate}]}});
-const au='<tr><td><a href="https://www.grants.gov.au/Go/Show?GoUuid=1">Mental health</a></td><td></td><td></td><td>12 Feb 27</td><td>Open</td></tr>';
+const au='<tr><td><a href="https://www.nhmrc.gov.au/funding/find-funding/test">Mental health</a></td><td></td><td></td><td>12 Feb 27 - 5:00pm</td></tr>';
 const page=(host,title)=>'<article>Call status: Open <a href="'+host+'test">'+title+'</a> Deadline date 1 March 2027</article>';
 const feeds={[sources.US]:us('01/20/2027'),[sources.AU]:au,[sources.Wellcome]:page('/research-funding/schemes/','PhD'),[sources.EU]:page('/calls-proposals/','Youth')};
 const fake=async url=>new Response(feeds[url]);
 test('limits official links, normalises deadlines and ignores unavailable or changed markup',()=>{
   assert.equal(parseFeed('AU',au)[0].close,'2027-02-12');
   assert.equal(parseFeed('EU',feeds[sources.EU])[0].close,'2027-03-01');
-  assert.throws(()=>parseFeed('AU',au.replace('www.grants.gov.au','example.org')));
+  assert.throws(()=>parseFeed('AU',au.replace('www.nhmrc.gov.au','example.org')));
   assert.throws(()=>parseFeed('US','{"errorcode":1}'));
 });
 test('new, unchanged, changed, outage, deadline and closure are distinct',async()=>{

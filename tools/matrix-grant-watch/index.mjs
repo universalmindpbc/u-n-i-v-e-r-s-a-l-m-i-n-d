@@ -1,7 +1,7 @@
 // Matrix staging only. One daily search, with no outbound messaging or access to contacts.
 const zone = 'Australia/Sydney';
 export const sources = {
-  AU: 'https://www.health.gov.au/our-work/mrff/grant-opportunities-calendar',
+  AU: 'https://www.nhmrc.gov.au/funding/calendar',
   EU: 'https://hadea.ec.europa.eu/calls-proposals_en',
   Wellcome: 'https://wellcome.org/research-funding/schemes',
   US: 'https://api.grants.gov/v1/api/search2'
@@ -33,14 +33,14 @@ export function parseFeed(region, body) {
     const link = block.match(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
     if (!link) continue;
     const u = new URL(link[1].replace(/&amp;/g,'&'),sources[region]);
-    if (u.origin !== (au ? 'https://www.grants.gov.au' : new URL(sources[region]).origin) ||
-        !u.pathname.startsWith(au ? '/Go/Show' : eu ? '/calls-proposals/' : '/research-funding/schemes/') ||
+    if (u.origin !== (new URL(sources[region]).origin) ||
+        !u.pathname.startsWith(au ? '/funding/find-funding/' : eu ? '/calls-proposals/' : '/research-funding/schemes/') ||
         u.username || u.password || u.href.length>800) continue;
     const cells = Array.from(block.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi),m=>plain(m[1]));
     const summary = plain(block);
-    const status = au ? cells[4] : eu ? summary.match(/Call status:\s*(Open|Closed|Forthcoming)/i)?.[1] :
+    const status = au ? (cells.length===4 ? 'listed' : '') : eu ? summary.match(/Call status:\s*(Open|Closed|Forthcoming)/i)?.[1] :
       summary.match(/\b(Apply anytime|Applications closed|Open for applications|Closed)\b/i)?.[1] || 'listed';
-    const close = dateOf(au ? cells[3] : summary.match(/(?:Deadline date|Application deadline)\s*:?\s*(\d{1,2} [A-Za-z]+ \d{4})/i)?.[1]);
+    const close = dateOf(au ? cells[3]?.split(' - ')[0] : summary.match(/(?:Deadline date|Application deadline)\s*:?\s*(\d{1,2} [A-Za-z]+ \d{4})/i)?.[1]);
     const title = plain(link[2]).slice(0,230);
     if (title && status) results.push({title,url:u.href,status:status.slice(0,45),close,region});
   }
