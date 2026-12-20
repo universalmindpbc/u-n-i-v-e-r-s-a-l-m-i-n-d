@@ -9,3 +9,4 @@ The job compares the Australian NHMRC calendar including MRFF calls, HaDEA calls
 The Grants view reads the latest seven daily reviews. Failed fetches remain visible as partial or failed checks. Operators can inspect grant_watch.scans.failures and checked_at to diagnose coverage. No automatic retries through personal accounts. A repeated invocation exits after a complete scan. Incomplete scans retry only missing sources on repeat delivery. Network errors and timeouts get one retry within the run. Disable the Neon schedule to pause searches while preserving the review history.
 
 Run node --test tools/matrix-grant-watch/review.test.mjs. Verify that the latest scan and review use the same date, that the trigger has a future UTC run time, and that the Matrix Grants view shows the same review.
+Apply deliveries.sql to record scheduled feed results separately from the editable daily brief.

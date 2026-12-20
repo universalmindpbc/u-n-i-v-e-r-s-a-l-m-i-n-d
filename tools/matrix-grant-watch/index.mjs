@@ -119,14 +119,20 @@ async function sql(query,params) {
   if (!response.ok) throw Error('Grant storage unavailable');
   return (await response.json()).rows;
 }
-export async function review(day, run=sql, request=fetch) {
+export async function review(day, run=sql, request=fetch, monitor=null) {
   const [last]=await run(`SELECT s.scan_day::text AS day,s.inventory::text AS items,s.failures::text AS failed,
       r.sources::text AS links,r.findings::text AS notes FROM grant_watch.scans s
       LEFT JOIN grant_watch.reviews r ON r.review_day=s.scan_day ORDER BY s.scan_day DESC LIMIT 1`,[]);
   const retry=last?.day===day;
   const missing=retry ? JSON.parse(last.failed||'[]').filter(k=>Object.hasOwn(sources,k)) : undefined;
-  if (last?.day>day || (retry && !missing.length)) return {duplicate:true};
+  if (last?.day>day) return {duplicate:true};
+  if (retry && !missing.length) {
+    // First scheduled delivery after a manual repair verifies availability without changing Jo's notes.
+    if (monitor) await monitor(await collect(day,{},request));
+    return {duplicate:true};
+  }
   const d=await collect(day,JSON.parse(last?.items||'{}'),request,missing);
+  if (monitor) await monitor(d);
   if (retry) {
     // Retry only missing feeds. Keep the original human review and all other source results.
     if (d.failures.length===missing.length) return {unchanged:true};
@@ -172,12 +178,25 @@ export function scheduledDay(request,body,now=new Date()) {
       body.trigger.type!=='schedule'||!Number.isFinite(stamp.getTime())||sydneyDay(stamp)!==sydneyDay(now)) return null;
   return sydneyDay(stamp);
 }
+export async function deliver(day,run=sql,request=fetch) {
+  const acquired=await run(`INSERT INTO grant_watch.deliveries AS d(day) VALUES ($1::date)
+    ON CONFLICT(day) DO UPDATE SET started_at=now(),checked_at=NULL
+    WHERE d.started_at<now()-interval '3 minutes' AND (d.checked_at IS NULL OR d.failed<>'[]'::jsonb)
+    RETURNING day`,[day]);
+  if (!acquired.length) return {duplicate:true};
+  let report;
+  const result=await review(day,run,request,d=>{report=d;});
+  if (report) await run(`UPDATE grant_watch.deliveries SET checked_at=now(),
+    successful=$2::jsonb,failed=$3::jsonb WHERE day=$1::date`,
+    [day,JSON.stringify(report.sources),JSON.stringify(report.failures)]);
+  return result;
+}
 export default {
   async fetch(request) {
     if (!request.headers.get('x-neon-trigger-invocation-id')) return new Response(null,{status:403});
     const day=scheduledDay(request,await request.json().catch(()=>null));
     if (!day) return new Response(null,{status:403});
-    try { return Response.json(await review(day)); }
+    try { return Response.json(await deliver(day)); }
     catch { return new Response('Review unavailable',{status:503}); }
   }
 };

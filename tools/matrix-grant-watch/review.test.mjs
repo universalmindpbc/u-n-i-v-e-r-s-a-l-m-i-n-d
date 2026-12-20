@@ -63,3 +63,18 @@ test('repair touches only missing sources, keeps earlier findings and claims a p
   assert.deepEqual(calls,[sources.AU,sources.AU]);
   assert.equal(r.status,'complete');
 });
+test('one scheduled receipt even after a manual run, no duplicate brief',async()=>{
+  const {deliver}=await import('./index.mjs');
+  let count=0,paid=false,verified=0;
+  const day='2026-12-21';
+  const run=async(q,p)=>{
+    if(q.includes('INSERT INTO grant_watch.deliveries'))return count++ ? []:[{day}];
+    if(q.includes('UPDATE grant_watch.deliveries')) {
+      assert.equal(JSON.parse(p[1]).length,4);assert.equal(p[2],'[]');verified++;return [];
+    }
+    if(!p.length)return [{day,failed:'[]'}];
+    paid=true;return [];
+  };
+  await deliver(day,run,fake);await deliver(day,run,()=>assert.fail());
+  assert.equal(verified,1);assert.equal(paid,false);
+});
