@@ -9,7 +9,7 @@ class MatrixNetwork extends customElements.get("um-participation") {
   }
   updateScroll() {}
   openProfile(id) {
-    this.onProfile(id,{filter:this.filter,query:this.query,camera:{...this.camera},sector:this.selectedSector,paused:this.paused});
+    this.onProfile(id,{filter:this.filter,query:this.query,search:this.querySelector('input').value,camera:{...this.camera},sector:this.selectedSector,paused:this.paused});
   }
   addEdge(a,b) {
     super.addEdge(a,b);
@@ -47,8 +47,8 @@ class MatrixNetwork extends customElements.get("um-participation") {
       b.addEventListener("click",()=>{this.filter=label;this.applyFilters()});
     }
     const search=this.querySelector("input");
-    search.value=this.query;
-    search.addEventListener("input",()=>{this.query=search.value.trim();this.applyFilters()});
+    search.value=restore?.search||"";
+    search.addEventListener("input",()=>{this.query=this.normal(search.value.trim());this.applyFilters()});
     this.querySelector("[data-empty] button").addEventListener("click",()=>{
       this.query=search.value="";this.filter="All";this.applyFilters();search.focus();
     });

@@ -565,3 +565,6 @@
 #um-matrix-studio .matrixRoutes summary{cursor:pointer;color:var(--accent)}
 @keyframes matrixFlow{to{stroke-dashoffset:-100}}
 @container matrix (max-width:690px){#um-matrix-studio um-matrix-network .network-stage{height:clamp(340px,56svh,580px)}#um-matrix-studio um-matrix-network .network-heading .eyebrow{display:none}}
+
+#um-matrix-studio um-matrix-network .participation-network{width:100%;margin:0}
+#um-matrix-studio um-matrix-network .network-utility{padding-inline-end:32px}
