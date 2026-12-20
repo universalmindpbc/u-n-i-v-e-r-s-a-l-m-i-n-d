@@ -6,7 +6,7 @@
  function ensureHelpers(){
   if(window.UniversalOneContext&&window.UniversalOneNeedsResearch)return Promise.resolve();
   if(!helperPromise){const attempt=helperAttempt++,url=(name,version)=>{const value=new URL(name,helperRoot);value.searchParams.set('v',version);if(attempt)value.searchParams.set('retry',String(attempt));return value.href;};
-   helperPromise=Promise.all([import(url('universal-one-routing.js','3')),import(url('universal-one-context.js','3'))]).then(([routing,context])=>{window.UniversalOneNeedsResearch=routing.needsResearch;window.UniversalOneContext=context;}).catch(()=>{helperPromise=null;throw Error('Chat tools did not load. Please select Send to retry.');});
+   helperPromise=Promise.all([import(url('universal-one-routing.js','3')),import(url('universal-one-context.js','graph-1'))]).then(([routing,context])=>{window.UniversalOneNeedsResearch=routing.needsResearch;window.UniversalOneContext=context;}).catch(()=>{helperPromise=null;throw Error('Chat tools did not load. Please select Send to retry.');});
   }return helperPromise;
  }
  if(!endpoint||!window.UniversalOneIdentity)return;
@@ -36,7 +36,19 @@
  function remember(){if(window.UniversalOneQuantum?.available())try{localStorage.setItem('universal-one-quantum-conversation-v1',JSON.stringify(history));}catch{}}
  document.addEventListener('atlas:record',e=>{atlasContext={record:e.detail?.id,view:e.detail?.view};});
  window.addEventListener('message',e=>{if(e.origin===location.origin&&e.data?.type==='informatics:research-context')libraryContext=e.data.context;});
- const context=()=>{const frame=document.querySelector('.library-overlay[open] iframe');return {page:location.pathname,area:document.querySelector('#experience')?.dataset.area,atlas:atlasContext||Object.fromEntries(new URLSearchParams(location.search)),library:frame?.contentWindow?.UniversalResearchContext?.()||window.UniversalResearchContext?.()||libraryContext};};
+ function currentLibrary(){
+  const frame=document.querySelector('.library-overlay[open] iframe')||document.querySelector('#research-panel:not([hidden]) #research-frame');
+  const reader=frame?.contentWindow||window;
+  const state=reader.UniversalResearchContext?.();
+  if(!state)return frame?libraryContext:null;
+  const doc=reader.document;
+  const searching=doc.querySelector('#search-view')?.hidden===false;
+  const view=searching?'search':'chapters';
+  const record=doc.querySelector('#article[open]')?new URL(reader.location.href).searchParams.get('record'):'';
+  return {...state,record,view,sort:doc.querySelector('#sort')?.value,
+   ...(searching?{}:{filters:{},query:'',includeRelated:false})};
+ }
+ const context=()=>({page:location.pathname,area:document.querySelector('#experience')?.dataset.area,atlas:atlasContext||Object.fromEntries(new URLSearchParams(location.search)),library:currentLibrary()});
  const say=text=>{status.textContent=text;$('.uo-dock-status').textContent=text;publish();};
  const waveform=UniversalOneWaveform(root,[...root.querySelectorAll('[data-waveform]')],()=>mode==='voice'?live.getState().inputEnabled:!!stream?.getAudioTracks().some(t=>t.enabled));
  function labelButton(button,label){button.setAttribute('aria-label',label);button.dataset.label=label;}
@@ -105,7 +117,14 @@
   const question=composer.value.trim();if(!question||busy||mode!=='text')return;
   const token=++generation;busy=true;root.dataset.state='thinking';sendButton.disabled=true;stopButton.hidden=false;controller=new AbortController();stopAudio();releaseMic();
   if(!pendingTurn||pendingTurn.question!==question||!pendingTurn.node.isConnected)pendingTurn={question,node:message('user',question)};composer.value='';say('Thinking…');
-  try{const result=await answerQuestion(question,controller.signal);if(token!==generation)return;pendingTurn=null;history.push({role:'user',content:question},{role:'assistant',content:result.answer,sources:result.sources});message('assistant',result.answer,result.sources);say(result.sources?.length?'Answer ready · Sources below.':'Answer ready.');}
+  try{const result=await answerQuestion(question,controller.signal);if(token!==generation)return;pendingTurn=null;history.push({role:'user',content:question},{role:'assistant',content:result.answer,sources:result.sources});const reply=message('assistant',result.answer,result.sources);
+   if(result.retrieval?.graph?.scoped){
+    const info=result.retrieval.graph, note=document.createElement('small');
+    note.className='uo-graph-scope';
+    note.textContent=info.total.toLocaleString()+(info.total===1?' record':' records')+' in your search';
+    reply.querySelector('h3').append(' · ',note);
+   }
+   say(result.sources?.length?'Answer ready · Sources below.':'Answer ready.');}
   catch(error){if(token===generation&&error.name!=='AbortError'){composer.value=question;say(error.message);}}
   finally{if(token===generation){busy=false;sendButton.disabled=false;stopButton.hidden=true;duck(false);publish();}}
  }

@@ -16,6 +16,17 @@ export function compactHistory(value){
  }
  return output;
 }
+export const researchFacets=['topic','journal','category','physiology','target','condition','community','age','kind','period','trust','jadad'];
+function compactLibrary(library){
+ const filters=Object.fromEntries(researchFacets.map(key=>[key,[...new Set((Array.isArray(library.filters?.[key])?library.filters[key]:[]).filter(v=>typeof v==='string'&&v))]]));
+ const query=typeof library.query==='string'?library.query:'';
+ const overflow=library.overflow===true||byteLength({filters,query})>15000;
+ return {collection:clipText(library.collection,60),chapter:clipText(String(library.chapter??''),30),
+  view:library.view==='search'?'search':library.view==='chapters'?'chapters':'',
+  sort:['newest','title','genomics'].includes(library.sort)?library.sort:'genomics',
+  record:clipText(library.record,180),query:overflow?'':query,filters:overflow?{}:filters,
+  includeRelated:library.includeRelated===true,overflow};
+}
 export function compactResearchRequest(body={}){
  const raw=Array.isArray(body.history)?body.history:[],context=body.context||{},atlas=context.atlas||{},library=context.library||{};
  const references=[],seen=new Set();
@@ -26,7 +37,7 @@ export function compactResearchRequest(body={}){
  }
  const users=raw.filter(m=>m?.role==='user'&&typeof m.content==='string');
  const origin=clipText(body.conversation?.origin||users[0]?.content,900);
- const result={question:clipText(body.question,12000),history:compactHistory(raw),references,conversation:{origin},context:{page:clipText(context.page,160),area:clipText(context.area||atlas.area,80),atlas:{record:clipText(atlas.record,120),view:clipText(atlas.view,80)},library:{collection:clipText(library.collection,60),chapter:clipText(String(library.chapter??''),30),query:clipText(library.query,400),filters:Object.fromEntries(['community','age','condition'].map(key=>[key,(Array.isArray(library.filters?.[key])?library.filters[key]:[]).filter(v=>typeof v==='string').slice(0,12).map(v=>clipText(v,80))])),includeRelated:library.includeRelated===true}}};
+ const result={question:clipText(body.question,12000),history:compactHistory(raw),references,conversation:{origin},context:{page:clipText(context.page,160),area:clipText(context.area||atlas.area,80),atlas:{record:clipText(atlas.record,120),view:clipText(atlas.view,80)},library:compactLibrary(library)}};
  const action=context.quantumAction;
  if(action&&['portal_access','portal_experiment','draft','start','status','results'].includes(action.action))result.context.quantumAction={action:action.action,studyId:/^[a-f0-9-]{36}$/.test(action.studyId||'')?action.studyId:'',question:clipText(action.question,3000),effect:clipText(action.effect,80)};
  // Bound the encoded JSON, including Unicode and JSON escaping. Sources remain

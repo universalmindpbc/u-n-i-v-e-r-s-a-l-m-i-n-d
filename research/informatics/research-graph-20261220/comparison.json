@@ -1,0 +1,834 @@
+{
+  "summary": {
+    "inventory": {
+      "records": 1621,
+      "chapters": 37,
+      "topics": 155,
+      "placements": 1933,
+      "outsideChapters": 128,
+      "multipleCollections": 247,
+      "version": "bc1a9d2d204b7053f7230c56e83b821d22fc94cce1011a1ed25f4c191896be82",
+      "coverage": {
+        "collection": 1621,
+        "topic": 1493,
+        "journal": 1362,
+        "category": 391,
+        "physiology": 833,
+        "target": 316,
+        "condition": 537,
+        "community": 343,
+        "age": 1621,
+        "kind": 736,
+        "period": 1313,
+        "trust": 1099,
+        "jadad": 1621,
+        "chapter": 1493,
+        "related": 80,
+        "classification": 1617,
+        "neurotransmitter": 14,
+        "approach": 132,
+        "family": 467,
+        "measuredGene": 23
+      }
+    },
+    "checks": {
+      "topic": 155,
+      "journal": 651,
+      "category": 4,
+      "physiology": 4,
+      "target": 75,
+      "condition": 17,
+      "community": 6,
+      "age": 6,
+      "kind": 6,
+      "period": 2,
+      "trust": 3,
+      "jadad": 8,
+      "collection": 4
+    },
+    "pairedSelections": 50,
+    "priorExact": 14,
+    "graphExact": 50,
+    "scope": "Offline context and retrieval comparison against the reader. No generated-answer or provider scores."
+  },
+  "paired": [
+    {
+      "id": 1,
+      "priorSelection": 1621,
+      "expected": 6,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "d6864d4a7c339da0",
+      "retrieved": [
+        "pmid-11751348",
+        "masked-language-meditation2015",
+        "pmid-23847555",
+        "masked-language-wahbeh2026",
+        "masked-language-gao2019",
+        "pmid-28497544"
+      ]
+    },
+    {
+      "id": 2,
+      "priorSelection": 1621,
+      "expected": 9,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "0db295da46c2e156",
+      "retrieved": [
+        "masked-language-egermann2006",
+        "masked-language-greenwald1991",
+        "masked-language-khalilpour2025",
+        "masked-language-aarabi2023",
+        "masked-language-funk2022",
+        "pmid-2608414"
+      ]
+    },
+    {
+      "id": 3,
+      "priorSelection": 1621,
+      "expected": 8,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "c75db517522968f5",
+      "retrieved": [
+        "pmid-36058418",
+        "pmid-18593851",
+        "pmid-42156189",
+        "pmid-41806102",
+        "pmid-41222549",
+        "oxtr-il6-boutin2025"
+      ]
+    },
+    {
+      "id": 4,
+      "priorSelection": 1621,
+      "expected": 7,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "a0d31b52bc6032c0",
+      "retrieved": [
+        "pmid-38725444",
+        "pmid-30199144",
+        "pmid-34758380",
+        "pmid-23612048",
+        "pmid-31163212",
+        "pmid-34908836"
+      ]
+    },
+    {
+      "id": 5,
+      "priorSelection": 1621,
+      "expected": 3,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "d87ed7dd87b4d79f",
+      "retrieved": [
+        "masked-language-emotiv",
+        "masked-language-brainfm",
+        "masked-language-video"
+      ]
+    },
+    {
+      "id": 6,
+      "priorSelection": 195,
+      "expected": 195,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "d4e549cdec36b8e9",
+      "retrieved": [
+        "youth-pmid-38192586",
+        "youth-pmid-33264098",
+        "youth-pmid-32554380",
+        "youth-pmid-32232017",
+        "youth-pmid-36964523",
+        "youth-pmid-35976180"
+      ]
+    },
+    {
+      "id": 7,
+      "priorSelection": 200,
+      "expected": 75,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "aa3a88b6dbc39c87",
+      "retrieved": [
+        "pmid-39916551",
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-34589887",
+        "pmid-37882058",
+        "pmid-40706348"
+      ]
+    },
+    {
+      "id": 8,
+      "priorSelection": 14,
+      "expected": 1,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "9000e6728d7d4261",
+      "retrieved": [
+        "youth-pmid-39946428"
+      ]
+    },
+    {
+      "id": 9,
+      "priorSelection": 19,
+      "expected": 19,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "4df60e90f0304210",
+      "retrieved": [
+        "pmid-25451609",
+        "pmid-19251324",
+        "pmid-17845274",
+        "pmid-23419545",
+        "pmid-34332041",
+        "pmid-32871531"
+      ]
+    },
+    {
+      "id": 10,
+      "priorSelection": 46,
+      "expected": 46,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "70926a452bcd9722",
+      "retrieved": [
+        "youth-pmid-38090786",
+        "youth-pmid-36964523",
+        "youth-pmid-34927592",
+        "youth-pmid-39813032",
+        "youth-pmid-40504611",
+        "pmid-28588005"
+      ]
+    },
+    {
+      "id": 11,
+      "priorSelection": 6,
+      "expected": 4,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "4365ea46a35480ca",
+      "retrieved": [
+        "youth-pmid-38192586",
+        "pmid-17573044",
+        "pmid-11955466",
+        "src-11c37f0b338c"
+      ]
+    },
+    {
+      "id": 12,
+      "priorSelection": 95,
+      "expected": 95,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "d42ec93a26488946",
+      "retrieved": [
+        "pmid-38319068",
+        "pmid-32412916",
+        "pmid-37982547",
+        "pmid-27002445",
+        "pmid-29900257",
+        "pmid-22820409"
+      ]
+    },
+    {
+      "id": 13,
+      "priorSelection": 88,
+      "expected": 25,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "50a8e235ef4a1c14",
+      "retrieved": [
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-24965797",
+        "dv-children-21199975",
+        "pmid-28660669",
+        "youth-pmid-22893815"
+      ]
+    },
+    {
+      "id": 14,
+      "priorSelection": 994,
+      "expected": 53,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "34fe78eec51af14b",
+      "retrieved": [
+        "pmid-35572539",
+        "pmid-28049625",
+        "pmid-23899661",
+        "pmid-31519790",
+        "pmid-33564880",
+        "pmid-31159306"
+      ]
+    },
+    {
+      "id": 15,
+      "priorSelection": 25,
+      "expected": 25,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "ac6609d008f94a0e",
+      "retrieved": [
+        "pmid-41340540",
+        "pmid-42324567",
+        "pmid-33709117",
+        "pmid-42703195",
+        "pmid-40243164",
+        "youth-pmid-29066991"
+      ]
+    },
+    {
+      "id": 16,
+      "priorSelection": 104,
+      "expected": 104,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "8eca4e3b2445b954",
+      "retrieved": [
+        "pmid-17938152",
+        "pmid-19654388",
+        "src-0d942853ac35",
+        "pmid-17450451",
+        "pmid-16476137",
+        "pmid-28222713"
+      ]
+    },
+    {
+      "id": 17,
+      "priorSelection": 140,
+      "expected": 140,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "39fe6e2f240d334c",
+      "retrieved": [
+        "pmid-26256140",
+        "src-1617cb359767",
+        "src-d36d191de4e3",
+        "pmid-20440550",
+        "src-35bb6dff46f4",
+        "src-0d942853ac35"
+      ]
+    },
+    {
+      "id": 18,
+      "priorSelection": 38,
+      "expected": 38,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "d8609d6553042658",
+      "retrieved": [
+        "pmid-28481610",
+        "doi-0e7b54c332697f06",
+        "pmid-25046280",
+        "pmid-24001876",
+        "src-e697165c619f",
+        "src-c31d71bab531"
+      ]
+    },
+    {
+      "id": 19,
+      "priorSelection": 31,
+      "expected": 31,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "a477b40da2219e9e",
+      "retrieved": [
+        "src-473becc5048a",
+        "src-757129132fdc",
+        "pmid-18833581",
+        "src-eea02e5f3c8d",
+        "pmid-9479673",
+        "pmid-25397817"
+      ]
+    },
+    {
+      "id": 20,
+      "priorSelection": 25,
+      "expected": 25,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "8960edc983f4aea0",
+      "retrieved": [
+        "doi-7bca5becd0049aeb",
+        "src-7e41f0e25b55",
+        "youth-pmid-38693527",
+        "youth-pmid-38584397",
+        "youth-pmid-37393283",
+        "pmid-27225519"
+      ]
+    },
+    {
+      "id": 21,
+      "priorSelection": 115,
+      "expected": 115,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "011b21b08ba05509",
+      "retrieved": [
+        "dv-adult-therapy-31715628",
+        "dv-adult-therapy-33303427",
+        "dv-adult-therapy-23598181",
+        "dv-adult-therapy-34143803",
+        "dv-adult-therapy-34584851",
+        "dv-children-32077730"
+      ]
+    },
+    {
+      "id": 22,
+      "priorSelection": 80,
+      "expected": 80,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "1560bce01318b289",
+      "retrieved": [
+        "doi-14a5c17359f1dfcb",
+        "pmid-35070159",
+        "pmid-42773467",
+        "pmid-30858808",
+        "pmid-39916551",
+        "pmid-33709117"
+      ]
+    },
+    {
+      "id": 23,
+      "priorSelection": 1621,
+      "expected": 42,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "301148dfe6159113",
+      "retrieved": [
+        "pmid-25071612",
+        "pmid-29075623",
+        "pmid-25324790",
+        "pmid-22144961",
+        "pmid-30914965",
+        "pmid-23847555"
+      ]
+    },
+    {
+      "id": 24,
+      "priorSelection": 1621,
+      "expected": 26,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "cd8ff169a421be14",
+      "retrieved": [
+        "pmid-39060246",
+        "pmid-40281224",
+        "pmid-36658116",
+        "nature-fibonacci-s41598-026-66284-9",
+        "pmid-36266402",
+        "nature-fibonacci-s41586-025-09570-2"
+      ]
+    },
+    {
+      "id": 25,
+      "priorSelection": 1621,
+      "expected": 29,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "45af2b57d0148cf0",
+      "retrieved": [
+        "youth-pmid-38939220",
+        "youth-pmid-36844353",
+        "youth-pmid-29066991",
+        "pmid-34512458",
+        "youth-pmid-36186313",
+        "pmid-21716581"
+      ]
+    },
+    {
+      "id": 26,
+      "priorSelection": 1621,
+      "expected": 20,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "05796dc1f3e9729d",
+      "retrieved": [
+        "masked-language-katlowitz2026",
+        "dv-adult-therapy-23598181",
+        "pmid-40533550",
+        "pmid-30760920",
+        "hsi-10ecf2c046f745",
+        "pmid-25907157"
+      ]
+    },
+    {
+      "id": 27,
+      "priorSelection": 1621,
+      "expected": 6,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "f7572e2fe8af3475",
+      "retrieved": [
+        "pmid-36127701",
+        "pmid-25593022",
+        "pmid-32313029",
+        "pmid-30737392",
+        "pmid-37938765",
+        "pmid-40749778"
+      ]
+    },
+    {
+      "id": 28,
+      "priorSelection": 1621,
+      "expected": 17,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "6771fdd36b555707",
+      "retrieved": [
+        "dock2-qut2025",
+        "dock2-inheritance2024",
+        "dock2-frontiers2022",
+        "dock2-rats2022",
+        "dock2-konstanz2022",
+        "dock2-susceptibility2021"
+      ]
+    },
+    {
+      "id": 29,
+      "priorSelection": 1621,
+      "expected": 44,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "f3150a6492090170",
+      "retrieved": [
+        "pmid-25935637",
+        "pmid-22123970",
+        "pmid-21896752",
+        "pmid-32795360",
+        "pmid-31521905",
+        "pmid-28526450"
+      ]
+    },
+    {
+      "id": 30,
+      "priorSelection": 1621,
+      "expected": 82,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "c3d7efd30a1cddee",
+      "retrieved": [
+        "pmid-31541874",
+        "pmid-22407663",
+        "pmid-30256277",
+        "src-e9b23a765f28",
+        "pmid-29090685",
+        "pmid-42160062"
+      ]
+    },
+    {
+      "id": 31,
+      "priorSelection": 333,
+      "expected": 47,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "610df237152f1acd",
+      "retrieved": [
+        "pmid-11792664",
+        "src-ae3dc0d94fef",
+        "doi-70f1db616203b86f",
+        "src-4bfecb06eee8",
+        "src-2b28c61a6dab",
+        "pmid-12531722"
+      ]
+    },
+    {
+      "id": 32,
+      "priorSelection": 124,
+      "expected": 10,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "108cbf8cee6e0d60",
+      "retrieved": [
+        "pmid-30760920",
+        "pmid-27698453",
+        "vision-hexadirectional-2018",
+        "vision-retinal-orientation-2011",
+        "pmid-39103336",
+        "pmid-36085433"
+      ]
+    },
+    {
+      "id": 33,
+      "priorSelection": 522,
+      "expected": 244,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "1d06e22d50cade44",
+      "retrieved": [
+        "youth-pmid-41806311",
+        "youth-pmid-38192586",
+        "youth-pmid-37261464",
+        "youth-pmid-36995752",
+        "pmid-42640862",
+        "pmid-25397817"
+      ]
+    },
+    {
+      "id": 34,
+      "priorSelection": 1621,
+      "expected": 24,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "888a8b188f096e9d",
+      "retrieved": [
+        "pmid-40706348",
+        "pmid-35707677",
+        "pmid-42307797",
+        "pmid-22407663",
+        "pmid-31352130",
+        "sound528-ravikumar2026"
+      ]
+    },
+    {
+      "id": 35,
+      "priorSelection": 1621,
+      "expected": 116,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "0a6f149d43ee2766",
+      "retrieved": [
+        "pmid-36618821",
+        "pmid-27425032",
+        "oxtr-il6-sun2015",
+        "pmid-22824810",
+        "pmid-31521905",
+        "pmid-28890000"
+      ]
+    },
+    {
+      "id": 36,
+      "priorSelection": 1621,
+      "expected": 47,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "925c5ae5cfabb769",
+      "retrieved": [
+        "pmid-38677624",
+        "pmid-42160062",
+        "pmid-34937590",
+        "pmid-33504955",
+        "pmid-31141465",
+        "pmid-29090685"
+      ]
+    },
+    {
+      "id": 37,
+      "priorSelection": 1621,
+      "expected": 6,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "231a80e901a37578",
+      "retrieved": [
+        "pmid-39295112",
+        "pmid-30279666",
+        "pmid-28694775",
+        "pmid-38671329",
+        "pmid-36819725",
+        "pmid-30944474"
+      ]
+    },
+    {
+      "id": 38,
+      "priorSelection": 1621,
+      "expected": 84,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "060313321e41f529",
+      "retrieved": [
+        "pmid-30153598",
+        "pmid-30322824",
+        "pmid-30388595",
+        "pmid-30205379",
+        "pmid-22516310",
+        "pmid-40630018"
+      ]
+    },
+    {
+      "id": 39,
+      "priorSelection": 1621,
+      "expected": 56,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "ab8fa923a953caa2",
+      "retrieved": [
+        "pmid-42518933",
+        "pmid-38227442",
+        "pmid-27002445",
+        "youth-pmid-42389090",
+        "pmid-37882058",
+        "pmid-25907157"
+      ]
+    },
+    {
+      "id": 40,
+      "priorSelection": 1621,
+      "expected": 37,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "fcead5e7533de8b5",
+      "retrieved": [
+        "youth-pmid-40504611",
+        "youth-pmid-40033658",
+        "youth-pmid-36373473",
+        "youth-pmid-39150513",
+        "youth-pmid-37147732",
+        "youth-pmid-36596239"
+      ]
+    },
+    {
+      "id": 41,
+      "priorSelection": 1621,
+      "expected": 58,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "de36565101c589e3",
+      "retrieved": [
+        "pmid-30414050",
+        "pmid-29949770",
+        "pmid-30801661",
+        "hsi-2bdd395b380845",
+        "pmid-32313029",
+        "pmid-31195163"
+      ]
+    },
+    {
+      "id": 42,
+      "priorSelection": 1621,
+      "expected": 84,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "060313321e41f529",
+      "retrieved": [
+        "pmid-41222549",
+        "youth-pmid-36995752",
+        "pmid-36058418",
+        "pmid-38461957",
+        "pmid-42160062",
+        "pmid-38677624"
+      ]
+    },
+    {
+      "id": 43,
+      "priorSelection": 1621,
+      "expected": 170,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "6c9356b5939be4d9",
+      "retrieved": [
+        "dv-children-21199975",
+        "dv-adult-therapy-32993831",
+        "dv-adult-therapy-34143803",
+        "dv-adult-therapy-34584851",
+        "dv-adult-therapy-23598181",
+        "pmid-21035949"
+      ]
+    },
+    {
+      "id": 44,
+      "priorSelection": 653,
+      "expected": 505,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "24f3eb909c228e35",
+      "retrieved": [
+        "youth-pmid-38090786",
+        "pmid-36618821",
+        "youth-pmid-32572961",
+        "pmid-24485481",
+        "pmid-22820409",
+        "youth-pmid-41806311"
+      ]
+    },
+    {
+      "id": 45,
+      "priorSelection": 1621,
+      "expected": 1419,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "627b3c8893704fa5",
+      "retrieved": [
+        "pmid-38319068",
+        "pmid-39680432",
+        "pmid-37560036",
+        "pmid-29900257",
+        "pmid-41534731",
+        "pmid-39088370"
+      ]
+    },
+    {
+      "id": 46,
+      "priorSelection": 1621,
+      "expected": 202,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "0c33b671ce350ccb",
+      "retrieved": [
+        "youth-pmid-32527236",
+        "youth-pmid-25537785",
+        "youth-pmid-41262946",
+        "youth-pmid-38362237",
+        "youth-pmid-37390108",
+        "youth-pmid-36373473"
+      ]
+    },
+    {
+      "id": 47,
+      "priorSelection": 1621,
+      "expected": 0,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "4f53cda18c2baa0c",
+      "retrieved": []
+    },
+    {
+      "id": 48,
+      "priorSelection": 190,
+      "expected": 190,
+      "priorOrderAndSelectionMatch": false,
+      "graphMatchesReader": true,
+      "orderedDigest": "45ee3e7559e60e06",
+      "retrieved": [
+        "pmid-36351891",
+        "pmid-11121117",
+        "pmid-38677624",
+        "pmid-33719920",
+        "pmid-31513981",
+        "pmid-24888477"
+      ]
+    },
+    {
+      "id": 49,
+      "priorSelection": 1,
+      "expected": 1,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "fc00d8700d6f4c68",
+      "retrieved": [
+        "hsi-33a52b5cee68bb"
+      ]
+    },
+    {
+      "id": 50,
+      "priorSelection": 16,
+      "expected": 16,
+      "priorOrderAndSelectionMatch": true,
+      "graphMatchesReader": true,
+      "orderedDigest": "770227184302c4b8",
+      "retrieved": [
+        "pmid-39295112",
+        "pmid-30279666",
+        "pmid-38671329",
+        "pmid-36819725",
+        "hsi-10ecf2c046f745",
+        "pmid-30944474"
+      ]
+    }
+  ]
+}
