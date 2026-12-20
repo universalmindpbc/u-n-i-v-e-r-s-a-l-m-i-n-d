@@ -1,0 +1,367 @@
+{
+  "method": "Production Chromium with audio muted and playback blocked. New unsigned contexts at desktop and mobile viewport sizes. Answers are observed samples.",
+  "checks": [
+    {
+      "name": "Frontiers",
+      "width": 390,
+      "url": "https://universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Afrontiers",
+      "question": "How many distinct papers are in my selection, and how many of these are in Frontiers in Psychology? Give a short answer and cite one matching paper.",
+      "answer": "Your selection contains **80 distinct papers**, of which **29** are in *Frontiers in Psychology*.\n\nExample: Denninger et al. (2025), a randomized controlled trial comparing meditation, yoga, and stress education [S1].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Psychological assessments, allostatic load and gene expression analyses in a randomized controlled trial comparing meditation, yoga, and stress education",
+          "href": "https://doi.org/10.3389/fpsyg.2025.1653242"
+        }
+      ],
+      "records": [
+        "pmid-41020112"
+      ],
+      "result": "pass",
+      "rendered": true
+    },
+    {
+      "name": "Recent Nature Portfolio",
+      "width": 1440,
+      "url": "https://universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Anature&period=recent",
+      "question": "How many distinct records are in my recent Nature Portfolio selection? Give one example with its year and cite the paper.",
+      "answer": "Your recent Nature Portfolio selection (2022–2026) contains **51 distinct publication records**.\n\n**Example:** Hwang et al. (2025). “Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD.” *Nature* [S1].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD",
+          "href": "https://doi.org/10.1038/s41586-025-09083-y"
+        }
+      ],
+      "records": [
+        "pmid-40533550"
+      ],
+      "result": "pass",
+      "rendered": true
+    },
+    {
+      "name": "review-research",
+      "width": 1440,
+      "url": "https://universalmind.tv/informatics/research/",
+      "question": "Compare Bernardi’s study of prayer and mantra recitation with Vickhoff’s study of group singing. What did each measure, and what remains unproven about passive listening? Cite both papers in under 110 words.",
+      "answer": "**Bernardi et al. (BMJ, 2001)** measured breathing, cardiovascular rhythms and baroreflex sensitivity in 23 adults. Rosary and mantra recitation slowed breathing to approximately six breaths per minute, synchronized cardiovascular rhythms and increased baroreflex sensitivity [S1].\n\n**[Vickhoff et al. (Frontiers in Psychology, 2013)](https://doi.org/10.3389/fpsyg.2013.00334)** measured heart-rate variability during group singing and respiration in a smaller case study. Shared musical phrasing synchronized breathing and heart-rate fluctuations across singers. The paper was not independently retrieved here.\n\n**What remains unproven:** Neither study established that passive listening, without active vocalization or coordinated breathing, reproduces these autonomic effects.",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/"
+        }
+      ],
+      "records": [
+        "pmid-11751348"
+      ],
+      "result": "partial",
+      "rendered": true,
+      "elapsedMs": 60814
+    },
+    {
+      "name": "paired-research",
+      "width": 1440,
+      "url": "https://universalmind.tv/informatics/research/",
+      "question": "Please look up both papers in the library and cite each by author with a numbered source. Compare Bernardi, “Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms”, with Vickhoff, “Music structure determines heart rate variability of singers”. Did either test passive listening? Use three sentences.",
+      "answer": "Bernardi and colleagues found that reciting the rosary or yoga mantras slowed breathing to about six breaths per minute and improved cardiovascular rhythm coordination [S1]. Vickhoff and colleagues found that musical phrasing and breathing patterns shaped singers’ heart rate variability [S2]. **Neither study tested passive listening**; both involved active vocalisation and coordinated breathing [S1] [S2].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/"
+        },
+        {
+          "title": "[2] Music structure determines heart rate variability of singers",
+          "href": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00334/full"
+        }
+      ],
+      "records": [
+        "pmid-11751348",
+        "pmid-23847555"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 15321
+    },
+    {
+      "name": "review-quantum",
+      "width": 390,
+      "url": "https://universalmind.tv/informatics/?area=quantum&entry=research",
+      "question": "What did the OXTR Quantum experiment measure, and did it establish a biological effect? Cite the recorded experiment in two sentences.",
+      "answer": "The OXTR Quantum experiment measured atomic excitation in CUDA-Q simulations and on Aquila quantum hardware using eight numerical representations of each of two unchanged 256-base DNA sequences [S1]. **No biological effect was established:** the quantum experiment did not measure protein binding or changes in OXTR expression, and the separate classical binding-prediction pilot was inconclusive [S1] [S2].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] OXTR Quantum Atlas · summary",
+          "href": "https://universalmind.tv/informatics/?area=quantum&entry=research"
+        },
+        {
+          "title": "[2] OXTR Quantum Atlas · continuation",
+          "href": "https://universalmind.tv/informatics/?area=quantum&entry=research"
+        }
+      ],
+      "records": [
+        "oxtr-qrc-01",
+        "oxtr-qrc-01"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 19167
+    },
+    {
+      "name": "inline",
+      "width": 1440,
+      "url": "https://universalmind.tv/informatics/quantum/",
+      "question": "What did the OXTR Quantum experiment actually measure? What remains a hypothesis? Please cite the recorded experiment in two short sentences.",
+      "answer": "The experiment measured **atomic excitation, not protein–DNA binding**, using eight numerical representations of each of two DNA samples [S1]. Whether those quantum responses improve binding predictions near OXTR or M9 P24 geometry enhances quantum stability remains hypothetical [S1][S2].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "OXTR Quantum Atlas · summary",
+          "href": "https://universalmind.tv/informatics/?area=quantum&entry=research"
+        },
+        {
+          "title": "OXTR Quantum Atlas · continuation",
+          "href": "https://universalmind.tv/informatics/?area=quantum&entry=research"
+        }
+      ],
+      "records": [
+        "oxtr-qrc-01",
+        "oxtr-qrc-01"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 22839
+    },
+    {
+      "name": "study",
+      "width": 390,
+      "url": "https://universalmind.tv/informatics/?area=quantum&entry=research",
+      "question": "How many publications are tagged OXTR in Informatics? Compare M9 and M18 on Pisano period, native chevrons and the unicursal hexagram. Does our recorded quantum experiment establish a biological effect? Cite the index, Atlas and experiment. Answer in under 150 words.",
+      "answer": "**Informatics:** 71 publications are tagged OXTR out of 1,621 indexed publications [S1]. A tag does not establish measured gene expression.\n\n**Mathematical Atlas:** Both M9 and M18 share a Fibonacci Pisano period of **24** [S2].\n\n- **M9:** 1 native chevron and 1 unicursal hexagram [S3].\n- **M18:** 1 native chevron and 0 unicursal hexagrams [S4].\n\n**Quantum experiment: No biological effect has been established.** The experiment used eight numerical representations of each of two unchanged DNA samples. It demonstrated that input preparation changes atomic excitation, not that proteins bind DNA differently. Quantum prediction of OXTR binding remains untested, and the separate classical prediction pilot was inconclusive [S5].\n\nThe proposed connection between mathematical geometry and OXTR biology remains a hypothesis.",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Universal Informatics · publication index",
+          "href": "https://universalmind.tv/informatics/exports/research/index.json"
+        },
+        {
+          "title": "[2] Universal Informatics · Fibonacci Pisano periods",
+          "href": "https://universalmind.tv/informatics/pilot-v1/m1-m1001.json"
+        },
+        {
+          "title": "[3] Fibonacci M9 · native geometry",
+          "href": "https://universalmind.tv/informatics/pilot-v1/m9.json"
+        },
+        {
+          "title": "[4] Fibonacci M18 · native geometry",
+          "href": "https://universalmind.tv/informatics/pilot-v1/m18.json"
+        },
+        {
+          "title": "[5] OXTR Quantum Atlas · summary",
+          "href": "https://universalmind.tv/informatics/?area=quantum&entry=research"
+        }
+      ],
+      "records": [
+        "publication-index-743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+        "atlas-period-24-all-0",
+        "fibonacci-m9-p24",
+        "fibonacci-m18-p24",
+        "oxtr-qrc-01"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 18843
+    },
+    {
+      "name": "chat",
+      "width": 1440,
+      "url": "https://universalmind.tv/informatics/?area=quantum&entry=research",
+      "question": "Using the I AM JSON Music Tensor Kernel, count all catalogue items by media type and give the approved total. How many Sound publications are indexed for both music and anxiety? Does the Music Atlas phrase rotation match M9 Beta, and does that prove any listener benefit? Cite the catalogue index and Atlas in under 160 words.",
+      "answer": "**I AM JSON Music Tensor Kernel — catalogue index** [S1]\n\n- Music videos: 25 indexed, 2 approved\n- DJ sets: 30 indexed, 30 approved\n- Radio stations: 13 indexed, 13 approved\n- **Total: 68 indexed, 45 approved**\n\n**Sound research:** 18 publications are indexed for both music and anxiety. These are topic matches, not evaluations of catalogue items. [S1]\n\n**Music Atlas:** Yes, the published phrase rotation exactly matches M9 Beta:\n\n**4 → 8 → 7 → 5 → 1 → 2** [S2] [S3]\n\n**Does this prove listener benefit? No.** The match is mathematical, not evidence of a track-level audio match, anxiety reduction or biological benefit. Catalogue approval is an editorial status, not a measured listener outcome. [S1] [S2] [S4]",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Universal Mind · Music Tensor Kernel",
+          "href": "https://informatics-universal-one.universalmind.workers.dev/api/v1/inventory"
+        },
+        {
+          "title": "[2] Universal Informatics · Music Atlas",
+          "href": "https://universalmind.tv/informatics/music-atlas/music-atlas.json"
+        },
+        {
+          "title": "[3] Fibonacci M9P24",
+          "href": "https://universalmind.tv/informatics/?record=fibonacci-m9-p24&area=geometry"
+        },
+        {
+          "title": "[4] Fibonacci M9P24",
+          "href": "https://universalmind.tv/informatics/?record=fibonacci-m9-p24&area=geometry"
+        }
+      ],
+      "records": [
+        "music-tensor-9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+        "music-atlas-2026-11-01-page-narrative-3",
+        "fibonacci-m9-p24",
+        "fibonacci-m9-p24"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 17869
+    },
+    {
+      "name": "chat-hrv",
+      "width": 390,
+      "url": "https://universalmind.tv/informatics/?area=quantum&entry=research",
+      "question": "Using the I AM JSON Music Tensor Kernel, count all catalogue items by media type and give the approved total. How many Sound publications mention both music and HRV? Does the Music Atlas phrase rotation match M9 Beta, and does that prove any listener benefit? Cite the catalogue index and Atlas in under 160 words.",
+      "answer": "The **I AM JSON Music Tensor Kernel** contains **68 indexed catalogue items**, of which **45 are approved** [S1].\n\n| Media type | Indexed | Approved |\n|---|---:|---:|\n| Music videos | 25 | 2 |\n| DJ sets | 30 | 30 |\n| Radio stations | 13 | 13 |\n| **Total** | **68** | **45** |\n\n**Sound research:** 7 publications mention both music and heart rate variability (HRV). These are research-topic matches, not tests of catalogue items [S1].\n\n**Music Atlas:** Yes, the published phrase rotation exactly matches M9 Beta:\n\n**4 → 8 → 7 → 5 → 1 → 2** [S2] [S3].\n\n**Does this prove listener benefit? No.** The correspondence is mathematical, not evidence of track-level audio alignment, physiological effects or clinical benefit. Catalogue approval is an editorial status, not a measured listener outcome [S1] [S2] [S4].",
+      "model": "gpt-6.3-astra",
+      "provider": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "sources": [
+        {
+          "title": "[1] Universal Mind · Music Tensor Kernel",
+          "href": "https://informatics-universal-one.universalmind.workers.dev/api/v1/inventory"
+        },
+        {
+          "title": "[2] Universal Informatics · Music Atlas",
+          "href": "https://universalmind.tv/informatics/music-atlas/music-atlas.json"
+        },
+        {
+          "title": "[3] Fibonacci M9P24",
+          "href": "https://universalmind.tv/informatics/?record=fibonacci-m9-p24&area=geometry"
+        },
+        {
+          "title": "[4] Fibonacci M9P24",
+          "href": "https://universalmind.tv/informatics/?record=fibonacci-m9-p24&area=geometry"
+        }
+      ],
+      "records": [
+        "music-tensor-9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+        "music-atlas-2026-11-01-page-narrative-3",
+        "fibonacci-m9-p24",
+        "fibonacci-m9-p24"
+      ],
+      "result": "pass",
+      "rendered": true,
+      "elapsedMs": 21380
+    }
+  ],
+  "sourceDestinations": [
+    {
+      "url": "https://doi.org/10.1038/s41586-025-09083-y",
+      "status": 200,
+      "destination": "https://www.nature.com/articles/s41586-025-09083-y",
+      "title": "Single-cell transcriptomic and chromatin dynamics of the human brain in PTSD | Nature"
+    },
+    {
+      "url": "https://doi.org/10.3389/fpsyg.2025.1653242",
+      "status": 200,
+      "destination": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1653242/full",
+      "title": "Frontiers | Psychological assessments, allostatic load and gene expression analyses in a randomized controlled trial comparing meditation, yoga, and stress education"
+    },
+    {
+      "url": "https://informatics-universal-one.universalmind.workers.dev/api/v1/inventory",
+      "status": 200,
+      "destination": "https://informatics-universal-one.universalmind.workers.dev/api/v1/inventory",
+      "validJSON": true
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+      "status": 200,
+      "destination": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+      "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study - PMC"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/?area=quantum&entry=research",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/quantum/",
+      "title": "Quantum Atlas · Universal Informatics"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/?record=fibonacci-m9-p24&area=geometry",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/geometry/",
+      "title": "Geometry Atlas · Universal Informatics"
+    },
+    {
+      "url": "https://universalmind.tv/informatics/exports/research/index.json",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/exports/research/index.json",
+      "validJSON": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.json",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/music-atlas/music-atlas.json",
+      "validJSON": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/pilot-v1/m1-m1001.json",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/pilot-v1/m1-m1001.json",
+      "validJSON": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/pilot-v1/m18.json",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/pilot-v1/m18.json",
+      "validJSON": true
+    },
+    {
+      "url": "https://universalmind.tv/informatics/pilot-v1/m9.json",
+      "status": 200,
+      "destination": "https://universalmind.tv/informatics/pilot-v1/m9.json",
+      "validJSON": true
+    },
+    {
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00334/full",
+      "status": 200,
+      "destination": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00334/full",
+      "title": "Frontiers | Music structure determines heart rate variability of singers"
+    }
+  ]
+}

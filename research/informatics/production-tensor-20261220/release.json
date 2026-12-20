@@ -1,0 +1,327 @@
+{
+  "approvedStagingCommit": "a773b9724beefb3b56589d740ceec528f9ab6ff6",
+  "siteSourceCommit": "af755e12b16fd85a375652ff6d512acbdabaa531",
+  "priorProductionCommit": "27aa129596255a7228d8966a273033850ba1f983",
+  "serviceVersion": "38e5262b-95ac-4b76-a0cd-e4555735e5b9",
+  "priorServiceVersion": "8c0b0bfd-9030-4593-a17e-692a9c3a02d5",
+  "verified": "2026-12-20T17:19:06+11:00",
+  "panthur": {
+    "manifestSHA256": "d593dd24632b2b4933b4995a89fe66a9bfa112267b8e5b127d7888b9220b223d",
+    "changed": [
+      "informatics/connect.html",
+      "informatics/connect.js"
+    ],
+    "trackedAssetsChecked": 21307,
+    "preflight": {
+      "discoveryPages": 2685,
+      "localLinks": 36632,
+      "exportSources": 1218
+    },
+    "previousScriptSHA256": "1227ae3472159a4ab32abede300b99b4f3cdbf5573373e62a6a76aa9979d5eca",
+    "cache": "A production preflight requested the new script URL before upload. The Sydney cache initially served the earlier script. The ordinary versioned URL and both browser viewports later matched staging."
+  },
+  "connect": {
+    "url": "https://universalmind.tv/informatics/connect/",
+    "mute": true,
+    "errors": [],
+    "checks": [
+      {
+        "width": 390,
+        "calls": [
+          [
+            "initialize",
+            200
+          ],
+          [
+            "tools/list",
+            200
+          ],
+          [
+            "get_inventory",
+            200
+          ],
+          [
+            "graph_search",
+            200
+          ],
+          [
+            "graph_atlas",
+            200
+          ]
+        ],
+        "result": "Research graph verified across 1,621 publications. MCP offers 15 read-only tools and 1,001 Atlas records. Complete account setup in your chosen AI.",
+        "search": "19 matching publications · first 8 shown",
+        "source": "pmid-42615937",
+        "layout": {
+          "width": 390,
+          "scroll": 390
+        }
+      },
+      {
+        "width": 1440,
+        "calls": [
+          [
+            "initialize",
+            200
+          ],
+          [
+            "tools/list",
+            200
+          ],
+          [
+            "get_inventory",
+            200
+          ],
+          [
+            "graph_search",
+            200
+          ],
+          [
+            "graph_atlas",
+            200
+          ]
+        ],
+        "result": "Research graph verified across 1,621 publications. MCP offers 15 read-only tools and 1,001 Atlas records. Complete account setup in your chosen AI.",
+        "search": "19 matching publications · first 8 shown",
+        "source": "pmid-42615937",
+        "layout": {
+          "width": 1440,
+          "scroll": 1440
+        }
+      }
+    ],
+    "assets": {
+      "connect.html": {
+        "url": "https://universalmind.tv/informatics/connect.html?embedded=1",
+        "sha256": "a83c1d69861634c608dab58aca6e0936d8045a9c3f7a096b8945b5c995faabd3"
+      },
+      "connect.js": {
+        "url": "https://universalmind.tv/informatics/connect.js?v=graph-atlas-6",
+        "sha256": "5f8681e3257e4c1ffd53e354c416cb018eafaf93574e45cd3fd3e69f3a0f0084"
+      }
+    },
+    "passed": true
+  },
+  "research": {
+    "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+    "publications": 1621,
+    "readerSelectionTests": 50,
+    "readerFilterOptions": {
+      "topic": 152,
+      "journal": 651,
+      "category": 4,
+      "physiology": 4,
+      "target": 75,
+      "condition": 17,
+      "community": 6,
+      "age": 6,
+      "kind": 6,
+      "period": 2,
+      "trust": 3,
+      "jadad": 8
+    },
+    "readerScope": "Count and first page of publication IDs checked for each selection."
+  },
+  "mcp": {
+    "count": 50,
+    "tools": [
+      "get_research_chapter",
+      "get_quantum_study",
+      "search",
+      "fetch",
+      "get_inventory",
+      "search_publications",
+      "graph_vocabulary",
+      "graph_search",
+      "graph_atlas",
+      "graph_patterns",
+      "graph_publication",
+      "get_publication",
+      "get_passages",
+      "list_atlas_records",
+      "get_atlas_record"
+    ],
+    "requests": 247,
+    "citations": 279,
+    "scope": "Production retrieval, ordered records, identifiers and citation metadata compared with the staged reference. No generated answers in this suite."
+  },
+  "geometry": {
+    "url": "https://informatics-universal-one.universalmind.workers.dev/mcp",
+    "geometry": "e8-m9-p24-2026-11-10-v5",
+    "records": 1001,
+    "periodsMatched": 1001,
+    "sourceHashesMatched": 1001,
+    "samples": [
+      {
+        "modulus": 1,
+        "pisano_period": 1
+      },
+      {
+        "modulus": 9,
+        "pisano_period": 24
+      },
+      {
+        "modulus": 1001,
+        "pisano_period": 560
+      }
+    ]
+  },
+  "music": {
+    "passed": true,
+    "environment": "production",
+    "sourceHashes": [
+      "bb88766861c487edbfd5aa14dc3f34067af5dbc4467a3c322a15d0cfca09ea9d",
+      "f6438e261b45af54d6e19efc6705ce6f57543453f094c2d7542244873b7da07a"
+    ],
+    "version": "9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+    "indexed": 68,
+    "byMedium": {
+      "musicVideo": 25,
+      "djSet": 30,
+      "radioStation": 13
+    },
+    "approved": 45,
+    "approvedByMedium": {
+      "musicVideo": 2,
+      "djSet": 30,
+      "radioStation": 13
+    },
+    "scoreDimensions": 37,
+    "observedScores": 1350,
+    "sharedTopicRecords": 132,
+    "relatedResearch": [
+      {
+        "name": "music",
+        "relationship": "research_topic_only",
+        "collection": "sound",
+        "filters": {
+          "intervention": [
+            "music"
+          ]
+        },
+        "total": 132,
+        "examples": [
+          "pmid-25806429",
+          "pmid-23435350"
+        ]
+      },
+      {
+        "name": "musicAndHrv",
+        "relationship": "research_topic_only",
+        "collection": "sound",
+        "filters": {
+          "intervention": [
+            "music"
+          ],
+          "measurement": [
+            "hrv"
+          ]
+        },
+        "total": 7,
+        "examples": [
+          "pmid-24883104",
+          "pmid-23847555"
+        ]
+      },
+      {
+        "name": "musicAndAnxiety",
+        "relationship": "research_topic_only",
+        "collection": "sound",
+        "filters": {
+          "intervention": [
+            "music"
+          ],
+          "condition": [
+            "anxiety"
+          ]
+        },
+        "total": 18,
+        "examples": [
+          "youth-pmid-40109696",
+          "youth-pmid-41662046"
+        ]
+      }
+    ],
+    "geometry": {
+      "version": "2026-11-01-page-narrative-3",
+      "models": [
+        "sequence",
+        "melody",
+        "scale",
+        "chromatic",
+        "fifths",
+        "tuning"
+      ],
+      "relationship": "published_phrase_model_matches_m9",
+      "atlasId": "fibonacci-m9-p24",
+      "modulus": 9,
+      "period": 24,
+      "phraseRotation": [
+        4,
+        8,
+        7,
+        5,
+        1,
+        2
+      ],
+      "interpretation": "The six Music Atlas models describe mathematical structures. No audio analysis or track-level match is implied."
+    },
+    "anonymousMemory": 401,
+    "remoteCalls": 12
+  },
+  "iamGuide": {
+    "input": "Text over the live Realtime channel with a silent synthetic track and muted Chromium",
+    "calls": [
+      [
+        "/realtime-client-secret",
+        200
+      ],
+      [
+        "/v1/realtime/calls",
+        201
+      ],
+      [
+        "/iam-question",
+        200
+      ]
+    ],
+    "model": "gpt-6.3-astra",
+    "http": 200,
+    "answer": "The I AM Music Tensor Kernel indexes 68 items: 25 music videos, 30 DJ sets and 13 radio stations. Of those, 45 are approved: 2 music videos, all 30 DJ sets and all 13 radio stations. No, these labels are editorial catalogue assessments, not measurements of listener outcomes or evidence of biological or geometric effects.",
+    "passed": true
+  },
+  "browser": {
+    "researchAnswers": 4,
+    "quantumAnswers": 5,
+    "rendered": 9,
+    "fullPass": 8,
+    "partial": 1,
+    "uniqueCitationURLs": 12,
+    "allLinkedDestinationsHTTP200": true,
+    "menuRoundTripWidths": [
+      390,
+      1440
+    ],
+    "directQuantumURL": "https://universalmind.tv/informatics/quantum/",
+    "limitations": [
+      "One comparison by author and topic took about 61 seconds and displayed only one linked source. The second DOI appeared as raw text. The title-specific prompt produced two verified links.",
+      "Single asterisks remained visible around some journal names. Multiple sections can link to the same Quantum or geometry page.",
+      "Browser checks covered text conversations in Chromium. No physical phone, microphone or active study."
+    ]
+  },
+  "planning": {
+    "passed": true,
+    "scope": "Offline route with synthetic access, embeddings and database responses. Real publication and geometry index, real runner excerpt function. No study or hardware request."
+  },
+  "evidenceSHA256": {
+    "README.md": "af1f4825336d501257a98c63bf113479366d1bde7c2b8833f842895bf1c05dec",
+    "browser.json": "f14be9a357c72bf606a5603c5aa811181837b9d601d29b567e7624a54a4a0972",
+    "frontiers.png": "0017625158414671bab983b8a599d3a3b7b3397839c0609ed795ad83f0018df8",
+    "mcp.json": "eceffc8d83182c5bbeb1a0795d271d6bcf56fbab42fdae7dcff2d1f0185b27bd",
+    "nature.png": "998be2363653542305a78a392e5de58f622033f8ff66908500e7abe7feab6a29",
+    "quantum-inline.png": "d948a0388ce78d27562e53e6571dadb38034917eab1fd047467ea1947237ebad",
+    "quantum-mobile.png": "a64acc490c3e3c2a9adc3c32e69432cc7692c1bca61cc48c7c079448fc333240",
+    "research-comparison.png": "e63c75bb5709b548197a69d25ccf3949bf8dc87a3512218d215b913c8e81b2af",
+    "research-partial.png": "33a9712b449232ab847f1ed206897019e9ce737c8e00bffcce38fa9c8942ac9b"
+  }
+}
