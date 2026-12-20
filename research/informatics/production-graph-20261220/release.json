@@ -1,0 +1,136 @@
+{
+  "approvedStagingCommit": "f8134accc4be50df8ddf8d1a029df61d795a24c2",
+  "siteSourceCommit": "634245f35dec6ada2dbf5fcafa3403a489302639",
+  "priorProductionCommit": "f1d75c2b015df54cd1fbec4570d81994e2f6f15b",
+  "serviceVersion": "8c0b0bfd-9030-4593-a17e-692a9c3a02d5",
+  "verified": "2026-12-20T14:05:21+11:00",
+  "panthur": {
+    "informatics": 471,
+    "invest": 6,
+    "httpPassed": 477,
+    "manifestSHA256": "351e4246d20a737921088cf7bf6bcfdd164488e29ad1b1d2938ad9a2dd01406a",
+    "rendered": {
+      "invest/matrix/index.php": "Unauthenticated invitation response, versioned styles and no unlocked scripts",
+      "informatics/library.html": "Embedded reader body matched local PHP rendering"
+    }
+  },
+  "research": {
+    "readerGraph": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+    "publications": 1621,
+    "filters": [
+      "topic",
+      "journal",
+      "category",
+      "physiology",
+      "target",
+      "condition",
+      "community",
+      "age",
+      "kind",
+      "period",
+      "trust",
+      "jadad"
+    ],
+    "allTimeNaturePortfolio": 137,
+    "selectionTests": 50,
+    "comparison": "Live reader count and first page of record IDs against the graph. Two new end-to-end model answers, separate from the earlier answer audit.",
+    "answers": [
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Afrontiers",
+        "width": 390,
+        "count": "80 papers",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "text": "Your selection contains **80 distinct papers**, of which **29** are published in *Frontiers in Psychology*.\n\nExample: Denninger et al. (2025), a randomized controlled trial comparing meditation, yoga, and stress education [S1].",
+        "sourceIds": [
+          "pmid-41020112"
+        ],
+        "rendered": true
+      },
+      {
+        "url": "https://universalmind.tv/informatics/research/?collection=all&view=search&journal=family%3Anature&period=recent",
+        "width": 1440,
+        "count": "51 papers",
+        "model": "gpt-6.3-astra",
+        "provider": [
+          "completed",
+          "completed",
+          "completed"
+        ],
+        "text": "Your recent Nature Portfolio selection contains **51 distinct publication records**, counting each record only once across overlapping collections.\n\n**Example:** Ensink JBM et al. (2024). “Distinct saliva DNA methylation profiles in relation to treatment outcome in youth with posttraumatic stress disorder.” *Translational Psychiatry*. [S1]",
+        "sourceIds": [
+          "pmid-39060246"
+        ],
+        "rendered": true
+      }
+    ]
+  },
+  "iam": {
+    "url": "https://universalmind.tv/vogue/iam/index.html",
+    "method": "Text supplied over the production Realtime channel with a silent synthetic audio track",
+    "audio": "Muted. No physical microphone or subjective voice check.",
+    "calls": [
+      [
+        "/realtime-client-secret",
+        200
+      ],
+      [
+        "/v1/realtime/calls",
+        201
+      ],
+      [
+        "/iam-question",
+        200
+      ],
+      [
+        "/iam-question",
+        200
+      ]
+    ],
+    "initialFinding": "The first model response rephrased the Nature question despite retrieving 51 records. A retry returned 51. The first retry sampled captions too early. A new session waited for completed turns and passed both caption checks. Intermittent repetition remains possible.",
+    "verifiedTurns": [
+      {
+        "question": "How many recent Nature Portfolio papers from 2022 to 2026 are in Universal Informatics? Does that count establish that Vogue I Am works?",
+        "model": "gpt-6.3-astra",
+        "rendered": true,
+        "checks": [
+          "51 papers in 2022-2026",
+          "Count does not establish effectiveness"
+        ]
+      },
+      {
+        "question": "Is the camera video saved, and what happens to the heart rate measurement when I request a recommendation?",
+        "model": "gpt-6.3-astra",
+        "rendered": true,
+        "checks": [
+          "On-device camera video",
+          "60-second single-use measurement"
+        ]
+      }
+    ]
+  },
+  "investor": {
+    "url": "https://invest.universalmind.tv/",
+    "entry": "https://invest.universalmind.tv/matrix/",
+    "checks": {
+      "mute": true,
+      "signedOut": 403,
+      "fixture": "Production JS inside the portal iframe with three synthetic artists and one organisation",
+      "localOnly": true,
+      "profile": true,
+      "filters": true,
+      "exportRefused": true,
+      "model": "gpt-6.3-astra",
+      "noPatternHistory": true,
+      "publicReplyRendered": true,
+      "mobile": true,
+      "crmWrites": 0
+    },
+    "publicAnswerCheck": "Explained Universal Mind and denied private roster access. No local history in the public request.",
+    "scope": "Real public service and signed-out gate. Isolated fixture for the private views, without owner sign-in. With the Matrix workspace open, a question containing the word Matrix routes locally."
+  }
+}

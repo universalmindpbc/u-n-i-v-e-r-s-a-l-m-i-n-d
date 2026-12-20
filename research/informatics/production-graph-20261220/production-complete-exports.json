@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "dataset_version": "88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0",
+  "parts": [
+    {
+      "file": "part-4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68.bin",
+      "bytes": 50331648,
+      "sha256": "4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68"
+    },
+    {
+      "file": "part-22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc.bin",
+      "bytes": 31535815,
+      "sha256": "22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc"
+    },
+    {
+      "file": "part-f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3.bin",
+      "bytes": 50331648,
+      "sha256": "f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3"
+    },
+    {
+      "file": "part-bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111.bin",
+      "bytes": 50331648,
+      "sha256": "bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111"
+    },
+    {
+      "file": "part-febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b.bin",
+      "bytes": 50331648,
+      "sha256": "febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b"
+    },
+    {
+      "file": "part-4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f.bin",
+      "bytes": 1183779,
+      "sha256": "4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f"
+    }
+  ],
+  "total_bytes_verified": 234046186,
+  "sources": 1218
+}
