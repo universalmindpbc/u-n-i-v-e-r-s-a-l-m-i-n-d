@@ -34,6 +34,7 @@
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
+    let fx;
     let token="",busy=false,terms=[],links=[],reviews=[],evidence=null;
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
@@ -42,7 +43,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
+      fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const artistEvidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -59,7 +60,7 @@
         const sourced=new Set(sources.map(c=>c.email.toLowerCase()));
         const addresses=(a?.addresses||[]).filter(([address])=>!sourced.has(address.toLowerCase()));
         const team=a?.roles||[], contact=team[0]||sources[0]?.name||addresses[0]?.[0]||"To confirm";
-        const r={key,raw,brief:briefs[key]||{},fit:d?.alignment||"Review alignment",intel,sources,checked:research.checked,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
+        const r={key,raw,networkItem:d,brief:briefs[key]||{},fit:d?.alignment||"Review alignment",intel,sources,checked:research.checked,brand:d?.brand,group:d?labels.indexOf(d.category):4,role:a?"Artist":d.category,
           name:safe(raw),sector:sectors[d?.sector||"music"],org:safe(d?.name||raw),artist:!!a,addresses:addresses.map(([email,role,stop])=>[email,role,stop||suppressed.has(email.toLowerCase()),addrKeys.get(email.toLowerCase())]),team,stop:!!a?.stop,
           contact:safe(contact.replace(/^(Live|Management) · /,"")),who:a?"Re-Model":"Universal Mind",
           route:safe(d?.route||"Participation to explore"),alignment:safe(d?.alignment||"Music & culture"),
@@ -141,7 +142,7 @@
         '<div class="proTitle">'+mark(i,56)+'<div><h2 class="sectionTitle">'+r.name+'</h2><p class="lede">'+r.alignment+'</p></div></div>';
       const context=state.focus===1?"Performance fees are separate from research funding.":state.focus===2?"Investment interest is unconfirmed.":"Proposed study and PhD · Interest unconfirmed.";
       const jumps='<nav class="profileJumps" aria-label="Profile sections"><a href="#profile-finance">Financial intelligence ↓</a><a href="#profile-contacts">Contacts ↓</a></nav>';
-      return intro+jumps+'<div class="profileBrief"><p>'+safe(r.brief.why||r.fit)+' '+source(r.brief.url,"Evidence")+'</p><p class="opStep">'+safe(step(r))+'</p><div class="trail">'+button("map-"+i,"Explore introductions "+icon("next"),"actionLink")+(eligible(r)?button("use-"+i,"Use suggested action","actionLink"):"")+'</div></div>'+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
+      return intro+jumps+'<div class="profileBrief"><p>'+safe(r.brief.why||r.fit)+' '+source(r.brief.url,"Evidence")+'</p><p class="opStep">'+safe(step(r))+'</p><div class="trail">'+button("screen-1","Open network "+icon("next"),"actionLink")+(eligible(r)?button("use-"+i,"Use suggested action","actionLink"):"")+'</div>'+introductions()+'</div>'+segment+'<div class="detailGrid"><div><section class="infoBlock"><h3 class="kicker">Funding opportunity</h3><h2 class="minor">'+(r.artist?roles[state.focus]:r.route)+'</h2>'+
         '<p class="lede">'+context+'</p>'+(state.focus!==1?
         '<form class="editor"><label>Stage<select name="stage">'+options(stages,stages[r.stage])+'</select></label><label>Lead<select name="owner">'+options(names,r.owner)+'</select></label>'+
         '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label>'+extraFields(r)+'<label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
@@ -156,9 +157,25 @@
     const soon=r=>r.date&&!r.done?r.date:"9999";
     const step=r=>!eligible(r)?"Review the contact restriction.":r.action&&!r.done?r.action:r.done?"Review the outcome and set the next action.":r.brief.step||"Check the current remit and confirm a suitable introduction.";
     const indexOf=r=>roster.indexOf(r);
-    const bookValue=r=>r.intel.fee?.[0]||0;
+    const bookValue=r=>r.artist&&r.intel.fee?.length===2&&r.intel.fee.every(n=>Number.isFinite(n)&&n>0)
+      ?(r.intel.fee[0]+r.intel.fee[1])/2:0;
+    // Match Re-Model's 35 touring weeks, three shows a week, 20–25% major, others at 10%.
+    const grossRange=r=>{
+      if(!bookValue(r))return null;
+      if(r.shows>0)return r.intel.fee.map(n=>n*r.shows);
+      return [.2,.25].map(p=>Math.round(35*3*bookValue(r)*(p+(1-p)*.1)));
+    };
+    const ranked=(r,by)=>{
+      const range=by==="annual"?grossRange(r):r.intel.fee;
+      const rate=fx?.[r.intel.currency||"USD"];
+      return bookValue(r)&&rate&&range?rate*(range[0]+range[1])/2:-1;
+    };
+    function financialHint(){
+      const annual=state.sort==="annual";
+      return '<p class="lede fine">Highest first by USD midpoint · ECB '+safe(fx.date)+'. Original currencies shown. '+
+        (annual?'Gross bookings before costs. Saved show counts take priority. <details class="fine"><summary>How touring scenarios work</summary>Re-Model models 105 dates over 35 weeks, with 20–25% at the midpoint fee and other dates at 10% of it. Set shows per year in a profile to use its full fee range for that many shows. These are scenarios, not verified income.</details>':'Estimates are per show.')+'</p>';
+    }
     const earn=r=>(r.intel.facts||[]).find(f=>f.label==="Historical earnings")?.value;
-    const annual=r=>bookValue(r)*r.shows;
     const orderings={"priority":"Funding priority","amount":"Proposed USD","committed":"Committed USD","relationship":"Relationship","due":"Next due","fee":"Estimated fee","annual":"Annual gross estimate","earn":"Historical earnings","name":"Name A–Z"};
     function compare(a,b,by="priority"){
       const name=a.raw.localeCompare(b.raw);
@@ -167,8 +184,7 @@
       if(by==="relationship")return links.indexOf(b.relationship)-links.indexOf(a.relationship)||name;
       if(by==="earn")return (parseFloat(earn(b)?.replace(/^US\$/,""))||0)-(parseFloat(earn(a)?.replace(/^US\$/,""))||0)||name;
       if(by==="annual"||by==="fee"){
-        const fn=by==="annual"?annual:bookValue;
-        return Number(!!fn(b))-Number(!!fn(a))||((a.intel.currency||"USD").localeCompare(b.intel.currency||"USD"))||fn(b)-fn(a)||name;
+        return ranked(b,by)-ranked(a,by)||name;
       }
       if(by!=="priority")return b[by]-a[by]||name;
       return Number(eligible(b))-Number(eligible(a))||score(b)-score(a)||name;
@@ -177,7 +193,7 @@
       switch(state.sort){
         case "relationship":return r.relationship;
         case "amount":case "committed":return "US"+fmt(r[state.sort]);
-        case "annual":return annual(r)?feeRange(r.intel,r.shows):"—";
+        case "annual":return grossRange(r)?feeRange({...r.intel,fee:grossRange(r)})+'<small>'+(r.shows?r.shows+' shows · scenario':'Touring scenario')+'</small>':"—";
         case "fee":return bookValue(r)?feeRange(r.intel):"—";
         case "earn":return safe(earn(r)||"—");
         case "due":return due(r);
@@ -452,7 +468,7 @@
     function filterBar(){
       const category=labels.map((label,i)=>button("cat-"+i,label+'<small>'+roster.filter(d=>matchesGroup(d,i)).length+'</small>',"",pressed(i===groups()))).join("");
       const sorter='<label class="sorter">Sort by <select data-sort>'+Object.entries(orderings).map(([v,l])=>'<option value="'+v+'" '+(state.sort===v?'selected':'')+'>'+l+'</option>').join("")+'</select></label>';
-      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div>'+(state.screen===6?"":sorter)+'<label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="180" aria-label="Search participants or contacts" type="search" placeholder="Search names or email" data-type="search" value="'+safe(query())+'"></label></div>'+(["annual","fee"].includes(state.sort)?'<p class="lede fine">Grouped by currency, highest lower estimate first. Set shows per year in a funding profile to compare gross bookings before costs. Figures do not estimate personal wealth.</p>':"");
+      return '<div class="rail fbar "><div class="filters" role="group" aria-label="Participation">'+category+'</div>'+(state.screen===6?"":sorter)+'<label class="finder">'+icon("search",15)+'<input autocomplete="off" maxlength="180" aria-label="Search participants or contacts" type="search" placeholder="Search names or email" data-type="search" value="'+safe(query())+'"></label></div>'+(["annual","fee"].includes(state.sort)?financialHint():"");
     }
     const noResults=()=>'<div class="empty">No matches. '+button("reset","Clear filters","actionLink")+'</div>';
     function pipeline(){
@@ -515,7 +531,7 @@
     }
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
     let stopped=false;
-    function network(){
+    function introductions(){
       const r=roster[state.id], routes=new Map(), list=[];
       const addresses=d=>new Set([...d.addresses.filter(x=>!x[2]).map(x=>x[0]),...d.sources.filter(s=>!s.stop).map(s=>s.email)].filter(Boolean).map(v=>v.toLowerCase()));
       const own=addresses(r),rel=r.brief.connections||{};
@@ -532,26 +548,27 @@
         }
       }
       list.push(...[...routes.values()].sort((a,b)=>a.rank-b.rank));
-      const choices=roster.slice().sort((a,b)=>compare(a,b,"name")).map(d=>'<option value="'+indexOf(d)+'" '+(r===d?'selected':'')+'>'+d.name+'</option>').join("");
-      const narrow=root.clientWidth<650;
-      const visible=list.slice(0,narrow?4:8);
-      let nodes="",lines="";
-      visible.forEach((c,j)=>{
-        const theta=2*Math.PI*j/visible.length-Math.PI/2, x=50+37*Math.cos(theta),y=50+37*Math.sin(theta);
-        const path="M50 50 Q"+(46+x)/2+" "+(43+y)/2+" "+x+" "+y;
-        lines+='<path d="'+path+'" stroke="var(--accent)" stroke-opacity=".62" stroke-width="1.2" vector-effect="non-scaling-stroke" fill="none" '+(c.known?'':'stroke-dasharray="4 4"')+'/>';
-        if(!stopped&&!reduce.matches)lines+='<path d="'+path+'" pathLength="100" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-dasharray="3 97"><animate attributeName="stroke-dashoffset" from="0" to="-100" dur="4s" repeatCount="indefinite"/></path>';
-        const attrs='data-x="'+x+'" data-y="'+y+'" data-alpha="1"';
-        const content='<span>'+c.name+'</span><small>'+c.note+'</small>';
-        nodes+=c.i==null?'<div class="routeNode" '+attrs+'>'+content+'</div>':button("map-"+c.i,content,"routeNode",attrs);
-      });
-      return '<div class="rail intro"><h2 class="sectionTitle">Introductions.</h2><div class="cluster"><label class="sorter">Explore <select data-map>'+choices+'</select></label>'+
-        (!reduce.matches?button("motion",icon(stopped?"play":"pause",15)+(stopped?"Resume motion":"Pause motion"),"quiet"):"")+'</div></div>'+
-        '<p class="lede">Solid lines show recorded routes. Dotted lines show shared inboxes or affiliations to check. Select a connection to explore it.</p>'+
-        '<section class="netarea mapArea" aria-label="Relationship map"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+lines+'</svg>'+nodes+
-        button("profile-"+state.id,mark(state.id,34)+'<span>'+r.name+'</span><small>Open profile</small>',"routeNode anchorNode",'data-x="50" data-y="50" data-alpha="1"')+'</section>'+
-        (list.length?'<p class="kicker">All routes · '+list.length+'</p><div class="routeList">'+list.map(c=>c.i==null?'<p>'+c.name+' · '+c.note+'</p>':button("profile-"+c.i,c.name+" · "+c.note+icon("up",13),"actionLink")).join("")+'</div>':'<p class="next">'+(eligible(r)?"No shared route recorded. Open the profile to record an introduction.":"This contact is restricted.")+'</p>')+
-        '<p class="lede">'+safe(r.relationship)+' · '+safe(step(r))+'</p>';
+      return list.length?'<details class="matrixRoutes"><summary>Introductions · '+list.length+'</summary><p class="fine">Check shared inboxes and affiliations before requesting an introduction.</p><div class="routeList">'+list.map(c=>c.i==null?'<p>'+c.name+' · '+safe(c.note)+'</p>':button("profile-"+c.i,c.name+' · '+c.note+" "+icon("up",14),"actionLink")).join("")+'</div></details>':"";
+    }
+    let graphState=null;
+    function network(){
+      return `<um-matrix-network data-mode="network">
+        <div class="rail fbar"><div class="filters" role="group" aria-label="Participation"></div>
+        <label class="finder">${icon("search",15)}<input type="search" placeholder="Search participants" aria-label="Search participants" maxlength="160"></label></div>
+        <div data-empty hidden>No matches. <button type="button" class="actionLink">Clear filters</button></div>
+        <span data-results hidden></span>
+        <section class="participation-network" data-network aria-label="Interactive prospective strategic ecosystem"><div class="network-heading"><p class="eyebrow">Strategic participation / Ecosystem</p><p data-network-count role="status"></p></div><div class="network-stage"><svg data-network-svg viewBox="0 0 1200 660" role="group" aria-label="Interactive participant network. Drag nodes or the canvas, scroll to zoom, or select a participant to open its profile." tabindex="0"><defs><radialGradient id="sector-halo"><stop offset="0" stop-color="#b398ff" stop-opacity=".52"/><stop offset=".35" stop-color="#9454ff" stop-opacity=".2"/><stop offset="1" stop-color="#9454ff" stop-opacity="0"/></radialGradient></defs><g data-world><g data-edges></g><g data-nodes></g></g></svg><div class="network-controls" role="group" aria-label="Network controls"><button data-zoom="in" aria-label="Zoom in"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M8 2v12" stroke="currentColor"/></svg></button><button data-zoom="out" aria-label="Zoom out"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" stroke="currentColor"/></svg></button><button data-fit>Reset view</button><button data-network-motion aria-pressed="false">Pause motion</button></div></div><p class="network-instructions">Drag to explore · Scroll or pinch to zoom · Select a participant</p><p class="network-explanation">Connections show prospective alignment with Universal Mind and shared categories.</p><div class="network-sector-selection" data-sector-selection hidden><div><h2 data-sector-title></h2><button data-clear-sector aria-label="Clear sector selection">Show all</button></div><ul data-sector-list></ul></div></section>
+      </um-matrix-network>`;
+    }
+    function mountGraph(){
+      const graph=$("um-matrix-network");
+      if(!graph)return;
+      const items=roster.map(r=>({...r.networkItem,id:r.key,short:r.raw,name:r.networkItem?.name||r.raw,route:r.networkItem?.route||r.instrument,
+        sector:r.networkItem?.sector||"music",category:r.bucket,artist:r.artist}));
+      graph.mount(items,sectors,labels,(id,view)=>{
+        graphState=view;state.id=roster.findIndex(r=>r.key===id);state.focus=0;state.profile=true;
+        render();$(".proTitle h2").setAttribute("tabindex","-1");$(".proTitle h2").focus({preventScroll:true});window.scrollTo(0,0);
+      },graphState);
     }
 
     const selectedPatterns=()=>window.MatrixPatterns.segments(ids().map(i=>roster[i]),
@@ -577,7 +594,7 @@
     window.addEventListener("pagehide",()=>{delete window.matrixLocalAnswer;window.UniversalOneResearch?.resetAccess()});
     const guide=[
       "See where each conversation stands, who is responsible and when to follow up.",
-      "Find a route to someone through a shared contact or a confirmed introduction.",
+      "Explore all six sectors. Select a participant to see their profile and introductions.",
       "Search everyone in the CRM and compare profiles, funding amounts and contact details.",
       "See how much we need, what is committed and what each research phase costs.",
       "Preview a personalised email for a contact. Sending is disabled.",
@@ -619,7 +636,7 @@
       zen.setAttribute("aria-pressed",String(state.zen));
       work.innerHTML=state.profile?profile():s===7?strategy():s===0||s===2||s===6?filterBar()+'<div data-body>'+(s===6?patterns():s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
       if(state.profile&&$("[data-shows]")&&roster[state.id].shows){$("[data-shows]").value=roster[state.id].shows;$("[data-shows]").dispatchEvent(new Event("input",{bubbles:true}));}
-      if($("[data-central]"))$("[data-central]").src=flower;
+      if(s===1&&!state.profile)mountGraph();
       const bar=$('[data-percent]');
       if(bar)bar.style.width=bar.dataset.percent+"%";
       for(const node of work.querySelectorAll("[data-x]")){
@@ -668,10 +685,10 @@
       const [action,index]=trigger.dataset.go.split("-"),i=Number(index);
       let focus=trigger.dataset.go;
       const scroll=$(".split .list,.mailList,.directory")?.scrollTop;
-      if(action==="screen"){setScreen(i);state.lens=0;}
+      if(action==="screen"){graphState=null;setScreen(i);state.lens=0;}
       else if(action==="lens"||action==="region"){setScreen(7);state.lens=action==="region"?9+i:i;window.scrollTo(0,0)}
       else if(action==="grantlist"){showGrantList=!showGrantList}
-      else if(action==="map"){setScreen(1);state.id=i;window.scrollTo(0,0)}
+      else if(action==="map"){graphState=null;setScreen(1);state.id=i;window.scrollTo(0,0)}
       else if(action==="use"){
         const field=$(".editor [name=action]");
         if(!field){state.focus=0;render();return}
@@ -683,7 +700,7 @@
       else if(action==="record"||action==="gate"){phase=i}
       else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
       else if(action==="zen")state.zen=!state.zen;
-      else if(action==="cat")state.group=i;
+      else if(action==="cat"){state.group=i;state.id=ids()[0]??state.id;}
       else if(action==="pick"){
         state.id=i;state.focus=0;
         if(root.clientWidth<720&&state.screen===0){state.profile=true;focus="return"}
@@ -731,8 +748,7 @@
       $("[data-body]").innerHTML=state.screen===6?patterns():state.screen===2?directory():pipeline();
     });
     root.addEventListener("change",e=>{
-      if(e.target.matches("[data-map]")){state.id=Number(e.target.value);render();return}
-      if(e.target.matches("[data-sort]")){state.sort=e.target.value;render();$("[data-sort]").focus({preventScroll:true});return}
+      if(e.target.matches("[data-sort]")){state.sort=e.target.value;state.id=ids()[0]??state.id;render();$("[data-sort]").focus({preventScroll:true});return}
       if(e.target.matches("[data-count],[data-vision],[data-pass]")){
         if(e.target.matches("[data-count]")){
           counts[phase]=e.target.validity.valid?Number(e.target.value):0;

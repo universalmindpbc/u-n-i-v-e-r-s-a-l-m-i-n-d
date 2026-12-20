@@ -99,7 +99,10 @@ try {
         $fx=room_fx();
         $budget=['usd'=>array_merge([33000],array_map(static fn($aud)=>(int)round($aud*$fx['rate']),[35150,81300,154450,48000])),'rate'=>$fx['rate'],'date'=>$fx['date'],'source'=>$fx['source']];
         $evidence=gate_read();
-        room_json(compact('evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
+        // ECB 18 December 2026, kept as a dated cross-rate for offline comparison.
+        $live=isset($fx['gbpUSD'],$fx['eurUSD'])&&$fx['gbpUSD']>0.5&&$fx['gbpUSD']<3;
+        $comparison=['date'=>$live?$fx['date']:'2026-12-18','GBP'=>$live?$fx['gbpUSD']:1.0704/0.83648,'EUR'=>$live?$fx['eurUSD']:1.0704,'USD'=>1];
+        room_json(compact('comparison','evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);
