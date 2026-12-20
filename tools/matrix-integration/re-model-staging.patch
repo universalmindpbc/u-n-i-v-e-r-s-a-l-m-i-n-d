@@ -1,0 +1,103 @@
+diff --git a/scripts/staging-access.py b/scripts/staging-access.py
+index df004ad..4f779ab 100644
+--- a/scripts/staging-access.py
++++ b/scripts/staging-access.py
+@@ -88,3 +88,12 @@ def main(args):
+                 os.environ.update(CLOUDFLARE_API_TOKEN=token,CLOUDFLARE_ACCOUNT_ID=account)
+-        os.execv(wrangler,[wrangler,'deploy','--config','wrangler.rmu-staging.jsonc'])
++        guard()
++        cmd=[wrangler,'deploy','--config','wrangler.rmu-staging.jsonc']
++        if os.environ.get('RMU_STAGING_SECRETS'):
++            source=Path(os.environ.pop('RMU_STAGING_SECRETS')).resolve(strict=True)
++            if source.stat().st_mode & 0o077 or project in source.parents:
++                raise SystemExit('Use a private file outside the staging source.')
++            if set(json.loads(source.read_text())) - {'RMU_MATRIX_DB','RMU_STAGING_REVIEW'}:
++                raise SystemExit('Unexpected binding.')
++            cmd.extend(['--secrets-file',str(source)])
++        os.execv(wrangler,cmd)
+     else:raise SystemExit('Choose setup, check or the staging release command.')
+diff --git a/worker/clients/index.ts b/worker/clients/index.ts
+index daad9ca..fc6cbe3 100644
+--- a/worker/clients/index.ts
++++ b/worker/clients/index.ts
+@@ -1,2 +1,3 @@
+ // Server only. Never serve workspace markup as a static asset.
++import {readMatrix,saveMatrix} from "./matrix";
+ import taskForce from "./task-force.html?raw";
+@@ -14,3 +15,3 @@ import signIn from "./signin.html?raw";
+ 
+-type Environment = {CLIENTS_ACCESS?: string; RMU_LAB_OPENAI_KEY?:string; CAMPAIGN_DB: D1Database};
++type Environment = {RMU_MATRIX_DB?:string; CLIENTS_ACCESS?: string; RMU_LAB_OPENAI_KEY?:string; CAMPAIGN_DB: D1Database};
+ const [assistantMarkup,assistantCode]=askUi.split('<!-- CLIENT SCRIPT -->');
+@@ -109,3 +110,14 @@ function valid(v:Record<string,unknown>, custom:boolean){
+ }
+-async function state(req: Request,db:D1Database){
++async function state(req: Request,db:D1Database,matrix?:string){
++  if(matrix&&req.method==="GET"){
++    try{
++      const rows=await readMatrix(matrix,clients);
++      return Response.json(rows,{headers:{...headers,"X-Matrix-Storage":"neon"}});
++    }catch(e){
++      const cause=e instanceof Error&&/^(?:Matrix (?:HTTP [0-9]{3}|configuration|transport|response)|Incomplete staging directory)$/.test(e.message)?e.message:
++        e instanceof Error?e.name:"unavailable";
++      return Response.json({error:"Matrix unavailable"},{status:503,headers:{...headers,"X-Matrix-Error":cause}});
++    }
++  }
++  if(!matrix)
+   await db.prepare("CREATE TABLE IF NOT EXISTS client_pipeline_v1 (lead TEXT PRIMARY KEY, payload TEXT NOT NULL, revision INTEGER NOT NULL)").run();
+@@ -121,2 +133,6 @@ async function state(req: Request,db:D1Database){
+   const payload=JSON.stringify(form.value);
++  if(matrix){
++    const saved=await saveMatrix(matrix,form.lead,payload,form.revision,custom);
++    return saved?Response.json(saved,{headers}):fail(409);
++  }
+   const stmt=form.revision===0
+@@ -170,3 +186,3 @@ export async function serveClients(req: Request,env:Environment){
+     }
+-    if(url.pathname==="/clients/state")return await state(req,env.CAMPAIGN_DB);
++    if(url.pathname==="/clients/state")return await state(req,env.CAMPAIGN_DB,env.RMU_MATRIX_DB);
+     if(page&&req.method==="GET")return html(stagingWorkspace);
+diff --git a/worker/clients/matrix.ts b/worker/clients/matrix.ts
+new file mode 100644
+index 0000000..62861f8
+--- /dev/null
++++ b/worker/clients/matrix.ts
+@@ -0,0 +1,38 @@
++// Staging Matrix. The Re-Model service identity has no Universal Mind access.
++export async function queryMatrix(connection:string,query:string,params:unknown[]=[]){
++  const db=new URL(connection);
++  if(db.protocol!=="postgresql:" || db.username!=="rm_matrix" || db.pathname!=="/matrix" ||
++     !/^ep-[a-z0-9.-]+\.neon\.tech$/.test(db.hostname)||/[\r\n]/.test(connection))throw Error("Matrix configuration");
++  const abort=new AbortController();
++  const timer=setTimeout(()=>abort.abort(),14000);
++  let r;
++  try{r=await fetch("https://"+db.hostname.replace("-pooler.",".")+"/sql",{
++    method:"POST",redirect:"manual",signal:abort.signal,
++    headers:{"Content-Type":"application/json","Neon-Connection-String":connection},
++    body:JSON.stringify({query,params})
++  })} catch {throw Error("Matrix transport")}finally{clearTimeout(timer)}
++  if(!r.ok)throw Error("Matrix HTTP "+r.status);
++  const {rows}=await r.json<{rows:Record<string,string>[]}>();
++  if(!Array.isArray(rows))throw Error("Matrix response");
++  return rows;
++}
++export async function readMatrix(connection:string,catalogue:Set<string>){
++  const rows=await queryMatrix(connection,
++    "SELECT p.id AS lead,o.revision,o.workflow::text AS payload FROM re_model_directory.profiles p LEFT JOIN re_model.opportunities o ON o.profile=p.id ORDER BY p.ordinal,p.id");
++  const ids=new Set(rows.map(r=>r.lead));
++  for(const id of catalogue)if(!ids.has(id))throw Error("Incomplete staging directory");
++  return rows.filter(r=>r.payload!=null).map(r=>({lead:r.lead,revision:Number(r.revision),value:typeof r.payload==="string"?JSON.parse(r.payload):r.payload}));
++}
++export async function saveMatrix(connection:string,lead:string,payload:string,revision:number,custom:boolean){
++  // One statement per action. A stale concurrent save changes neither the catalogue nor the workflow.
++  const rows=revision===0?await queryMatrix(connection,
++    (custom?"WITH added AS (INSERT INTO re_model_directory.profiles(id,ordinal,release,approved) VALUES($1,2147483647,'custom',jsonb_build_object('id',$1::text,'name',$2::jsonb->>'name','custom',true)) ON CONFLICT DO NOTHING RETURNING id) ":"")+
++    "INSERT INTO re_model.opportunities(profile,revision,workflow) "+
++    (custom?"SELECT id,1,$2::jsonb FROM added":"VALUES ($1,1,$2::jsonb)")+
++    " ON CONFLICT DO NOTHING RETURNING revision",[lead,payload]):
++    await queryMatrix(connection,
++      "WITH saved AS (UPDATE re_model.opportunities SET workflow=$2::jsonb,revision=revision+1,updated_at=now() WHERE profile=$1 AND revision=$3::integer RETURNING revision,profile), "+
++      "renamed AS (UPDATE re_model_directory.profiles p SET approved=jsonb_set(approved,'{name}',$2::jsonb->'name') FROM saved s WHERE p.id=s.profile AND p.approved->>'custom'='true') SELECT revision FROM saved",
++      [lead,payload,revision]);
++  return rows.length?{revision:Number(rows[0].revision)}:null;
++}
