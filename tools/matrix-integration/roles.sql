@@ -1,6 +1,18 @@
 -- Apply after the staging Matrix tables.
 CREATE SCHEMA IF NOT EXISTS re_model;
 CREATE SCHEMA IF NOT EXISTS re_model_directory;
+CREATE TABLE IF NOT EXISTS re_model_directory.profiles(
+    id text PRIMARY KEY,
+    ordinal integer NOT NULL,
+    release text NOT NULL,
+    approved jsonb NOT NULL CHECK(jsonb_typeof(approved)='object' AND approved->>'id'=id)
+);
+CREATE TABLE IF NOT EXISTS re_model.opportunities(
+    profile text PRIMARY KEY REFERENCES re_model_directory.profiles(id),
+    revision integer NOT NULL CHECK(revision>=0),
+    workflow jsonb NOT NULL CHECK(jsonb_typeof(workflow)='object'),
+    updated_at timestamptz NOT NULL DEFAULT now()
+);
 REVOKE ALL ON SCHEMA re_model,re_model_directory FROM PUBLIC;
 REVOKE ALL ON re_model.opportunities,re_model_directory.profiles FROM PUBLIC,um_matrix,um_investor,um_grants,um_research_sync;
 GRANT USAGE ON SCHEMA re_model,re_model_directory TO rm_matrix;
