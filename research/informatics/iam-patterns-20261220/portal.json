@@ -1,0 +1,8 @@
+{
+  "mute": true,
+  "model": "gpt-6.3-astra",
+  "answer": "Universal Informatics contains 51 papers published in Nature Portfolio journals between 2022 and 2026. That’s a publication count, not 51 independent experiments or proof that Vogue I Am works. The research informs the app’s development, but its effectiveness remains unproven and requires dedicated controlled trials.",
+  "question": "User asks: How many recent Nature Portfolio papers from 2022 to 2026 are in Universal Informatics, and does that count prove the app works? Provide a self-contained version without personal details.",
+  "reader": "/informatics/research/?collection=all&view=search&journal=family%3Anature&period=recent",
+  "captions": "oneLet me think this through carefully so we stay grounded in what’s actually established.oneLet me think this through carefully so we stay grounded in what’s actually established.oneUniversal Informatics contains 51 papers published in Nature Portfolio journals between 2022 and 2026. That’s a publication count, not 51 independent experiments"
+}

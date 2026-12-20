@@ -1,0 +1,84 @@
+import {chromium} from '/Users/benkorbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const server=await chromium.launchServer({headless:true,executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',args:['--mute-audio','--disable-background-networking','--autoplay-policy=user-gesture-required']});
+const report={mute:server.process().spawnargs.includes('--mute-audio')};
+const browser=await chromium.connect(server.wsEndpoint());
+const c=await browser.newContext({viewport:{width:1440,height:970},permissions:[]});
+const page=await c.newPage();
+let step='start';
+try{
+ assert(report.mute);
+ await c.addInitScript(()=>{
+  Object.defineProperty(HTMLMediaElement.prototype,'play',{value:async function(){this.pause()}});
+  Object.defineProperty(navigator.mediaDevices,'getUserMedia',{value:async()=>{throw Error('No microphone in QA')}});
+  for(const k of ['requestFullscreen','webkitRequestFullscreen'])Object.defineProperty(Element.prototype,k,{value:undefined});
+ });
+ await c.route('**/*',r=>r.request().resourceType()==='media'||/\.(mp4|mp3|wav|m3u8|m4s|webm)(\?|$)/.test(r.request().url())?r.abort():r.continue());
+ page.setDefaultTimeout(21000);
+
+ const base='https://staging.universalmind.tv/invest/';
+ const url=base+'matrix/';
+ step='signed out';
+ await page.goto(url,{waitUntil:'domcontentloaded'});
+ const deny=async()=>{const r=await c.request.get(url+'data.php');assert.ok([401,403].includes(r.status()));assert.equal(await page.locator('.work').count(),0);return r.status()};
+ report.signedOut=await deny();
+ // Use the committed template with invented profiles. Keep real protected endpoints signed out.
+ const tpl=fs.readFileSync(new URL('../../../invest/matrix/index.php',import.meta.url),'utf8').split('\n');
+ const body=[...tpl.slice(5,20),...tpl.slice(21,28),...tpl.slice(33,34),...tpl.slice(65)].join('\n').replace(/<\?php.*?\?>/g,'');
+ const fixture={items:[{short:'Example Council',category:'Government',id:'qa',sector:'research'}],
+  artists:['North','South','West'].map((name,i)=>({name,key:String(i),addresses:[[i===2?'stopped@example.invalid':'shared@example.invalid','Office',false]],stop:i===2})),edits:{}};
+ report.fixture='Staged JS inside the portal iframe with three synthetic artists and one organisation';
+ await page.route(url+'data.php*',r=>r.fulfill({json:r.request().url().includes('route=status')?{active:true}:fixture}));
+ await page.route(url,r=>r.fulfill({contentType:'text/html',body}));
+ await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.locator('#enter').click();
+ await page.locator('#home-title').waitFor();
+ await page.evaluate(()=>{document.querySelector('#private-room').showModal();document.querySelector('#private-room-frame').src='matrix/'});
+ const room=page.frameLocator('#private-room-frame');
+ page.on('pageerror',e=>console.log(e.message.slice(0,105)));
+ step='fixture roster';
+ await room.locator('button.line').first().waitFor({timeout:13000});
+ const writes=[],cloud=[];
+ page.on('request',r=>{if(r.method()!=='POST')return;if(r.url().includes('data.php'))writes.push(1);if(r.url().includes('one.php'))cloud.push(r.postData())});
+ step='patterns';
+ const click=key=>room.locator('[data-go="'+key+'"]').first().click();
+ await click('screen-6');
+ await room.locator('.matrixPatterns').waitFor();
+ const count=async()=>Number((await room.locator('.matrixPatterns .lede').textContent()).match(/of (\d+)/)[1]);
+ const n=await count();assert.equal(n,4);
+ await click('cat-1');assert((await count())<n);
+ await room.locator('[data-type=search]').fill('zzzzz-no-such-profile');
+ await room.locator('[data-go=reset]').click();assert.equal(await count(),n);
+ await room.locator('.patternGroup summary').filter({hasText:'Shared contact route'}).click();
+ const members=room.locator('.patternGroup[open] .patternMember');
+ assert(await members.count()>1);await members.first().click();
+ await click('return');await room.locator('.matrixPatterns').waitFor();
+ step='local question';
+ await page.locator('.iam-realtime-voice__summon').click();
+ const input=page.locator('.uo-compose textarea');
+ const ask=async question=>{await input.fill(question);await input.press('Enter')};
+ await ask('What patterns stand out in my pipeline?');
+ const reply=page.locator('.uo-message[data-role=assistant] .uo-answer');
+ await reply.first().waitFor();
+ assert((await reply.first().innerText()).includes(n+' records'));
+ assert.equal(cloud.length,0);assert.equal(await page.evaluate(()=>UniversalOneResearch.getState().turns),0);
+ report.filters=report.profile=report.localOnly=true;
+ step='normal assistant';
+ const pending=page.waitForResponse(r=>r.url().includes('one.php?route=research')&&r.request().method()==='POST',{timeout:76000});
+ await ask('In one short sentence what is Universal Mind?');
+ const res=await pending;assert.equal(res.status(),200);
+ const obj=await res.json();assert.equal(obj.visibility,'public');
+ assert.equal(res.request().postDataJSON().history.length,0);
+ await reply.nth(1).waitFor();assert((await reply.nth(1).innerText()).length>15);
+ report.publicReplyRendered=report.noPatternHistory=true;
+ await page.locator('.uo-close').click();
+ step='mobile';
+ await page.setViewportSize({width:390,height:844});await page.waitForTimeout(500);
+ assert(await room.locator('.matrixPatterns').evaluate(el=>el.scrollWidth<=el.clientWidth+2));
+ report.mobile=true;
+ report.crmWrites=writes.length;assert.equal(report.crmWrites,0);
+ fs.writeFileSync(new URL('./matrix.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+console.log(report);
+}catch(e){ console.error(step,e.name,e.stack.split('\n').find(line=>line.includes('matrix.mjs')),e.message.split('\n')[0].slice(0,100));process.exitCode=1 }
+finally{await page.evaluate(()=>document.querySelectorAll('video,audio').forEach(m=>m.pause())).catch(()=>{});await c.close();await browser.close();await server.close()}

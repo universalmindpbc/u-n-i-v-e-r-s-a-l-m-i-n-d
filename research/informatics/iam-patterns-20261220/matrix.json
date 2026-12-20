@@ -1,0 +1,12 @@
+{
+  "mute": true,
+  "signedOut": 403,
+  "fixture": "Staged JS inside the portal iframe with three synthetic artists and one organisation",
+  "localOnly": true,
+  "profile": true,
+  "filters": true,
+  "noPatternHistory": true,
+  "publicReplyRendered": true,
+  "mobile": true,
+  "crmWrites": 0
+}

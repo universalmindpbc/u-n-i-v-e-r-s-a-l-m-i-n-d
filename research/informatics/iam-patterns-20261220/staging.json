@@ -1,0 +1,19 @@
+{
+  "source": "634245f35dec6ada2dbf5fcafa3403a489302639",
+  "site": "https://staging.universalmind.tv/invest/matrix/",
+  "stageService": "22a71ef7-fde7-4e2d-9860-e9e37d04785b",
+  "deployHashes": {
+    "invest/index.html": "96bcb832327054e0c37afb446ba3595c3a475b6e75c0121a0ebe99c8cec9bbd0",
+    "invest/matrix/index.php": "b0f3100bda788c8f1ec0caeb3b3002adabfca755459bc7d7d8c60192ea3315fc",
+    "invest/matrix/matrix.css": "73bfaf60d01c6092639e43b49f9bf1d220f304d83580bcd2f92eee345f4d301d",
+    "invest/matrix/matrix.js": "594bfc4ad12d34fe4674fdfa4948cd5aad1e061759a0a63d07c1d2b29854ea0b",
+    "invest/matrix/patterns.js": "f54991545ef24c9998680abad1ce3669fcf85398d51a43aecd1c6633cd5c5219",
+    "invest/one-software/universal-one.js": "b9b397e122a18f0dd5150d7d8581838da699c2c8c938ef5c08c83ae737e1304a"
+  },
+  "checks": [
+    "5 static files match by SHA-256",
+    "signed-out Matrix entry serves invitation gate with updated stylesheet and no unlocked scripts",
+    "Private profiles exercised in a fixture. Live owner sign-in did not reach roster.",
+    "I AM staging QA used a text prompt via real microphone-free Realtime session and observed the answer in captions."
+  ]
+}
