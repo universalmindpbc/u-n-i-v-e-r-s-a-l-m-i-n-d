@@ -1,0 +1,155 @@
+// Matrix staging only. One daily search, with no outbound messaging or access to contacts.
+const zone = 'Australia/Sydney';
+export const sources = {
+  AU: 'https://www.health.gov.au/our-work/mrff/grant-opportunities-calendar',
+  EU: 'https://hadea.ec.europa.eu/calls-proposals_en',
+  Wellcome: 'https://wellcome.org/research-funding/schemes',
+  US: 'https://api.grants.gov/v1/api/search2'
+};
+const plain = s => String(s ?? '').replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ')
+  .replace(/&amp;/gi,'&').replace(/&#(?:039|39);|&apos;/gi,"'").replace(/&quot;/gi,'"')
+  .replace(/\s+/g,' ').trim();
+function dateOf(s) {
+  const us = /^(\d\d?)\/(\d\d?)\/(\d{4})$/.exec(s);
+  const rest = /^(\d\d?) ([A-Za-z]{3,9}) (\d{2}|\d{4})$/.exec(s);
+  if (!us && !rest) return '';
+  const [y,m,d] = us ? [us[3], +us[1], +us[2]] :
+    [rest[3].padStart(4,'20'),1+'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ').indexOf(rest[2].slice(0,3).toLowerCase()),+rest[1]];
+  const iso = [y,String(m).padStart(2,'0'),String(d).padStart(2,'0')].join('-');
+  return Number.isFinite(Date.parse(iso)) && new Date(iso).toISOString().startsWith(iso) ? iso : '';
+}
+export function parseFeed(region, body) {
+  if (region === 'US') {
+    const data = JSON.parse(body);
+    if (data.errorcode !== 0 || !Array.isArray(data.data?.oppHits)) throw Error('US source unavailable');
+    return data.data.oppHits.filter(x => /^\d+$/.test(x.id) && x.title && /^(posted|forecasted)$/i.test(x.oppStatus))
+      .map(x => ({title:plain(x.title).slice(0,230),url:'https://www.grants.gov/search-results-detail/'+x.id,
+        status:x.oppStatus,close:dateOf(x.closeDate),region}));
+  }
+  const au = region === 'AU', eu = region === 'EU';
+  const blocks = body.match(au ? /<tr\b[^>]*>[\s\S]*?<\/tr>/gi : /<article\b[^>]*>[\s\S]*?<\/article>/gi) || [];
+  const results = [];
+  for (const block of blocks) {
+    const link = block.match(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+    if (!link) continue;
+    const u = new URL(link[1].replace(/&amp;/g,'&'),sources[region]);
+    if (u.origin !== (au ? 'https://www.grants.gov.au' : new URL(sources[region]).origin) ||
+        !u.pathname.startsWith(au ? '/Go/Show' : eu ? '/calls-proposals/' : '/research-funding/schemes/') ||
+        u.username || u.password || u.href.length>800) continue;
+    const cells = Array.from(block.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi),m=>plain(m[1]));
+    const summary = plain(block);
+    const status = au ? cells[4] : eu ? summary.match(/Call status:\s*(Open|Closed|Forthcoming)/i)?.[1] :
+      summary.match(/\b(Apply anytime|Applications closed|Open for applications|Closed)\b/i)?.[1] || 'listed';
+    const close = dateOf(au ? cells[3] : summary.match(/(?:Deadline date|Application deadline)\s*:?\s*(\d{1,2} [A-Za-z]+ \d{4})/i)?.[1]);
+    const title = plain(link[2]).slice(0,230);
+    if (title && status) results.push({title,url:u.href,status:status.slice(0,45),close,region});
+  }
+  if (!results.length) throw Error('Check source markup');
+  return results;
+}
+async function search(region, request) {
+  const opts = region==='US' ? {method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({keyword:'mental health',oppStatuses:'posted|forecasted',rows:100})} : {};
+  const response = await request(sources[region],{...opts,signal:AbortSignal.timeout(10000)});
+  if (!response.ok) throw Error('Source unavailable');
+  const body = await response.text();
+  if (body.length>3000000) throw Error('Oversized source');
+  return parseFeed(region,body);
+}
+const focus = [
+  [8,/\b(mental (health|illness)|ptsd|trauma(tic)?|anxiety|depression|music|post[- ]traumatic|veterans?)\b/i],
+  [5,/\b(genomics?|gene expression|neuroscience|digital health|brain health|phd|doctoral|neuropsychiatric)\b/i],
+  [3,/\b(youth|young people|young adults|adolescents?|wellbeing|well-being|early-career|clinical trials?|research data|artificial intelligence)\b/i]
+];
+export async function collect(day, previous={}, request=fetch) {
+  const regions=Object.keys(sources);
+  const settled=await Promise.allSettled(regions.map(r=>search(r,request)));
+  const successes=[], failures=[], inventory={...previous}, changes=[];
+  settled.forEach((result,i)=>{
+    const region=regions[i];
+    if (result.status==='rejected') { failures.push(region); return; }
+    successes.push(sources[region]);
+    for (const item of result.value) {
+      const {url,title,status,close}=item;
+      const prior=previous[url];
+      const matches=focus.filter(([,key])=>key.test(title));
+      if (!matches.length && !prior) continue;
+      inventory[url]={...item,seen:day};
+      const closed=/closed|withdrawn/i.test(status) || !!(close && close<day);
+      const days=close ? (Date.parse(close)-Date.parse(day))/86400000 : null;
+      const changed=prior && (title!==prior.title || status!==prior.status || close!==prior.close);
+      const kind=closed ? (prior && !/closed|withdrawn/i.test(prior.status) && (!prior.close || prior.close>=prior.seen) ? 'Closed' : '') :
+        !prior ? 'New' : changed ? 'Changed' : [30,14,7,1,0].includes(days) ? 'Deadline' : '';
+      if (!kind) continue;
+      const priority = /\b(ptsd|music|veterans?|post[- ]traumatic|young adults|adolescents?|youth|trauma|phd|anxiety)\b/i.test(title) ? 8 : 0;
+      const rank=priority+(region==='AU'?3:0)+matches.reduce((v,[n])=>v+n,0)+(kind==='New'?0:10)+(days!==null && days>=0 && days<=14?4:0);
+      const why=matches.length ? ' Title mentions '+matches.map(([,re])=>title.match(re)[0].toLowerCase()).join(' and ')+'.' : '';
+      const note=region+' · '+status+'. '+(close?'Listed deadline '+close+'.':'Verify the closing date.')+
+        (changed && prior.close && close!==prior.close?' Previously '+prior.close+'.':'')+why;
+      const action=closed?'Check for an extension or the next round before allocating time.':
+        /forecast|forthcoming/i.test(status)?'Check when applications open and confirm the lead institution.':
+        region==='US'?'Confirm overseas eligibility and a US partner before preparing an application.':
+        region==='EU'?'Check the consortium and country rules before seeking an introduction.':
+        'Check the eligible applicant, project scope and dates with the research lead.';
+      changes.push({rank,kind,title,url,note,action});
+    }
+  });
+  // Keep last known records across outages. A disappearing listing alone never means closed.
+  for(const [key,row] of Object.entries(inventory)) if (Date.parse(day)-Date.parse(row.seen)>180*86400000) delete inventory[key];
+  const findings=Array.from(new Map(changes.sort((a,b)=>b.rank-a.rank || a.title.localeCompare(b.title))
+    .map(({rank,...x})=>[x.url,x])).values());
+  const first=Array.from(new Set(findings.map(x=>inventory[x.url].region))).map(region=>findings.find(x=>inventory[x.url].region===region));
+  const shortlist=[...first,...findings.filter(x=>!first.includes(x))].slice(0,4);
+  return {inventory,failures,findings:shortlist,sources:successes,status:!successes.length?'failed':failures.length?'partial':'complete'};
+}
+
+async function sql(query,params) {
+  const connection=process.env.WATCH_DB;
+  const db=new URL(connection);
+  if (db.username!=='um_grants' || db.pathname!=='/matrix' || !db.hostname.endsWith('.neon.tech')) throw Error('Incorrect watch identity');
+  const response=await fetch('https://'+db.hostname.replace('-pooler.','.')+'/sql',{
+    method:'POST',signal:AbortSignal.timeout(12000),redirect:'error',
+    headers:{'Content-Type':'application/json','Neon-Connection-String':connection},body:JSON.stringify({query,params})
+  });
+  if (!response.ok) throw Error('Grant storage unavailable');
+  return (await response.json()).rows;
+}
+export async function review(day, run=sql, request=fetch) {
+  const [last]=await run('SELECT scan_day::text AS day,inventory::text AS items FROM grant_watch.scans ORDER BY scan_day DESC LIMIT 1',[]);
+  if(last?.day>=day) return {duplicate:true};
+  const d=await collect(day,JSON.parse(last?.items||'{}'),request);
+  // The two hand-checked items on the initial day stay visible. One atomic claim per Sydney day.
+  const rows=await run(`
+    WITH scan AS (
+      INSERT INTO grant_watch.scans(scan_day,inventory,failures)
+      VALUES ($1::date,$2::jsonb,$3::jsonb)
+      ON CONFLICT (scan_day) DO NOTHING RETURNING scan_day
+    )
+    INSERT INTO grant_watch.reviews AS prior(review_day,status,sources,findings)
+      SELECT scan_day,$4::text,$5::jsonb,$6::jsonb FROM scan
+    ON CONFLICT (review_day) DO UPDATE SET
+      checked_at=now(),status=excluded.status,
+      sources=prior.sources || excluded.sources, findings=prior.findings || excluded.findings
+      WHERE prior.status='baseline'
+    RETURNING review_day::text AS day,status`,
+    [day,JSON.stringify(d.inventory),JSON.stringify(d.failures),d.status,JSON.stringify(d.sources),JSON.stringify(d.findings)]);
+  return rows[0]||{duplicate:true};
+}
+const sydneyDay=date=>new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
+export function scheduledDay(request,body,now=new Date()) {
+  const id=request.headers.get('x-neon-trigger-invocation-id');
+  const stamp=new Date(body?.data?.scheduled_at);
+  if (new URL(request.url).pathname!=='/daily'||request.method!=='POST'||!id||body?.version!==1||
+      body.invocation_id!==id||body.trigger?.name!=='daily-grant-review'||!body.trigger?.id||
+      body.trigger.type!=='schedule'||!Number.isFinite(stamp.getTime())||sydneyDay(stamp)!==sydneyDay(now)) return null;
+  return sydneyDay(stamp);
+}
+export default {
+  async fetch(request) {
+    if (!request.headers.get('x-neon-trigger-invocation-id')) return new Response(null,{status:403});
+    const day=scheduledDay(request,await request.json().catch(()=>null));
+    if (!day) return new Response(null,{status:403});
+    try { return Response.json(await review(day)); }
+    catch { return new Response('Review unavailable',{status:503}); }
+  }
+};

@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import app,{collect,scheduledDay,parseFeed,review,sources} from './index.mjs';
+
+const now = new Date('2026-12-20T21:00:00Z');
+const body = {version:1,invocation_id:'example',trigger:{id:'t',name:'daily-grant-review',type:'schedule'},data:{scheduled_at:now.toISOString()}};
+const request=new Request('https://example.org/daily',{method:'POST',headers:{'x-neon-trigger-invocation-id':'example'}});
+test('requires the platform invocation, expected schedule and current Sydney day',async()=>{
+  assert.equal((await app.fetch(new Request(request.url,{method:'POST',body:JSON.stringify(body)}))).status,403);
+  assert.equal(scheduledDay(request,body,now),'2026-12-21');
+  assert.equal(scheduledDay(request,{...body,invocation_id:'unknown'},now),null);
+  assert.equal(scheduledDay(request,{...body,trigger:{...body.trigger,type:'other'}},now),null);
+  assert.equal(scheduledDay(request,body,new Date('2026-12-22T10:20:00Z')),null);
+});
+const us=closeDate=>JSON.stringify({errorcode:0,data:{oppHits:[{id:122,title:'Music and mental health',oppStatus:'posted',closeDate}]}});
+const au='<tr><td><a href="https://www.grants.gov.au/Go/Show?GoUuid=1">Mental health</a></td><td></td><td></td><td>12 Feb 27</td><td>Open</td></tr>';
+const page=(host,title)=>'<article>Call status: Open <a href="'+host+'test">'+title+'</a> Deadline date 1 March 2027</article>';
+const feeds={[sources.US]:us('01/20/2027'),[sources.AU]:au,[sources.Wellcome]:page('/research-funding/schemes/','PhD'),[sources.EU]:page('/calls-proposals/','Youth')};
+const fake=async url=>new Response(feeds[url]);
+test('limits official links, normalises deadlines and ignores unavailable or changed markup',()=>{
+  assert.equal(parseFeed('AU',au)[0].close,'2027-02-12');
+  assert.equal(parseFeed('EU',feeds[sources.EU])[0].close,'2027-03-01');
+  assert.throws(()=>parseFeed('AU',au.replace('www.grants.gov.au','example.org')));
+  assert.throws(()=>parseFeed('US','{"errorcode":1}'));
+});
+test('new, unchanged, changed, outage, deadline and closure are distinct',async()=>{
+  const a=await collect('2026-12-21',{},fake);
+  assert.equal(a.status,'complete');assert.equal(a.findings.length,4);
+  const b=await collect('2026-12-22',a.inventory,fake);
+  assert.equal(b.findings.length,0);
+  const partial=await collect('2026-12-23',b.inventory,async url=>url===sources.US?new Response('',{status:403}):fake(url));
+  assert.equal(partial.status,'partial');assert.deepEqual(partial.failures,['US']);
+  assert.equal(Object.keys(partial.inventory).length,4);
+  const failure=await collect('2026-12-24',partial.inventory,async()=>{throw Error()});
+  assert.equal(failure.status,'failed'); assert.equal(failure.findings.length,0);
+  const change=await collect('2026-12-25',failure.inventory,async url=>url===sources.US?new Response(us('01/19/2027')):fake(url));
+  assert.equal(change.findings[0].kind,'Changed');
+  const due=await collect('2027-01-13',b.inventory,fake);
+  assert.equal(due.findings[0].kind,'Deadline');
+  const closed=await collect('2027-01-21',due.inventory,fake);
+  assert.equal(closed.findings[0].kind,'Closed');
+  assert.equal((await collect('2027-01-22',closed.inventory,fake)).findings.length,0);
+});
+test('a repeat delivery stops before any source search or second write',async()=>{
+  let count=0;
+  const result=await review('2026-12-21',async()=>{ count++;return [{day:'2026-12-21'}] },()=>assert.fail());
+  assert.equal(result.duplicate,true);assert.equal(count,1);
+});
