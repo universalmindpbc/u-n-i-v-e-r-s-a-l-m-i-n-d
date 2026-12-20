@@ -1,0 +1,9 @@
+{
+  "mute": true,
+  "http": 200,
+  "model": "gpt-6.3-astra",
+  "answer": "The I AM Music Tensor Kernel catalogue contains 68 indexed items: 25 music videos, 30 DJ sets and 13 radio stations. Of these, 45 are approved: 2 music videos, all 30 DJ sets and all 13 radio stations. No, the labels are editorial assessments, not measured listener outcomes, and establish no biological or geometric effects.",
+  "question": "Use the I AM guide to check the music Tensor Kernel catalogue. What is the total number of items in the JSON catalogue index, including videos, DJ sets and radio stations? How many are approved? Do the labels measure listener outcomes?",
+  "passed": true,
+  "captions": "oneOkay, let’s look at how the catalogue is defined and what those labels actually mean.oneThe catalogue indexes 68 items in total: 25 music videos, 30 DJ sets, and 13 radio stations. Of those, 45 are approved: 2 music videos, all "
+}

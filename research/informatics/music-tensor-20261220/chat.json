@@ -1,0 +1,136 @@
+{
+  "mute": true,
+  "errors": [],
+  "url": "https://staging.universalmind.tv/informatics/?area=quantum&entry=research",
+  "portalUI": true,
+  "question": "Using the I AM JSON Music Tensor Kernel, count all catalogue items by media type and give the approved total. How many Sound publications are indexed for both music and anxiety? Does the Music Atlas phrase rotation match M9 Beta, and does that prove any listener benefit? Cite the catalogue index and Atlas in under 160 words.",
+  "commandSent": true,
+  "sent": true,
+  "area": "quantum",
+  "modelRequested": true,
+  "http": 200,
+  "elapsedMs": 20883,
+  "response": {
+    "answer": "The **I AM JSON Music Tensor Kernel** indexes 68 catalogue items: [S1]\n\n- Music videos: 25 (2 approved)\n- DJ sets: 30 (30 approved)\n- Radio stations: 13 (13 approved)\n\n**Total approved: 45 of 68.** [S1]\n\n**Sound research:** 18 publications are indexed for both music and anxiety. These are research-topic matches, not tests of catalogue items. [S1]\n\n**Music Atlas:** Yes, the phrase rotation exactly matches M9 Beta: **4 → 8 → 7 → 5 → 1 → 2**. [S2] [S3]\n\n**Listener benefit:** No. The match is mathematical, not evidence of therapeutic or biological benefit. Catalogue approval is an editorial status, not a measured listener outcome. [S1] [S2]",
+    "model": "gpt-6.3-astra",
+    "provider": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "sources": [
+      "music-tensor-9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+      "music-atlas-2026-11-01-page-narrative-3",
+      "fibonacci-m9-p24"
+    ],
+    "usage": {
+      "totalTokens": 32305,
+      "qaSpend": {
+        "limitUSD": 1.65,
+        "chargedUpperUSD": 0.4340375000000001,
+        "calls": [
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 54326,
+            "outputTokenUpper": 16384,
+            "boundMethod": "UTF-8 bytes plus framing",
+            "reservedUSD": 1.498275,
+            "chargedUpperUSD": 0.1183875,
+            "usage": {
+              "input_tokens": 8891,
+              "input_tokens_details": {
+                "cache_write_tokens": 1750,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 1750
+                },
+                "cached_tokens": 2634
+              },
+              "output_tokens": 145,
+              "output_tokens_details": {
+                "reasoning_tokens": 110
+              },
+              "total_tokens": 9036
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 29763,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.1912375000000002,
+            "chargedUpperUSD": 0.13922500000000002,
+            "usage": {
+              "input_tokens": 11006,
+              "input_tokens_details": {
+                "cache_write_tokens": 2115,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 2115
+                },
+                "cached_tokens": 4384
+              },
+              "output_tokens": 33,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 11039
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 21605,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.0892625,
+            "chargedUpperUSD": 0.176425,
+            "usage": {
+              "input_tokens": 11602,
+              "input_tokens_details": {
+                "cache_write_tokens": 596,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 596
+                },
+                "cached_tokens": 6427
+              },
+              "output_tokens": 628,
+              "output_tokens_details": {
+                "reasoning_tokens": 445
+              },
+              "total_tokens": 12230
+            }
+          }
+        ]
+      }
+    },
+    "graph": {
+      "version": "743b43280464caa2b601ea52f9b95c2debe29f85626297cdabe52748c628f4d6",
+      "scoped": false,
+      "total": 1621,
+      "filters": {},
+      "query": "",
+      "includeRelated": false,
+      "sort": "genomics",
+      "queries": [
+        {
+          "total": 1621,
+          "groupBy": "collection",
+          "filters": {},
+          "ids": [
+            "youth-pmid-40109696",
+            "youth-pmid-41662046",
+            "youth-pmid-37151974"
+          ]
+        }
+      ]
+    }
+  },
+  "index": "9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+  "rendered": true,
+  "visibleSources": 3,
+  "passed": true
+}

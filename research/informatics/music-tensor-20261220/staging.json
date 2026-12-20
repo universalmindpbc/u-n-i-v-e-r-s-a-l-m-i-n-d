@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "stage": true,
+  "sourceHashes": [
+    "bb88766861c487edbfd5aa14dc3f34067af5dbc4467a3c322a15d0cfca09ea9d",
+    "f6438e261b45af54d6e19efc6705ce6f57543453f094c2d7542244873b7da07a"
+  ],
+  "version": "9676fa66d682f677ced03876f68bcfe5b17af19b800af3104e922fef143503c2",
+  "indexed": 68,
+  "byMedium": {
+    "musicVideo": 25,
+    "djSet": 30,
+    "radioStation": 13
+  },
+  "approved": 45,
+  "approvedByMedium": {
+    "musicVideo": 2,
+    "djSet": 30,
+    "radioStation": 13
+  },
+  "scoreDimensions": 37,
+  "observedScores": 1350,
+  "sharedTopicRecords": 132,
+  "relatedResearch": [
+    {
+      "name": "music",
+      "relationship": "research_topic_only",
+      "collection": "sound",
+      "filters": {
+        "intervention": [
+          "music"
+        ]
+      },
+      "total": 132,
+      "examples": [
+        "pmid-25806429",
+        "pmid-23435350"
+      ]
+    },
+    {
+      "name": "musicAndHrv",
+      "relationship": "research_topic_only",
+      "collection": "sound",
+      "filters": {
+        "intervention": [
+          "music"
+        ],
+        "measurement": [
+          "hrv"
+        ]
+      },
+      "total": 7,
+      "examples": [
+        "pmid-24883104",
+        "pmid-23847555"
+      ]
+    },
+    {
+      "name": "musicAndAnxiety",
+      "relationship": "research_topic_only",
+      "collection": "sound",
+      "filters": {
+        "intervention": [
+          "music"
+        ],
+        "condition": [
+          "anxiety"
+        ]
+      },
+      "total": 18,
+      "examples": [
+        "youth-pmid-40109696",
+        "youth-pmid-41662046"
+      ]
+    }
+  ],
+  "geometry": {
+    "version": "2026-11-01-page-narrative-3",
+    "models": [
+      "sequence",
+      "melody",
+      "scale",
+      "chromatic",
+      "fifths",
+      "tuning"
+    ],
+    "relationship": "published_phrase_model_matches_m9",
+    "atlasId": "fibonacci-m9-p24",
+    "modulus": 9,
+    "period": 24,
+    "phraseRotation": [
+      4,
+      8,
+      7,
+      5,
+      1,
+      2
+    ],
+    "interpretation": "The six Music Atlas models describe mathematical structures. No audio analysis or track-level match is implied."
+  },
+  "anonymousMemory": 401,
+  "remoteCalls": 12
+}
