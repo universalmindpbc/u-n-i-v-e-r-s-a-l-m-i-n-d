@@ -1,0 +1,276 @@
+{
+  "proof": "https://staging.universalmind.tv/informatics/research/?collection=all&view=search&topic=language%3Amasked-context&physiology=Heart+rate+%26+autonomic",
+  "mute": true,
+  "checks": [
+    {
+      "width": 390,
+      "count": "6 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 362,
+      "changedTrust": "0 papers",
+      "liveSelections": 50
+    },
+    {
+      "width": 1440,
+      "count": "6 papers",
+      "options": {
+        "topic": 152,
+        "journal": 651,
+        "category": 4,
+        "physiology": 4,
+        "target": 75,
+        "condition": 17,
+        "community": 6,
+        "age": 6,
+        "kind": 6,
+        "period": 2,
+        "trust": 3,
+        "jadad": 8
+      },
+      "panelWidth": 520
+    }
+  ],
+  "errors": [],
+  "health": {
+    "records": 1621,
+    "chapters": 37,
+    "topics": 155,
+    "placements": 1933,
+    "outsideChapters": 128,
+    "multipleCollections": 247,
+    "version": "bc1a9d2d204b7053f7230c56e83b821d22fc94cce1011a1ed25f4c191896be82",
+    "coverage": {
+      "collection": 1621,
+      "topic": 1493,
+      "journal": 1362,
+      "category": 391,
+      "physiology": 833,
+      "target": 316,
+      "condition": 537,
+      "community": 343,
+      "age": 1621,
+      "kind": 736,
+      "period": 1313,
+      "trust": 1099,
+      "jadad": 1621,
+      "chapter": 1493,
+      "related": 80,
+      "classification": 1617,
+      "neurotransmitter": 14,
+      "approach": 132,
+      "family": 467,
+      "measuredGene": 23
+    }
+  },
+  "request": {
+    "collection": "all",
+    "chapter": "0",
+    "view": "search",
+    "sort": "genomics",
+    "record": "",
+    "query": "",
+    "filters": {
+      "topic": [
+        "language:masked-context"
+      ],
+      "journal": [],
+      "category": [],
+      "physiology": [
+        "Heart rate & autonomic"
+      ],
+      "target": [],
+      "condition": [],
+      "community": [],
+      "age": [],
+      "kind": [],
+      "period": [],
+      "trust": [],
+      "jadad": []
+    },
+    "includeRelated": false,
+    "overflow": false
+  },
+  "modelRequested": true,
+  "http": 200,
+  "elapsedMs": 17799,
+  "response": {
+    "answer": "**Your selection: 6 distinct records.**\n\nVickhoff (2013) studied coordinated breathing during singing and mantra-like phrases [S1]. Bernardi (2001) found that reciting the rosary or yoga mantras slowed breathing toward six breaths per minute [S2].",
+    "model": "gpt-6.3-astra",
+    "provider": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "sources": [
+      "pmid-23847555",
+      "pmid-11751348"
+    ],
+    "usage": {
+      "totalTokens": 19448,
+      "qaSpend": {
+        "limitUSD": 2.25,
+        "chargedUpperUSD": 0.26593750000000005,
+        "calls": [
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 30055,
+            "outputTokenUpper": 16384,
+            "boundMethod": "UTF-8 bytes plus framing",
+            "reservedUSD": 1.1948875,
+            "chargedUpperUSD": 0.060725,
+            "usage": {
+              "input_tokens": 4462,
+              "input_tokens_details": {
+                "cache_write_tokens": 3630,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 3630
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 99,
+              "output_tokens_details": {
+                "reasoning_tokens": 59
+              },
+              "total_tokens": 4561
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 28333,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.1733625,
+            "chargedUpperUSD": 0.08837500000000001,
+            "usage": {
+              "input_tokens": 6974,
+              "input_tokens_details": {
+                "cache_write_tokens": 2512,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 2512
+                },
+                "cached_tokens": 3630
+              },
+              "output_tokens": 24,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 6998
+            }
+          },
+          {
+            "path": "/responses",
+            "model": "gpt-6.3-astra",
+            "inputTokenUpper": 17318,
+            "outputTokenUpper": 16384,
+            "boundMethod": "Provider-counted exact prefix plus new UTF-8 bytes and framing",
+            "reservedUSD": 1.0356750000000001,
+            "chargedUpperUSD": 0.1168375,
+            "usage": {
+              "input_tokens": 7403,
+              "input_tokens_details": {
+                "cache_write_tokens": 429,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 429
+                },
+                "cached_tokens": 6070
+              },
+              "output_tokens": 486,
+              "output_tokens_details": {
+                "reasoning_tokens": 422
+              },
+              "total_tokens": 7889
+            }
+          }
+        ]
+      }
+    },
+    "graph": {
+      "version": "bc1a9d2d204b7053f7230c56e83b821d22fc94cce1011a1ed25f4c191896be82",
+      "scoped": true,
+      "total": 6,
+      "filters": {
+        "topic": [
+          "language:masked-context"
+        ],
+        "physiology": [
+          "Heart rate & autonomic"
+        ]
+      },
+      "query": "",
+      "includeRelated": false,
+      "sort": "genomics",
+      "queries": [
+        {
+          "total": 6,
+          "groupBy": "collection",
+          "ids": [
+            "masked-language-wahbeh2026",
+            "masked-language-meditation2015",
+            "pmid-28497544",
+            "pmid-23847555",
+            "pmid-11751348",
+            "masked-language-gao2019"
+          ]
+        },
+        {
+          "total": 6,
+          "groupBy": "collection",
+          "ids": [
+            "masked-language-wahbeh2026",
+            "masked-language-gao2019",
+            "pmid-28497544",
+            "masked-language-meditation2015",
+            "pmid-23847555",
+            "pmid-11751348"
+          ]
+        }
+      ]
+    }
+  },
+  "rendered": true,
+  "passed": true,
+  "candidate": "af024b579cf66ae58f336a502aae11280ca424a8",
+  "serviceVersion": "4004eeaa-bb0f-445f-9f5b-43752db59aef",
+  "panthur": {
+    "uploads": [
+      "informatics/chapters/about.html",
+      "informatics/chapters/connect.html",
+      "informatics/chapters/geometry.html",
+      "informatics/chapters/language.html",
+      "informatics/chapters/molecular.html",
+      "informatics/chapters/partners.html",
+      "informatics/chapters/quantum.html",
+      "informatics/chapters/research.html",
+      "informatics/chapters/sound.html",
+      "informatics/chapters/transcription.html",
+      "informatics/chapters/vision.html",
+      "informatics/index.html",
+      "informatics/library.html",
+      "informatics/universal-one-context.js",
+      "informatics/universal-one.js"
+    ],
+    "preflights": {
+      "discoveryPages": 2685,
+      "completeExportSources": 1218,
+      "atlasRecords": 1001
+    }
+  }
+}
