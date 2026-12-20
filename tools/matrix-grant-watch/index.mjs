@@ -47,14 +47,26 @@ export function parseFeed(region, body) {
   if (!results.length) throw Error('Check source markup');
   return results;
 }
-async function search(region, request) {
+export const mrff='https://www.health.gov.au/our-work/mrff/grant-opportunities-calendar';
+export function australianCalls(html) {
+  const list=[];
+  for (const row of html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)||[]) {
+    const cells=Array.from(row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi),m=>plain(m[1]));
+    const url=row.match(/href="(https:\/\/www\.grants\.gov\.au\/Go\/Show\?GoUuid=[0-9a-f-]{36})"/i)?.[1];
+    if (!url || cells.length!==6 || !cells[0] || !/^(Open|Closed|Forthcoming)$/i.test(cells[4])) continue;
+    list.push({region:'AU',title:cells[0].slice(0,230),url,status:cells[4],close:dateOf(cells[3])});
+  }
+  if (!list.length) throw Error('Check MRFF format');
+  return list;
+}
+async function search(region, request, backup=false) {
   const opts = region==='US' ? {method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({keyword:'mental health',oppStatuses:'posted|forecasted',rows:100})} : {};
-  const response = await request(sources[region],{...opts,signal:AbortSignal.timeout(16000)});
+  const response = await request(backup?mrff:sources[region],{...opts,signal:AbortSignal.timeout(region==='AU'?10000:16000)});
   if (!response.ok) throw Error('Source unavailable');
   const body = await response.text();
   if (body.length>3000000) throw Error('Oversized source');
-  return parseFeed(region,body);
+  return backup?australianCalls(body):parseFeed(region,body);
 }
 const focus = [
   [8,/\b(mental (health|illness)|ptsd|trauma(tic)?|anxiety|depression|music|post[- ]traumatic|veterans?)\b/i],
@@ -65,6 +77,9 @@ export async function collect(day, previous={}, request=fetch, regions=Object.ke
   const settled=await Promise.allSettled(regions.map(async region=>{
     try { return await search(region,request); }
     catch(e) {
+      if (region==='AU') {
+        try {return await search(region,request,true)} catch {return search(region,request)}
+      }
       if (!['TimeoutError','TypeError'].includes(e.name)) throw e;
       return search(region,request);
     }
@@ -73,7 +88,7 @@ export async function collect(day, previous={}, request=fetch, regions=Object.ke
   settled.forEach((result,i)=>{
     const region=regions[i];
     if (result.status==='rejected') { failures.push(region); return; }
-    successes.push(sources[region]);
+    successes.push(region==='AU'&&result.value[0]?.url.startsWith('https://www.grants.gov.au/')?mrff:sources[region]);
     for (const item of result.value) {
       const {url,title,status,close}=item;
       const prior=previous[url];

@@ -10,3 +10,4 @@ The Grants view reads the latest seven daily reviews. Failed fetches remain visi
 
 Run node --test tools/matrix-grant-watch/review.test.mjs. Verify that the latest scan and review use the same date, that the trigger has a future UTC run time, and that the Matrix Grants view shows the same review.
 Apply deliveries.sql to record scheduled feed results separately from the editable daily brief.
+If the NHMRC calendar is unavailable, the Australian slot checks the federal MRFF calendar for dated GrantConnect calls. The receipt names the source actually used.

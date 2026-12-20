@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import app,{collect,scheduledDay,parseFeed,review,sources} from './index.mjs';
+import app,{mrff,collect,scheduledDay,parseFeed,review,sources} from './index.mjs';
 
 const now = new Date('2026-12-20T21:00:00Z');
 const body = {version:1,invocation_id:'example',trigger:{id:'t',name:'daily-grant-review',type:'schedule'},data:{scheduled_at:now.toISOString()}};
@@ -60,7 +60,7 @@ test('repair touches only missing sources, keeps earlier findings and claims a p
     return [{day,status:'complete'}];
   };
   const r=await review(day,run,async url=>{calls.push(url);if(calls.length===1)throw new TypeError('connection failed');return fake(url)});
-  assert.deepEqual(calls,[sources.AU,sources.AU]);
+  assert.deepEqual(calls,[sources.AU,mrff,sources.AU]);
   assert.equal(r.status,'complete');
 });
 test('one scheduled receipt even after a manual run, no duplicate brief',async()=>{
@@ -77,4 +77,11 @@ test('one scheduled receipt even after a manual run, no duplicate brief',async()
   };
   await deliver(day,run,fake);await deliver(day,run,()=>assert.fail());
   assert.equal(verified,1);assert.equal(paid,false);
+});
+
+test('AU fallback requires a GrantConnect call and reports the actual source',async()=>{
+ const body='<tr><td><a href="https://www.grants.gov.au/Go/Show?GoUuid=12345678-1234-1234-1234-123456789012">Mental health</a></td><td>Date</td><td>Date</td><td>10 Jan 27</td><td>Open</td><td></td></tr>';
+ const d=await collect('2026-12-22',{},async url=>new Response(url===mrff?body:'bad'),['AU']);
+ assert.deepEqual(d.sources,[mrff]);assert.equal(d.findings.length,1);
+ assert.equal(Object.values(d.inventory)[0].close,'2027-01-10');
 });
