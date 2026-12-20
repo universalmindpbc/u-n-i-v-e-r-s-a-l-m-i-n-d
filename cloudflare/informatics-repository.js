@@ -1,3 +1,4 @@
+import {musicInventory} from './informatics-music-graph.js';
 import {atlasInfo,publishedAtlas} from './informatics-atlas-graph.js';
 import {RepositoryError,graphCall,selection,citation} from './informatics-connector-graph.js';
 import {inventory as graphInventory,resolve,graphRecord} from './informatics-graph.js';
@@ -50,7 +51,7 @@ export function repository(db,env,base){
    (SELECT count(DISTINCT publication_id)::int FROM research.passages WHERE kind='full-text') full_texts,
    (SELECT count(DISTINCT s.publication_id)::int FROM research.passages s WHERE s.kind='full-text' AND ${reusable}) public_full_texts,
    (SELECT count(*)::int FROM research.atlas WHERE data->'family'->>'m9'='true') m9_family`,[]);
-  return wrap({counts:{...r,publications:graphInventory.records},graph:graphInventory,atlasIndex:atlasInfo,
+  return wrap({counts:{...r,publications:graphInventory.records},graph:graphInventory,atlasIndex:atlasInfo,musicTensor:musicInventory(),
    coverage:{databasePublications:r.publications,approvedYouthPublications:youthRecords.length,biofeedbackPublications:biofeedbackRecords.length,inflammationSourceRecords:inflammationRecords.length,sound528SourceRecords:sound528Records.length,note:'The public reader graph defines the publication inventory. Only eligible passages from the indexed subset are available.'},
    access:{records:'Public publication metadata, approved summaries and quotations; complete Atlas records and commentary.',passages:'CC BY and CC0 passages only, with source, attribution and licence. Other full texts remain outside public exports.',writing:false},links:{researchChapters:[...inflammationVersion.chapters.map(c=>base+'/api/v1/research-chapters/'+c.id),base+'/api/v1/research-chapters/528hz-sound-tuning'],publications:base+'/api/v1/publications',atlas:base+'/api/v1/atlas',openapi:base+'/api/v1/openapi.json',mcp:base+'/mcp',agentCard:base+'/.well-known/agent-card.json',guide:site+'connect.html',quantum:base+'/api/v1/quantum/oxtr-qrc-01',completeDataset:site+'exports/manifest.json'}});
  }

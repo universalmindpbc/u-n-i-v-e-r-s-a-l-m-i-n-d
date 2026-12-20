@@ -8,7 +8,7 @@ export const connectorTools=[
  definition('get_quantum_study','Read the recorded OXTR Quantum Atlas experiment, sequence definitions, actual measurements, comparison, timing, next test and downloads.',{id,section:{type:'string',enum:['summary','sequences','methods','measurements','comparison','next_test','timing','downloads']},offset:{type:'integer',minimum:0,maximum:16}}),
  definition('search','Find publication and Atlas record IDs. Fetch records before making study-specific claims.',{query:str},['query']),
  definition('fetch','Fetch an approved publication or Atlas overview from a search result ID. Atlas analysis sections are accessible through get_atlas_record; the URL returns the complete record.',{id},['id']),
- definition('get_inventory','Exact current counts, dataset version and access scope.'),
+ definition('get_inventory','Current research and Atlas counts, access scope and I AM music tensor summary. Follow the music topic filters with graph_search. Individual music records are excluded.'),
  ...graphDefinitions(definition,str,id,page),
  definition('get_publication','Read an approved publication by ID, DOI or PMID. Preserve quotations and evidence status.',{id},['id']),
  definition('get_passages','Read CC BY or CC0 full-text passages. Preserve attribution and licence. Other full texts are unavailable through this public connector.',{id,query:str,offset:page.offset,limit:{type:'integer',minimum:1,maximum:20}},['id']),

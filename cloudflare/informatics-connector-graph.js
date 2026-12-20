@@ -1,3 +1,4 @@
+import {musicReference} from './informatics-music-graph.js';
 import {atlasGraph,atlasArgs,atlasDescription,atlasLinks} from './informatics-atlas-graph.js';
 // Public research only. This module has no account, media, credential or model bindings.
 import {createGraph,conceptLabels,graphRecord,inventory,options,patternFields} from './informatics-graph.js';
@@ -70,7 +71,8 @@ export function graphCall(name,args,origin){
  if(name==='graph_publication'){
   const p=g.lookup(args.id.replace(/^publication:/,''));
   if(!p)throw new RepositoryError('No matching paper in this selection.',404);
-  return {...meta,record:describe(p,origin)};
+  const music=musicReference(p);
+  return {...meta,record:{...describe(p,origin),...(music?{musicTensor:music}:{})}};
  }
  if(name!=='graph_search')throw new RepositoryError('Unknown operation.',404);
  const {hits,...stats}=g.query({text:args.text||'',order:args.order||(args.text?'relevance':'reader'),groupBy:args.groupBy,offset});
