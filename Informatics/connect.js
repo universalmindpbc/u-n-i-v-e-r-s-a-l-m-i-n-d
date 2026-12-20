@@ -53,6 +53,8 @@ $('#test-mcp').onclick=async()=>{
    return r.structuredContent;
   };
   const d=await call('get_inventory'),g=await call('graph_search',{groupBy:'collection',order:'reader'});
+  const atlas=await call('graph_atlas',{modulus:9});
+  if(atlas.period!==24||atlas.atlas.records!==d.counts.atlas||atlas.snapshot.version!==d.graph.version)throw Error('Check the Atlas version and retry.');
   if(!g.records.length||g.selection.version!==d.graph?.version||g.total!==d.counts.publications)throw Error('The research graph and inventory differ. Please try again.');
   $('#tool-list').replaceChildren(...list.tools.map(t=>create('code',t.name)));
   s.textContent=`Research graph verified across ${g.total.toLocaleString('en-US')} publications. MCP offers ${list.tools.length} read-only tools and ${d.counts.atlas.toLocaleString('en-US')} Atlas records. Complete account setup in your chosen AI.`;

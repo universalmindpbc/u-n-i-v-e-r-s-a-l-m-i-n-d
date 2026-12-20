@@ -1,3 +1,4 @@
+import {atlasInfo,publishedAtlas} from './informatics-atlas-graph.js';
 import {RepositoryError,graphCall,selection,citation} from './informatics-connector-graph.js';
 import {inventory as graphInventory,resolve,graphRecord} from './informatics-graph.js';
 export {RepositoryError};
@@ -49,7 +50,7 @@ export function repository(db,env,base){
    (SELECT count(DISTINCT publication_id)::int FROM research.passages WHERE kind='full-text') full_texts,
    (SELECT count(DISTINCT s.publication_id)::int FROM research.passages s WHERE s.kind='full-text' AND ${reusable}) public_full_texts,
    (SELECT count(*)::int FROM research.atlas WHERE data->'family'->>'m9'='true') m9_family`,[]);
-  return wrap({counts:{...r,publications:graphInventory.records},graph:graphInventory,
+  return wrap({counts:{...r,publications:graphInventory.records},graph:graphInventory,atlasIndex:atlasInfo,
    coverage:{databasePublications:r.publications,approvedYouthPublications:youthRecords.length,biofeedbackPublications:biofeedbackRecords.length,inflammationSourceRecords:inflammationRecords.length,sound528SourceRecords:sound528Records.length,note:'The public reader graph defines the publication inventory. Only eligible passages from the indexed subset are available.'},
    access:{records:'Public publication metadata, approved summaries and quotations; complete Atlas records and commentary.',passages:'CC BY and CC0 passages only, with source, attribution and licence. Other full texts remain outside public exports.',writing:false},links:{researchChapters:[...inflammationVersion.chapters.map(c=>base+'/api/v1/research-chapters/'+c.id),base+'/api/v1/research-chapters/528hz-sound-tuning'],publications:base+'/api/v1/publications',atlas:base+'/api/v1/atlas',openapi:base+'/api/v1/openapi.json',mcp:base+'/mcp',agentCard:base+'/.well-known/agent-card.json',guide:site+'connect.html',quantum:base+'/api/v1/quantum/oxtr-qrc-01',completeDataset:site+'exports/manifest.json'}});
  }
@@ -102,14 +103,14 @@ export function repository(db,env,base){
   const vals=[family,q,numeric];
   const [count]=await db.query(`SELECT count(*)::int total FROM research.atlas WHERE ${clause}`,vals);
   const rows=await db.query(`SELECT id,modulus,data->>'name' name,data->'pisano_period' period,data->'family' family,sha256 FROM research.atlas WHERE ${clause} ORDER BY modulus LIMIT $4 OFFSET $5`,[...vals,limit,offset]);
-  return wrap({records:rows.map(r=>({...r,url:recordURL('atlas',r.id)})),page:page(offset,limit,count.total),family,query:q});
+  return wrap({records:rows.map(r=>({...publishedAtlas(r),url:recordURL('atlas',r.id)})),page:page(offset,limit,count.total),family,query:q});
  }
  async function atlasRecord(args){
   const id=textArg(args.id,'id',100),section=textArg(args.section,'section',200,'full');
   const modulus=Number(id.match(/^(?:m)?(\d+)$/i)?.[1])||0;
   const rows=await db.query('SELECT id,modulus,data,sha256 FROM research.atlas WHERE id=$1 OR modulus=$2 LIMIT 1',[id,modulus]);
   if(!rows.length)throw new RepositoryError('Atlas record not found.',404);
-  const r=rows[0];let data=r.data;
+  const r=publishedAtlas(rows[0]);let data=r.data;
   if(section==='summary')data={...Object.fromEntries(['id','name','modulus','pisano_period','family','conventions','geometry_summary','verification'].map(k=>[k,r.data[k]])),availableSections:Object.keys(r.data),analysisSections:['research','research_register','probability','m9_sequence_views','reduction_to_m9'].filter(k=>k in r.data)};
   else if(section!=='full')for(const key of section.split('.')){
    if(!data||typeof data!=='object'||['__proto__','constructor','prototype'].includes(key)||!Object.hasOwn(data,key))throw new RepositoryError('Atlas section not found.',404);

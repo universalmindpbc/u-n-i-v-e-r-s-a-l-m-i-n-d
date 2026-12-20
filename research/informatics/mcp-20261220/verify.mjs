@@ -33,10 +33,10 @@ const call=async(name,args={},error=false)=>{
 const report={stage,base:stage?base:'offline',checkedAt:new Date().toISOString(),checks:[],examples:[]};
 const save=()=>{if(stage)fs.writeFileSync(new URL('./staging.json',import.meta.url),JSON.stringify(report,null,2)+'\n')};
 const init=await send('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'research-parity',version:'1.0'}});
-assert.equal(init.serverInfo.version,'1.1.0');
+assert.equal(init.serverInfo.version,'1.2.0');
 const {tools}=await send('tools/list');
 report.tools=tools.map(t=>t.name);
-assert.equal(tools.length,14);assert(tools.every(t=>t.annotations.readOnlyHint&&!t.annotations.destructiveHint));
+assert.equal(tools.length,15);assert(tools.every(t=>t.annotations.readOnlyHint&&!t.annotations.destructiveHint));
 const inv=await call('get_inventory');
 assert.equal(inv.counts.publications,inventory.records);assert.equal(inv.counts.atlas,1001);
 assert.equal(inv.graph.version,inventory.version);report.counts=inv.counts;report.version=inventory.version;
@@ -59,6 +59,18 @@ await call('graph_search',{where:[{field:'trust'}]},true);
 await call('graph_search',JSON.parse('{"filters":{"__proto__":["private"]}}'),true);
 await call('graph_search',{private:true},true);
 await call('graph_publication',{id:'23847555',filters:{jadad:['5']}},true);
+const atlas=await call('graph_atlas',{modulus:9});
+assert.equal(atlas.period,24);assert.equal(atlas.atlas.records,1001);
+assert.deepEqual(atlas.records.map(r=>r.modulus),[6,9,12,16,18,24,36,48,72,144]);
+assert.equal((await call('graph_atlas',{period:24,family:'m9'})).total,5);
+assert.equal(atlas.register.exactDoiLinks.length,3);
+for(const edge of atlas.register.exactDoiLinks){
+ const linked=await call('graph_publication',{id:edge.doi});
+ assert.equal(linked.record.id,edge.publicationId);assert.deepEqual(linked.record.atlasLinks,[edge]);
+}
+await call('graph_atlas',{modulus:9,period:23},true);
+assert.equal((await call('graph_atlas',{modulus:1001})).period,560);
+report.atlas=atlas.atlas;
 const scope={collection:'sound',filters:{physiology:['Heart rate & autonomic']}};
 const selection=createGraph({...scope,view:'search'});
 const pairs=await call('graph_patterns',{...scope,left:'intervention',right:'measurement'});

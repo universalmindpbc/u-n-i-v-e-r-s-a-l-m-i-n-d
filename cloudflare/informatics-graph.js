@@ -5,6 +5,7 @@ export const fields=['collection','chapter',...researchFacets];
 export const patternFields=[...fields,'family','approach','measuredGene','neurotransmitter','intervention','measurement','mechanism'];
 export const inventory={...graph.counts,version:graph.version,coverage:graph.coverage};
 export const vocabulary=graph.labels;
+export const publicationDigest=graph.sourceSHA256;
 const {papers,labels,topics,chapters}=graph;
 const idMap=new Map(),adjacency=new Map();
 const values=(p,k,related)=>k==='community'&&related?[...p.edges.community,...p.edges.related]:p.edges[k]||[];

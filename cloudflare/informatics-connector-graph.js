@@ -1,3 +1,4 @@
+import {atlasGraph,atlasArgs,atlasDescription,atlasLinks} from './informatics-atlas-graph.js';
 // Public research only. This module has no account, media, credential or model bindings.
 import {createGraph,conceptLabels,graphRecord,inventory,options,patternFields} from './informatics-graph.js';
 
@@ -47,9 +48,14 @@ export function citation(p,origin){
   url:/^https?:\/\//i.test(p.url)?p.url:reader,reader};
 }
 export function describe(p,origin,path){
- return {...graphRecord(p),citation:citation(p,origin),path};
+ return {...graphRecord(p),citation:citation(p,origin),atlasLinks:atlasLinks(p.id),path};
 }
 export function graphCall(name,args,origin){
+ if(name==='graph_atlas'){
+  const result=atlasGraph(args,origin);
+  if(result.error)throw new RepositoryError(result.error);
+  return result;
+ }
  const {offset=0}=args;
  if(name==='graph_vocabulary'){
   const result=options(args.field,args.text,offset);
@@ -82,6 +88,7 @@ export function graphDefinitions(define,str,id,page){
   define('search_publications','Search the full reader by exact filters or query. Use format ids to page through ordered publication IDs. Existing plural filters remain valid.',{...scope,...page,format:{type:'string',enum:['records','ids']}}),
   define('graph_vocabulary','Look up field codes and labels. Use journal IDs family:frontiers or family:nature for publisher families. Page with nextOffset.',{field:dimension,text:str,offset},['field']),
   define('graph_search','Search Universal One’s public research graph. Use text for question relevance and shared paths. Use query for a strict reader text match. Filter values within a field are alternatives, fields intersect. Get distinct totals, group counts, six cited examples and nextOffset. Use order reader for the reader sort. Use graph_vocabulary for codes.',{...scope,text:str,groupBy:dimension,order:{type:'string',enum:['reader','relevance']},offset}),
+  define('graph_atlas',atlasDescription,atlasArgs),
   define('graph_patterns','Count unique publications linking two fields within the selection. Includes marginal counts, joint counts and example IDs. Intervention, measurement and mechanism are mentions. Verify examples with graph_publication. Shared indexing alone cannot establish causation.',{...scope,left:dimension,right:dimension,offset},['left','right']),
   define('graph_publication','Inspect a paper by ID, DOI or PMID. Repeat the selection to enforce its boundaries. Returns provenance, assessments, contexts, limitations and a link.',{...scope,id},['id'])
  ];

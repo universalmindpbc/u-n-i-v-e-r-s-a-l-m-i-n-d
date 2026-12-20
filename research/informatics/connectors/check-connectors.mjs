@@ -4,14 +4,14 @@ import {connectors,connectorTools,agentCard,openAPI} from '../../../cloudflare/i
 import {repository,recordsCSV} from '../../../cloudflare/informatics-repository.js';
 const env={ALLOWED_ORIGIN:'https://staging.universalmind.tv',DATASET_VERSION:'test',CONNECTOR_LIMIT:{limit:async()=>({success:true})}};
 let queries=[],researchCalls=0;
-const atlas={id:'fibonacci-m9-p24',modulus:9,sha256:'sample-source-hash',data:{id:'fibonacci-m9-p24',name:'M9',modulus:9,family:{m9:true},research:{hypothesis:'Unverified biological relationship'},probability:{interpretation:'Conditional calculation'},large:Array.from({length:200},(_,i)=>({i,text:'x'.repeat(1000)}))}};
+const atlas={id:'fixture-m9',modulus:9,sha256:'sample-source-hash',data:{id:'fibonacci-m9-p24',name:'M9',modulus:9,family:{m9:true},research:{hypothesis:'Unverified biological relationship'},probability:{interpretation:'Conditional calculation'},large:Array.from({length:200},(_,i)=>({i,text:'x'.repeat(1000)}))}};
 const db={query:async(sql,args)=>{queries.push({sql,args});if(sql.includes('SELECT count(*)::int total'))return [{total:1}];if(sql.includes('SELECT\n'))return [{publications:811,atlas:1001,full_texts:149,public_full_texts:100,m9_family:111}];if(sql.includes('research.atlas'))return [atlas];if(sql.includes('SELECT id,data FROM research.publications'))return [{id:'paper',data:{title:'A study',doi:'10.123/example',authors:['Researcher']}}];if(sql.includes('research.passages'))return [];return [{id:'paper',data:{title:'A study'}}];}};
 const research=async(env,request)=>{researchCalls++;assert.equal(env.QUOTA_SCOPE,'connectors');const q=await request.json();assert.ok(q.question);return Response.json({answer:'A cited result [S1]',sources:[{id:'paper'}],model:'test-model',version:'test'});};
 const base='https://connector.example';
 async function run(path,body,headers={}){const r=await connectors(new Request(base+path,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json',...headers},...(body!==undefined?{body:typeof body==='string'?body:JSON.stringify(body)}:{})}),env,db,research);return {status:r.status,headers:r.headers,data:await r.json().catch(()=>null)};}
 const rpc=(method,params={})=>({jsonrpc:'2.0',id:1,method,params});
 assert.equal((await run('/mcp',rpc('initialize',{protocolVersion:'2025-11-25'}))).data.result.protocolVersion,'2025-11-25');
-assert.equal((await run('/mcp',rpc('tools/list'))).data.result.tools.length,14);
+assert.equal((await run('/mcp',rpc('tools/list'))).data.result.tools.length,15);
 assert.equal((await run('/mcp')).status,405);
 assert.equal((await run('/mcp','{')).data.error.code,-32700);
 assert.equal((await run('/mcp',rpc('ping',null))).data.error.code,-32602);
