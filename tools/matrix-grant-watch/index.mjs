@@ -50,7 +50,7 @@ export function parseFeed(region, body) {
 async function search(region, request) {
   const opts = region==='US' ? {method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({keyword:'mental health',oppStatuses:'posted|forecasted',rows:100})} : {};
-  const response = await request(sources[region],{...opts,signal:AbortSignal.timeout(10000)});
+  const response = await request(sources[region],{...opts,signal:AbortSignal.timeout(16000)});
   if (!response.ok) throw Error('Source unavailable');
   const body = await response.text();
   if (body.length>3000000) throw Error('Oversized source');
@@ -61,9 +61,14 @@ const focus = [
   [5,/\b(genomics?|gene expression|neuroscience|digital health|brain health|phd|doctoral|neuropsychiatric)\b/i],
   [3,/\b(youth|young people|young adults|adolescents?|wellbeing|well-being|early-career|clinical trials?|research data|artificial intelligence)\b/i]
 ];
-export async function collect(day, previous={}, request=fetch) {
-  const regions=Object.keys(sources);
-  const settled=await Promise.allSettled(regions.map(r=>search(r,request)));
+export async function collect(day, previous={}, request=fetch, regions=Object.keys(sources)) {
+  const settled=await Promise.allSettled(regions.map(async region=>{
+    try { return await search(region,request); }
+    catch(e) {
+      if (!['TimeoutError','TypeError'].includes(e.name)) throw e;
+      return search(region,request);
+    }
+  }));
   const successes=[], failures=[], inventory={...previous}, changes=[];
   settled.forEach((result,i)=>{
     const region=regions[i];
@@ -115,9 +120,32 @@ async function sql(query,params) {
   return (await response.json()).rows;
 }
 export async function review(day, run=sql, request=fetch) {
-  const [last]=await run('SELECT scan_day::text AS day,inventory::text AS items FROM grant_watch.scans ORDER BY scan_day DESC LIMIT 1',[]);
-  if(last?.day>=day) return {duplicate:true};
-  const d=await collect(day,JSON.parse(last?.items||'{}'),request);
+  const [last]=await run(`SELECT s.scan_day::text AS day,s.inventory::text AS items,s.failures::text AS failed,
+      r.sources::text AS links,r.findings::text AS notes FROM grant_watch.scans s
+      LEFT JOIN grant_watch.reviews r ON r.review_day=s.scan_day ORDER BY s.scan_day DESC LIMIT 1`,[]);
+  const retry=last?.day===day;
+  const missing=retry ? JSON.parse(last.failed||'[]').filter(k=>Object.hasOwn(sources,k)) : undefined;
+  if (last?.day>day || (retry && !missing.length)) return {duplicate:true};
+  const d=await collect(day,JSON.parse(last?.items||'{}'),request,missing);
+  if (retry) {
+    // Retry only missing feeds. Keep the original human review and all other source results.
+    if (d.failures.length===missing.length) return {unchanged:true};
+    const links=Array.from(new Set([...JSON.parse(last.links),...d.sources]));
+    const notes=JSON.parse(last.notes);
+    const seen=new Set(notes.map(x=>x.url));
+    const room=Math.max(0,4-notes.filter(x=>!x.profile).length);
+    const added=d.findings.filter(x=>!seen.has(x.url)).slice(0,room);
+    const rows=await run(`WITH repaired AS (
+        UPDATE grant_watch.scans SET checked_at=now(),inventory=$2::jsonb,failures=$3::jsonb
+        WHERE scan_day=$1::date AND failures=$7::jsonb RETURNING scan_day
+      )
+      UPDATE grant_watch.reviews r SET checked_at=now(),status=$4::text,sources=$5::jsonb,findings=$6::jsonb
+        FROM repaired WHERE r.review_day=repaired.scan_day
+        RETURNING r.review_day::text AS day,r.status`,
+      [day,JSON.stringify(d.inventory),JSON.stringify(d.failures),d.status,JSON.stringify(links),
+        JSON.stringify([...notes,...added].slice(0,8)),last.failed]);
+    return rows[0]||{duplicate:true};
+  }
   // The two hand-checked items on the initial day stay visible. One atomic claim per Sydney day.
   const rows=await run(`
     WITH scan AS (

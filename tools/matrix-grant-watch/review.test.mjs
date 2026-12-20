@@ -46,3 +46,20 @@ test('a repeat delivery stops before any source search or second write',async()=
   const result=await review('2026-12-21',async()=>{ count++;return [{day:'2026-12-21'}] },()=>assert.fail());
   assert.equal(result.duplicate,true);assert.equal(count,1);
 });
+test('repair touches only missing sources, keeps earlier findings and claims a partial run once',async()=>{
+  const calls=[], day='2026-12-21';
+  const original=await collect(day,{},fake,['US','EU','Wellcome']);
+  const last={day,items:JSON.stringify(original.inventory),failed:'["AU"]',
+    links:JSON.stringify(original.sources),notes:JSON.stringify(original.findings)};
+  const run=async(query,params)=>{
+    if(!params.length) return [last];
+    assert.equal(params[3],'complete');assert.equal(params[6],last.failed);
+    assert.deepEqual(JSON.parse(params[5]).slice(0,3),original.findings);
+    assert.equal(JSON.parse(params[5]).length,4);
+    assert.equal(JSON.parse(params[4]).length,4);
+    return [{day,status:'complete'}];
+  };
+  const r=await review(day,run,async url=>{calls.push(url);if(calls.length===1)throw new TypeError('connection failed');return fake(url)});
+  assert.deepEqual(calls,[sources.AU,sources.AU]);
+  assert.equal(r.status,'complete');
+});
