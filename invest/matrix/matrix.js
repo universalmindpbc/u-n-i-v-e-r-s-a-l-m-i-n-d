@@ -4,7 +4,7 @@
     const $ = selector => root.querySelector(selector);
     const work=$(".work"), studio=$(".studio");
     const labels=["All","People","Business","Government","Artists"];
-    const screens=["Pipeline","Network","Directory","Funding","Broadcast","Task Force","Patterns","Strategy"];
+    const screens=["Pipeline","Network","Directory","Funding","Broadcast","Task Force","Patterns","Strategy","Grants"];
     const stages=["Research","Introduction","Meeting","Proposal"];
     const icons = {
       back:'<path d="M20 12H4m6-6-6 6 6 6"/>',
@@ -34,7 +34,7 @@
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
-    let fx;
+    let fx,delivery=null;
     let token="",busy=false,terms=[],links=[],reviews=[],evidence=null;
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
@@ -43,7 +43,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
+      delivery=meta.delivery;fx=meta.comparison;evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const artistEvidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -224,6 +224,11 @@
         '<div class="cluster">'+button('profile-'+indexOf(r),'Open profile '+icon("next"),'actionLink')+
         source(fact?.url||b.url||r.intel.facts?.find(f=>f.url)?.url||"","Check source")+'</div>';
     }
+    function agentHeader(){
+      const line=delivery?.checked?("Last automatic check · "+delivery.checked+" Sydney"):"No completed automatic check recorded";
+      const items=(delivery?.feeds||[]).map(d=>'<span class="'+(d.ok?"":"warning")+'">'+safe(d.name)+(d.ok?" · checked":" · unavailable")+'</span>').join("");
+      return '<header class="agentHeader"><div class="rail"><h2 class="minor">Grant agent</h2><span class="compact">Runs daily · '+safe(line)+'</span></div><div class="agentFeeds">'+items+'</div></header>';
+    }
     function sinceYesterday(){
       if(!reviews.length)return '<p class="watchLine">Daily grant check unavailable. Review dates at the source.</p>';
       const d=reviews[0],fresh=d.day===today(),n=d.notes.length;
@@ -237,8 +242,10 @@
       };
       const prev=reviews.slice(1).filter(x=>x.notes.length);
       const heading=fresh?"Since yesterday":"Last grant check";
-      return '<details class="watchLine"><summary><span>'+heading+'</span><small>'+safe(d.status==="baseline"?"First review · "+n+" items":status)+' · '+safe(stamp(d))+'</small></summary>'+
-        '<p class="compact">'+(fresh?'':'No check recorded today. ')+(d.status==="failed"?"The search did not finish.":d.status==="partial"?"Some sources were unavailable.":safe(d.source_count)+" public sources checked.")+' Review these findings before acting.</p>'+
+      const first=d.notes[0];
+      const lead=first?'<div class="latestGrant"><div><span class="compact">'+safe(heading)+' · '+safe(first.kind)+'</span><strong>'+safe(first.title)+'</strong><p>'+safe(first.action)+'</p></div>'+source(first.url,"Official source")+'</div>':"";
+      return lead+'<details class="watchLine"><summary><span>'+heading+'</span><small>'+safe(d.status==="baseline"?"First review · "+n+" items":status)+' · '+safe(stamp(d))+'</small></summary>'+
+        '<p class="compact">'+(fresh?'':'No check recorded today. ')+(d.status==="failed"?"The search did not finish.":d.status==="partial"?"Some sources were unavailable.":safe(d.source_count)+" references in this review.")+' Review these findings before acting.</p>'+
         (n?'<div class="newsGrid">'+d.notes.map(renderNote).join("")+'</div>':'')+
         prev.map(x=>'<details><summary>Earlier review · '+safe(stamp(x))+'</summary><div class="newsGrid">'+x.notes.map(renderNote).join("")+'</div></details>').join("")+'</details>';
     }
@@ -269,7 +276,7 @@
         '<circle r="'+radius+'" class="orb" '+(a?'':'stroke-dasharray="4 4"')+'/>'+
         '<circle r="26" class="core"/><text y="1">'+label+'</text><circle r="38" class="hit"/></g>';
       }).join("");
-      return '<div class="grantHeader rail"><div><h3 class="minor">Grants</h3><p class="compact">'+rows.length+' grant, scholarship and philanthropy prospects · reviewed '+safe(rows[0].checked)+'</p></div><div class="cluster">'+
+      return '<div class="grantHeader rail"><div><h3 class="minor">Ranked opportunities</h3><p class="compact">'+rows.length+' grant, scholarship and philanthropy prospects · reviewed '+safe(rows[0].checked)+'</p></div><div class="cluster">'+
         '<details class="legend"><summary>How to read this</summary><p>Start at 01. Colour combines mission fit, relationship and progress. Red includes closed rounds. Green marks the first leads to check. Larger circles show larger published Australian dollar amounts on a compressed scale. A dashed circle means we lack a comparable amount. Check the award basis and current round before acting. Select one circle for its next step.</p></details>'+
         button("grantlist",showGrantList?"Show circles":"Ranked list","actionLink")+'</div></div>'+
         '<div class="grantKey">'+heatNames.map((s,i)=>'<span class="heat h'+i+'">'+s+'</span>').join("")+'<small>Size shows the published amount in A$. Dashed circles need an amount.</small></div>'+
@@ -304,14 +311,14 @@
       const f=state.lens,ordered=roster.filter(eligible).sort((a,b)=>compare(a,b));
       const active=ordered.filter(r=>r.committed===0||r.action&&!r.done);
       const dueNow=ordered.filter(activeDue).sort((a,b)=>compare(a,b,"due"));
-      const menu=sections.slice(0,6).map((l,i)=>button("lens-"+i,l,"",pressed(i===f))).join("");
+      const menu=sections.slice(0,6).map((l,i)=>i===2?"":button("lens-"+i,l,"",pressed(i===f))).join("");
       const summary='<div class="rail intro"><h2 class="sectionTitle">Strategy<span class="violet">.</span></h2><div class="cluster">'+button("screen-6","View patterns","actionLink")+theory()+button("gates","Research stage gates "+icon("next"),"actionLink")+button("screen-3","Funding "+icon("next"),"actionLink")+'</div></div>'+
         '<div class="filters subnav" aria-label="Strategy views">'+menu+'</div>';
       if(f===1){
         let n=0;
         return summary+window.matrixGlobal.replaceAll("</article>",()=>button("region-"+n,"Review "+regions[n++]+" priorities "+icon("next"),"actionLink")+"</article>");
       }
-      if(f===2)return summary+sinceYesterday()+grantField(grantRows());
+      if(f===2)return agentHeader()+sinceYesterday()+grantField(grantRows());
       const sources=funding().map((l,i)=>{
         const sum=roster.filter(r=>r.bucket===l).reduce((t,r)=>t+r.committed,0);
         return button("lens-"+(6+i),'<span>'+l+'</span><strong>US$185,000</strong><small>'+fmt(Math.max(0,185000-sum))+' to secure</small>',"target",pressed(f===6+i));
@@ -600,7 +607,8 @@
       "Preview a personalised email for a contact. Sending is disabled.",
       "See team roles and follow-up tasks, who owns them and when they are due.",
       "Look for shared contacts, overdue actions and gaps in the current selection.",
-      "Start with Today. See who to approach next, why they fit and what to do."
+      "Start with Today. See who to approach next, why they fit and what to do.",
+      "See the grant agent’s daily findings, deadlines and ranked opportunities."
     ];
     const tabBar=$(".tabs");
     const tip=document.createElement("div");
@@ -625,12 +633,59 @@
     tabBar.addEventListener("focusout",hideHelp);
     root.addEventListener("pointerdown",e=>{hideHelp();touchTab=e.pointerType==="touch"&&!!tabOf(e)});
     root.addEventListener("keydown",e=>{touchTab=false;if(e.key==="Escape")hideHelp()});
+    // Standalone reading surface. Leave the live view mounted to preserve unsaved edits and scroll.
+    function quietMode(){
+      const d=document.createElement("dialog");
+      d.className="quietRoom";
+      d.setAttribute("aria-label","Zen mode");
+      const s=state.screen, current=roster[state.id];
+      const grants=s===7&&state.lens===2;
+      const selected=Array.from(work.querySelectorAll(".opLine [data-go^=profile]"),n=>roster[Number(n.dataset.go.split("-")[1])]);
+      const list=state.profile?[current]:s===3?gates:grants?grantRows():s===7&&selected.length?[...new Set(selected)]:s===5?roster.filter(r=>r.action&&!r.done&&eligible(r)).sort((a,b)=>compare(a,b,"due")):ids().map(i=>roster[i]);
+      let pos=Math.max(0,list.indexOf(grants?grantSelection:current));
+      if(!state.profile&&s===3)pos=phase;
+      const graph=$("um-matrix-network"),resume=graph&&!graph.paused;
+      if(resume){graph.paused=true;graph.animate()}
+      const draw=()=>{
+        const r=list[pos];
+        const title=!r?"Nothing pending":Array.isArray(r)?safe(r[1]):r.name;
+        const copy=!r?"":Array.isArray(r)?safe(r[4]):safe(r.action&&!r.done?r.action:step(r));
+        const label=!r?"":Array.isArray(r)?r[0]+" · US"+fmt(budget.usd[pos]):safe(r.bucket)+(r.date&&!r.done?" · "+safe(r.date):"");
+        d.innerHTML='<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button>'+
+          '<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p></article>'+
+          (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':"");
+      };
+      function move(delta){if(list.length<2)return;pos=(pos+list.length+delta)%list.length;draw();d.querySelector('[data-shift="'+delta+'"]').focus({preventScroll:true})}
+      d.addEventListener("click",e=>{
+        if(e.target.closest("[data-exit]"))d.close();
+        const nav=e.target.closest("[data-shift]");if(nav)move(+nav.dataset.shift);
+      });
+      d.addEventListener("keydown",e=>{
+        e.stopPropagation();
+        if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();move(e.key==="ArrowRight"?1:-1)}
+      });
+      const btn=$('.tabs .quiet');
+      d.addEventListener("close",()=>{
+        d.remove();document.body.classList.remove("matrixQuiet");btn.setAttribute("aria-pressed","false");
+        if(resume&&graph.isConnected){graph.paused=false;graph.animate()}
+        resizeCanvas();
+      },{once:true});
+      hideHelp();draw();studio.append(d);document.body.classList.add("matrixQuiet");
+      btn.setAttribute("aria-pressed","true");d.showModal();
+    }
+
     function render(){
       hideHelp();
       const s=state.screen;
+      if(!state.profile){
+        const next=new URL(location.href);
+        next.searchParams.delete("profile");next.hash="";
+        next.searchParams.set("view",s===7&&state.lens===2?"grants":s===6?"strategy":screens[s].toLowerCase().replace(" ","-"));
+        if(next.href!==location.href)history.replaceState(null,"",next);
+      }
       studio.classList.toggle("zen",state.zen);
       studio.classList.toggle("inside",state.profile||s!==0);
-      $(".tabs nav").innerHTML=[7,0,1,2,3,4,5].map(i=>button("screen-"+i,screens[i],"",i===(s===6?7:s)?'aria-current="page"':"")).join("");
+      $(".tabs nav").innerHTML=[7,8,0,1,2,3,4,5].map(i=>button("screen-"+i,screens[i],"",i===(s===7&&state.lens===2?8:s===6?7:s)?'aria-current="page"':"")).join("");
       const zen=$(".tabs .quiet");
       zen.innerHTML=icon("zen",17)+(state.zen?"Exit Zen":"Zen mode");
       zen.setAttribute("aria-pressed",String(state.zen));
@@ -685,7 +740,7 @@
       const [action,index]=trigger.dataset.go.split("-"),i=Number(index);
       let focus=trigger.dataset.go;
       const scroll=$(".split .list,.mailList,.directory")?.scrollTop;
-      if(action==="screen"){graphState=null;setScreen(i);state.lens=0;}
+      if(action==="screen"){graphState=null;setScreen(i===8?7:i);state.lens=i===8?2:0;}
       else if(action==="lens"||action==="region"){setScreen(7);state.lens=action==="region"?9+i:i;window.scrollTo(0,0)}
       else if(action==="grantlist"){showGrantList=!showGrantList}
       else if(action==="map"){graphState=null;setScreen(1);state.id=i;window.scrollTo(0,0)}
@@ -699,7 +754,7 @@
       else if(action==="evidence"){const title=$("#evHeading")||$(".evPanel");if(title){title.focus({preventScroll:true});title.scrollIntoView({block:"start"})}return}
       else if(action==="record"||action==="gate"){phase=i}
       else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
-      else if(action==="zen")state.zen=!state.zen;
+      else if(action==="zen"){quietMode();return}
       else if(action==="cat"){state.group=i;state.id=ids()[0]??state.id;}
       else if(action==="pick"){
         state.id=i;state.focus=0;
@@ -817,7 +872,7 @@
       ctx.globalAlpha=1;
     }
     function paint(now){
-      if(!visible||document.hidden||reduce.matches||!settings.motion||stopped){raf=0;return}
+      if(document.body.classList.contains("matrixQuiet")||!visible||document.hidden||reduce.matches||!settings.motion||stopped){raf=0;return}
       if(now-last>55){
         t+=Math.min(.12,(now-last)*.001);last=now;
         if(w>0)wave(t);
@@ -852,6 +907,10 @@
       load(await response.json());
       const requested=new URLSearchParams(location.search).get("profile"), found=roster.findIndex(r=>r.key===requested);
       if(found>=0){state.id=found;state.profile=true;}
+      else if(["network","pipeline","directory","strategy","broadcast","task-force"].includes(new URLSearchParams(location.search).get("view"))){
+        const view=new URLSearchParams(location.search).get("view");
+        state.screen={network:1,pipeline:0,directory:2,strategy:7,broadcast:4,"task-force":5}[view];
+      }
       else if(location.hash==="#grants"||new URLSearchParams(location.search).get("view")==="grants")state.lens=2;
       else if(location.hash==="#plan"||new URLSearchParams(location.search).get("view")==="funding")state.screen=3;
       status.textContent="";

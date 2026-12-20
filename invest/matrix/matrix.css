@@ -568,3 +568,19 @@
 
 #um-matrix-studio um-matrix-network .participation-network{width:100%;margin:0}
 #um-matrix-studio um-matrix-network .network-utility{padding-inline-end:32px}
+body.matrixQuiet{overflow:hidden}
+body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hidden!important;pointer-events:none}
+#um-matrix-studio dialog.quietRoom{box-sizing:border-box;color:var(--ink);background:var(--bg);width:100vw;height:100dvh;max-height:none;max-width:none;border:0;padding:0;margin:0;overflow:auto}
+#um-matrix-studio dialog.quietRoom[open]{display:grid;grid-template-rows:auto 1fr auto;gap:30px;padding:clamp(22px,4vw,64px)}
+#um-matrix-studio .quietRoom::backdrop{background:#080908}
+#um-matrix-studio .quietRoom .quietExit{justify-self:end;color:var(--dim);font-size:15px;padding:10px}
+#um-matrix-studio .quietRoom article{align-self:center;justify-self:center;text-align:center;width:min(100%,710px);overflow-wrap:anywhere}
+#um-matrix-studio .quietRoom article h2{font-size:clamp(32px,5.1vw,72px);font-weight:300;letter-spacing:-.045em;line-height:1.1;margin:22px 0}
+#um-matrix-studio .quietRoom .quietAction{font-size:clamp(18px,1.6vw,24px);line-height:1.5;color:var(--dim);max-width:48ch;margin:auto;text-wrap:balance}
+#um-matrix-studio .quietNav{display:flex;align-items:center;justify-content:center;gap:20px;color:var(--dim);font-size:13px}
+#um-matrix-studio .quietNav button{display:grid;place-items:center;width:44px;height:44px}
+#um-matrix-studio .agentHeader{padding:26px 0 18px}
+#um-matrix-studio .agentFeeds{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:13px;color:var(--dim)}
+#um-matrix-studio .latestGrant{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:20px 0}
+#um-matrix-studio .latestGrant strong{display:block;font-weight:400;font-size:clamp(18px,1.6cqw,24px);margin:6px 0}
+#um-matrix-studio .latestGrant p{color:var(--dim)}

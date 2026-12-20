@@ -59,6 +59,15 @@ export function australianCalls(html) {
   if (!list.length) throw Error('Check MRFF format');
   return list;
 }
+export async function regionalCalendar(request) {
+  const r=await request("https://staging.universalmind.tv/invest/matrix/au-calendar.php",{signal:AbortSignal.timeout(16000),redirect:'error'});
+  if(!r.ok)throw Error("Regional calendar unavailable");
+  const rows=await r.json();
+  const calls=rows.filter(([id,title,,status])=>/^[0-9a-f-]{36}$/i.test(id)&&title&&/^(Open|Closed|Forthcoming)$/i.test(status))
+    .map(([id,title,close,status])=>({region:'AU',title:plain(title).slice(0,230),url:'https://www.grants.gov.au/Go/Show?GoUuid='+id,status,close:dateOf(close)}));
+  if(!calls.length)throw Error("No dated calls");
+  return calls;
+}
 async function search(region, request, backup=false) {
   const opts = region==='US' ? {method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({keyword:'mental health',oppStatuses:'posted|forecasted',rows:100})} : {};
@@ -78,7 +87,7 @@ export async function collect(day, previous={}, request=fetch, regions=Object.ke
     try { return await search(region,request); }
     catch(e) {
       if (region==='AU') {
-        try {return await search(region,request,true)} catch {return search(region,request)}
+        try {return await search(region,request,true)} catch {return regionalCalendar(request)}
       }
       if (!['TimeoutError','TypeError'].includes(e.name)) throw e;
       return search(region,request);

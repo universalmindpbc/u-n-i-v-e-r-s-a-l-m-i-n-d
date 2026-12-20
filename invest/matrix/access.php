@@ -55,7 +55,7 @@ if ($unlock && $allowed && !defined('UM_MATRIX_API')) {
             }
         });
         $returnView=$_POST['return_view']??'';
-        header('Location: ./'.(in_array($returnView,['grants','funding'],true)?'?view='.$returnView:''), true, 303); exit;
+        header('Location: ./'.(in_array($returnView,['grants','funding','network','pipeline','directory','strategy','broadcast','task-force'],true)?'?view='.$returnView:''), true, 303); exit;
     } else {
         room_audit('matrix-denied', $_SESSION['invite']);
         http_response_code(403);

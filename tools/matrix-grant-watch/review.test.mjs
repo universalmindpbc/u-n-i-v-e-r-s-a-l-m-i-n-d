@@ -59,8 +59,8 @@ test('repair touches only missing sources, keeps earlier findings and claims a p
     assert.equal(JSON.parse(params[4]).length,4);
     return [{day,status:'complete'}];
   };
-  const r=await review(day,run,async url=>{calls.push(url);if(calls.length===1)throw new TypeError('connection failed');return fake(url)});
-  assert.deepEqual(calls,[sources.AU,mrff,sources.AU]);
+  const r=await review(day,run,async url=>{calls.push(url);if(calls.length===1)throw new TypeError('connection failed');if(url.includes('au-calendar'))return Response.json([['12345678-1234-1234-1234-123456789012','Mental health','22 Jan 27','Open']]);return fake(url)});
+  assert.deepEqual(calls,[sources.AU,mrff,"https://staging.universalmind.tv/invest/matrix/au-calendar.php"]);
   assert.equal(r.status,'complete');
 });
 test('one scheduled receipt even after a manual run, no duplicate brief',async()=>{
