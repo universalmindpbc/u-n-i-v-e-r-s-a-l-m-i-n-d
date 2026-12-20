@@ -506,3 +506,36 @@
  #um-matrix-studio .grantInfo{padding-bottom:56px}
  #um-matrix-studio .grantInfo h4{font-size:24px}
 }
+
+/* The research register is independent of the funding scenario. */
+#um-matrix-studio .evPanel{border-block:1px solid var(--line);padding:32px 0;margin:32px 0;scroll-margin:40px}
+#um-matrix-studio .evPanel .cluster{margin-top:18px;gap:18px}
+#um-matrix-studio .evTabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:22px 0}
+#um-matrix-studio button.evChoice{align-items:flex-start;flex-direction:column;font-size:15px;background:#121214;border-radius:8px;padding:14px;border:1px solid transparent;line-height:1.45}
+#um-matrix-studio .evChoice[aria-pressed=true]{background:#1a1623;border-color:var(--accent)}
+#um-matrix-studio .evFlag{font-size:13px;color:var(--dim);display:inline-flex;align-items:center;gap:8px}
+#um-matrix-studio .evFlag::before{content:"";width:8px;height:8px;border-radius:50%;border:1px solid currentColor;flex-shrink:0}
+#um-matrix-studio .evFlag:not(.emptyRecord)::before{background:currentColor}
+#um-matrix-studio .evFlag.review{color:#f3cb84}
+#um-matrix-studio .evFlag.verified{color:#92d9ab}
+#um-matrix-studio .evFlag.attention{color:#ff9f98}
+#um-matrix-studio .evRow{border-bottom:1px solid var(--hair);display:grid;grid-template-columns:minmax(135px,1fr) 2fr;gap:10px;align-items:baseline;padding:11px 0;font-size:15px}
+#um-matrix-studio .evItem{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;padding:4px 0;overflow-wrap:anywhere}
+#um-matrix-studio .evItem small{color:var(--dim)}
+#um-matrix-studio .evTitle{font-size:21px;letter-spacing:-.03em;padding:6px 0 10px}
+#um-matrix-studio .evPanel .next{margin-top:16px}
+#um-matrix-studio .evAdd{margin-top:14px;padding:12px 0}
+#um-matrix-studio .evAdd summary{cursor:pointer;color:var(--accent);width:fit-content}
+#um-matrix-studio .evForm{display:grid;grid-template-columns:1.2fr 2.5fr .7fr auto;align-items:end;gap:12px;margin-top:15px}
+#um-matrix-studio .evForm label{display:grid;gap:6px;font-size:13px;color:var(--dim);min-width:0}
+#um-matrix-studio .evForm :is(input,select){box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font-size:16px;background:var(--paper);color:var(--ink);height:44px}
+#um-matrix-studio .evForm output{grid-column:1/-1;color:#f3cb84}
+@container matrix (max-width:880px){
+ #um-matrix-studio .evTabs{grid-template-columns:repeat(2,1fr)}
+ #um-matrix-studio .evChoice:last-child{grid-column:1/-1}
+ #um-matrix-studio .evForm{grid-template-columns:minmax(0,1fr)}
+}
+@container matrix (max-width:510px){
+ #um-matrix-studio .evRow{grid-template-columns:minmax(0,1fr);gap:5px}
+ #um-matrix-studio button.evChoice{font-size:14px;padding:10px}
+}

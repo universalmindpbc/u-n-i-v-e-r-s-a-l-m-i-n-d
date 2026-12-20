@@ -222,6 +222,15 @@
   chapterNavigation=initChapters(research,chapters,labels,'Universal Light research',disposers);
  }
  if(layout==='section-06'){
+  const gates=main.querySelector('.room-gates');
+  if(gates){
+   const choices=gates.querySelectorAll('[data-rg]');
+   const panels=gates.querySelectorAll('.rg-panel');
+   choices.forEach((choice,i)=>choice.addEventListener('click',()=>{
+    choices.forEach(x=>x.setAttribute('aria-pressed',String(x===choice)));
+    panels.forEach((x,k)=>{x.hidden=k!==i;});
+   }));
+  }
   const heading=main.querySelector(':scope > .room-heading'),traction=main.querySelector('.milestone-top'),research=main.querySelector('.research-tracks'),deployment=main.querySelector('.deployment');
   if(heading&&traction&&research&&deployment){
    const deck=document.createElement('article');deck.className='milestone-deck';heading.before(deck);

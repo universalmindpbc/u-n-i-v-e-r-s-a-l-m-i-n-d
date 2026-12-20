@@ -34,7 +34,7 @@
     const sectors={music:"Music & culture",technology:"Technology",philanthropy:"Philanthropy",research:"Scientific research",capital:"Strategic capital",defence:"Defence"};
     const names=["Unassigned","Jo","Ben"];
     const roles=["Funding","Performance","Investment"];
-    let token="",busy=false,terms=[],links=[],reviews=[];
+    let token="",busy=false,terms=[],links=[],reviews=[],evidence=null;
     const normal=v=>v.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]/gu,"");
     const mark=(i,size=26)=>{
       const r=roster[i];
@@ -42,7 +42,7 @@
       return '<img class="artist-mark" src="assets/entry-flower.png" alt="" width="'+size+'" height="'+size+'">';
     };
     function load({items,artists,edits,csrf,research={},briefs,...meta}){
-      reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
+      evidence=meta.evidence;reviews=meta.reviews||[];terms=meta.terms;links=meta.links;budget=meta.budget;
       // Look up research independently of the editable workflow. Do not export it to Broadcast.
       const evidence=new Map(Object.entries(research.artists||{}).map(([name,value])=>[normal(name),value]));
       const addrKeys=new Map();
@@ -357,6 +357,59 @@
       ["Optional","Computer vision","Subset","Hyperspectral imaging · optional Phase 1 research","If hyperspectral imaging shows a signal above noise that supports accurate, repeatable inference of OXTR gene transcription, the team can review the next investment. We will look first to available funds within the US$555,000 target, then explore additional funding if needed.","M2 12Q12-3 22 12Q12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"]
     ];
     const ok=i=>i===4||Number.isInteger(counts[i])&&counts[i]>=[50,10,50,100][i]&&counts[i]<=10000;
+    const recordTypes={protocol:"Study plan",registration:"Trial registration",synapse:"Synapse dataset",publication:"Publication",proof:"Archive proof"};
+    const recordStates={verified:"Verified",review:"In review",attention:"Needs attention"};
+    const decisions={unlocked:"Unlocked",pending:"Pending",hold:"On hold"};
+    const phaseRows=i=>(evidence||[]).filter(x=>Number(x.phase)===i);
+    function evidencePanel(){
+      if(!Array.isArray(evidence))return '<p class="lede">Evidence unavailable. Check the register before reporting a decision.</p>';
+      const entries=phaseRows(phase),decision=entries.find(x=>x.kind==="decision");
+      const decisionLabel=decisions[decision?.status]||"No decision recorded";
+      const rows=Object.entries(recordTypes).map(([kind,title])=>{
+        const matches=entries.filter(x=>x.kind===kind);
+        return '<div class="evRow"><span>'+title+'</span><div>'+(matches.length?matches.map(x=>
+          '<div class="evItem"><span class="evFlag '+safe(x.status)+'">'+safe(recordStates[x.status])+'</span>'+
+          source(x.link,"Version "+x.revision)+'<small>'+safe(x.day)+' · '+(Number(x.shared)?"Cleared for investors":"Internal")+'</small></div>'
+        ).join(""):'<span class="evFlag emptyRecord">No link yet</span>')+'</div></div>';
+      }).join("");
+      const next=entries.some(x=>x.status==="attention")?"Check the flagged record with the research lead.":
+        entries.some(x=>x.status==="review")?"Ask the research lead to verify the linked record.":
+        !entries.some(x=>x.status==="verified")?"Ask the research lead for the study plan or a versioned record.":"Check the funding decision separately before discussing a release.";
+      const controls=gates.map((g,i)=>{
+        const items=phaseRows(i).filter(x=>x.kind!=="decision");
+        const mark=["attention","review","verified"].find(k=>items.some(x=>x.status===k));
+        return button("record-"+i,'<span>'+(i===4?"Computer vision":g[0])+'</span><small class="evFlag '+(mark||"emptyRecord")+'">'+
+          (mark?recordStates[mark]:"No records")+'</small>',"evChoice",pressed(i===phase));
+      }).join("");
+      return '<section class="evPanel" aria-label="Evidence by phase"><div class="rail"><div><p class="kicker">Research register</p><h3 class="minor">Evidence</h3></div>'+
+        '<p class="compact">Funding · '+safe(decisionLabel)+(decision?' · '+safe(decision.day):'')+'</p></div>'+
+        '<p class="lede fine">This register stays separate from the scenario. Green confirms a reviewed record. Funding requires its own decision.</p>'+
+        '<div class="evTabs">'+controls+'</div><div class="evTitle" aria-live="polite">'+gates[phase][3]+'</div>'+rows+
+        '<p class="next">'+next+'</p><details class="evAdd"><summary>Link evidence for review</summary>'+
+        '<p class="lede fine">Use a permanent link from Synapse, DeSci Publish, a trial registry, OSF, PubMed, Informatics or a DOI. Keep participant information, passwords and access tokens out of this form.</p>'+
+        '<form class="evForm"><label>Record type<select name="kind">'+Object.entries(recordTypes).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join("")+'</select></label>'+
+        '<label>Study record URL<input type="url" required name="link" maxlength="480" placeholder="https://" autocomplete="off"></label>'+
+        '<label>Version<input required name="revision" pattern="[A-Za-z0-9._\\-]{1,32}" maxlength="32" placeholder="v1"></label>'+
+        '<button type="submit" class="solid">Save for review</button><output role="status"></output></form></details>'+
+        '<div class="cluster">'+source("https://www.synapse.org/Synapse:syn78380796","Synapse archive")+source("https://publish.desci.com/","DeSci Publish")+
+        source("https://universalmind.tv/informatics/read/provenance.html","Archive history")+'</div></section>';
+    }
+    async function submitEvidence(form){
+      if(busy)return;
+      const output=form.querySelector("output");
+      const data={phase,...Object.fromEntries(new FormData(form))};
+      busy=true;output.textContent="Saving…";form.querySelector("button").disabled=true;
+      try{
+        const res=await fetch(endpoint+"?route=evidence",{method:"POST",headers:{"Content-Type":"application/json","X-Matrix-Token":token},body:JSON.stringify(data)});
+        if(res.status===403){clear();return}
+        const reply=await res.json();
+        if(!res.ok||!Array.isArray(reply.evidence))throw Error();
+        evidence=reply.evidence;render();
+        status.textContent="Evidence register refreshed";
+        $(".evPanel").scrollIntoView({block:"nearest"});
+      }catch{output.textContent="Unable to confirm the record. Check the link, type and version, then try again."}
+      finally{busy=false;form.querySelector("button").disabled=false;}
+    }
     function funnel(){
       const costs=budget.usd,price=i=>"US"+fmt(costs[i]);
       const eligibleGate=i=>i===0||i===1||i===4&&vision||i===2&&passed[1]||i===3&&passed[1]&&passed[2];
@@ -374,7 +427,7 @@
         '<label><input type="checkbox" class="box" data-pass '+(passed[phase]?'checked ':'')+(ok(phase)?'':'disabled')+'>'+(phase===4?'Model a reliable signal':'Model successful review')+'</label></div>'+
         '<p class="outcome">'+(passed[phase]?(next?'Next proposed release · '+price(next)+' for Phase '+next:phase===4?'Further funding review · amount to confirm':phase===0?'Prototype review complete in this scenario. Clinical funding has its own approvals.':'Final review in this scenario.'):(next?'A successful review opens '+price(next)+' for Phase '+next+'.':'Awaiting review in this scenario.'))+'</p>')+'</div></div>'+
         '<div class="rail"><div><p class="kicker">Clinical research'+(vision?' + computer vision':'')+'</p><h3 class="minor">US'+fmt(amount)+'</h3></div><div><p class="kicker">Including Phase 0</p><h3 class="minor">US'+fmt(amount+costs[0])+' of US$555,000</h3></div>'+button("resetgates","Reset scenario","thin")+'</div>'+
-        '<p class="lede fine">Illustrative estimates within the raise. Clinical release requires funding, ethics, protocol and milestone approvals. This simulation saves no decisions. '+safe(budget.source)+' · '+safe(budget.date)+' · US$'+Number(budget.rate).toFixed(6)+' per A$1. Phase 0 is budgeted in USD.</p></section>';
+        '<p class="lede fine">Illustrative estimates within the raise. Clinical release requires funding, ethics, protocol and milestone approvals. This simulation saves no decisions. '+safe(budget.source)+' · '+safe(budget.date)+' · US$'+Number(budget.rate).toFixed(6)+' per A$1. Phase 0 is budgeted in USD.</p></section>'+evidencePanel();
     }
 
     function mail(){
@@ -583,6 +636,7 @@
       finally{busy=false;work.inert=false;}
     }
     root.addEventListener("submit",e=>{
+      if(e.target.matches(".evForm")){e.preventDefault();submitEvidence(e.target);return}
       if(!e.target.matches(".editor"))return;
       e.preventDefault();
       const fields=Object.fromEntries(new FormData(e.target)),r=roster[state.id];
@@ -616,7 +670,7 @@
         field.focus();return;
       }
       else if(action==="gates"){setScreen(3);render();$(".funnel").scrollIntoView({block:"start"});return}
-      else if(action==="gate"){phase=i}
+      else if(action==="record"||action==="gate"){phase=i}
       else if(action==="resetgates"){phase=0;vision=false;passed.fill(false);counts.fill(0)}
       else if(action==="zen")state.zen=!state.zen;
       else if(action==="cat")state.group=i;
@@ -677,7 +731,7 @@
         if(e.target.matches("[data-vision]")){vision=e.target.checked;passed[4]=false;phase=4}
         if(e.target.matches("[data-pass]")){passed[phase]=e.target.checked&&ok(phase);if(!passed[phase]&&phase===1)passed[2]=false;if(!passed[2])passed[3]=false;}
         if(e.target.matches("[data-count]")&&ok(phase))return;
-        const left=$(".gateScroll").scrollLeft;$(".funnel").outerHTML=funnel();$(".gateScroll").scrollLeft=left;return;
+        const left=$(".gateScroll").scrollLeft;$(".evPanel")?.remove();$(".funnel").outerHTML=funnel();$(".gateScroll").scrollLeft=left;return;
       }
       const {field,index}=e.target.dataset;
       if(field)save(Number(index),{[field]:e.target.checked});

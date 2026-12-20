@@ -13,7 +13,53 @@ $commit = $release['commit'] ?? '';
 if (!preg_match('/^[a-f0-9]{40}$/D',$commit)) room_json([],503);
 $content=$base.'/.private/releases/'.$commit.'/content';
 require_once $content.'/funding-store.php';
+// Only links to study records enter the review queue. No results or participant data.
+function gate_link(string $kind,string $url): bool {
+    if(strlen($url)>480 || !filter_var($url,FILTER_VALIDATE_URL))return false;
+    $p=parse_url($url);
+    if(!$p || $p['scheme']!=='https' || array_intersect(['user','pass','port','fragment'],array_keys($p)))return false;
+    $path=$p['path']??'';
+    if(strlen($path)<2 || preg_match('~(?:\.\.|%|\\\\)~',$path))return false;
+    $host=strtolower($p['host']);
+    if(isset($p['query'])&&!(in_array($host,['www.anzctr.org.au','anzctr.org.au'],true)&&preg_match('/\A(?:id|ACTRN)=[0-9A-Z]+\z/iD',$p['query'])))return false;
+    $synapse=($host==='www.synapse.org'||$host==='synapse.org') && preg_match('#^/Synapse:syn[0-9]+(?:[./][a-zA-Z0-9._/-]+)?$#D',$path);
+    $registry=($host==='clinicaltrials.gov'&&preg_match('#^/study/NCT[0-9]{8}/?$#D',$path)) ||
+       (in_array($host,['www.anzctr.org.au','anzctr.org.au'],true)&&preg_match('~^/Trial/(?:Registration|RegistrationPreview)/~i',$path) && isset($p['query']));
+    $doi=$host==='doi.org'&&preg_match('~^/10\.[0-9]{4,9}/.+$~D',$path);
+    $archive=$host==='publish.desci.com' || ($host==='universalmind.tv'&&str_starts_with($path,'/informatics/read/'));
+    return match($kind) {
+      'synapse'=>(bool)$synapse,'registration'=>(bool)$registry,
+      'protocol'=>$doi||$synapse||$registry||$archive||$host==='osf.io',
+      'publication'=>$doi||$host==='publish.desci.com'||$host==='pubmed.ncbi.nlm.nih.gov',
+      'proof'=>$archive||$doi, default=>false
+    };
+}
+function gate_read(): ?array {
+    try {
+        $out=[];
+        foreach(funding_sql("SELECT phase,kind,link,revision,status,recorded::date::text AS day,shared FROM research_gate.staff ORDER BY recorded DESC",[],true) as $row){
+            if($row['kind']==='decision'||gate_link($row['kind'],$row['link']))$out[]=$row;
+        }
+        return $out;
+    }catch(Throwable $e){error_log('Matrix evidence unavailable');return null;}
+}
+function gate_submit(array $req): void {
+    $phase=$req['phase']??null;$kind=$req['kind']??null;$link=$req['link']??null;$revision=$req['revision']??null;
+    if(!is_int($phase)||$phase<0||$phase>4||!is_string($kind)||!is_string($link)||!is_string($revision)||
+       !preg_match('/\A[A-Za-z0-9._-]{1,32}\z/D',$revision)||!gate_link($kind,$link)||
+       array_diff(array_keys($req),['phase','kind','link','revision']))room_json(['message'=>'Use a study record link and a version number.'],422);
+    funding_sql('INSERT INTO research_gate.records(phase,kind,link,revision) VALUES($1,$2,$3,$4) ON CONFLICT DO NOTHING',[$phase,$kind,$link,$revision],true);
+    room_audit('matrix-evidence',$_SESSION['invite'],'phase-'.$phase);
+    room_json(['evidence'=>gate_read()]);
+}
+
 try {
+    if ($method==='POST' && ($_GET['route']??'')==='evidence') {
+        if(($_SERVER['CONTENT_LENGTH']??0)>1500||!str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json'))room_json([],400);
+        $proposal=json_decode(file_get_contents('php://input',false,null,0,1501),true);
+        if(!is_array($proposal))room_json([],400);
+        gate_submit($proposal);
+    }
     $db=funding_private();
     if ($method==='GET') {
         room_audit('matrix-view', $_SESSION['invite']);
@@ -52,7 +98,8 @@ try {
         require_once $base.'/room-fx.php';
         $fx=room_fx();
         $budget=['usd'=>array_merge([33000],array_map(static fn($aud)=>(int)round($aud*$fx['rate']),[35150,81300,154450,48000])),'rate'=>$fx['rate'],'date'=>$fx['date'],'source'=>$fx['source']];
-        room_json(compact('reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
+        $evidence=gate_read();
+        room_json(compact('evidence','reviews','budget','items','artists','edits','research','briefs')+['csrf'=>$_SESSION['csrf'],'terms'=>FUNDING_TERMS,'links'=>FUNDING_LINKS]);
     }
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);
