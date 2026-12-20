@@ -4808,7 +4808,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  Quantum dot-enabled infrared hyperspectral imaging with single-pixel detection. (https://pubmed.ncbi.nlm.nih.gov/38802359/)
 
- Light, science & applications · 2024
+ Light, science & applications (Nature Portfolio) · 2024
 
  Journal publication
 
@@ -5088,7 +5088,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  Advances in human oxytocin measurement: challenges and proposed solutions. (https://pubmed.ncbi.nlm.nih.gov/35999276/)
 
- Molecular psychiatry · 2023
+ Molecular psychiatry (Nature Portfolio) · 2023
 
  Review
 
@@ -5418,7 +5418,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  Transdermal optical imaging revealed different spatiotemporal patterns of facial cardiovascular activities. (https://pubmed.ncbi.nlm.nih.gov/30002447/)
 
- Scientific reports · 2018
+ Scientific reports (Nature Portfolio) · 2018
 
  Journal publication
 
@@ -5494,7 +5494,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15)
 
  Investigation on the influence of the skin tone on hyperspectral imaging for free flap surgery. (https://pubmed.ncbi.nlm.nih.gov/38886457/)
 
- Scientific reports · 2024
+ Scientific reports (Nature Portfolio) · 2024
 
  Journal publication
 
@@ -5808,7 +5808,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  Assessment of hyperspectral imaging and CycleGAN-simulated narrowband techniques to detect early esophageal cancer. (https://pubmed.ncbi.nlm.nih.gov/37993660/)
 
- Scientific reports · 2023
+ Scientific reports (Nature Portfolio) · 2023
 
  Journal publication
 
@@ -6834,7 +6834,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  The Global Relationship between Chromatin Physical Topology, Fractal Structure, and Gene Expression. (https://pubmed.ncbi.nlm.nih.gov/28117353/)
 
- Scientific reports · 2017
+ Scientific reports (Nature Portfolio) · 2017
 
  Journal publication
 
@@ -6996,7 +6996,7 @@ Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Me
 
  Positional distribution of transcription factor binding sites in Arabidopsis thaliana. (https://pubmed.ncbi.nlm.nih.gov/27117388/)
 
- Scientific reports · 2016
+ Scientific reports (Nature Portfolio) · 2016
 
  Journal publication
 
@@ -10182,7 +10182,7 @@ Exploratory intervention-response research; see study-specific findings and limi
 
  Longitudinal genome-wide methylation study of PTSD treatment using prolonged exposure and hydrocortisone (https://doi.org/10.1038/s41398-021-01513-5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational Psychiatry · 2021
+ Translational Psychiatry (Nature Portfolio) · 2021
 
  Longitudinal molecular analysis within a randomised augmentation trial; 42 participants in the reported table
 
@@ -10204,7 +10204,7 @@ Exploratory intervention-response research; see study-specific findings and limi
 
  No evidence for intervention-associated DNA methylation changes in monocytes of patients with posttraumatic stress disorder (https://doi.org/10.1038/s41598-022-22177-1) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Scientific Reports · 2022
+ Scientific Reports (Nature Portfolio) · 2022
 
  Pre/post treatment study; isolated monocytes from 60 women with PTSD
 
@@ -10374,7 +10374,7 @@ Exploratory intervention-response research; see study-specific findings and limi
 
  Epigenome-wide association study of posttraumatic stress disorder identifies novel loci in U.S. military veterans (https://doi.org/10.1038/s41398-022-01822-3) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational Psychiatry · 2022
+ Translational Psychiatry (Nature Portfolio) · 2022
 
  Saliva methylation EWAS; 1,135 male European–American veterans
 
@@ -10440,7 +10440,7 @@ Exploratory intervention-response research; see study-specific findings and limi
 
  Genome-wide differentially methylated genes associated with posttraumatic stress disorder and longitudinal change in methylation in rape survivors (https://doi.org/10.1038/s41398-021-01608-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational Psychiatry · 2021
+ Translational Psychiatry (Nature Portfolio) · 2021
 
  Discovery EWAS in 48 women; targeted longitudinal analyses in 96 participants
 
@@ -12186,7 +12186,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  A meta-analysis of blood cytokine network alterations in psychiatric patients: comparisons between schizophrenia, bipolar disorder and depression. (https://pubmed.ncbi.nlm.nih.gov/26903267/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2016
+ Molecular psychiatry (Nature Portfolio) · 2016
 
  Meta-analysis
 
@@ -12360,7 +12360,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  The longitudinal associations of inflammatory biomarkers and depression revisited: systematic review, meta-analysis, and meta-regression. (https://pubmed.ncbi.nlm.nih.gov/32807846/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2021
+ Molecular psychiatry (Nature Portfolio) · 2021
 
  Systematic review and longitudinal meta-analysis
 
@@ -12464,7 +12464,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Association of inflammation with depression and anxiety: evidence for symptom-specificity and potential causality from UK Biobank and NESDA cohorts. (https://pubmed.ncbi.nlm.nih.gov/34135474/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2021
+ Molecular psychiatry (Nature Portfolio) · 2021
 
  Cohort and Mendelian-randomization analysis
 
@@ -12516,7 +12516,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Augmentation therapy with minocycline in treatment-resistant depression patients with low-grade peripheral inflammation: results from a double-blind randomised clinical trial. (https://pubmed.ncbi.nlm.nih.gov/33504955/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2021
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2021
 
  Randomized placebo-controlled trial
 
@@ -12792,7 +12792,7 @@ Clinical-risk groups show a small pooled IL-6 elevation, yet IL-6 did not reliab
 
  A Randomized, Double-Blind, Placebo-Controlled Clinical Trial of Tocilizumab, An Interleukin-6 Receptor Antibody, For Residual Symptoms in Schizophrenia. (https://pubmed.ncbi.nlm.nih.gov/29090685/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2018
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2018
 
  Randomized placebo-controlled trial
 
@@ -13276,7 +13276,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Treatment of bipolar depression with minocycline and/or aspirin: an adaptive, 2×2 double-blind, randomized, placebo-controlled, phase IIA clinical trial. (https://pubmed.ncbi.nlm.nih.gov/29362444/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Translational psychiatry · 2018
+ Translational psychiatry (Nature Portfolio) · 2018
 
  Adaptive factorial randomized trial
 
@@ -13732,7 +13732,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Anxiety disorders and inflammation in a large adult cohort. (https://pubmed.ncbi.nlm.nih.gov/23612048/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2013
+ Translational psychiatry (Nature Portfolio) · 2013
 
  Large cross-sectional cohort analysis
 
@@ -13930,7 +13930,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Inflammatory and oxidative stress markers in post-traumatic stress disorder: a systematic review and meta-analysis. (https://pubmed.ncbi.nlm.nih.gov/35477973/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2022
+ Molecular psychiatry (Nature Portfolio) · 2022
 
  Systematic review and meta-analysis
 
@@ -14008,7 +14008,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Pro- and anti-inflammatory cytokines Interleukin-6 and Interleukin-10 predict therapy outcome of female patients with posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/36351891/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2022
+ Translational psychiatry (Nature Portfolio) · 2022
 
  Prospective stress-challenge treatment cohort
 
@@ -14060,7 +14060,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Acute stress responses of autonomous nervous system, HPA axis, and inflammatory system in posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/36732491/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2023
+ Translational psychiatry (Nature Portfolio) · 2023
 
  Controlled laboratory stress study
 
@@ -14456,7 +14456,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Cortisol and inflammatory biomarker levels in youths with attention deficit hyperactivity disorder (ADHD): evidence from a systematic review with meta-analysis. (https://pubmed.ncbi.nlm.nih.gov/34413283/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2021
+ Translational psychiatry (Nature Portfolio) · 2021
 
  Systematic review and meta-analysis
 
@@ -14638,7 +14638,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Gut microbiota and plasma cytokine levels in patients with attention-deficit/hyperactivity disorder. (https://pubmed.ncbi.nlm.nih.gov/35197458/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2022
+ Translational psychiatry (Nature Portfolio) · 2022
 
  Case-control microbiome and cytokine study
 
@@ -15032,7 +15032,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Low-dose memantine attenuated methadone dose in opioid-dependent patients: a 12-week double-blind randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/25988317/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Scientific reports · 2015
+ Scientific reports (Nature Portfolio) · 2015
 
  Randomized placebo-controlled trial
 
@@ -15202,7 +15202,7 @@ A randomized contingency-management study provides another counterexample: the g
 
  Exploring cannabidiol effects on inflammatory markers in individuals with cocaine use disorder: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/34331010/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2021
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2021
 
  Secondary biomarker analysis of randomized trial
 

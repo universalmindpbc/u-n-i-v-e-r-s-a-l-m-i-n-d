@@ -34,10 +34,21 @@ function readable(html){
 function text(html){return html.replace(/<aside\b[\s\S]*?<\/aside>/g,'').replace(/<svg\b[\s\S]*?<\/svg>/g,'').replace(/<(script|style)\b[\s\S]*?<\/\1>/g,'').replace(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g,(_,href,label)=>label+' ('+href+')').replace(/<\/(?:h[1-6]|p|li|section|article|div|summary|blockquote|dd|dt)>/g,'\n\n').replace(/<[^>]+>/g,'').replace(/&(?:amp|lt|gt|quot|#39|nbsp);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'",'&nbsp;':' '})[x]).replace(/[ \t]+/g,' ').replace(/\n\s*\n(?:\s*\n)+/g,'\n\n').trim();}
 const csvCell=v=>{let s=typeof v==='object'?JSON.stringify(v):String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
 function exportsFor(key,title,chapters,selected,html){
-  const pack={...metadata,title,recordCount:selected.length,chapters,records:selected};
+  // Preserve the original provenance of unchanged individual downloads.
+  // Aggregate indexes always describe the current complete reader.
+  let source=metadata;
+  const priorPath=path.join(site,'exports/research',key+'.json');
+  if(key.startsWith('records/') && fs.existsSync(priorPath)){
+    const {title:previousTitle,records:previous,recordCount,chapters:priorChapters,...stamp}=JSON.parse(fs.readFileSync(priorPath,'utf8'));
+    if(previousTitle===title && recordCount===1 && !priorChapters.length &&
+        stamp.schema===metadata.schema && stamp.rights===metadata.rights &&
+        JSON.stringify(stamp.trustLegend)===JSON.stringify(metadata.trustLegend) &&
+        JSON.stringify(previous)===JSON.stringify(selected)) source=stamp;
+  }
+  const pack={...source,title,recordCount:selected.length,chapters,records:selected};
   write('exports/research/'+key+'.json',JSON.stringify(pack)+'\n');
   const fields=['record_type','id','title','year','doi','trust_score','summary','limitations','source_urls','record_json'];
-  const rows=[['metadata','__metadata__',title,'','','','','','',metadata],...chapters.map(c=>['chapter',String(c.number),c.title,'','',c.trustScore??'',(c.overview||[]).join('\n'),'','',c]),...selected.map(r=>['publication',r.id,r.title,r.year,r.doi,corpus.score(r)||'',r.summary,r.limitation,r.urls,r])];
+  const rows=[['metadata','__metadata__',title,'','','','','','',source],...chapters.map(c=>['chapter',String(c.number),c.title,'','',c.trustScore??'',(c.overview||[]).join('\n'),'','',c]),...selected.map(r=>['publication',r.id,r.title,r.year,r.doi,corpus.score(r)||'',r.summary,r.limitation,r.urls,r])];
   write('exports/research/'+key+'.csv',fields.join(',')+'\r\n'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n');
   const readingPath=key.startsWith('records/')?'read/publications/'+publications.get(selected[0].id):'read/research/'+key+'.html';
   write('exports/research/'+key+'.txt',title+'\nUpdated '+metadata.updatedAt+'\n'+origin+base+readingPath+'\n\n'+legend.chapter+'\n\n'+text(html)+'\n');

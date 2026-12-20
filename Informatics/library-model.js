@@ -2,6 +2,25 @@
 // Shared calculations for the reader, filters and downloadable records.
 (() => {
   const journalKey = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,'and').replace(/^the\s+/,'').replace(/\([^)]*\)|\s*[:=].*$/g,'').replace(/[^a-z0-9]/g,'');
+  // Current journal families. A DOI registrant alone also matches legacy titles
+  // that have moved to other publishers. Preserve explicitly reviewed assignments.
+  const familyJournals = {
+    nature: new Set(["celldiscovery", "communicationsphysics", "eye", "internationaljournaloforalscience", "journalofhumanhypertension", "lightscienceandapplications", "molecularpsychiatry", "nature", "naturecommunications", "naturegenetics", "naturehumanbehaviour", "naturemethods", "naturenanotechnology", "natureneuroscience", "naturephotonics", "naturephysics", "naturereviewsneuroscience", "neuropsychopharmacology", "npjagingandmechanismsofdisease", "npjmentalhealthresearch", "npjquantuminformation", "npjsystemsbiologyandapplications", "scientificreports", "translationalpsychiatry"]),
+    frontiers: new Set(["frontiersinagingneuroscience", "frontiersinbehavioralneuroscience", "frontiersindigitalhealth", "frontiersingenetics", "frontiersinhumanneuroscience", "frontiersinimmunology", "frontiersinmolecularbiosciences", "frontiersinmolecularneuroscience", "frontiersinneuroscience", "frontiersinpediatrics", "frontiersinpharmacology", "frontiersinphysiology", "frontiersinpsychiatry", "frontiersinpsychology", "frontiersinpublichealth", "frontiersinvirtualreality"]),
+  };
+  function assignPublisherFamily(record) {
+    if (record.publisherFamily) return record;
+    const key = record.journalKey || journalKey(record.journalLabel || record.journal);
+    const doi = String(record.doi || '').trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'');
+    if (familyJournals.frontiers.has(key) && doi.startsWith('10.3389/')) {
+      record.publisherFamily = 'frontiers';
+      record.publisherFamilyLabel = 'Frontiers';
+    } else if (familyJournals.nature.has(key) && doi.startsWith('10.1038/')) {
+      record.publisherFamily = 'nature';
+      record.publisherFamilyLabel = 'Nature Portfolio';
+    }
+    return record;
+  }
   const citationNumber = value => {
     if (Number.isInteger(value) && value >= 0) return value;
     const match = String(value || '').match(/citations:\s*(\d[\d,]*)/i);
@@ -67,5 +86,5 @@
     const value=jadadStatus(record);
     return !selected || selected===value.status || /^[0-5]$/.test(selected) && value.status==='assessed' && value.score===Number(selected);
   }
-  globalThis.UniversalResearchModel = {journalKey,citationNumber,maximumCount,identity,uniqueCount,deduplicate,statistics,matchesStudy,paperTrustScore,matchesPaperTrust,matchesTopicTrust,jadadStatus,matchesJadad};
+  globalThis.UniversalResearchModel = {journalKey,assignPublisherFamily,citationNumber,maximumCount,identity,uniqueCount,deduplicate,statistics,matchesStudy,paperTrustScore,matchesPaperTrust,matchesTopicTrust,jadadStatus,matchesJadad};
 })();

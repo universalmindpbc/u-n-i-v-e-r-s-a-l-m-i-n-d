@@ -4959,7 +4959,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42389090/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Scientific reports · 2025
+Scientific reports (Nature Portfolio) · 2025
 
  Randomized controlled trial report · double blinding not verified
 
@@ -6253,7 +6253,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/42389090/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Scientific reports · 2025
+Scientific reports (Nature Portfolio) · 2025
 
  Randomized controlled trial report · double blinding not verified
 

@@ -2274,7 +2274,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33725578/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Translational psychiatry · 2021
+Translational psychiatry (Nature Portfolio) · 2021
 
  Review / synthesis
 
@@ -5582,7 +5582,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/21559213/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Npj mental health research · 2025
+Npj mental health research (Nature Portfolio) · 2025
 
  Randomized controlled trial report · double blinding not verified
 
@@ -6554,7 +6554,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33725578/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Translational psychiatry · 2021
+Translational psychiatry (Nature Portfolio) · 2021
 
  Review / synthesis
 
@@ -9044,7 +9044,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/29622047/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Npj mental health research · 2025
+Npj mental health research (Nature Portfolio) · 2025
 
  Randomized controlled trial report · double blinding not verified
 
@@ -12438,7 +12438,7 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/33725578/) · Study source 2
 
  AI assessed; human approved for publicationSource access: selected-methods. Approved research summaries for Informatics staging. No clinical peer review, treatment recommendation, partner endorsement or production release is claimed.
 
-Translational psychiatry · 2021
+Translational psychiatry (Nature Portfolio) · 2021
 
  Review / synthesis
 

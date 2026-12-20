@@ -1598,7 +1598,7 @@ Study source 1 ↗ (https://doi.org/10.2196/70134)
 
  Ego-depletion and motor skill performance under pressure—experimental effects of a short term virtual-reality based mindfulness breathing meditation with integrated biofeedback (https://doi.org/10.1038/s41598-024-68043-0) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
 
- Scientific Reports · 2024
+ Scientific Reports (Nature Portfolio) · 2024
 
  Randomised controlled crossover study
 
@@ -2206,7 +2206,7 @@ Study source 1 ↗ (https://doi.org/10.1371/journal.pone.0036169)
 
  Emotional intelligence training improves stress regulation and performance in high-stress occupations (https://doi.org/10.1038/s41598-026-36216-8) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
 
- Scientific Reports · 2026
+ Scientific Reports (Nature Portfolio) · 2026
 
  Randomised controlled study
 

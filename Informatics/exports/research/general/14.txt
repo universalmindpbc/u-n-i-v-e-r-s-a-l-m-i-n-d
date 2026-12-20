@@ -122,7 +122,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  A meta-analysis of blood cytokine network alterations in psychiatric patients: comparisons between schizophrenia, bipolar disorder and depression. (https://pubmed.ncbi.nlm.nih.gov/26903267/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2016
+ Molecular psychiatry (Nature Portfolio) · 2016
 
  Meta-analysis
 
@@ -296,7 +296,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  The longitudinal associations of inflammatory biomarkers and depression revisited: systematic review, meta-analysis, and meta-regression. (https://pubmed.ncbi.nlm.nih.gov/32807846/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2021
+ Molecular psychiatry (Nature Portfolio) · 2021
 
  Systematic review and longitudinal meta-analysis
 
@@ -400,7 +400,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Association of inflammation with depression and anxiety: evidence for symptom-specificity and potential causality from UK Biobank and NESDA cohorts. (https://pubmed.ncbi.nlm.nih.gov/34135474/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2021
+ Molecular psychiatry (Nature Portfolio) · 2021
 
  Cohort and Mendelian-randomization analysis
 
@@ -452,7 +452,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Augmentation therapy with minocycline in treatment-resistant depression patients with low-grade peripheral inflammation: results from a double-blind randomised clinical trial. (https://pubmed.ncbi.nlm.nih.gov/33504955/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2021
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2021
 
  Randomized placebo-controlled trial
 
@@ -728,7 +728,7 @@ Clinical-risk groups show a small pooled IL-6 elevation, yet IL-6 did not reliab
 
  A Randomized, Double-Blind, Placebo-Controlled Clinical Trial of Tocilizumab, An Interleukin-6 Receptor Antibody, For Residual Symptoms in Schizophrenia. (https://pubmed.ncbi.nlm.nih.gov/29090685/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2018
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2018
 
  Randomized placebo-controlled trial
 
@@ -1212,7 +1212,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Treatment of bipolar depression with minocycline and/or aspirin: an adaptive, 2×2 double-blind, randomized, placebo-controlled, phase IIA clinical trial. (https://pubmed.ncbi.nlm.nih.gov/29362444/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Translational psychiatry · 2018
+ Translational psychiatry (Nature Portfolio) · 2018
 
  Adaptive factorial randomized trial
 
@@ -1668,7 +1668,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Anxiety disorders and inflammation in a large adult cohort. (https://pubmed.ncbi.nlm.nih.gov/23612048/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2013
+ Translational psychiatry (Nature Portfolio) · 2013
 
  Large cross-sectional cohort analysis
 
@@ -1866,7 +1866,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Inflammatory and oxidative stress markers in post-traumatic stress disorder: a systematic review and meta-analysis. (https://pubmed.ncbi.nlm.nih.gov/35477973/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Molecular psychiatry · 2022
+ Molecular psychiatry (Nature Portfolio) · 2022
 
  Systematic review and meta-analysis
 
@@ -1944,7 +1944,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Pro- and anti-inflammatory cytokines Interleukin-6 and Interleukin-10 predict therapy outcome of female patients with posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/36351891/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2022
+ Translational psychiatry (Nature Portfolio) · 2022
 
  Prospective stress-challenge treatment cohort
 
@@ -1996,7 +1996,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Acute stress responses of autonomous nervous system, HPA axis, and inflammatory system in posttraumatic stress disorder. (https://pubmed.ncbi.nlm.nih.gov/36732491/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2023
+ Translational psychiatry (Nature Portfolio) · 2023
 
  Controlled laboratory stress study
 
@@ -2392,7 +2392,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Cortisol and inflammatory biomarker levels in youths with attention deficit hyperactivity disorder (ADHD): evidence from a systematic review with meta-analysis. (https://pubmed.ncbi.nlm.nih.gov/34413283/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2021
+ Translational psychiatry (Nature Portfolio) · 2021
 
  Systematic review and meta-analysis
 
@@ -2574,7 +2574,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Gut microbiota and plasma cytokine levels in patients with attention-deficit/hyperactivity disorder. (https://pubmed.ncbi.nlm.nih.gov/35197458/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
- Translational psychiatry · 2022
+ Translational psychiatry (Nature Portfolio) · 2022
 
  Case-control microbiome and cytokine study
 
@@ -2968,7 +2968,7 @@ Mental-health IL-6 evidence; association and treatment effects appraised separat
 
  Low-dose memantine attenuated methadone dose in opioid-dependent patients: a 12-week double-blind randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/25988317/) Paper Trust Factor: 3 of 3 · verified double-blind study
 
- Scientific reports · 2015
+ Scientific reports (Nature Portfolio) · 2015
 
  Randomized placebo-controlled trial
 
@@ -3138,7 +3138,7 @@ A randomized contingency-management study provides another counterexample: the g
 
  Exploring cannabidiol effects on inflammatory markers in individuals with cocaine use disorder: a randomized controlled trial. (https://pubmed.ncbi.nlm.nih.gov/34331010/) Paper Trust Factor: 2 of 3 · randomized controlled or verified single-blind study
 
- Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 2021
+ Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (Nature Portfolio) · 2021
 
  Secondary biomarker analysis of randomized trial
 

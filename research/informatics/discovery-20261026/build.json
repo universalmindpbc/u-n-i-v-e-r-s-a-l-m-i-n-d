@@ -8,7 +8,7 @@
   "sourceHashes": [
     {
       "path": "library.js",
-      "sha256": "ecec1bdb0632d76644ff9fefc609956e4a5ced440885fab8b3ee87e9e278bd35"
+      "sha256": "259dfad9dcfdcfe7ab2709898b486be2209db9c0766c5daa0d1b1b444c6e9a32"
     },
     {
       "path": "library-data/sound-edition.json",
@@ -76,10 +76,10 @@
     },
     {
       "path": "library-model.js",
-      "sha256": "3fe8ac5ff0b61e4348e5de0808e2f7956329df489b51ccf18a3f0163e00b376e"
+      "sha256": "e89672a5800404bbc9b22a61b713c890cec6b2b0da6c21a3f488b95973a6310d"
     }
   ],
-  "publicationRecordSHA256": "c3988541674aba39d8d2076f31d1db9e2586dcba554e427ef10d59ec4e538193",
+  "publicationRecordSHA256": "2fab54c4993921e5bb39dcd881722d6b1af1ba3595efca6302521e2b0eb94fc8",
   "canonicalPaths": [
     "",
     "research/learning/",
