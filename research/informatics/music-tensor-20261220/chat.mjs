@@ -4,10 +4,11 @@ import fs from 'node:fs';
 const base='https://staging.universalmind.tv/informatics/';
 const api='https://informatics-universal-one-staging.universalmind.workers.dev';
 const server=await chromium.launchServer({headless:true,executablePath:'/Users/benkorbel/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell',args:['--mute-audio','--disable-background-networking','--autoplay-policy=user-gesture-required']});
+const hrv=process.argv.includes('--hrv');
 const report={mute:server.process().spawnargs.includes('--mute-audio'),errors:[]};
 const browser=await chromium.connect(server.wsEndpoint());
 let page;
-const save=()=>fs.writeFileSync(new URL('./chat.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+const save=()=>fs.writeFileSync(new URL(hrv?'./chat-hrv.json':'./chat.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 try{
  assert(report.mute);
  const width=390,entry=report;
@@ -42,7 +43,7 @@ try{
    await page.waitForFunction(()=>window.UniversalOneQuantum?.available(),null,{timeout:60000});
    report.portalUI=true;
    await page.locator('.uo .iam-realtime-voice__summon').click();
-   const question='Using the I AM JSON Music Tensor Kernel, count all catalogue items by media type and give the approved total. How many Sound publications mention both music and HRV? Does the Music Atlas phrase rotation match M9 Beta, and does that prove any listener benefit? Cite the catalogue index and Atlas in under 160 words.';
+   const question='Using the I AM JSON Music Tensor Kernel, count all catalogue items by media type and give the approved total. How many Sound publications are indexed for both music and anxiety? Does the Music Atlas phrase rotation match M9 Beta, and does that prove any listener benefit? Cite the catalogue index and Atlas in under 160 words.'.replace('are indexed for both music and anxiety',hrv?'mention both music and HRV':'are indexed for both music and anxiety');
    report.question=question;
    const started=Date.now();
    const waiting=page.waitForResponse(r=>r.url()===api+'/research'&&r.request().method()==='POST',{timeout:155000});
@@ -63,7 +64,9 @@ try{
    assert.equal(detail.indexed,68);
    assert.deepEqual(detail.musicAtlas.phraseRotation,[4,8,7,5,1,2]);
    report.index=detail.version;
-   for(const value of [/\b68\b/,/\b25\b/,/\b13\b/,/\b30\b/,/\b45\b/,/\b7\b|\bseven\b/i,/M9/i,/\b(no|not|untested|cannot|doesn.t)\b/i])assert.match(reply.answer,value);
+   for(const value of [/\b68\b/,/\b25\b/,/\b13\b/,/\b30\b/,/\b45\b/,hrv?/\b7\b|\bseven\b/i:/\b18\b|\beighteen\b/i,/M9/i,/\b(no|not|untested|cannot|doesn.t)\b/i])assert.match(reply.answer,value);
+   assert.match(reply.answer,/4\D{1,10}8\D{1,10}7\D{1,10}5\D{1,10}1\D{1,10}2/);
+   if(hrv)assert.match(reply.answer.replace(/4\D{1,10}8\D{1,10}7\D{1,10}5\D{1,10}1\D{1,10}2/g,''),/\b(7|seven)\b/i);
    const article=page.locator('.uo-message[data-role=assistant]').last();
    await article.locator('.uo-answer').filter({hasText:/68/}).waitFor();
    report.rendered=true;
