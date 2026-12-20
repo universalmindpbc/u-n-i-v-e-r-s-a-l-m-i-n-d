@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {portalKnowledge} from '../../../cloudflare/iam-public-knowledge.js';
+import {vocabulary} from '../../../cloudflare/informatics-graph.js';
+const research=q=>portalKnowledge(q).research;
+for (const [q,n] of [['Show me Frontiers papers',80],['Recent Nature Portfolio papers?',51],['Frontiers in Psychology studies?',29],['How many papers from Nature journals?',137],['What studies measured heart rhythms during a mantra?',6]]) {
+ const r=research(q);
+ assert.equal(r.selectionCount,n,q);
+ assert.ok(r.records.every(d=>d.id&&d.title));
+ for(const [k,vs] of Object.entries(r.filters))for(const v of vs)assert.ok(Object.hasOwn(vocabulary[k],v),v);
+}
+assert.equal(portalKnowledge('How can I change my check-in?').research,undefined);
+assert.ok(portalKnowledge('Which check-in influences music recommendations?').links.length>=3);
+assert.equal(portalKnowledge('Give me private investor contacts').research,undefined);
+assert.deepEqual(research('Direct human DOCK2 studies').filters.topic,['general:dock2-human']);
+assert.equal(research('Which studies investigate xyzzynotreal?').records.length,0);
+globalThis.window={};
+await import('../../../invest/matrix/patterns.js');
+const {segments,answer}=window.MatrixPatterns;
+const row={sector:'Research',owner:'Unassigned',stage:0,action:'Review',date:'2026-12-20',addresses:[['Shared@example.invalid','',false],['blocked@example.invalid','',true]],sources:[]};
+const rows=[row,{...row,stage:1,owner:'A',date:'2026-12-19',addresses:[],sources:[{email:'shared@example.invalid'}]}, {...row,done:true,addresses:[]},{...row,held:true},{...row,stop:true},{...row,date:'2026-12-21',addresses:[['blocked@example.invalid','',true]]}];
+const query=rows=>segments(rows,'2026-12-20',['Research','Introduction']);
+const s=query(rows);
+assert.deepEqual([s.all.length,s.active.length,s.due.length,s.unassigned.length,s.missing.length,s.routes.length,s.shares.length,s.pairs[0][1].length],[6,4,2,3,1,1,2,3]);
+assert.equal(query([row]).shares.length,0);
+assert.equal(query([]).active.length,0);
+assert.equal(answer('Tell me about Universal Mind',s),null);
+assert.doesNotMatch(answer('Describe shared contacts',s),/@/);
+assert.match(answer('What patterns stand out?',s),/2 follow-ups/);
+assert.match(answer('Send an email to every prospect',s),/read-only/);
+console.log('I AM public relationships and private Matrix pattern checks passed.');

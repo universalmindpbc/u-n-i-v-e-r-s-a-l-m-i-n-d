@@ -4,7 +4,7 @@
     const $ = selector => root.querySelector(selector);
     const work=$(".work"), studio=$(".studio");
     const labels=["All","Government","Impact","Capital","Artists"];
-    const screens=["Pipeline","Network","Directory","Plan","Broadcast","Task Force"];
+    const screens=["Pipeline","Network","Directory","Plan","Broadcast","Task Force","Patterns"];
     const stages=["Research","Introduction","Meeting","Proposal"];
     const icons = {
       back:'<path d="M20 12H4m6-6-6 6 6 6"/>',
@@ -266,6 +266,27 @@
         button("branch-0",'<img data-central alt="" width="'+(narrow?36:46)+'" height="'+(narrow?36:46)+'">',"node hub",loc(centre)+' aria-label="Universal Mind · Show all groups"')+'</section>';
     }
 
+    const selectedPatterns=()=>window.MatrixPatterns.segments(ids().map(i=>roster[i]),
+      new Intl.DateTimeFormat('sv-SE',{timeZone:'Australia/Sydney'}).format(new Date()),stages);
+    function patterns(){
+      const s=selectedPatterns();
+      if(!s.all.length)return noResults();
+      const group=(name,members)=>'<details class="patternGroup"><summary>'+safe(name)+'<b>'+members.length+'</b></summary>'+
+        members.map(r=>button('profile-'+roster.indexOf(r),r.name+'<small>'+safe(r.owner)+' · '+stages[r.stage]+'</small>','patternMember')).join('')+'</details>';
+      const column=(label,groups)=>'<section><h3 class="kicker">'+label+'</h3>'+groups.map(([name,members])=>group(name,members)).join('')+'</section>';
+      return '<section class="matrixPatterns"><h2 class="sectionTitle">Patterns.</h2><p class="lede">'+s.active.length+' of '+s.all.length+' selected profiles after excluding holds and contact stops.</p>'+
+       '<div class="detailGrid">'+column('Follow-up',[['Due today or overdue',s.due],['No lead assigned',s.unassigned],['No open next action',s.missing],['Shared contact route',s.shares]])+
+       column('Sector and stage',s.pairs)+column('Lead',s.byOwner)+column('Shared routes',s.routes.map(([,members],i)=>['Route '+(i+1),members]))+'</div>'+
+       '<p class="next">Profiles can appear in several groups. A shared inbox alone does not confirm an introduction.</p></section>';
+    }
+    window.matrixLocalAnswer=async question=>{
+      const answer=window.MatrixPatterns.answer(question,selectedPatterns());
+      if(!answer)return null;
+      const ok=await fetch(endpoint+'?route=status',{cache:'no-store'}).then(r=>r.ok?r.json():null);
+      if(!ok?.active){clear();throw Error('Matrix access has ended.')}
+      return {answer,sources:[],local:true};
+    };
+    window.addEventListener("pagehide",()=>{delete window.matrixLocalAnswer;window.UniversalOneResearch?.resetAccess()});
     function render(){
       const s=state.screen;
       studio.classList.toggle("zen",state.zen);
@@ -274,7 +295,7 @@
       const zen=$(".tabs .quiet");
       zen.innerHTML=icon("zen",17)+(state.zen?"Exit Zen":"Zen mode");
       zen.setAttribute("aria-pressed",String(state.zen));
-      work.innerHTML=state.profile?profile():s===0||s===2?filterBar()+'<div data-body>'+(s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
+      work.innerHTML=state.profile?profile():s===0||s===2||s===6?filterBar()+'<div data-body>'+(s===6?patterns():s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
       if($("[data-central]"))$("[data-central]").src=flower;
       const bar=$('[data-percent]');
       if(bar)bar.style.width=bar.dataset.percent+"%";
@@ -361,7 +382,7 @@
       }
       if(e.target.dataset.type!=="search")return;
       state.search=e.target.value;
-      $("[data-body]").innerHTML=state.screen===2?directory():pipeline();
+      $("[data-body]").innerHTML=state.screen===6?patterns():state.screen===2?directory():pipeline();
     });
     root.addEventListener("change",e=>{
       const {field,index}=e.target.dataset;
@@ -370,7 +391,7 @@
     root.addEventListener("keydown",e=>{
       if(e.key==="Escape"&&(state.profile||state.zen)){if(state.profile)state.profile=false;else state.zen=false;render()}
     });
-    function clear(){studio.replaceChildren();roster.length=0;location.replace("matrix/")}
+    function clear(){delete window.matrixLocalAnswer;window.UniversalOneResearch?.resetAccess();studio.replaceChildren();roster.length=0;location.replace("matrix/")}
     window.addEventListener("pageshow",e=>{if(e.persisted)clear()});
     window.addEventListener("storage",e=>{if(e.key==="investor-access-change")clear()});
     async function check(){

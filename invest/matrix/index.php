@@ -12,11 +12,12 @@ require __DIR__.'/access.php';
   <title>Matrix — Universal Mind</title>
   <link rel="icon" href="assets/entry-flower.png">
   <link rel="stylesheet" href="experience.css?v=20261212-room-return-2">
-  <link rel="stylesheet" href="matrix/matrix.css?v=6">
+  <link rel="stylesheet" href="matrix/matrix.css?v=7">
   <script src="experience.js?v=portal-access-1" defer></script>
   <?php if ($unlocked) { ?>
-  <script src="matrix/matrix.js?v=5" defer></script>
-  <link rel="stylesheet" href="one-software/realtime-voice-assistant.css?v=1"><link rel="stylesheet" href="one-software/universal-one.css?v=1"><link rel="stylesheet" href="one-preview.css?v=20261212-directory-1"><script src="one-preview.js?v=portal-access-1" defer></script><script src="one-software/universal-one-live.js?v=1" defer></script><script src="one-software/universal-one-waveform.js?v=1" defer></script><script src="one-software/universal-one-character.js?v=1" defer></script><script src="one-software/universal-one-audio.js?v=1" defer></script><script src="one-software/universal-one.js?v=portal-access-1" defer></script>
+  <script src="matrix/patterns.js?v=1" defer></script>
+  <script src="matrix/matrix.js?v=6" defer></script>
+  <link rel="stylesheet" href="one-software/realtime-voice-assistant.css?v=1"><link rel="stylesheet" href="one-software/universal-one.css?v=1"><link rel="stylesheet" href="one-preview.css?v=20261212-directory-1"><script src="one-preview.js?v=portal-access-1" defer></script><script src="one-software/universal-one-live.js?v=1" defer></script><script src="one-software/universal-one-waveform.js?v=1" defer></script><script src="one-software/universal-one-character.js?v=1" defer></script><script src="one-software/universal-one-audio.js?v=1" defer></script><script src="one-software/universal-one.js?v=matrix-2" defer></script>
   <?php } ?>
 </head>
 <body>

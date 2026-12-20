@@ -73,7 +73,7 @@
  root.addEventListener('keydown',e=>{if(e.key==='Escape'&&opened&&(!panel.hidden||!menu.hidden)){e.preventDefault();e.stopPropagation();minimize();}});
  composer.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('.uo-compose').requestSubmit();}});
  async function request(path,body,signal){const response=await window.UniversalOneTransport(path,body,signal);if(!response.ok){const result=await response.json().catch(()=>({}));throw Error(result.error||'Connection interrupted. Please retry.');}return response;}
- function message(role,text,sources=[]){
+ function message(role,text,sources=[],local=false){
   $('.uo-welcome')?.remove();const messageId=++messageNumber;const article=document.createElement('article');article.className='uo-message';article.dataset.role=role;article.conversationMessage={role,text,sources};
   const title=document.createElement('h3');title.textContent=role==='user'?'You':'Universal One';article.append(title);
   const content=document.createElement('div');content.className='uo-answer';
@@ -83,7 +83,7 @@
   if(sources.length){const details=document.createElement('details');details.className='uo-sources';const summary=document.createElement('summary');summary.textContent=`${sources.length} ${sources.length===1?'source':'sources'}`;details.append(summary);
    for(const source of sources){const row=document.createElement('div');row.className='uo-source';row.id='uo-'+source.label+'-'+messageId;const link=document.createElement('a');try{const u=new URL(source.url);if(['https:','http:'].includes(u.protocol))link.href=u.href;}catch{}link.target='_blank';link.rel='noopener noreferrer';link.textContent=`[${source.label.slice(1)}] ${source.title}`;row.append(link);const meta=document.createElement('small');meta.textContent=[source.journal,source.year,source.kind==='full-text'?'Full text':source.kind==='atlas'?'Atlas record':source.kind==='patent'?'Filed specification':'Library record',source.section].filter(Boolean).join(' · ');row.append(meta);if(source.authors){const authors=document.createElement('small');authors.textContent=source.authors;row.append(authors);}if(source.rights?.license){const rights=document.createElement('small');const license=source.rights.license;try{const u=new URL(license);if(['https:','http:'].includes(u.protocol)){const link=document.createElement('a');link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Article licence';rights.append(link);}}catch{rights.textContent=license;}row.append(rights);}if(source.text){const quote=document.createElement('blockquote');quote.textContent=source.text;row.append(quote);}if(source.dataRecord){const download=document.createElement('button');download.type='button';download.textContent='Download source record';download.onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(source.dataRecord,null,2)],{type:'application/json'})),link=document.createElement('a');link.href=url;link.download='public-gene-source.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};row.append(download);}details.append(row);}article.append(details);
   }
-  if(role==='assistant'&&mode==='text'){const read=document.createElement('button');read.type='button';read.textContent='Read aloud';read.onclick=()=>{cancel();controller=new AbortController();const token=++generation;speak(text,token).catch(e=>{if(token===generation){duck(false);stopButton.hidden=true;if(e.name!=='AbortError')say(e.message);}});};article.append(read);}
+  if(!local&&role==='assistant'&&mode==='text'){const read=document.createElement('button');read.type='button';read.textContent='Read aloud';read.onclick=()=>{cancel();controller=new AbortController();const token=++generation;speak(text,token).catch(e=>{if(token===generation){duck(false);stopButton.hidden=true;if(e.name!=='AbortError')say(e.message);}});};article.append(read);}
   log.append(article);log.scrollTop=log.scrollHeight;remember();publish();return article;
  }
 
@@ -95,6 +95,11 @@
   try{await audio.play();say('Speaking · Sources are available above.');}catch{stopAudio();stopButton.hidden=true;say('Tap Read aloud to hear the answer.');}
  }
  async function answerQuestion(question,signal,visitorQuestion=question){
+  const matrix=window.matrixLocalAnswer||document.querySelector('#private-room[open] #private-room-frame')?.contentWindow?.matrixLocalAnswer;
+  if(matrix && mode==='text'){
+   const local=await matrix(visitorQuestion);
+   if(local)return local;
+  }
   await ensureHelpers();
   const command=await window.UniversalOneQuantum?.answer(visitorQuestion,history,request,signal);
   return await(await request('/research',{question,history,context:{...context(),...(command?{quantumAction:command}:{})}},signal)).json();
@@ -103,7 +108,7 @@
   const question=composer.value.trim();if(!question||busy||mode!=='text')return;
   const token=++generation;busy=true;root.dataset.state='thinking';sendButton.disabled=true;stopButton.hidden=false;controller=new AbortController();stopAudio();releaseMic();
   if(!pendingTurn||pendingTurn.question!==question||!pendingTurn.node.isConnected)pendingTurn={question,node:message('user',question)};composer.value='';say('Thinking…');
-  try{const result=await answerQuestion(question,controller.signal);if(token!==generation)return;pendingTurn=null;history.push({role:'user',content:question},{role:'assistant',content:result.answer,sources:result.sources});message('assistant',result.answer,result.sources);say(result.sources?.length?'Answer ready · Sources below.':'Answer ready.');}
+  try{const result=await answerQuestion(question,controller.signal);if(token!==generation)return;pendingTurn=null;if(!result.local)history.push({role:'user',content:question},{role:'assistant',content:result.answer,sources:result.sources});message('assistant',result.answer,result.sources,result.local);say(result.sources?.length?'Answer ready · Sources below.':'Answer ready.');}
   catch(error){if(token===generation&&error.name!=='AbortError'){composer.value=question;say(error.message);}}
   finally{if(token===generation){busy=false;sendButton.disabled=false;stopButton.hidden=true;duck(false);publish();}}
  }

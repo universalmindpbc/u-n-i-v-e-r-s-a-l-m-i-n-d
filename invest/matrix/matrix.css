@@ -335,3 +335,12 @@
 #um-matrix-studio .scenario input{border-bottom:1px solid var(--dim);width:120px;padding-block:8px;font-size:16px}
 #um-matrix-studio .scenario output{color:var(--accent)}
 #um-matrix-studio .detailGrid>*{min-width:0}
+#um-matrix-studio .matrixPatterns{padding:24px 0 36px}
+#um-matrix-studio .matrixPatterns .detailGrid{margin:26px 0;gap:28px}
+#um-matrix-studio .patternGroup{border-bottom:1px solid var(--line)}
+#um-matrix-studio .patternGroup summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:14px 0;list-style:none}
+#um-matrix-studio .patternGroup summary::before{content:'+';color:var(--accent)}
+#um-matrix-studio .patternGroup[open] summary::before{content:'−'}
+#um-matrix-studio .patternGroup summary b{margin-left:auto;color:var(--accent);font-variant-numeric:tabular-nums}
+#um-matrix-studio .patternMember{display:flex;justify-content:space-between;gap:15px;text-align:left;width:100%;padding:10px 0 10px 18px}
+#um-matrix-studio .patternMember small{color:var(--dim);text-align:right}
