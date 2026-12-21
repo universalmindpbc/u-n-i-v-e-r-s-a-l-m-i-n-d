@@ -714,7 +714,7 @@
     root.addEventListener("pointerdown",e=>{hideHelp();touchTab=e.pointerType==="touch"&&!!tabOf(e)});
     root.addEventListener("keydown",e=>{touchTab=false;if(e.key==="Escape")hideHelp()});
     // Standalone reading surface. Leave the live view mounted to preserve unsaved edits and scroll.
-    function quietMode(){
+    function quietMode(openSummary=false){
       const d=document.createElement("dialog");
       d.className="quietRoom";
       // Universal One follows the active dialog. Redraw only this panel, never its siblings.
@@ -728,23 +728,44 @@
       if(!state.profile&&s===3)pos=phase;
       const graph=$("um-matrix-network"),resume=graph&&!graph.paused;
       if(resume){graph.paused=true;graph.animate()}
-      let overview=false, destination=null;
+      let overview=openSummary, destination=null;
       const dueNext=roster.filter(r=>eligible(r)&&r.action&&!r.done&&r.date).sort((a,b)=>compare(a,b,"due"))[0];
       const priority=dueNext||roster.filter(eligible).sort((a,b)=>compare(a,b,"priority"))[0];
       const showSnapshot=()=>{
         const sum=(key,rows=roster)=>rows.reduce((v,r)=>v+(Number(r[key])||0),0);
-        const parts=funding().map(name=>{
-          const value=sum("committed",roster.filter(r=>r.bucket===name));
-          return '<div><span>'+safe(name)+'</span><progress aria-label="'+safe(name)+' committed" value="'+Math.min(value,185000)+'" max="185000"></progress><small>'+fmt(value)+' of $185,000</small></div>';
+        const committed=sum("committed"),gap=Math.max(0,555000-committed);
+        const symbols={
+          People:"M15 20v-1a6 6 0 0 0-12 0v1M12.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M16 4.5a3.4 3.4 0 0 1 0 6.5M17 13.5q4 .9 4 5.5v1",
+          Business:"M3 7h18v13H3zM8 7V4h8v3M3 11q9 5 18 0M12 13v2",
+          Government:"M2 9l10-6 10 6zM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"
+        };
+        const glyph=path=>'<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="'+path+'"/></svg>';
+        const parts=funding().map((name,i)=>{
+          const value=sum("committed",roster.filter(r=>r.bucket===name)),filled=Math.min(1,Math.max(0,value/185000));
+          // Fine contours describe the three groups. Only the solid outer arc measures commitments.
+          const texture=Array.from({length:24},(_,k)=>'<ellipse cx="120" cy="120" rx="110" ry="'+(85+k*.85)+'" transform="rotate('+(i*60+8*k)+' 120 120)" />').join("");
+          return '<div class="zenShare"><svg class="zenOrbit" viewBox="0 0 240 240" fill="none" stroke="currentColor" aria-hidden="true">'+
+            '<g stroke-width=".52" opacity=".35">'+texture+'</g><circle cx="120" cy="120" r="112" stroke-opacity=".7"/>'+
+            '<circle cx="120" cy="120" r="117" stroke-dasharray="1 5" opacity=".56"/>'+
+            (filled?'<circle class="zenArc" cx="120" cy="120" r="112" stroke-width="5" transform="rotate(-90 120 120)" pathLength="100" stroke-dasharray="'+(100*filled)+' 100"/>':'')+'</svg>'+
+            '<progress aria-label="'+safe(name)+' committed" value="'+Math.min(value,185000)+'" max="185000"></progress>'+
+            glyph(symbols[name])+'<strong>'+safe(name)+'</strong><span>'+fmt(value)+'</span><small>of $185,000</small></div>';
         }).join("");
-        const research=gates.map((gate,i)=>'<div><span>'+(i===4?"Computer vision":gate[0])+'</span>'+resultLabel(measured(i).status)+'</div>').join("");
-        return '<section class="quietSummary" aria-label="Project overview"><img src="'+flower+'" alt="" width="38" height="38"><p class="kicker">Universal Mind</p>'+
-          '<h2>US'+fmt(Math.max(0,555000-sum("committed")))+' to secure</h2>'+
-          '<p>'+fmt(sum("committed"))+' committed toward US$555,000 · '+fmt(sum("received"))+' received</p>'+
-          '<div class="quietShares">'+parts+'</div><div class="quietResearch">'+research+'</div>'+
-          (priority?'<p class="kicker">'+(dueNext?'Next follow-up · '+safe(priority.date):'Next priority')+'</p><h3>'+priority.name+'</h3><p>'+safe(step(priority))+'</p>'+
-          '<button class="actionLink" data-priority>Open next step '+icon("next")+'</button>':'')+'</section>';
+        const states=gates.map((_,i)=>measured(i).status),empty=states.every(s=>s==="unknown");
+        const research=gates.map((gate,i)=>{
+          const name=i===4?"Computer vision":gate[0];
+          return '<div class="zenPhase"><span class="zenGlyph">'+glyph(gate[5])+'</span><span>'+name+'</span>'+resultLabel(states[i])+'</div>';
+        }).join("");
+        return '<section class="quietSummary" aria-label="Project overview">'+
+          '<h2>US'+fmt(gap)+' <span>to secure</span></h2>'+
+          '<p>'+fmt(committed)+' committed of US$555,000 <span>·</span> '+fmt(sum("received"))+' received</p>'+
+          '<div class="quietShares">'+parts+'</div>'+
+          '<div class="quietResearch'+(empty?' awaiting':'')+'">'+research+'</div>'+
+          (empty?'<p class="quietAwait">No outcomes assessed yet</p>':'')+
+          (priority?'<div class="quietPriority"><div><p class="kicker">'+(dueNext?'Next follow-up · '+safe(priority.date):'Next priority')+'</p><h3>'+priority.name+'</h3></div>'+
+          '<p>'+safe(step(priority))+'</p><button class="actionLink" data-priority>Open next step '+icon("next")+'</button></div>':'')+'</section>';
       };
+
       const draw=()=>{
         const r=list[pos];
         const title=!r?"Nothing pending":Array.isArray(r)?safe(r[1]):r.name;
@@ -753,7 +774,9 @@
         const url=grants&&r&&!Array.isArray(r)?grantFact(r)?.url||r.brief.url:"";
         const action=!r?"":url?source(url,"Check eligibility"):'<button class="actionLink" type="button" data-zen-act>'+
           (Array.isArray(r)?"Review this phase":!eligible(r)?"View profile":r.action&&!r.done?"Review follow-up":"Plan next step")+' '+icon("next")+'</button>';
-        panel.innerHTML='<div class="quietHead"><button data-overview aria-pressed="'+overview+'">'+(overview?icon("back")+' Back':'Overview')+'</button><button type="button" class="quietExit" data-exit autofocus>Exit Zen</button></div>'+
+        d.classList.toggle('showOverview',overview);
+        const brand=overview?'<span class="zenBrand"><img src="'+flower+'" alt="" width="32" height="32"><span>Universal Mind</span></span>':"";
+        panel.innerHTML='<div class="quietHead"><button data-overview aria-pressed="'+overview+'">'+(overview?icon("back")+' Back':'Overview')+'</button>'+brand+'<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button></div>'+
           (overview?showSnapshot():'<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p><div class="zenAct">'+action+'</div></article>'+
           (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':""));
       };
@@ -1051,6 +1074,8 @@
       else if(location.hash==="#grants"||new URLSearchParams(location.search).get("view")==="grants")state.lens=2;
       else if(location.hash==="#plan"||new URLSearchParams(location.search).get("view")==="funding")state.screen=3;
       status.textContent="";
+      const startZen=!state.profile&&new URLSearchParams(location.search).get("view")==="zen";
       applyDesign();
+      if(startZen)quietMode(true);
     }).catch(()=>{status.textContent="The register is unavailable. Refresh to try again."});
   })();

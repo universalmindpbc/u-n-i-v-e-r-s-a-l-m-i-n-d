@@ -669,18 +669,76 @@ body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hid
  & .quietHead button{font-size:15px;color:var(--dim);min-height:44px}
  & .quietRoom .zenAct{margin-top:30px}
  & .quietRoom .zenAct :is(a,button){color:var(--accent);font-size:16px;min-height:42px}
- & .quietRoom .quietSummary{width:min(850px,100%);justify-self:center;align-self:center;text-align:center;line-height:1.45}
- & .quietSummary img{display:block;margin:0 auto 10px}
- & .quietSummary h2{font-size:clamp(30px,4.6vw,62px);line-height:1.12;letter-spacing:-.05em;margin:12px 0}
- & .quietSummary h3{font-size:clamp(22px,2.4vw,32px);line-height:1.15;letter-spacing:-.03em;margin:10px 0}
- & .quietSummary p:not(.kicker){color:#bcbcbc;font-size:16px;text-wrap:balance;max-width:56ch;margin:auto}
- & .quietSummary .actionLink{margin-top:10px}
- & .quietShares,& .quietResearch{display:flex;gap:14px 24px;justify-content:center;flex-wrap:wrap;margin:30px 0}
- & .quietShares div,& .quietResearch div{display:grid;gap:7px;justify-items:center}
- & .quietShares div{flex:1;min-width:120px}
- & .quietShares progress{width:100%;height:3px;accent-color:var(--accent);margin:5px auto}
- & .quietShares small{color:var(--dim);font-size:13px}
- & .quietResearch{border-block:1px solid var(--line);padding:22px 0}
+ & dialog.quietRoom.showOverview[open]{
+   grid-template-rows:auto 1fr;gap:8px;padding:clamp(14px,3vh,38px) clamp(18px,4.6vw,88px) clamp(18px,5vh,60px);
+   background:radial-gradient(ellipse at 50% 41%,#151421 0%,#0d0c14 36%,#080909 73%);
+ }
+ & .showOverview .quietHead{position:relative}
+ & .zenBrand{display:flex;align-items:center;gap:11px;position:absolute;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#d4d0df}
+ & .quietRoom .quietSummary{width:min(1020px,100%);min-width:0;place-self:center;text-align:center;line-height:1.4;--space:clamp(16px,3.7vh,52px)}
+ & .quietSummary h2{font-size:clamp(32px,min(5.2vw,7.3vh),78px);line-height:1.12;letter-spacing:-.052em;font-weight:300}
+ & .quietSummary h2 span{color:#c1afe8}
+ & .quietSummary>p{color:#c7c5d0;font-size:clamp(15px,1.25vw,19px);margin:11px auto 0;text-wrap:balance}
+ & .quietSummary>p span{color:#a381e9;padding:0 4px}
+ & .quietShares{display:flex;justify-content:center;margin:var(--space) auto;isolation:isolate;--size:clamp(200px,min(35vw,34vh),358px)}
+ & .zenShare{width:var(--size);flex:none;aspect-ratio:1;position:relative;display:flex;align-items:center;justify-content:center;line-height:1.18;--tint:#c7a2ff;flex-direction:column}
+ & .zenShare:nth-child(2){--tint:#74dfd4}
+ & .zenShare:nth-child(3){--tint:#ffbf84}
+ & .zenShare+.zenShare{margin-left:calc(var(--size)*-.17)}
+ & .zenShare::before{content:"";position:absolute;inset:3%;border-radius:50%;background:radial-gradient(ellipse at 47% 39%,transparent 22%,color-mix(in srgb,var(--tint) 8%,transparent) 61%,color-mix(in srgb,var(--tint) 25%,transparent));box-shadow:0 0 52px color-mix(in srgb,var(--tint) 8%,transparent);z-index:-1}
+ & .quietSummary svg{color:var(--tint)}
+ & .zenShare .zenOrbit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+ & .zenArc{filter:drop-shadow(0 0 3px currentColor)}
+ & .quietShares progress,& .quietResearch.awaiting .phaseSignal{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ & .zenShare>svg:not(.zenOrbit){width:clamp(22px,calc(var(--size)*.112),39px);height:auto;margin-bottom:calc(var(--size)*.025)}
+ & .zenShare strong{font-size:clamp(16px,calc(var(--size)*.084),29px);font-weight:400;letter-spacing:-.035em;color:var(--tint)}
+ & .zenShare span{font-size:clamp(19px,calc(var(--size)*.115),44px);letter-spacing:-.048em;font-weight:300;margin:calc(var(--size)*.019) 0 2px}
+ & .zenShare small{font-size:clamp(13px,calc(var(--size)*.054),18px);color:#d2d0d9}
+ & .quietResearch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:start;max-width:845px;margin:auto}
+ & .zenPhase{position:relative;display:grid;justify-items:center;gap:7px;font-size:16px;line-height:1.2;--tint:#83e2d4;--diam:44px}
+ & .zenPhase:nth-child(2){--tint:#8abffc}
+ & .zenPhase:nth-child(3){--tint:#d3acff}
+ & .zenPhase:nth-child(4){--tint:#f1a5c6}
+ & .zenPhase:nth-child(5){--tint:#f6c46d}
+ & .zenGlyph{width:var(--diam);aspect-ratio:1;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--tint) 38%,transparent);border-radius:50%;background:color-mix(in srgb,var(--tint) 10%,transparent)}
+ & .zenGlyph svg{width:56%;height:auto}
+ & .zenPhase:not(:first-child)::before{content:"";position:absolute;height:1px;width:calc(100% - var(--diam) - 16px);right:calc(50% + var(--diam)/2 + 8px);top:calc(var(--diam)/2);background:linear-gradient(90deg,#c3bada2b,#b8a8de83,#c3bada2b)}
+ & .zenPhase:last-child::before{background:repeating-linear-gradient(90deg,#efc78b66 0 3px,transparent 3px 9px)}
+ & .quietSummary .quietAwait{font-size:14px;color:#aaa7b7;margin-top:12px}
+ & .quietPriority{display:grid;grid-template-columns:minmax(140px,1fr) minmax(210px,2.15fr) auto;text-align:left;align-items:center;gap:clamp(16px,3vw,45px);margin:var(--space) auto 0;border-top:1px solid #ffffff21;padding:clamp(18px,3vh,38px) 6px 0;max-width:904px}
+ & .quietPriority h3{font-size:clamp(23px,2.1vw,32px);line-height:1.15;letter-spacing:-.036em;margin-top:6px;overflow-wrap:anywhere}
+ & .quietPriority .kicker{color:#c3a3fb}
+ & .quietPriority>p{color:#ceccd5;font-size:16px;line-height:1.5;overflow-wrap:anywhere;text-wrap:pretty}
+ & .quietPriority .actionLink{color:#ddcafe;font-size:16px;min-height:44px;white-space:nowrap}
+ & .quietPriority .actionLink:hover{color:#fff}
+ @media(max-width:820px){
+   & .quietPriority{grid-template-columns:auto;text-align:center;gap:10px}
+   & .quietPriority>p{max-width:54ch;margin:auto;text-wrap:balance}
+   & .zenPhase{font-size:14px;--diam:38px}
+   & .quietResearch .phaseSignal{flex-direction:column;gap:5px}
+ }
+ @media(max-width:620px){
+   & dialog.quietRoom.showOverview[open]{padding-block:12px}
+   & .zenBrand span{display:none}
+   & .showOverview .zenBrand img{width:27px;height:27px}
+   & .quietRoom .quietSummary{--space:18px}
+   & .quietSummary h2{font-size:clamp(24px,7.7vw,38px)}
+   & .quietSummary>p{font-size:14px}
+   & .quietShares{--size:min(49vw,202px);width:calc(var(--size)*1.84);display:grid;grid-template-columns:1fr 1fr}
+   & .zenShare:first-child{grid-column:span 2;justify-self:center;margin-bottom:calc(var(--size)*-.27)}
+   & .zenShare:nth-child(2){margin-left:0}
+   & .zenShare:nth-child(3){margin-left:calc(var(--size)*-.16)}
+   & .zenShare strong{font-size:clamp(15px,4.3vw,17px)}
+   & .zenShare span{font-size:clamp(18px,5vw,22px)}
+   & .zenShare small{font-size:12px}
+   & .zenPhase{font-size:13px;--diam:34px}
+   & .zenPhase:last-child>span:nth-child(2){font-size:12px;max-width:9ch}
+   & .quietResearch:not(.awaiting){display:flex;flex-direction:column;gap:8px}
+   & .quietResearch:not(.awaiting) .zenPhase{width:100%;display:flex;align-items:center;text-align:left;gap:10px;font-size:15px}
+   & .quietResearch:not(.awaiting) .zenPhase::before{display:none}
+   & .quietResearch:not(.awaiting) .phaseSignal{flex-direction:row;margin-left:auto;max-width:45%}
+ }
+
  @container matrix (max-width:850px){
    & .gateText .evForm,& .evForm fieldset{grid-template-columns:minmax(0,1fr)}
    & .resultLine{grid-template-columns:minmax(0,1fr)}
@@ -696,8 +754,5 @@ body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hid
    & .relationBranch svg{width:18.52%}
    & .relatedNode{padding-left:12px}
    & .relatedNode small{font-size:13px}
-   & .quietSummary .quietResearch{display:grid;gap:10px}
-   & .quietSummary .quietResearch div{width:100%;display:flex;justify-content:space-between;gap:15px}
-   & .quietSummary .quietShares{margin-block:20px}
  }
 }
