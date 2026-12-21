@@ -44,7 +44,29 @@
     const types=["Routes","Affiliations","Shared inboxes"];
     return result.sort((a,b)=>types.indexOf(a.links[0].type)-types.indexOf(b.links[0].type)||a.name.localeCompare(b.name));
   }
-  const api={performance,measures,phases,labels,connections};
+  function capital(roster,targets){
+    const stages=targets.map((target,index)=>({index,target,committed:0,received:0}));
+    let unassigned=0;
+    for(const r of roster){
+      unassigned+=r.committed||0;
+      for(const stage of stages){
+        const [commit,cash]=r.phaseAmounts?.[stage.index]||[0,0];
+        stage.committed+=commit;stage.received+=cash;unassigned-=commit;
+      }
+    }
+    for(const stage of stages){
+      stage.gap=Math.max(0,stage.target-stage.committed);
+      stage.paid=stage.received>=stage.target;
+      stage.covered=stage.gap===0;
+    }
+    // A funding focus is a planning aid. Optional work and scientific decisions are independent.
+    const core=stages.slice(0,4);
+    const focus=core.find(s=>!s.paid)||core.at(-1);
+    return {stages,focus,unassigned};
+  }
+
+
+  const api={capital,performance,measures,phases,labels,connections};
   if(typeof module!=="undefined")module.exports=api;
   else window.MatrixInsights=api;
 })();

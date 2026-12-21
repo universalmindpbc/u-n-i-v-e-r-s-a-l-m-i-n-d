@@ -146,7 +146,7 @@
         '<p class="lede">'+context+'</p>'+(state.focus!==1?
         '<form class="editor"><label>Stage<select name="stage">'+options(stages,stages[r.stage])+'</select></label><label>Lead<select name="owner">'+options(names,r.owner)+'</select></label>'+
         '<label>Proposed USD<input type="number" min="0" max="100000000" name="amount" value="'+(r.amount||"")+'" placeholder="Unpriced"></label>'+extraFields(r)+'<label>Due date<input type="date" name="date" value="'+safe(r.date)+'"></label>'+
-        '<label class="full">Next action<input maxlength="150" name="action" value="'+safe(r.action)+'" placeholder="Add a next action"></label><button type="submit" class="solid">Save changes</button></form>':"")+
+        splitFields(r)+'<label class="full">Next action<textarea rows="3" maxlength="150" name="action" placeholder="Add a next action">'+safe(r.action)+'</textarea></label><button type="submit" class="solid">Save changes</button></form>':"")+
         '</section>'+financialDetails(r)+'</div>'+contactDetails(r)+'</div>';
     }
     const funding=()=>labels.slice(1,4),theory=()=>source("https://universalmind.tv/iam/impact/","Theory of Change");
@@ -426,6 +426,16 @@
         (rows.map(r=>'<div class="planline"><input class="box" type="checkbox" aria-label="Include '+r.name+'" data-field="include" data-index="'+indexOf(r)+'" '+(r.include?'checked ':'')+(!eligible(r)||!r.amount?'disabled':'')+'>'+button("profile-"+indexOf(r),r.name+" · "+r.bucket,"actionLink")+'<span>'+amount(r)+'</span></div>').join("")||'<p class="next">Set a proposed amount in a profile to start modelling.</p>')+
         '<div class="trail">'+button("lens-5","PhD &amp; scientific research sponsorship "+icon("next"),"actionLink")+theory()+'</div>';
     }
+    const phaseName=i=>i===4?"Computer vision":gates[i][0];
+    const phaseTitle=i=>i===4?"Optional · Computer vision":gates[i][0]+" · "+gates[i][1];
+    function splitFields(r){
+      return '<details class="phaseSplit full"><summary>Allocate by phase</summary><p>Assign part or all of the amounts above in USD. Include payments received in the committed amount.</p>'+
+        '<div class="splitRow"><span>USD</span><span>Committed</span><span>Received</span></div>'+
+        gates.map((g,i)=>'<div class="splitRow"><span>'+phaseName(i)+'</span>'+["committed","received"].map((key,j)=>
+          '<input aria-label="'+phaseName(i)+' '+key+' USD" type="number" min="0" max="100000000" inputmode="numeric" data-part="'+i+'-'+j+'" value="'+(r.phaseAmounts?.[i]?.[j]||"")+'" placeholder="0">').join("")+'</div>').join("")+
+        '<output role="status"></output></details>';
+    }
+
     function extraFields(r){
       const select=(key,label,list)=>'<label>'+label+'<select name="'+key+'">'+options(list,r[key])+'</select></label>';
       const number=(key,label,max=100000000)=>'<label>'+label+'<input type="number" name="'+key+'" min="0" max="'+max+'" value="'+(r[key]||"")+'" placeholder="0"></label>';
@@ -714,12 +724,12 @@
     root.addEventListener("pointerdown",e=>{hideHelp();touchTab=e.pointerType==="touch"&&!!tabOf(e)});
     root.addEventListener("keydown",e=>{touchTab=false;if(e.key==="Escape")hideHelp()});
     // Standalone reading surface. Leave the live view mounted to preserve unsaved edits and scroll.
-    function quietMode(openSummary=false){
+    function quietMode(){
       const d=document.createElement("dialog");
       d.className="quietRoom";
       // Universal One follows the active dialog. Redraw only this panel, never its siblings.
       const panel=document.createElement("div");panel.className="quietPanel";d.append(panel);
-      d.setAttribute("aria-label","Zen mode");
+      d.setAttribute("aria-label","Zen dashboard");
       const s=state.screen, current=roster[state.id];
       const grants=s===7&&state.lens===2;
       const selected=Array.from(work.querySelectorAll(".opLine [data-go^=profile]"),n=>roster[Number(n.dataset.go.split("-")[1])]);
@@ -728,43 +738,62 @@
       if(!state.profile&&s===3)pos=phase;
       const graph=$("um-matrix-network"),resume=graph&&!graph.paused;
       if(resume){graph.paused=true;graph.animate()}
-      let overview=openSummary, destination=null;
+      let overview=true, destination=null;
       const dueNext=roster.filter(r=>eligible(r)&&r.action&&!r.done&&r.date).sort((a,b)=>compare(a,b,"due"))[0];
       const priority=dueNext||roster.filter(eligible).sort((a,b)=>compare(a,b,"priority"))[0];
+      const plan=MatrixInsights.capital(roster,budget.usd);
+      let selectedPhase=plan.focus.index,fullRaise=false;
+      const total=(key,rows=roster)=>rows.reduce((v,r)=>v+r[key],0);
+      const meter=(name,committed,received,target)=>
+        '<div class="zenMeter"><progress aria-label="'+name+' committed" value="'+Math.min(committed,target)+'" max="'+target+'"></progress>'+
+        '<progress aria-label="'+name+' received" value="'+Math.min(received,target)+'" max="'+target+'"></progress></div>';
       const showSnapshot=()=>{
-        const sum=(key,rows=roster)=>rows.reduce((v,r)=>v+(Number(r[key])||0),0);
-        const committed=sum("committed"),gap=Math.max(0,555000-committed);
-        const symbols={
-          People:"M15 20v-1a6 6 0 0 0-12 0v1M12.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M16 4.5a3.4 3.4 0 0 1 0 6.5M17 13.5q4 .9 4 5.5v1",
-          Business:"M3 7h18v13H3zM8 7V4h8v3M3 11q9 5 18 0M12 13v2",
-          Government:"M2 9l10-6 10 6zM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"
-        };
-        const glyph=path=>'<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="'+path+'"/></svg>';
-        const parts=funding().map((name,i)=>{
-          const value=sum("committed",roster.filter(r=>r.bucket===name)),filled=Math.min(1,Math.max(0,value/185000));
-          // Fine contours describe the three groups. Only the solid outer arc measures commitments.
-          const texture=Array.from({length:24},(_,k)=>'<ellipse cx="120" cy="120" rx="110" ry="'+(85+k*.85)+'" transform="rotate('+(i*60+8*k)+' 120 120)" />').join("");
-          return '<div class="zenShare"><svg class="zenOrbit" viewBox="0 0 240 240" fill="none" stroke="currentColor" aria-hidden="true">'+
-            '<g stroke-width=".52" opacity=".35">'+texture+'</g><circle cx="120" cy="120" r="112" stroke-opacity=".7"/>'+
-            '<circle cx="120" cy="120" r="117" stroke-dasharray="1 5" opacity=".56"/>'+
-            (filled?'<circle class="zenArc" cx="120" cy="120" r="112" stroke-width="5" transform="rotate(-90 120 120)" pathLength="100" stroke-dasharray="'+(100*filled)+' 100"/>':'')+'</svg>'+
-            '<progress aria-label="'+safe(name)+' committed" value="'+Math.min(value,185000)+'" max="185000"></progress>'+
-            glyph(symbols[name])+'<strong>'+safe(name)+'</strong><span>'+fmt(value)+'</span><small>of $185,000</small></div>';
+        const item=fullRaise?{target:555000,committed:total("committed"),received:total("received")}:plan.stages[selectedPhase];
+        const {target,committed,received}=item;
+        const gap=Math.max(0,target-committed);
+        const title=fullRaise?"Full raise":phaseTitle(selectedPhase);
+        const subject=fullRaise?"Raise":selectedPhase===0?"Prototype":phaseName(selectedPhase);
+        const headline=received>=target?subject+" funded":!gap?"Target reached":
+          'US'+fmt(gap)+' <span>'+(plan.unassigned&&!fullRaise?'remaining':'to secure')+'</span>';
+        const note=received>=target?"US"+fmt(target)+" target met.":
+          !gap?"US"+fmt(committed-received)+" awaiting payment.":
+          !fullRaise&&plan.unassigned?"US"+fmt(plan.unassigned)+" in general commitments remains unallocated.":
+          !fullRaise&&selectedPhase===0?"One benefactor can fund the prototype, or several can share it.":
+          !fullRaise&&selectedPhase===plan.focus.index&&selectedPhase>0?phaseName(selectedPhase-1)+" funded.":"";
+        const tabs=gates.map((_,i)=>{
+          const status=measured(i).status;
+          const signal=["success","mixed","failure"].includes(status)?resultLabel(status):"";
+          return '<button data-phase="'+i+'" '+pressed(!fullRaise&&i===selectedPhase)+'>'+phaseName(i)+signal+'</button>';
         }).join("");
-        const states=gates.map((_,i)=>measured(i).status),empty=states.every(s=>s==="unknown");
-        const research=gates.map((gate,i)=>{
-          const name=i===4?"Computer vision":gate[0];
-          return '<div class="zenPhase"><span class="zenGlyph">'+glyph(gate[5])+'</span><span>'+name+'</span>'+resultLabel(states[i])+'</div>';
-        }).join("");
-        return '<section class="quietSummary" aria-label="Project overview">'+
-          '<h2>US'+fmt(gap)+' <span>to secure</span></h2>'+
-          '<p>'+fmt(committed)+' committed of US$555,000 <span>·</span> '+fmt(sum("received"))+' received</p>'+
-          '<div class="quietShares">'+parts+'</div>'+
-          '<div class="quietResearch'+(empty?' awaiting':'')+'">'+research+'</div>'+
-          (empty?'<p class="quietAwait">No outcomes assessed yet</p>':'')+
-          (priority?'<div class="quietPriority"><div><p class="kicker">'+(dueNext?'Next follow-up · '+safe(priority.date):'Next priority')+'</p><h3>'+priority.name+'</h3></div>'+
-          '<p>'+safe(step(priority))+'</p><button class="actionLink" data-priority>Open next step '+icon("next")+'</button></div>':'')+'</section>';
+        const shares=fullRaise?'<div class="quietShares">'+funding().map(name=>{
+          const rows=roster.filter(r=>r.bucket===name);
+          const amount=total("committed",rows);
+          return '<div><span>'+name+'</span>'+meter(name,amount,total("received",rows),185000)+
+            '<small>'+fmt(amount)+' of $185,000</small></div>';
+        }).join("")+'</div>':"";
+        const outcome=fullRaise?"":'<button data-outcome>Research outcome '+resultLabel(measured(selectedPhase).status)+' '+icon("up",15)+'</button>';
+        const priorityRow=priority?'<div class="quietPriority"><div><p class="kicker">'+(dueNext?'Next follow-up · '+safe(priority.date):'Next priority')+'</p><h3>'+priority.name+'</h3></div>'+
+          '<p>'+safe(step(priority))+'</p><button class="actionLink" data-priority>Open next step '+icon("next")+'</button></div>':"";
+        return '<section class="quietSummary" aria-label="Funding dashboard">'+
+          '<div class="zenPhases" role="group" aria-label="Funding view">'+tabs+
+            '<button data-raise '+pressed(fullRaise)+'>Full raise · US$555,000</button></div>'+
+          '<div class="zenGoal" aria-live="polite"><div><p class="kicker">'+title+'</p><h2>'+headline+'</h2></div><canvas aria-hidden="true"></canvas></div>'+
+          meter(title,committed,received,target)+
+          '<div class="zenTotals"><span>'+fmt(committed)+' committed'+(gap&&committed?' of '+fmt(target):'')+'</span><span>'+fmt(received)+' received</span></div>'+
+          (note?'<p class="zenNote">'+note+'</p>':'')+shares+
+          (!fullRaise?'<div class="zenLinks">'+outcome+(gap?'<button class="actionLink" data-benefactors>Explore benefactors '+icon("next")+'</button>':'')+'</div>':'')+
+          priorityRow+'</section>';
       };
+      // Draw a still frame of the Matrix masthead. The hairline alone measures progress.
+      const sizeWave=new ResizeObserver(entries=>{
+        for(const {target,contentRect:{width,height}} of entries){
+          if(!target.isConnected||!width||!height)continue;
+          const context=target.getContext("2d");
+          if(!context)continue;
+          target.width=Math.round(width*D);target.height=Math.round(height*D);
+          context.scale(D,D);wave(2.4,context,width,height);
+        }
+      });
 
       const draw=()=>{
         const r=list[pos];
@@ -774,17 +803,36 @@
         const url=grants&&r&&!Array.isArray(r)?grantFact(r)?.url||r.brief.url:"";
         const action=!r?"":url?source(url,"Check eligibility"):'<button class="actionLink" type="button" data-zen-act>'+
           (Array.isArray(r)?"Review this phase":!eligible(r)?"View profile":r.action&&!r.done?"Review follow-up":"Plan next step")+' '+icon("next")+'</button>';
-        d.classList.toggle('showOverview',overview);
-        const brand=overview?'<span class="zenBrand"><img src="'+flower+'" alt="" width="32" height="32"><span>Universal Mind</span></span>':"";
-        panel.innerHTML='<div class="quietHead"><button data-overview aria-pressed="'+overview+'">'+(overview?icon("back")+' Back':'Overview')+'</button>'+brand+'<button type="button" class="quietExit" data-exit autofocus>Exit Zen</button></div>'+
+        sizeWave.disconnect();
+        d.classList.toggle("showOverview",overview);
+        const brand=overview?'<span class="zenBrand wordmark"><img src="'+flower+'" alt="" width="27" height="27"><span>universal<b>mind</b></span></span>':"";
+        panel.innerHTML='<div class="quietHead"><button data-overview>'+(overview?icon("zen",17)+' Focus':'Zen dashboard')+'</button>'+brand+'<button type="button" class="quietExit" data-exit>Exit Zen</button></div>'+
           (overview?showSnapshot():'<article aria-live="polite"><p class="kicker">'+label+'</p><h2>'+title+'</h2><p class="quietAction">'+copy+'</p><div class="zenAct">'+action+'</div></article>'+
           (list.length>1?'<div class="quietNav"><button data-shift="-1" aria-label="Previous">'+icon("back",19)+'</button><span>'+(pos+1)+' / '+list.length+'</span><button data-shift="1" aria-label="Next">'+icon("next",19)+'</button></div>':""));
+        if(overview)sizeWave.observe(panel.querySelector(".zenGoal canvas"));
       };
       function move(delta){if(overview||list.length<2)return;pos=(pos+list.length+delta)%list.length;draw();d.querySelector('[data-shift="'+delta+'"]').focus({preventScroll:true})}
       d.addEventListener("click",e=>{
         if(e.target.closest("[data-exit]"))d.close();
         if(e.target.closest("[data-overview]")){
           overview=!overview;draw();d.scrollTop=0;panel.querySelector("[data-overview]").focus({preventScroll:true});return;
+        }
+        const view=e.target.closest("[data-phase],[data-raise]");
+        if(view){
+          fullRaise=view.hasAttribute("data-raise");
+          if(!fullRaise)selectedPhase=Number(view.dataset.phase);
+          draw();panel.querySelector('.zenPhases [aria-pressed=true]').focus({preventScroll:true});return;
+        }
+        if(e.target.closest("[data-outcome],[data-benefactors]")){
+          const research=!!e.target.closest("[data-outcome]");
+          destination=()=>{
+            if(research){phase=selectedPhase;setScreen(3)}
+            else{setScreen(7);state.lens=6}
+            render();
+            const target=research?$(".fundGate[aria-pressed=true]"):$('[data-go="lens-6"]');
+            target?.scrollIntoView({block:"center"});target?.focus({preventScroll:true});
+          };
+          d.close();return;
         }
         if(e.target.closest("[data-zen-act],[data-priority]")){
           const r=overview?priority:list[pos];
@@ -812,12 +860,12 @@
       });
       const btn=$('.tabs .quiet');
       d.addEventListener("close",()=>{
-        d.remove();document.body.classList.remove("matrixQuiet");btn.setAttribute("aria-pressed","false");
+        sizeWave.disconnect();d.remove();document.body.classList.remove("matrixQuiet");btn.setAttribute("aria-pressed","false");
         if(resume&&graph.isConnected){graph.paused=false;graph.animate()}
         resizeCanvas();destination?.();
       },{once:true});
       hideHelp();draw();studio.append(d);document.body.classList.add("matrixQuiet");
-      btn.setAttribute("aria-pressed","true");d.showModal();
+      btn.setAttribute("aria-pressed","true");d.showModal();d.focus({preventScroll:true});
     }
 
     function render(){
@@ -834,7 +882,7 @@
       studio.classList.toggle("inside",state.profile||s!==0);
       $(".tabs nav").innerHTML=[7,8,0,1,2,3,4,5].map(i=>button("screen-"+i,screens[i],"",i===(s===7&&state.lens===2?8:s===6?7:s)?'aria-current="page"':"")).join("");
       const zen=$(".tabs .quiet");
-      zen.innerHTML=icon("zen",17)+(state.zen?"Exit Zen":"Zen mode");
+      zen.innerHTML=icon("zen",19)+"Zen dashboard";
       zen.setAttribute("aria-pressed",String(state.zen));
       work.innerHTML=state.profile?profile():s===7?strategy():s===0||s===2||s===6?filterBar()+'<div data-body>'+(s===6?patterns():s===0?pipeline():directory())+'</div>':s===1?network():s===3?plan():s===4?mail():tasks();
       if(state.profile&&$("[data-shows]")&&roster[state.id].shows){$("[data-shows]").value=roster[state.id].shows;$("[data-shows]").dispatchEvent(new Event("input",{bubbles:true}));}
@@ -869,6 +917,17 @@
       e.preventDefault();
       const fields=Object.fromEntries(new FormData(e.target)),r=roster[state.id];
       for(const k of ["committed","received","shows"])if(k in fields)fields[k]=Number(fields[k]);
+      const split=e.target.querySelector(".phaseSplit");
+      const amounts=gates.map((_,i)=>[0,1].map(j=>Number(split.querySelector('[data-part="'+i+'-'+j+'"]').value)));
+      const [pledged,paid]=[0,1].map(j=>amounts.reduce((v,pair)=>v+pair[j],0));
+      if(r.phaseAmounts||pledged||paid){
+        const error=amounts.some(([c,r])=>r>c)?"Each phase needs a commitment covering its receipts.":
+          pledged>fields.committed||paid>fields.received?"Phase amounts exceed the profile totals above.":
+          pledged-paid>fields.committed-fields.received?"Assign the payments already received against these commitments.":"";
+        split.querySelector("output").textContent=error;
+        if(error){split.open=true;split.querySelector("summary").focus();return}
+        fields.phaseAmounts=amounts;
+      }
       save(state.id,{...fields,stage:stages.indexOf(fields.stage),amount:Number(fields.amount),done:r.action===fields.action&&r.done,include:!!Number(fields.amount)&&r.include});
     });
     const setScreen=i=>{state.profile=false;state.screen=i;state.branch=0;state.focus=0;state.page=0;state.actions=false};
@@ -994,7 +1053,7 @@
     // Perforated surface drawn from moving rows of light.
     const canvas=$(".wave"),ctx=canvas.getContext("2d");
     let w=0,h=0,D=1,raf=0,visible=true,last=0,t=0;
-    function wave(phase){
+    function wave(phase,ctx,w,h){
       if(!w||!h||!ctx)return;
       ctx.clearRect(0,0,w,h);
       const pi=Math.PI,rows=w<320?24:38,cols=Math.max(56,Math.round(w/3.45));
@@ -1035,14 +1094,14 @@
       if(document.body.classList.contains("matrixExploring")||document.body.classList.contains("matrixQuiet")||!visible||document.hidden||reduce.matches||!settings.motion||stopped){raf=0;return}
       if(now-last>55){
         t+=Math.min(.12,(now-last)*.001);last=now;
-        if(w>0)wave(t);
+        if(w>0)wave(t,ctx,w,h);
       }
       raf=requestAnimationFrame(paint);
     }
     function resizeCanvas(){
       D=Math.min(window.devicePixelRatio||1,2);
       w=canvas.clientWidth;h=canvas.clientHeight;
-      if(ctx&&w&&h){canvas.width=Math.round(w*D);canvas.height=Math.round(h*D);ctx.setTransform(D,0,0,D,0,0);wave(t)}
+      if(ctx&&w&&h){canvas.width=Math.round(w*D);canvas.height=Math.round(h*D);ctx.setTransform(D,0,0,D,0,0);wave(t,ctx,w,h)}
       if(!raf)raf=requestAnimationFrame(paint);
     }
     let compact=root.clientWidth<530;
@@ -1076,6 +1135,6 @@
       status.textContent="";
       const startZen=!state.profile&&new URLSearchParams(location.search).get("view")==="zen";
       applyDesign();
-      if(startZen)quietMode(true);
+      if(startZen)quietMode();
     }).catch(()=>{status.textContent="The register is unavailable. Refresh to try again."});
   })();

@@ -80,6 +80,35 @@ function gate_submit(array $req): void {
 }
 
 
+// Keep the split in the profile's existing versioned workflow, saved in the same write as its totals.
+function matrix_phase_split(array &$db, array &$req): void {
+    $id=$req['id']??null;
+    if (!is_string($id)||!isset($db['rows'][$id])||!is_array($req['patch']??null))room_json([],422);
+    $w=$db['rows'][$id]['workflow'];
+    if (($req['revision']??null)!==$w['revision'])room_json([],409);
+    $patch=&$req['patch'];
+    $explicit=array_key_exists('phaseAmounts',$patch);
+    if(!$explicit&&!isset($w['phaseAmounts']))return;
+    $split=$explicit?$patch['phaseAmounts']:$w['phaseAmounts'];
+    $committed=$patch['committed']??$w['committed'];
+    $received=$patch['received']??$w['received'];
+    if(!is_array($split)||!array_is_list($split)||count($split)!==5||!is_int($committed)||!is_int($received))room_json([],422);
+    $c=$r=0;
+    foreach($split as $pair){
+        if(!is_array($pair)||!array_is_list($pair)||count($pair)!==2||!is_int($pair[0])||!is_int($pair[1])
+            ||$pair[1]<0||$pair[1]>$pair[0]||$pair[0]>100000000)room_json([],422);
+        $c+=$pair[0];$r+=$pair[1];
+    }
+    // The unallocated cash and the unpaid balance also have to reconcile.
+    if($r>$received||$c>$committed||$c-$r>$committed-$received)room_json([],422);
+    if($explicit){
+        $db['rows'][$id]['workflow']['phaseAmounts']=$split;
+        unset($patch['phaseAmounts']);
+        if(!$patch)$patch['committed']=$committed;
+    }
+}
+
+
 try {
     if ($method==='POST' && ($_GET['route']??'')==='evidence') {
         if(($_SERVER['CONTENT_LENGTH']??0)>5000||!str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json'))room_json([],400);
@@ -162,6 +191,7 @@ try {
     if (($_SERVER['CONTENT_LENGTH']??0)>4096 || !str_starts_with($_SERVER['CONTENT_TYPE']??'', 'application/json')) room_json([],400);
     $req=json_decode(file_get_contents('php://input',false,null,0,4097),true);
     if (!is_array($req)) room_json([],400);
+    matrix_phase_split($db,$req);
     $saved=funding_save($db,$req);
     room_audit('matrix-update',$_SESSION['invite'],$req['id']);
     room_json(['saved'=>$saved]);

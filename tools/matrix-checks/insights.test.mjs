@@ -34,3 +34,26 @@ test("Connections are reversible, distinguish shared inboxes and never infer an 
  assert.deepEqual(insights.connections([a,b,c,d],a,p=>p!==c).map(x=>x.links.length),[1]);
  assert.equal(insights.connections([a,b],a,p=>p!==a).length,0);
 });
+
+const targets=[33000,22000,52000,99000,31000];
+test("Only earmarked commitments fund a phase, with receipts included once",()=>{
+ const plan=insights.capital([
+   {amount:90000,committed:1000,received:500},
+   {committed:14000,received:3000,phaseAmounts:[[13000,3000]]},
+   {committed:20000,received:15000,phaseAmounts:[[20000,15000]]}
+ ],targets);
+ assert.equal(plan.unassigned,2000);
+ assert.deepEqual(plan.focus,{index:0,target:33000,committed:33000,received:18000,gap:0,covered:true,paid:false});
+ assert.equal(plan.stages[1].gap,22000);
+});
+test("Funding focus advances on receipts and keeps optional research separate",()=>{
+ const plan=insights.capital([{committed:40000,received:34000,phaseAmounts:[[34000,34000],[6000,0]]}],targets);
+ assert.equal(plan.stages[0].gap,0);
+ assert.equal(plan.focus.index,1);
+ assert.equal(plan.focus.gap,16000);
+ const paid=targets.slice(0,4).reduce((sum,n)=>sum+n,0);
+ const all=insights.capital([{committed:paid,received:paid,phaseAmounts:targets.slice(0,4).map(n=>[n,n])}],targets);
+ assert.equal(all.focus.index,3);
+ assert.equal(all.stages[4].committed,0);
+ assert.equal(insights.performance([],0).status,"unknown");
+});
