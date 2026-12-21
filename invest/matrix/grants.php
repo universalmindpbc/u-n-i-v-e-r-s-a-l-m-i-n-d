@@ -27,6 +27,7 @@ function grant_draft(array $req):void {
     $text=$req['text']??null;
     if(!is_string($text)||trim($text)===''||strlen($text)>8000)room_json(['message'=>'Paste the public grant description.'],422);
     if(!room_state(static function(array &$s){return room_limit($s,'matrix-grant-drafts',25,3600);}))room_json(['message'=>'Draft limit reached. Enter details manually or try again later.'],429);
+    global $host;
     require_once dirname(__DIR__).'/model-service.php';
     $props=array_fill_keys(array_keys(GRANT_FIELDS),['type'=>'string']);
     $schema=['type'=>'object','properties'=>$props,'required'=>array_keys($props),'additionalProperties'=>false];

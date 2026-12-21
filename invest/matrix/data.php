@@ -13,7 +13,7 @@ $commit = $release['commit'] ?? '';
 if (!preg_match('/^[a-f0-9]{40}$/D',$commit)) room_json([],503);
 $content=$base.'/.private/releases/'.$commit.'/content';
 require_once $content.'/funding-store.php';
-// Only links to study records enter the review queue. No results or participant data.
+// Record links may include a proposed aggregate finding. No individual participant data.
 function gate_link(string $kind,string $url): bool {
     if(strlen($url)>480 || !filter_var($url,FILTER_VALIDATE_URL))return false;
     $p=parse_url($url);
@@ -47,7 +47,7 @@ function assessment_read(): ?array {
     try {
         return funding_sql("SELECT phase,kind,link,revision,metric,outcome,target,observed,reason,
             assessed::date::text AS assessed FROM research_gate.staff_assessments
-            ORDER BY assessed DESC NULLS LAST, proposed_at DESC, id DESC",[],true);
+            ORDER BY staff_assessments.assessed DESC NULLS LAST, proposed_at DESC, id DESC",[],true);
     } catch(Throwable $e){error_log('Matrix assessments unavailable');return null;}
 }
 function gate_submit(array $req): void {

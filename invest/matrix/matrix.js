@@ -653,9 +653,9 @@
       graph.mount(items,sectors,labels,(id,view)=>{
         graphState=view;state.id=roster.findIndex(r=>r.key===id);state.focus=0;state.profile=true;
         render();$(".proTitle h2").setAttribute("tabindex","-1");$(".proTitle h2").focus({preventScroll:true});window.scrollTo(0,0);
-      },graphState);
+      },graphState,related);
       graph.querySelector("[data-leave-map]").addEventListener("click",exitGraph);
-      graph.svg.focus({preventScroll:true});
+      if(!graph.trail.length)graph.svg.focus({preventScroll:true});
     }
 
     const selectedPatterns=()=>window.MatrixPatterns.segments(ids().map(i=>roster[i]),

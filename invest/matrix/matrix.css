@@ -670,7 +670,7 @@ body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hid
  & .quietRoom .zenAct{margin-top:30px}
  & .quietRoom .zenAct :is(a,button){color:var(--accent);font-size:16px;min-height:42px}
  & .quietRoom .quietSummary{width:min(850px,100%);justify-self:center;align-self:center;text-align:center;line-height:1.45}
- & .quietSummary img{margin-bottom:10px}
+ & .quietSummary img{display:block;margin:0 auto 10px}
  & .quietSummary h2{font-size:clamp(30px,4.6vw,62px);line-height:1.12;letter-spacing:-.05em;margin:12px 0}
  & .quietSummary h3{font-size:clamp(22px,2.4vw,32px);line-height:1.15;letter-spacing:-.03em;margin:10px 0}
  & .quietSummary p:not(.kicker){color:#bcbcbc;font-size:16px;text-wrap:balance;max-width:56ch;margin:auto}

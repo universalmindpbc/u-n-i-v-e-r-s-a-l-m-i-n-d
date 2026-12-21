@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 if(!defined('UM_ROOM_ENTRY')){http_response_code(404);exit;}
+if(!isset($host)||!in_array($host,['staging.universalmind.tv','invest.universalmind.tv'],true)){http_response_code(403);exit;}
 // The browser origin remains the investor host. The authenticated PHP service
 // uses the Informatics installation in the same Panthur environment.
 define('ONE_SERVICE_ORIGIN', $host==='staging.universalmind.tv' ? 'https://staging.universalmind.tv' : 'https://universalmind.tv');
