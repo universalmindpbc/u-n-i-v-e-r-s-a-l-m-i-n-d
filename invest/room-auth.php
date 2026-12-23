@@ -25,7 +25,11 @@ if (is_file($configPath) && filesize($configPath) < 1048576) {
 }
 $invites = is_array($config['invites'] ?? null) ? $config['invites'] : [];
 function escape(string $v): string { return htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
-function room_json(array $data, int $status = 200): void { http_response_code($status); header('Content-Type: application/json; charset=UTF-8'); echo json_encode($data); exit; }
+function room_json(array $data, int $status = 200): void {
+    // MCP uses the same record validators as the Matrix editor. Preserve its RPC envelope.
+    if (defined('UM_MATRIX_RPC') && $status>=400) throw new MatrixRecordError($data['message']??'', $status);
+    http_response_code($status); header('Content-Type: application/json; charset=UTF-8'); echo json_encode($data); exit;
+}
 function active_invite(array $invites, string $key): ?array {
     $r = $invites[$key] ?? null;
     if (!is_array($r) || ($r['revoked'] ?? false) || !is_int($r['expires'] ?? null) || $r['expires'] <= time()) return null;

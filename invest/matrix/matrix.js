@@ -681,9 +681,28 @@
        column('Sector and stage',s.pairs)+column('Lead',s.byOwner)+column('Shared routes',s.routes.map(([,members],i)=>['Route '+(i+1),members]))+'</div>'+
        '<p class="next">Profiles can appear in several groups. A shared inbox alone does not confirm an introduction.</p></section>';
     }
+    function assistantSaved(name,result){
+      if(name==='update_opportunity'){
+        const row=roster.find(r=>r.key===result.id);
+        if(row){Object.assign(row,result.saved,{revision:result.revision});row.group=labels.indexOf(row.bucket);}
+      }else if(name==='save_grant'&&Array.isArray(savedGrants)){
+        savedGrants=[result.saved,...savedGrants.filter(g=>g.id!==result.saved.id)]
+          .sort((a,b)=>(a.deadline||'9999').localeCompare(b.deadline||'9999'));
+      }else if(name==='propose_evidence'){
+        fetch(endpoint,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{
+          if(data){assessments=data.assessments;evidence=data.evidence;render();}
+        }).catch(()=>{status.textContent='Refresh to see the latest evidence.'});
+      }
+      render();
+    }
     window.matrixLocalAnswer=async question=>{
+      const explicit=/^\s*(?:hey\s+)?matrix\s*[,:\u2014-]/i.test(question);
+      const edit=/\b(?:set|edit|update|assign|move|mark|save|change|add|record|submit|log|schedule|reschedule|put)\b/i.test(question)&&
+        /\b(?:matrix|record|grant|stage|proposal|pipeline|follow[- ]?up|owner|next action|due date|commitment|committed|received|evidence|opportunity|on hold|lead)\b/i.test(question);
+      if(explicit||edit)return window.matrixAssistant(question,token,assistantSaved);
       const answer=fundingAnswer(question)||window.MatrixPatterns.answer(question,selectedPatterns());
-      if(!answer)return null;
+      if(!answer)return /\b(?:matrix|crm|saved grants?|next action|follow[- ]?up|due date)\b/i.test(question)
+        ?window.matrixAssistant(question,token,assistantSaved):null;
       const ok=await fetch(endpoint+'?route=status',{cache:'no-store'}).then(r=>r.ok?r.json():null);
       if(!ok?.active){clear();throw Error('Matrix access has ended.')}
       return {answer,sources:[],local:true};

@@ -42,7 +42,7 @@ function grant_draft(array $req):void {
     if(!is_array($draft)||($result['status']??'')==='incomplete')room_json(['message'=>'No complete draft. Edit the fields manually.'],503);
     room_json(['draft'=>grant_clean($draft,true),'model'=>$result['model']??'OpenAI','tokens'=>(int)($result['usage']['total_tokens']??0)]);
 }
-function grant_save(array $req):void {
+function grant_save(array $req,string $subject):array {
     $details=grant_clean($req,false);
     $url=$req['url']??null;
     if(!$details['title']||!is_string($url)||strlen($url)>1024||!filter_var($url,FILTER_VALIDATE_URL)
@@ -60,6 +60,6 @@ function grant_save(array $req):void {
         $saved=funding_sql('INSERT INTO universal_mind.grant_opportunities(details) VALUES($1::jsonb) ON CONFLICT DO NOTHING RETURNING id',[$json],true);
     }
     if(!$saved)room_json(['message'=>'That round is already saved or has changed. Refresh to see the current entry.'],409);
-    room_audit('matrix-grant',$_SESSION['invite'],$saved[0]['id']);
-    room_json(['saved'=>['id'=>$saved[0]['id'],'revision'=>($req['revision']??0)+1]+$details]);
+    room_audit('matrix-grant',$subject,$saved[0]['id']);
+    return ['id'=>$saved[0]['id'],'revision'=>($req['revision']??0)+1]+$details;
 }

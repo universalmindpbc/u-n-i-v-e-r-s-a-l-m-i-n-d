@@ -21,7 +21,8 @@ require __DIR__.'/access.php';
   <script src="participation.js?v=matrix15" defer></script>
   <script src="matrix/insights.js?v=2" defer></script>
   <script src="matrix/graph.js?v=20" defer></script>
-  <script src="matrix/matrix.js?v=23" defer></script>
+  <script src="matrix/assistant.js?v=1" defer></script>
+  <script src="matrix/matrix.js?v=24" defer></script>
   <link rel="stylesheet" href="one-software/realtime-voice-assistant.css?v=1"><link rel="stylesheet" href="one-software/universal-one.css?v=1"><link rel="stylesheet" href="one-preview.css?v=20261212-directory-1"><script src="one-preview.js?v=portal-access-1" defer></script><script src="one-software/universal-one-live.js?v=1" defer></script><script src="one-software/universal-one-waveform.js?v=1" defer></script><script src="one-software/universal-one-character.js?v=1" defer></script><script src="one-software/universal-one-audio.js?v=1" defer></script><script src="one-software/universal-one.js?v=matrix-2" defer></script>
   <?php } ?>
 </head>
