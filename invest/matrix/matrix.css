@@ -775,3 +775,9 @@ body.matrixQuiet .uo,body.matrixQuiet .iam-realtime-voice__summon{visibility:hid
    & .relatedNode small{font-size:13px}
  }
 }
+
+/* Universal One moves into the top dialog. Give its review form the full interaction surface. */
+#um-matrix-studio .matrixReview[open] > .uo {display:none !important}
+#um-matrix-studio .matrixReview .grantForm {grid-template-columns:minmax(0,1fr)}
+#um-matrix-studio .matrixReview :is(h2,p) {overflow-wrap:anywhere}
+#um-matrix-studio .matrixReview .rail {margin-top:8px}

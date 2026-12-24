@@ -7,7 +7,7 @@
     held:'On hold', bucket:'Funding source', instrument:'Terms', url:'Source', link:'Evidence link'};
   function review(title, call) {
     const d = document.createElement('dialog');
-    d.className = 'grantEditor';
+    d.className = 'grantEditor matrixReview';
     d.setAttribute('aria-labelledby','matrix-change-title');
     d.innerHTML = '<form method="dialog" class="grantForm"><p class="kicker full">Review before saving</p>'+
       '<h2 id="matrix-change-title" class="full"></h2><div class="rail full"><button class="actionLink" value="cancel" autofocus>Cancel</button>'+
