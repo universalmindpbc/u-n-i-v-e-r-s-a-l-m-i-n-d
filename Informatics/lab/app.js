@@ -143,7 +143,7 @@ function render(){
     if(ready){
       const setup=document.createElement('button')
       setup.className='source-action'
-      setup.textContent=({eeg:'Muse S Athena',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Anticipation & resolve',atlas:'Beta · Gamma · Epsilon'})[k]||'Import signal'
+      setup.textContent=({eeg:'Brainwave activity',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Anticipation & resolve',atlas:'Beta · Gamma · Epsilon'})[k]||'Import signal'
       setup.onclick=()=>['estimated','measured'].includes(k)?openLens(api):['hr','response','beats','pitch','atlas'].includes(k)?experiment(api):api.importSignal(k)
       el.querySelector('.graph').append(setup)
     }else for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)

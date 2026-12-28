@@ -7,7 +7,7 @@ export function clock(t,ms=false){
 }
 export const ids=['eeg','ecg','hr','hrv','bp','dbp','value','safety','measured','estimated','response','beats','pitch','atlas']
 export const lanes={
-  eeg:['EEG','Muse S Athena','µV','#8fd9ef','brain','Scalp voltage. A transient can also reflect movement or a blink.'],
+  eeg:['EEG','Brainwave activity','µV','#8fd9ef','brain','The waveform shows changes in scalp voltage in microvolts (µV). Delta, theta, alpha, beta and gamma are frequency bands. This view shows their combined signal. Movement and blinks can also affect the trace.'],
   ecg:['ECG','Polar H10','mV','#ff889c','pulse','Electrical activity from a chest strap. Inspect the beat shape at high zoom.'],
   hr:['Heart rate','Shen rPPG','bpm','#fab982','heart','A camera estimate over a rolling window. It cannot establish a hormone level.'],
   measured:['Measured HSI','Lab camera','rel.','#88dfce','layers','A time series of spectra from a selected region. Wavelength increases upwards.'],
