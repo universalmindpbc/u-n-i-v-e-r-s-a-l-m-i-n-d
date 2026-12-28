@@ -67,7 +67,7 @@ async function interactions(){
   return fs.readFileSync(await (await d).path(),'utf8')
  }
  const checkNav=async selector=>{
-   const entries=await page.locator(selector+' a').evaluateAll(els=>els.map(a=>[a.innerText,new URL(a.href).pathname]))
+   const entries=await page.locator(selector+' a').evaluateAll(els=>els.map(a=>[a.textContent.trim(),new URL(a.href).pathname]))
    assert.deepEqual(entries.slice(-5),[['Universal Research','/informatics/research/'],['Learning','/informatics/research/learning/'],['Lab','/informatics/lab/'],['Connect your AI','/informatics/connect/'],['Partners','/informatics/partners/']])
  }
  if(stage){
