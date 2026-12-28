@@ -219,6 +219,19 @@
   const chapters=[...research.querySelectorAll(':scope > .light-chapter')];
   const labels=chapters.map(chapter=>chapter.querySelector('h1,h2').textContent);
   chapterNavigation=initChapters(research,chapters,labels,'Universal Light research',disposers);
+  const demo=research.querySelector('[data-crimson-demo]');
+  if(demo){
+   const observer=new IntersectionObserver(entries=>{
+    if(!entries.some(entry=>entry.isIntersecting))return;
+    observer.disconnect();
+    import('./assets/crimson/demo.js').then(module=>module.start(demo)).catch(()=>{
+     demo.querySelector('figcaption').textContent='The portrait preview is unavailable. Explore the photo tool in Crimson Lab.';
+     demo.querySelectorAll('.crimson-pair,label,input,.crimson-scale').forEach(el=>el.remove());
+    });
+   });
+   observer.observe(demo);
+   disposers.push(()=>observer.disconnect());
+  }
  }
  if(layout==='section-06'){
   const gates=main.querySelector('.room-gates');
@@ -240,17 +253,24 @@
    const first=document.createElement('section');first.id='milestones-traction';first.className='milestone-introduction';first.append(heading,traction);
    deployment.id='global-deployment';deck.append(first,research,deployment);
    chapterNavigation=initChapters(deck,[first,research,deployment],['Traction','Research & development','Global deployment'],'Milestones & deployment chapters',disposers);
-   const frame=requestAnimationFrame(()=>{
-    const rail=deck.querySelector('.journey-track'),selected=rail?.querySelector('[aria-selected="true"]');
-    if(selected)rail.scrollLeft=selected.offsetLeft-(rail.clientWidth-selected.offsetWidth)/2;
-   });
-   disposers.push(()=>cancelAnimationFrame(frame));
+   const rail=deck.querySelector('.journey-track');
+   if(rail){
+    const centerMilestone=()=>{
+     const selected=rail.querySelector('[aria-selected="true"]');
+     if(!selected || !rail.clientWidth)return;
+     rail.scrollLeft=selected.offsetLeft-(rail.clientWidth-selected.offsetWidth)/2;
+    };
+    centerMilestone();
+    const observer=new ResizeObserver(centerMilestone);
+    observer.observe(rail);
+    disposers.push(()=>observer.disconnect());
+   }
   }
  }
  if(layout)initScrollControl(disposers,chapterNavigation);
  cleanup=()=>disposers.forEach(f=>f());
  }
- if(main.querySelector('[data-item="light"]') && ['#light-biomedical','#light-multimodal','#light-signal','#light-proposal'].includes(location.hash)){
+ if(main.querySelector('[data-item="light"]') && ['#light-biomedical','#light-crimson','#light-multimodal','#light-signal','#light-proposal'].includes(location.hash)){
   location.replace('room.php?section=02&item=light-research'+location.hash);return;
  }
  init();
