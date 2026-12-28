@@ -1,0 +1,15 @@
+DirectoryIndex index.html
+<IfModule mod_headers.c>
+ Header always set Cross-Origin-Opener-Policy "same-origin"
+ Header always set Cross-Origin-Embedder-Policy "require-corp"
+ Header always set Referrer-Policy "no-referrer"
+ Header always set Permissions-Policy "camera=(self), microphone=(), geolocation=()"
+ Header always set Cache-Control "no-store"
+ Header always set X-Content-Type-Options "nosniff"
+ Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: https://informatics-universal-one-staging.universalmind.workers.dev https://informatics-universal-one.universalmind.workers.dev https://*.shen.ai; object-src 'none'; frame-ancestors 'self'; base-uri 'none'"
+ Header always set Document-Isolation-Policy "isolate-and-require-corp"
+ # Only the SDK bootstrap needs runtime JavaScript compilation. No third-party scripts.
+ <Files "shen-engine.html">
+  Header always set Content-Security-Policy "default-src 'none'; script-src 'self' 'unsafe-eval' blob:; worker-src 'self' blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: https://*.shen.ai; frame-ancestors 'self'; base-uri 'none'; form-action 'none'"
+ </Files>
+</IfModule>

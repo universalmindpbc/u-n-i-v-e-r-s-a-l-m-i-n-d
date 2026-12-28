@@ -1,0 +1,118 @@
+/* One masthead on each standalone page. Embedded instruments keep the parent control. */
+.inf-masthead {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.embedded .masthead .inf-masthead { display: contents }
+html:not(.embedded) .masthead .brand { width: auto }
+#experience .inf-masthead #atlas-navigation,
+.inf-masthead #atlas-navigation { margin: 0 }
+.inf-masthead .inf-menu-trigger, .inf-masthead #atlas-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0;
+  font: 400 12px Arial, Helvetica, sans-serif;
+  letter-spacing: .25em;
+  white-space: nowrap;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  cursor: pointer;
+  list-style: none;
+}
+.inf-masthead #atlas-toggle.brand { color: var(--ink,#f5f5f5) }
+.inf-masthead #navigation:is(:hover,:active) { background: none }
+.inf-masthead .inf-brand span { opacity: .74 }
+.inf-menu-trigger::-webkit-details-marker { display: none }
+.inf-masthead .inf-menu-trigger:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+.inf-menu-trigger .inf-chevron, .inf-masthead #atlas-menu-toggle {
+  display: block;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  flex: none;
+  color: inherit;
+  opacity: .75;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.inf-menu-trigger[aria-expanded=true] .inf-chevron, details[open] .inf-chevron { transform: rotate(180deg) }
+/* The router restores button focus. Override the older wrapper focus rule even
+   when focus stays on the wordmark. Only the actual rollover reveals the text. */
+.inf-masthead .atlas-brand-wrap #brand-tagline { visibility: hidden; opacity: 0; transition-delay: 0s }
+.inf-masthead #brand-tagline {
+  position: absolute;
+  left: 0;
+  top: 38px;
+  white-space: nowrap;
+  visibility: hidden;
+  opacity: 0;
+  font: italic 11px/1.6 Georgia, serif;
+  letter-spacing: .02em;
+  color: #a9b3b8;
+  pointer-events: none;
+  transition: opacity 700ms cubic-bezier(.22,.61,.36,1), visibility 0s linear;
+}
+@media (hover: hover) and (pointer: fine) {
+  .inf-masthead .inf-menu-trigger:hover[aria-expanded=false] + #brand-tagline,
+  .inf-masthead details:not([open]):has(summary:hover) + #brand-tagline {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 100ms, 0s;
+  }
+}
+.inf-masthead .tooltip-dismissed .inf-menu-trigger:hover[aria-expanded=false] + #brand-tagline,
+.inf-masthead:has(.inf-menu-trigger[aria-expanded=true]) #brand-tagline {
+  visibility: hidden;
+  opacity: 0;
+  transition: none;
+}
+@media(max-width:720px) {
+  .inf-masthead #brand-tagline { font-size: 10px; white-space: normal; width: min(290px, 90vw) }
+}
+.inf-masthead #atlas-menu, .standalone .inf-masthead nav {
+  top: calc(100% + 7px);
+  left: 0;
+  right: auto;
+  min-width: 216px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  box-shadow: 0 14px 32px #0005;
+}
+.inf-masthead #destinations { left: 0; right: auto }
+#experience #atlas-menu [role=menuitem] {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  text-align: left;
+  padding: 9px 18px;
+  font: 12px/1.55 Arial,sans-serif;
+  letter-spacing: .035em;
+  color: #c3cfd7;
+}
+#experience #atlas-menu [role=menuitem]:is(:hover,:focus-visible,[aria-current=page]) {
+  background: #ffffff0e;
+  color: #fff;
+}
+@media(max-width:760px) {
+  .inf-masthead .inf-menu-trigger, .inf-masthead #atlas-toggle {
+    gap: 7px;
+    font-size: 10px;
+    letter-spacing: .16em;
+  }
+}
+@media(max-width:650px) {
+  #experience>header { flex-wrap: wrap; height: auto }
+  #experience>header .inf-masthead { margin-right: auto }
+  #experience .experience-actions { justify-content: flex-end }
+  #experience #record-navigation { margin-right: auto }
+}

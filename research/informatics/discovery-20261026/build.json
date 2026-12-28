@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "a4379db6d84bf46b328575310fb44b59e86c02ab4462b7573ee46f66d3905a99",
+  "datasetManifestSHA256": "943f4350ba93bd2d06ae74082241a81d92838e841c783bb7075c65a9d78ec0ea",
   "generatedAt": "2026-10-26",
   "publications": 1621,
   "atlas": 1001,
@@ -16,7 +16,7 @@
     },
     {
       "path": "library-data/library.json",
-      "sha256": "cc99bff2d65215bb7afc44375735c1f6eec3a7fce886d7c2a31aa31e1cb48343"
+      "sha256": "13943036ef4f7b6b0f87d0fd0581fd06d8f02a71750cc63987f92a551dc6d59a"
     },
     {
       "path": "library-data/publication-access.json",
@@ -28,7 +28,7 @@
     },
     {
       "path": "library-data/general-edition.json",
-      "sha256": "aca933f832ab538bf45d9d8409456429361a85cf6268a87061851cf2e314ed04"
+      "sha256": "9167d8a7ecb786339f0547042d3089c77406c120091d4b49032ca28bc7fd30c6"
     },
     {
       "path": "library-data/mindfulness-expansion.json",
@@ -79,7 +79,7 @@
       "sha256": "e89672a5800404bbc9b22a61b713c890cec6b2b0da6c21a3f488b95973a6310d"
     }
   ],
-  "publicationRecordSHA256": "2fab54c4993921e5bb39dcd881722d6b1af1ba3595efca6302521e2b0eb94fc8",
+  "publicationRecordSHA256": "3f23627f387072a63b2cdef7e0a250546f73c6db76ed892baa77dd1d91cf3dc0",
   "canonicalPaths": [
     "",
     "research/learning/",

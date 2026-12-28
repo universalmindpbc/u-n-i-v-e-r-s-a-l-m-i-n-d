@@ -69,9 +69,9 @@ function chooseRecord(id,mode='research',view){
 document.addEventListener('atlas:choose-record',event=>chooseRecord(event.detail.id,event.detail.mode));
 document.addEventListener('atlas:record',event=>{const detail=event.detail;if(area!=='geometry'||(!detail.user&&detail.id!==recordId))return;recordId=detail.id;recordMode='research';recordView=detail.view||'';researchFrame.dataset.record=recordId;researchFrame.dataset.view=recordView;syncURL();announceRecord();});
 const areas=['document','about','research','connect','geometry','transcription','molecular','quantum','genomics','sound','vision','language','partners'];
-const menu=$('#atlas-menu'),menuToggle=$('#atlas-menu-toggle'),atlasNav=$('#atlas-navigation');let menuTimer;
-function closeMenu({focus=false}={}){clearTimeout(menuTimer);menu.hidden=true;menuToggle.setAttribute('aria-expanded','false');$('#atlas-toggle').setAttribute('aria-expanded','false');if(focus)menuToggle.focus();}
-function openMenu({focus=false,lastItem=false}={}){document.dispatchEvent(new Event('atlas:close-records'));clearTimeout(menuTimer);menu.hidden=false;menuToggle.setAttribute('aria-expanded','true');$('#atlas-toggle').setAttribute('aria-expanded','true');if(focus){const items=menu.querySelectorAll('[role=menuitem]');items[lastItem?items.length-1:0].focus();}}
+const menu=$('#atlas-menu'),menuToggle=$('#atlas-toggle'),atlasNav=$('#atlas-navigation');let menuTimer;
+function closeMenu({focus=false}={}){clearTimeout(menuTimer);menu.hidden=true;menuToggle.setAttribute('aria-expanded','false');if(focus)menuToggle.focus();}
+function openMenu({focus=false,lastItem=false}={}){document.dispatchEvent(new Event('atlas:close-records'));clearTimeout(menuTimer);menu.hidden=false;menuToggle.setAttribute('aria-expanded','true');if(focus){const items=menu.querySelectorAll('[role=menuitem]');items[lastItem?items.length-1:0].focus();}}
 function showArea(name,{focus=false}={}){
  if(!areas.includes(name))name='home';
  if(area==='home'&&name!=='home'){resumeAnimation=playing;playing=false;}
@@ -82,23 +82,21 @@ function showArea(name,{focus=false}={}){
  for(const id of ['genomics','sound','vision','language','partners'])$('#area-'+id).hidden=id!==name;
  if(geometry){recordMode='research';loadResearch();}
  if(home){recordId=M9;recordMode='animation';playing=resumeAnimation&&elapsed<total-1;last=null;render();}
- $('#atlas-toggle').textContent='Research Atlas';
  menu.querySelectorAll('[data-area]').forEach(button=>button.setAttribute('aria-current',button.dataset.area===name?'page':'false'));
  syncURL();announceRecord();
  closeMenu();document.dispatchEvent(new Event('atlas:close-records'));document.dispatchEvent(new CustomEvent('atlas:area',{detail:name}));
  if(focus){const heading=$('#area-'+name+' h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}else $('#atlas-toggle').focus();}
 }
-$('#atlas-toggle').setAttribute('aria-haspopup','menu');$('#atlas-toggle').setAttribute('aria-controls','atlas-menu');$('#atlas-toggle').onclick=()=>openMenu({focus:true});
 document.addEventListener('atlas:open-records',()=>closeMenu());
 document.addEventListener('atlas:close-navigation',()=>{closeMenu();document.dispatchEvent(new Event('atlas:close-records'));});
 menuToggle.addEventListener('click',()=>menu.hidden?openMenu({focus:true}):closeMenu({focus:true}));
 
 atlasNav.addEventListener('pointerleave',()=>{menuTimer=setTimeout(()=>{if(!menu.contains(document.activeElement))closeMenu();},160);});
 atlasNav.addEventListener('focusout',()=>setTimeout(()=>{if(!atlasNav.contains(document.activeElement))closeMenu();},0));
-for(const trigger of [$('#atlas-toggle'),menuToggle])trigger.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();openMenu({focus:true,lastItem:e.key==='ArrowUp'});}});
+menuToggle.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();openMenu({focus:true,lastItem:e.key==='ArrowUp'});}});
 menu.addEventListener('keydown',e=>{const items=[...menu.querySelectorAll('[role=menuitem]')],index=items.indexOf(document.activeElement);if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?items.length-1:(index+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items[next].focus();}});
 document.addEventListener('pointerdown',e=>{if(!atlasNav.contains(e.target))closeMenu();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){e.preventDefault();closeMenu({focus:true});}if(e.key==='Escape')$('.atlas-brand-wrap').classList.add('tooltip-dismissed');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){e.preventDefault();closeMenu({focus:true});}if(e.key==='Escape'&&$('.atlas-brand-wrap').matches(':hover,:focus-within'))$('.atlas-brand-wrap').classList.add('tooltip-dismissed');});
 $('.atlas-brand-wrap').addEventListener('pointerleave',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
 $('.atlas-brand-wrap').addEventListener('focusout',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
 document.addEventListener('click',e=>{const button=e.target.closest('a[data-area],button[data-area]');if(button&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();routeHistoryMode='push';showArea(button.dataset.area,{focus:true});$('#atlas-sections').scrollTop=0;}if(e.target.closest('[data-about],[data-science-tfbs]'))closeMenu();});
@@ -123,7 +121,11 @@ function navigateRoute(route,mode='push'){
  navigateFromResearch(route.id);
 }
 document.addEventListener('atlas:route',event=>navigateRoute(event.detail.route,event.detail.mode));
-window.PortalRoutes.register('informatics',route=>navigateRoute(route,'replace'));
+window.PortalRoutes.register('informatics',route=>{
+ // The splash and the animation share a URL. Lab returns to the surface it covered.
+ if(route.id==='home'&&experience.dataset.labOrigin==='landing')return;
+ navigateRoute(route,'replace');
+});
 function syncSound(){const label=film.muted?'Unmute video':'Mute video';$('#sound').textContent=film.muted?'♪̸':'♫';$('#sound').setAttribute('aria-label',label);$('#sound').title=label;}
 $('#sound').onclick=()=>{if(film.paused){film.muted=false;film.play().catch(()=>{});}else film.muted=!film.muted;syncSound();};
 function fullscreen(){if(!document.fullscreenElement && experience.requestFullscreen)experience.requestFullscreen().catch(()=>{});}

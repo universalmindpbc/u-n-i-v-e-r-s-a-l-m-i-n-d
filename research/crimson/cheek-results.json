@@ -1,0 +1,184 @@
+{
+  "source": "https://doi.org/10.6084/m9.figshare.28228571.v4",
+  "checksum_sha256": "7396aa7608f1a6f91ec70bf8f8421252a9d81f71a2bca066eb7e98155b9d1161",
+  "total_records": 15256,
+  "cheek": 2511,
+  "subject_keys": 2096,
+  "origins": 11,
+  "grid_nm": [
+    400,
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500,
+    510,
+    520,
+    530,
+    540,
+    550,
+    560,
+    570,
+    580,
+    590,
+    600,
+    610,
+    620,
+    630,
+    640,
+    650,
+    660,
+    670,
+    680,
+    690,
+    700
+  ],
+  "input": "D65 virtual sRGB 8 bit generated from measured 400\u2013700 nm reflectance. No independent RGB photographs.",
+  "comparison": "Hold out each entire ISSA origin in turn, average per-key RMSE within origin, then average origins equally. All variants fixed. Training includes Minho train split only where specified.",
+  "folds": [
+    {
+      "source": 1,
+      "records": 202,
+      "keys": 170,
+      "mean_person_rmse": {
+        "minho": 0.02241259093224897,
+        "cheek_linear": 0.011631680710881982,
+        "cheek_poly": 0.01012322252283635,
+        "combined_poly": 0.013940235166408828
+      }
+    },
+    {
+      "source": 2,
+      "records": 201,
+      "keys": 201,
+      "mean_person_rmse": {
+        "minho": 0.013284890775109427,
+        "cheek_linear": 0.006968017807129234,
+        "cheek_poly": 0.00474656443807574,
+        "combined_poly": 0.005565433179743798
+      }
+    },
+    {
+      "source": 3,
+      "records": 149,
+      "keys": 148,
+      "mean_person_rmse": {
+        "minho": 0.01989568593191194,
+        "cheek_linear": 0.010196932909487842,
+        "cheek_poly": 0.009771484705919464,
+        "combined_poly": 0.011891649833199095
+      }
+    },
+    {
+      "source": 4,
+      "records": 699,
+      "keys": 699,
+      "mean_person_rmse": {
+        "minho": 0.01690696276875634,
+        "cheek_linear": 0.006074285156261981,
+        "cheek_poly": 0.005536492855854961,
+        "combined_poly": 0.00866526736577239
+      }
+    },
+    {
+      "source": 5,
+      "records": 116,
+      "keys": 116,
+      "mean_person_rmse": {
+        "minho": 0.011013845133022209,
+        "cheek_linear": 0.006507009145797459,
+        "cheek_poly": 0.004545089295646659,
+        "combined_poly": 0.004182761047160733
+      }
+    },
+    {
+      "source": 6,
+      "records": 27,
+      "keys": 27,
+      "mean_person_rmse": {
+        "minho": 0.015269177458344997,
+        "cheek_linear": 0.007570537680809167,
+        "cheek_poly": 0.007954089817080548,
+        "combined_poly": 0.00790071865852133
+      }
+    },
+    {
+      "source": 7,
+      "records": 498,
+      "keys": 249,
+      "mean_person_rmse": {
+        "minho": 0.019908384966567567,
+        "cheek_linear": 0.0066374665774241925,
+        "cheek_poly": 0.006065475575197452,
+        "combined_poly": 0.009734824698201009
+      }
+    },
+    {
+      "source": 8,
+      "records": 278,
+      "keys": 145,
+      "mean_person_rmse": {
+        "minho": 0.0067781072227723164,
+        "cheek_linear": 0.013503052529779944,
+        "cheek_poly": 0.007357218575944807,
+        "combined_poly": 0.005771607102632851
+      }
+    },
+    {
+      "source": 9,
+      "records": 118,
+      "keys": 118,
+      "mean_person_rmse": {
+        "minho": 0.016106421501268627,
+        "cheek_linear": 0.008502106243347253,
+        "cheek_poly": 0.008738370105328427,
+        "combined_poly": 0.008258333286847249
+      }
+    },
+    {
+      "source": 10,
+      "records": 116,
+      "keys": 116,
+      "mean_person_rmse": {
+        "minho": 0.012395281821412267,
+        "cheek_linear": 0.00988388273896372,
+        "cheek_poly": 0.012239973722850716,
+        "combined_poly": 0.007988422735985311
+      }
+    },
+    {
+      "source": 11,
+      "records": 107,
+      "keys": 107,
+      "mean_person_rmse": {
+        "minho": 0.015166910559090523,
+        "cheek_linear": 0.009236272805183,
+        "cheek_poly": 0.009169326879374133,
+        "combined_poly": 0.010099940178962825
+      }
+    }
+  ],
+  "mean_source_rmse": {
+    "minho": 0.015376205370045927,
+    "cheek_linear": 0.008791931300460526,
+    "cheek_poly": 0.007840664408555386,
+    "combined_poly": 0.008545381204857766
+  },
+  "minho_six_reused": {
+    "minho": 0.019602565864125142,
+    "cheek_linear": 0.027449607064861447,
+    "cheek_poly": 0.032193120720154705,
+    "combined_poly": 0.02221040801388725
+  },
+  "nist100_reused": {
+    "minho": 0.01584035536451442,
+    "cheek_linear": 0.018720967634496953,
+    "cheek_poly": 0.02029540371594204,
+    "combined_poly": 0.014954834277449319
+  }
+}

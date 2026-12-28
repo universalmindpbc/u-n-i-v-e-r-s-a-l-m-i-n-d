@@ -37,6 +37,9 @@ const models=Object.entries(m.descriptions).map(([id,d])=>({id,label:d.label,tit
 assert.equal(models.length,6);
 const indexFile=path.join(site,'index.html');
 let index=fs.readFileSync(indexFile,'utf8');
+// Keep the music metadata beside the existing Atlas records on repeat builds.
+const slot='<!-- MUSIC ATLAS HEAD SLOT -->';
+index=index.replace('<!-- MUSIC ATLAS METADATA START -->',slot+'<!-- MUSIC ATLAS METADATA START -->');
 for(const marker of ['MACHINE','DOWNLOADS','METADATA'])index=index.replace(new RegExp(`<!-- MUSIC ATLAS ${marker} START -->[\\s\\S]*?<!-- MUSIC ATLAS ${marker} END -->\\n?`),'');
 const measurementMatch=index.match(/<section class="music-measurement"[\s\S]*?(?=\n<\/section>\n\n<section class="atlas-section atlas-vision")/);
 assert(measurementMatch,'Measurement chapter boundary changed');
@@ -52,7 +55,7 @@ const removeControls=html=>html.replace(/<button[\s\S]*?<\/button>/g,'').replace
 const libraryIntro=sound.match(/<div class="library-entry">([\s\S]*?)<\/div>/)[1];
 const narrativeHTML=removeControls(intro+libraryIntro+research).replace('<h1 ','<h2 ').replace('</h1>','</h2>');
 const narrativeMarkdown=markdown(narrativeHTML);
-const version='2026-11-01-page-narrative-3';
+const version='2026-12-28-crimson-1';
 const base='https://universalmind.tv/informatics/';
 const downloadBase='music-atlas/';
 const instructions=[
@@ -88,7 +91,7 @@ const footer=`<!-- MUSIC ATLAS DOWNLOADS START -->\n<nav id="music-atlas-downloa
 const ld={ '@context':'https://schema.org','@type':'LearningResource','@id':data.url+'#music-atlas',name:data.title,url:data.url,description:plain(narrativeHTML),hasPart:models.map(model=>({'@type':'LearningResource',name:model.label+' · '+model.title,url:data.wiki+'#music-model-'+model.id,text:model.description+'\n'+model.equation+'\n'+plain(model.workings_html)})),encoding:[{ '@type':'MediaObject',encodingFormat:'application/json',contentUrl:data.downloads.json},{'@type':'MediaObject',encodingFormat:'text/markdown',contentUrl:data.downloads.markdown},{'@type':'MediaObject',encodingFormat:'text/csv',contentUrl:data.downloads.csv}]};
 const head=`<!-- MUSIC ATLAS METADATA START -->\n<link rel="alternate" type="application/json" href="music-atlas/music-atlas.json?v=${version}" title="Music Atlas data"><link rel="alternate" type="text/markdown" href="music-atlas/music-atlas.md?v=${version}" title="Music Atlas explanations"><link rel="alternate" type="text/csv" href="music-atlas/music-atlas.csv?v=${version}" title="Music Atlas complete CSV"><link rel="stylesheet" href="music-atlas/reading-links.css?v=1">\n<script type="application/ld+json" id="music-atlas-structured">${JSON.stringify(ld).replaceAll('<','\\u003c')}</script>\n<!-- MUSIC ATLAS METADATA END -->`;
 for(const marker of ['MACHINE','DOWNLOADS','METADATA'])index=index.replace(new RegExp(`<!-- MUSIC ATLAS ${marker} START -->[\\s\\S]*?<!-- MUSIC ATLAS ${marker} END -->\\n?`),'');
-index=index.replace('</head>',head+'\n</head>');
+index=index.includes(slot)?index.replace(slot,head+'\n'):index.replace('</head>',head+'\n</head>');
 index=index.replace('<section class="music-measurement"',machine+'\n<section class="music-measurement"');
 index=index.replace('\n</section>\n\n<section class="atlas-section atlas-vision"','\n'+footer+'\n</section>\n\n<section class="atlas-section atlas-vision"');
 assert(index.includes(footer),'Music footer insertion failed');

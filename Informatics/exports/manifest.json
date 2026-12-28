@@ -1,6 +1,6 @@
 {
   "schema": "universal-informatics/complete-dataset/v1",
-  "dataset_version": "88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0",
+  "dataset_version": "c5c0596cdfd1d2287ea3f4a32a3bdeba18936873b1c045293b767ef265972b88",
   "sources": [
     {
       "id": "atlas-guides/computer-vision-atlas.csv",
@@ -143,7 +143,7 @@
     {
       "id": "library-data/general-edition.json",
       "source_path": "library-data/general-edition.json",
-      "sha256": "aca933f832ab538bf45d9d8409456429361a85cf6268a87061851cf2e314ed04",
+      "sha256": "9167d8a7ecb786339f0547042d3089c77406c120091d4b49032ca28bc7fd30c6",
       "format": "json"
     },
     {
@@ -167,13 +167,13 @@
     {
       "id": "library-data/il6-mental-health-research-register.csv",
       "source_path": "library-data/il6-mental-health-research-register.csv",
-      "sha256": "035f1f7df4b6619e713f5e4b1ba4562a1856772f873c39a36cc0c3011b1fb299",
+      "sha256": "cdd5493e847d863cf3dd554656e72a9fd16067f424bcb875f003ad3f120c4f74",
       "format": "csv"
     },
     {
       "id": "library-data/il6-mental-health-research-register.json",
       "source_path": "library-data/il6-mental-health-research-register.json",
-      "sha256": "5445223d19df4bb2a92a91e487eca6595aa5df301ffe72e606bb1d94455e74fc",
+      "sha256": "68ea5a9fd509cb246a90a5f832a8ff055d9d914f3c08b81abbcc15ee1b2ed671",
       "format": "json"
     },
     {
@@ -269,7 +269,7 @@
     {
       "id": "library-data/library.json",
       "source_path": "library-data/library.json",
-      "sha256": "cc99bff2d65215bb7afc44375735c1f6eec3a7fce886d7c2a31aa31e1cb48343",
+      "sha256": "13943036ef4f7b6b0f87d0fd0581fd06d8f02a71750cc63987f92a551dc6d59a",
       "format": "json"
     },
     {
@@ -491,13 +491,13 @@
     {
       "id": "music-atlas/music-atlas.csv",
       "source_path": "music-atlas/music-atlas.csv",
-      "sha256": "0c6a655c3e1bf992aed4e5043db95a11f04aa7d4552367d50c99b266b6466b4b",
+      "sha256": "08a455d7057f38c4cc4518131d7c029fee7843ab3f4335652a4b0ed34e60525f",
       "format": "csv"
     },
     {
       "id": "music-atlas/music-atlas.json",
       "source_path": "music-atlas/music-atlas.json",
-      "sha256": "d105fe1f5211e955baee4bc4817166bb2b5347949890a617c8a31c9680bc7bf4",
+      "sha256": "f36bab5359457a3f71ab5b1e3866424e173a0761f1841f9ec81e19b8f44d9c23",
       "format": "json"
     },
     {
@@ -52416,49 +52416,49 @@
   "downloads": {
     "json": {
       "file": "informatics-complete.json.gz",
-      "bytes": 81867463,
-      "uncompressed_bytes": 795718537,
-      "sha256": "226279c58468775c40e908828c5bfb85e4367bcfd714901cb0019449303ce287",
-      "uncompressed_sha256": "c7833041bd5e60efcdc64c21cc37b3ec765bcafffcde4c953d4d917a5ef2a741",
+      "bytes": 81867590,
+      "uncompressed_bytes": 795718819,
+      "sha256": "9ef25db42d65a7835843084a1720e19176f7885254167fbdb4445bed35bf1174",
+      "uncompressed_sha256": "b0ce95eb024864e292cb010b1c07bf162b867d9c997986ad48eda597ed1e0005",
       "parts": [
         {
-          "file": "part-4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68.bin",
+          "file": "part-8e5149f6fad69a163f0a3b1949ea36a969f2966449d26286bb69ad82db81f912.bin",
           "bytes": 50331648,
-          "sha256": "4b5e34e076de6af7d541ee233d2a8c4b6d9e1fabb3f8f59207189339feb6eb68"
+          "sha256": "8e5149f6fad69a163f0a3b1949ea36a969f2966449d26286bb69ad82db81f912"
         },
         {
-          "file": "part-22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc.bin",
-          "bytes": 31535815,
-          "sha256": "22d064d8c61849e9e6cf314cd6c89ead5eace48a978539a5a9a58943418e54bc"
+          "file": "part-37551edabf4e7ae75e9bc01e11cc6908f850d630ee04860e9b2aa5c652eff009.bin",
+          "bytes": 31535942,
+          "sha256": "37551edabf4e7ae75e9bc01e11cc6908f850d630ee04860e9b2aa5c652eff009"
         }
       ]
     },
     "csv": {
       "file": "informatics-complete.csv.gz",
-      "bytes": 152178723,
-      "uncompressed_bytes": 2485855894,
-      "sha256": "70f264e3b0d0f2dba0858187df1de79f90f0fb0992c8e1301094ef9fe8118b85",
-      "uncompressed_sha256": "34a23fa7d6a2fc5dbac3336b69e3c467e98dd52d65c3139c444f2b64c440fbc5",
+      "bytes": 152178656,
+      "uncompressed_bytes": 2485856172,
+      "sha256": "ac7c4b7de3e7e29334939773957f9d829cb0f21e9eb4ac964c5c3e150a8dc5ab",
+      "uncompressed_sha256": "71e2c303ace1a606efcb0bd3ab3325ac5ca26d937399b1916f10bedf50d01b52",
       "parts": [
         {
-          "file": "part-f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3.bin",
+          "file": "part-43a18270912a44f3798afbbdbec6f97284b0038b0361878b12bcb89141ec7010.bin",
           "bytes": 50331648,
-          "sha256": "f9d6f2ea4a55c61c4ada6d92b036a511cfb64a14ad0870eab0e611b357cfaec3"
+          "sha256": "43a18270912a44f3798afbbdbec6f97284b0038b0361878b12bcb89141ec7010"
         },
         {
-          "file": "part-bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111.bin",
+          "file": "part-c64544ebf9768eb8aa5c66cce4f352fdaf20d3510bd0fe47c7d2948377136fdd.bin",
           "bytes": 50331648,
-          "sha256": "bb5cbc3e38b2d6ad22955bec261c4963899a9a78b3177416545a1312e7ba9111"
+          "sha256": "c64544ebf9768eb8aa5c66cce4f352fdaf20d3510bd0fe47c7d2948377136fdd"
         },
         {
-          "file": "part-febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b.bin",
+          "file": "part-5a754127407a3d19a07bb321d3b11abd1339a238820c9404351aad28e880f38f.bin",
           "bytes": 50331648,
-          "sha256": "febc96637c9bdfcd1fa4ec5f21dca4e199e5c84a6227815ca829436a57b5095b"
+          "sha256": "5a754127407a3d19a07bb321d3b11abd1339a238820c9404351aad28e880f38f"
         },
         {
-          "file": "part-4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f.bin",
-          "bytes": 1183779,
-          "sha256": "4ab44d19cf04a2d7a0ed70a0889926cb5e2017cddd4d880fe7a7f2e9386fb92f"
+          "file": "part-10f76b232d2610ea7dbe9b24d13ce68e1f232ca9e7c7b29f7e4c54c3db3bb249.bin",
+          "bytes": 1183712,
+          "sha256": "10f76b232d2610ea7dbe9b24d13ce68e1f232ca9e7c7b29f7e4c54c3db3bb249"
         }
       ]
     }

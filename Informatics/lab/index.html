@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crimson Lab · Universal Informatics</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#100f13">
+<link rel="stylesheet" href="./lab.css?v=f8cc74916c2e">
+<script defer src="../../site-navigation/routes.js?v=2fcbddbeb7b6"></script>
+<script defer src="../global-navigation.js?v=75cd936ace97"></script>
+<script type="module" src="./app.js?v=9ac1c10e6657"></script>
+<link rel="stylesheet" href="../global-navigation.css?v=adeacd0ea218">
+</head>
+<body>
+<header>
+  <div class="brand inf-masthead">
+    <button type="button" id="navigation" class="inf-menu-trigger" aria-label="Universal Informatics navigation" aria-describedby="brand-tagline" aria-haspopup="menu" aria-expanded="false" aria-controls="destinations"><span id="lab-brand">UNIVERSAL<img class="brand-flower" src="/vogue/iam/favicon.png" width="16" height="16" alt=""><span>INFORMATICS</span></span><svg class="inf-chevron" aria-hidden="true" viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg></button>
+    <span id="brand-tagline" role="tooltip">bioinformatics platform for mental health</span>
+    <div id="destinations" data-global-menu="lab" hidden role="menu" aria-label="Universal Informatics"></div>
+  </div>
+  <nav aria-label="Dashboard view" id="views">
+    <button data-view="stack" aria-pressed="true" data-icon="stack">Timeline</button>
+    <button data-view="deck" data-icon="deck" aria-pressed="false">Flight deck</button>
+    <button data-view="detail" data-icon="detail" aria-pressed="false">Expanded</button>
+  </nav>
+  <div class="tools">
+    <h1><button id="about" class="quiet" aria-label="Crimson Lab · How it works" title="How Crimson Lab works"><svg viewBox="0 0 48 48" id="sigil" aria-hidden="true"></svg>CRIMSON LAB<i data-icon="info"></i></button></h1>
+    <button id="lens" class="primary" data-icon="layers" aria-label="Hyperspectral analysis" title="Hyperspectral analysis"><span>Hyperspectral analysis</span></button>
+    <button id="new" data-icon="devices" aria-label="Connect devices" title="Connect devices"><span>Connect devices</span></button>
+  </div>
+</header>
+<main>
+ <section class="transport" aria-label="Experiment controls">
+   <button id="library" aria-label="Session library"><div><small id="mode">Illustrative data</small><b id="who"></b></div><i data-icon="down"></i></button>
+   <div class="playtools"><button id="back" data-icon="back" aria-label="Back five seconds" title="Back five seconds"></button><button id="play" data-icon="play" aria-label="Play timeline"></button><button id="next" data-icon="next" aria-label="Forward five seconds" title="Forward five seconds"></button></div>
+   <button id="clock" title="Go to a time"><strong id="when"></strong><small id="secondary"></small></button>
+   <div class="overview"><canvas id="overview" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="600" aria-label="Experiment position in seconds"></canvas></div>
+   <div class="zoom"><button id="out" data-icon="minus" aria-label="Zoom out"></button><button id="range" title="Show the whole experiment">10 min</button><button id="in" data-icon="plus" aria-label="Zoom in"></button></div>
+   <button id="inspect" data-icon="inspect" aria-label="Inspect moment"><span>Inspect moment</span></button>
+ </section>
+ <section id="display" data-view="stack" aria-label="Synced signals">
+   <div id="scale"><button id="channels" data-icon="tune">Channels</button><div id="ticks"></div><button id="units">At cursor</button></div>
+   <div id="lanes"></div><div id="flight" hidden></div>
+   <div id="cross"><div class="needle"><span></span></div><div class="tapline"></div><div class="hover"></div></div>
+ </section>
+ <footer>
+  <button id="cubeEntry" data-icon="layers" hidden>View cube</button>
+  <button id="mark" data-icon="flag">Mark frisson <kbd>Space</kbd></button>
+  <button id="marks" class="quiet"><span></span> <i data-icon="down"></i></button>
+  <div id="caption"></div>
+  <button id="example" hidden class="quiet" data-icon="stack">Example session</button>
+  <button class="quiet" id="home" hidden title="Back to Informatics" aria-label="Back to Informatics" data-icon="home"></button>
+  <button class="quiet" data-icon="people" id="group">Compare<span> 100</span></button>
+  <button class="quiet" data-icon="orb" id="ask">Universal One</button>
+  <button class="quiet" data-icon="save" id="export" aria-label="Export research data"><span>Export</span></button>
+ </footer>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal" aria-labelledby="title"><div class="modalhead"><div><small id="overline"></small><h2 id="title"></h2></div><button id="close" data-icon="close" aria-label="Close"></button></div><div id="content"></div></dialog>
+
+<noscript>Enable JavaScript to explore the Crimson Lab.</noscript>
+</body></html>
