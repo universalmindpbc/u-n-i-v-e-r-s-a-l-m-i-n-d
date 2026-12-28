@@ -2,7 +2,7 @@
 #landing .research-paths {
   position:absolute;left:50%;transform:translateX(-50%);bottom:max(60px,9svh);
   width:min(820px,91vw);display:grid;grid-template-columns:repeat(4,1fr);
-  gap:0;padding:12px 0;isolation:isolate;
+  order:0;gap:0;padding:12px 0;isolation:isolate;
   background:linear-gradient(90deg,transparent,#06070ae6 12%,#08090bf0 50%,#06070ae6 88%,transparent);
   backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)
 }
@@ -69,7 +69,8 @@
   #landing .access-flower{width:50px}
 }
 @media(max-height:455px){
-  #landing{padding-top:6px;padding-bottom:72px}
+  #landing{padding-top:6px;padding-bottom:14px}
+  #landing #launch-status:empty{min-height:0;margin:0 0 12px}
   #landing .access-flower{width:52px}
   #landing .research-paths{width:min(calc(100vw - 208px),810px)}
   #landing .ai-wiki-link{bottom:auto}
