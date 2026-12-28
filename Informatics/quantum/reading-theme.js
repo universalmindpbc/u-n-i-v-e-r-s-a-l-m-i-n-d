@@ -10,17 +10,7 @@
       b.setAttribute('aria-pressed',String(b.dataset.quantumBackground===mode))
     }
     if(parent!==window){
-      try{
-        const host=parent.document
-        host.documentElement.dataset.quantumReading=mode
-        if(!host.getElementById('quantum-reading-theme')){
-          const link=host.createElement('link')
-          link.id='quantum-reading-theme'
-          link.rel='stylesheet'
-          link.href=new URL('reading-theme.css?v=1',document.baseURI).href
-          host.head.append(link)
-        }
-      }catch{}
+      try{parent.document.documentElement.dataset.quantumReading=mode}catch{}
     }
   }
   const reset=()=>apply('white')

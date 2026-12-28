@@ -24,17 +24,10 @@
 :root[data-reading-background=white] :is(.reference-view,.response-visual,.local-atoms,.geometry-figure) svg{background:#0b171f;border-radius:8px}
 :root[data-reading-background=white] :is(.reference-view,.response-visual,.geometry-figure) svg text{fill:#edf5f5}
 :root[data-reading-background=white] dialog::backdrop{background:#172b3566}
-html[data-quantum-reading=black] #experience[data-area=quantum],html[data-quantum-reading=black] #experience[data-area=quantum] .film-shade{background:#000}
-html[data-quantum-reading=white] #experience[data-area=quantum],html[data-quantum-reading=white] #experience[data-area=quantum] .film-shade{background:#fff;color:#172b35}
-html[data-quantum-reading=black] #experience[data-area=quantum] #film,html[data-quantum-reading=white] #experience[data-area=quantum] #film{visibility:hidden}
-html[data-quantum-reading=white] #experience[data-area=quantum]>header{background:#fff;color:#172b35;border-color:#c4d1d7}
-html[data-quantum-reading=white] #experience[data-area=quantum]>header :is(a,button,span){color:#172b35}
-html[data-quantum-reading=white] #experience[data-area=quantum] #atlas-menu{background:#fff;border-color:#b6c7ce}
 @media(max-width:600px){.quantum-reading-options{margin-left:auto}.quantum-reading-options button{padding:6px 10px;min-height:34px;font-size:11px}}
 
 :root[data-reading-background=white] #chat-waveform{filter:brightness(.45)}
 
-html[data-quantum-reading=white] #experience[data-area=quantum] .brand{color:#172b35!important}
 :root[data-reading-background=white] .study-steps em{color:#715b0a}
 :root[data-reading-background=white] :is(#results-dialog,#scientific-review-dialog,#verification-dialog,#nature-dialog,#portal-dialog){background:#f6f8f9;color:#172b35;border-color:#829ba7}
 :root[data-reading-background=white] :is(.result-dialog-header,.completed-study,.initial-insights,.agent-status,.delivery-options){background:#f6f8f9;color:#172b35;border-color:#b6c7ce}
