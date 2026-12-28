@@ -1,6 +1,6 @@
 import {connectStrap} from './strap.js'
 import {fresh,clock} from './session.js'
-import {camera,stopCamera,drawVideo,rgbRegion} from './lens.js'
+import {camera,stopCamera,drawVideo,rgbRegion,applyOverlay} from './lens.js'
 import {estimate} from './spectra.js'
 import {fmt} from './charts.js'
 
@@ -38,7 +38,7 @@ export async function startHeart(stream,signal,onSDK){
     return {hr:state===code(states.RUNNING_SIGNAL_GOOD)&&Number.isFinite(hr)&&hr>0?hr:null,state}
   }
 }
-export function experiment(api){
+export function experiment(api,heartCheck=false){
   const {$,show,load,state:z}=api
   let stream=null,sdk=null,video,heart,ctx,audio,url,worker,drawId,timeout,recording=false,cancelled=false
   const controller=new AbortController()
@@ -68,12 +68,14 @@ export function experiment(api){
     '<label><input type="checkbox" id="strap" '+(navigator.bluetooth?'':'disabled')+'> Polar or compatible Bluetooth strap · heart rate and RR intervals</label>'+
     (!navigator.bluetooth?'<small>Web Bluetooth unavailable here. Use a timed CSV import for strap data.</small>':'')+
     '<label><input type="checkbox" id="shen"> Shen · continuous heart rate trial</label>'+
+    '<small>During a camera session, toggle Hyperspectral for a false-colour simulation. The colour layer never enters the sensor input.</small>'+
     '<small>Shen needs a camera, online authorisation and a compatible plan. A trial may consume a scan. No HRV or hormone measurement is implied.</small>'+
     '<div class="row"><label class="file">Choose your recording<input type="file" id="audio" accept="audio/*" hidden></label><small id="track">Silent rehearsal</small></div>'+
     '<small>Use only recordings you have permission to analyse. Music stays on this device. You can import EEG, ECG and reference data later in the session library.</small></div>'+
     '<label><input type="checkbox" id="consent"> I have permission for this test and consent to the selected processing.</label>'+
     '<small>Destination is this tab only. Starting a new session replaces your last local session on completion. Save any previous results first. No video or audio is stored in an export.</small>'+
     '<button id="start" disabled class="primary">Start experiment</button><p id="error" class="error" role="status"></p>',false,release)
+  if(heartCheck){$('#shen').checked=true;$('#title').textContent='Shen Heart Check'}
   const start=$('#start'),error=$('#error')
   let analysing=false
   function allow(){start.disabled=analysing||!$('#consent').checked}
@@ -165,18 +167,24 @@ export function experiment(api){
         }
       }
       if(cancelled)return
-      $('#title').textContent='Recording'
+      $('#title').textContent=shen?'Shen Heart Check':'Recording'
       $('#content').innerHTML='<div class="split"><h2 id="timer"></h2><span class="tag" id="phase"></span></div>'+
-        (stream?'<div id="preview" style="max-width:400px"><video muted playsinline></video><canvas id="cam" width="400" height="300"></canvas></div>':'')+
+        (stream?'<div id="preview" style="max-width:400px"><video muted playsinline></video><canvas id="cam" width="400" height="300"></canvas><small id="previewMode">Camera · RGB</small></div><div class="split"><label><input id="hyperspectral" type="checkbox">Hyperspectral simulation</label><label id="liveBand" hidden><input type="range" min="0" max="30" value="18" id="liveWave" aria-label="Simulated wavelength"><span id="liveNm">580 nm</span></label></div><small>Align your face inside the guide. Colours illustrate an RGB estimate only.</small>':'')+
         '<div class="stack"><p id="sensor"></p><p id="trackStatus"></p><small id="last">Keep this tab visible. Press Space to mark frisson.</small></div>'+
         '<div class="row"><button id="tap" class="primary">Mark frisson</button><button id="finish">End and review</button></div>'
       const canvas=$('#cam'),c=canvas?.getContext('2d',{willReadFrequently:true})
-      if(stream){video=$('video');video.srcObject=stream;await video.play()}
+      if(stream){
+        $('#hyperspectral').onchange=e=>{
+          $('#previewMode').textContent=e.target.checked?'Simulation · RGB estimate':'Camera · RGB'
+          $('#liveBand').hidden=!e.target.checked
+        }
+        $('#liveWave').oninput=e=>$('#liveNm').textContent=400+10*e.target.value+' nm'
+        video=$('video');video.srcObject=stream;await video.play()}
       if(cancelled)return
       if(optics){s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
       if(shen){s.data.hr=[];s.quality.shen=[];s.gap.hr=1.5}
       s.musicEnd=audio?570:30
-      if(grid){s.music={bpm:grid.bpm,confidence:grid.confidence,method:'onsets-autocorrelation-v1',frames:grid.frames};s.data.pitch=[];s.data.beats=[];s.gap.pitch=.4;s.gap.beats=.4}
+      if(grid){s.music={bpm:grid.bpm,offset:grid.offset,confidence:grid.confidence,method:'onsets-autocorrelation-v1',frames:grid.frames};s.data.pitch=[];s.data.beats=[];s.gap.pitch=.4;s.gap.beats=.4}
       let lastPhoto=-1,lastPulse=-1,lastMusic=-1,prevFrame=-1,began=false,ended=false,hr='Waiting for signal',quality=''
       recording=true;z.live=true;startAt=performance.now()
       document.addEventListener('keydown',key)
@@ -232,8 +240,11 @@ export function experiment(api){
                 if(total>0)s.data.redness.push([t,rgb[0]/total])
               }
             }
-            c.strokeStyle='#ffdbab';c.lineWidth=2;c.strokeRect(136,143,36,36)
           }
+          if($('#hyperspectral').checked)c.putImageData(applyOverlay(c.getImageData(0,0,400,300),.72,undefined,+$('#liveWave').value),0,0)
+          c.beginPath();c.ellipse(200,144,93,129,0,0,2*Math.PI)
+          c.strokeStyle='#ffffff85';c.lineWidth=1;c.stroke()
+          if(optics){c.strokeStyle='#ffdbab';c.lineWidth=2;c.strokeRect(136,143,36,36)}
           if(heart&&t-lastPulse>=1){
             lastPulse=t
             try{

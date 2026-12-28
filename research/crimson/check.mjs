@@ -82,3 +82,22 @@ test('local MCP only serves the same simulated cohort',()=>{
   assert.deepEqual(replies[2].result.structuredContent.rows,group(250))
   assert.ok(replies[3].error)
 })
+import fs from 'node:fs'
+import {alpha,beta,gamma,epsilon,position,note,midi,classify} from '../../Informatics/lab/atlas.js'
+import {atlasAt,melodyAt} from '../../Informatics/lab/session.js'
+test('the four musical overlays match the published Atlas, with continuous 24-position phase',()=>{
+  const m=JSON.parse(fs.readFileSync('Informatics/m9p24.json'))
+  assert.deepEqual(alpha,m.alpha.display_values)
+  assert.deepEqual(gamma,m.gamma.clock_positions)
+  assert.deepEqual(epsilon,m.epsilon.clock_positions)
+  assert.deepEqual(beta,m.beta.display_cycle)
+  assert.equal(position(64).beat,64);assert.equal(position(65).beat,1)
+  assert.equal(position(65).clock,17);assert.equal(position(24).gamma,9)
+  const x=atlasAt(sim(),250)
+  assert.equal(x.beat,57);assert.equal(x.beta,7);assert.equal(x.bar,15)
+  assert.equal(beatless(),null)
+  function beatless(){return atlasAt(fresh(),250)}
+  assert.equal(melodyAt(sim(),250).scale,'C major')
+  assert.equal(note(midi(440)),'A4')
+  assert.match(classify([60,64,67,72]),/arpeggio/)
+})

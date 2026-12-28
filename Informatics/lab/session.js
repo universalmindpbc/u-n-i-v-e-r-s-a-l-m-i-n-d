@@ -1,10 +1,11 @@
+import {position,demoNote,scaleEstimate,midi,classify,note} from './atlas.js'
 import {bell,clamp,estimate,exampleCurve,project} from './spectra.js'
 export const pad=n=>String(n).padStart(2,'0')
 export function clock(t,ms=false){
   const c=Math.round(Math.abs(t)*100)
   return (t<0?'−':'')+pad(Math.floor(c/6000))+':'+pad(Math.floor(c/100)%60)+(ms?'.'+pad(c%100):'')
 }
-export const ids=['eeg','ecg','hr','measured','estimated','response','beats','pitch']
+export const ids=['eeg','ecg','hr','hrv','bp','dbp','value','safety','measured','estimated','response','beats','pitch','atlas']
 export const lanes={
   eeg:['EEG','Muse S Athena','µV','#8fd9ef','brain','Scalp voltage. A transient can also reflect movement or a blink.'],
   ecg:['ECG','Polar H10','mV','#ff889c','pulse','Electrical activity from a chest strap. Inspect the beat shape at high zoom.'],
@@ -13,13 +14,15 @@ export const lanes={
   estimated:['Estimated HSI','RGB · 31 bands','rel.','#78bffc','aperture','A model maps three colour channels to a possible spectrum. Several spectra can produce the same RGB.'],
   response:['Audience','Frisson markers','%','#ebc9ff','people','Each simulated listener counts once within five seconds on either side of the selected time.'],
   beats:['Beat grid','Music Atlas','/ 64','#e5cf93','beats','Position in a 64-beat cycle. The 64-bar Atlas cycle is tracked separately.'],
-  pitch:['Pitch','Musicology','Hz','#bad79a','wave','The strongest repeating pitch in a short analysis window. Complex mixtures can make this estimate uncertain.'],
-  value:['Value','Immersion','score','#ceaff9','wave','Imported vendor score. Molecular interpretation remains a research hypothesis.'],
-  safety:['Psychological safety','Immersion','score','#9bd4df','heart','Imported vendor score. No hormone concentrations are measured.'],
+  pitch:['Melody','Notes · scale','Hz','#bad79a','wave','Each note is an estimate from the strongest periodic sound. Complex recordings can contain several notes at the same time.'],
+  atlas:['Fibonacci','M9 P24','Beta','#ffb5cd','orb','The Music Atlas maps the Fibonacci sequence modulo 9 across 24 positions.'],
+  value:['Oxytocin','Value · proxy','score','#d3b1ff','wave','Immersion Value is a vendor score. The proposed association with oxytocin and dopamine is a research hypothesis. No hormone concentration is measured.'],
+  safety:['Cortisol','Safety · proxy','score','#7bd0dd','heart','Immersion Psychological Safety is a vendor score. The proposed link to cortisol and ACTH is a research hypothesis. The score is never converted to a hormone concentration.'],
   strap:['Strap HR','Bluetooth','bpm','#e9a9ff','heart','Heart rate from a paired Bluetooth strap. RR values in the JSON retain their packet arrival time. Raw ECG requires a separate recording.'],
   redness:['Red fraction','Cheek patch','ratio','#ff9eae','aperture','Red divided by total linear RGB for the guided patch. Light, skin tone, camera settings and movement affect this descriptive feature. It cannot establish inflammation.'],
   hrv:['HRV','ECG · RMSSD','ms','#bad79a','pulse','Imported ECG interval variability. Preserve the analysis window with the record.'],
-  bp:['Systolic BP','Reference','mmHg','#e5cf93','pulse','Time-stamped imported systolic blood pressure. No interpolation across gaps.']
+  dbp:['Diastolic BP','Reference','mmHg','#b59cf3','pulse','A reference diastolic reading at the time of acquisition.'],
+  bp:['Systolic BP','Reference','mmHg','#f3a0bf','pulse','Time-stamped imported systolic blood pressure. No interpolation across gaps.']
 }
 export const sim=(p=1,visit=1)=>({
   id:'P'+String(p).padStart(3,'0')+' · V'+visit, p,visit,source:'simulation',duration:600,offset:30,
@@ -48,6 +51,7 @@ export function sample(s,key,t){
   }
   const time=songTime(s,t)
   if(['beats','pitch'].includes(key)&&time===null)return null
+  if(key==='atlas')return atlasAt(s,t)?.beta??null
   if(!isSim(s)){
     const row=nearestBefore(s.data[key]||[],t)
     return row&&t-row[0]<=(s.gap?.[key]??(key==='hr'?1.6:.5))?row[1]:null
@@ -64,6 +68,11 @@ export function sample(s,key,t){
     const f=(t*1.19+.23*Math.sin(.52*v)+.62*Math.sin(v*.14)+.16*Math.sin(v*1.43)+2.8*Math.tanh((u-218-sh)/10))%1
     return (.13*bell(f,.15,.03)-.18*bell(f,.27,.018)+1.02*bell(f,.31,.015)-.26*bell(f,.35,.022)+.23*bell(f,.55,.062))*(.78+.21*Math.sin(v*.46)+.3*g)+.03*Math.sin(v*23)
   }
+  if(key==='hrv')return p%8===0?null:46+5*Math.cos(v*.079)+3.8*Math.sin(v*.18)+21*bell(u,227+sh,13)+8*bell(u,91,9)
+  if(key==='bp')return 115+2.2*Math.cos(.3*v)+4*Math.sin(.084*v)+8*b+1.5*Math.cos(.64*v)
+  if(key==='dbp')return 73+3*Math.cos(.11*v)+1.5*Math.sin(.23*v)+3*b+Math.sin(.48*v)
+  if(key==='value')return 40+16*Math.sin(.023*v)+4*Math.sin(.15*v)+56*bell(u,225,24)
+  if(key==='safety')return 65+10*Math.cos(.04*v)+3*Math.sin(.14*v)+20*bell(u,205,28)
   if(key==='hr')return u>360&&u<371||p%13===0&&Math.abs(u-220)<12?null:
     69+3.1*Math.sin(v*.082)+2.7*Math.sin(v*.21)+.92*Math.sin(v*.79)+15*b-9*bell(u,248,11)+7*bell(u,99,9)+5*bell(u,403,9)+p%8
   if(key==='measured'||key==='estimated'){
@@ -72,7 +81,7 @@ export function sample(s,key,t){
     return key==='estimated'?estimate(project(curve)):curve
   }
   if(key==='beats')return 1+Math.floor(time*2)%64
-  if(key==='pitch')return 220+25*Math.sin(time*.1)+16*Math.sin(time*.38)+89*b+30*Math.sin(time*.024)+6*Math.sin(time*1.8)
+  if(key==='pitch')return 440*2**((demoNote(time)-69)/12)
   return null
 }
 export const mean=x=>x.length?x.reduce((a,b)=>a+b,0)/x.length:null
@@ -102,12 +111,12 @@ export function group(t,align='song',radius=5,band=18){
     }
     if(align==='shuffle')center=30+((Math.max(0,t-30)+s.p*137)%540)
     if(!Number.isFinite(center))return {}
-    return Object.fromEntries(['eeg','ecg','hr','measured','estimated'].map(k=>{
+    return Object.fromEntries(['eeg','ecg','hr','hrv','bp','dbp','value','safety','measured','estimated'].map(k=>{
       const v=windowStats(s,k,center,radius,band)
       return [k,v.valid>=33?v.mean:null]
     }))
   })
-  return Object.fromEntries(['eeg','ecg','hr','measured','estimated'].map(k=>{
+  return Object.fromEntries(['eeg','ecg','hr','hrv','bp','dbp','value','safety','measured','estimated'].map(k=>{
     const values=rows.map(r=>r[k]).filter(Number.isFinite)
     const avg=mean(values),sd=values.length>1?Math.sqrt(values.reduce((a,v)=>a+(v-avg)**2,0)/(values.length-1)):null
     return [k,{mean:avg,sd,included:values.length,excluded:100-values.length}]
@@ -115,7 +124,7 @@ export function group(t,align='song',radius=5,band=18){
 }
 export function fresh(){return {id:'Local session',source:'local',duration:600,offset:30,musicEnd:570,marks:[],annotations:[],data:{},gap:{},quality:{},map:[]}}
 export function addRows(s,k,rows){
-  if(!Object.hasOwn(lanes,k)||k==='response'||!Array.isArray(rows)||!rows.length)throw Error('Unknown channel or empty rows.')
+  if(!Object.hasOwn(lanes,k)||k==='response'||k==='atlas'||!Array.isArray(rows)||!rows.length)throw Error('Unknown channel or empty rows.')
   let prev=-1
   const hsi=['measured','estimated'].includes(k)
   const ok=rows.every(row=>{
@@ -143,4 +152,21 @@ export function readSession(o){
   s.quality=o.quality||{}
   s.annotations=(o.annotations||[]).filter(a=>Number.isFinite(a.t)&&typeof a.label==='string').slice(0,2000)
   return s
+}
+
+export function atlasAt(s,t){
+  const track=songTime(s,t)
+  if(track===null)return null
+  const bpm=isSim(s)?120:s.music?.bpm, offset=isSim(s)?0:s.music?.offset||0
+  if(!Number.isFinite(bpm)||bpm<20||bpm>400||!Number.isFinite(offset)||track<offset)return null
+  return position(1+Math.floor((track-offset)*bpm/60+1e-8))
+}
+export function melodyAt(s,t){
+  const time=songTime(s,t)
+  if(time===null)return {note:'—',scale:'Outside track',pattern:'No melody',notes:[]}
+  const demo=isSim(s), n=midi(sample(s,'pitch',t))
+  const notes=demo?Array.from({length:8},(_,i)=>demoNote(Math.floor(time/4)*4+i*.5)):
+    Array.from({length:20},(_,i)=>midi(sample(s,'pitch',t-2+i*.2)))
+  const scale=demo?'C major':scaleEstimate(Array.from({length:80},(_,i)=>midi(sample(s,'pitch',t-8+i*.2))))
+  return {note:note(n),scale:scale||'Key uncertain',pattern:classify(notes),notes}
 }

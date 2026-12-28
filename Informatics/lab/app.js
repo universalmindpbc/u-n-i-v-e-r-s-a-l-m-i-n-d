@@ -1,5 +1,6 @@
+import {note,midi} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
-import {sim,isSim,sample,clock,lanes,ids,numeric,songTime} from './session.js'
+import {sim,isSim,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
 import {clamp} from './spectra.js'
 import {timeline,overview,flight,step,fmt} from './charts.js'
 import {panels} from './panels.js'
@@ -8,7 +9,7 @@ import {experiment} from './experiment.js'
 
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
 const modal=$('#modal'), display=$('#display')
-const state={s:sim(),t:250,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
+const state={optics:'both',s:sim(),t:250,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
 const ranges=[600,300,120,60,30,10,5,2]
 let timer,stopModal,lastFrame=0,animation=0,playStart=0,playTime=0
 const status=msg=>{
@@ -41,11 +42,17 @@ modal.addEventListener('click',e=>{
 $('#close').onclick=close
 function unit(k){
   if(k==='response'&&!isSim(state.s))return 'tap'
+  if(k==='pitch')return melodyAt(state.s,state.t).scale
+  if(k==='atlas')return 'Beta'
+  if(k==='beats')return 'of 64'
   if(['measured','estimated'].includes(k))return (400+10*state.band)+' nm'
   return lanes[k][2]
 }
 function val(k,t=state.t){
   const v=numeric(state.s,k,t,state.band)
+  if(k==='pitch')return note(midi(v))
+  if(k==='beats')return Number.isFinite(v)?v+' / 64':'—'
+  if(k==='atlas')return Number.isFinite(v)?'β '+v:'—'
   return fmt(v,['ecg','measured','estimated'].includes(k)?3:['hr','beats','response','pitch'].includes(k)?0:1)
 }
 function label(k){
@@ -60,11 +67,14 @@ function source(k){
   return state.s.data[k]?.length?lanes[k][1]:'No source'
 }
 const api={$,all,state,show,close,status,render,draw,update,seek,load,mark,unit,val,label,source,zoom,pause}
+api.startShen=()=>experiment(api,true)
 const p=panels(api)
 function load(s,t=250){
   pause();if(isSim(state.s)!==isSim(s))state.pin=null;state.s=s;state.t=t;state.span=600;state.start=0
   if(!isSim(s))state.local=s
+  state.optics='both'
   state.visible=isSim(s)?ids.slice():[...new Set([...Object.keys(s.data),'response'])]
+  if(!isSim(s)&&s.music?.bpm)state.visible.push('atlas')
   close();render()
 }
 function render(){
@@ -78,16 +88,38 @@ function render(){
   $('#marks span').textContent=s.marks.length+' marker'+(s.marks.length===1?'':'s')
   $('#caption').textContent=isSim(s)?'Simulated signals · 100 listeners':'Private to this tab'
   all('[data-view][aria-pressed]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
-  $('#lanes').innerHTML=visible.map(k=>'<div class="lane" style="--tint:'+lanes[k][3]+'" data-lane="'+k+'">'+
-    '<button class="label">'+icon(lanes[k][4])+'<div><strong>'+label(k)+'</strong><small>'+source(k)+'</small></div></button>'+
-    '<div class="graph"><canvas aria-label="'+label(k)+' signal"></canvas></div><button class="read" aria-label="Inspect '+label(k)+'"><b></b><small>'+unit(k)+'</small></button></div>').join('')
+  const compact=view==='stack'
+  const paired={hr:'hrv',bp:'dbp',value:'safety',measured:'estimated'}
+  const groups=[]
+  for(const k of [...new Set([...ids,...visible])].filter(k=>visible.includes(k))){
+    if(compact&&k==='ecg'&&visible.includes('hr')&&visible.includes('hrv')&&isSim(s))continue
+    if(groups.some(g=>g.includes(k)))continue
+    groups.push(compact&&visible.includes(paired[k])?[k,paired[k]]:[k])
+  }
+  const names={hr:['Heart rate','HRV'],bp:['Blood pressure','Systolic · diastolic'],value:['Oxytocin','Cortisol'],measured:['Hyperspectral','Lab · RGB']}
+  $('#lanes').innerHTML=groups.map(keys=>{
+    const [k,j]=keys, pair=keys.length>1
+    const hsi=pair&&k==='measured'
+    const cap=pair?names[k][0]:label(k)
+    const sub=pair?names[k][1]:source(k)
+    const duet=pair&&k!=='bp'&&!hsi
+    const caption=duet?'<strong style="color:'+lanes[k][3]+'">'+cap+'</strong><strong style="color:'+lanes[j][3]+'">'+sub+'</strong>':'<strong>'+cap+'</strong><small>'+sub+'</small>'
+    const select=hsi?'<div class="optical" aria-label="Spectral channels">'+['lab','rgb','both'].map((m,i)=>'<button aria-pressed="'+(zMode(m))+'" data-optics="'+m+'">'+['Lab','RGB','Both'][i]+'</button>').join('')+'</div>':''
+    return '<div class="lane '+(pair?'pair ':'')+(hsi?'spectral':'')+'" style="--tint:'+lanes[k][3]+'" data-lane="'+k+'">'+
+      '<div class="lane-name"><button class="label" title="Explore '+cap+'">'+icon(lanes[k][4])+'<div>'+(hsi?'<strong>'+cap+'</strong>':caption)+(pair&&k==='value'?'<small>Score proxies</small>':'')+'</div></button>'+select+'</div>'+
+      '<div class="graph">'+keys.map(a=>'<canvas data-key="'+a+'" aria-label="'+label(a)+' signal"></canvas>').join('')+'</div>'+
+      '<button class="read" aria-label="Inspect '+cap+'">'+keys.map(a=>'<span data-value="'+a+'" style="--tint:'+lanes[a][3]+'"><b></b><small></small></span>').join('')+'</button></div>'
+  }).join('')
+  function zMode(m){return state.optics===m}
   all('.lane').forEach(el=>{
     const k=el.dataset.lane
     el.querySelector('.label').onclick=()=>p.channel(k)
     el.querySelector('.read').onclick=()=>p.inspect(k)
-    bindGraph(el.querySelector('canvas'),k)
+    for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)
   })
-  $('#lanes').style.minHeight=visible.length*(innerWidth>760?49:62)+'px'
+  for(const btn of all('[data-optics]'))btn.onclick=()=>{state.optics=btn.dataset.optics;render()}
+  display.dataset.optics=state.optics
+  $('#lanes').style.minHeight=groups.length*44+'px'
   $('#flight').innerHTML=['eeg','hr','beats','measured','estimated','response'].map(k=>'<button class="tile" data-k="'+k+'" style="--tint:'+lanes[k][3]+'"><div><b>'+label(k)+'</b><small>'+source(k)+'</small></div><strong></strong><canvas></canvas></button>').join('')
   all('.tile').forEach(el=>el.onclick=()=>p.channel(el.dataset.k))
   draw()
@@ -106,7 +138,7 @@ function draw(){
       label.textContent=clock(x,span<5)
       ticks.append(label)
     }
-    all('.lane').forEach(el=>timeline(el.querySelector('canvas'),s,el.dataset.lane,start,span))
+    all('.graph canvas').forEach(el=>timeline(el,s,el.dataset.key,start,span,el.parentElement.children.length===2))
   }
   $('#range').textContent=span>=60?span/60+' min':span+' s'
   $('#out').disabled=span===600||state.live
@@ -136,7 +168,22 @@ function update(){
   $('.tapline').hidden=tap==null
   $('.tapline').style.left=((tap-start)/span*100)+'%'
   all('#ticks span').forEach(el=>el.hidden=Math.abs(parseFloat(el.style.left)-x)*$('#ticks').clientWidth/100<57)
-  all('.lane').forEach(el=>el.querySelector('.read b').textContent=val(el.dataset.lane))
+  const atlas=atlasAt(s,t)
+  all('[data-value]').forEach(el=>{
+    const k=el.dataset.value
+    el.querySelector('b').textContent=val(k)
+    const pair=el.closest('.pair')
+    const short={measured:'Lab',estimated:'RGB',value:'Value',safety:'Safety',bp:'SYS',dbp:'DIA'}
+    el.querySelector('small').textContent=k==='beats'?(atlas?'Bar '+atlas.bar+' / 16':'Beat'):k==='atlas'?(atlas?'α '+atlas.alpha+' · γ '+(atlas.gamma??'—'):'M9 P24'):pair&&short[k]?short[k]:unit(k)
+  })
+  const melody=$('[data-lane="pitch"] .label small')
+  if(melody)melody.textContent=melodyAt(s,t).pattern.replace('Mixed arpeggio candidate','Arpeggio').replace(' candidate','?')
+  const beat=$('[data-lane="beats"] .label small')
+  if(beat)beat.textContent=atlas?'64 beats · grid '+atlas.block:'Music Atlas'
+  const seq=$('[data-lane="atlas"] .label small')
+  if(seq)seq.textContent='M9 P24 · α β γ ε'
+  const bp=$('[data-lane="bp"].pair .label small')
+  if(bp)bp.textContent='SYS / DIA · mmHg'
 }
 function seek(t,fromPlay=false){
   if(state.live||!Number.isFinite(t))return
@@ -170,7 +217,10 @@ function bindGraph(canvas,k){
       const hover=$('.hover'),time=state.start+f*state.span
       hover.style.cssText='display:block;left:'+f*100+'%'
       const tip=document.createElement('em')
-      tip.textContent=clock(time,true)+'   '+val(k,time)+' '+unit(k)
+      tip.textContent=clock(time,true)+'   '+Array.from(canvas.parentElement.children).filter(el=>el.clientHeight).map(el=>{
+        const a=el.dataset.key
+        return val(a,time)+(['pitch','beats','atlas'].includes(a)?'':' '+unit(a))
+      }).join('   ·   ')
       tip.style.top=(e.clientY-$('#cross').getBoundingClientRect().top-42)+'px'
       if(f>.68)tip.style.transform='translate(calc(-100% - 6px),-100%)'
       hover.replaceChildren(tip)

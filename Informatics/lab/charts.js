@@ -1,4 +1,5 @@
-import {sample,lanes,isSim,clock,songTime,numeric} from './session.js'
+import {midi,note} from './atlas.js'
+import {sample,lanes,isSim,clock,songTime,atlasAt,numeric} from './session.js'
 import {bell,clamp,colour} from './spectra.js'
 const circle=Math.PI*2
 export const fmt=(v,n=1)=>Number.isFinite(v)?v.toFixed(n):'—'
@@ -31,12 +32,12 @@ function grid(c,w,h,start,span){
   }
   for(let i=1;i<4;i++)line(c,[[0,h*i/4],[w,h*i/4]],i===2?'#ffffff0e':'#ffffff07')
 }
-export function timeline(el,s,key,start,span){
+export function timeline(el,s,key,start,span,pair=false){
   const [c,w,h]=setup(el)
   if(!w||!h)return
   const col=lanes[key][3],t=x=>start+span*x/w, x=t=>(t-start)*w/span
-  grid(c,w,h,start,span)
-  if(!isSim(s)&&!s.data[key]?.length&&key!=='response'){
+  if(!pair||!el.previousElementSibling)grid(c,w,h,start,span)
+  if(!isSim(s)&&!s.data[key]?.length&&!['response','atlas'].includes(key)){
     text(c,w/2,h/2+4,'No data','#96909c',12);return
   }
   if(['measured','estimated'].includes(key)){
@@ -53,10 +54,40 @@ export function timeline(el,s,key,start,span){
       }
     }
     g.putImageData(m,0,0)
-    c.drawImage(z,0,5,w,h-10)
+    c.drawImage(z,0,pair?1:5,w,h-(pair?2:10))
     if(h>94){
       c.fillStyle='#080914b8';c.fillRect(0,5,52,h-10)
       ;[700,550,400].forEach((nm,i)=>text(c,26,20+i*(h-34)/2,nm+' nm'))
+    }
+  }else if(key==='atlas'){
+    const width=Math.max(1,Math.min(14,w*2/span))
+    let prev=null
+    for(let i=0;i<w;i+=width){
+      const p=atlasAt(s,t(i))
+      if(!p)continue
+      const y=h*.8-(p.beta-1)*h*.078
+      c.fillStyle='#ffc46c88';c.fillRect(i,y,width*.9,h*.86-y)
+      if(prev!==null)line(c,[[i-width,prev],[i,y]],'#ffcc8c',1.2)
+      if(p.gamma)dot(c,i,h*.15,1.4,'#ff9fc6')
+      prev=y
+    }
+    if(h>85)text(c,8,13,'Gamma nodes · Beta steps','#ffbbcf',10,'left')
+  }else if(key==='pitch'){
+    const bins=Math.max(1,Math.ceil(span/w/.25))
+    const dx=w*.25*bins/span
+    const points=[]
+    for(let i=0;i<w;i+=dx){
+      const n=midi(sample(s,key,t(i)))
+      if(n!=null)points.push([i,n])
+    }
+    if(points.length){
+      const low=Math.min(...points.map(p=>p[1]))-2,high=Math.max(...points.map(p=>p[1]))+2
+      for(const [i,n] of points){
+        const y=h*.88-(n-low)*h*.77/(high-low)
+        c.fillStyle=col
+        c.fillRect(i,y-1,Math.max(1,dx*.94),Math.min(7,h*.045))
+        if(dx>35)text(c,i+4,y-4,note(n),col,11,'left')
+      }
     }
   }else if(key==='beats'){
     const bins=span>100?8:span>40?4:1
@@ -83,7 +114,7 @@ export function timeline(el,s,key,start,span){
       dot(c,x(m),9,4,'#ff728e')
     }
   }else{
-    const defaultBounds={hr:[53,98],eeg:[-64,64],ecg:[-.55,1.42],pitch:[115,385],hrv:[0,160],bp:[70,180]}
+    const defaultBounds={hr:[53,98],eeg:[-64,64],ecg:[-.55,1.42],pitch:[115,385],hrv:[22,93],bp:[58,141],dbp:[58,141]}
     let [lo,hi]=defaultBounds[key]||[0,100]
     if(!isSim(s)){
       lo=Infinity;hi=-Infinity
@@ -96,7 +127,7 @@ export function timeline(el,s,key,start,span){
     f.addColorStop(0,col+'66');f.addColorStop(1,col+'02')
     const flush=()=>{
       if(!path.length)return
-      if(!wave)line(c,[[path[0][0],h],...path,[path.at(-1)[0],h]],null,1,f)
+      if(!wave&&!pair)line(c,[[path[0][0],h],...path,[path.at(-1)[0],h]],null,1,f)
       if(path.length===1)dot(c,path[0][0],path[0][1],2,col)
       line(c,path,col,wave?1:1.55);path.length=0
     }
@@ -115,6 +146,7 @@ export function timeline(el,s,key,start,span){
     flush()
     if(h>115&&Number.isFinite(lo))for(let j=0;j<=2;j++)text(c,5,15+(h-26)*j/2,fmt(hi-j*(hi-lo)/2,key==='ecg'?2:1),col,10,'left')
   }
+  if(pair&&el.previousElementSibling&&key!=='estimated')return
   for(const [a,b] of [[0,s.offset],[s.musicEnd,s.duration]]){
     c.fillStyle='#07070b6b';c.fillRect(x(a),0,x(b)-x(a),h)
   }

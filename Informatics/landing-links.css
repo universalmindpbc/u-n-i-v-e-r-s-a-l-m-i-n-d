@@ -1,0 +1,58 @@
+/* Direct paths into the four research experiences. Keep the existing launch centre. */
+#landing .research-paths {
+  position:absolute;left:50%;transform:translateX(-50%);bottom:max(60px,9svh);
+  width:min(820px,91vw);display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;padding:12px 0;isolation:isolate;
+  background:linear-gradient(90deg,transparent,#06070ae6 12%,#08090bf0 50%,#06070ae6 88%,transparent);
+  backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)
+}
+.research-paths::before,.research-paths::after{
+  content:"";position:absolute;left:0;right:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#ffffff27 12%,#ffffff65 50%,#ffffff27 88%,transparent)
+}
+.research-paths::before{top:0}.research-paths::after{bottom:0}
+#landing .research-paths a{
+  position:relative;text-decoration:none;color:#edeeee;letter-spacing:.085em;
+  display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;
+  text-align:center;font:400 12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.065em;
+  min-height:80px;padding:6px 4px;text-shadow:0 1px 7px black
+}
+.research-paths a+a::before{
+  content:"";position:absolute;left:0;width:1px;top:8%;bottom:8%;background:linear-gradient(transparent,#fff4,transparent)
+}
+.research-paths svg{
+  stroke:currentColor;stroke-width:1.15;fill:none;stroke-linecap:round;stroke-linejoin:round;
+  width:38px;height:38px;color:var(--pearl);filter:drop-shadow(0 0 6px color-mix(in srgb,currentColor 30%,transparent));
+  transition:transform .25s ease
+}
+.research-paths a:nth-child(1){--pearl:#cddfea}
+.research-paths a:nth-child(2){--pearl:#f4e3d4}
+.research-paths a:nth-child(3){--pearl:#ffc2d0}
+.research-paths a:nth-child(4){--pearl:#dbccff}
+#landing .research-paths a:is(:hover,:focus-visible){background:radial-gradient(ellipse,#ffffff10,transparent 80%);color:#fff}
+.research-paths a:focus-visible{outline:1px solid var(--pearl);outline-offset:-2px}
+@media(prefers-reduced-motion:no-preference){.research-paths a:is(:hover,:focus-visible) svg{transform:translateY(-2px) scale(1.09)}}
+@media(max-width:780px){
+  #landing .research-paths{width:min(96vw,620px)}
+  #landing .research-paths a{font-size:11px;letter-spacing:.04em}
+  .research-paths svg{width:32px;height:32px}
+}
+@media(max-width:610px){
+  #landing .research-paths{grid-template-columns:1fr 1fr;bottom:max(48px,7svh);width:min(96vw,410px);padding:4px 0}
+  .research-paths a:nth-child(3)::before{display:none}
+  #landing .research-paths a{min-height:73px;gap:5px;letter-spacing:.025em}
+  #landing .access-shell{transform:translateY(-6svh)}
+}
+@media(max-height:660px){
+  #landing .research-paths{bottom:39px;padding:2px 0}
+  #landing .research-paths a{min-height:55px;font-size:10px;gap:4px}
+  .research-paths svg{width:25px;height:25px}
+  #landing .access-shell{transform:translateY(-9svh);padding:6px}
+  #landing .access-title{margin-bottom:20px}
+  #landing .access-flower{width:65px;margin-bottom:9px}
+}
+@media(max-height:455px){
+  #landing{overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;padding:18px 0 40px}
+  #landing .research-paths,#landing .access-shell{position:relative;inset:auto;transform:none;flex-shrink:0}
+  #landing .ai-wiki-link{position:relative;align-self:flex-start;bottom:auto}
+}

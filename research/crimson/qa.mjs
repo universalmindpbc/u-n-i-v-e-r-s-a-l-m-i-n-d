@@ -43,9 +43,10 @@ try{
  await click('[data-view=detail][aria-pressed]');await shot('detail')
  await click('[data-view=stack][aria-pressed]')
  await click('#about');await shot('about');await click('#roadmap');await shot('roadmap');await close()
+ await click('[data-lane=beats] .label');await shot('music');await close()
  await click('#lens');await shot('lens')
- await click('[data-x="0"]');await click('#pin');await click('[data-x=".49"]')
- await click('#paint');await click('#paint')
+ if(await page.locator('#spots').isVisible()){await click('[data-x="0"]');await click('#pin');await click('[data-x=".49"]')}
+ if(await page.locator('#paint').isVisible()){await click('#paint');await click('#paint')}
  await check(390,844);await shot('mobile-lens')
  await close();await shot('mobile')
  await click('#inspect');await shot('mobile-moment')
@@ -71,6 +72,7 @@ async function interactions(){
    assert.deepEqual(entries.slice(-5),[['Universal Research','/informatics/research/'],['Learning','/informatics/research/learning/'],['Lab','/informatics/lab/'],['Connect your AI','/informatics/connect/'],['Partners','/informatics/partners/']])
  }
  if(stage){
+   assert.ok(await page.locator('.brand-flower').evaluate(img=>img.complete&&img.naturalWidth>0))
    assert.ok(await page.evaluate(()=>crossOriginIsolated&&!!window.SharedArrayBuffer))
    await click('#navigation');await checkNav('#destinations');await page.keyboard.press('Escape')
  }
@@ -82,6 +84,17 @@ async function interactions(){
  assert.doesNotMatch(await content(),/\bDOK2\b/)
  await close()
  await check(1280,800)
+ assert.equal(await page.locator('.lane').count(),9)
+ await click('[data-optics=lab]');assert.ok(await page.isHidden('[data-key=estimated]'))
+ await click('[data-optics=rgb]');assert.ok(await page.isHidden('[data-key=measured]'))
+ await click('[data-optics=both]')
+ await click('[data-lane=atlas] .label')
+ assert.equal(await page.locator('[data-abs]').count(),64)
+ assert.match(await content(),/beat 57 of 64/)
+ await click('[data-abs="440"]')
+ assert.match(await content(),/beat 56 of 64/)
+ await close()
+ await click('#lens');await click('#trial');assert.ok(await page.isChecked('#shen'));assert.ok(await page.isDisabled('#start'));await close()
  await click('#marks');assert.match(await content(),/03:36/);await close()
  await click('#inspect');await click('#pin');await click('#next');await click('#inspect')
  assert.match(await content(),/A · P001/);await click('#pin')
@@ -97,8 +110,8 @@ async function interactions(){
  await click('#magnify');assert.equal(await page.innerText('#range'),'10 s')
  await click('#range');await click('#library');await page.selectOption('#person','13');await click('#demo')
  assert.equal(await page.innerText('[data-lane="hr"] b'),'—')
- await click('#channels');await page.locator('#content input[value=ecg]').uncheck();await click('#apply')
- assert.equal(await page.locator('.lane').count(),7)
+ await click('#channels');await page.locator('#content input[value=atlas]').uncheck();await click('#apply')
+ assert.equal(await page.locator('.lane').count(),8)
  await click('#lens')
  const cube={schema:'crimson/cube-v1',width:2,height:2,wavelengths:[440,460],source:'simulated',units:'relative',values:[.3,.1,.6,.2,.2,.6,.1,.8]}
  await page.setInputFiles('#cube',file('fixture.json',cube))
@@ -119,11 +132,23 @@ async function interactions(){
      window.testStream=fake.captureStream(15);setTimeout(paint,100);return window.testStream
    }}})
  })
- await click('#camera');await page.waitForSelector('#freeze',{timeout:5000});await click('#freeze')
+ await click('#camera');await page.waitForSelector('#freeze',{timeout:5000});await click('#paint')
+ await page.locator('#nm').press('ArrowRight')
+ await click('[data-x="0"]');await click('#pin');await click('[data-x=".49"]')
+ await click('#freeze')
  assert.equal(await page.evaluate(()=>window.testStream.getTracks()[0].readyState),'ended')
  await close()
  await click('#new');assert.ok(await page.isDisabled('#start'));await click('#consent');await click('#optics');await click('#start')
- await page.waitForSelector('#timer');await page.waitForTimeout(500);await page.keyboard.press('Space')
+ await page.waitForSelector('#timer');await page.waitForTimeout(500)
+ const pixel=()=>page.locator('#cam').evaluate(canvas=>Array.from(canvas.getContext('2d').getImageData(200,145,1,1).data))
+ const original=await pixel()
+ await click('#hyperspectral')
+ await page.waitForTimeout(300);assert.notDeepEqual(await pixel(),original)
+ await page.locator('#liveWave').press('ArrowRight')
+ assert.match(await content(),/590 nm/)
+ await click('#hyperspectral');await page.waitForTimeout(250)
+ assert.deepEqual(await pixel(),original)
+ await page.keyboard.press('Space')
  await click('#finish')
  assert.equal(await page.evaluate(()=>window.testStream.getTracks()[0].readyState),'ended')
  assert.ok(await page.isHidden('#ask'));assert.ok(await page.isHidden('#group'))
@@ -152,7 +177,35 @@ async function interactions(){
  page=await browser.newPage({viewport:{width:1280,height:780}})
  page.setDefaultTimeout(15000)
  page.on('pageerror',err=>errors.push(err.message))
- await page.goto(root+'/informatics/research/learning/',{waitUntil:'domcontentloaded'})
+ const home=root+'/informatics/'
+ for(const [i,slug] of ['research/','quantum/','lab/','research/learning/'].entries()){
+   await page.goto(home,{waitUntil:'domcontentloaded'})
+   await page.waitForSelector('#launch:enabled')
+   assert.equal(await page.locator('.research-paths a svg').count(),4)
+   if(i===0)for(const [width,height] of [[1440,900],[1280,720],[390,844],[320,640],[844,390]]){
+     await page.setViewportSize({width,height});await page.waitForTimeout(200)
+     const bounds=await page.evaluate(()=>{
+       const box=s=>document.querySelector(s).getBoundingClientRect()
+       const links=box('.research-paths')
+       return [links.top>=box('#launch').bottom,links.left>=-1,links.right<=innerWidth+1,links.bottom<=innerHeight+1,links.bottom<=box('.ai-wiki-link').top+1]
+     })
+     console.log('Landing bounds',width,height,bounds)
+     await shot('landing-'+width)
+     assert.ok(bounds.every(Boolean))
+   }
+   await page.setViewportSize(i===3?{width:390,height:844}:{width:1280,height:780})
+   await page.locator('.research-paths a[href="/informatics/'+slug+'"]').click()
+   await page.waitForURL(home+slug)
+   if(slug==='lab/')await page.waitForSelector('.lane')
+   else {
+     const id=slug==='research/learning/'?'connect':slug.slice(0,-1)
+     await page.waitForSelector('#'+id+'-panel:not([hidden])')
+     await page.waitForFunction(id=>document.querySelector('#'+id+'-frame')?.contentDocument?.body?.innerText.length>60,id)
+   }
+   for(const frame of page.frames())await frame.evaluate(()=>document.querySelectorAll('audio,video').forEach(m=>m.pause())).catch(()=>{})
+ }
+ console.log('Four landing destinations passed')
+ await page.setViewportSize({width:1280,height:780})
  await page.locator('#atlas-menu-toggle').first().click()
  await checkNav('#atlas-menu')
  await page.locator('#atlas-menu a[href$="/informatics/research/learning/"]').first().click()

@@ -1,5 +1,6 @@
+import {alpha,beta,gamma,epsilon,position,note} from './atlas.js'
 import {icon} from './icons.js'
-import {ids,lanes,sim,isSim,clock,group,windowStats,sample,numeric,songTime,readSession,addRows,fresh} from './session.js'
+import {ids,lanes,sim,isSim,clock,group,windowStats,sample,numeric,songTime,atlasAt,melodyAt,readSession,addRows,fresh} from './session.js'
 import {bands,difference,clamp} from './spectra.js'
 import {signature,fmt,timeline} from './charts.js'
 export function save(filename,text,type='application/json'){
@@ -18,7 +19,7 @@ export function panels(api){
   const tabs=active=>'<div class="choice"><button id="blueprint" aria-pressed="'+!active+'">How it works</button><button id="roadmap" aria-pressed="'+active+'">Horizon 3</button></div>'
   function about(road=false){
     const branch='<svg class="branch" viewBox="0 0 600 26" preserveAspectRatio="none" aria-hidden="true"><path d="M300 0v26M100 26V13h400v13"/></svg>'
-    const groups=[['Physiology','brain','#9bd9ed','EEG','ECG','rPPG','HRV','Immersion'],['Optics','aperture','#9ddfbd','RGB','Measured HSI','Estimated HSI','Facial markers','Spectral curves'],['Musicology','beats','#fbcf8c','Beats','Harmony','Pitch','Structure','Music Atlas']]
+    const groups=[['Physiology','brain','#9bd9ed','EEG','ECG','rPPG','HRV · Blood pressure','Oxytocin proxy','Cortisol proxy'],['Optics','aperture','#9ddfbd','RGB','Measured HSI','Estimated HSI','Facial markers','Spectral curves'],['Musicology','beats','#fbcf8c','64-beat grid','Harmony · Melody','Scale · Structure','Music Atlas','Fibonacci M9 P24','Alpha · Beta · Gamma · Epsilon']]
     const diagram='<div class="flow"><strong>CRIMSON</strong>Experiment timeline'+branch+'<ul>'+
       groups.map(([name,ic,col,...items])=>'<li style="--tint:'+col+'">'+icon(ic)+'<strong>'+name+'</strong>'+items.map(n=>'<span>'+n+'</span>').join('')+'</li>').join('')+
       '</ul>'+branch.replace('class="branch"','class="branch" style="transform:rotate(180deg)"')+
@@ -32,7 +33,7 @@ export function panels(api){
       '<p>Our wet lab question is whether optical markers predict RNA abundance in independent samples. Inferring transcription rates requires additional evidence. Any link to facial reflectance needs separate validation. Crimson cannot read genes, inflammation or hormone levels from a face.</p>'
     show('Crimson Lab','Universal Informatics',tabs(road)+(road?roadmap:
       '<p>Choose one moment in a listening session. Compare what the sensors recorded, how light changed and what happened in the music with what the listener felt.</p>'+diagram+
-      '<small>The demo uses simulated signals. Universal One can discuss the simulation. A local MCP tool supports simulated group queries. Access to real research data is planned.</small>'+
+      '<small>The demo uses simulated signals. Oxytocin and cortisol are research hypotheses linked to Immersion Value and Psychological Safety scores. Neither score measures a hormone. Universal One can discuss the simulation. A local MCP tool supports simulated group queries. Access to real research data is planned.</small>'+
       '<details><summary>Reading the timeline</summary><p>The main clock starts 30 seconds before the music. Select a channel for detail. Drag to scrub, Shift-drag to pan when zoomed, or use the arrow keys. Mark frisson records a personal event. A shared time does not establish a cause.</p></details>'))
     $('#blueprint').onclick=()=>about(false);$('#roadmap').onclick=()=>about(true)
   }
@@ -53,17 +54,47 @@ export function panels(api){
   }
   function channels(){
     const options=isSim(z.s)?ids:Object.keys(lanes)
-    show('Visible channels','Timeline','<div class="stack">'+options.map(k=>'<label><input type="checkbox" value="'+k+'" '+(z.visible.includes(k)?'checked':'')+'>'+label(k)+' <small>'+source(k)+'</small></label>').join('')+'</div><button class="primary" id="apply">Apply</button>')
+    show('Visible channels','Timeline','<small>HR and HRV share the compact cardiac row. Expanded shows the raw ECG on its own.</small><div class="stack">'+options.map(k=>'<label><input type="checkbox" value="'+k+'" '+(z.visible.includes(k)?'checked':'')+'>'+label(k)+' <small>'+source(k)+'</small></label>').join('')+'</div><button class="primary" id="apply">Apply</button>')
     $('#apply').onclick=()=>{const selected=all('#content input:checked').map(el=>el.value);if(selected.length){z.visible=selected;close();render()}}
   }
+  function musicPanel(absolute=null){
+    const {s,t}=z
+    const current=atlasAt(s,t),a=absolute?position(absolute):current
+    const sim=isSim(s),bpm=sim?120:s.music?.bpm
+    const target=a&&current?t+(a.absolute-current.absolute)*60/bpm:t
+    const melody=melodyAt(s,target),time=songTime(s,target)
+    const notes=melody.notes.filter((v,i,arr)=>v!==null&&v!==arr[i-1])
+    const strip=(title,values,selected)=>'<div class="atlas-strip"><b>'+title+'</b>'+values.map((v,i)=>'<span class="'+(i===selected?'on':'')+'">'+v+'</span>').join('')+'</div>'
+    const low=Math.min(...notes),high=Math.max(...notes)
+    const melodyPlot='<div class="melody">'+notes.slice(0,10).map(n=>'<span><b style="bottom:'+(8+63*(n-low)/Math.max(1,high-low))+'%">'+note(n)+'</b></span>').join('')+'</div>'
+    const sequence=a?'<div class="split"><h3>Grid '+a.block+' · beat '+a.beat+' of 64 · bar '+a.bar+' of 16</h3><span class="tag">'+fmt(bpm,1)+' BPM · 4/4</span></div>'+
+      '<div class="grid64">'+Array.from({length:64},(_,i)=>{
+        const beat=position((a.block-1)*64+i+1),tt=t+(beat.absolute-current.absolute)*60/bpm
+        return '<button data-abs="'+beat.absolute+'" '+(songTime(s,tt)===null?'disabled':'')+' aria-pressed="'+(beat.beat===a.beat)+'" aria-label="Beat '+beat.beat+', Beta '+beat.beta+'">'+beat.beat+'<small>'+beat.beta+'</small></button>'
+      }).join('')+'</div><small>Beat number above, Beta value in gold. Select a beat to compare its place in the music and the Fibonacci sequence.</small>'+
+      '<div class="box"><h3>Fibonacci M9 P24 · position '+a.clock+'</h3>'+
+      strip('Alpha',alpha,a.clock%24)+strip('Beta',beta,a.interval)+strip('Gamma',gamma.map(n=>alpha[n%24]),a.gamma===null?-1:a.interval)+strip('Epsilon',epsilon.map(n=>alpha[n%24]),a.epsilonStep?a.epsilonStep-1:-1)+
+      '<small>Beta '+a.beta+' spans Gamma positions '+a.from+' to '+a.to+'. The three inner Alpha values are '+alpha.slice(a.interval*4+1,a.interval*4+4).join(' + ')+'. Their sum modulo 9 gives '+a.beta+'.</small></div>':
+      '<p>No timed beat reference here. Select a point in the track to locate a beat.</p>'
+    show('Music Atlas',(sim?'Simulation':'Local estimate')+(time===null?'':' · Track '+clock(time,true)),
+      '<div class="split"><h3>Melody · '+melody.note+' · '+melody.scale+'</h3><span class="tag">'+melody.pattern+'</span></div>'+
+      (notes.length?melodyPlot:'')+sequence+
+      '<details><summary>How the alignment works</summary><p>One beat advances one Alpha position, starting at 1 and continuing through each 64-beat boundary. Gamma marks every fourth position. Epsilon visits the Gamma points in the order 24, 8, 20, 12, 4, 16, 24. Beta doubles modulo 9 through 1, 2, 4, 8, 7, 5. Starting at 4 gives the rotation above.</p><p>The Music Atlas compares doubled phrases of 4, 8, 16, 32, 64 and 128 bars. This experimental overlay uses beats. The proposed biological relationship remains a hypothesis.</p><p>Pitch is the height of a sound. Melody follows changes of note. A scale describes the note collection. An arpeggio plays chord tones in sequence. The sample is a silent C major exercise. Local audio estimates can confuse simultaneous notes, key and tempo.</p></details>'+
+      '<button id="selectBeat" class="primary">Inspect this moment</button>',true)
+    for(const btn of all('[data-abs]'))btn.onclick=()=>{const scroll=$('#modal').scrollTop;musicPanel(+btn.dataset.abs);$('#modal').scrollTop=scroll}
+    $('#selectBeat').onclick=()=>{close();seek(target);inspect()}
+  }
   function channel(k){
+    if(['pitch','atlas','beats'].includes(k)){musicPanel();return}
     const spectral=['measured','estimated'].includes(k)
+    const companion=z.view==='stack'?({hr:'hrv',bp:'dbp',value:'safety'})[k]:null
     show(label(k),(isSim(z.s)?'Simulated · ':'')+source(k),
-      '<p>'+lanes[k][5]+'</p><canvas id="signal" style="height:140px"></canvas>'+
-      (spectral?'<h3>Same moment · spectral signature</h3><canvas class="signature"></canvas><div class="split"><small>Lab in mint · RGB estimate in blue</small><span class="tag" id="bandLabel"></span></div><input id="band" type="range" min="0" max="30" value="'+z.band+'" aria-label="Wavelength"><small id="errors"></small>':'')+
-      (k==='beats'&&isSim(z.s)?'<p>The simulation uses a 120 BPM pulse and four beats per bar. Each 64-beat grid occupies 16 bars. Four grids form a 64-bar Music Atlas cycle.</p>':'')+
+      '<p>'+lanes[k][5]+'</p>'+(companion?'<p><b>'+label(companion)+'</b> · '+lanes[companion][5]+'</p>':'')+'<canvas id="signal" style="height:140px"></canvas>'+
+      (spectral?'<h3>Same moment · spectral signature</h3><canvas class="signature"></canvas><div class="split"><small>Lab in mint · RGB estimate in blue · 31 comparison bands</small><span class="tag" id="bandLabel"></span></div><input id="band" type="range" min="0" max="30" value="'+z.band+'" aria-label="Wavelength"><small id="errors"></small>':'')+
+      (companion?'<h3>'+label(companion)+' · '+unit(companion)+'</h3><canvas id="second" style="height:100px"></canvas>':'')+
       '<div class="split"><button id="magnify">Zoom to 10 seconds</button><button id="detail" class="primary">Inspect moment</button></div>')
     timeline($('#signal'),z.s,k,clamp(z.t-15,0,570),30)
+    if(companion)timeline($('#second'),z.s,companion,clamp(z.t-15,0,570),30)
     if(spectral){
       const a=sample(z.s,'measured',z.t),b=sample(z.s,'estimated',z.t)
       const d=a&&b?difference(a,b):null
@@ -81,21 +112,24 @@ export function panels(api){
   function inspect(focus){
     const {t,s}=z,song=songTime(s,t)
     const frame=song==null?null:s.music?.frames?.[Math.floor(song/2)]
+    const atlas=atlasAt(s,t)
+    const melody=melodyAt(s,t)
     const music=frame&&Number.isFinite(frame.level)?'<small id="musicFrame"></small>':''
     const tap=s.marks.slice().sort((a,b)=>Math.abs(a-t)-Math.abs(b-t))[0]
     show('Session '+clock(t,true),(isSim(s)?'Simulated · ':'')+s.id,
       '<div class="split"><p>'+(song!=null?'Track <b>'+clock(song,true)+'</b>':'Outside track playback')+(tap!=null?'<br>Nearest marker '+clock(tap,true)+' · '+fmt(Math.abs(t-tap),2)+' s '+(tap<t?'earlier':tap>t?'later':'apart'):'')+'</p>'+windowControl()+'</div>'+
-      music+(z.pin?'<small>A · '+z.pin.id+' · '+z.pin.source+' · '+z.pin.band+' nm at '+clock(z.pin.t,true)+' · B is the current selection</small>':'')+
+      (atlas?'<button id="musicDetail">Beat '+atlas.beat+' / 64 · Beta '+atlas.beta+' · '+melody.note+' · '+melody.scale+'</button>':'')+music+(z.pin?'<small>A · '+z.pin.id+' · '+z.pin.source+' · '+z.pin.band+' nm at '+clock(z.pin.t,true)+' · B is the current selection</small>':'')+
       '<table><thead><tr><th>Channel</th><th>At cursor</th><th>Mean</th><th>Valid</th>'+(z.pin?'<th>A</th>':'')+'</tr></thead><tbody id="readings"></tbody></table>'+
       '<small>Window means sample 41 evenly spaced positions per channel. Signed waveforms can average near zero. Spectra show '+bands[z.band]+' nm.</small>'+
       '<div class="row"><button id="pin">'+(z.pin?'Clear A':'Pin as A')+'</button><button id="region">Zoom to window</button>'+(isSim(s)?'<button id="compare">Compare 100</button>':'')+'<button id="report">Save moment</button></div>')
+    if($('#musicDetail'))$('#musicDetail').onclick=()=>musicPanel()
     if(music)$('#musicFrame').textContent='Local music estimate · '+(s.music.bpm?fmt(s.music.bpm,1)+' BPM · ':'')+(frame.chord||'Harmony uncertain')+' · '+fmt(frame.level,1)+' dBFS'
     let result
     function run(){
       z.radius=clamp(+$('#radius').value,1,120)
-      const rows=z.visible.map(k=>[k,numeric(s,k,t,z.band),windowStats(s,k,t,z.radius,z.band)])
+      const rows=z.visible.filter(k=>!['atlas','beats','pitch'].includes(k)).map(k=>[k,numeric(s,k,t,z.band),windowStats(s,k,t,z.radius,z.band)])
       $('#readings').innerHTML=rows.map(([k,v,st])=>'<tr style="color:'+(k===focus?lanes[k][3]:'inherit')+'"><td>'+label(k)+' <small>'+unit(k)+'</small></td><td>'+fmt(v,3)+'</td><td>'+fmt(st.mean,3)+'</td><td>'+st.valid+'/41</td>'+(z.pin?'<td>'+fmt(z.pin.values[k],3)+'</td>':'')+'</tr>').join('')
-      result={schema:'crimson/moment-v1',session:s.id,source:s.source,sessionSec:t,trackSec:song,nearestMark:tap,radiusSec:z.radius,bandNm:bands[z.band],readings:rows.map(([k,v,stats])=>({channel:k,unit:unit(k),value:v,stats})),pin:z.pin}
+      result={schema:'crimson/moment-v1',session:s.id,source:s.source,sessionSec:t,trackSec:song,nearestMark:tap,radiusSec:z.radius,bandNm:bands[z.band],atlas,melody,readings:rows.map(([k,v,stats])=>({channel:k,unit:lanes[k][2],value:v,stats})),pin:z.pin}
     }
     run();$('#radius').onchange=run
     $('#pin').onclick=()=>{
@@ -137,7 +171,7 @@ export function panels(api){
       '<div class="box"><h3>Private research</h3><p>Files stay in this tab. Export your session before closing it. Loading a new session replaces the active local session.</p>'+
       (z.local?'<button id="return">Return to local session</button>':'')+
       '<div class="row"><button id="begin" class="primary">New experiment</button><label class="file">Open session<input hidden type="file" id="file" accept=".json"></label></div><details><summary>Import a timed signal</summary><div class="stack"><small>Use CSV with a header, seconds from experiment start and a value in the selected unit. HSI requires 31 relative values from 400 to 700 nm in 10 nm steps. This replaces that channel in the local session.</small>'+
-      '<div class="row"><select id="key" aria-label="Signal">'+Object.keys(lanes).filter(k=>k!=='response').map(k=>'<option value="'+k+'">'+lanes[k][0]+' · '+lanes[k][2]+'</option>').join('')+'</select><label class="file">Load CSV<input hidden type="file" id="csv" accept=".csv"></label></div></div></details><small id="fileError" class="error"></small></div>')
+      '<div class="row"><select id="key" aria-label="Signal">'+Object.keys(lanes).filter(k=>k!=='response'&&k!=='atlas').map(k=>'<option value="'+k+'">'+lanes[k][0]+' · '+lanes[k][2]+'</option>').join('')+'</select><label class="file">Load CSV<input hidden type="file" id="csv" accept=".csv"></label></div></div></details><small id="fileError" class="error"></small></div>')
     $('#person').value=z.s.p||1;$('#visit').value=z.s.visit||1
     $('#demo').onclick=()=>load(sim(+$('#person').value,+$('#visit').value),z.t)
     $('#begin').onclick=()=>$('#new').click()
@@ -163,16 +197,17 @@ export function panels(api){
     const s=z.s
     show('Research export',isSim(s)?'Simulation':'Private session',
       '<p>Save time-aligned values and markers to this device. No camera images, audio or credentials enter these files. Keep research files in protected storage.</p><div class="row"><button id="json">Session JSON</button><button id="table">1 Hz CSV</button><button id="moment">Inspect and save moment</button></div><small>CSV is a one-second review sample at '+bands[z.band]+' nm. Use the source-rate JSON for imported signals. Empty cells mark gaps.</small>')
-    $('#json').onclick=()=>save('crimson-session.json',JSON.stringify({schema:'crimson/session-v1',...s,units:Object.fromEntries(Object.keys(lanes).map(k=>[k,unit(k)])),generator:isSim(s)?'crimson-demo-v1':undefined}))
-    $('#table').onclick=()=>save('crimson-review.csv',['source,session_s,track_s,'+z.visible.map(k=>k+'_'+unit(k).replace(/[^a-z0-9]/gi,'')).join(','),...Array.from({length:600},(_,t)=>[s.source,t,songTime(s,t),...z.visible.map(k=>numeric(s,k,t,z.band))].join(','))].join('\n'),'text/csv')
+    $('#json').onclick=()=>save('crimson-session.json',JSON.stringify({schema:'crimson/session-v1',...s,units:Object.fromEntries(Object.keys(lanes).map(k=>[k,lanes[k][2]])),generator:isSim(s)?'crimson-demo-v1':undefined}))
+    $('#table').onclick=()=>save('crimson-review.csv',['source,session_s,track_s,'+z.visible.map(k=>k+'_'+lanes[k][2].replace(/[^a-z0-9]/gi,'')).join(','),...Array.from({length:600},(_,t)=>[s.source,t,songTime(s,t),...z.visible.map(k=>numeric(s,k,t,z.band))].join(','))].join('\n'),'text/csv')
     $('#moment').onclick=()=>inspect()
   }
   function ask(){
     if(!isSim(z.s))return
     const t=z.t,track=songTime(z.s,t)
     const g=group(t,'song',z.radius,z.band)
-    const compact=Object.entries(g).map(([k,v])=>k+' '+fmt(v.mean,3)+' '+unit(k)+' n='+v.included).join(', ')
-    const prompt='Crimson Lab simulation only. At session '+clock(t)+(track!=null?', track '+clock(track):'')+' the 100 simulated listeners have these group means over ±'+z.radius+' seconds: '+compact+'. '
+    const compact=Object.entries(g).map(([k,v])=>({value:'Value',safety:'Safety',bp:'Systolic BP',dbp:'Diastolic BP'}[k]||k)+' '+fmt(v.mean,3)+' '+unit(k)+' n='+v.included).join(', ')
+    const a=atlasAt(z.s,t),m=melodyAt(z.s,t)
+    const prompt='Crimson Lab simulation only. '+(a?'Beat '+a.beat+' of 64, Fibonacci M9 P24 Beta '+a.beta+', note '+m.note+', '+m.scale+'. ':'')+'Oxytocin and cortisol labels refer to simulated vendor scores, never hormone measurements. At session '+clock(t)+(track!=null?', track '+clock(track):'')+' the 100 simulated listeners have these group means over ±'+z.radius+' seconds: '+compact+'. '
     show('Universal One','Simulated cohort only',
       '<p>'+prompt+'</p><div class="stack"><textarea id="question" aria-label="Research question" rows="3" maxlength="900">What can I learn from this moment and which signals need a closer look?</textarea><small>Only this simulated summary and your question go to Universal One for AI analysis. Keep personal information out of your question.</small><button id="send" class="primary">Ask Universal One</button></div><p id="answer" role="status"></p>')
     const btn=$('#send'),answer=$('#answer')
