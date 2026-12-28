@@ -83,13 +83,14 @@ test('local MCP only serves the same simulated cohort',()=>{
   assert.ok(replies[3].error)
 })
 import fs from 'node:fs'
-import {alpha,beta,gamma,epsilon,position,note,midi,classify} from '../../Informatics/lab/atlas.js'
+import {alpha,beta,gamma,atlasPaths,position,note,midi,classify} from '../../Informatics/lab/atlas.js'
 import {atlasAt,melodyAt} from '../../Informatics/lab/session.js'
-test('the four musical overlays match the published Atlas, with continuous 24-position phase',()=>{
+test('the three Crimson sequences match the published Atlas, with continuous 24-position phase',()=>{
   const m=JSON.parse(fs.readFileSync('Informatics/m9p24.json'))
   assert.deepEqual(alpha,m.alpha.display_values)
   assert.deepEqual(gamma,m.gamma.clock_positions)
-  assert.deepEqual(epsilon,m.epsilon.clock_positions)
+  assert.deepEqual(paths[0].positions,m.conventions.clock_labels)
+  assert.deepEqual(paths[2].values,m.gamma.clockwise_values)
   assert.deepEqual(beta,m.beta.display_cycle)
   assert.equal(position(64).beat,64);assert.equal(position(65).beat,1)
   assert.equal(position(65).clock,17);assert.equal(position(24).gamma,9)
@@ -128,8 +129,9 @@ test('question preview preserves time and gaps and excludes private identifiers 
 import {beatTime} from '../../Informatics/lab/session.js'
 import {harmonyAt,phrases,phrasePoint} from '../../Informatics/lab/phrasing.js'
 import {paths} from '../../Informatics/lab/atlas.js'
-test('three independent paths match the clock and the beat picker handles a pause, a skipped segment and a rate change',()=>{
-  assert.deepEqual(paths.map(p=>p.values),[[4,8,7,5,1,2],[9,3,3,9,6,6],[9,3,6,9,3,6,9]])
+test('three aligned paths match the clock and the beat picker handles a pause, a skipped segment and a rate change',()=>{
+  assert.deepEqual(paths.map(p=>p.name),['Alpha','Beta','Gamma'])
+  assert.deepEqual(paths.map(p=>p.values),[alpha,[4,8,7,5,1,2],[9,3,3,9,6,6]])
   const s=sim()
   s.map=[[30,0,1],[35,5,0],[40,5,2],[45,20,1]]
   assert.equal(beatTime(s,31,11),40)
@@ -188,4 +190,24 @@ test('full resolution photo export keeps every value and rejects bad sizes and s
  assert.throws(()=>unpackPhotoCube(buffer.slice(0,1500)))
  restored.data[9]=NaN
  assert.throws(()=>unpackPhotoCube(buffer))
+})
+
+test('M9 P24 highlights all 24 positions across three 64-beat grids and reports the same values to Universal One',()=>{
+  const ref=JSON.parse(fs.readFileSync('Informatics/m9p24.json'))
+  for(let i=1;i<=192;i++){
+    const a=position(i),j=i%24,interval=Math.floor(j/4)
+    assert.equal(a.alpha,ref.alpha.display_values[j])
+    assert.equal(a.beta,ref.beta.display_cycle[interval])
+    assert.equal(a.gamma,j%4?null:ref.gamma.clockwise_values[interval])
+    const html=atlasPaths(a)
+    const lit=[...html.matchAll(/class="on" title="(.*?)"/g)].map(m=>m[1])
+    assert.equal(lit.length,j%4?2:3)
+    assert.equal(lit[0],'Alpha '+a.alpha+' · position '+a.clock)
+    assert.equal(lit[1],'Beta '+a.beta+' · positions '+a.from+' to '+a.to)
+    assert.equal(html.includes('class="from"'),j%4!==0)
+  }
+  const report=t=>momentSummary(sim(),t,['atlas'],18,5).summary
+  assert.match(report(250),/position 9, Alpha 7, Beta 7, Gamma between positions 8 and 12/)
+  assert.match(report(249.5),/position 8, Alpha 3, Beta 7, Gamma 3/)
+  assert.doesNotMatch(report(250)+report(249.5),/Epsilon/)
 })

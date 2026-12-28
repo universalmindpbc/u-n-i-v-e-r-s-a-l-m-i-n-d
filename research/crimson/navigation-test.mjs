@@ -26,7 +26,7 @@ try{
   assert.ok((await cdp.send('Browser.getBrowserCommandLine')).arguments.includes('--mute-audio'))
   for(const slug of ['lab/','research/learning/','geometry/','research/']){
     const lab=slug==='lab/'
-    const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce'})
+    const p=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:'no-preference'})
     try{
       if(!stage)await p.route('**/*',checkout)
       p.setDefaultTimeout(10000)
@@ -35,7 +35,12 @@ try{
       await p.goto(base+slug,{waitUntil:'domcontentloaded'})
       const trigger=p.locator('.inf-masthead .inf-menu-trigger')
       const menu=p.locator('[data-global-menu]')
-      const brand=p.locator(lab?'#lab-brand':'.inf-masthead .brand')
+      const tip=p.locator('#brand-tagline')
+      const word=trigger.locator('span').last()
+      assert.equal(await trigger.count(),1)
+      assert.equal(await trigger.getAttribute('aria-label'),'Universal Informatics navigation')
+      assert.equal(await trigger.locator('a,[data-about],[data-global-about],.inf-bars').count(),0)
+      assert.equal(await trigger.evaluate(b=>b.textContent.trim()),'UNIVERSALINFORMATICS')
       await trigger.waitFor({state:'visible'})
       await p.waitForTimeout(400)
       const title=slug.split('/').filter(Boolean).pop()
@@ -44,14 +49,16 @@ try{
         await p.waitForTimeout(65)
         const metrics=await trigger.evaluate(button=>{
           const header=button.closest('header'),m=button.getBoundingClientRect()
-          const logo=header.querySelector('#lab-brand,.atlas-brand-wrap .brand').getBoundingClientRect()
+          const mark=button.querySelector('img').nextElementSibling.getBoundingClientRect()
+          const arrow=button.querySelector('.inf-chevron').getBoundingClientRect()
+          const style=getComputedStyle(button)
           const rects=[...header.querySelectorAll('a,button,summary')].map(el=>[el.id||el.tagName,el.getBoundingClientRect()]).filter(([,r])=>r.width&&r.height)
           const problems=[]
           for(const [i,[name,r]] of rects.entries()){
             if(r.left<-.5||r.right>innerWidth+.5)problems.push('outside '+name)
             for(const [other,b] of rects.slice(i+1))if(r.left<b.right-1&&b.left<r.right-1&&r.top<b.bottom-1&&b.top<r.bottom-1)problems.push(name+' overlaps '+other)
           }
-          if(m.left<logo.right||m.left-logo.right>26||m.height<38)problems.push('masthead alignment')
+          if(arrow.left<mark.right||arrow.left-mark.right>14||m.height<40||!arrow.width||style.backgroundColor!=='rgba(0, 0, 0, 0)'||style.borderTopWidth!=='0px'||style.boxShadow!=='none')problems.push('masthead alignment')
           if(document.documentElement.scrollWidth>innerWidth+1)problems.push('overflow')
           return {width:innerWidth,x:Math.round(m.x),height:m.height,problems}
         })
@@ -61,7 +68,7 @@ try{
           await p.screenshot({path:out+'/masthead-'+title+'-'+width+'.png',clip:{x:0,y:0,width,height:width<=650?196:119}})
         }
         if([1440,390,320].includes(width)){
-          await trigger.click()
+          await trigger.locator('.inf-chevron').click()
           await menu.waitFor({state:'visible'})
           assert.equal(await trigger.getAttribute('aria-expanded'),'true')
           const box=await menu.boundingBox()
@@ -76,29 +83,52 @@ try{
           assert.equal(await p.evaluate(()=>document.activeElement.textContent.trim()),'About')
           await p.mouse.click(4,8)
           assert.ok(await menu.isHidden())
+          const original=p.url()
+          for(const part of [trigger.locator('img'),word,trigger]){
+            await part.hover()
+            await tip.waitFor({state:'visible'})
+            assert.equal(await tip.textContent(),'bioinformatics platform for mental health')
+            const style=await tip.evaluate(el=>{
+              const s=getComputedStyle(el)
+              return [s.fontFamily,s.fontSize,s.fontStyle,s.color,s.backgroundColor,s.transitionDuration,s.top]
+            })
+            assert.deepEqual(style,['Georgia, serif',width>720?'11px':'10px','italic','rgb(169, 179, 184)','rgba(0, 0, 0, 0)','0.7s, 0s','38px'])
+            if(part===word&&width===1440){
+              await p.waitForTimeout(870)
+              await p.screenshot({path:out+'/rollover-'+title+'.png',clip:{x:0,y:0,width:570,height:115}})
+            }
+            assert.ok(await menu.isHidden())
+            const options=part===trigger?{position:{x:12,y:20}}:{}
+            await part.click(options)
+            await menu.waitFor({state:'visible'})
+            assert.ok(await tip.isHidden())
+            assert.equal(p.url(),original)
+            assert.equal(p.context().pages().length,1)
+            await trigger.click()
+            assert.ok(await menu.isHidden())
+          }
+          await p.mouse.move(4,8)
         }
       }
       await p.setViewportSize({width:1280,height:800})
-      await brand.hover()
-      await p.locator('#brand-tagline').waitFor({state:'visible'})
-      assert.equal(await p.innerText('#brand-tagline'),'A bioinformatics platform for mental health')
+      if(!lab)await p.locator('#film').evaluate(e=>e.dataset.navTest='preserved')
+      await trigger.click()
+      const about=menu.locator('a').first()
+      assert.equal(await about.textContent(),'About')
       if(lab){
-        assert.equal(await brand.getAttribute('href'),'/informatics/about/')
-        assert.equal(await brand.getAttribute('target'),'_blank')
+        assert.equal(await about.getAttribute('target'),'_blank')
         if(stage){
           const opened=p.waitForEvent('popup')
-          await brand.locator('img').click()
+          await about.click()
           const popup=await opened
           try{await popup.waitForSelector('#about-panel',{timeout:10000})}
           finally{await pauseAndClose(popup)}
           assert.equal(await p.innerText('#when'),'04:10.00')
         }
       }else{
-        await p.locator('#film').evaluate(e=>e.dataset.navTest='preserved')
-        await (slug==='research/'?brand:brand.locator('img')).click()
+        await about.click()
         await p.waitForSelector('#about-panel')
         assert.equal(await p.locator('#film').getAttribute('data-nav-test'),'preserved')
-        assert.equal(await trigger.innerText(),'Menu')
         assert.ok(await menu.isHidden())
       }
       console.log(title,'tested',widths.length,'widths')

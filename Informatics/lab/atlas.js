@@ -1,7 +1,6 @@
 // Music Atlas M9 P24. The 64-beat overlay is an explicit timing convention.
 export const alpha=[9,1,1,2,3,5,8,4,3,7,1,8,9,8,8,7,6,4,1,5,6,2,8,1]
 export const gamma=[24,4,8,12,16,20]
-export const epsilon=[24,8,20,12,4,16,24]
 export const beta=gamma.map((_,i)=>alpha.slice(i*4+1,i*4+4).reduce((s,v)=>s+v,0)%9)
 export const names=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B']
 export const midi=hz=>hz>0?Math.round(69+12*Math.log2(hz/440)):null
@@ -11,7 +10,7 @@ export function position(absolute){
   const i=absolute%24,j=Math.floor(i/4)
   return {absolute,beat:(absolute-1)%64+1,block:Math.floor((absolute-1)/64)+1,bar:Math.floor((absolute-1)/4)%16+1,
     clock:i||24,alpha:alpha[i],beta:beta[j],interval:j,from:gamma[j],to:gamma[(j+1)%6],
-    gamma:i%4===0?alpha[i]:null,epsilonStep:epsilon.indexOf(i||24)+1||null}
+    gamma:i%4===0?alpha[i]:null}
 }
 export function scaleEstimate(melody){
   const counts=Array(12).fill(0)
@@ -48,20 +47,24 @@ export function demoNote(time){
   return 60+degrees[Math.floor(time*2)%8]
 }
 
-// Each row has its own traversal. Equal values can belong to different clock positions.
+// All three sequences use the same clockwise origin. Position 24 is index zero.
 export const paths=[
+  {name:'Alpha',description:'Fibonacci',positions:alpha.map((_,i)=>i||24),values:alpha},
   {name:'Beta',description:'Doubling',positions:gamma,values:beta},
-  {name:'Gamma',description:'Clockwise',positions:gamma,values:gamma.map(n=>alpha[n%24])},
-  {name:'Epsilon',description:'Return path',positions:epsilon,values:epsilon.map(n=>alpha[n%24])}
+  {name:'Gamma',description:'Clockwise',positions:gamma,values:gamma.map(n=>alpha[n%24])}
 ]
+export function sequenceSummary(a){
+  const node=a.gamma===null?'Gamma between positions '+a.from+' and '+a.to:'Gamma '+a.gamma
+  return 'Alpha '+a.alpha+', Beta '+a.beta+', '+node
+}
 export function atlasPaths(a){
-  return paths.map(({name,description,positions,values},row)=>{
-    const active=a?positions.indexOf(a.from):-1
+  return paths.map(({name,description,positions,values})=>{
+    const active=a?positions.indexOf(name==='Alpha'?a.clock:a.from):-1
     const nodes=values.map((v,i)=>{
-      const state=i!==active?'':row&&a.gamma==null?'from':'on'
-      const title=name+' '+v+' · '+(row?'position '+positions[i]:'positions '+positions[i]+' to '+gamma[(i+1)%6])
+      const state=i!==active?'':name==='Gamma'&&a.gamma===null?'from':'on'
+      const title=name+' '+v+' · '+(name==='Beta'?'positions '+positions[i]+' to '+gamma[(i+1)%6]:'position '+positions[i])
       return '<span class="'+state+'" title="'+title+'">'+v+'</span>'
     })
-    return '<span class="path"><b>'+name+'<small>'+description+'</small></b><span class="nodes">'+nodes.join('')+'</span></span>'
+    return '<span class="path" data-sequence="'+name+'"><b>'+name+'<small>'+description+'</small></b><span class="nodes">'+nodes.join('')+'</span></span>'
   }).join('')
 }

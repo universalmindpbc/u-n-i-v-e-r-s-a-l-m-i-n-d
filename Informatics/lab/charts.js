@@ -62,30 +62,27 @@ export function timeline(el,s,key,start,span,pair=false,cues=false){
       ;[700,550,400].forEach((nm,i)=>text(c,26,20+i*(h-34)/2,nm+' nm'))
     }
   }else if(key==='atlas'){
-    // Expanded time view. Horizontal position is always session time.
-    const stepWidth=240*w/(span*(isSim(s)?120:s.music?.bpm))
+    // Alpha advances every beat. Beta spans four beats. Gamma occurs only at the boundary.
+    const beatWidth=60*w/(span*(isSim(s)?120:s.music?.bpm))
     let last=null
     for(let i=0;i<w;i++){
       const a=atlasAt(s,t(i))
       if(!a){last=null;continue}
-      const boundary=a.interval!==last?.interval||a.absolute-last.absolute>4
-      c.fillStyle=a.interval%2?'#ffcd7242':'#ffcd7277'
+      const beat=a.absolute!==last?.absolute
+      const interval=a.interval!==last?.interval||Math.abs(a.absolute-last.absolute)>=4
+      c.fillStyle='rgba(248,170,198,'+(.12+.08*a.alpha)+')'
       c.fillRect(i,h*.21,1,h*.15)
-      if(boundary&&stepWidth>=23){
-        text(c,i+8,h*.31,'β '+a.beta,'#ffe1ad',11,'left')
-        if(a.gamma!=null){
-          for(const [y,col,label] of [[.55,'#8cdaec','γ '+a.gamma],[.8,'#ffb4cc','ε '+a.epsilonStep]]){
-            dot(c,i,h*y,3,col)
-            if(stepWidth>39)text(c,i+7,h*y+4,label,col,11,'left')
-          }
-        }
-      }else if(a.gamma!=null&&last?.absolute!==a.absolute){
-        dot(c,i,h*.55,Math.min(2,stepWidth/4),'#8cdaec')
-        dot(c,i,h*.8,Math.min(2,stepWidth/4),'#ffb4cc')
+      c.fillStyle=a.interval%2?'#ffcd7242':'#ffcd7277'
+      c.fillRect(i,h*.47,1,h*.15)
+      if(beat&&beatWidth>=16)text(c,i+beatWidth/2,h*.285+4,String(a.alpha),'#fff0f5',11)
+      if(interval&&beatWidth>=6)text(c,i+6,h*.545+4,String(a.beta),'#ffe1ad',11,'left')
+      if(beat&&a.gamma!=null){
+        dot(c,i,h*.8,Math.min(3,beatWidth+1),'#8cdaec')
+        if(beatWidth>=6)text(c,i+6,h*.8+4,String(a.gamma),'#8cdaec',11,'left')
       }
       last=a
     }
-    if(h>90)text(c,8,15,w<330?'β · γ · ε':'Beta interval   ·   Gamma value   ·   Epsilon step','#d6c0d0',11,'left')
+    if(h>90)text(c,8,15,w<330?'α · β · γ':'Alpha · Fibonacci    Beta · Doubling    Gamma · Clockwise','#d6c0d0',11,'left')
   }else if(key==='pitch'&&cues){
     const frames=phrases(s),radius=radiusFor(span)
     for(const [field,ink] of [['outside','#ff9386'],['arrival','#b4e597']]){

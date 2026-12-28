@@ -1,5 +1,5 @@
 import {hasCues,harmonyAt} from './phrasing.js'
-import {note,midi,atlasPaths} from './atlas.js'
+import {note,midi,atlasPaths,sequenceSummary} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
 import {sim,isSim,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
 import {clamp} from './spectra.js'
@@ -53,7 +53,10 @@ function val(k,t=state.t){
   const v=numeric(state.s,k,t,state.band)
   if(k==='pitch')return note(midi(v))
   if(k==='beats')return Number.isFinite(v)?v+' / 64':'—'
-  if(k==='atlas')return Number.isFinite(v)?'β '+v:'—'
+  if(k==='atlas'){
+    const a=atlasAt(state.s,t)
+    return a?'α'+a.alpha+' β'+a.beta+' γ'+(a.gamma??'–'):'—'
+  }
   return fmt(v,['ecg','measured','estimated'].includes(k)?3:['hr','beats','response','pitch'].includes(k)?0:1)
 }
 function label(k){
@@ -143,7 +146,7 @@ function render(){
     if(ready){
       const setup=document.createElement('button')
       setup.className='source-action'
-      setup.textContent=({eeg:'Brainwave activity',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Anticipation & resolve',atlas:'Beta · Gamma · Epsilon'})[k]||'Import signal'
+      setup.textContent=({eeg:'Brainwave activity',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Anticipation & resolve',atlas:'Alpha · Beta · Gamma'})[k]||'Import signal'
       setup.onclick=()=>['estimated','measured'].includes(k)?openLens(api):['hr','response','beats','pitch','atlas'].includes(k)?experiment(api):api.importSignal(k)
       el.querySelector('.graph').append(setup)
     }else for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)
@@ -203,7 +206,7 @@ function update(){
   if(paths&&paths.dataset.clock!==String(atlas?.clock??0)){
     paths.dataset.clock=atlas?.clock??0
     paths.innerHTML=atlasPaths(atlas)
-    paths.setAttribute('aria-label',atlas?'Explore beat '+atlas.beat+', Beta '+atlas.beta+', Gamma position '+atlas.from+', Epsilon step '+(atlas.epsilonStep??'between nodes'):'Explore Music Atlas')
+    paths.setAttribute('aria-label',atlas?'Explore beat '+atlas.beat+', '+sequenceSummary(atlas):'Explore Music Atlas')
   }
   all('[data-value]').forEach(el=>{
     const k=el.dataset.value
@@ -217,7 +220,7 @@ function update(){
   const beat=$('[data-lane="beats"] .label small')
   if(beat)beat.textContent=atlas?'64 beats · grid '+atlas.block:'Music Atlas'
   const seq=$('[data-lane="atlas"] .label small')
-  if(seq)seq.textContent=paths?'M9 P24 · cursor':'M9 P24 · α β γ ε'
+  if(seq)seq.textContent=paths?'M9 P24 · cursor':'M9 P24 · α β γ'
   const bp=$('[data-lane="bp"].pair .label small')
   if(bp)bp.textContent='SYS / DIA · mmHg'
 }
@@ -348,7 +351,7 @@ window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(dra
 window.addEventListener('pagehide',()=>{pause();clearModal()})
 render()
 if(location.hash==='#shen')experiment(api,true)
-const nav=$('#navigation'),destinations=$('#destinations'),brand=$('#lab-brand')
+const nav=$('#navigation'),destinations=$('#destinations')
 function toggleMenu(open,last=false){
   destinations.hidden=!open;nav.setAttribute('aria-expanded',open)
   if(open)destinations.querySelector(last?'a:last-child':'a')?.focus()
@@ -357,8 +360,8 @@ nav.onclick=()=>toggleMenu(destinations.hidden)
 nav.addEventListener('keydown',e=>{
   if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();toggleMenu(true,e.key==='ArrowUp')}
 })
-brand.addEventListener('keydown',e=>{if(e.key==='Escape')brand.classList.add('dismiss-tip')})
-for(const event of ['blur','pointerleave'])brand.addEventListener(event,()=>brand.classList.remove('dismiss-tip'))
+nav.addEventListener('keydown',e=>{if(e.key==='Escape')nav.classList.add('dismiss-tip')})
+for(const event of ['blur','pointerleave'])nav.addEventListener(event,()=>nav.classList.remove('dismiss-tip'))
 destinations.addEventListener('keydown',e=>{
   const links=all('#destinations a'),i=links.indexOf(document.activeElement)
   if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){

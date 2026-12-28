@@ -278,7 +278,8 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 .optical{display:flex;gap:1px;margin-left:45px;position:relative;z-index:1}
 .optical button{font-size:10px;padding:2px 5px;color:#b6adb9;background:transparent;border-radius:4px;border-color:transparent}
 .optical button[aria-pressed=true]{color:#c5fff1;background:#84f9cd19}
-[data-lane=atlas] .read b,[data-lane=beats] .read b{font-size:15px}
+[data-lane=atlas] .read b{font-size:clamp(11px,1.04vw,15px)}
+[data-lane=beats] .read b{font-size:15px}
 [data-lane=value].pair .label strong{font-size:12px}
 [data-lane=value].pair .label small{font-size:10px}
 @media(max-width:1270px){
@@ -315,7 +316,8 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  .pair .read small{font-size:8px}
  .spectral .read b{font-size:10px}
  .spectral .label strong{font-size:11px}
- [data-lane=atlas] .read b,[data-lane=beats] .read b{font-size:12px}
+ [data-lane=atlas] .read b{font-size:10px;letter-spacing:-.075em}
+ [data-lane=beats] .read b{font-size:12px}
  .label small{overflow-wrap:anywhere}
 }
 @media(max-width:550px){
@@ -352,14 +354,10 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 .grid64 button:nth-child(4n){border-right-color:#ff8ab087}
 .grid64 button small{font:10px var(--mono);color:var(--sun)}
 .grid64 [aria-pressed=true]{background:#89384d;color:white;outline:1px solid #ffacba}
-.atlas-strip{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
-.atlas-strip b{width:77px}
-.atlas-strip span{padding:3px 5px;color:#c6bccc;font:12px var(--mono);border-radius:4px}
-.atlas-strip span.on{background:#ffcf88;color:#201619}
 .melody{display:flex;align-items:stretch;height:98px;gap:4px;border-block:1px solid var(--line);background:repeating-linear-gradient(transparent 0 19px,#ffffff0e 19px 20px)}
 .melody span{flex:1;min-width:0;position:relative}
 .melody b{display:block;text-align:center;position:absolute;width:100%;padding-top:3px;font:11px var(--mono);border-top:3px solid #aad796}
-@media(max-width:620px){.grid64{grid-template-columns:repeat(8,1fr)}.atlas-strip{gap:3px}.atlas-strip span{font-size:11px;padding:3px}}
+@media(max-width:620px){.grid64{grid-template-columns:repeat(8,1fr)}}
 @media(max-width:760px){
   #display[data-view=stack] #lanes{grid-auto-rows:clamp(50px,calc((100svh - 385px)/9),77px)}
   #display[data-view=stack] .pair .label strong{line-height:1.13}
@@ -378,10 +376,8 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
   .tools #new,.tools #lens{min-height:31px}
 }
 .shen-runtime{position:fixed;left:-700px;top:0;width:640px;height:480px;border:0;pointer-events:none}
-#brand-tagline{position:absolute;left:0;top:calc(100% + 1px);white-space:nowrap;pointer-events:none;visibility:hidden;opacity:0;font:italic 12px/1.6 Georgia,serif;letter-spacing:.02em;color:#c6c2ca;background:#130f16f5;padding:3px 8px;border-radius:4px;transition:opacity .25s;z-index:9}
-#lab-brand:is(:hover,:focus-visible)+#brand-tagline{visibility:visible;opacity:1}
-.brand:has(#lab-brand:is(:hover,:focus-visible)){z-index:12}
-#lab-brand.dismiss-tip+#brand-tagline{visibility:hidden;opacity:0}
+.brand:has(#navigation[aria-expanded=false]:is(:hover,:focus-visible)){z-index:12}
+#navigation.dismiss-tip+#brand-tagline{visibility:hidden;opacity:0}
 #streaming>div{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;border-top:1px solid var(--line)}
 #streaming canvas{height:38px}
 #streaming:empty,#error:empty{display:none}
@@ -459,14 +455,22 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 #phasePaths{position:absolute;inset:0;z-index:3;border:none;border-radius:0;background:#14131a;padding:2px 12px;text-align:left}
 #phasePaths:hover{background:#1c1922}
 #phasePaths:focus-visible{outline-offset:-2px}
-.path{--path:#ffcf88;display:flex;align-items:center;gap:5px;min-width:0;font-size:11px;color:var(--path)}
-.path:nth-child(2){--path:#91d5e9}
-.path:nth-child(3){--path:#f8aac6}
+.path{--path:#f8aac6;display:flex;align-items:center;gap:5px;min-width:0;font-size:11px;color:var(--path)}
+.path[data-sequence=Beta]{--path:#ffcf88}
+.path[data-sequence=Gamma]{--path:#91d5e9}
 .path b{display:flex;gap:8px;align-items:center;width:128px;font-weight:600}
 .path b small{color:#b5acbc;font-size:10px;font-weight:400}
-.nodes{display:flex;align-items:center;justify-content:space-between;flex:1;min-width:0;position:relative;isolation:isolate}
+.nodes{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));align-items:center;justify-items:center;container-type:inline-size;flex:1;min-width:0;position:relative;isolation:isolate}
 .nodes:before{content:"";position:absolute;left:5px;right:5px;border-top:1px solid currentColor;opacity:.24;z-index:-1}
 .nodes span{display:grid;place-content:center;font:500 11px/1 var(--mono);height:14px;width:23px;border-radius:10px;background:#191821}
+/* Align each Gamma mark with its Alpha position and centre Beta between marks. */
+.nodes span{max-width:100%}
+[data-sequence=Beta] .nodes span{grid-column:span 4}
+[data-sequence=Gamma] .nodes span{grid-column:span 4;position:relative;right:37.5%}
+@container (max-width:260px){
+  #phasePaths [data-sequence=Alpha] .nodes span:not(.on){font-size:0;width:3px;height:3px;background:currentColor;opacity:.58}
+  #phasePaths [data-sequence=Alpha] .nodes span.on{max-width:none;width:13px;z-index:1}
+}
 .nodes .on{background:var(--path);color:#131119;font-weight:700;box-shadow:0 0 10px color-mix(in srgb,var(--path) 25%,transparent)}
 .nodes .from{box-shadow:inset 0 0 0 1px var(--path)}
 .anticipate{color:#ff9386}.resolve{color:#b4e597}
