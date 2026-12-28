@@ -29,7 +29,7 @@ export async function startHeart(stream,signal,onSDK,progress){
   if(!initialise)throw Error('The Shen engine did not load. Open the standalone Lab.')
   return initialise(stream,signal,onSDK,progress)
 }
-export function experiment(api,heartCheck=false){
+export function experiment(api,preset=''){
   const {$,show,load,state:z}=api
   let stream=null,sdk=null,video,heart,ctx,audio,url,worker,drawId,timeout,recording=false,cancelled=false
   const controller=new AbortController()
@@ -58,6 +58,8 @@ export function experiment(api,heartCheck=false){
     '<div class="device-grid">'+
     '<section class="box"><h3>Camera</h3>'+
     '<label><input type="checkbox" id="optics"> RGB hyperspectral inference</label><small>Align both cheeks with the guides. Crimson saves two regional summaries at 0–30 and 570–600 seconds, plus timed cheek colours for marker review. Full images stay out of session exports.</small>'+
+    '<details><summary>How Crimson estimates colour</summary><small>Photos use Minho. Guided cheeks use Minho + ISSA. Both estimate 31 visible bands from RGB under assumed daylight.</small>'+
+    '<small>Adapted from <a href="https://doi.org/10.6084/m9.figshare.c.7163569" target="_blank" rel="noopener noreferrer">UMINHO-HSFD</a> by Gomes, Linhares and Nascimento and <a href="https://doi.org/10.6084/m9.figshare.28228571.v4" target="_blank" rel="noopener noreferrer">ISSA</a> by Lu et al. · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></details>'+
     '<label><input type="checkbox" id="shen" '+(canRun?'':'disabled')+'> Shen AI · Heart Check</label>'+
     (canRun?'<small>Continuous heart rate requires online authorisation. Starting may use one scan.</small>':'<small>Shen needs a separate browser window. <a href="/informatics/lab/#shen" target="_blank" rel="noopener">Open standalone Heart Check</a></small>')+
     '</section><section class="box"><h3>Heart sensors</h3>'+
@@ -73,7 +75,8 @@ export function experiment(api,heartCheck=false){
     '<small>30 seconds of rest, up to nine minutes of listening, then 30 seconds to close. Use only music you have permission to analyse. Save any previous session before recording.</small>'+
     '<label><input type="checkbox" id="consent"> I have permission for this test and consent to the selected processing.</label>'+
     '<button id="start" disabled class="primary">Start experiment</button><p id="error" class="error" role="status"></p>',true,release)
-  if(heartCheck){$('#shen').checked=canRun;$('#optics').checked=true;$('#title').textContent='Shen Heart Check'}
+  if(preset==='cheeks'){$('#optics').checked=true;$('#title').textContent='Guided cheek analysis'}
+  if(preset==='shen'){$('#shen').checked=canRun;$('#optics').checked=true;$('#title').textContent='Shen Heart Check'}
   const start=$('#start'),error=$('#error'),pair=$('#pairWatch')
   for(const btn of api.all('[data-import]'))btn.onclick=()=>api.importSignal(btn.dataset.import)
   let analysing=false,pairing=false
@@ -279,7 +282,7 @@ export function experiment(api,heartCheck=false){
               s.quality.rgb.push([t,Math.max(left.clipping,right.clipping)])
               if(left.rgb&&right.rgb){
                 const rgb=left.rgb.map((v,k)=>(v+right.rgb[k])/2)
-                s.data.estimated.push([t,spectrum(rgb)])
+                s.data.estimated.push([t,spectrum(rgb,s.optical.model)])
                 const total=rgb[0]+rgb[1]+rgb[2]
                 s.data.redness.push([t,rgb[0]/total])
                 quality='Both guides sampled · stay aligned'
@@ -319,7 +322,7 @@ export function experiment(api,heartCheck=false){
       release()
       if(error.isConnected){
         error.textContent=(e.name==='NotAllowedError'?'Camera permission declined.':e.message)+' No recording started.'
-        start.disabled=false;start.textContent='Review source choices';start.onclick=()=>experiment(api,heartCheck)
+        start.disabled=false;start.textContent='Review source choices';start.onclick=()=>experiment(api,preset)
       }else if($('#content').contains($('#finish'))){api.close();api.status('Camera unavailable. Please try again.')}
     }
   }

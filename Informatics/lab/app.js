@@ -71,7 +71,8 @@ function source(k){
   return state.s.data[k]?.length?lanes[k][1]:'No source'
 }
 const api={$,all,state,show,close,status,render,draw,update,seek,load,mark,unit,val,label,source,zoom,pause}
-api.startShen=()=>experiment(api,true)
+api.startGuided=()=>experiment(api,'cheeks')
+api.startShen=()=>experiment(api,'shen')
 api.openCube=()=>openLens(api,state.s.cube)
 api.importSignal=k=>{p.library();$('#key').value=k;$('#key').closest('details').open=true;$('#key').focus()}
 const p=panels(api)
@@ -351,7 +352,7 @@ let resize
 window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,90)})
 window.addEventListener('pagehide',()=>{pause();clearModal()})
 render()
-if(location.hash==='#shen')experiment(api,true)
+if(location.hash==='#shen')experiment(api,'shen')
 const nav=$('#navigation'),destinations=$('#destinations')
 function toggleMenu(open,last=false){
   destinations.hidden=!open;nav.setAttribute('aria-expanded',open)

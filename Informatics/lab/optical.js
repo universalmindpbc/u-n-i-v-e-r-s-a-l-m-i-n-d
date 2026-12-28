@@ -1,6 +1,7 @@
 // No frames are persisted. The two fixed guides are only valid while the user stays aligned.
 import {estimate,linear} from './spectra.js'
 import {skinModel} from './minho.js'
+import {cheekModel} from './cheek.js'
 
 const lut=Array.from({length:256},(_,i)=>linear(i/255))
 const sides=['left','right']
@@ -8,7 +9,14 @@ const mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null
 const avg=rows=>[0,1,2].map(k=>mean(rows.map(r=>r.rgb[k])))
 const point=(name,mirrored)=>(name==='left')===mirrored?154:246
 export function guide(name,mirrored=true){return [point(name,mirrored)-18,143,36,36]}
-export const spectrum=rgb=>estimate(rgb,skinModel)
+// Record the fit on acquisition. Historical sessions retain their original model.
+const models=new Map([skinModel,cheekModel].map(m=>[m.id,m]))
+export function spectrum(rgb,id=cheekModel.id){
+  const model=models.get(id)
+  if(!model)throw Error('Unknown cheek model')
+  return estimate(rgb,model)
+}
+export const cheekLabel=id=>id===cheekModel.id?'Minho + ISSA':'Minho'
 
 function patch(bytes,previous){
   const sums=[0,0,0],grey=new Float32Array(bytes.length/4)
@@ -39,7 +47,7 @@ export function makeSampler(mirrored=true){
   }
 }
 export function initialise(){
-  return {sessionId:crypto.randomUUID(),schema:'crimson/cheeks-v1',model:skinModel.id,profile:'sRGB-assumed-D65',mirrored:true,
+  return {sessionId:crypto.randomUUID(),schema:'crimson/cheeks-v1',model:cheekModel.id,profile:'sRGB-assumed-D65',mirrored:true,
     left:guide('left'),right:guide('right'),samplingHz:4,rows:[],selection:{side:'left',band:18,window:'cursor'}}
 }
 export function nearestPatch(optical,t){
@@ -50,7 +58,7 @@ export function matchEvent(optical,t){
   const r=nearestPatch(optical,t)
   if(!r)return {t,observed:null}
   return {t,observed:r.t,deltaSec:r.t-t,...Object.fromEntries(sides.map(side=>[side,
-    r[side].rgb?spectrum(r[side].rgb):null]))}
+    r[side].rgb?spectrum(r[side].rgb,optical.model):null]))}
 }
 function snapshot(optical,start,end,elapsed){
   const rows=optical.rows.filter(r=>r.t>=start&&r.t<end)
@@ -61,7 +69,7 @@ function snapshot(optical,start,end,elapsed){
     const drift=good.length>=2?Math.abs(mean(good.slice(0,8).map(r=>r[side].rgb[1]))-mean(good.slice(-8).map(r=>r[side].rgb[1]))):null
     const reason=elapsed<end?'incomplete':good.length<60?'insufficient coverage':drift>.08?'lighting drift':null
     const rgb=reason?null:avg(good.map(r=>r[side]))
-    result[side]={rgb,curve:rgb?spectrum(rgb):null,valid:good.length,excluded,reason,drift}
+    result[side]={rgb,curve:rgb?spectrum(rgb,optical.model):null,valid:good.length,excluded,reason,drift}
   }
   return result
 }
@@ -77,10 +85,11 @@ export function summarise(s){
 }
 export function restoreOptics(input){
   const o=initialise()
-  if(input?.schema!==o.schema||input.model!==o.model||input.profile!==o.profile||input.mirrored!==true||
+  if(input?.schema!==o.schema||!models.has(input.model)||input.profile!==o.profile||input.mirrored!==true||
     input.samplingHz!==4||!Array.isArray(input.rows)||input.rows.length>2500)throw Error('Incompatible optics')
   if(typeof input.sessionId!=='string'||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(input.sessionId))throw Error('Invalid session identifier')
   o.sessionId=input.sessionId
+  o.model=input.model
   let prev=-1
   const unit=v=>Number.isFinite(v)&&v>=0&&v<=1
   o.rows=input.rows.map(row=>{
@@ -118,7 +127,7 @@ export function readPairs(o,report){
     const rgb=frames.get(t)?.[side]?.rgb
     if(!sides.includes(side)||!rgb||seen.has(key)||!Number.isFinite(delta_sec)||Math.abs(delta_sec)>report.limits.max_time_s||
       !valid(measured)||measured.filter(Number.isFinite).length<2||!valid(browser)||!valid(predicted)||
-      predicted.includes(null)||browser.includes(null)||spectrum(rgb).some((v,i)=>Math.abs(v-browser[i])>1e-6))
+      predicted.includes(null)||browser.includes(null)||spectrum(rgb,o.model).some((v,i)=>Math.abs(v-browser[i])>1e-6))
       throw Error('Check the reference timing, cheek selection and sample values.')
     seen.add(key)
     return {side,t,delta_sec,measured,predicted}

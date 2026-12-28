@@ -1,4 +1,4 @@
-import {nearestPatch,spectrum,summarise,readPairs} from './optical.js'
+import {nearestPatch,spectrum,cheekLabel,summarise,readPairs} from './optical.js'
 import {harmonyAt,radiusFor} from './phrasing.js'
 import {momentSummary,questionBox} from './questions.js'
 import {alpha,atlasPaths,position,note,sequenceSummary} from './atlas.js'
@@ -140,7 +140,7 @@ export function panels(api){
       const {side,window,band}=selection
       const at=nearestPatch(o,t)
       const frame=window==='cursor'?at?.[side]:o.snapshots[window][side]
-      const curve=frame?.rgb?(frame.curve||spectrum(frame.rgb)):null
+      const curve=frame?.rgb?(frame.curve||spectrum(frame.rgb,o.model)):null
       const ref=o.snapshots.opening[side].curve
       const shift=curve&&ref?curve[band]-ref[band]:null
       const when=window==='cursor'?(at?clock(at.t,true):'No frame within 260 ms'):window==='opening'?'00:00–00:30':'09:30–10:00'
@@ -189,7 +189,7 @@ export function panels(api){
     show('Session '+clock(t,true),(isSim(s)?'Example · ':'')+s.id,
       '<div class="split"><p>'+(song!=null?'Track <b>'+clock(song,true)+'</b>':'Outside track playback')+(tap!=null?'<br>Nearest marker '+clock(tap,true)+' · '+fmt(Math.abs(t-tap),2)+' s '+(tap<t?'earlier':tap>t?'later':'apart'):'')+'</p>'+windowControl()+'</div>'+
       (atlas?'<button id="musicDetail">Beat '+atlas.beat+' / 64 · Beta '+atlas.beta+' · '+melody.note+' · '+melody.scale+'</button>':'')+music+(z.pin?'<small>A · '+z.pin.id+' · '+z.pin.source+' · '+z.pin.band+' nm at '+clock(z.pin.t,true)+' · B is the current selection</small>':'')+
-      (s.optical?'<div class="box"><h3>Cheek spectra · RGB estimates</h3><div class="row"><select id="cheek-side" aria-label="Cheek"><option value="left">Left cheek</option><option value="right">Right cheek</option></select><select id="cheek-window" aria-label="Snapshot"><option value="cursor">At cursor</option><option value="opening">Opening</option><option value="closing">Closing</option></select></div><small>Opening in gold · selected reading in mint</small><canvas id="cheekCurve" class="signature"></canvas><input id="cheek-band" type="range" min="0" max="30" aria-label="Cheek wavelength"><small id="cheekValue"></small><small id="paired"></small><details><summary>Laboratory comparison</summary><p>Load the aligned report from this session. Choose At cursor to inspect a pair.</p><label class="file">Open comparison report<input type="file" id="paired-file" hidden accept=".json"></label><small id="reference-state" role="status"></small></details></div>':'')+
+      (s.optical?'<div class="box"><h3>Cheek spectra · RGB estimates</h3><small id="cheekModel">'+cheekLabel(s.optical.model)+' · 31 bands</small><div class="row"><select id="cheek-side" aria-label="Cheek"><option value="left">Left cheek</option><option value="right">Right cheek</option></select><select id="cheek-window" aria-label="Snapshot"><option value="cursor">At cursor</option><option value="opening">Opening</option><option value="closing">Closing</option></select></div><small>Opening in gold · selected reading in mint</small><canvas id="cheekCurve" class="signature"></canvas><input id="cheek-band" type="range" min="0" max="30" aria-label="Cheek wavelength"><small id="cheekValue"></small><small id="paired"></small><details><summary>Laboratory comparison</summary><p>Load the aligned report from this session. Choose At cursor to inspect a pair.</p><label class="file">Open comparison report<input type="file" id="paired-file" hidden accept=".json"></label><small id="reference-state" role="status"></small></details></div>':'')+
       '<table><thead><tr><th>Channel</th><th>At cursor</th><th>Mean</th><th>Valid</th>'+(z.pin?'<th>A</th>':'')+'</tr></thead><tbody id="readings"></tbody></table>'+
       '<small>Window means sample 41 evenly spaced positions per channel. Signed waveforms can average near zero. Spectra show <span id="reading-band">'+bands[z.band]+'</span> nm.</small>'+
       '<div class="row"><button id="pin">'+(z.pin?'Clear A':'Pin as A')+'</button><button id="region">Zoom to window</button>'+(isSim(s)?'<button id="compare">Compare 100</button>':'')+'<button id="report">Save moment</button>'+(s.source==='ready'?'':'<button class="primary" id="askTime">Ask Universal One</button>')+'</div>')

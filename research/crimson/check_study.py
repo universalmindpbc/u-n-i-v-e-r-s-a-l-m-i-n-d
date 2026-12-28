@@ -67,6 +67,14 @@ def test():
     base=series['optical']['rows'][0]
     series['optical']['rows']=[dict(base,t=t/4) for t in range(120)]+series['optical']['rows'][1:]
     a=opening(series)
+    new=deepcopy(series)
+    new['optical']['model']='crimson-minho-issa-cheek-v1'
+    now=opening(new)
+    assert now['rgb']==a['rgb'] and now['reconstructed']!=a['reconstructed']
+    assert compare(new,r,m)['browser_model']==new['optical']['model']
+    new['optical']['model']='unsupported'
+    reject(opening,new)
+    reject(compare,new,r,m)
     assert len(a['rgb'])==14 and len(a['reconstructed'])==62
     series['optical']['rows'][-1]['left']['rgb']=[.95,.01,.01]
     assert a==opening(series)

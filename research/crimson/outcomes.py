@@ -2,7 +2,7 @@
 import argparse,json
 from pathlib import Path
 import numpy as np
-from reference import require,array3
+from reference import require,array3,browser_model
 from fit import features
 
 def opening(session):
@@ -10,9 +10,8 @@ def opening(session):
     require(session['schema']=='crimson/session-v1' and session['source'] in ('local','import'),'Capture required')
     if session['elapsed']<30:return {}
     o=session['optical']
-    source=(Path(__file__).resolve().parents[2]/'Informatics/lab/minho.js').read_text()
-    model=json.loads(source.split('export const skinModel=',1)[1])
-    require(o['model']==model['id'] and o['profile']=='sRGB-assumed-D65','Unknown model')
+    model=browser_model(o['model'])
+    require(o['profile']=='sRGB-assumed-D65','Unknown model')
     rgb=[];bands=[]
     frames=[x for x in o['rows'] if 0<=x['t']<30]
     require(all(a['t']<b['t'] for a,b in zip(frames,frames[1:])),'Non-monotonic times')

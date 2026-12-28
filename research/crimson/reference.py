@@ -9,6 +9,14 @@ from train_minho import ridge, score, WL
 def require(ok,msg):
     if not ok: raise ValueError(msg)
 
+def browser_model(identifier):
+    # Resolve only shipped models. Never accept file paths from a session.
+    for filename, symbol in [('minho.js','skinModel'),('cheek.js','cheekModel')]:
+        source=(Path(__file__).resolve().parents[2]/'Informatics/lab'/filename).read_text()
+        model=json.loads(source.split('export const '+symbol+'=',1)[1])
+        if model['id']==identifier:return model
+    raise ValueError('Unknown browser model')
+
 def grid(doc):
     wl=np.asarray(doc['wavelengths_nm'],float)
     width=np.asarray(doc['fwhm_nm'],float)
@@ -93,9 +101,7 @@ def compare(session,ref,model):
     predictions=np.asarray(model['weights'],float)
     require(predictions.shape==(31,10) and np.isfinite(predictions).all(),'Model shape')
     # Reproduce the browser estimate on the same pixels as the calibration fit.
-    source=(Path(__file__).resolve().parents[2]/'Informatics/lab/minho.js').read_text()
-    deployed=json.loads(source.split('export const skinModel=',1)[1])
-    require(deployed['id']==o['model'],'Wrong browser model')
+    deployed=browser_model(o['model'])
     public_weights=np.asarray(deployed['weights'])
     rows=[]; used=set()
     for r in ref['samples']:

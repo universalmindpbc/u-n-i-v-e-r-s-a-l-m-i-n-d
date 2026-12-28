@@ -221,7 +221,7 @@ test('the deployed RGB31 coefficients reproduce the offline Minho predictions',(
   assert.equal(new Set(report.files.map(f=>f.file_id)).size,29)
   assert.deepEqual(['train','validation','test'].map(s=>report.files.filter(f=>f.split===s).length),[18,5,6])
   for(const [i,rgb] of parity.input.entries()){
-    assert.ok(spectrum(rgb).every((v,k)=>Math.abs(v-parity.output[i][k])<1e-8))
+    assert.ok(spectrum(rgb,skinModel.id).every((v,k)=>Math.abs(v-parity.output[i][k])<1e-8))
   }
 })
 test('two 30 s summaries keep sides, timing, movement exclusions and missing intervals isolated',()=>{
@@ -251,4 +251,28 @@ test('two 30 s summaries keep sides, timing, movement exclusions and missing int
   assert.notDeepEqual(restored.optical.snapshots.closing,closing)
   assert.throws(()=>restoreOptics({...s.optical,model:'unknown'}))
   assert.throws(()=>restoreOptics({...s.optical,rows:s.optical.rows.slice().reverse()}))
+})
+
+test('guided cheek fit matches offline coefficients and older sessions keep Minho',()=>{
+  const fixture=JSON.parse(fs.readFileSync('research/crimson/cheek-parity.json'))
+  const rgb=fixture.rgb.map(x=>((x/255+.055)/1.055)**2.4)
+  const o=initialise()
+  assert.equal(o.model,'crimson-minho-issa-cheek-v1')
+  const sample={rgb,clipping:0,change:0,texture:0,reason:null}
+  o.rows=Array.from({length:120},(_,i)=>({t:i/4,left:sample,right:sample}))
+  const reopen=model=>{
+    const s={optical:restoreOptics({...o,model}),elapsed:30,marks:[10]}
+    summarise(s)
+    assert.equal(s.optical.model,model)
+    const curve=s.optical.events[0].right
+    assert.ok(curve.every((v,i)=>Math.abs(v-s.optical.snapshots.opening.left.curve[i])<1e-10))
+    return curve
+  }
+  const guided=reopen(o.model)
+  assert.equal(guided.length,31)
+  assert.ok(guided.every((v,i)=>Math.abs(v-fixture.expected[i])<1e-10))
+  const prior=reopen(skinModel.id)
+  assert.deepEqual(prior,estimate(rgb,skinModel))
+  assert.notDeepEqual(prior,guided)
+  assert.throws(()=>spectrum(rgb,'unknown'))
 })

@@ -55,6 +55,7 @@ export function openLens(api,saved=null,selection=null){
     '<div class="cube-guide"><div class="rainbow"></div><strong>RGB camera</strong><strong>31 bands</strong><strong>Spectral signature</strong></div>'+
     '<div class="row"><button class="primary" id="camera" data-icon="camera">Capture RGB</button><label class="file">Choose a photo<input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden></label></div>'+
     '<small>Processing stays in this tab. The camera preview starts only when you select Capture RGB. No Shen scan is needed.</small>'+
+    '<button id="guided" data-icon="aperture">Guided cheek analysis</button><small>Follow both cheeks over time with Minho + ISSA. The camera starts after consent.</small>'+
     '<button id="trial" data-icon="heart">Combine with Shen Heart Check</button><small>Optional continuous heart rate requires Shen authorisation and may use a scan.</small></div>'+
     '<div id="spectrum" hidden><div class="stack"><div id="preview"><canvas id="image" width="400" height="300" aria-label="Select a region of the face" tabindex="0"></canvas><small id="source"></small><video playsinline muted></video></div>'+
     '<div id="bandViews" hidden aria-label="Select a wavelength"></div>'+
@@ -80,6 +81,7 @@ export function openLens(api,saved=null,selection=null){
   const src=document.createElement('canvas');src.width=W;src.height=H
   const layer=document.createElement('canvas'),surface=layer.getContext('2d')
   const c=src.getContext('2d',{willReadFrequently:true})
+  $('#guided').onclick=()=>api.startGuided()
   $('#trial').onclick=()=>api.startShen()
   function selectBand(i){
     band=i;$('#nm').value=i
