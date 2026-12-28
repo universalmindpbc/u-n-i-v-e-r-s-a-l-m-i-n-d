@@ -86981,7 +86981,7 @@
       ],
       "design": "Genetic correlation and Mendelian-randomization study",
       "finding": "Genetically increased IL-6 signalling was associated with a suicidality symptom measure, while associations with other depressive symptoms were inconsistent. BMI showed distinct symptom associations.",
-      "limitation": "A genetic symptom association does not establish suicide prevention by IL-6 blockade. Lifelong genetic proxies and European-ancestry data limit direct clinical extrapolation.",
+      "limitation": "A genetic symptom association does not establish suicide prevention by IL-6 blockade. Inferences from lifelong genetic differences and European-ancestry data limit direct clinical extrapolation.",
       "verification": {
         "provider": "PubMed-indexed Europe PMC core metadata",
         "checkedAt": "2026-11-28",

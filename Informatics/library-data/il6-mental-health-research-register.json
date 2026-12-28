@@ -3698,7 +3698,7 @@
       "maskingDetail": "not applicable",
       "sample": "Multiple large GWAS; symptom data up to 117907",
       "summary": "Genetically increased IL-6 signalling was associated with a suicidality symptom measure, while associations with other depressive symptoms were inconsistent. BMI showed distinct symptom associations.",
-      "limitation": "A genetic symptom association does not establish suicide prevention by IL-6 blockade. Lifelong genetic proxies and European-ancestry data limit direct clinical extrapolation.",
+      "limitation": "A genetic symptom association does not establish suicide prevention by IL-6 blockade. Inferences from lifelong genetic differences and European-ancestry data limit direct clinical extrapolation.",
       "sourceAccess": "Indexed abstract reviewed; full-text methods not comprehensively assessed",
       "supplied": false,
       "targets": [
