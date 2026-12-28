@@ -40,3 +40,9 @@ Use python3 research/crimson/fit.py PRIVATE/manifest.json PRIVATE/model.json on 
 - [Bluetooth Heart Rate Service](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/HRS_v1.0/out/en/index-en.html)
 
 The roadmap describes intended collaboration. It makes no claim of partnership, assay validation, biological causation or facial detection of gene expression.
+
+## Music at the cursor
+
+Timeline shows the M9 P24 Beta doubling cycle, Gamma clockwise nodes and Epsilon traversal. The filled Beta value applies to the interval starting at the preceding Gamma node. A ring marks that node between visits. The beat picker uses the playback map and disables missing beats. Expanded retains the note contour and a time-based view of the sequence. The independent 64-beat grid never resets the 24-position clock.
+
+The music worker compares eight quarter-second slices in each two-second frame. It reports candidate major and minor triads, sequential or simultaneous texture and the fraction of available pitch estimates outside the triad. A major chord followed by a root a fourth higher is a candidate harmonic arrival. Neither cue measures an emotional state. The overview uses a centred cosine window with radius 15, 8 or 5 seconds for spans of at least 300, 120 or 60 seconds respectively. Each trace is scaled to its visible maximum. Missing frames break the line. Inspect the current frame in Music Atlas for the raw cues, recent chord counts and an equal-tempered ascending root ratio for successive distinct major chords. The example uses a silent exercise independent of listener markers. No benchmark on complex recordings is implied.

@@ -171,3 +171,21 @@ export function melodyAt(s,t){
   const scale=demo?'C major':scaleEstimate(Array.from({length:80},(_,i)=>midi(sample(s,'pitch',t-8+i*.2))))
   return {note:note(n),scale:scale||'Key uncertain',pattern:classify(notes),notes}
 }
+
+// Invert the playback clock for the chosen beat. Pauses and jumps are not elapsed music.
+export function beatTime(s,t,absolute){
+  const current=atlasAt(s,t)
+  if(!current||!Number.isInteger(absolute)||absolute<1)return null
+  if(absolute===current.absolute)return t
+  const track=(isSim(s)?0:s.music.offset||0)+(absolute-1)*60/(isSim(s)?120:s.music.bpm)
+  if(!s.map.length)return track+s.offset<s.musicEnd?track+s.offset:null
+  let best=null
+  for(let i=0;i<s.map.length;i++){
+    const [start,origin,rate]=s.map[i]
+    if(rate<=0||track<origin)continue
+    const time=start+(track-origin)/rate
+    if(time>=Math.min(s.musicEnd,s.map[i+1]?.[0]??Infinity))continue
+    if(atlasAt(s,time)?.absolute===absolute&&(best==null||Math.abs(t-time)<Math.abs(t-best)))best=time
+  }
+  return best
+}

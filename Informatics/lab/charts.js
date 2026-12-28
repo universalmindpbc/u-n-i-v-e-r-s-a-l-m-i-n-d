@@ -1,3 +1,4 @@
+import {phrases,phrasePoint,radiusFor} from './phrasing.js'
 import {midi,note} from './atlas.js'
 import {sample,lanes,isSim,clock,songTime,atlasAt,numeric} from './session.js'
 import {bell,clamp,colour} from './spectra.js'
@@ -32,13 +33,13 @@ function grid(c,w,h,start,span){
   }
   for(let i=1;i<4;i++)line(c,[[0,h*i/4],[w,h*i/4]],i===2?'#ffffff0e':'#ffffff07')
 }
-export function timeline(el,s,key,start,span,pair=false){
+export function timeline(el,s,key,start,span,pair=false,cues=false){
   const [c,w,h]=setup(el)
   if(!w||!h)return
   const col=lanes[key][3],t=x=>start+span*x/w, x=t=>(t-start)*w/span
   if(!pair||!el.previousElementSibling)grid(c,w,h,start,span)
   if(s.source==='ready')return
-  if(!isSim(s)&&!s.data[key]?.length&&!['response','atlas'].includes(key)){
+  if(!isSim(s)&&!cues&&!s.data[key]?.length&&!['response','atlas'].includes(key)){
     text(c,w/2,h/2+4,'No data','#96909c',12);return
   }
   if(['measured','estimated'].includes(key)){
@@ -61,18 +62,52 @@ export function timeline(el,s,key,start,span,pair=false){
       ;[700,550,400].forEach((nm,i)=>text(c,26,20+i*(h-34)/2,nm+' nm'))
     }
   }else if(key==='atlas'){
-    const width=Math.max(1,Math.min(14,w*2/span))
-    let prev=null
-    for(let i=0;i<w;i+=width){
-      const p=atlasAt(s,t(i))
-      if(!p)continue
-      const y=h*.8-(p.beta-1)*h*.078
-      c.fillStyle='#ffc46c88';c.fillRect(i,y,width*.9,h*.86-y)
-      if(prev!==null)line(c,[[i-width,prev],[i,y]],'#ffcc8c',1.2)
-      if(p.gamma)dot(c,i,h*.15,1.4,'#ff9fc6')
-      prev=y
+    // Expanded time view. Horizontal position is always session time.
+    const stepWidth=240*w/(span*(isSim(s)?120:s.music?.bpm))
+    let last=null
+    for(let i=0;i<w;i++){
+      const a=atlasAt(s,t(i))
+      if(!a){last=null;continue}
+      const boundary=a.interval!==last?.interval||a.absolute-last.absolute>4
+      c.fillStyle=a.interval%2?'#ffcd7242':'#ffcd7277'
+      c.fillRect(i,h*.21,1,h*.15)
+      if(boundary&&stepWidth>=23){
+        text(c,i+8,h*.31,'β '+a.beta,'#ffe1ad',11,'left')
+        if(a.gamma!=null){
+          for(const [y,col,label] of [[.55,'#8cdaec','γ '+a.gamma],[.8,'#ffb4cc','ε '+a.epsilonStep]]){
+            dot(c,i,h*y,3,col)
+            if(stepWidth>39)text(c,i+7,h*y+4,label,col,11,'left')
+          }
+        }
+      }else if(a.gamma!=null&&last?.absolute!==a.absolute){
+        dot(c,i,h*.55,Math.min(2,stepWidth/4),'#8cdaec')
+        dot(c,i,h*.8,Math.min(2,stepWidth/4),'#ffb4cc')
+      }
+      last=a
     }
-    if(h>85)text(c,8,13,'Gamma nodes · Beta steps','#ffbbcf',10,'left')
+    if(h>90)text(c,8,15,w<330?'β · γ · ε':'Beta interval   ·   Gamma value   ·   Epsilon step','#d6c0d0',11,'left')
+  }else if(key==='pitch'&&cues){
+    const frames=phrases(s),radius=radiusFor(span)
+    for(const [field,ink] of [['outside','#ff9386'],['arrival','#b4e597']]){
+      const samples=Array.from({length:w},(_,i)=>phrasePoint(frames,songTime(s,t(i)),field,radius))
+      const scale=Math.max(...samples,.001)
+      const baseline=h*.87,gradient=c.createLinearGradient(0,0,0,baseline)
+      gradient.addColorStop(0,ink+'58');gradient.addColorStop(1,ink+'05')
+      let points=[]
+      function flush(){
+        if(!points.length)return
+        line(c,[[points[0][0],baseline],...points,[points.at(-1)[0],baseline]],null,1,gradient)
+        line(c,points,ink,1.5)
+        if(points.length===1)dot(c,...points[0],1.2,ink)
+        points=[]
+      }
+      for(let i=0;i<w;i++){
+        const value=samples[i]
+        if(value==null){flush();continue}
+        points.push([i,baseline-value/scale*h*.74])
+      }
+      flush()
+    }
   }else if(key==='pitch'){
     const bins=Math.max(1,Math.ceil(span/w/.25))
     const dx=w*.25*bins/span
@@ -91,13 +126,13 @@ export function timeline(el,s,key,start,span,pair=false){
       }
     }
   }else if(key==='beats'){
-    const bins=span>100?8:span>40?4:1
+    const bins=span>240?16:span>100?8:span>40?4:1
     let prev=null
     for(let i=0;i<w;i++){
       const val=sample(s,key,t(i))
       if(!Number.isFinite(val))continue
       const n=Math.floor((val-1)/bins)
-      const major=n%(16/bins)===0,top=major?.18:.28
+      const major=n%((bins===16?64:16)/bins)===0,top=major?.18:.28
       c.fillStyle=major?'#e9ba7f':n%2?'#d8c69f96':'#f0dfb3c4'
       if(prev===n||!isSim(s)||w*bins/span<4)c.fillRect(i,h*top,1,h*(1-2*top))
       prev=n

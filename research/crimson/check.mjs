@@ -124,3 +124,42 @@ test('question preview preserves time and gaps and excludes private identifiers 
  assert.doesNotMatch(summary,/private|123.456|group means/)
  assert.doesNotMatch(momentSummary(s,258,['hr'],18,5).summary,/72.000/)
 })
+
+import {beatTime} from '../../Informatics/lab/session.js'
+import {harmonyAt,phrases,phrasePoint} from '../../Informatics/lab/phrasing.js'
+import {paths} from '../../Informatics/lab/atlas.js'
+test('three independent paths match the clock and the beat picker handles a pause, a skipped segment and a rate change',()=>{
+  assert.deepEqual(paths.map(p=>p.values),[[4,8,7,5,1,2],[9,3,3,9,6,6],[9,3,6,9,3,6,9]])
+  const s=sim()
+  s.map=[[30,0,1],[35,5,0],[40,5,2],[45,20,1]]
+  assert.equal(beatTime(s,31,11),40)
+  assert.equal(beatTime(s,31,15),41)
+  assert.equal(beatTime(s,31,33),null)
+  assert.equal(beatTime(s,31,41),45)
+})
+test('two-second chord estimates distinguish an isolated triad, a repeating order and ambiguous input',()=>{
+  const rate=12000,tones=[261.6256,329.63,391.995]
+  const wave=(hz,i)=>.2*Math.sin(2*Math.PI*hz*i/rate)
+  const signal=Float32Array.from({length:8*rate},(_,i)=>{
+    if(i<2*rate)return tones.reduce((a,b)=>a+wave(b,i),0)
+    if(i<4*rate)return wave(tones[Math.floor(i*4/rate)%3],i)
+    if(i<6*rate)return wave(tones[0],i)
+    return 0
+  })
+  assert.deepEqual(analyse(signal,rate).frames.map(f=>[f.chord,f.texture]),[
+    ['C major','together'],['C major','repeated'],[null,null],[null,null]])
+})
+test('descriptors omit uncertain frames and never use frisson markers or interpolate missing chords',()=>{
+  const s=fresh()
+  s.music={frames:['A minor','G major','C major',null,'C major','<invalid>'].map(chord=>({chord,outside:.25}))}
+  const h=harmonyAt(s,34)
+  assert.equal(h.major,2);assert.equal(h.minor,1);assert.equal(h.now.arrival,true)
+  assert.equal(h.pair.steps,5);assert.equal(h.pair.ratio,2**(5/12))
+  assert.equal(harmonyAt(s,36).unknown,1)
+  assert.equal(harmonyAt(s,38).now.arrival,null)
+  assert.equal(harmonyAt(s,40).now,null)
+  assert.equal(phrasePoint(phrases(s),6,'outside',15),null)
+  assert.equal(phrasePoint(phrases(s),6,'arrival'),null)
+  s.marks=[34,35];assert.deepEqual(harmonyAt(s,34),h)
+  assert.doesNotMatch(momentSummary(s,34,['hr'],18,5).summary,/C major|musical hypotheses/i)
+})

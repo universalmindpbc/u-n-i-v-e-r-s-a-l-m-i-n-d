@@ -38,21 +38,22 @@ export function analyse(samples,rate){
     }
     pitch.push(hz)
   }
-  return {bpm,offset,confidence:best,pitch,frames:describe(samples,rate)}
+  return {bpm,offset,confidence:best,pitch,frames:describe(samples,rate,pitch)}
 }
 if(typeof self!=='undefined'&&!self.document)self.onmessage=e=>self.postMessage(analyse(e.data.samples,e.data.rate))
 
 // One descriptive harmony estimate per two-second frame. Ambiguous frames stay empty.
-export function describe(samples,rate){
+export function describe(samples,rate,pitch=[]){
   const notes=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B']
   const bins=Array.from({length:48},(_,i)=>2*Math.cos(2*Math.PI*65.4064*2**(i/12)/rate))
   const frames=[]
   const size=Math.floor(rate*.25),window=Array.from({length:size},(_,i)=>.5-.5*Math.cos(i*2*Math.PI/size))
   for(let t=0;t+2*rate<=samples.length;t+=2*rate){
-    const chroma=new Float64Array(12)
+    const chroma=new Float64Array(12),slices=[]
     let power=0
     for(let i=t;i<t+rate*2;i+=4)power+=samples[i]**2
-    for(const offset of [0,.5,1,1.5]){
+    for(let offset=0;offset<2;offset+=.25){
+      const slice=new Float64Array(12);slices.push(slice)
       const pos=t+Math.floor(rate*offset)
       for(let k=0;k<bins.length;k++){
         const a=bins[k]
@@ -61,18 +62,45 @@ export function describe(samples,rate){
           const v=samples[pos+i]*window[i]+a*s1-s2
           s2=s1;s1=v
         }
-        chroma[k%12]+=Math.sqrt(Math.max(0,s1*s1+s2*s2-a*s1*s2))
+        slice[k%12]+=Math.sqrt(Math.max(0,s1*s1+s2*s2-a*s1*s2))
       }
     }
+    for(const slice of slices)for(let i=0;i<12;i++)chroma[i]+=slice[i]
     const total=chroma.reduce((x,y)=>x+y,0)
-    let best=0,chord=null
+    let best=0,second=0,chord=null,tones=[]
     for(let i=0;i<12;i++)for(let third of [3,4]){
       const score=(chroma[i]+chroma[(i+third)%12]+chroma[(i+7)%12])/(total||1)
-      if(score>best&&score>.51&&total>1){
-        best=score;chord=notes[i]+(third===3?' minor':' major')
-      }
+      if(score<=best){second=Math.max(second,score);continue}
+      second=best
+      tones=[i,(i+third)%12,(i+7)%12]
+      best=score;chord=notes[i]+(third===3?' minor':' major')
     }
-    frames.push({sec:t/rate,chord,level:10*Math.log10(Math.max(1e-9,power*2/rate))})
+    // Require a complete triad, separation from the runner-up and adequate energy.
+    if(total<2||best<.55||best-second<.06||tones.some(k=>chroma[k]<total*.10))chord=null
+    let texture=null,outside=null
+    if(chord){
+      // Eight independent quarter-second slices distinguish coexistence from order.
+      let blocks=0
+      const order=[]
+      for(const slice of slices){
+        const sum=slice.reduce((a,b)=>a+b,0)
+        if(sum<total*.025)continue
+        const levels=tones.map(i=>slice[i]/sum)
+        if(levels.every(x=>x>.12))blocks++
+        const max=Math.max(...levels),top=levels.indexOf(max)
+        if(max>.48&&levels.filter(x=>x>.19).length===1&&order.at(-1)!==top)order.push(top)
+      }
+      if(blocks>=3)texture='together'
+      else if(!blocks&&new Set(order).size===3){
+        texture='successive'
+        if(order.some((_,i)=>i>=5&&new Set(order.slice(i-2,i+1)).size===3&&
+          [0,1,2].every(j=>order[i-j]===order[i-j-3])))texture='repeated'
+      }
+      const start=t/rate*5
+      const notesInFrame=pitch.slice(start,start+10).filter(hz=>hz>0).map(hz=>Math.round(69+12*Math.log2(hz/440))%12)
+      if(notesInFrame.length>=4)outside=notesInFrame.filter(n=>!tones.includes(n)).length/notesInFrame.length
+    }
+    frames.push({sec:t/rate,chord,texture,outside,level:10*Math.log10(Math.max(1e-9,power*2/rate))})
   }
   return frames
 }

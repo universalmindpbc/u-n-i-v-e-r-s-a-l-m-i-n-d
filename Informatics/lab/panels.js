@@ -1,7 +1,8 @@
+import {harmonyAt,radiusFor} from './phrasing.js'
 import {momentSummary,questionBox} from './questions.js'
-import {alpha,beta,gamma,epsilon,position,note} from './atlas.js'
+import {alpha,atlasPaths,position,note} from './atlas.js'
 import {icon} from './icons.js'
-import {ids,lanes,sim,isSim,clock,group,windowStats,sample,numeric,songTime,atlasAt,melodyAt,readSession,addRows,fresh} from './session.js'
+import {ids,lanes,sim,isSim,clock,group,windowStats,sample,numeric,songTime,beatTime,atlasAt,melodyAt,readSession,addRows,fresh} from './session.js'
 import {bands,difference,clamp} from './spectra.js'
 import {signature,fmt,timeline} from './charts.js'
 export function save(filename,text,type='application/json'){
@@ -58,11 +59,31 @@ export function panels(api){
     show('Visible channels','Timeline','<small>HR and HRV share the compact cardiac row. Expanded shows the raw ECG on its own.</small><div class="stack">'+options.map(k=>'<label><input type="checkbox" value="'+k+'" '+(z.visible.includes(k)?'checked':'')+'>'+label(k)+' <small>'+source(k)+'</small></label>').join('')+'</div><button class="primary" id="apply">Apply</button>')
     $('#apply').onclick=()=>{const selected=all('#content input:checked').map(el=>el.value);if(selected.length){z.visible=selected;close();render()}}
   }
-  function musicPanel(absolute=null){
+  function harmonyPanel(s,target){
+    const h=harmonyAt(s,target)
+    if(!h)return ''
+    const {now,major,minor,unknown,pair,frames,first,texture}=h
+    const radius=radiusFor(z.span)
+    const share=major+minor?Math.round(100*major/(major+minor))+'% major':'No classified chords'
+    const chords=frames.map((f,i)=>'<span class="'+(!f?'':f.major?'major':'minor')+'" title="Track '+clock(first+i*2)+' · '+(f?.chord||'Uncertain')+'">'+(f?f.chord.split(' ')[0]+(f.major?'':'m'):'—')+'</span>').join('')
+    return '<div class="box" id="harmony"><div class="split"><h3>'+(now?.chord||'Chord uncertain')+' · '+texture+'</h3><small>Track '+clock(first)+' – '+clock(first+2*frames.length)+'</small></div>'+
+      '<div class="harmony-frames" aria-label="Two seconds per chord estimate">'+chords+'</div>'+
+      '<small>'+share+' · '+major+' major, '+minor+' minor, '+unknown+' uncertain · 2 s per frame</small>'+
+      (pair?'<small>'+pair.from+' to '+pair.to+' · '+pair.steps+' semitones up · root frequency ratio '+fmt(pair.ratio,3)+' to 1</small>':'')+
+      '<div class="cue-line"><strong class="anticipate">Melodic anticipation</strong><small>'+(now?.outside==null?'Insufficient pitch evidence':Math.round(now.outside*100)+'% of pitches outside the triad')+'</small></div>'+
+      '<div class="cue-line"><strong class="resolve">Harmonic resolve</strong><small>'+(now?.arrival==null?'Insufficient chord evidence':now.arrival?h.prior.chord+' to '+now.chord+' · candidate':'No matching change')+'</small></div>'+
+      '<details><summary>What the two curves test</summary>'+
+      '<p>These musical cues are hypotheses. Compare them with the independent frisson markers. A curve alone cannot tell us what a listener felt.</p>'+
+      '<p>Coral tracks the share of pitch estimates outside the current triad. Green marks a change from a major chord to a chord rooted a fourth above it. A change of key or a passing note can give the same cues.</p>'+
+      '<p>Each colour is scaled to its own visible peak. '+(radius?'The overview averages nearby frames within '+radius+' seconds on either side. Zoom below one minute to inspect individual frames.':'The line joins neighbouring frame centres.')+' The numbers here refer to the selected two-second frame. The major share excludes uncertain frames. Root ratios use equal temperament within one octave.</p>'+
+      '<p>For local recordings we compare quarter-second slices. Three strong chord tones together suggest a block chord. Successive tones suggest an arpeggio. A repeating three-tone order adds evidence of repetition. Overtones and dense mixes can mislead this estimate.</p>'+
+      (isSim(s)?'<p>This example uses a silent scale exercise and illustrative harmony.</p>':'')+'</details></div>'
+  }
+  function musicPanel(absolute=null,focus=null){
     const {s,t}=z
     const current=atlasAt(s,t),a=absolute?position(absolute):current
     const sim=isSim(s),bpm=sim?120:s.music?.bpm
-    const target=a&&current?t+(a.absolute-current.absolute)*60/bpm:t
+    const target=a&&current?beatTime(s,t,a.absolute):t
     const melody=melodyAt(s,target),time=songTime(s,target)
     const notes=melody.notes.filter((v,i,arr)=>v!==null&&v!==arr[i-1])
     const strip=(title,values,selected)=>'<div class="atlas-strip"><b>'+title+'</b>'+values.map((v,i)=>'<span class="'+(i===selected?'on':'')+'">'+v+'</span>').join('')+'</div>'
@@ -70,23 +91,25 @@ export function panels(api){
     const melodyPlot='<div class="melody">'+notes.slice(0,10).map(n=>'<span><b style="bottom:'+(8+63*(n-low)/Math.max(1,high-low))+'%">'+note(n)+'</b></span>').join('')+'</div>'
     const sequence=a?'<div class="split"><h3>Grid '+a.block+' · beat '+a.beat+' of 64 · bar '+a.bar+' of 16</h3><span class="tag">'+fmt(bpm,1)+' BPM · 4/4</span></div>'+
       '<div class="grid64">'+Array.from({length:64},(_,i)=>{
-        const beat=position((a.block-1)*64+i+1),tt=t+(beat.absolute-current.absolute)*60/bpm
-        return '<button data-abs="'+beat.absolute+'" '+(songTime(s,tt)===null?'disabled':'')+' aria-pressed="'+(beat.beat===a.beat)+'" aria-label="Beat '+beat.beat+', Beta '+beat.beta+'">'+beat.beat+'<small>'+beat.beta+'</small></button>'
+        const beat=position((a.block-1)*64+i+1),tt=beatTime(s,t,beat.absolute)
+        return '<button data-abs="'+beat.absolute+'" '+(tt===null?'disabled':'')+' aria-pressed="'+(beat.beat===a.beat)+'" aria-label="Beat '+beat.beat+', Beta '+beat.beta+'">'+beat.beat+'<small>'+beat.beta+'</small></button>'
       }).join('')+'</div><small>Beat number above, Beta value in gold. Select a beat to compare its place in the music and the Fibonacci sequence.</small>'+
       '<div class="box"><h3>Fibonacci M9 P24 · position '+a.clock+'</h3>'+
-      strip('Alpha',alpha,a.clock%24)+strip('Beta',beta,a.interval)+strip('Gamma',gamma.map(n=>alpha[n%24]),a.gamma===null?-1:a.interval)+strip('Epsilon',epsilon.map(n=>alpha[n%24]),a.epsilonStep?a.epsilonStep-1:-1)+
+      '<div class="paths">'+atlasPaths(a)+'</div><small>'+(a.gamma===null?'Outlined nodes mark the start of this interval at position '+a.from+'. The next node is '+a.to+'.':'Gamma value '+a.gamma+' at position '+a.clock+' · Epsilon step '+a.epsilonStep+'.')+'</small>'+
+      strip('Alpha',alpha,a.clock%24)+
       '<small>Beta '+a.beta+' spans Gamma positions '+a.from+' to '+a.to+'. The three inner Alpha values are '+alpha.slice(a.interval*4+1,a.interval*4+4).join(' + ')+'. Their sum modulo 9 gives '+a.beta+'.</small></div>':
       '<p>No timed beat reference here. Select a point in the track to locate a beat.</p>'
+    const harmony=harmonyPanel(s,target)
     show('Music Atlas',(sim?'Example data':'Local estimate')+(time===null?'':' · Track '+clock(time,true)),
       '<div class="split"><h3>Melody · '+melody.note+' · '+melody.scale+'</h3><span class="tag">'+melody.pattern+'</span></div>'+
-      (notes.length?melodyPlot:'')+sequence+
-      '<details><summary>How the alignment works</summary><p>One beat advances one Alpha position, starting at 1 and continuing through each 64-beat boundary. Gamma marks every fourth position. Epsilon visits the Gamma points in the order 24, 8, 20, 12, 4, 16, 24. Beta doubles modulo 9 through 1, 2, 4, 8, 7, 5. Starting at 4 gives the rotation above.</p><p>The Music Atlas compares doubled phrases of 4, 8, 16, 32, 64 and 128 bars. This experimental overlay uses beats. The proposed biological relationship remains a hypothesis.</p><p>Pitch is the height of a sound. Melody follows changes of note. A scale describes the note collection. An arpeggio plays chord tones in sequence. The sample is a silent C major exercise. Local audio estimates can confuse simultaneous notes, key and tempo.</p></details>'+
+      (focus==='atlas'?sequence+harmony:harmony+sequence)+(notes.length?melodyPlot:'')+
+      '<details><summary>How the alignment works</summary><p>One beat advances one Alpha position, starting at 1 and continuing through each 64-beat boundary. Gamma marks every fourth position. Epsilon visits the Gamma points in the order 24, 8, 20, 12, 4, 16, 24. Beta doubles modulo 9 through 1, 2, 4, 8, 7, 5. Starting at 4 gives the rotation above. A filled node marks the current step. A ring marks the last Gamma position between nodes.</p><p>The Music Atlas compares doubled phrases of 4, 8, 16, 32, 64 and 128 bars. This experimental overlay uses beats. The proposed biological relationship remains a hypothesis.</p><p>Pitch is the height of a sound. Melody follows changes of note. A scale describes the note collection. An arpeggio plays chord tones in sequence. The sample is a silent C major exercise. Local audio estimates can confuse simultaneous notes, key and tempo.</p></details>'+
       '<button id="selectBeat" class="primary">Inspect this moment</button>',true)
-    for(const btn of all('[data-abs]'))btn.onclick=()=>{const scroll=$('#modal').scrollTop;musicPanel(+btn.dataset.abs);$('#modal').scrollTop=scroll}
+    for(const btn of all('[data-abs]'))btn.onclick=()=>{const scroll=$('#modal').scrollTop;musicPanel(+btn.dataset.abs,focus);$('#modal').scrollTop=scroll}
     $('#selectBeat').onclick=()=>{close();seek(target);inspect()}
   }
   function channel(k){
-    if(['pitch','atlas','beats'].includes(k)){musicPanel();return}
+    if(['pitch','atlas','beats'].includes(k)){musicPanel(null,k);return}
     const spectral=['measured','estimated'].includes(k)
     const companion=z.view==='stack'?({hr:'hrv',bp:'dbp',value:'safety'})[k]:null
     show(label(k),(isSim(z.s)?'Example · ':'')+source(k),
@@ -131,7 +154,7 @@ export function panels(api){
       z.radius=clamp(+$('#radius').value,1,120)
       const rows=z.visible.filter(k=>!['atlas','beats','pitch'].includes(k)).map(k=>[k,numeric(s,k,t,z.band),windowStats(s,k,t,z.radius,z.band)])
       $('#readings').innerHTML=rows.map(([k,v,st])=>'<tr style="color:'+(k===focus?lanes[k][3]:'inherit')+'"><td>'+label(k)+' <small>'+unit(k)+'</small></td><td>'+fmt(v,3)+'</td><td>'+fmt(st.mean,3)+'</td><td>'+st.valid+'/41</td>'+(z.pin?'<td>'+fmt(z.pin.values[k],3)+'</td>':'')+'</tr>').join('')
-      result={schema:'crimson/moment-v1',session:s.id,source:s.source,sessionSec:t,trackSec:song,nearestMark:tap,radiusSec:z.radius,bandNm:bands[z.band],atlas,melody,readings:rows.map(([k,v,stats])=>({channel:k,unit:lanes[k][2],value:v,stats})),pin:z.pin}
+      result={schema:'crimson/moment-v1',session:s.id,source:s.source,sessionSec:t,trackSec:song,nearestMark:tap,radiusSec:z.radius,bandNm:bands[z.band],atlas,melody,harmony:harmonyAt(s,t),readings:rows.map(([k,v,stats])=>({channel:k,unit:lanes[k][2],value:v,stats})),pin:z.pin}
     }
     run();$('#radius').onchange=run
     $('#pin').onclick=()=>{

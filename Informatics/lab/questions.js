@@ -1,3 +1,4 @@
+import {harmonyAt} from './phrasing.js'
 import {isSim,clock,group,sample,numeric,songTime,atlasAt,melodyAt,lanes} from './session.js'
 import {bands} from './spectra.js'
 import {fmt} from './charts.js'
@@ -10,8 +11,13 @@ export function momentSummary(s,t,visible,band,radius,focus){
   const stamp='Session '+clock(t,true)+(track===null?'':' · Track '+clock(track,true))
   const lines=[stamp+(focus?' · '+name(focus):''),example?'Generated example, no human observations.':s.source==='import'?'Local session with imported readings.':'Local recording.']
   const atlas=atlasAt(s,t),melody=melodyAt(s,t)
-  if(atlas)lines.push('Beat '+atlas.beat+' of 64, Beta '+atlas.beta+' (M9 P24).')
-  if(melody.note!=='—')lines.push('Melody '+melody.note+' · '+melody.scale+' · '+melody.pattern)
+  if(atlas&&visible.some(k=>['beats','atlas'].includes(k)))lines.push('Beat '+atlas.beat+' of 64, M9 P24 position '+atlas.clock+', Beta '+atlas.beta+(atlas.gamma==null?', between nodes.':', Gamma '+atlas.gamma+', Epsilon step '+atlas.epsilonStep+'.'))
+  if(visible.includes('pitch')&&melody.note!=='—')lines.push('Melody '+melody.note+' · '+melody.scale+' · '+melody.pattern)
+  const h=visible.includes('pitch')&&harmonyAt(s,t)
+  if(h?.now)lines.push('Musical hypotheses only. '+h.now.chord+' · '+h.texture+
+    (h.now.outside==null?'':' · pitches outside triad '+Math.round(h.now.outside*100)+'%')+
+    (h.now.arrival?' · possible harmonic resolve':'')+
+    '. Recent 2 s frames '+h.major+' major, '+h.minor+' minor, '+h.unknown+' uncertain.')
   const marks=s.marks.filter(x=>Math.abs(x-t)<=radius).map(x=>clock(x,true))
   if(marks.length)lines.push('Frisson markers within ±'+radius+' s at '+marks.slice(0,5).join(', ')+'.')
   for(const k of visible){

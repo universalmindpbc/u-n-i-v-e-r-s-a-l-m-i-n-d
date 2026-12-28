@@ -47,3 +47,21 @@ export function demoNote(time){
   const degrees=block===0?[0,4,7,12,7,4,0,4]:block===1?[0,2,4,5,7,9,11,12]:[12,11,9,7,5,4,2,0]
   return 60+degrees[Math.floor(time*2)%8]
 }
+
+// Each row has its own traversal. Equal values can belong to different clock positions.
+export const paths=[
+  {name:'Beta',description:'Doubling',positions:gamma,values:beta},
+  {name:'Gamma',description:'Clockwise',positions:gamma,values:gamma.map(n=>alpha[n%24])},
+  {name:'Epsilon',description:'Return path',positions:epsilon,values:epsilon.map(n=>alpha[n%24])}
+]
+export function atlasPaths(a){
+  return paths.map(({name,description,positions,values},row)=>{
+    const active=a?positions.indexOf(a.from):-1
+    const nodes=values.map((v,i)=>{
+      const state=i!==active?'':row&&a.gamma==null?'from':'on'
+      const title=name+' '+v+' · '+(row?'position '+positions[i]:'positions '+positions[i]+' to '+gamma[(i+1)%6])
+      return '<span class="'+state+'" title="'+title+'">'+v+'</span>'
+    })
+    return '<span class="path"><b>'+name+'<small>'+description+'</small></b><span class="nodes">'+nodes.join('')+'</span></span>'
+  }).join('')
+}

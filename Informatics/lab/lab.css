@@ -450,3 +450,48 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  #lens span,#new span{white-space:normal}
  .ready #home{grid-column:auto}
 }
+
+/* The compact path display follows the cursor. Expanded keeps the time axis. */
+.paths{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;width:100%;height:100%;margin:0;gap:2px}
+#phasePaths{position:absolute;inset:0;z-index:3;border:none;border-radius:0;background:#14131a;padding:2px 12px;text-align:left}
+#phasePaths:hover{background:#1c1922}
+#phasePaths:focus-visible{outline-offset:-2px}
+.path{--path:#ffcf88;display:flex;align-items:center;gap:5px;min-width:0;font-size:11px;color:var(--path)}
+.path:nth-child(2){--path:#91d5e9}
+.path:nth-child(3){--path:#f8aac6}
+.path b{display:flex;gap:8px;align-items:center;width:128px;font-weight:600}
+.path b small{color:#b5acbc;font-size:10px;font-weight:400}
+.nodes{display:flex;align-items:center;justify-content:space-between;flex:1;min-width:0;position:relative;isolation:isolate}
+.nodes:before{content:"";position:absolute;left:5px;right:5px;border-top:1px solid currentColor;opacity:.24;z-index:-1}
+.nodes span{display:grid;place-content:center;font:500 11px/1 var(--mono);height:14px;width:23px;border-radius:10px;background:#191821}
+.nodes .on{background:var(--path);color:#131119;font-weight:700;box-shadow:0 0 10px color-mix(in srgb,var(--path) 25%,transparent)}
+.nodes .from{box-shadow:inset 0 0 0 1px var(--path)}
+.anticipate{color:#ff9386}.resolve{color:#b4e597}
+.label .anticipate,.label .resolve{font-size:12px;line-height:1.22}
+.label .resolve+small{margin:0;font-size:10px}
+.box .paths{gap:7px;height:auto}
+.box .nodes span{height:20px}
+@media(max-width:1000px){
+ .path b small{display:none}
+ .path b{width:53px}
+}
+@media(max-width:760px){
+ #phasePaths{padding-inline:4px}
+ .path{gap:2px;font-size:10px}
+ .path b{width:39px}
+ .nodes span{width:16px;height:13px;font-size:10px}
+ .label .anticipate,.label .resolve{font-size:11px}
+}
+@media(max-height:680px) and (min-width:761px){
+ #phasePaths{gap:0;padding-block:0}
+}
+#content .path b{color:var(--path)}
+#content .path b small{font-size:10px}
+.harmony-frames{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}
+.harmony-frames span{font:12px var(--mono);padding:6px 0;text-align:center;border-radius:5px;background:#ffffff05;color:#a798ac}
+.harmony-frames .major{background:#e5bc7120;color:#ffd38b}
+.harmony-frames .minor{background:#91bcec20;color:#b8dfff}
+.harmony-frames span:last-child{box-shadow:inset 0 0 0 1px currentColor}
+.cue-line{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+.cue-line strong{font-weight:550}
+@media(max-width:640px){.harmony-frames span{font-size:10px}#content .path b{width:45px}}

@@ -1,4 +1,5 @@
-import {note,midi} from './atlas.js'
+import {hasCues,harmonyAt} from './phrasing.js'
+import {note,midi,atlasPaths} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
 import {sim,isSim,fresh,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
 import {clamp} from './spectra.js'
@@ -77,6 +78,7 @@ function load(s,t=250){
   state.optics='both'
   state.visible=isSim(s)?ids.slice():[...new Set([...Object.keys(s.data),'response'])]
   if(!isSim(s)&&s.music?.bpm)state.visible.push('atlas')
+  if(!state.visible.includes('pitch')&&hasCues(s))state.visible.push('pitch')
   close();render()
 }
 function render(){
@@ -111,7 +113,8 @@ function render(){
     const cap=pair?names[k][0]:label(k)
     const sub=pair?names[k][1]:source(k)
     const duet=pair&&k!=='bp'&&!hsi
-    const caption=duet?'<strong style="color:'+lanes[k][3]+'">'+cap+'</strong><strong style="color:'+lanes[j][3]+'">'+sub+'</strong>':'<strong>'+cap+'</strong><small>'+sub+'</small>'
+    const cues=k==='pitch'&&compact&&!ready&&hasCues(s)
+    const caption=cues?'<strong class="anticipate">Anticipation</strong><strong class="resolve">Resolve</strong><small>Hypotheses</small>':duet?'<strong style="color:'+lanes[k][3]+'">'+cap+'</strong><strong style="color:'+lanes[j][3]+'">'+sub+'</strong>':'<strong>'+cap+'</strong><small>'+sub+'</small>'
     const select=hsi&&!ready?'<div class="optical" aria-label="Spectral channels">'+['lab','rgb','both'].map((m,i)=>'<button aria-pressed="'+(zMode(m))+'" data-optics="'+m+'">'+['Lab','RGB','Both'][i]+'</button>').join('')+'</div>':''
     return '<div class="lane '+(pair?'pair ':'')+(hsi?'spectral':'')+'" style="--tint:'+lanes[k][3]+'" data-lane="'+k+'">'+
       '<div class="lane-name"><button class="label" title="Explore '+cap+'">'+icon(lanes[k][4])+'<div>'+(hsi?'<strong>'+cap+'</strong>':caption)+(pair&&k==='value'?'<small>Inference</small>':'')+'</div></button>'+select+'</div>'+
@@ -123,10 +126,24 @@ function render(){
     const k=el.dataset.lane
     el.querySelector('.label').onclick=()=>p.channel(k)
     el.querySelector('.read').onclick=()=>p.inspect(k)
+    if(k==='atlas'&&compact&&!ready){
+      const phases=document.createElement('button')
+      phases.id='phasePaths'
+      phases.className='paths'
+      phases.title='Explore all three sequences at the selected beat'
+      phases.onclick=()=>p.channel(k)
+      el.querySelector('.graph').replaceChildren(phases)
+      return
+    }
+    if(k==='pitch'&&el.querySelector('.anticipate')){
+      const canvas=el.querySelector('canvas')
+      canvas.dataset.cues='true'
+      canvas.setAttribute('aria-label','Melodic anticipation and harmonic resolve hypotheses')
+    }
     if(ready){
       const setup=document.createElement('button')
       setup.className='source-action'
-      setup.textContent=({eeg:'Muse S Athena',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Choose music',atlas:'Choose music'})[k]||'Import signal'
+      setup.textContent=({eeg:'Muse S Athena',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Anticipation & resolve',atlas:'Beta · Gamma · Epsilon'})[k]||'Import signal'
       setup.onclick=()=>['estimated','measured'].includes(k)?openLens(api):['hr','response','beats','pitch','atlas'].includes(k)?experiment(api):api.importSignal(k)
       el.querySelector('.graph').append(setup)
     }else for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)
@@ -152,7 +169,7 @@ function draw(){
       label.textContent=clock(x,span<5)
       ticks.append(label)
     }
-    all('.graph canvas').forEach(el=>timeline(el,s,el.dataset.key,start,span,el.parentElement.children.length===2))
+    all('.graph canvas').forEach(el=>timeline(el,s,el.dataset.key,start,span,el.parentElement.children.length===2,el.dataset.cues==='true'))
   }
   $('#range').textContent=span>=60?span/60+' min':span+' s'
   $('#out').disabled=span===600||state.live||s.source==='ready'
@@ -182,20 +199,25 @@ function update(){
   $('.tapline').hidden=tap==null
   $('.tapline').style.left=((tap-start)/span*100)+'%'
   all('#ticks span').forEach(el=>el.hidden=Math.abs(parseFloat(el.style.left)-x)*$('#ticks').clientWidth/100<57)
-  const atlas=atlasAt(s,t)
+  const atlas=atlasAt(s,t),paths=$('#phasePaths')
+  if(paths&&paths.dataset.clock!==String(atlas?.clock??0)){
+    paths.dataset.clock=atlas?.clock??0
+    paths.innerHTML=atlasPaths(atlas)
+    paths.setAttribute('aria-label',atlas?'Explore beat '+atlas.beat+', Beta '+atlas.beta+', Gamma position '+atlas.from+', Epsilon step '+(atlas.epsilonStep??'between nodes'):'Explore Music Atlas')
+  }
   all('[data-value]').forEach(el=>{
     const k=el.dataset.value
     el.querySelector('b').textContent=val(k)
     const pair=el.closest('.pair')
     const short={measured:'Lab',estimated:'RGB',value:'Value',safety:'Safety',bp:'SYS',dbp:'DIA'}
-    el.querySelector('small').textContent=k==='beats'?(atlas?'Bar '+atlas.bar+' / 16':'Beat'):k==='atlas'?(atlas?'α '+atlas.alpha+' · γ '+(atlas.gamma??'—'):'M9 P24'):pair&&short[k]?short[k]:unit(k)
+    el.querySelector('small').textContent=k==='beats'?(atlas?'Bar '+atlas.bar+' / 16':'Beat'):k==='atlas'?(atlas?'Pos '+atlas.clock+' / 24':'M9 P24'):pair&&short[k]?short[k]:unit(k)
   })
   const melody=$('[data-lane="pitch"] .label small')
-  if(melody)melody.textContent=s.source==='ready'?'Notes · scale':melodyAt(s,t).pattern.replace('Mixed arpeggio candidate','Arpeggio').replace(' candidate','?')
+  if(melody&&!$('.anticipate'))melody.textContent=s.source==='ready'?'Notes · scale':melodyAt(s,t).pattern.replace('Mixed arpeggio candidate','Arpeggio').replace(' candidate','?')
   const beat=$('[data-lane="beats"] .label small')
   if(beat)beat.textContent=atlas?'64 beats · grid '+atlas.block:'Music Atlas'
   const seq=$('[data-lane="atlas"] .label small')
-  if(seq)seq.textContent='M9 P24 · α β γ ε'
+  if(seq)seq.textContent=paths?'M9 P24 · cursor':'M9 P24 · α β γ ε'
   const bp=$('[data-lane="bp"].pair .label small')
   if(bp)bp.textContent='SYS / DIA · mmHg'
 }
@@ -233,6 +255,11 @@ function bindGraph(canvas,k){
       const tip=document.createElement('em')
       tip.textContent=clock(time,true)+'   '+Array.from(canvas.parentElement.children).filter(el=>el.clientHeight).map(el=>{
         const a=el.dataset.key
+        if(el.dataset.cues){
+          const h=harmonyAt(state.s,time)
+          if(!h?.now)return 'Chord uncertain'
+          return h.now.chord+(h.now.arrival?' · Resolve candidate':'')+(h.now.outside!=null?' · '+Math.round(100*h.now.outside)+'% outside triad':'')
+        }
         return val(a,time)+(['pitch','beats','atlas'].includes(a)?'':' '+unit(a))
       }).join('   ·   ')
       tip.style.top=(e.clientY-$('#cross').getBoundingClientRect().top-42)+'px'
