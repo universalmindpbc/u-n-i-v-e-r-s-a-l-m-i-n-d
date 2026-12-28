@@ -1,6 +1,6 @@
 import {note,midi} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
-import {sim,isSim,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
+import {sim,isSim,fresh,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
 import {clamp} from './spectra.js'
 import {timeline,overview,flight,step,fmt} from './charts.js'
 import {panels} from './panels.js'
@@ -9,7 +9,7 @@ import {experiment} from './experiment.js'
 
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
 const modal=$('#modal'), display=$('#display')
-const state={optics:'both',s:sim(),t:250,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
+const state={optics:'both',s:{...fresh(),source:'ready',id:'New session',musicEnd:30},t:0,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
 const ranges=[600,300,120,60,30,10,5,2]
 let timer,stopModal,lastFrame=0,animation=0,playStart=0,playTime=0
 const status=msg=>{
@@ -42,7 +42,7 @@ modal.addEventListener('click',e=>{
 $('#close').onclick=close
 function unit(k){
   if(k==='response'&&!isSim(state.s))return 'tap'
-  if(k==='pitch')return melodyAt(state.s,state.t).scale
+  if(k==='pitch')return state.s.source==='ready'?'Scale':melodyAt(state.s,state.t).scale
   if(k==='atlas')return 'Beta'
   if(k==='beats')return 'of 64'
   if(['measured','estimated'].includes(k))return (400+10*state.band)+' nm'
@@ -61,13 +61,15 @@ function label(k){
   return lanes[k][0]
 }
 function source(k){
-  if(isSim(state.s))return lanes[k][1]
+  if(isSim(state.s)||state.s.source==='ready')return lanes[k][1]
   if(k==='response')return 'Frisson markers'
   if(state.s.source==='import')return 'Local import'
   return state.s.data[k]?.length?lanes[k][1]:'No source'
 }
 const api={$,all,state,show,close,status,render,draw,update,seek,load,mark,unit,val,label,source,zoom,pause}
 api.startShen=()=>experiment(api,true)
+api.openCube=()=>openLens(api,state.s.cube)
+api.importSignal=k=>{p.library();$('#key').value=k;$('#key').closest('details').open=true;$('#key').focus()}
 const p=panels(api)
 function load(s,t=250){
   pause();if(isSim(state.s)!==isSim(s))state.pin=null;state.s=s;state.t=t;state.span=600;state.start=0
@@ -80,19 +82,25 @@ function load(s,t=250){
 function render(){
   const {s,view,visible}=state
   display.dataset.view=view
-  $('#mode').textContent=isSim(s)?'Simulation':state.live?'Recording':s.source==='import'?'Imported':'Local only'
+  const ready=s.source==='ready'
+  document.body.classList.toggle('ready',ready)
+  $('#mode').textContent=ready?'Ready':isSim(s)?'Example':state.live?'Recording':s.source==='import'?'Imported':'Local only'
   $('#who').textContent=s.id
   $('#group').hidden=!isSim(s)
-  $('#ask').hidden=!isSim(s)
+  $('#example').hidden=isSim(s)
+  $('#cubeEntry').hidden=!s.cube
+  $('#ask').hidden=ready
+  for(const id of ['mark','marks','export'])$('#'+id).hidden=ready
+  for(const id of ['play','back','next','inspect','clock','range'])$('#'+id).disabled=ready
   $('#flight').hidden=view!=='deck'
   $('#marks span').textContent=s.marks.length+' marker'+(s.marks.length===1?'':'s')
-  $('#caption').textContent=isSim(s)?'Simulated signals · 100 listeners':'Private to this tab'
+  $('#caption').textContent=ready?'Select a source to start, or explore an example.':isSim(s)?'Example data · 100 generated listeners':'Local session'
   all('[data-view][aria-pressed]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
   const compact=view==='stack'
   const paired={hr:'hrv',bp:'dbp',value:'safety',measured:'estimated'}
   const groups=[]
   for(const k of [...new Set([...ids,...visible])].filter(k=>visible.includes(k))){
-    if(compact&&k==='ecg'&&visible.includes('hr')&&visible.includes('hrv')&&isSim(s))continue
+    if(compact&&k==='ecg'&&visible.includes('hr')&&visible.includes('hrv')&&(isSim(s)||ready))continue
     if(groups.some(g=>g.includes(k)))continue
     groups.push(compact&&visible.includes(paired[k])?[k,paired[k]]:[k])
   }
@@ -104,9 +112,9 @@ function render(){
     const sub=pair?names[k][1]:source(k)
     const duet=pair&&k!=='bp'&&!hsi
     const caption=duet?'<strong style="color:'+lanes[k][3]+'">'+cap+'</strong><strong style="color:'+lanes[j][3]+'">'+sub+'</strong>':'<strong>'+cap+'</strong><small>'+sub+'</small>'
-    const select=hsi?'<div class="optical" aria-label="Spectral channels">'+['lab','rgb','both'].map((m,i)=>'<button aria-pressed="'+(zMode(m))+'" data-optics="'+m+'">'+['Lab','RGB','Both'][i]+'</button>').join('')+'</div>':''
+    const select=hsi&&!ready?'<div class="optical" aria-label="Spectral channels">'+['lab','rgb','both'].map((m,i)=>'<button aria-pressed="'+(zMode(m))+'" data-optics="'+m+'">'+['Lab','RGB','Both'][i]+'</button>').join('')+'</div>':''
     return '<div class="lane '+(pair?'pair ':'')+(hsi?'spectral':'')+'" style="--tint:'+lanes[k][3]+'" data-lane="'+k+'">'+
-      '<div class="lane-name"><button class="label" title="Explore '+cap+'">'+icon(lanes[k][4])+'<div>'+(hsi?'<strong>'+cap+'</strong>':caption)+(pair&&k==='value'?'<small>Score proxies</small>':'')+'</div></button>'+select+'</div>'+
+      '<div class="lane-name"><button class="label" title="Explore '+cap+'">'+icon(lanes[k][4])+'<div>'+(hsi?'<strong>'+cap+'</strong>':caption)+(pair&&k==='value'?'<small>Inference</small>':'')+'</div></button>'+select+'</div>'+
       '<div class="graph">'+keys.map(a=>'<canvas data-key="'+a+'" aria-label="'+label(a)+' signal"></canvas>').join('')+'</div>'+
       '<button class="read" aria-label="Inspect '+cap+'">'+keys.map(a=>'<span data-value="'+a+'" style="--tint:'+lanes[a][3]+'"><b></b><small></small></span>').join('')+'</button></div>'
   }).join('')
@@ -115,9 +123,15 @@ function render(){
     const k=el.dataset.lane
     el.querySelector('.label').onclick=()=>p.channel(k)
     el.querySelector('.read').onclick=()=>p.inspect(k)
-    for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)
+    if(ready){
+      const setup=document.createElement('button')
+      setup.className='source-action'
+      setup.textContent=({eeg:'Muse S Athena',ecg:'ECG recording',hr:'Shen AI · Polar · Watch',hrv:'RR analysis',bp:'Blood pressure',dbp:'Blood pressure',value:'Immersion Value & Safety',safety:'Immersion Safety',measured:'Create a spectral cube',estimated:'Create a spectral cube',response:'Mark with Space',beats:'Choose music',pitch:'Choose music',atlas:'Choose music'})[k]||'Import signal'
+      setup.onclick=()=>['estimated','measured'].includes(k)?openLens(api):['hr','response','beats','pitch','atlas'].includes(k)?experiment(api):api.importSignal(k)
+      el.querySelector('.graph').append(setup)
+    }else for(const canvas of el.querySelectorAll('canvas'))bindGraph(canvas,canvas.dataset.key)
   })
-  for(const btn of all('[data-optics]'))btn.onclick=()=>{state.optics=btn.dataset.optics;render()}
+  for(const btn of all('button[data-optics]'))btn.onclick=()=>{state.optics=btn.dataset.optics;render()}
   display.dataset.optics=state.optics
   $('#lanes').style.minHeight=groups.length*44+'px'
   $('#flight').innerHTML=['eeg','hr','beats','measured','estimated','response'].map(k=>'<button class="tile" data-k="'+k+'" style="--tint:'+lanes[k][3]+'"><div><b>'+label(k)+'</b><small>'+source(k)+'</small></div><strong></strong><canvas></canvas></button>').join('')
@@ -141,15 +155,15 @@ function draw(){
     all('.graph canvas').forEach(el=>timeline(el,s,el.dataset.key,start,span,el.parentElement.children.length===2))
   }
   $('#range').textContent=span>=60?span/60+' min':span+' s'
-  $('#out').disabled=span===600||state.live
-  $('#in').disabled=span===2||state.live
+  $('#out').disabled=span===600||state.live||s.source==='ready'
+  $('#in').disabled=span===2||state.live||s.source==='ready'
   update()
 }
 function update(){
   const {s,t,start,span,band}=state
   const song=songTime(s,t)
   $('#when').textContent=clock(t,true)
-  $('#secondary').textContent=song!=null?'Track '+clock(song):t<30?'Opening':t>=570?'Closing':'No playback'
+  $('#secondary').textContent=s.source==='ready'?'Session time':song!=null?'Track '+clock(song):t<30?'Opening':t>=570?'Closing':'No playback'
   const over=$('#overview')
   overview(over,s,t,start,span)
   over.setAttribute('aria-valuenow',t.toFixed(2))
@@ -177,7 +191,7 @@ function update(){
     el.querySelector('small').textContent=k==='beats'?(atlas?'Bar '+atlas.bar+' / 16':'Beat'):k==='atlas'?(atlas?'α '+atlas.alpha+' · γ '+(atlas.gamma??'—'):'M9 P24'):pair&&short[k]?short[k]:unit(k)
   })
   const melody=$('[data-lane="pitch"] .label small')
-  if(melody)melody.textContent=melodyAt(s,t).pattern.replace('Mixed arpeggio candidate','Arpeggio').replace(' candidate','?')
+  if(melody)melody.textContent=s.source==='ready'?'Notes · scale':melodyAt(s,t).pattern.replace('Mixed arpeggio candidate','Arpeggio').replace(' candidate','?')
   const beat=$('[data-lane="beats"] .label small')
   if(beat)beat.textContent=atlas?'64 beats · grid '+atlas.block:'Music Atlas'
   const seq=$('[data-lane="atlas"] .label small')
@@ -227,7 +241,7 @@ function bindGraph(canvas,k){
     }
   }
   canvas.onpointerdown=e=>{
-    if(state.live)return
+    if(state.live||state.s.source==='ready'||e.button!==0)return
     pause();$('.hover').style.display='none'
     canvas.setPointerCapture(e.pointerId)
     drag={shift:k&&e.shiftKey,x:pos(e),start:state.start}
@@ -236,10 +250,25 @@ function bindGraph(canvas,k){
   canvas.onpointermove=move
   canvas.onpointerup=canvas.onpointercancel=()=>{drag=null}
   canvas.onpointerleave=()=>$('.hover').style.display='none'
-  if(k)canvas.ondblclick=()=>p.inspect(k)
+  function askAt(e){
+    if(state.live||state.s.source==='ready')return
+    e.preventDefault()
+    if(e.type!=='contextmenu'||e.clientX||e.clientY){
+      const span=k?state.span:600
+      const time=(k?state.start:0)+pos(e)*span
+      // Mouse events round fractional pixels. Keep the precise event time when its marker is hit.
+      const tolerance=span/Math.max(1,canvas.clientWidth)
+      const match=state.s.marks.reduce((best,x)=>Math.abs(x-time)<Math.abs(best-time)?x:best,Infinity)
+      seek(Math.abs(match-time)<=tolerance?match:time)
+    }
+    $('.hover').style.display='none'
+    p.ask(k)
+  }
+  canvas.ondblclick=askAt
+  canvas.oncontextmenu=askAt
 }
 function play(){
-  if(state.live)return
+  if(state.live||state.s.source==='ready')return
   if(state.playing){pause();return}
   if(state.t>=600)seek(0)
   playStart=performance.now();playTime=state.t;state.playing=true
@@ -267,6 +296,12 @@ for(const key of ['about','inspect','channels','clock','library','marks','group'
 $('#units').onclick=p.clock
 $('#lens').onclick=()=>openLens(api)
 $('#new').onclick=()=>experiment(api)
+$('#example').onclick=()=>load(sim(),250)
+$('#cubeEntry').onclick=api.openCube
+if(parent!==window){
+  $('#home').hidden=false
+  $('#home').onclick=()=>parent.postMessage('crimson:home',location.origin)
+}
 $('#mark').onclick=()=>mark()
 $('#play').onclick=play
 $('#next').onclick=()=>seek(state.t+5)
@@ -275,7 +310,7 @@ $('#range').onclick=()=>zoom(600)
 $('#in').onclick=()=>zoom(ranges.find(r=>r<state.span)??2)
 $('#out').onclick=()=>zoom(ranges.filter(r=>r>state.span).at(-1)??600)
 document.addEventListener('keydown',e=>{
-  if(modal.open||e.altKey||e.ctrlKey||e.metaKey||state.live)return
+  if(state.s.source==='ready'||modal.open||e.altKey||e.ctrlKey||e.metaKey||state.live)return
   if(e.code==='Space'&&!e.repeat&&!(e.target.matches('button')&&e.target.matches(':focus-visible'))){e.preventDefault();mark()}
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(state.t+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?5:.1))}
   if(e.key==='+'||e.key==='=')$('#in').click()
@@ -285,12 +320,15 @@ let resize
 window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,90)})
 window.addEventListener('pagehide',()=>{pause();clearModal()})
 render()
+if(location.hash==='#shen')experiment(api,true)
 const nav=$('#navigation'),destinations=$('#destinations')
 function toggleMenu(open){
   destinations.hidden=!open;nav.setAttribute('aria-expanded',open)
   if(open)destinations.querySelector('a')?.focus()
 }
 nav.onclick=()=>toggleMenu(destinations.hidden)
+nav.addEventListener('keydown',e=>{if(e.key==='Escape')nav.classList.add('dismiss-tip')})
+for(const event of ['blur','pointerleave'])nav.addEventListener(event,()=>nav.classList.remove('dismiss-tip'))
 destinations.addEventListener('keydown',e=>{
   const links=all('#destinations a'),i=links.indexOf(document.activeElement)
   if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){

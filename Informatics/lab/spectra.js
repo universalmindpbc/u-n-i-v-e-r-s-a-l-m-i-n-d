@@ -94,3 +94,21 @@ export function region(cube,x,y,r){
     }
   return n?mean.map(v=>v/n):null
 }
+
+// Each output pixel combines a 2 × 2 patch of linear-light RGB, before any overlay.
+export function createCube(frame,model=null){
+  const {width:w,height:h,data:rgba}=frame
+  if(w%2||h%2||w<2||h<2||w*h>480000||rgba.length!==w*h*4)throw Error('Expected an even RGB image.')
+  const width=w/2,height=h/2,data=new Float32Array(width*height*bands.length)
+  const lut=Array.from({length:256},(_,i)=>linear(i/255))
+  for(let y=0;y<height;y++)for(let x=0;x<width;x++){
+    const i=8*(y*w+x),j=i+4*w
+    const rgb=[0,1,2].map(k=>(lut[rgba[i+k]]+lut[rgba[i+k+4]]+lut[rgba[j+k]]+lut[rgba[j+k+4]])*.25)
+    data.set(estimate(rgb,model),(y*width+x)*bands.length)
+  }
+  return {schema:'crimson/cube-v1',width,height,wavelengths:bands.slice(),source:'estimated',units:'relative',
+    model:model?.id||'linear-smooth-v1',encoding:'linear-rgb',data}
+}
+export function serializeCube({data,...meta}){
+  return JSON.stringify({...meta,values:Array.from(data,v=>Math.round(v*1e6)/1e6)})
+}

@@ -37,6 +37,7 @@ export function timeline(el,s,key,start,span,pair=false){
   if(!w||!h)return
   const col=lanes[key][3],t=x=>start+span*x/w, x=t=>(t-start)*w/span
   if(!pair||!el.previousElementSibling)grid(c,w,h,start,span)
+  if(s.source==='ready')return
   if(!isSim(s)&&!s.data[key]?.length&&!['response','atlas'].includes(key)){
     text(c,w/2,h/2+4,'No data','#96909c',12);return
   }
@@ -122,6 +123,7 @@ export function timeline(el,s,key,start,span,pair=false){
       const margin=Math.max(.001,(hi-lo)*.1);lo-=margin;hi+=margin
     }
     const wave=key==='eeg'||key==='ecg'
+    if(!Number.isFinite(lo)||!Number.isFinite(hi))return
     const y=v=>h-5-(h-10)*clamp((v-lo)/(hi-lo))
     const path=[],f=c.createLinearGradient(0,0,0,h)
     f.addColorStop(0,col+'66');f.addColorStop(1,col+'02')
@@ -154,6 +156,7 @@ export function timeline(el,s,key,start,span,pair=false){
 }
 export function overview(el,s,time,start,span){
   const [c,w,h]=setup(el)
+  if(s.source==='ready')return
   for(let x=0;x<w;x+=3){
     const t=600*x/w,v=sample(s,'hr',t)
     const size=isSim(s)?(.16+.12*Math.cos(t*.05)+.38*bell(t,250,24)+.09*Math.sin(t*2.37)+.14*bell(t,122,19)+.2*bell(t,423,36)):

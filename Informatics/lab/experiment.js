@@ -1,49 +1,39 @@
 import {connectStrap} from './strap.js'
 import {fresh,clock} from './session.js'
 import {camera,stopCamera,drawVideo,rgbRegion,applyOverlay} from './lens.js'
-import {estimate} from './spectra.js'
-import {fmt} from './charts.js'
+import {estimate,createCube} from './spectra.js'
+import {fmt,timeline} from './charts.js'
 
-const sdkBase='/vogue/iam/research/vendor/shenai-sdk/'
-const code=v=>v?.value??v
-export async function startHeart(stream,signal,onSDK){
-  if(!crossOriginIsolated||!window.SharedArrayBuffer)throw Error('Shen needs an isolated browser window.')
-  const shen=await import(sdkBase+'index.mjs')
-  const sdk=await shen.default({enableErrorReporting:false,enablePreloadDisplay:false,
-    locateFile:path=>new URL(sdkBase+path,location.origin).href})
-  if(signal.aborted){sdk.deinitialize?.();throw Error('Cancelled')}
-  onSDK(sdk)
-  const response=await fetch('/vogue/iam/api/shen-token.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:'{}',signal})
-  const {token}=await response.json()
-  if(!response.ok||!token)throw Error('Shen access unavailable.')
-  const preset=shen.MeasurementPreset.INFINITE_HR
-  if(!preset)throw Error('Continuous mode unavailable.')
+// Remove the SDK realm on cancellation so a late load cannot start a scan.
+export async function startHeart(stream,signal,onSDK,progress){
+  if(!window.crossOriginIsolated||!window.SharedArrayBuffer)throw Error('Open the standalone Lab for Shen.')
+  const frame=document.createElement('iframe')
+  frame.title='Shen processing'
+  frame.setAttribute('aria-hidden','true')
+  frame.tabIndex=-1
+  frame.className='shen-runtime'
+  frame.allow="camera 'self'; cross-origin-isolated 'self'"
+  frame.src='./shen-engine.html'
+  signal.addEventListener('abort',()=>frame.remove(),{once:true})
+  progress('Opening the Shen engine')
   await new Promise((resolve,reject)=>{
-    const settings={measurementPreset:preset,onboardingMode:shen.OnboardingMode.HIDDEN,precisionMode:shen.PrecisionMode.STRICT,
-      operatingMode:shen.OperatingMode.POSITIONING,showUserInterface:false,enableSummaryScreen:false,enableStartAfterSuccess:false}
-    sdk.initialize(token,crypto.randomUUID(),settings,result=>{
-      if(code(result)===code(shen.InitializationResult.OK))resolve()
-      else reject(Error('Shen did not authorise the scan.'))
-    })
+    frame.onload=resolve
+    frame.onerror=()=>reject(Error('Unable to open the Shen engine.'))
+    signal.addEventListener('abort',()=>reject(signal.reason),{once:true})
+    document.body.append(frame)
   })
   signal.throwIfAborted()
-  sdk.setMediaStream(stream,true)
-  sdk.setMeasurementPreset(preset)
-  if(code(sdk.getMeasurementPreset())!==code(preset))throw Error('Plan did not confirm continuous heart rate.')
-  sdk.setOperatingMode(shen.OperatingMode.MEASURE)
-  return ()=>{
-    const state=code(sdk.getMeasurementState()),states=shen.MeasurementState
-    if([states.FAILED,states.FINISHED].some(v=>code(v)===state))throw Error('Shen ended the scan early.')
-    const hr=sdk.getHeartRate4s()
-    return {hr:state===code(states.RUNNING_SIGNAL_GOOD)&&Number.isFinite(hr)&&hr>0?hr:null,state}
-  }
+  const initialise=frame.contentWindow.startHeart
+  if(!initialise)throw Error('The Shen engine did not load. Open the standalone Lab.')
+  return initialise(stream,signal,onSDK,progress)
 }
 export function experiment(api,heartCheck=false){
   const {$,show,load,state:z}=api
   let stream=null,sdk=null,video,heart,ctx,audio,url,worker,drawId,timeout,recording=false,cancelled=false
   const controller=new AbortController()
   const s=fresh()
-  let sourceFile=null,grid=null,strapStatus=''
+  let sourceFile=null,grid=null,strapStatus='',watchStatus='',watch=null
+  const canRun=window.crossOriginIsolated&&!!window.SharedArrayBuffer
   function release(){
     if(recording){
       s.elapsed=clockNow()
@@ -51,10 +41,9 @@ export function experiment(api,heartCheck=false){
       for(const k of Object.keys(s.data))if(!s.data[k].length)delete s.data[k]
     }
     cancelled=true;recording=false;z.live=false;z.endRecording=null
-    clearInterval(drawId);clearTimeout(timeout);controller.abort()
+    clearInterval(drawId);clearTimeout(timeout);try{sdk?.deinitialize?.()}catch{};controller.abort()
     worker?.terminate();stopCamera(stream);stream=null
     if(video){video.pause();video.srcObject=null}
-    try{sdk?.deinitialize?.()}catch{}
     if(audio){audio.pause();audio.removeAttribute('src');audio.load()}
     if(url)URL.revokeObjectURL(url)
     ctx?.close().catch(()=>{})
@@ -62,24 +51,54 @@ export function experiment(api,heartCheck=false){
     document.removeEventListener('visibilitychange',hidden)
     if(s.elapsed>0)z.local=s
   }
-  show('New experiment','Private · 10 minutes',
-    '<p>Run a local timing rehearsal or an authorised sensor test. Start with 30 seconds of rest, listen for up to nine minutes, then allow 30 seconds to close.</p>'+
-    '<div class="box"><h3>Optional sources</h3><label><input type="checkbox" id="optics"> Camera · estimated spectrum from one guided cheek patch</label>'+
-    '<label><input type="checkbox" id="strap" '+(navigator.bluetooth?'':'disabled')+'> Polar or compatible Bluetooth strap · heart rate and RR intervals</label>'+
-    (!navigator.bluetooth?'<small>Web Bluetooth unavailable here. Use a timed CSV import for strap data.</small>':'')+
-    '<label><input type="checkbox" id="shen"> Shen · continuous heart rate trial</label>'+
-    '<small>During a camera session, toggle Hyperspectral for a false-colour simulation. The colour layer never enters the sensor input.</small>'+
-    '<small>Shen needs a camera, online authorisation and a compatible plan. A trial may consume a scan. No HRV or hormone measurement is implied.</small>'+
+  show('Connect devices','Private · 10 minutes',
+    '<div class="device-grid">'+
+    '<section class="box"><h3>Camera</h3>'+
+    '<label><input type="checkbox" id="optics"> RGB hyperspectral inference</label><small>Track a cheek region and capture a 31-band cube at any moment.</small>'+
+    '<label><input type="checkbox" id="shen" '+(canRun?'':'disabled')+'> Shen AI · Heart Check</label>'+
+    (canRun?'<small>Continuous heart rate requires online authorisation. Starting may use one scan.</small>':'<small>Shen needs a separate browser window. <a href="/informatics/lab/#shen" target="_blank" rel="noopener">Open standalone Heart Check</a></small>')+
+    '</section><section class="box"><h3>Heart sensors</h3>'+
+    '<label><input type="checkbox" id="strap" '+(navigator.bluetooth?'':'disabled')+'> Polar · heart rate and RR</label>'+
+    '<small>Select the strap at the start of the experiment.</small>'+
+    '<button id="pairWatch" '+(navigator.bluetooth?'':'disabled')+'>Pair Apple Watch</button>'+
+    '<small id="watchInfo">Requires a companion app broadcasting the Bluetooth Heart Rate Service.</small>'+
+    (!navigator.bluetooth?'<small>Bluetooth is unavailable in this browser. Use a supported desktop browser or import recordings.</small>':'')+
+    '</section></div>'+
+    '<div class="box"><h3>Import timed readings</h3><small>Align recordings with the same session clock after capture. Muse EEG and raw ECG need an export from your recorder.</small>'+
+    '<div class="row" id="imports">'+[['eeg','Muse S Athena'],['ecg','Polar ECG'],['watch','Apple Watch'],['hrv','HRV'],['bp','Blood pressure'],['measured','Lab HSI'],['value','Immersion']].map(([key,name])=>'<button data-import="'+key+'">'+name+'</button>').join('')+'</div></div>'+
     '<div class="row"><label class="file">Choose your recording<input type="file" id="audio" accept="audio/*" hidden></label><small id="track">Silent rehearsal</small></div>'+
-    '<small>Use only recordings you have permission to analyse. Music stays on this device. You can import EEG, ECG and reference data later in the session library.</small></div>'+
+    '<small>30 seconds of rest, up to nine minutes of listening, then 30 seconds to close. Use only music you have permission to analyse. Save any previous session before recording.</small>'+
     '<label><input type="checkbox" id="consent"> I have permission for this test and consent to the selected processing.</label>'+
-    '<small>Destination is this tab only. Starting a new session replaces your last local session on completion. Save any previous results first. No video or audio is stored in an export.</small>'+
-    '<button id="start" disabled class="primary">Start experiment</button><p id="error" class="error" role="status"></p>',false,release)
-  if(heartCheck){$('#shen').checked=true;$('#title').textContent='Shen Heart Check'}
-  const start=$('#start'),error=$('#error')
-  let analysing=false
-  function allow(){start.disabled=analysing||!$('#consent').checked}
+    '<button id="start" disabled class="primary">Start experiment</button><p id="error" class="error" role="status"></p>',true,release)
+  if(heartCheck){$('#shen').checked=canRun;$('#optics').checked=true;$('#title').textContent='Shen Heart Check'}
+  const start=$('#start'),error=$('#error'),pair=$('#pairWatch')
+  for(const btn of api.all('[data-import]'))btn.onclick=()=>api.importSignal(btn.dataset.import)
+  let analysing=false,pairing=false
+  function allow(){start.disabled=analysing||pairing||!$('#consent').checked}
   $('#consent').onchange=allow
+  pair.onclick=async()=>{
+    pair.disabled=true;pairing=true;allow()
+    try{
+      watch=await connectStrap(controller.signal,payload=>{
+        if(!recording)return
+        const t=clockNow()
+        if(payload?.hr>0&&payload.contact!==false){
+          if(t>(s.data.watch.at(-1)?.[0]??-1))s.data.watch.push([t,payload.hr])
+          watchStatus='Watch '+payload.hr+' bpm'
+        }else watchStatus='Watch contact unavailable'
+      },()=>{
+        watch=null;watchStatus='Watch disconnected'
+        if(recording)s.annotations.push({t:clockNow(),label:watchStatus})
+        else if(pair.isConnected){pair.disabled=false;pair.textContent='Pair Apple Watch'}
+      })
+      if(cancelled)return
+      s.data.watch=[];s.gap.watch=2
+      pair.textContent='Watch paired'
+      $('#watchInfo').textContent='Heart rate capture begins when you start.'
+    }catch{
+      if(!cancelled){pair.disabled=false;$('#watchInfo').textContent='No watch connected. Check the companion app and try again.'}
+    }finally{pairing=false;if(!cancelled)allow()}
+  }
   $('#audio').onchange=async e=>{
     sourceFile=e.target.files[0];grid=null;worker?.terminate()
     if(!sourceFile){analysing=false;allow();$('#track').textContent='Silent rehearsal';return}
@@ -131,7 +150,7 @@ export function experiment(api,heartCheck=false){
   start.onclick=async()=>{
     start.disabled=true;error.textContent=''
     const optics=$('#optics').checked,shen=$('#shen').checked
-    for(const el of document.querySelectorAll('#content input'))el.disabled=true
+    for(const el of document.querySelectorAll('#content input,#imports button,#pairWatch'))el.disabled=true
     try{
       if(sourceFile){ctx=new AudioContext();await ctx.resume()}
       if(cancelled)return
@@ -146,7 +165,7 @@ export function experiment(api,heartCheck=false){
             if(t>(s.data.strap.at(-1)?.[0]??-1))s.data.strap.push([t,payload.hr])
             strapStatus='Strap '+payload.hr+' bpm'
           }else strapStatus='Strap contact unavailable'
-        },()=>{strapStatus='Strap disconnected';if(recording)s.annotations.push({t:clockNow(),label:strapStatus})})
+        },()=>{strapStatus='Strap disconnected';if(recording)s.annotations.push({t:clockNow(),label:strapStatus})},watch)
       }
       if(sourceFile){
         if(cancelled)return
@@ -161,21 +180,25 @@ export function experiment(api,heartCheck=false){
         stream=acquired
         stream.getVideoTracks()[0].addEventListener('ended',()=>{if(recording){s.annotations.push({t:clockNow(),label:'Camera disconnected'});finish()}})
         if(shen){
-          start.textContent='Checking continuous Shen access…'
-          heart=await Promise.race([startHeart(stream,controller.signal,value=>{sdk=value}),new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error('Shen timed out.')),45000)})])
+          let stage='Opening the Shen engine'
+          const report=label=>{stage=label;start.textContent=stage+'…'}
+          const deadline=new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error(stage+' took too long.')),45000)})
+          heart=await Promise.race([startHeart(stream,controller.signal,value=>{sdk=value},report),deadline])
           clearTimeout(timeout)
         }
       }
       if(cancelled)return
       $('#title').textContent=shen?'Shen Heart Check':'Recording'
+      $('#modal').scrollTop=0
       $('#content').innerHTML='<div class="split"><h2 id="timer"></h2><span class="tag" id="phase"></span></div>'+
-        (stream?'<div id="preview" style="max-width:400px"><video muted playsinline></video><canvas id="cam" width="400" height="300"></canvas><small id="previewMode">Camera · RGB</small></div><div class="split"><label><input id="hyperspectral" type="checkbox">Hyperspectral simulation</label><label id="liveBand" hidden><input type="range" min="0" max="30" value="18" id="liveWave" aria-label="Simulated wavelength"><span id="liveNm">580 nm</span></label></div><small>Align your face inside the guide. Colours illustrate an RGB estimate only.</small>':'')+
-        '<div class="stack"><p id="sensor"></p><p id="trackStatus"></p><small id="last">Keep this tab visible. Press Space to mark frisson.</small></div>'+
+        (stream?'<div id="preview" style="max-width:400px"><video muted playsinline></video><canvas id="cam" width="400" height="300"></canvas><small id="previewMode">Camera · RGB</small></div><div class="split"><label><input id="hyperspectral" type="checkbox">Hyperspectral overlay</label><label id="liveBand" hidden><input type="range" min="0" max="30" value="18" id="liveWave" aria-label="Estimated wavelength"><span id="liveNm">580 nm</span></label></div><small>Align your face inside the guide. Colours illustrate an RGB estimate only.</small>':'')+
+        (optics?'<div class="row"><button id="snap" class="primary">Capture 31-band cube</button><small id="snapStatus">One frame stays in this tab for review.</small></div>':'')+
+        '<div id="streaming"></div><div class="stack"><p id="sensor"></p><p id="trackStatus"></p><small id="last">Keep this tab visible. Press Space to mark frisson.</small></div>'+
         '<div class="row"><button id="tap" class="primary">Mark frisson</button><button id="finish">End and review</button></div>'
       const canvas=$('#cam'),c=canvas?.getContext('2d',{willReadFrequently:true})
       if(stream){
         $('#hyperspectral').onchange=e=>{
-          $('#previewMode').textContent=e.target.checked?'Simulation · RGB estimate':'Camera · RGB'
+          $('#previewMode').textContent=e.target.checked?'RGB estimate':'Camera · RGB'
           $('#liveBand').hidden=!e.target.checked
         }
         $('#liveWave').oninput=e=>$('#liveNm').textContent=400+10*e.target.value+' nm'
@@ -183,8 +206,21 @@ export function experiment(api,heartCheck=false){
       if(cancelled)return
       if(optics){s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
       if(shen){s.data.hr=[];s.quality.shen=[];s.gap.hr=1.5}
+      if(optics)$('#snap').onclick=()=>{
+        if(!recording||video.readyState<2)return
+        const t=clockNow()
+        drawVideo(c,video)
+        s.cube=createCube(c.getImageData(0,0,400,300))
+        s.cube.sessionSec=t
+        s.annotations.push({t,label:'RGB cube · 31-band estimate'})
+        $('#snap').disabled=true
+        $('#snapStatus').textContent='Captured at '+clock(t,true)+' · Select View cube after recording.'
+      }
       s.musicEnd=audio?570:30
       if(grid){s.music={bpm:grid.bpm,offset:grid.offset,confidence:grid.confidence,method:'onsets-autocorrelation-v1',frames:grid.frames};s.data.pitch=[];s.data.beats=[];s.gap.pitch=.4;s.gap.beats=.4}
+      let lastPlot=-1
+      const plots=Object.keys(s.data).filter(k=>['strap','hr','estimated','watch'].includes(k))
+      $('#streaming').innerHTML=plots.map(k=>'<div><small>'+({hr:'Shen AI',strap:'Polar',estimated:'RGB estimate',watch:'Watch'})[k]+'</small><canvas data-stream="'+k+'"></canvas></div>').join('')
       let lastPhoto=-1,lastPulse=-1,lastMusic=-1,prevFrame=-1,began=false,ended=false,hr='Waiting for signal',quality=''
       recording=true;z.live=true;startAt=performance.now()
       document.addEventListener('keydown',key)
@@ -255,14 +291,26 @@ export function experiment(api,heartCheck=false){
             }catch{hr='Shen stopped · gap recorded';heart=null;s.annotations.push({t,label:'Shen stopped'})}
           }
         }
-        $('#sensor').textContent=[quality,shen?hr:'',strapStatus].filter(Boolean).join(' · ')
+        if(t-lastPlot>=.45){
+          lastPlot=t
+          for(const plot of api.all('[data-stream]')){
+            const k=plot.dataset.stream
+            const sample=s.data[k]?.at(-1)
+            if(sample&&t-sample[0]>s.gap[k]){
+              if(k==='strap')strapStatus='Strap · waiting for data'
+              if(k==='watch')watchStatus='Watch · waiting for data'
+            }
+            timeline(plot,s,k,Math.max(0,t-15),15)
+          }
+        }
+        $('#sensor').textContent=[quality,shen?hr:'',strapStatus,watchStatus].filter(Boolean).join(' · ')
       }
       drawId=setInterval(tick,80);tick()
     }catch(e){
       release()
       if(error.isConnected){
         error.textContent=(e.name==='NotAllowedError'?'Camera permission declined.':e.message)+' No recording started.'
-        start.disabled=false;start.textContent='Review source choices';start.onclick=()=>experiment(api)
+        start.disabled=false;start.textContent='Review source choices';start.onclick=()=>experiment(api,heartCheck)
       }else if($('#content').contains($('#finish'))){api.close();api.status('Camera unavailable. Please try again.')}
     }
   }

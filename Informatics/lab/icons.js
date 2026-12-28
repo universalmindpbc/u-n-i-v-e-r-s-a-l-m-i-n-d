@@ -1,4 +1,6 @@
 const paths={
+ devices:'M5 4h14v11H5zM9 19h6M12 15v4M8 10h2l2-3 2 5 1-2h2',
+ home:'M2 11 12 3l10 8M5 9v12h5v-7h4v7h5V9',
  stack:'M3 5h18M3 12h18M3 19h18',
  deck:'M3 3h7v8H3zM14 3h7v5h-7zM3 15h7v6H3zM14 12h7v9h-7z',
  detail:'M3 4h18v6H3zM3 14h18v6H3z',

@@ -12,12 +12,13 @@ export const lanes={
   hr:['Heart rate','Shen rPPG','bpm','#fab982','heart','A camera estimate over a rolling window. It cannot establish a hormone level.'],
   measured:['Measured HSI','Lab camera','rel.','#88dfce','layers','A time series of spectra from a selected region. Wavelength increases upwards.'],
   estimated:['Estimated HSI','RGB · 31 bands','rel.','#78bffc','aperture','A model maps three colour channels to a possible spectrum. Several spectra can produce the same RGB.'],
-  response:['Audience','Frisson markers','%','#ebc9ff','people','Each simulated listener counts once within five seconds on either side of the selected time.'],
+  response:['Audience','Frisson markers','%','#ebc9ff','people','Each example listener counts once within five seconds on either side of the selected time.'],
   beats:['Beat grid','Music Atlas','/ 64','#e5cf93','beats','Position in a 64-beat cycle. The 64-bar Atlas cycle is tracked separately.'],
   pitch:['Melody','Notes · scale','Hz','#bad79a','wave','Each note is an estimate from the strongest periodic sound. Complex recordings can contain several notes at the same time.'],
   atlas:['Fibonacci','M9 P24','Beta','#ffb5cd','orb','The Music Atlas maps the Fibonacci sequence modulo 9 across 24 positions.'],
-  value:['Oxytocin','Value · proxy','score','#d3b1ff','wave','Immersion Value is a vendor score. The proposed association with oxytocin and dopamine is a research hypothesis. No hormone concentration is measured.'],
-  safety:['Cortisol','Safety · proxy','score','#7bd0dd','heart','Immersion Psychological Safety is a vendor score. The proposed link to cortisol and ACTH is a research hypothesis. The score is never converted to a hormone concentration.'],
+  value:['Oxytocin','Value · inference','score','#d3b1ff','wave','Immersion Value is a vendor score. The proposed association with oxytocin and dopamine is a research hypothesis. No hormone concentration is measured.'],
+  safety:['Cortisol','Safety · inference','score','#7bd0dd','heart','Immersion Psychological Safety is a vendor score. The proposed link to cortisol and ACTH is a research hypothesis. The score is never converted to a hormone concentration.'],
+  watch:['Watch HR','Apple Watch','bpm','#9ddcf5','heart','Heart rate provided by a compatible watch bridge or a timed import.'],
   strap:['Strap HR','Bluetooth','bpm','#e9a9ff','heart','Heart rate from a paired Bluetooth strap. RR values in the JSON retain their packet arrival time. Raw ECG requires a separate recording.'],
   redness:['Red fraction','Cheek patch','ratio','#ff9eae','aperture','Red divided by total linear RGB for the guided patch. Light, skin tone, camera settings and movement affect this descriptive feature. It cannot establish inflammation.'],
   hrv:['HRV','ECG · RMSSD','ms','#bad79a','pulse','Imported ECG interval variability. Preserve the analysis window with the record.'],
@@ -44,7 +45,7 @@ export function nearestBefore(rows,t){
   return rows[l-1]
 }
 export function sample(s,key,t){
-  if(t<0||t>s.duration)return null
+  if(s.source==='ready'||t<0||t>s.duration)return null
   if(key==='response'){
     if(!isSim(s))return s.marks.some(x=>Math.abs(t-x)<.5)?1:0
     return cohort.filter(u=>u.marks.some(m=>Math.abs(m-t)<=5)).length

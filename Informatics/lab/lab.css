@@ -370,3 +370,83 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
   #display[data-view=detail] #scale{top:90px}
   .tools #new,.tools #lens{min-height:31px}
 }
+.shen-runtime{position:fixed;left:-700px;top:0;width:640px;height:480px;border:0;pointer-events:none}
+#brand-tagline{position:absolute;left:0;top:calc(100% + 1px);white-space:nowrap;pointer-events:none;visibility:hidden;opacity:0;font:italic 12px/1.6 Georgia,serif;letter-spacing:.02em;color:#c6c2ca;background:#130f16f5;padding:3px 8px;border-radius:4px;transition:opacity .25s;z-index:9}
+#navigation[aria-expanded=false]:is(:hover,:focus-visible)+#brand-tagline{visibility:visible;opacity:1}
+.brand:has(#navigation[aria-expanded=false]:is(:hover,:focus-visible)){z-index:12}
+#navigation.dismiss-tip+#brand-tagline{visibility:hidden;opacity:0}
+#streaming>div{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;border-top:1px solid var(--line)}
+#streaming canvas{height:38px}
+#streaming:empty,#error:empty{display:none}
+.device-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#content .device-grid input[type=checkbox]{flex-shrink:0}
+.cube-guide{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;border:1px solid var(--line);border-radius:12px;padding:16px 10px;gap:14px 5px;color:#dddbe9;font-size:12px}
+.rainbow{height:32px;grid-column:1/-1;background:repeating-linear-gradient(90deg,transparent 0 calc(100% / 31 - 2px),#131118 calc(100% / 31 - 2px) calc(100% / 31)),linear-gradient(90deg,#7550ed,#4079ed,#65e4e6,#9fe38d,#f6dc94,#fc8b69,#ee5061);border-radius:3px}
+#bandViews{display:flex;gap:4px}
+#bandViews button{padding:2px;flex:1;min-width:0;display:grid;gap:3px;font:11px var(--mono);border-radius:5px}
+#bandViews button[aria-pressed=true]{outline:1px solid var(--sun);color:var(--sun)}
+#bandViews canvas{border-radius:3px}
+#shared{font-size:12px;max-height:155px;overflow:auto;line-height:1.55}
+#answer{line-height:1.62}
+#answer:empty{display:none}
+#lens{background:linear-gradient(112deg,#af2546,#922352);border-color:#f66a9388}
+#lens:hover{background:#ce315a}
+#lens svg{color:white}
+#new{background:#ffffff08}
+#lens span{display:inline}
+.ready #cross,.ready .graph canvas,.ready .optical{display:none}
+.ready .graph{display:grid;place-items:center;background:repeating-linear-gradient(90deg,#ffffff08 0 1px,transparent 1px 10%)}
+.source-action{background:transparent;color:var(--tint);border:0;font-size:12px;white-space:normal;padding:4px 10px;min-height:32px}
+.ready .read b,.ready .read small{opacity:.6}
+.ready .lane[data-lane=measured]{background:linear-gradient(90deg,#67c2c207,#84f3d015,#67c2c207)}
+.ready .lane[data-lane=measured] .source-action{border:1px solid #85eed044;background:#85eed010}
+.ready #caption{margin-left:0}
+#home{order:8}
+@media(min-width:761px) and (max-width:1380px){
+ .tools #new span{display:none}
+ .tools #new{padding:9px}
+}
+@media(min-width:761px) and (max-width:1080px){
+ #lens{padding:7px;font-size:11px}
+ #lens .ico{display:none}
+ #views button{padding-inline:6px}
+ .tools{gap:5px}
+ #about i{display:none}
+}
+@media(min-width:761px) and (max-width:879px){
+ #views .ico{display:none}
+ #lens{font-size:10px;padding-inline:6px}
+ #views button{padding-inline:5px;font-size:11px}
+}
+@media(max-width:760px){
+ .device-grid{grid-template-columns:1fr}
+ #lens{font-size:11px;padding-inline:6px}
+ #new{font-size:11px}
+ #lens .ico,#new .ico{display:none}
+ #bandViews button{font-size:9px}
+ #caption{display:none}
+ .ready footer{display:flex;justify-content:center;gap:10px}
+ .source-action{font-size:10px;padding:3px 4px}
+}
+@media(min-width:476px) and (max-width:550px){
+ #lens{font-size:10px;padding-inline:6px}
+ #new .ico{display:block}
+}
+@media(min-width:551px) and (max-width:760px){#new .ico{display:block}}
+@media(max-width:360px){
+ .tools #lens,.tools #new{padding-inline:4px;font-size:10px}
+}
+
+.ready .lane[data-lane=measured] .graph{background:linear-gradient(90deg,#593cbf45,#4599dc4a,#57ccc632,#62b7271a,#f1af2c24,#fb566938)}
+.ready .lane[data-lane=measured] .source-action{color:#e2fff8;background:#11171fda}
+@media(min-width:761px) and (max-width:870px){
+  #navigation{font-size:8px;letter-spacing:.1em}
+  #about{font-size:9px;gap:2px}
+  .tools #new{padding:7px}
+}
+@media(max-width:760px){
+ #cubeEntry{grid-column:1/3}
+ #home{grid-column:3}
+ #lens span,#new span{white-space:normal}
+ .ready #home{grid-column:auto}
+}

@@ -1,4 +1,5 @@
-import {weights,bands,clamp,colour,estimate,linear,bell,readCube,readModel,region} from './spectra.js'
+import {questionBox} from './questions.js'
+import {weights,bands,clamp,colour,estimate,linear,bell,readCube,readModel,region,createCube,serializeCube} from './spectra.js'
 import {fmt,signature} from './charts.js'
 import {readFile,save} from './panels.js'
 export function stopCamera(stream){stream?.getTracks().forEach(track=>track.stop())}
@@ -40,25 +41,31 @@ export function rgbRegion(context,x=154,y=161,r=18){
   }
   return {rgb:rgb.map(v=>v/n),clipped:clipped/n}
 }
-export function openLens(api){
+export function openLens(api,saved=null,selection=null){
   const {$,show,all}=api
   let active=true,stream,model=null,cube=null,animation,still=true,loop=0,mode='idle',rect=[200,144,93,129],point=[154,163],band=18,pin=null,curve,waves=bands,tracking=false,pending=false
   function stop(){
     stopCamera(stream);stream=null;cancelAnimationFrame(animation);still=true
     video.pause();video.srcObject=null
   }
-  show('Heart Check','Crimson · camera preview',
-    '<div id="entry" class="stack"><p>Preview your camera, then switch on <b>Hyperspectral</b> to see a simulated colour layer on your face. It uses the same video without recording it.</p><button id="trial" class="primary" data-icon="heart">Start a Shen experiment</button><small>Shen requests authorisation before measuring. Camera preview alone uses no scan.</small></div>'+
+  show('Hyperspectral analysis','Crimson Lab · Optics',
+    '<div id="entry" class="stack"><p>Capture one camera frame and explore its estimated spectrum. Select a region to compare how it changes across 31 wavelengths, from 400 to 700 nm.</p>'+
+    '<div class="cube-guide"><div class="rainbow"></div><strong>RGB camera</strong><strong>31 bands</strong><strong>Spectral signature</strong></div>'+
+    '<div class="row"><button class="primary" id="camera" data-icon="camera">Capture RGB</button><label class="file">Choose a photo<input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden></label></div>'+
+    '<small>Processing stays in this tab. The camera preview starts only when you select Capture RGB. No Shen scan is needed.</small>'+
+    '<button id="trial" data-icon="heart">Combine with Shen Heart Check</button><small>Optional continuous heart rate requires Shen authorisation and may use a scan.</small></div>'+
     '<div id="spectrum" hidden><div class="stack"><div id="preview"><canvas id="image" width="400" height="300" aria-label="Select a region of the face" tabindex="0"></canvas><small id="source"></small><video playsinline muted></video></div>'+
-    '<div class="split"><button id="freeze" hidden>Freeze and stop</button><button id="sample">Close preview</button></div></div>'+
-    '<div class="stack"><div class="split"><h3>Hyperspectral</h3><label><input type="checkbox" id="paint">Simulate</label></div>'+
+    '<div id="bandViews" hidden aria-label="Select a wavelength"></div>'+
+    '<button id="generate" class="primary" data-icon="layers">Create 31-band cube</button>'+
+    '<div class="row"><button id="freeze" hidden>Freeze and stop</button><button id="saveCube" hidden>Save cube</button><button id="sample">Start again</button></div></div>'+
+    '<div class="stack"><div class="split"><h3>Hyperspectral</h3><label><input type="checkbox" id="paint">False colour</label></div>'+
     '<label id="blendRow">Opacity <input type="range" id="blend" min="0" max="100" value="78"></label>'+
     '<div class="ramp"></div><div class="split"><small>Lower</small><span class="tag" id="wl"></span><small>Higher</small></div>'+
     '<input type="range" id="nm" aria-label="Wavelength" min="0" max="30" value="18">'+
     '<div class="choice" id="spots"><button data-x="-.49" aria-pressed="true">Left</button><button data-x=".49">Right</button><button data-x="0">Brow</button></div>'+
     '<h3>Region signature</h3><canvas class="signature"></canvas><small id="quality"></small>'+
-    '<div class="row"><button id="pin">Pin curve</button><button id="curve">Save curve</button></div></div></div>'+
-    '<div class="row" id="cameraOptions"><button id="camera" data-icon="camera">Preview camera only</button><label class="file">Open spectral cube<input type="file" id="cube" accept=".json" hidden></label></div>'+
+    '<div class="row"><button id="pin">Pin curve</button><button id="curve">Save curve</button><button id="askCube" data-icon="orb" hidden>Ask Universal One</button></div></div></div>'+
+    '<div class="row" id="cameraOptions"><label class="file">Open spectral cube<input type="file" id="cube" accept=".json" hidden></label></div>'+
     '<p id="explain"></p><small id="notice" role="status"></small>'+
     '<details><summary>How the lens works</summary><p>Move the wavelength slider to colour the same face one band at a time. A bright point means a higher value on this display scale. Select a patch, pin its curve in gold, then select another patch to compare. Arrow keys move the patch.</p>'+
     '<p>The RGB model estimates 31 bands from three colours using a smooth spectral prior. Several spectra can produce the same colour. This educational overlay has no clinical interpretation. It contains no Hyper-Skin training records.</p>'+
@@ -68,6 +75,36 @@ export function openLens(api){
   const src=document.createElement('canvas');src.width=W;src.height=H
   const c=src.getContext('2d',{willReadFrequently:true})
   $('#trial').onclick=()=>api.startShen()
+  function selectBand(i){
+    band=i;$('#nm').value=i
+    for(const b of all('#bandViews button'))b.setAttribute('aria-pressed',Number(b.dataset.band)===band)
+    paint()
+  }
+  function bandViews(){
+    const box=$('#bandViews')
+    box.hidden=!cube
+    box.replaceChildren()
+    if(!cube)return
+    const {width,height,wavelengths:ws,data}=cube
+    const n=ws.length
+    for(const i of new Set([0,.2,.4,.6,.8,1].map(t=>Math.round(t*(n-1))))){
+      const b=document.createElement('button'),thumb=document.createElement('canvas')
+      thumb.width=60;thumb.height=45
+      b.dataset.band=i;b.setAttribute('aria-label',ws[i]+' nm')
+      b.setAttribute('aria-pressed',i===band)
+      const ctx=thumb.getContext('2d'),image=ctx.createImageData(60,45)
+      let lo=Infinity,hi=-Infinity
+      for(let k=i;k<data.length;k+=n){lo=Math.min(lo,data[k]);hi=Math.max(hi,data[k])}
+      for(let y=0;y<45;y++)for(let x=0;x<60;x++){
+        const v=data[(Math.floor(y/45*height)*width+Math.floor(x/60*width))*n+i]
+        const c=colour((v-lo)/(hi-lo||1)),j=4*(y*60+x)
+        image.data.set(c,j);image.data[j+3]=255
+      }
+      ctx.putImageData(image,0,0)
+      b.append(thumb,document.createTextNode(String(ws[i])))
+      b.onclick=()=>selectBand(i);box.append(b)
+    }
+  }
   function notice(text){$('#notice').textContent=text}
   function hidden(){if(document.hidden&&stream)freeze()}
   document.addEventListener('visibilitychange',hidden)
@@ -114,19 +151,27 @@ export function openLens(api){
   function reset(){
     pin=null;$('#pin').textContent='Pin curve';waves=cube?.wavelengths||bands;band=Math.min(18,waves.length-1)
     $('#nm').max=waves.length-1;$('#nm').value=band
-    $('#spots').hidden=!!cube;$('#freeze').hidden=!stream
+    $('#spots').hidden=mode==='import';$('#freeze').hidden=!stream
+    $('#generate').hidden=!!cube
+    $('#generate').disabled=!!stream&&!video.videoWidth
+    $('#saveCube').hidden=!cube||mode==='import'
+    $('#askCube').hidden=$('#saveCube').hidden
+    $('#model').disabled=!!cube
+    $('#title').textContent=cube?(cube.source==='estimated'?'Estimated hyperspectral cube':'Spectral cube'):'Hyperspectral analysis'
+    $('#overline').textContent=cube?cube.width+' × '+cube.height+' × '+cube.wavelengths.length+' bands':'Crimson Lab · Optics'
+    bandViews()
     const idle=mode==='idle'
     $('#entry').hidden=!idle;$('#cameraOptions').hidden=!idle
     $('#spectrum').hidden=idle
     $('#modal').classList.toggle('wide',!idle)
     if(idle){
-      $('#explain').textContent='Camera off. Audio is never requested.'
+      $('#explain').textContent='RGB estimates use a mathematical model. A calibrated hyperspectral camera is needed for measured spectra.'
       notice('');return
     }
-    $('#source').textContent=cube?'Imported · '+cube.source:mode==='still'?'Frozen · RGB estimate':'Camera · RGB estimate'
-    $('#explain').textContent=cube?'Source as labelled in your file. Each band uses its own display scale. The curve keeps the original units.':
+    $('#source').textContent=cube?(mode==='import'?'Imported · '+(cube.source==='simulated'?'Example':cube.source):'RGB inference · 31 bands'):mode==='still'?'Frozen · RGB estimate':'Camera · RGB estimate'
+    $('#explain').textContent=cube?(mode==='import'?'Source as labelled in your file. Each band uses its own display scale. The curve keeps the original units.':'Select a region on the image. Pin its curve, then choose another region. Each preview uses its own colour range. The graph compares the estimated relative intensities.'):
       'Align your face with the oval. Choose a patch on screen to inspect its estimated spectrum. The camera runs locally without audio. Closing this window stops it. No frames are saved.'
-    notice(cube?'This standalone cube has no session timestamp.':mode==='camera'&&tracking?'Face guide follows supported detections. Check the patch position.':'The oval is a positioning guide. Left and right refer to the screen.')
+    notice(cube?(mode==='import'?'This standalone cube has no session timestamp.':'The model estimates one possible spectrum per pixel from RGB. This cannot establish tissue chemistry. Save cube downloads a file that may identify a face. Keep it private.'):mode==='camera'&&tracking?'Face guide follows supported detections. Check the patch position.':'The oval is a positioning guide. Left and right refer to the screen.')
     paint()
   }
   function freeze(){
@@ -135,23 +180,60 @@ export function openLens(api){
     notice('Camera off. This frame stays in memory until you close the preview.');paint()
   }
   $('#freeze').onclick=freeze
+  function useCube(result){
+    stop();mode='created';cube=result;$('#paint').checked=true;$('#blend').value=100
+    reset();$('#modal').scrollTop=0
+  }
+  $('#generate').onclick=async()=>{
+    if(cube||mode==='idle')return
+    if(stream){
+      if(video.readyState<2)return
+      drawVideo(c,video);freeze()
+    }
+    const pixels=c.getImageData(0,0,W,H)
+    useCube(createCube(pixels,model))
+  }
+  $('#askCube').onclick=()=>{
+    if(!cube||!curve)return
+    const snapshot=cube,selected=band,location=point.slice(),oldPin=pin?.slice()
+    const caption=cube.sessionSec!=null?'Session '+(Math.floor(cube.sessionSec/60)+'m '+(cube.sessionSec%60).toFixed(2)+'s'):'Selected region'
+    const summary=[caption,'RGB-estimated spectrum. Relative intensity at 400–700 nm in 10 nm steps. Selected '+bands[band]+' nm.',curve.map(v=>fmt(v,4)).join(', '),pin?'Pinned region '+pin.map(v=>fmt(v,4)).join(', '):''].join('\n')
+    questionBox(api,{stamp:caption,summary},()=>openLens(api,snapshot,{point:location,band:selected,pin:oldPin}))
+  }
+  $('#saveCube').onclick=()=>{if(cube)save('crimson-estimated-cube.json',serializeCube(cube))}
+  $('#photo').onchange=async e=>{
+    const file=e.target.files[0]
+    if(!file)return
+    if(file.size>20*1024**2||!['image/jpeg','image/png','image/webp'].includes(file.type)){notice('Select a JPEG, PNG or WebP under 20 MiB.');return}
+    const btn=$('#camera');btn.disabled=true
+    try{
+      const image=await createImageBitmap(file)
+      if(!active||mode!=='idle'){image.close();return}
+      const scale=Math.max(W/image.width,H/image.height)
+      c.fillStyle='#000';c.fillRect(0,0,W,H)
+      c.drawImage(image,(W-image.width*scale)/2,(H-image.height*scale)/2,image.width*scale,image.height*scale)
+      image.close();mode='still';still=true;reset()
+      notice('The preview shows the central 4∶3 crop. Select Create 31-band cube to analyse it.')
+    }catch{notice('This photo did not open. Try a JPEG or PNG.')}
+    finally{btn.disabled=false;e.target.value=''}
+  }
   $('#sample').onclick=()=>{stop();cube=null;mode='idle';rect=[200,144,93,129];position();c.clearRect(0,0,W,H);out.clearRect(0,0,W,H);$('#paint').checked=false;reset()}
   $('#camera').onclick=async()=>{
-    if(stream)return
+    if(stream||mode!=='idle')return
     const btn=$('#camera');btn.disabled=true
     try{
       const acquired=await camera()
-      if(!active||document.hidden){stopCamera(acquired);return}
+      if(!active||mode!=='idle'||document.hidden){stopCamera(acquired);return}
       stream=acquired;video.srcObject=stream;await video.play()
       if(!active||!stream)return
       cube=null;mode='camera';still=false
       let detector=null
       try{if('FaceDetector' in window)detector=new FaceDetector({fastMode:true,maxDetectedFaces:1})}catch{}
-      tracking=!!detector;reset()
+      tracking=!!detector;drawVideo(c,video);reset()
       function frame(now){
         if(!active||still)return
         if(now-loop>85){
-          loop=now;drawVideo(c,video)
+          loop=now;drawVideo(c,video);if(video.readyState>=2)$('#generate').disabled=false
           if(detector&&!pending){
             pending=true
             detector.detect(src).then(faces=>{
@@ -178,12 +260,12 @@ export function openLens(api){
   canvas.onkeydown=e=>{
     if(e.key.startsWith('Arrow')){e.preventDefault();manual(point[0]+4*((e.key==='ArrowRight')-(e.key==='ArrowLeft')),point[1]+4*((e.key==='ArrowDown')-(e.key==='ArrowUp')))}
   }
-  $('#nm').oninput=e=>{band=+e.target.value;paint()}
+  $('#nm').oninput=e=>selectBand(+e.target.value)
   $('#paint').onchange=$('#blend').oninput=paint
   const observer=new ResizeObserver(()=>{if(active&&still)paint()})
   observer.observe(canvas)
   $('#pin').onclick=()=>{pin=pin?null:curve.slice();$('#pin').textContent=pin?'Clear pin':'Pin curve';paint()}
-  $('#curve').onclick=()=>save('crimson-curve.json',JSON.stringify({schema:'crimson/curve-v1',source:cube?.source||'estimated',model:cube?null:model?.id||'linear-smooth-v1',wavelengths:waves,units:cube?.units||'relative',curve,pin,region:{x:point[0]/W,y:point[1]/H}}))
+  $('#curve').onclick=()=>save('crimson-curve.json',JSON.stringify({schema:'crimson/curve-v1',source:cube?.source||'estimated',model:cube?(cube.model||null):model?.id||'linear-smooth-v1',wavelengths:waves,units:cube?.units||'relative',curve,pin,region:{x:point[0]/W,y:point[1]/H}}))
   for(const el of all('#model,#cube'))el.onchange=async()=>{
     try{
       const data=JSON.parse(await readFile(el.files[0],el.id==='cube'?48:1))
@@ -193,5 +275,8 @@ export function openLens(api){
       reset()
     }catch{if(active)notice('Invalid or oversized file. Check the Crimson file format.')}
   }
-  reset()
+  if(saved){
+    useCube(saved)
+    if(selection){point=selection.point;pin=selection.pin;$('#pin').textContent=pin?'Clear pin':'Pin curve';selectBand(selection.band)}
+  }else reset()
 }

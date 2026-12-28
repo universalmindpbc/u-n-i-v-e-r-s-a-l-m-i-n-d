@@ -101,3 +101,26 @@ test('the four musical overlays match the published Atlas, with continuous 24-po
   assert.equal(note(midi(440)),'A4')
   assert.match(classify([60,64,67,72]),/arpeggio/)
 })
+import {createCube,serializeCube,linear} from '../../Informatics/lab/spectra.js'
+import {momentSummary} from '../../Informatics/lab/questions.js'
+test('cube preserves spatial order and estimates each band from linear RGB before display',()=>{
+ const data=Uint8ClampedArray.from(Array.from({length:8},(_,i)=>i%4<2?[128,0,0,255]:[0,0,255,255]).flat())
+ const cube=readCube(JSON.parse(serializeCube(createCube({width:4,height:2,data}))))
+ assert.equal(cube.source,'estimated')
+ assert.deepEqual(cube.wavelengths,bands)
+ assert.equal(cube.data.length,62)
+ for(const [i,rgb] of [[0,[linear(128/255),0,0]],[1,[0,0,1]]])
+  estimate(rgb).forEach((v,k)=>assert.ok(Math.abs(cube.data[31*i+k]-v)<1e-6))
+})
+test('question preview preserves time and gaps and excludes private identifiers and hidden channels',()=>{
+ const s=fresh()
+ s.id='Test private identity';s.marks=[246]
+ s.data.hr=[[246,72]];s.data.eeg=[[246,123.456]]
+ s.annotations=[{t:246,label:'Test private label'}]
+ const {summary,example}=momentSummary(s,246,['hr'],18,5,'hr')
+ assert.equal(example,false)
+ assert.match(summary,/04:06.00 · Track 03:36.00/)
+ assert.match(summary,/72.000 bpm/)
+ assert.doesNotMatch(summary,/private|123.456|group means/)
+ assert.doesNotMatch(momentSummary(s,258,['hr'],18,5).summary,/72.000/)
+})

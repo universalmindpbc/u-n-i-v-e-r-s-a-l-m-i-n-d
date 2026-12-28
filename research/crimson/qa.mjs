@@ -7,7 +7,7 @@ const {chromium}=createRequire(import.meta.url)('playwright')
 const stage=process.argv.includes('staging')
 const root='https://staging.universalmind.tv'
 const url=stage?root+'/informatics/lab/':pathToFileURL(path.resolve('Informatics/lab/index.html')).href
-const dir=process.env.QA_DIR||'/private/tmp/crimson-tests-20261228'
+const dir=process.env.QA_DIR||'/private/tmp/crimson-entry-tests-20261228'
 fs.mkdirSync(dir,{recursive:true})
 const browser=await chromium.launch({headless:true,args:['--enable-automation','--mute-audio','--disable-background-networking',...stage?[]:['--allow-file-access-from-files']]})
 const cdp=await browser.newBrowserCDPSession()
@@ -38,7 +38,17 @@ try{
  page.setDefaultTimeout(6500)
  await page.goto(url,{waitUntil:'domcontentloaded'})
  await page.waitForSelector('.lane')
- await check(1440,900);await shot('overview')
+ assert.equal(await page.innerText('#mode').then(s=>s.toLowerCase()),'ready')
+ assert.equal(await page.locator('.lane').count(),9)
+ assert.ok(!/simulation|simulated|proxies/i.test(await page.innerText('body')))
+ await page.locator('#navigation').hover();await page.waitForSelector('#brand-tagline',{state:'visible'})
+ assert.match(await page.innerText('#brand-tagline'),/A bioinformatics platform for mental health/)
+ await page.mouse.move(0,0)
+ await check(1440,900);await shot('start')
+ await check(390,844);await shot('mobile-start')
+ await click('#new');await shot('devices-mobile');await close()
+ await check(1280,720);await click('#new');await shot('devices');await close()
+ await click('#example');await check(1440,900);await shot('overview')
  await click('[data-view=deck][aria-pressed]');await shot('deck')
  await click('[data-view=detail][aria-pressed]');await shot('detail')
  await click('[data-view=stack][aria-pressed]')
@@ -85,16 +95,32 @@ async function interactions(){
  await close()
  await check(1280,800)
  assert.equal(await page.locator('.lane').count(),9)
- await click('[data-optics=lab]');assert.ok(await page.isHidden('[data-key=estimated]'))
- await click('[data-optics=rgb]');assert.ok(await page.isHidden('[data-key=measured]'))
- await click('[data-optics=both]')
+ await click('button[data-optics=lab]');assert.ok(await page.isHidden('[data-key=estimated]'))
+ await click('button[data-optics=rgb]');assert.ok(await page.isHidden('[data-key=measured]'))
+ await click('button[data-optics=both]')
  await click('[data-lane=atlas] .label')
  assert.equal(await page.locator('[data-abs]').count(),64)
  assert.match(await content(),/beat 57 of 64/)
  await click('[data-abs="440"]')
  assert.match(await content(),/beat 56 of 64/)
  await close()
- await click('#lens');await click('#trial');assert.ok(await page.isChecked('#shen'));assert.ok(await page.isDisabled('#start'));await close()
+ await click('#lens');await click('#trial');if(stage)assert.ok(await page.isChecked('#shen'));assert.ok(await page.isDisabled('#start'));await close()
+ const graph=page.locator('[data-key=hr]')
+ const box=await graph.boundingBox()
+ for(const method of ['right','double']){
+   const x=box.x+box.width*246/600,y=box.y+box.height/2
+   if(method==='right')await page.mouse.click(x,y,{button:'right'})
+   else await page.mouse.dblclick(x,y)
+   await page.waitForSelector('#question')
+   const stamp=(await page.textContent('#shared')).split('\n')[0]
+   console.log(method,stamp,box,await graph.boundingBox())
+   assert.match(stamp,/Session 04:06\.00/)
+   assert.match(await page.textContent('#shared'),/Generated example/)
+   await click('#oxtr');assert.match(await page.inputValue('#question'),/OXTR/)
+   await shot('marker');await close()
+ }
+ await click('#library');await click('#demo')
+ await click('#clock');await page.selectOption('#origin',{label:'Session'});await page.fill('#time','04:10');await click('#jump button')
  await click('#marks');assert.match(await content(),/03:36/);await close()
  await click('#inspect');await click('#pin');await click('#next');await click('#inspect')
  assert.match(await content(),/A · P001/);await click('#pin')
@@ -125,7 +151,7 @@ async function interactions(){
    const fake=document.createElement('canvas')
    fake.width=400;fake.height=300
    const c=fake.getContext('2d')
-   const paint=()=>{c.fillStyle='#b27c58';c.fillRect(0,0,400,300)}
+   const paint=()=>{const ramp=c.createLinearGradient(0,0,400,300);ramp.addColorStop(0,'#396092');ramp.addColorStop(.55,'#b27c58');ramp.addColorStop(1,'#449b81');c.fillStyle=ramp;c.fillRect(0,0,400,300)}
    paint()
    Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:async opts=>{
      if(opts.audio!==false)throw Error('Unexpected microphone request')
@@ -137,6 +163,17 @@ async function interactions(){
  await click('[data-x="0"]');await click('#pin');await click('[data-x=".49"]')
  await click('#freeze')
  assert.equal(await page.evaluate(()=>window.testStream.getTracks()[0].readyState),'ended')
+ await click('#generate');await page.waitForSelector('#saveCube')
+ assert.equal(await page.locator('#bandViews button').count(),6)
+ await click('[data-band="6"]')
+ assert.match(await content(),/460 nm/)
+ await click('#pin');await click('[data-x=".49"]')
+ await shot('created')
+ const generated=JSON.parse(await save('#saveCube'))
+ assert.equal(generated.source,'estimated');assert.equal(generated.values.length,200*150*31)
+ await click('#askCube');assert.ok(await page.isDisabled('#send'))
+ assert.match(await page.textContent('#shared'),/RGB-estimated spectrum/)
+ await click('#resume');assert.match(await content(),/460 nm/)
  await close()
  await click('#new');assert.ok(await page.isDisabled('#start'));await click('#consent');await click('#optics');await click('#start')
  await page.waitForSelector('#timer');await page.waitForTimeout(500)
@@ -148,12 +185,17 @@ async function interactions(){
  assert.match(await content(),/590 nm/)
  await click('#hyperspectral');await page.waitForTimeout(250)
  assert.deepEqual(await pixel(),original)
+ await click('#snap')
  await page.keyboard.press('Space')
  await click('#finish')
+ await click('#cubeEntry');await page.waitForSelector('#saveCube');await close()
+ await click('#ask')
+ assert.ok(await page.isDisabled('#send'));await click('#share')
+ assert.ok(await page.isEnabled('#send'));await close()
  assert.equal(await page.evaluate(()=>window.testStream.getTracks()[0].readyState),'ended')
- assert.ok(await page.isHidden('#ask'));assert.ok(await page.isHidden('#group'))
+ assert.ok(await page.isVisible('#ask'));assert.ok(await page.isHidden('#group'))
  await click('#export');const run=JSON.parse(await save('#json'));await close()
- assert.equal(run.marks.length,1);assert.equal(run.data.estimated[0][1].length,31);assert.ok(run.data.redness[0][1]>0)
+ assert.equal(run.cube,undefined);assert.equal(run.marks.length,1);assert.equal(run.data.estimated[0][1].length,31);assert.ok(run.data.redness[0][1]>0)
  assert.doesNotMatch(JSON.stringify(run),/data:image|data:audio|token|blob:/)
  await click('#library');await page.setInputFiles('#file',file('replay.json',run))
  await page.waitForSelector('#modal',{state:'hidden'})
@@ -176,6 +218,15 @@ async function interactions(){
  await finish()
  page=await browser.newPage({viewport:{width:1280,height:780}})
  page.setDefaultTimeout(15000)
+ // Never enter native fullscreen during QA. Verify dispatch, target, activation and fallback.
+ await page.addInitScript(()=>{
+   window.qaLaunch=[]
+   Element.prototype.requestFullscreen=function(){
+     window.qaLaunch.push([this.id,navigator.userActivation.isActive])
+     return Promise.reject(new DOMException('Deliberate QA refusal','NotAllowedError'))
+   }
+   Element.prototype.webkitRequestFullscreen=Element.prototype.requestFullscreen
+ })
  page.on('pageerror',err=>errors.push(err.message))
  const home=root+'/informatics/'
  for(const [i,slug] of ['research/','quantum/','lab/','research/learning/'].entries()){
@@ -199,10 +250,20 @@ async function interactions(){
    await page.setViewportSize(i===3?{width:390,height:844}:{width:1280,height:780})
    await page.locator('.research-paths a[href="/informatics/'+slug+'"]').click()
    await page.waitForURL(home+slug)
+   assert.deepEqual(await page.evaluate(()=>window.qaLaunch),[[slug==='lab/'?'crimson-frame':'experience',true]])
    if(slug==='lab/'){
-     await page.waitForSelector('.lane')
-     assert.equal(await page.locator('#about').textContent(),'CRIMSON LAB')
+     const lab=page.frameLocator('#crimson-frame')
+     await lab.locator('.lane').first().waitFor()
+     assert.equal(await lab.locator('#about').textContent(),'CRIMSON LAB')
      assert.match(await page.title(),/^Crimson Lab/)
+     await lab.locator('#lens').click();await lab.locator('#trial').click()
+     const hasShen=await lab.locator('#shen').isEnabled()
+     console.log('Lab embedded Shen',hasShen)
+     if(!hasShen)assert.ok(await lab.locator('a[href="/informatics/lab/#shen"]').isVisible())
+     await lab.locator('#close').click()
+     await lab.locator('#home').click()
+     await page.waitForURL(home)
+     await page.waitForSelector('#launch')
    }
    else {
      const id=slug==='research/learning/'?'connect':slug.slice(0,-1)
@@ -224,8 +285,9 @@ async function interactions(){
  await page.waitForSelector('.lane')
  console.log('Informatics menu order and Learning to Lab journey passed')
  if(process.argv.includes('gpt')){
-   await click('#ask')
-   await page.fill('#question','In two sentences explain what the simulated heart rate group mean at this time represents, including excluded listeners.')
+   await click('#example')
+   await page.locator('[data-key=hr]').click({button:'right'})
+   await page.fill('#question','Explain this generated example heart rate group mean and excluded listeners in two sentences.')
    const response=page.waitForResponse(r=>r.url()==='https://informatics-universal-one-staging.universalmind.workers.dev/research'&&r.request().method()==='POST',{timeout:100000})
    await click('#send')
    const result=await response,body=await result.json()
@@ -233,7 +295,7 @@ async function interactions(){
    assert.equal(result.status(),200)
    assert.ok(body.providerResponses.some(r=>r.status==='completed')&&body.answer.length>40)
    await page.waitForFunction(answer=>document.querySelector('#answer').textContent.startsWith(answer),body.answer)
-   assert.match(body.answer,/simulat/i)
+   assert.match(body.answer,/generat|example|synthetic|simulat/i)
    await shot('universal-one')
    console.log('Universal One returned a completed OpenAI response displayed in the lab.')
  }

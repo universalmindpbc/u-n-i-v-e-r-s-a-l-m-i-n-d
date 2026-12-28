@@ -9,9 +9,10 @@ export function decodeHeart(view){
   if(flags&16)for(;i<view.byteLength;i+=2)rr.push(1000*view.getUint16(i,true)/1024)
   return {hr,rr,contact:flags&4?!!(flags&2):null}
 }
-export async function connectStrap(signal,receive,disconnected){
+export async function connectStrap(signal,receive,disconnected,other=null){
   const device=await navigator.bluetooth.requestDevice({filters:[{services:['heart_rate']}]})
   signal.throwIfAborted()
+  if(other&&device.id===other.id)throw Error('Choose separate devices for the watch and strap.')
   let ch
   function read(e){
     try{receive(decodeHeart(e.target.value))}
@@ -32,5 +33,7 @@ export async function connectStrap(signal,receive,disconnected){
     device.addEventListener('gattserverdisconnected',disconnected)
     ch.addEventListener('characteristicvaluechanged',read)
     await ch.startNotifications()
+    signal.throwIfAborted()
+    return device
   }catch(e){close();throw e}
 }
