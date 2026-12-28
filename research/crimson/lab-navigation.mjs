@@ -75,7 +75,20 @@ try {
  async function white(){
   await quantum.locator('[data-quantum-background=white][aria-pressed=true]').waitFor()
   assert.equal(await quantum.locator('body').evaluate(b=>getComputedStyle(b).backgroundColor),'rgb(255, 255, 255)')
-  await p.waitForFunction(()=>getComputedStyle(document.querySelector('#experience')).backgroundColor==='rgb(255, 255, 255)'&&getComputedStyle(document.querySelector('#film')).visibility==='hidden')
+  await p.waitForFunction(()=>getComputedStyle(document.querySelector('#quantum-panel')).backgroundColor==='rgb(255, 255, 255)')
+  const header=await p.evaluate(()=>{
+   const style=selector=>getComputedStyle(document.querySelector(selector))
+   return {
+    film:style('#film').visibility,
+    bar:style('#experience>header').backgroundColor,
+    menu:style('#atlas-menu').backgroundColor,
+    current:style('#atlas-menu [aria-current=page]').color
+   }
+  })
+  assert.equal(header.film,'visible')
+  assert.equal(header.bar,'rgba(0, 0, 0, 0)')
+  assert.match(header.menu,/^rgba?\(11, 17, 22[,)]/)
+  assert.equal(header.current,'rgb(255, 255, 255)')
  }
  await visit('quantum/')
  await quantum.locator('[data-quantum-background]').first().waitFor()

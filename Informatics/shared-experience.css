@@ -19,5 +19,8 @@ body.in-lab .uo{display:none!important}
 .crimson-start{display:grid;align-content:center;justify-items:center;gap:18px}
 .crimson-start button{color:#ff8aa0;background:transparent;border:0;cursor:pointer;font:inherit}
 #crimson-view .crimson-start[hidden]{display:none}
-html:not([data-quantum-reading=video]):not([data-quantum-reading=black]) #experience[data-area=quantum],html:not([data-quantum-reading=video]):not([data-quantum-reading=black]) #experience[data-area=quantum] .film-shade{background:#fff;color:#172b35}
-html:not([data-quantum-reading=video]):not([data-quantum-reading=black]) #experience[data-area=quantum] #film{visibility:hidden}
+/* White covers the reading panel only. Keep the shared masthead over the film. */
+html:not([data-quantum-reading=video]):not([data-quantum-reading=black]) #experience[data-area=quantum] #quantum-panel{background:#fff}
+html[data-quantum-reading=black] #experience[data-area=quantum],
+html[data-quantum-reading=black] #experience[data-area=quantum] .film-shade{background:#000}
+html[data-quantum-reading=black] #experience[data-area=quantum] #film{visibility:hidden}
