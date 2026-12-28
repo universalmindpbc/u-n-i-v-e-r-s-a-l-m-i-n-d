@@ -71,10 +71,18 @@
 @media(max-height:455px){
   #landing{padding-top:6px;padding-bottom:72px}
   #landing .access-flower{width:52px}
-  #landing .research-paths{width:min(74vw,810px)}
+  #landing .research-paths{width:min(calc(100vw - 208px),810px)}
   #landing .ai-wiki-link{bottom:auto}
   #landing .research-paths a{font-size:10px;text-wrap:balance}
 }
 @media(max-height:455px) and (max-width:610px){
-  #landing .research-paths{width:min(70vw,420px)}
+  #landing .research-paths{width:min(68vw,410px)}
+}
+@media(max-height:455px) and (min-width:490px) and (max-width:610px){
+  #landing .research-paths{grid-template-columns:repeat(4,minmax(0,1fr));width:calc(100vw - 174px)}
+  #landing .research-paths a{font-size:9px;letter-spacing:0}
+  #landing .research-paths a:nth-child(3)::before{display:block}
+  #landing .access-shell{padding:3px}
+  #landing .access-flower{width:40px}
+  #landing .access-title{margin-bottom:12px}
 }

@@ -76,7 +76,7 @@ async function interactions(){
    assert.ok(await page.evaluate(()=>crossOriginIsolated&&!!window.SharedArrayBuffer))
    await click('#navigation');await checkNav('#destinations');await page.keyboard.press('Escape')
  }
- for(const [width,height] of [[768,1024],[820,620],[1024,768],[1180,820],[1920,1080],[360,740],[390,844]]){
+ for(const [width,height] of [[768,1024],[820,620],[861,640],[971,640],[1024,768],[1271,720],[401,800],[476,855],[1180,820],[1920,1080],[360,740],[390,844]]){
    await check(width,height)
  }
  await click('#about');await check(360,740);await click('#roadmap');await check(320,680)
@@ -182,6 +182,7 @@ async function interactions(){
    await page.goto(home,{waitUntil:'domcontentloaded'})
    await page.waitForSelector('#launch:enabled')
    assert.equal(await page.locator('.research-paths a svg').count(),4)
+   assert.equal(await page.locator('.research-paths').getByRole('link',{name:'Lab',exact:true}).textContent(),'Lab')
    if(i===0)for(const [width,height] of [[1440,900],[1280,720],[1024,768],[768,1024],[390,844],[375,667],[320,640],[844,390],[667,375],[568,320]]){
      await page.setViewportSize({width,height});await page.waitForTimeout(200)
      const bounds=await page.evaluate(()=>{
@@ -198,7 +199,11 @@ async function interactions(){
    await page.setViewportSize(i===3?{width:390,height:844}:{width:1280,height:780})
    await page.locator('.research-paths a[href="/informatics/'+slug+'"]').click()
    await page.waitForURL(home+slug)
-   if(slug==='lab/')await page.waitForSelector('.lane')
+   if(slug==='lab/'){
+     await page.waitForSelector('.lane')
+     assert.equal(await page.locator('#about').textContent(),'CRIMSON LAB')
+     assert.match(await page.title(),/^Crimson Lab/)
+   }
    else {
      const id=slug==='research/learning/'?'connect':slug.slice(0,-1)
      await page.waitForSelector('#'+id+'-panel:not([hidden])')
