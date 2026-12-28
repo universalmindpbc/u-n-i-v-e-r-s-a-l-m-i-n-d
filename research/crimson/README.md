@@ -1,0 +1,36 @@
+# Crimson Lab
+
+The Informatics route is /informatics/lab/. It starts with a generated 100-listener example. The regular I AM login stays separate. The Lab is a research prototype. It has no account system, clinical interpretation, protected participant vault or published human experiment. Use a separate authorised research environment for human data.
+
+## Review and capture
+
+Select the session identifier to change listener or visit, import data or reopen the last session in memory. Select the clock for track or session time. A simulated marker at track 03:36 precedes track 03:40 by four seconds. The experiment starts 30 seconds before playback. The closing baseline begins at session 09:30. The recorder uses a monotonic browser clock. The media event map preserves actual playback anchors. Browser notification times include device and transport latency. External signals need a common time reference and a separate drift check before interpretation.
+
+New experiment offers silent rehearsal, local user-authorised music analysis, a guided RGB region, Shen continuous heart rate and a Bluetooth strap. No microphone, frame archive or background upload. The selected camera is stopped on closing. An interruption on tab hide ends capture. Shen requests a short-lived single-measurement credential through the existing I AM broker and requires a compatible licence. Verify signal quality, scan accounting, ten-minute completion and device timing with the provider and hardware before study use. The Shen readout uses a rolling four-second estimate and is not instantaneous heart rate. Strap notifications can include RR intervals. ECG waveforms, Muse EEG and Immersion scores require timed imports. No clinical interpretation of Immersion outputs. The optics patch is guided, with clipping detection only. It does not verify face position, motion or illumination.
+
+CSV signal import accepts a header followed by ascending seconds from session start and one numeric value in the displayed unit. Use separate files per signal. Example column names are time_s,eeg_uV. For measured or estimated HSI, provide a timestamp plus 31 relative band values in ascending order from 400 to 700 nm. Blank bands remain missing. Keep native research files and camera calibration separately. Import never provides consent or licence verification.
+
+The lens opens local crimson/cube-v1 JSON containing width, height, wavelengths (ascending nm), source (measured, estimated or simulated), units (relative, counts or reflectance) and values (row-major pixels, bands contiguous). Display is a compact educational preview. Each frame uses its own visual range. Exported curves preserve values. The lens displays arbitrary native bands. The 31-band time series uses only overlapping reference bands. The browser does not infer out-of-range measurements.
+
+The session JSON includes source-rate imported values, quality flags, annotations and music time anchors. The 1 Hz CSV is for review only. A simulation export records the generator version and session settings. Use the session library to regenerate the simulation. Keep participant exports in protected storage outside Git and the website. Reloading clears the in-memory library.
+
+## Research tools
+
+Run node --test research/crimson/check.mjs and python3 research/crimson/check_fit.py with NumPy. Playwright QA uses node research/crimson/qa.mjs locally and adds staging gpt for a live synthetic question. Use a separate headless process with --mute-audio and no hardware permissions. Scripts require Playwright via NODE_PATH or a local installation.
+
+For local read-only MCP, launch node with the absolute path of research/crimson/mcp.mjs as the argument. The stdio tool crimson_simulation_window accepts trackSeconds, radiusSeconds, wavelengthNm and alignment. The defaults use a five-second half-window, 580 nm and a fixed playback time. Set trackSeconds to 220 for 03:40. The tool returns aggregate simulation statistics only. Remote MCP access to participants is outside this release.
+
+## Optical models
+
+The browser uses a smooth covariance prior with illustrative camera response curves. It returns one plausible spectrum from RGB. It does not reproduce a patented product. The optional offline polynomial ridge baseline uses paired training images and explicit independent test participants, acquisitions and camera profiles. It calculates held-out RMSE, per-band RMSE and mean spectral angle. It cannot determine tissue chemistry or gene expression. Compare against calibrated, synchronised independent measurements before using estimates in research.
+
+Use python3 research/crimson/fit.py PRIVATE/manifest.json PRIVATE/model.json on permitted training files only. The manifest contains bands_nm (the 31 wavelengths above) and pairs. Each pair has subject, camera, acquisition, split (train or test), rgb, hsi and encoding (srgb or linear-rgb). Paths are relative to the manifest. Supply aligned .npy, .npz or .mat arrays, channels last unless rgb_axis and hsi_axis are provided. Optional rgb_key and hsi_key name arrays. Supply rgb_scale and hsi_scale for non-normalised input, plus an optional mask file. MATLAB uses SciPy or h5py depending on version. Select the visible subset explicitly and verify the camera profile and orientation. Load the model in Spectral lens under How the lens works. The default live recorder uses the smooth prior. The training test generates all samples locally. No Hyper-Skin files, learned weights or licence are distributed.
+
+## References
+
+- [Hyper-Skin data access](https://hyper-skin-2023.github.io/)
+- [SpectralSeq study](https://pubmed.ncbi.nlm.nih.gov/40628527/) and [earlier HyperSeq record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254034)
+- [Shen configuration](https://developer.shen.ai/getting-started/configuration)
+- [Bluetooth Heart Rate Service](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/HRS_v1.0/out/en/index-en.html)
+
+The roadmap describes intended collaboration. It makes no claim of partnership, assay validation, biological causation or facial detection of gene expression.

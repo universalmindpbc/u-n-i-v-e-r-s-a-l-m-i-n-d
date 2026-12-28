@@ -1,15 +1,31 @@
 'use strict';
 // Shared labels, order and destinations for every Universal Informatics menu.
 (() => {
-  const root = new URL('.', document.currentScript.src);
-  const entries = Object.freeze(window.PortalRoutes.data.portals.find(p=>p.id==='informatics').entries.map(item=>Object.freeze({...item})));
+  // Learning is an existing shell document. The lab needs a top-level camera context.
+  const destinations = [
+    {id:'learning',label:'Learning',url:'/informatics/research/learning/'},
+    {id:'lab',label:'Lab',url:'/informatics/lab/'}
+  ];
+  const entries = Object.freeze(window.PortalRoutes.data.portals.find(p=>p.id==='informatics').entries.flatMap(item=>
+    item.id==='research' ? [item,...destinations] : [item]
+  ).map(item=>Object.freeze({...item})));
   window.InformaticsNavigation = Object.freeze({entries});
   const entryURL=id=>new URL(entries.find(e=>e.id===id).url,location.origin).href;
   for (const menu of document.querySelectorAll('[data-global-menu]')) {
     const surface = menu.dataset.globalMenu;
+    menu.style.maxHeight='calc(100dvh - 100px)';
+    menu.style.overflowY='auto';
     menu.replaceChildren(...entries.map(({id, label}) => {
       const item = document.createElement('a');
       item.href = entryURL(id); item.setAttribute('role', 'menuitem'); item.tabIndex = -1; item.textContent = label;
+      if (surface === 'lab' || id === 'lab' || id === 'learning') {
+        if (surface === 'lab') {
+          item.tabIndex = 0;
+          if (id === 'lab') item.setAttribute('aria-current','page');
+          else { item.target='_blank'; item.rel='noopener'; }
+        } else if (id === 'lab' || surface !== 'main') item.target='_top';
+        return item;
+      }
       if (surface === 'main') {
         if (id === 'about') item.dataset.about = '';
         else if (id === 'transcription') item.dataset.area = id;

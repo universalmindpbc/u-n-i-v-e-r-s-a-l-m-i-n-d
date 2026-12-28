@@ -1,0 +1,96 @@
+// Crimson optics. All estimates use a labelled prior. Radiometry and RGB stay separate.
+export const bands = Array.from({length:31},(_,i)=>400+i*10)
+export const clamp = (x,lo=0,hi=1)=>Math.min(hi,Math.max(lo,x))
+export const bell = (x,m,s)=>Math.exp(-.5*((x-m)/s)**2)
+const sum = xs=>xs.reduce((a,b)=>a+b,0)
+const dot = (a,b)=>sum(a.map((v,i)=>v*b[i]))
+const normalize = a=>a.map(v=>v/sum(a))
+const transpose = a=>a[0].map((_,i)=>a.map(r=>r[i]))
+const multiply = (a,b)=>{const cols=transpose(b);return a.map(row=>cols.map(c=>dot(row,c)))}
+function invert(a) {
+  const n=a.length, rows=a.map((r,i)=>[...r,...r.map((_,j)=>+(i===j))])
+  for(let i=0;i<n;i++){
+    let p=i
+    for(let j=i+1;j<n;j++)if(Math.abs(rows[j][i])>Math.abs(rows[p][i]))p=j
+    if(Math.abs(rows[p][i])<1e-10)throw Error('Unstable camera profile')
+    ;[rows[p],rows[i]]=[rows[i],rows[p]]
+    const f=rows[i][i]
+    rows[i]=rows[i].map(v=>v/f)
+    for(let j=0;j<n;j++)if(i!==j){
+      const c=rows[j][i]
+      rows[j]=rows[j].map((v,k)=>v-c*rows[i][k])
+    }
+  }
+  return rows.map(r=>r.slice(n))
+}
+export const sensor=[605,545,455].map((c,i)=>normalize(bands.map(w=>bell(w,c,[42,36,31][i]))))
+export const project=curve=>sensor.map(r=>dot(r,curve))
+// Linear minimum mean square estimator under a smooth spectral prior.
+const covariance=bands.map(a=>bands.map(b=>.3+.7*bell(a,b,48)))
+const prior=multiply(covariance,transpose(sensor))
+const gram=multiply(sensor,prior)
+export const weights=multiply(prior,invert(gram.map((r,i)=>r.map((v,j)=>v+(i===j?.012:0)))))
+export const linear=v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4
+export const estimate=(rgb,model)=> {
+  if(!model)return weights.map(r=>clamp(dot(r,rgb)))
+  const [r,g,b]=rgb, features=[1,r,g,b,r*r,g*g,b*b,r*g,g*b,b*r]
+  return model.weights.map(row=>clamp(dot(row,features)))
+}
+export function readModel(o){
+  if(o?.schema!=='crimson/rgb31-v1'||o.encoding!=='linear-rgb'||!Array.isArray(o.weights)||o.weights.length!==31||
+    !o.weights.every(r=>Array.isArray(r)&&r.length===10&&r.every(x=>Number.isFinite(x)&&Math.abs(x)<1e4))||
+    typeof o.id!=='string'||!/^[a-z0-9_.-]{1,64}$/i.test(o.id))throw Error('Expected a Crimson RGB31 model.')
+  return {schema:o.schema,encoding:o.encoding,id:o.id,weights:o.weights}
+}
+export function difference(a,b){
+  const pairs=a.map((v,i)=>[v,b[i]]).filter(r=>r.every(Number.isFinite))
+  if(!pairs.length)return null
+  const [x,y]=transpose(pairs), norm=Math.sqrt(dot(x,x)*dot(y,y))
+  return {n:x.length,rmse:Math.sqrt(sum(x.map((v,i)=>(v-y[i])**2))/x.length),
+    angle:norm?Math.acos(clamp(dot(x,y)/norm,-1,1))*180/Math.PI:null}
+}
+export function resample(wavelengths,values) {
+  return bands.map(n=>{
+    const j=wavelengths.findIndex(w=>w>=n)
+    if(j<0||n<wavelengths[0])return null
+    if(wavelengths[j]===n)return values[j]
+    const a=wavelengths[j-1],b=wavelengths[j]
+    return (values[j-1]*(b-n)+values[j]*(n-a))/(b-a)
+  })
+}
+// An educational false-colour scale, kept independent of the wavelength axis.
+const thermal=[[14,10,43],[44,30,100],[25,73,154],[8,146,183],[61,211,192],[246,227,134],[255,137,61],[234,49,67],[255,223,209]]
+export const palette=Array.from({length:256},(_,i)=>{
+  const p=i/255*(thermal.length-1), j=Math.min(thermal.length-2,Math.floor(p))
+  return thermal[j].map((c,k)=>Math.round(c+(p-j)*(thermal[j+1][k]-c)))
+})
+export const colour=x=>palette[Math.round(clamp(x)*255)]
+export function exampleCurve(t,p=1,side=0){
+  const peak=bell(t,220+(p%7-1)*.6,6)
+  const change=.26*bell(t,220,15)+.09*peak+.15*bell(t,94,13)+.14*bell(t,401,26)+.042*Math.sin(t*.096)+.025*Math.cos(t*.88)
+  return bands.map(w=>.13+.22/(1+Math.exp((588-w)/29))+change+.04*Math.sin(w/17+p*.01)+
+    .07*bell(w,485,15)-.06*bell(w,545,9)+.024*Math.cos(t*.23+w*.03+side)+
+    (.04+.1*peak)*bell(w,580+side*12,14)+.022*Math.sin(.05*t+p))
+}
+export function readCube(c){
+  const {width:w,height:h,wavelengths:lambda,values,source,units}=c||{}
+  if(c?.schema!=='crimson/cube-v1'||![w,h].every(n=>Number.isInteger(n)&&n>0&&n<=1024)||
+    !Array.isArray(lambda)||lambda.length<2||lambda.length>512||!lambda.every((v,i)=>Number.isFinite(v)&&v>0&&(!i||v>lambda[i-1]))||
+    !Array.isArray(values)||values.length!==w*h*lambda.length||values.length>8000000||!values.every(Number.isFinite)||
+    !['measured','estimated','simulated'].includes(source)||!['reflectance','relative','counts'].includes(units))
+    throw Error('Expected a Crimson cube with ascending wavelengths and one spectrum per pixel.')
+  const data=Float32Array.from(values)
+  if(!data.every(Number.isFinite))throw Error('Cube values out of range.')
+  return {width:w,height:h,wavelengths:lambda,source,units,data}
+}
+export function region(cube,x,y,r){
+  const {width:w,height:h,wavelengths,data}=cube, mean=wavelengths.map(()=>0)
+  let n=0
+  for(let j=Math.max(0,Math.floor(y-r));j<=Math.min(h-1,y+r);j++)
+    for(let i=Math.max(0,Math.floor(x-r));i<=Math.min(w-1,x+r);i++){
+      if((x-i)**2+(y-j)**2>r*r)continue
+      for(let k=0;k<mean.length;k++)mean[k]+=data[(j*w+i)*mean.length+k]
+      n++
+    }
+  return n?mean.map(v=>v/n):null
+}

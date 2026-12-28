@@ -1,0 +1,253 @@
+import {icons,icon,sigil} from './icons.js'
+import {sim,isSim,sample,clock,lanes,ids,numeric,songTime} from './session.js'
+import {clamp} from './spectra.js'
+import {timeline,overview,flight,step,fmt} from './charts.js'
+import {panels} from './panels.js'
+import {openLens} from './lens.js'
+import {experiment} from './experiment.js'
+
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+const modal=$('#modal'), display=$('#display')
+const state={s:sim(),t:250,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
+const ranges=[600,300,120,60,30,10,5,2]
+let timer,stopModal,lastFrame=0,animation=0,playStart=0,playTime=0
+const status=msg=>{
+  clearTimeout(timer)
+  $('#toast').textContent=msg;$('#toast').hidden=false
+  timer=setTimeout(()=>$('#toast').hidden=true,3100)
+}
+function pause(){
+  state.playing=false;cancelAnimationFrame(animation)
+  $('#play').innerHTML=icon('play');$('#play').ariaLabel='Play timeline'
+}
+function clearModal(){const fn=stopModal;stopModal=null;fn?.()}
+function show(title,overline,html,wide=false,cleanup=null){
+  clearModal()
+  if(!state.live)pause()
+  $('#title').textContent=title;$('#overline').textContent=overline
+  $('#content').innerHTML=html
+  icons($('#content'))
+  modal.classList.toggle('wide',wide)
+  stopModal=cleanup
+  if(!modal.open)modal.showModal()
+  modal.scrollTop=0
+}
+function close(){if(state.live){state.endRecording();return}clearModal();modal.close()}
+modal.addEventListener('cancel',e=>{e.preventDefault();close()})
+modal.addEventListener('click',e=>{
+  const r=modal.getBoundingClientRect()
+  if(e.target===modal&&(e.clientX<r.left||e.clientY<r.top||e.clientX>r.right||e.clientY>r.bottom))close()
+})
+$('#close').onclick=close
+function unit(k){
+  if(k==='response'&&!isSim(state.s))return 'tap'
+  if(['measured','estimated'].includes(k))return (400+10*state.band)+' nm'
+  return lanes[k][2]
+}
+function val(k,t=state.t){
+  const v=numeric(state.s,k,t,state.band)
+  return fmt(v,['ecg','measured','estimated'].includes(k)?3:['hr','beats','response','pitch'].includes(k)?0:1)
+}
+function label(k){
+  if(k==='response'&&!isSim(state.s))return 'Self-report'
+  if(k==='measured'&&isSim(state.s))return 'Lab HSI'
+  return lanes[k][0]
+}
+function source(k){
+  if(isSim(state.s))return lanes[k][1]
+  if(k==='response')return 'Frisson markers'
+  if(state.s.source==='import')return 'Local import'
+  return state.s.data[k]?.length?lanes[k][1]:'No source'
+}
+const api={$,all,state,show,close,status,render,draw,update,seek,load,mark,unit,val,label,source,zoom,pause}
+const p=panels(api)
+function load(s,t=250){
+  pause();if(isSim(state.s)!==isSim(s))state.pin=null;state.s=s;state.t=t;state.span=600;state.start=0
+  if(!isSim(s))state.local=s
+  state.visible=isSim(s)?ids.slice():[...new Set([...Object.keys(s.data),'response'])]
+  close();render()
+}
+function render(){
+  const {s,view,visible}=state
+  display.dataset.view=view
+  $('#mode').textContent=isSim(s)?'Simulation':state.live?'Recording':s.source==='import'?'Imported':'Local only'
+  $('#who').textContent=s.id
+  $('#group').hidden=!isSim(s)
+  $('#ask').hidden=!isSim(s)
+  $('#flight').hidden=view!=='deck'
+  $('#marks span').textContent=s.marks.length+' marker'+(s.marks.length===1?'':'s')
+  $('#caption').textContent=isSim(s)?'Simulated signals · 100 listeners':'Private to this tab'
+  all('[data-view][aria-pressed]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
+  $('#lanes').innerHTML=visible.map(k=>'<div class="lane" style="--tint:'+lanes[k][3]+'" data-lane="'+k+'">'+
+    '<button class="label">'+icon(lanes[k][4])+'<div><strong>'+label(k)+'</strong><small>'+source(k)+'</small></div></button>'+
+    '<div class="graph"><canvas aria-label="'+label(k)+' signal"></canvas></div><button class="read" aria-label="Inspect '+label(k)+'"><b></b><small>'+unit(k)+'</small></button></div>').join('')
+  all('.lane').forEach(el=>{
+    const k=el.dataset.lane
+    el.querySelector('.label').onclick=()=>p.channel(k)
+    el.querySelector('.read').onclick=()=>p.inspect(k)
+    bindGraph(el.querySelector('canvas'),k)
+  })
+  $('#lanes').style.minHeight=visible.length*(innerWidth>760?49:62)+'px'
+  $('#flight').innerHTML=['eeg','hr','beats','measured','estimated','response'].map(k=>'<button class="tile" data-k="'+k+'" style="--tint:'+lanes[k][3]+'"><div><b>'+label(k)+'</b><small>'+source(k)+'</small></div><strong></strong><canvas></canvas></button>').join('')
+  all('.tile').forEach(el=>el.onclick=()=>p.channel(el.dataset.k))
+  draw()
+}
+function draw(){
+  const {s,start,span}=state
+  const ticks=$('#ticks')
+  if(state.view!=='deck'){
+    const interval=step(ticks.clientWidth,span)
+    ticks.replaceChildren()
+    for(let x=Math.ceil(start/interval)*interval;x<start+span;x+=interval){
+      const pos=(x-start)/span
+      if(pos*ticks.clientWidth<18||(1-pos)*ticks.clientWidth<18)continue
+      const label=document.createElement('span')
+      label.style.left=pos*100+'%'
+      label.textContent=clock(x,span<5)
+      ticks.append(label)
+    }
+    all('.lane').forEach(el=>timeline(el.querySelector('canvas'),s,el.dataset.lane,start,span))
+  }
+  $('#range').textContent=span>=60?span/60+' min':span+' s'
+  $('#out').disabled=span===600||state.live
+  $('#in').disabled=span===2||state.live
+  update()
+}
+function update(){
+  const {s,t,start,span,band}=state
+  const song=songTime(s,t)
+  $('#when').textContent=clock(t,true)
+  $('#secondary').textContent=song!=null?'Track '+clock(song):t<30?'Opening':t>=570?'Closing':'No playback'
+  const over=$('#overview')
+  overview(over,s,t,start,span)
+  over.setAttribute('aria-valuenow',t.toFixed(2))
+  if(state.view==='deck'){
+    all('.tile').forEach(el=>{
+      const k=el.dataset.k
+      el.querySelector('strong').textContent=val(k)+' '+unit(k)
+      flight(el.querySelector('canvas'),s,k,t,band)
+    })
+    return
+  }
+  const x=(t-start)/span*100
+  $('.needle').style.left=x+'%'
+  $('.needle span').textContent=clock(t,span<=10)
+  const tap=s.marks.filter(m=>m>=start&&m<=start+span).sort((a,b)=>Math.abs(t-a)-Math.abs(t-b))[0]
+  $('.tapline').hidden=tap==null
+  $('.tapline').style.left=((tap-start)/span*100)+'%'
+  all('#ticks span').forEach(el=>el.hidden=Math.abs(parseFloat(el.style.left)-x)*$('#ticks').clientWidth/100<57)
+  all('.lane').forEach(el=>el.querySelector('.read b').textContent=val(el.dataset.lane))
+}
+function seek(t,fromPlay=false){
+  if(state.live||!Number.isFinite(t))return
+  if(!fromPlay)pause()
+  state.t=clamp(t,0,600)
+  if(state.t<state.start||state.t>state.start+state.span){
+    state.start=clamp(state.t-state.span/2,0,600-state.span)
+    draw()
+  }else update()
+}
+function zoom(span,center=state.t){
+  if(state.live)return
+  state.span=clamp(span,2,600)
+  state.start=clamp(center-state.span/2,0,600-state.span)
+  state.t=clamp(state.t,state.start,state.start+state.span);draw()
+}
+function bindGraph(canvas,k){
+  let drag=null
+  const pos=e=>{
+    const r=canvas.getBoundingClientRect()
+    return clamp((e.clientX-r.left)/r.width)
+  }
+  function move(e){
+    const f=pos(e)
+    if(drag){
+      if(drag.shift){
+        state.start=clamp(drag.start+(drag.x-f)*state.span,0,600-state.span)
+        state.t=clamp(state.t,state.start,state.start+state.span);draw()
+      }else seek(k?state.start+f*state.span:f*600)
+    }else if(k&&e.pointerType==='mouse'){
+      const hover=$('.hover'),time=state.start+f*state.span
+      hover.style.cssText='display:block;left:'+f*100+'%'
+      const tip=document.createElement('em')
+      tip.textContent=clock(time,true)+'   '+val(k,time)+' '+unit(k)
+      tip.style.top=(e.clientY-$('#cross').getBoundingClientRect().top-42)+'px'
+      if(f>.68)tip.style.transform='translate(calc(-100% - 6px),-100%)'
+      hover.replaceChildren(tip)
+    }
+  }
+  canvas.onpointerdown=e=>{
+    if(state.live)return
+    pause();$('.hover').style.display='none'
+    canvas.setPointerCapture(e.pointerId)
+    drag={shift:k&&e.shiftKey,x:pos(e),start:state.start}
+    move(e)
+  }
+  canvas.onpointermove=move
+  canvas.onpointerup=canvas.onpointercancel=()=>{drag=null}
+  canvas.onpointerleave=()=>$('.hover').style.display='none'
+  if(k)canvas.ondblclick=()=>p.inspect(k)
+}
+function play(){
+  if(state.live)return
+  if(state.playing){pause();return}
+  if(state.t>=600)seek(0)
+  playStart=performance.now();playTime=state.t;state.playing=true
+  $('#play').innerHTML=icon('pause');$('#play').ariaLabel='Pause timeline'
+  function tick(now){
+    if(!state.playing)return
+    if(now-lastFrame>=33){
+      seek(playTime+(now-playStart)/1000,true)
+      lastFrame=now
+      if(state.t>=600){pause();return}
+    }
+    animation=requestAnimationFrame(tick)
+  }
+  animation=requestAnimationFrame(tick)
+}
+function mark(t=state.t){
+  state.s.marks.push(t);state.s.marks.sort((a,b)=>a-b)
+  $('#marks span').textContent=state.s.marks.length+' marker'+(state.s.marks.length===1?'':'s')
+  status('Frisson marked at '+clock(t,true));draw()
+}
+icons();sigil()
+bindGraph($('#overview'))
+for(const b of all('#views button'))b.onclick=()=>{state.view=b.dataset.view;render()}
+for(const key of ['about','inspect','channels','clock','library','marks','group','ask','export'])$('#'+key).onclick=()=>p[key]()
+$('#units').onclick=p.clock
+$('#lens').onclick=()=>openLens(api)
+$('#new').onclick=()=>experiment(api)
+$('#mark').onclick=()=>mark()
+$('#play').onclick=play
+$('#next').onclick=()=>seek(state.t+5)
+$('#back').onclick=()=>seek(state.t-5)
+$('#range').onclick=()=>zoom(600)
+$('#in').onclick=()=>zoom(ranges.find(r=>r<state.span)??2)
+$('#out').onclick=()=>zoom(ranges.filter(r=>r>state.span).at(-1)??600)
+document.addEventListener('keydown',e=>{
+  if(modal.open||e.altKey||e.ctrlKey||e.metaKey||state.live)return
+  if(e.code==='Space'&&!e.repeat&&!(e.target.matches('button')&&e.target.matches(':focus-visible'))){e.preventDefault();mark()}
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(state.t+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?5:.1))}
+  if(e.key==='+'||e.key==='=')$('#in').click()
+  if(e.key==='-')$('#out').click()
+})
+let resize
+window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,90)})
+window.addEventListener('pagehide',()=>{pause();clearModal()})
+render()
+const nav=$('#navigation'),destinations=$('#destinations')
+function toggleMenu(open){
+  destinations.hidden=!open;nav.setAttribute('aria-expanded',open)
+  if(open)destinations.querySelector('a')?.focus()
+}
+nav.onclick=()=>toggleMenu(destinations.hidden)
+destinations.addEventListener('keydown',e=>{
+  const links=all('#destinations a'),i=links.indexOf(document.activeElement)
+  if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){
+    e.preventDefault()
+    links[e.key==='Home'?0:e.key==='End'?links.length-1:(i+(e.key==='ArrowDown'?1:-1)+links.length)%links.length].focus()
+  }
+})
+destinations.onclick=e=>{if(e.target.closest('[aria-current]'))e.preventDefault();toggleMenu(false)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!destinations.hidden){toggleMenu(false);nav.focus()}})
+for(const event of ['pointerdown','focusin'])document.addEventListener(event,e=>{if(!e.target.closest('.brand'))toggleMenu(false)})

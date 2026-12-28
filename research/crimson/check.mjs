@@ -1,0 +1,84 @@
+import assert from 'node:assert/strict'
+import {test} from 'node:test'
+import {spawnSync} from 'node:child_process'
+import {addRows,sim,group,sample,fresh,songTime,readSession,clock,windowStats} from '../../Informatics/lab/session.js'
+import {estimate,project,bands,resample,region,readCube,difference,readModel} from '../../Informatics/lab/spectra.js'
+import {analyse} from '../../Informatics/lab/music.js'
+import {decodeHeart} from '../../Informatics/lab/strap.js'
+test('track 03:40 maps to 04:10 with a separate marker at 03:36',()=>{
+  const s=sim()
+  assert.equal(clock(songTime(s,250)),'03:40')
+  assert.equal(clock(songTime(s,s.marks[0])),'03:36')
+  assert.equal(songTime(s,570),null)
+  assert.equal(songTime(s,29),null)
+  assert.equal(songTime(s,30),0)
+  s.map=[[30,0,1],[75,45,0],[80,45,1],[100,2,1]]
+  assert.equal(songTime(s,76),null)
+  assert.equal(songTime(s,85),50)
+  assert.equal(songTime(s,104),6)
+})
+test('independent source rates and missing windows',()=>{
+  const s=fresh()
+  addRows(s,'hr',[[1,66],[2,67],[3,73],[40,82]])
+  assert.equal(sample(s,'hr',2.1),67)
+  assert.equal(sample(s,'hr',10),null)
+  assert.equal(sample(s,'ecg',0),null)
+  assert.throws(()=>addRows(s,'hr',[[3,85],[3,80]]))
+  assert.throws(()=>addRows(s,'hr',[[601,85]]))
+  assert.throws(()=>addRows(s,'measured',[[0,Array(16).fill(.5)]]))
+  assert.equal(windowStats(sim(13),'hr',250,5).valid,0)
+  assert.equal(sample(readSession({...s,schema:'crimson/session-v1'}),'hr',3),73)
+  assert.throws(()=>readSession({...sim(),schema:'crimson/session-v1'}))
+})
+test('listener exclusions, repeated taps, aligned peaks and time controls',()=>{
+  const g=group(250)
+  assert.equal(g.hr.included,93);assert.equal(g.measured.included,84)
+  assert.equal(group(250,'tap').estimated.included,89)
+  for(const mode of ['heart','tap','song','shuffle'])for(const row of Object.values(group(250,mode)))assert.equal(row.included+row.excluded,100)
+  assert.notEqual(g.hr.mean,group(250,'shuffle').hr.mean)
+})
+test('no extrapolation beyond the camera span and no missing values treated as zero',()=>{
+  const v=resample([440,500,700],[.2,.4,.8])
+  assert.deepEqual(v.slice(0,4),Array(4).fill(null))
+  assert.equal(difference(v,v).n,27)
+  assert.equal(difference(v,v).rmse,0)
+  assert.equal(difference([0,0],[1,1]).angle,null)
+  assert.equal(estimate([1,0,0]).length,31)
+  assert.throws(()=>readModel({weights:[]}))
+})
+test('an RGB reconstruction cannot uniquely resolve two different spectra',()=>{
+  // Same three projections of two distinct curves, via a four-column linear dependence.
+  const cols=[4,12,18,23].map(j=>project(bands.map((_,i)=>+(i===j))))
+  const det=([a,b,c])=>a[0]*(b[1]*c[2]-c[1]*b[2])-a[1]*(b[0]*c[2]-c[0]*b[2])+a[2]*(b[0]*c[1]-c[0]*b[1])
+  const offsets=cols.map((_,j)=>(-1)**j*det(cols.filter((_,i)=>i!==j)))
+  const a=bands.map(()=>.5),b=a.slice()
+  ;[4,12,18,23].forEach((j,i)=>b[j]+=offsets[i]*.2/Math.max(...offsets.map(Math.abs)))
+  assert.ok(difference(a,b).rmse>.01)
+  assert.ok(difference(project(a),project(b)).rmse<1e-12)
+})
+test('cube dimensions, typed bands, patch selection and invalid ordering',()=>{
+  const o={schema:'crimson/cube-v1',width:2,height:1,source:'simulated',units:'relative',wavelengths:[400,410],values:[1,2,3,4]}
+  assert.deepEqual(region(readCube(o),0,0,2),[2,3])
+  assert.throws(()=>readCube({...o,wavelengths:[410,410]}))
+  assert.throws(()=>readCube({...o,values:[1]}))
+})
+test('heart rate service packets include RR in milliseconds and contact state',()=>{
+  const packet=bytes=>decodeHeart(new DataView(Uint8Array.from(bytes).buffer))
+  assert.deepEqual(packet([22,61,0,4,0,3]),{hr:61,rr:[1000,750],contact:true})
+  assert.equal(packet([1,44,1]).hr,300)
+  assert.throws(()=>packet([16,75,2]))
+})
+test('analysis of silent input and isolated calibration pulses',()=>{
+  const s=new Float32Array(12000*8)
+  assert.equal(analyse(s,12000).bpm,null)
+  for(let i=0;i<s.length;i+=6000)s[i]=1
+  assert.equal(analyse(s,12000).bpm,120)
+})
+test('local MCP only serves the same simulated cohort',()=>{
+  const requests=[['initialize',{}],['tools/list',{}],... [220,999].map(trackSeconds=>['tools/call',{name:'crimson_simulation_window',arguments:{trackSeconds}}])]
+  const res=spawnSync(process.execPath,['research/crimson/mcp.mjs'],{input:requests.map(([method,params],id)=>JSON.stringify({jsonrpc:'2.0',method,params,id})).join('\n'),encoding:'utf8'})
+  const replies=res.stdout.trim().split('\n').map(JSON.parse)
+  assert.equal(replies[1].result.tools.length,1)
+  assert.deepEqual(replies[2].result.structuredContent.rows,group(250))
+  assert.ok(replies[3].error)
+})
