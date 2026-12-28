@@ -228,12 +228,12 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .brand{position:relative}
-#navigation{display:flex;border:none;padding:0;font-size:10px;text-transform:uppercase;color:#d4bbc3;letter-spacing:.085em;background:none;gap:3px}
-#navigation svg{width:13px;height:13px}
+#lab-brand{display:inline-flex;align-items:center;text-decoration:none;border:none;padding:0;font-size:10px;text-transform:uppercase;color:#d4bbc3;letter-spacing:.085em;background:none;gap:3px}
+
 #destinations{position:absolute;left:0;top:calc(100% + 9px);background:#1b1820;padding:6px;border:1px solid #ffffff24;border-radius:10px;min-width:215px;box-shadow:0 15px 60px #000b;z-index:10}
 #destinations a{display:block;padding:9px 12px;color:#e1dce3;font-size:13px;text-decoration:none;border-radius:5px}
 #destinations a:hover,#destinations a[aria-current]{background:#ffffff0e;color:#ff9eaf}
-@media(max-width:920px){#navigation{font-size:8px}}
+@media(max-width:920px){#lab-brand{font-size:8px}}
 @media(max-width:760px){
  footer{display:grid;grid-template-columns:auto auto auto;justify-content:space-around;align-items:center;gap:3px 0}
  #ask{grid-column:1/3;justify-self:start}
@@ -241,7 +241,7 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  #lanes{min-height:0}
 }
 @media(max-width:360px){
- .brand{gap:4px}#sigil{width:29px}#navigation{letter-spacing:.04em;font-size:7px}
+ .brand{gap:4px}#sigil{width:29px}#lab-brand{letter-spacing:.04em;font-size:7px}
  .tools{gap:2px}.tools button{padding:7px}
  .transport{column-gap:4px;grid-template-columns:minmax(65px,1fr) 80px 42px 42px}
  footer button{font-size:11px;padding-inline:4px}
@@ -252,8 +252,8 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  .transport{min-height:72px}footer{min-height:55px}
 }
 /* Universal Informatics masthead and the Crimson instrument controls */
-#navigation{font:400 12px Arial,Helvetica,sans-serif;color:#f5f5f5;letter-spacing:.25em;white-space:nowrap;gap:9px;min-height:40px}
-#navigation span{color:#a5abad}
+#lab-brand{font:400 12px Arial,Helvetica,sans-serif;color:#f5f5f5;letter-spacing:.25em;white-space:nowrap;gap:9px;min-height:40px}
+#lab-brand span{color:#a5abad}
 .brand-flower{width:16px;height:16px;object-fit:contain;opacity:.8;transform:scale(1.34)}
 #destinations a{letter-spacing:normal;text-transform:none}
 #about{font-size:13px;letter-spacing:.18em;font-weight:600;padding:6px}
@@ -282,14 +282,14 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 [data-lane=value].pair .label strong{font-size:12px}
 [data-lane=value].pair .label small{font-size:10px}
 @media(max-width:1270px){
- #navigation{font-size:11px;letter-spacing:.18em;gap:7px}
+ #lab-brand{font-size:11px;letter-spacing:.18em;gap:7px}
  #lens span,#new span{display:none}
  #about i{display:none}
  #about{letter-spacing:.125em}
 }
 @media(max-width:970px){
- #navigation{font-size:10px;letter-spacing:.14em;gap:6px}
- #navigation .brand-flower{height:14px;width:14px}
+ #lab-brand{font-size:10px;letter-spacing:.14em;gap:6px}
+ #lab-brand .brand-flower{height:14px;width:14px}
  #about{font-size:10px;letter-spacing:.07em;gap:4px;padding:2px}
  .tools{gap:5px}
  #sigil{width:23px}
@@ -298,13 +298,13 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 }
 @media(min-width:761px) and (max-width:860px){
  #views .ico{display:none}#views button{padding:8px 6px}
- #navigation{font-size:9px}
+ #lab-brand{font-size:9px}
  .tools button{padding:8px}
 }
 @media(max-width:760px){
  header{grid-template-columns:1fr auto;gap:8px 4px}
  #views{grid-column:1/3}
- #navigation{font-size:10px;letter-spacing:.14em}
+ #lab-brand{font-size:10px;letter-spacing:.14em}
  #about{font-size:11px}
  #about i{display:none}
  .optical{margin-left:4px}
@@ -318,10 +318,10 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  [data-lane=atlas] .read b,[data-lane=beats] .read b{font-size:12px}
  .label small{overflow-wrap:anywhere}
 }
-@media(max-width:475px){
+@media(max-width:550px){
  header{grid-template-columns:1fr auto;padding:10px 11px}
  #views{grid-row:3}
- #navigation{font-size:11px;letter-spacing:.2em}
+ #lab-brand{font-size:11px;letter-spacing:.2em}
  .tools{display:contents}
  .tools h1{justify-self:end}
  .tools #lens,.tools #new{padding:7px 10px;min-height:34px}
@@ -331,15 +331,15 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  #about{font-size:11px}
 }
 @media(max-width:400px){
- #navigation{font-size:9px;letter-spacing:.15em;gap:6px}
- #navigation .brand-flower{width:12px;height:12px}
+ #lab-brand{font-size:9px;letter-spacing:.15em;gap:6px}
+ #lab-brand .brand-flower{width:12px;height:12px}
  #about{font-size:10px;letter-spacing:.11em}
- #navigation i{display:none}
+
  .optical button{font-size:9px;padding:4px 2px}
  .pair .read small{font-size:7.5px}
 }
 @media(max-width:360px){
- #navigation{font-size:8px;gap:5px}
+ #lab-brand{font-size:8px;gap:5px}
  #sigil{width:19px}
  #about{font-size:9px}
  .pair .read>span{flex-direction:column;align-items:center;gap:0}
@@ -363,7 +363,7 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 @media(max-width:760px){
   #display[data-view=stack] #lanes{grid-auto-rows:clamp(50px,calc((100svh - 385px)/9),77px)}
   #display[data-view=stack] .pair .label strong{line-height:1.13}
-  #navigation{min-height:25px}
+  #lab-brand{min-height:25px}
   .optical button{padding-block:2px}
   #content button{white-space:normal}
   .label small{font-size:9px}
@@ -379,9 +379,9 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 }
 .shen-runtime{position:fixed;left:-700px;top:0;width:640px;height:480px;border:0;pointer-events:none}
 #brand-tagline{position:absolute;left:0;top:calc(100% + 1px);white-space:nowrap;pointer-events:none;visibility:hidden;opacity:0;font:italic 12px/1.6 Georgia,serif;letter-spacing:.02em;color:#c6c2ca;background:#130f16f5;padding:3px 8px;border-radius:4px;transition:opacity .25s;z-index:9}
-#navigation[aria-expanded=false]:is(:hover,:focus-visible)+#brand-tagline{visibility:visible;opacity:1}
-.brand:has(#navigation[aria-expanded=false]:is(:hover,:focus-visible)){z-index:12}
-#navigation.dismiss-tip+#brand-tagline{visibility:hidden;opacity:0}
+#lab-brand:is(:hover,:focus-visible)+#brand-tagline{visibility:visible;opacity:1}
+.brand:has(#lab-brand:is(:hover,:focus-visible)){z-index:12}
+#lab-brand.dismiss-tip+#brand-tagline{visibility:hidden;opacity:0}
 #streaming>div{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;border-top:1px solid var(--line)}
 #streaming canvas{height:38px}
 #streaming:empty,#error:empty{display:none}
@@ -435,10 +435,6 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
  .ready footer{display:flex;justify-content:center;gap:10px}
  .source-action{font-size:10px;padding:3px 4px}
 }
-@media(min-width:476px) and (max-width:550px){
- #lens{font-size:10px;padding-inline:6px}
- #new .ico{display:block}
-}
 @media(min-width:551px) and (max-width:760px){#new .ico{display:block}}
 @media(max-width:360px){
  .tools #lens,.tools #new{padding-inline:4px;font-size:10px}
@@ -447,7 +443,7 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 .ready .lane[data-lane=measured] .graph{background:linear-gradient(90deg,#593cbf45,#4599dc4a,#57ccc632,#62b7271a,#f1af2c24,#fb566938)}
 .ready .lane[data-lane=measured] .source-action{color:#e2fff8;background:#11171fda}
 @media(min-width:761px) and (max-width:870px){
-  #navigation{font-size:8px;letter-spacing:.1em}
+  #lab-brand{font-size:8px;letter-spacing:.1em}
   #about{font-size:9px;gap:2px}
   .tools #new{padding:7px}
 }

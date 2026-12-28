@@ -348,14 +348,17 @@ window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(dra
 window.addEventListener('pagehide',()=>{pause();clearModal()})
 render()
 if(location.hash==='#shen')experiment(api,true)
-const nav=$('#navigation'),destinations=$('#destinations')
-function toggleMenu(open){
+const nav=$('#navigation'),destinations=$('#destinations'),brand=$('#lab-brand')
+function toggleMenu(open,last=false){
   destinations.hidden=!open;nav.setAttribute('aria-expanded',open)
-  if(open)destinations.querySelector('a')?.focus()
+  if(open)destinations.querySelector(last?'a:last-child':'a')?.focus()
 }
 nav.onclick=()=>toggleMenu(destinations.hidden)
-nav.addEventListener('keydown',e=>{if(e.key==='Escape')nav.classList.add('dismiss-tip')})
-for(const event of ['blur','pointerleave'])nav.addEventListener(event,()=>nav.classList.remove('dismiss-tip'))
+nav.addEventListener('keydown',e=>{
+  if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();toggleMenu(true,e.key==='ArrowUp')}
+})
+brand.addEventListener('keydown',e=>{if(e.key==='Escape')brand.classList.add('dismiss-tip')})
+for(const event of ['blur','pointerleave'])brand.addEventListener(event,()=>brand.classList.remove('dismiss-tip'))
 destinations.addEventListener('keydown',e=>{
   const links=all('#destinations a'),i=links.indexOf(document.activeElement)
   if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){
@@ -365,4 +368,4 @@ destinations.addEventListener('keydown',e=>{
 })
 destinations.onclick=e=>{if(e.target.closest('[aria-current]'))e.preventDefault();toggleMenu(false)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!destinations.hidden){toggleMenu(false);nav.focus()}})
-for(const event of ['pointerdown','focusin'])document.addEventListener(event,e=>{if(!e.target.closest('.brand'))toggleMenu(false)})
+for(const event of ['pointerdown','focusin'])document.addEventListener(event,e=>{if(!e.target.closest('#navigation,#destinations'))toggleMenu(false)})

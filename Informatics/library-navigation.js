@@ -3,32 +3,28 @@
   const nav = document.querySelector('#atlas-navigation');
   const menu = document.querySelector('#atlas-menu');
   const toggle = document.querySelector('#atlas-toggle');
-  const arrow = document.querySelector('#atlas-menu-toggle');
   let timer;
   function close(focus = false) {
     clearTimeout(timer);
     menu.hidden = true;
-    for (const button of [toggle, arrow]) button.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-expanded', 'false');
     if (focus) toggle.focus();
   }
   function open(focus = false, last = false) {
     clearTimeout(timer);
     menu.hidden = false;
-    for (const button of [toggle, arrow]) button.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-expanded', 'true');
     if (focus) {
       const items = menu.querySelectorAll('[role=menuitem]');
       items[last ? items.length - 1 : 0].focus();
     }
   }
-  for (const button of [toggle, arrow]) {
-    button.onclick = () => button === toggle || menu.hidden ? open(true) : close(true);
-    button.onkeydown = event => {
-      if (['ArrowDown', 'ArrowUp'].includes(event.key)) {
-        event.preventDefault(); open(true, event.key === 'ArrowUp');
-      }
-    };
-  }
-  nav.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') open(); });
+  toggle.onclick = () => menu.hidden ? open(true) : close(true);
+  toggle.onkeydown = event => {
+    if (['ArrowDown', 'ArrowUp'].includes(event.key)) {
+      event.preventDefault(); open(true, event.key === 'ArrowUp');
+    }
+  };
   nav.addEventListener('pointerleave', () => { timer = setTimeout(() => { if (!nav.contains(document.activeElement)) close(); }, 160); });
   nav.addEventListener('focusout', () => setTimeout(() => { if (!nav.contains(document.activeElement)) close(); }, 0));
   menu.addEventListener('keydown', event => {

@@ -53,7 +53,7 @@ try{
  console.log('Plotted on first load',plotted.map(([key])=>key).join(', '))
  assert.equal(await page.locator('.lane').count(),9)
  assert.ok(!/simulation|simulated|proxies/i.test(await page.innerText('body')))
- await page.locator('#navigation').hover();await page.waitForSelector('#brand-tagline',{state:'visible'})
+ await page.locator('#lab-brand').hover();await page.waitForSelector('#brand-tagline',{state:'visible'})
  assert.match(await page.innerText('#brand-tagline'),/A bioinformatics platform for mental health/)
  await page.mouse.move(0,0)
  await check(1440,900);await shot('start')

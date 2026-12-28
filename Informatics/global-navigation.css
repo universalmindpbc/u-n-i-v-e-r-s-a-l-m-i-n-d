@@ -1,0 +1,112 @@
+/* One masthead on each standalone page. Embedded instruments keep the parent control. */
+.inf-masthead {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 18px;
+}
+.embedded .masthead .inf-masthead { display: contents }
+html:not(.embedded) .masthead .brand { width: auto }
+.inf-masthead .inf-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  font: 12px Arial, sans-serif;
+  letter-spacing: .25em;
+}
+.inf-brand span { opacity: .74 }
+#experience .inf-masthead #atlas-navigation,
+.inf-masthead #atlas-navigation { margin: 0 }
+.inf-masthead .inf-menu-trigger, .inf-masthead #atlas-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex: none;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0 13px;
+  font: 12px/1 Arial, sans-serif;
+  letter-spacing: .055em;
+  text-transform: none;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+  cursor: pointer;
+  list-style: none;
+}
+.inf-menu-trigger::-webkit-details-marker { display: none }
+.inf-masthead #atlas-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+  width: auto;
+}
+.inf-masthead :is(.inf-menu-trigger,#atlas-toggle):is(:hover,[aria-expanded=true]),
+.inf-masthead details[open] summary.inf-menu-trigger {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  border-color: color-mix(in srgb, currentColor 38%, transparent);
+}
+.inf-masthead :is(.inf-menu-trigger,#atlas-toggle):focus-visible { outline: 2px solid currentColor; outline-offset: 2px }
+.inf-menu-trigger svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.inf-menu-trigger .inf-bars { display: none; width: 19px; height: 19px }
+.inf-menu-trigger[aria-expanded=true] .inf-chevron, details[open] .inf-chevron { transform: rotate(180deg) }
+.inf-masthead #atlas-menu, .standalone .inf-masthead nav {
+  top: calc(100% + 7px);
+  left: 0;
+  right: auto;
+  min-width: 216px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  box-shadow: 0 14px 32px #0005;
+}
+.inf-masthead #destinations { left: auto; right: 0 }
+#experience #atlas-menu [role=menuitem] {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  text-align: left;
+  padding: 9px 18px;
+  font: 12px/1.55 Arial,sans-serif;
+  letter-spacing: .035em;
+  color: #c3cfd7;
+}
+#experience #atlas-menu [role=menuitem]:is(:hover,:focus-visible,[aria-current=page]) {
+  background: #ffffff0e;
+  color: #fff;
+}
+@media(max-width:1190px) {
+  .brand.inf-masthead { gap: 8px }
+  .brand.inf-masthead .inf-menu-trigger { width: 40px; padding: 0 }
+  .brand.inf-masthead :is(.inf-menu-label,.inf-chevron) { display: none }
+  .brand.inf-masthead .inf-bars { display: block }
+}
+@media(max-width:760px) {
+  .inf-masthead { gap: 10px }
+  .inf-masthead .inf-brand { font-size: 10px; letter-spacing: .16em; gap: 7px }
+  .inf-masthead .inf-menu-trigger, .inf-masthead #atlas-toggle { width: 42px; min-height: 42px; padding: 0 }
+  .inf-masthead :is(.inf-menu-label,.inf-chevron) { display: none }
+  .inf-masthead .inf-bars { display: block }
+  .inf-masthead #atlas-navigation, .standalone .inf-masthead details { position: static }
+  .inf-masthead #destinations { left: 0; right: auto }
+}
+@media(max-width:650px) {
+  #experience>header { flex-wrap: wrap; height: auto }
+  #experience>header .inf-masthead { margin-right: auto }
+  #experience .experience-actions { justify-content: flex-end }
+  #experience #record-navigation { margin-right: auto }
+}
