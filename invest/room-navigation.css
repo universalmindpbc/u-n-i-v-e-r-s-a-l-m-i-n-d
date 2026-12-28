@@ -20,6 +20,17 @@
 .camera-research-link svg { flex:none; }
 .camera-research-link:is(:hover,:focus-visible) span { text-decoration:underline; text-underline-offset:4px; }
 .room-back > svg { margin-right:6px; }
+/* Allow room for the research link without pushing the footer under the scroll cue. */
+@media (min-width:901px) {
+  .room-refined[data-room-layout=index]:has(.camera-research-link) .index-heading { padding-top:34px; margin-bottom:33px; }
+}
+.room-refined[data-room-layout=index]:has(.camera-research-link) .room-scroll-control::before {
+  content:""; position:absolute; z-index:-1; pointer-events:none; width:100vw;
+  top:-20px; bottom:-32px; background:linear-gradient(transparent,#080808 20px);
+}
+@media (max-width:900px), (max-height:899px) {
+  .room-refined[data-room-layout=index]:has(.camera-research-link) .room-footer { padding-bottom:104px; }
+}
 .opportunity-title { font-size:23px; line-height:28px; font-weight:300; letter-spacing:-.025em; padding-right:22px; white-space:nowrap; }
 .opportunity-description { font-size:14px; line-height:21px; color:#bbb; margin-top:12px; }
 .opportunity-detail { font-size:12px; line-height:18px; color:#888; margin-top:3px; }
