@@ -37,6 +37,15 @@ try{
       const menu=p.locator('[data-global-menu]')
       const tip=p.locator('#brand-tagline')
       const word=trigger.locator('span').last()
+      const hidden=async reason=>{
+        assert.equal(await tip.evaluate(t=>getComputedStyle(t).visibility),'hidden',slug+' '+reason)
+      }
+      await p.mouse.move(880,580)
+      await hidden('on arrival')
+      await trigger.focus()
+      await p.waitForTimeout(180)
+      await hidden('focus with the pointer away')
+      await trigger.blur()
       assert.equal(await trigger.count(),1)
       assert.equal(await trigger.getAttribute('aria-label'),'Universal Informatics navigation')
       assert.equal(await trigger.locator('a,[data-about],[data-global-about],.inf-bars').count(),0)
@@ -79,6 +88,8 @@ try{
           await p.keyboard.press('Escape')
           assert.ok(await menu.isHidden())
           assert.ok(await trigger.evaluate(el=>el===document.activeElement))
+          await p.mouse.move(4,8)
+          await hidden('after Escape and pointer exit')
           await p.keyboard.press('ArrowDown')
           assert.equal(await p.evaluate(()=>document.activeElement.textContent.trim()),'About')
           await p.mouse.click(4,8)
@@ -108,6 +119,7 @@ try{
             assert.ok(await menu.isHidden())
           }
           await p.mouse.move(4,8)
+          await hidden('on leaving the focused button')
         }
       }
       await p.setViewportSize({width:1280,height:800})
@@ -121,13 +133,24 @@ try{
           const opened=p.waitForEvent('popup')
           await about.click()
           const popup=await opened
-          try{await popup.waitForSelector('#about-panel',{timeout:10000})}
+          try{
+            await popup.waitForSelector('#about-panel',{timeout:10000})
+            assert.ok(await popup.locator('#brand-tagline').isHidden())
+          }
           finally{await pauseAndClose(popup)}
           assert.equal(await p.innerText('#when'),'04:10.00')
         }
       }else{
         await about.click()
         await p.waitForSelector('#about-panel')
+        await hidden('after choosing About')
+        await p.waitForTimeout(850)
+        await hidden('while focus remains after navigation')
+        await p.screenshot({path:out+'/arrival-'+title+'.png',clip:{x:0,y:0,width:570,height:115}})
+        await trigger.hover()
+        await tip.waitFor({state:'visible'})
+        await p.mouse.move(830,470)
+        await hidden('after moving away from the masthead')
         assert.equal(await p.locator('#film').getAttribute('data-nav-test'),'preserved')
         assert.ok(await menu.isHidden())
       }

@@ -46,7 +46,9 @@ html:not(.embedded) .masthead .brand { width: auto }
   fill: none;
 }
 .inf-menu-trigger[aria-expanded=true] .inf-chevron, details[open] .inf-chevron { transform: rotate(180deg) }
-/* Match the original Informatics rollover, including the delay and mobile type. */
+/* The router restores button focus. Override the older wrapper focus rule even
+   when focus stays on the wordmark. Only the actual rollover reveals the text. */
+.inf-masthead .atlas-brand-wrap #brand-tagline { visibility: hidden; opacity: 0; transition-delay: 0s }
 .inf-masthead #brand-tagline {
   position: absolute;
   left: 0;
@@ -58,15 +60,17 @@ html:not(.embedded) .masthead .brand { width: auto }
   letter-spacing: .02em;
   color: #a9b3b8;
   pointer-events: none;
-  transition: opacity 700ms cubic-bezier(.22,.61,.36,1), visibility 0s linear 700ms;
+  transition: opacity 700ms cubic-bezier(.22,.61,.36,1), visibility 0s linear;
 }
-.inf-masthead .inf-menu-trigger:is(:hover,:focus-visible)[aria-expanded=false] + #brand-tagline,
-.inf-masthead details:not([open]):has(summary:is(:hover,:focus-visible)) + #brand-tagline {
-  visibility: visible;
-  opacity: 1;
-  transition-delay: 100ms, 0s;
+@media (hover: hover) and (pointer: fine) {
+  .inf-masthead .inf-menu-trigger:hover[aria-expanded=false] + #brand-tagline,
+  .inf-masthead details:not([open]):has(summary:hover) + #brand-tagline {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 100ms, 0s;
+  }
 }
-.inf-masthead .tooltip-dismissed #brand-tagline,
+.inf-masthead .tooltip-dismissed .inf-menu-trigger:hover[aria-expanded=false] + #brand-tagline,
 .inf-masthead:has(.inf-menu-trigger[aria-expanded=true]) #brand-tagline {
   visibility: hidden;
   opacity: 0;
