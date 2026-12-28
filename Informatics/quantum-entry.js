@@ -2,7 +2,11 @@
 (()=>{
  const frame=document.getElementById('quantum-frame');
  document.addEventListener('atlas:area',event=>{
-  if(event.detail==='quantum'&&!frame.getAttribute('src')){const url=new URL(frame.dataset.src,document.baseURI);for(const[k,v]of new URLSearchParams(location.search))url.searchParams.set(k,v);url.searchParams.set('embedded','1');url.hash=location.hash;frame.src=url.href;}
+  if(event.detail!=='quantum')return;
+  if(frame.getAttribute('src')){frame.contentWindow?.QuantumReadingTheme?.reset();return;}
+  const url=new URL(frame.dataset.src,document.baseURI);
+  for(const[k,v]of new URLSearchParams(location.search))url.searchParams.set(k,v);
+  url.searchParams.set('embedded','1');url.hash=location.hash;frame.src=url.href;
  });
  frame.addEventListener('load',()=>{
   if(!frame.getAttribute('src'))return;

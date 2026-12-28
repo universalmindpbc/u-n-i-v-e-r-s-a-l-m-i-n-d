@@ -121,7 +121,11 @@ function navigateRoute(route,mode='push'){
  navigateFromResearch(route.id);
 }
 document.addEventListener('atlas:route',event=>navigateRoute(event.detail.route,event.detail.mode));
-window.PortalRoutes.register('informatics',route=>navigateRoute(route,'replace'));
+window.PortalRoutes.register('informatics',route=>{
+ // The splash and the animation share a URL. Lab returns to the surface it covered.
+ if(route.id==='home'&&experience.dataset.labOrigin==='landing')return;
+ navigateRoute(route,'replace');
+});
 function syncSound(){const label=film.muted?'Unmute video':'Mute video';$('#sound').textContent=film.muted?'♪̸':'♫';$('#sound').setAttribute('aria-label',label);$('#sound').title=label;}
 $('#sound').onclick=()=>{if(film.paused){film.muted=false;film.play().catch(()=>{});}else film.muted=!film.muted;syncSound();};
 function fullscreen(){if(!document.fullscreenElement && experience.requestFullscreen)experience.requestFullscreen().catch(()=>{});}

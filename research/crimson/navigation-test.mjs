@@ -128,17 +128,12 @@ try{
       const about=menu.locator('a').first()
       assert.equal(await about.textContent(),'About')
       if(lab){
-        assert.equal(await about.getAttribute('target'),'_blank')
+        assert.equal(await about.getAttribute('target'),null)
         if(stage){
-          const opened=p.waitForEvent('popup')
           await about.click()
-          const popup=await opened
-          try{
-            await popup.waitForSelector('#about-panel',{timeout:10000})
-            assert.ok(await popup.locator('#brand-tagline').isHidden())
-          }
-          finally{await pauseAndClose(popup)}
-          assert.equal(await p.innerText('#when'),'04:10.00')
+          await p.waitForSelector('#about-panel',{timeout:15000})
+          assert.equal(p.context().pages().length,1)
+          assert.ok(await p.locator('#brand-tagline').isHidden())
         }
       }else{
         await about.click()

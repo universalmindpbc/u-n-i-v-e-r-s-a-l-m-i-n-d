@@ -12,7 +12,7 @@ const browser=await chromium.launch({headless:true,args:['--enable-automation','
 async function checkout(route){
   const url=new URL(route.request().url())
   if(url.origin!==new URL(base).origin)return route.abort()
-  if(route.request().isNavigationRequest()&&route.request().frame().parentFrame())return route.fulfill({contentType:'text/html',body:'<!doctype html><title>Frame boundary</title>'})
+  if(route.request().isNavigationRequest()&&route.request().frame().parentFrame()&&url.pathname!=="/informatics/lab/")return route.fulfill({contentType:'text/html',body:'<!doctype html><title>Frame boundary</title>'})
   let file=decodeURIComponent(url.pathname).replace(/^\/[Ii]nformatics\//,'Informatics/').replace(/^\//,'')
   if(file==='Informatics/research/learning/'||file==='Informatics/research/')file='Informatics/chapters/research.html'
   if(file==='Informatics/sound/')file='Informatics/chapters/sound.html'
@@ -60,10 +60,11 @@ try {
       if(mobile)await link.tap()
       else {await link.focus();await p.keyboard.press('Enter')}
       await p.waitForURL(base+'lab/')
-      await p.locator('.lane').first().waitFor()
-      assert.equal(await p.locator('.lane').count(),9)
-      assert.ok(await p.locator('#brand-tagline').isHidden())
-      assert.equal(await p.locator('#mode').textContent(),'Illustrative data')
+      const lab=p.frameLocator('#crimson-frame')
+      await lab.locator('.lane').first().waitFor()
+      assert.equal(await lab.locator('.lane').count(),9)
+      assert.ok(await lab.locator('#brand-tagline').isHidden())
+      assert.equal(await lab.locator('#mode').textContent(),'Illustrative data')
       assert.equal(p.context().pages().length,1)
       stats.push(metrics)
     }finally{

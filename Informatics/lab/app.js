@@ -330,10 +330,6 @@ $('#lens').onclick=()=>openLens(api)
 $('#new').onclick=()=>experiment(api)
 $('#example').onclick=()=>load(sim(),250)
 $('#cubeEntry').onclick=api.openCube
-if(parent!==window){
-  $('#home').hidden=false
-  $('#home').onclick=()=>parent.postMessage('crimson:home',location.origin)
-}
 $('#mark').onclick=()=>mark()
 $('#play').onclick=play
 $('#next').onclick=()=>seek(state.t+5)
@@ -374,3 +370,27 @@ destinations.addEventListener('keydown',e=>{
 destinations.onclick=e=>{if(e.target.closest('[aria-current]'))e.preventDefault();toggleMenu(false)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!destinations.hidden){toggleMenu(false);nav.focus()}})
 for(const event of ['pointerdown','focusin'])document.addEventListener(event,e=>{if(!e.target.closest('#navigation,#destinations'))toggleMenu(false)})
+
+if(parent!==window&&new URLSearchParams(location.search).get('shell')==='1'){
+  window.addEventListener('message',event=>{
+    if(event.origin!==location.origin||event.source!==parent||event.data!=='crimson:connect'||!event.ports[0])return
+    const port=event.ports[0]
+    $('#home').hidden=false
+    $('#home').onclick=()=>port.postMessage('home')
+    destinations.addEventListener('click',e=>{
+      const a=e.target.closest('a[href]')
+      if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+      if(window.PortalRoutes.resolve(a.href)?.portal!=='informatics')return
+      e.preventDefault()
+      port.postMessage({type:'navigate',href:a.href})
+    })
+    port.onmessage=({data})=>{
+      if(data==='resume')draw()
+      if(data!=='leave')return
+      pause()
+      if(modal.open)close()
+      toggleMenu(false)
+    }
+    port.postMessage('ready')
+  })
+}

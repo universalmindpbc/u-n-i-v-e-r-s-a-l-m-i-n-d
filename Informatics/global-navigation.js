@@ -1,7 +1,7 @@
 'use strict';
 // Shared labels, order and destinations for every Universal Informatics menu.
 (() => {
-  // Learning is an existing shell document. The lab needs a top-level camera context.
+  // Shared destinations stay in the active Informatics experience.
   const destinations = [
     {id:'learning',label:'Learning',url:'/informatics/research/learning/'},
     {id:'lab',label:'Lab',url:'/informatics/lab/'}
@@ -33,8 +33,7 @@
         if (surface === 'lab') {
           item.tabIndex = 0;
           if (id === 'lab') item.setAttribute('aria-current','page');
-          else { item.target='_blank'; item.rel='noopener'; }
-        } else if (id === 'lab' || surface !== 'main') item.target='_top';
+        } else if (id === 'learning' && surface !== 'main') item.target='_top';
         return item;
       }
       if (surface === 'main') {
