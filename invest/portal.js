@@ -217,7 +217,12 @@
       const light = document.getElementById('universal-light');
       light.open = true;
       requestAnimationFrame(() => {
-        if (route === 'company') light.scrollIntoView({block:'nearest'});
+        if (route !== 'company') return;
+        // Reserve space for the fixed navigation controls on short screens.
+        if (light.getBoundingClientRect().bottom > content.getBoundingClientRect().bottom - 72) {
+          const target = light.offsetHeight > content.clientHeight - 156 ? light.querySelector('.crimson-news') : light;
+          target.scrollIntoView({block:'center'});
+        }
       });
     }
     updateFullscreen();
