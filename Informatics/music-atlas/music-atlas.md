@@ -34,7 +34,7 @@ Validating the research approach for stakeholders before a substantial investmen
 
 Our hypothesis: does electronic music modulate *OXTR* via Fibonacci numbers? Our initial non-invasive study, **N = 33**, brings physiology, audience experience and musical structure together to validate the research approach and establish the case for mRNA sequencing investment.
 
-These graphics are visual mockups of a real **Universal Informatics Music Atlas Python script**: custom software Ben Korbel is developing with Gemini to measure and unify these metrics together as one. Implementation is in progress.
+These graphics are visual mockups of a real **Universal Informatics Music Atlas Python script**: custom software Ben Korbel is developing with Gemini to measure and unify these metrics together as one. Crimson Lab now lets you explore the timeline, mark a peak moment and create a 31-band spectral estimate from a photo.
 
 #### Brain & autonomic response
 
@@ -50,6 +50,8 @@ Continuous audience feedback and a participant peak-moment trigger, aligned with
 
 01 · Unified measurement timeline
 The landscape overview brings the streams together, from EEG at the top to Fibonacci coding at the bottom.
+
+[Open Crimson Lab](/informatics/lab/)
 
 02 · Brain state, amplitude & coupling
 Brain state, amplitude and coupling alongside audience peaks, cardiovascular features and spectral imaging.
@@ -315,4 +317,4 @@ Gamma positions: 24, 4, 8, 12, 16, 20. Gamma Alpha values: 9, 3, 3, 9, 6, 6.
 
 Source: atlas-visuals.js · SHA-256: 72ebebbb51ad51b094ec5072e051885fdf134ccd51bf0a9bc73ba9dfddbb5235
 
-[JSON](https://universalmind.tv/informatics/music-atlas/music-atlas.json?v=2026-11-01-page-narrative-3) · [CSV](https://universalmind.tv/informatics/music-atlas/music-atlas.csv?v=2026-11-01-page-narrative-3) · [Markdown](https://universalmind.tv/informatics/music-atlas/music-atlas.md?v=2026-11-01-page-narrative-3)
+[JSON](https://universalmind.tv/informatics/music-atlas/music-atlas.json?v=2026-12-28-crimson-1) · [CSV](https://universalmind.tv/informatics/music-atlas/music-atlas.csv?v=2026-12-28-crimson-1) · [Markdown](https://universalmind.tv/informatics/music-atlas/music-atlas.md?v=2026-12-28-crimson-1)

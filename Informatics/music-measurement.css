@@ -28,3 +28,9 @@
 .measurement-dialog[data-enlarged=true] img{width:var(--measurement-image-width);max-width:none}
 @media(max-width:900px){.measurement-streams{grid-template-columns:1fr;gap:20px}}
 @media(max-width:720px){.music-measurement{margin-top:36px;padding-top:26px}.music-measurement h2{font-size:24px}.measurement-figures{gap:30px}.measurement-dialog-bar{gap:6px;padding:8px}.measurement-dialog-bar p{font-size:10px}.measurement-dialog-bar button{font-size:11px}.measurement-next h3{font-size:21px}}
+
+.music-measurement .measurement-lab{display:inline-flex;white-space:nowrap;overflow-wrap:normal;align-items:center;gap:10px;min-height:44px;margin-top:8px;color:#e2e8ec;font:400 14px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.025em;text-decoration:none}
+.music-measurement .measurement-lab:hover,.music-measurement .measurement-lab:focus-visible{color:white;text-decoration:underline;text-underline-offset:5px}
+.music-measurement .measurement-lab:focus-visible{outline:2px solid #fc869d;outline-offset:4px}
+.music-measurement .measurement-lab svg{display:block;flex:none;width:16px;height:16px;margin:0;padding:0}
+.music-measurement .measurement-lab svg:first-child{width:24px;height:20px}
