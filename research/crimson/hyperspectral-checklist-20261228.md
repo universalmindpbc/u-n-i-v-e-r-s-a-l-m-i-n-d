@@ -1,10 +1,23 @@
 # Crimson Lab · Hyperspectral implementation checklist
 
-28 December 2026 · [Staging Lab](https://staging.universalmind.tv/informatics/lab/) · [Source 60d7549b](https://github.com/universalmindpbc/universal-mind-website/tree/60d7549b08744af891c876e474f0e85803417492/Informatics/lab)
+28 December 2026 · [Staging Lab](https://staging.universalmind.tv/informatics/lab/) · [Source c083259a](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/tree/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab)
 
 **What happened to your photo?** Your browser converted the red, green and blue intensities at each location into one plausible curve at 31 wavelengths. It used a fixed mathematical assumption about how smoothly spectra vary. The default model, `linear-smooth-v1`, contains no learned skin or scene data. Different spectra can yield the same RGB colour. The browser cannot tell which of those spectra the camera actually received.
 
 **How far along are we?** Four practical capabilities work, four have partial implementations and six research capabilities remain open in this review. These are fourteen checks against [the Crimson brief](https://app.notion.com/p/4427b9c99c5681b9ab49c0380cb95002), especially sections 03, 07, 08 and 10. They differ in effort and importance. A percentage based on the count risks overstating progress. None of the six formal milestones in section 08 has passed every acceptance test.
+
+## Which images trained the current version?
+
+**The default photo model used zero training images.** Its 31 output bands describe the shape of the estimate. They do not establish its accuracy.
+
+| Source | Images used to train the default model | What the team can verify |
+| --- | ---: | --- |
+| [Scyllarus Series A](https://users.cecs.anu.edu.au/~arobkell/papers/acmmm15.pdf#page=5) | 0 | The study describes 52 selected scenes. Access to the original files and permission for reuse remain open. |
+| [Hyper-Skin](https://hyper-skin-2023.github.io/) | 0 | The dataset describes 306 acquisitions from 51 people. The RGB inputs are derived from spectral data. A separate laptop-camera test remains essential. |
+| Paired Crimson camera observations | 0 | No measured reference pairs went into the default model. Collect matching regions under known lighting and reserve whole participants and devices for testing. |
+| Generated arrays and colour chart | 0 | The separate trainer fitted three generated pairs and tested a fourth. The chart checked image detail and file recovery. Neither test establishes accuracy on skin. |
+
+**Try it on staging** — open Hyperspectral analysis, select Choose a photo, then Create 31-band cube. Pin the curve from one region and move to another to compare them. Shen and a heart check are optional.
 
 ## Pass 1 · What can be demonstrated today?
 
@@ -38,7 +51,7 @@
 
 | Question | Code or test to inspect |
 | --- | --- |
-| What generated the 31 bands? | [spectra.js · assumptions and weights](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/Informatics/lab/spectra.js#L26-L43) and [cube creation](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/Informatics/lab/spectra.js#L99-L125) |
-| Which model is selected? | [Photo viewer](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/Informatics/lab/lens.js#L44-L47) and [live sampling](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/Informatics/lab/experiment.js#L265-L282) |
-| What training ran? | [Trainer](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/research/crimson/fit.py) and [generated test inputs](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/research/crimson/check_fit.py) |
-| What did the tests establish? | [Automated checks](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/research/crimson/check.mjs) and [photo round trip](https://github.com/universalmindpbc/universal-mind-website/blob/60d7549b08744af891c876e474f0e85803417492/research/crimson/devicetest.mjs) verify software behaviour. Accuracy on human skin remains unmeasured. |
+| What generated the 31 bands? | [spectra.js · assumptions and weights](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab/spectra.js#L26-L43) and [cube creation](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab/spectra.js#L99-L125) |
+| Which model is selected? | [Photo viewer](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab/lens.js#L44-L47) and [live sampling](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab/experiment.js#L265-L282) |
+| What training ran? | [Trainer](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/research/crimson/fit.py) and [generated test inputs](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/research/crimson/check_fit.py) |
+| What did the tests establish? | [Automated checks](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/research/crimson/check.mjs) and [photo round trip](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/blob/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/research/crimson/devicetest.mjs) verify software behaviour. Accuracy on human skin remains unmeasured. |
