@@ -1,7 +1,9 @@
 import {connectStrap} from './strap.js'
 import {fresh,clock} from './session.js'
-import {camera,stopCamera,drawVideo,rgbRegion,applyOverlay} from './lens.js'
-import {estimate,createCube} from './spectra.js'
+import {camera,stopCamera,drawVideo,applyOverlay} from './lens.js'
+import {createCube} from './spectra.js'
+import {skinModel} from './minho.js'
+import {makeSampler,initialise,spectrum,summarise,guide} from './optical.js'
 import {fmt,timeline} from './charts.js'
 
 // Remove the SDK realm on cancellation so a late load cannot start a scan.
@@ -37,6 +39,7 @@ export function experiment(api,heartCheck=false){
   function release(){
     if(recording){
       s.elapsed=clockNow()
+      summarise(s)
       s.musicEnd=Math.min(s.musicEnd,Math.max(30,s.elapsed))
       for(const k of Object.keys(s.data))if(!s.data[k].length)delete s.data[k]
     }
@@ -54,7 +57,7 @@ export function experiment(api,heartCheck=false){
   show('Connect devices','Private · 10 minutes',
     '<div class="device-grid">'+
     '<section class="box"><h3>Camera</h3>'+
-    '<label><input type="checkbox" id="optics"> RGB hyperspectral inference</label><small>Track a cheek region and capture a 31-band cube at any moment.</small>'+
+    '<label><input type="checkbox" id="optics"> RGB hyperspectral inference</label><small>Align both cheeks with the guides. Crimson saves two regional summaries at 0–30 and 570–600 seconds, plus timed cheek colours for marker review. Full images stay out of session exports.</small>'+
     '<label><input type="checkbox" id="shen" '+(canRun?'':'disabled')+'> Shen AI · Heart Check</label>'+
     (canRun?'<small>Continuous heart rate requires online authorisation. Starting may use one scan.</small>':'<small>Shen needs a separate browser window. <a href="/informatics/lab/#shen" target="_blank" rel="noopener">Open standalone Heart Check</a></small>')+
     '</section><section class="box"><h3>Heart sensors</h3>'+
@@ -144,6 +147,7 @@ export function experiment(api,heartCheck=false){
     for(const k of Object.keys(s.data))if(!s.data[k].length)delete s.data[k]
     s.musicEnd=Math.min(570,Math.max(30,Math.min(s.musicEnd,s.elapsed)))
     if(s.elapsed<600)s.annotations.push({t:s.elapsed,label:'Early stop'})
+    summarise(s)
     load(s,Math.max(0,s.elapsed-.01))
     api.status('Session in this tab. Save a copy via Export.')
   }
@@ -204,13 +208,14 @@ export function experiment(api,heartCheck=false){
         $('#liveWave').oninput=e=>$('#liveNm').textContent=400+10*e.target.value+' nm'
         video=$('video');video.srcObject=stream;await video.play()}
       if(cancelled)return
-      if(optics){s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
+      const readPatches=makeSampler()
+      if(optics){s.optical=initialise();s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
       if(shen){s.data.hr=[];s.quality.shen=[];s.gap.hr=1.5}
       if(optics)$('#snap').onclick=()=>{
         if(!recording||video.readyState<2)return
         const t=clockNow()
         drawVideo(c,video)
-        s.cube=createCube(c.getImageData(0,0,400,300))
+        s.cube=createCube(c.getImageData(0,0,400,300),skinModel)
         s.cube.sessionSec=t
         s.annotations.push({t,label:'RGB cube · 31-band estimate'})
         $('#snap').disabled=true
@@ -265,22 +270,26 @@ export function experiment(api,heartCheck=false){
         if(stream){
           drawVideo(c,video)
           if(optics){
-            if(t-lastPhoto>=.25){
-              lastPhoto=t
-              const {rgb,clipped}=rgbRegion(c)
-              s.quality.rgb.push([t,clipped])
-              quality=clipped<.2?'Align your cheek with the guide':'Patch clipped · excluded'
-              if(clipped<.2&&video.readyState>=2){
-                s.data.estimated.push([t,estimate(rgb)])
+            if(Math.floor(t*4)>lastPhoto&&video.readyState>=2){
+              lastPhoto=Math.floor(t*4)
+              const tick=performance.now(),row=readPatches(c,t)
+              row.processingMs=performance.now()-tick
+              s.optical.rows.push(row)
+              const {left,right}=row
+              s.quality.rgb.push([t,Math.max(left.clipping,right.clipping)])
+              if(left.rgb&&right.rgb){
+                const rgb=left.rgb.map((v,k)=>(v+right.rgb[k])/2)
+                s.data.estimated.push([t,spectrum(rgb)])
                 const total=rgb[0]+rgb[1]+rgb[2]
-                if(total>0)s.data.redness.push([t,rgb[0]/total])
-              }
+                s.data.redness.push([t,rgb[0]/total])
+                quality='Both guides sampled · stay aligned'
+              }else quality='Excluded · '+(left.reason||right.reason)
             }
           }
-          if($('#hyperspectral').checked)c.putImageData(applyOverlay(c.getImageData(0,0,400,300),.72,undefined,+$('#liveWave').value),0,0)
+          if($('#hyperspectral').checked)c.putImageData(applyOverlay(c.getImageData(0,0,400,300),.72,undefined,+$('#liveWave').value,skinModel),0,0)
           c.beginPath();c.ellipse(200,144,93,129,0,0,2*Math.PI)
           c.strokeStyle='#ffffff85';c.lineWidth=1;c.stroke()
-          if(optics){c.strokeStyle='#ffdbab';c.lineWidth=2;c.strokeRect(136,143,36,36)}
+          if(optics){c.strokeStyle='#ffdbab';c.lineWidth=2;for(const side of ['left','right'])c.strokeRect(...guide(side))}
           if(heart&&t-lastPulse>=1){
             lastPulse=t
             try{

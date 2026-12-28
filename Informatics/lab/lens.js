@@ -1,3 +1,4 @@
+import {skinModel} from './minho.js'
 import {questionBox} from './questions.js'
 import {weights,bands,clamp,colour,estimate,linear,bell,readCube,readModel,region,createCube,serializeCube,packPhotoCube,unpackPhotoCube} from './spectra.js'
 import {fmt,signature} from './charts.js'
@@ -10,13 +11,13 @@ export async function camera(){
 const W=400,H=300
 export function applyOverlay(img,alpha,rect=[200,144,93,129],band=18,model=null){
   const [x,y,w,h]=rect,p=img.data
-      // For the default linear model, evaluate only the selected row per pixel.
-      const row=weights[band]
+      // Evaluate only the selected row per pixel.
+      const row=model?.weights[band]||weights[band]
       if(alpha>0)for(let j=Math.max(0,Math.floor(y-h));j<Math.min(H,y+h);j++)for(let i=Math.max(0,Math.floor(x-w));i<Math.min(W,x+w);i++){
         const mask=clamp((1-((i-x)/w)**2-((j-y)/h)**2)*12)*alpha
         if(!mask)continue
         const idx=(j*W+i)*4,r=lut[p[idx]],g=lut[p[idx+1]],b=lut[p[idx+2]]
-        const v=model?estimate([r,g,b],model)[band]:row[0]*r+row[1]*g+row[2]*b
+        const v=model?row[0]+row[1]*r+row[2]*g+row[3]*b+row[4]*r*r+row[5]*g*g+row[6]*b*b+row[7]*r*g+row[8]*g*b+row[9]*b*r:row[0]*r+row[1]*g+row[2]*b
         const col=colour(Math.sqrt(clamp(v)))
         for(let k=0;k<3;k++)p[idx+k]=p[idx+k]*(1-mask)+col[k]*mask
       }
@@ -44,7 +45,7 @@ export function rgbRegion(context,x=154,y=161,r=18){
 export function openLens(api,saved=null,selection=null){
   const {$,show,all}=api
   let photo=null,layerKey=null
-  let active=true,stream,model=null,cube=null,animation,still=true,loop=0,mode='idle',rect=[200,144,93,129],point=[154,163],band=18,pin=null,curve,waves=bands,tracking=false,pending=false
+  let active=true,stream,model=skinModel,pinPoint=null,cube=null,animation,still=true,loop=0,mode='idle',rect=[200,144,93,129],point=[154,163],band=18,pin=null,curve,waves=bands,tracking=false,pending=false
   function stop(){
     stopCamera(stream);stream=null;cancelAnimationFrame(animation);still=true
     video.pause();video.srcObject=null
@@ -70,8 +71,10 @@ export function openLens(api,saved=null,selection=null){
     '<div class="row" id="cameraOptions"><label class="file">Open spectral cube<input type="file" id="cube" accept=".json,.crimson" hidden></label></div>'+
     '<p id="explain"></p><small id="notice" role="status"></small>'+
     '<details><summary>How the lens works</summary><p>Move the wavelength slider to colour the same face one band at a time. A bright point means a higher value on this display scale. Select a patch, pin its curve in gold, then select another patch to compare. Arrow keys move the patch.</p>'+
-    '<p>The default model estimates 31 bands from three colours using a smooth spectral prior. Its weights come from a mathematical formula. No training dataset is loaded by default. Several spectra can produce the same colour. This educational overlay has no clinical interpretation. It contains no Hyper-Skin training records.</p>'+
-    '<div class="row"><label class="file">Load local RGB31 model<input id="model" type="file" accept=".json" hidden></label><small id="modelName">Smooth prior · v1</small></div></details>',true,
+    '<p>Crimson estimates 31 bands from RGB. The skin model was fitted on 18 measured facial images with RGB derived under standard daylight. Five further images guided model choice and six were held out. Camera processing and lighting can change the result. This cannot identify a molecule or diagnose inflammation.</p>'+
+    '<p>Adapted from <a href="https://doi.org/10.6084/m9.figshare.c.7163569" target="_blank" rel="noopener">UMINHO-HSFD</a> by A. E. Gomes, J. M. M. Linhares and S. M. C. Nascimento (2024), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. The browser receives the fitted coefficients only.</p>'+
+    '<label>Reconstruction <select id="method"><option value="skin">Facial spectra · Minho</option><option value="prior">Smooth prior · baseline</option></select></label>'+
+    '<div class="row"><label class="file">Load local RGB31 model<input id="model" type="file" accept=".json" hidden></label><small id="modelName">Minho · RGB31</small></div></details>',true,
     ()=>{active=false;observer.disconnect();stop();document.removeEventListener('visibilitychange',hidden)})
   const canvas=$('#image'),out=canvas.getContext('2d'),video=$('#preview video')
   const src=document.createElement('canvas');src.width=W;src.height=H
@@ -181,9 +184,10 @@ export function openLens(api,saved=null,selection=null){
     const detail=!!photo||!!cube
     canvas.width=detail?800:W;canvas.height=detail?600:H
     $('#softRow').hidden=!cube||cube.width<400||cube.source!=='estimated'
-    $('#modelName').textContent=cube?.model?'Model · '+cube.model:model?'Imported · '+model.id:'Smooth prior · v1'
+    $('#method').disabled=!!cube
+    $('#modelName').textContent=cube?.model?'Model · '+cube.model:model===skinModel?'Minho · RGB31':model?'Imported · '+model.id:'Smooth prior · v1'
 
-    pin=null;$('#pin').textContent='Pin curve';waves=cube?.wavelengths||bands;band=Math.min(18,waves.length-1)
+    pinPoint=null;pin=null;$('#pin').textContent='Pin curve';waves=cube?.wavelengths||bands;band=Math.min(18,waves.length-1)
     $('#nm').max=waves.length-1;$('#nm').value=band
     $('#spots').hidden=mode==='import';$('#freeze').hidden=!stream
     $('#generate').hidden=!!cube
@@ -199,13 +203,13 @@ export function openLens(api,saved=null,selection=null){
     $('#spectrum').hidden=idle
     $('#modal').classList.toggle('wide',!idle)
     if(idle){
-      $('#explain').textContent='RGB estimates use a mathematical model. A calibrated hyperspectral camera is needed for measured spectra.'
+      $('#explain').textContent='The facial model estimates 31 bands from RGB. Only a calibrated spectral camera can supply measured spectra.'
       notice('');return
     }
     $('#source').textContent=cube?(mode==='import'?'Imported · '+(cube.source==='simulated'?'Example':cube.source):'RGB inference · 31 bands'):mode==='still'?'Frozen · RGB estimate':'Camera · RGB estimate'
     $('#explain').textContent=cube?(mode==='import'?'Source as labelled in your file. Each band uses its own display scale. The curve keeps the original units.':'Select a region on the image. Pin its curve, then choose another region. Each preview uses its own colour range. The graph compares the estimated relative intensities.'):
       'Align your face with the oval. Choose a patch on screen to inspect its estimated spectrum. The camera runs locally without audio. Closing this window stops it. No frames are saved.'
-    notice(cube?(mode==='import'?'This standalone cube has no session timestamp.':'The model estimates one possible spectrum per pixel from RGB. This cannot establish tissue chemistry. Save cube downloads a file that may identify a face. Keep it private.'):mode==='camera'&&tracking?'Face guide follows supported detections. Check the patch position.':'The oval is a positioning guide. Left and right refer to the screen.')
+    notice(cube?(mode==='import'?(cube.sessionSec!=null?'Captured at '+cube.sessionSec.toFixed(2)+' s.':'This standalone cube has no session timestamp.'):'The model estimates one possible spectrum per pixel from RGB. This cannot establish tissue chemistry. Save cube downloads a file that may identify a face. Keep it private.'):mode==='camera'&&tracking?'Face guide follows supported detections. Check the patch position.':'The oval is a positioning guide. Left and right refer to the screen.')
     if(!$('#softRow').hidden)$('#explain').textContent+=' Smooth view affects only the image. Curves and saved values retain the original estimates.'
     if(cube&&mode==='created'&&cube.data.length>4000000)notice('Save cube keeps all 31 bands in a .crimson file. Use Open spectral cube to review it. The file may identify a face. Keep it private.')
     paint()
@@ -231,13 +235,14 @@ export function openLens(api,saved=null,selection=null){
   }
   $('#askCube').onclick=()=>{
     if(!cube||!curve)return
-    const snapshot=cube,selected=band,location=point.slice(),oldPin=pin?.slice()
+    const snapshot=cube,selected=band,location=point.slice(),oldPin=pin?.slice(),oldPoint=pinPoint?.slice()
     const caption=cube.sessionSec!=null?'Session '+(Math.floor(cube.sessionSec/60)+'m '+(cube.sessionSec%60).toFixed(2)+'s'):'Selected region'
-    const summary=[caption,'RGB-estimated spectrum. Relative intensity at 400–700 nm in 10 nm steps. Selected '+bands[band]+' nm.',curve.map(v=>fmt(v,4)).join(', '),pin?'Pinned region '+pin.map(v=>fmt(v,4)).join(', '):''].join('\n')
-    questionBox(api,{stamp:caption,summary},()=>openLens(api,snapshot,{point:location,band:selected,pin:oldPin}))
+    const summary=[caption,'Model '+(cube.model||'unspecified'),'RGB-estimated spectrum. Relative intensity at 400–700 nm in 10 nm steps. Selected '+bands[band]+' nm.',curve.map(v=>fmt(v,4)).join(', '),pin?'Pinned region '+pin.map(v=>fmt(v,4)).join(', '):''].join('\n')
+    questionBox(api,{stamp:caption,summary},()=>openLens(api,snapshot,{point:location,band:selected,pin:oldPin,pinPoint:oldPoint}))
   }
   $('#saveCube').onclick=()=>{
     if(!cube)return
+    cube.review={point:point.slice(),band,pin:pinPoint}
     if(cube.data.length>4000000)save('crimson-estimated-cube.crimson',packPhotoCube(cube),'application/octet-stream')
     else save('crimson-estimated-cube.json',serializeCube(cube))
   }
@@ -315,7 +320,13 @@ export function openLens(api,saved=null,selection=null){
   $('#soft').onchange=$('#paint').onchange=$('#blend').oninput=paint
   const observer=new ResizeObserver(()=>{if(active&&still)paint()})
   observer.observe(canvas)
-  $('#pin').onclick=()=>{pin=pin?null:curve.slice();$('#pin').textContent=pin?'Clear pin':'Pin curve';paint()}
+  let imported=null
+  $('#method').onchange=e=>{
+    model=e.target.value==='prior'?null:e.target.value==='local'?imported:skinModel
+    $('#modelName').textContent=model===skinModel?'Minho · RGB31':model?'Imported · '+model.id:'Smooth prior · v1'
+    if(mode!=='idle')paint()
+  }
+  $('#pin').onclick=()=>{pinPoint=pin?null:point.slice();pin=pin?null:curve.slice();$('#pin').textContent=pin?'Clear pin':'Pin curve';paint()}
   $('#curve').onclick=()=>save('crimson-curve.json',JSON.stringify({schema:'crimson/curve-v1',source:cube?.source||'estimated',model:cube?(cube.model||null):model?.id||'linear-smooth-v1',wavelengths:waves,units:cube?.units||'relative',curve,pin,region:{x:point[0]/W,y:point[1]/H}}))
   for(const el of all('#model,#cube'))el.onchange=async()=>{
     try{
@@ -323,13 +334,26 @@ export function openLens(api,saved=null,selection=null){
       if(packed&&file.size>1024+480000*31*4)throw Error('Oversized photo cube.')
       const data=packed?unpackPhotoCube(await file.arrayBuffer()):JSON.parse(await readFile(file,el.id==='cube'?48:1))
       if(!active)return
-      if(el.id==='model'){model=readModel(data);$('#modelName').textContent='Imported · '+model.id}
+      if(el.id==='model'){
+        model=imported=readModel(data)
+        if(!$('#method option[value=local]'))$('#method').add(new Option('Imported model','local'))
+        $('#method').value='local'
+      }
       else{cube=packed?data:readCube(data);photo=null;stop();mode='import';$('#paint').checked=true}
       reset()
+      if(cube?.review){
+        const saved=cube.review
+        if(saved.pin){
+          manual(...saved.pin)
+          $('#pin').click()
+        }
+        manual(...saved.point)
+        selectBand(saved.band)
+      }
     }catch{if(active)notice('Invalid or oversized file. Check the Crimson file format.')}
   }
   if(saved){
     useCube(saved)
-    if(selection){point=selection.point;pin=selection.pin;$('#pin').textContent=pin?'Clear pin':'Pin curve';selectBand(selection.band)}
+    if(selection){point=selection.point;pin=selection.pin;pinPoint=selection.pinPoint;$('#pin').textContent=pin?'Clear pin':'Pin curve';selectBand(selection.band)}
   }else reset()
 }

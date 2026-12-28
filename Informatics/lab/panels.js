@@ -1,3 +1,4 @@
+import {nearestPatch,spectrum,summarise,readPairs} from './optical.js'
 import {harmonyAt,radiusFor} from './phrasing.js'
 import {momentSummary,questionBox} from './questions.js'
 import {alpha,atlasPaths,position,note,sequenceSummary} from './atlas.js'
@@ -119,10 +120,11 @@ export function panels(api){
     if(companion)timeline($('#second'),z.s,companion,clamp(z.t-15,0,570),30)
     if(spectral){
       const a=sample(z.s,'measured',z.t),b=sample(z.s,'estimated',z.t)
-      const d=a&&b?difference(a,b):null
-      $('#errors').textContent=d?'Shared bands '+d.n+' · RMSE '+fmt(d.rmse,3)+' · spectral angle '+fmt(d.angle,2)+'°':'A paired reading is unavailable.'
+      const d=isSim(z.s)&&a&&b?difference(a,b):null
+      $('#errors').textContent=d?'Shared bands '+d.n+' · RMSE '+fmt(d.rmse,3)+' · spectral angle '+fmt(d.angle,2)+'°':(a&&b?'Calibration and alignment required for comparison.':'A paired reading is unavailable.')
       $('#band').oninput=e=>{
-        z.band=+e.target.value;$('#bandLabel').textContent=bands[z.band]+' nm'
+        z.band=+e.target.value;if(z.s.optical)z.s.optical.selection.band=z.band
+        $('#bandLabel').textContent=bands[z.band]+' nm'
         signature($('.signature'),[[a,'#88dfce'],[b,'#78bffc']],bands,z.band);render()
       }
       $('#band').oninput({target:$('#band')})
@@ -131,8 +133,54 @@ export function panels(api){
     $('#detail').onclick=()=>inspect(k)
   }
   const windowControl=()=>'<label>Window ± <input id="radius" type="number" min="1" max="120" value="'+z.radius+'" style="width:74px"> s</label>'
+  function cheekReview(s,t){
+    const o=s.optical,selection=o.selection
+    let state
+    const draw=()=>{
+      const {side,window,band}=selection
+      const at=nearestPatch(o,t)
+      const frame=window==='cursor'?at?.[side]:o.snapshots[window][side]
+      const curve=frame?.rgb?(frame.curve||spectrum(frame.rgb)):null
+      const ref=o.snapshots.opening[side].curve
+      const shift=curve&&ref?curve[band]-ref[band]:null
+      const when=window==='cursor'?(at?clock(at.t,true):'No frame within 260 ms'):window==='opening'?'00:00–00:30':'09:30–10:00'
+      const quality=window==='cursor'?'':frame.valid+' valid · '+frame.excluded+' excluded · '+o.snapshots[window].missing+' missed'
+      $('#cheekValue').textContent=when+' · '+bands[band]+' nm · '+(curve?fmt(curve[band],4)+' relative'+(shift==null?'':' · change from opening '+fmt(shift,4)):frame?.reason||'Unavailable')+(quality?' · '+quality:'')
+      const pair=window==='cursor'&&at?o.reference?.pairs.find(p=>p.t===at.t&&p.side===side):null
+      const diff=pair?difference(curve,pair.measured):null
+      $('#paired').textContent=!o.reference?'':window!=='cursor'?'Select At cursor for paired readings.':!pair?'No aligned reference at this time.':
+        'Lab in blue · '+(pair.measured[band]==null?'Band unavailable':'measured '+fmt(pair.measured[band],4)+' · RGB minus lab '+fmt(curve[band]-pair.measured[band],4)+' · calibrated '+fmt(pair.predicted[band],4))+
+        ' · '+diff.n+' bands · RMSE '+fmt(diff.rmse,4)+' · time error '+fmt(pair.delta_sec*1000,1)+' ms'
+      signature($('#cheekCurve'),[[ref,'#ffd293'],[curve,'#70e0c4'],[pair?.measured,'#78bffc']],bands,band)
+      state={pair:pair?{...pair,calibration:o.reference.model}:null,sessionId:o.sessionId,model:o.model,profile:o.profile,window,side,bandNm:bands[band],observed:window==='cursor'?at?.t:null,curve,changeFromOpening:shift,reason:frame?.reason||null}
+    }
+    for(const k of ['side','window','band']){
+      const el=$('#cheek-'+k)
+      el.value=String(selection[k])
+      el.oninput=()=>{selection[k]=k==='band'?+el.value:el.value;draw()}
+    }
+    const file=$('#paired-file'),status=$('#reference-state')
+    if(o.reference)status.textContent=o.reference.pairs.length+' aligned pairs'
+    file.onchange=async()=>{
+      try{
+        const report=JSON.parse(await readFile(file.files[0],20))
+        if(!file.isConnected)return
+        o.reference=readPairs(o,report)
+        status.textContent=o.reference.pairs.length+' aligned pairs'
+        draw()
+      }catch(e){
+        if(!file.isConnected)return
+        delete o.reference
+        status.textContent=e instanceof SyntaxError?'Invalid report.':e.message
+        draw()
+      }finally{file.value=''}
+    }
+    draw()
+    return ()=>state
+  }
   function inspect(focus){
     const {t,s}=z,song=songTime(s,t)
+    if(s.optical)z.band=s.optical.selection.band
     const frame=song==null?null:s.music?.frames?.[Math.floor(song/2)]
     const atlas=atlasAt(s,t)
     const melody=melodyAt(s,t)
@@ -141,25 +189,29 @@ export function panels(api){
     show('Session '+clock(t,true),(isSim(s)?'Example · ':'')+s.id,
       '<div class="split"><p>'+(song!=null?'Track <b>'+clock(song,true)+'</b>':'Outside track playback')+(tap!=null?'<br>Nearest marker '+clock(tap,true)+' · '+fmt(Math.abs(t-tap),2)+' s '+(tap<t?'earlier':tap>t?'later':'apart'):'')+'</p>'+windowControl()+'</div>'+
       (atlas?'<button id="musicDetail">Beat '+atlas.beat+' / 64 · Beta '+atlas.beta+' · '+melody.note+' · '+melody.scale+'</button>':'')+music+(z.pin?'<small>A · '+z.pin.id+' · '+z.pin.source+' · '+z.pin.band+' nm at '+clock(z.pin.t,true)+' · B is the current selection</small>':'')+
+      (s.optical?'<div class="box"><h3>Cheek spectra · RGB estimates</h3><div class="row"><select id="cheek-side" aria-label="Cheek"><option value="left">Left cheek</option><option value="right">Right cheek</option></select><select id="cheek-window" aria-label="Snapshot"><option value="cursor">At cursor</option><option value="opening">Opening</option><option value="closing">Closing</option></select></div><small>Opening in gold · selected reading in mint</small><canvas id="cheekCurve" class="signature"></canvas><input id="cheek-band" type="range" min="0" max="30" aria-label="Cheek wavelength"><small id="cheekValue"></small><small id="paired"></small><details><summary>Laboratory comparison</summary><p>Load the aligned report from this session. Choose At cursor to inspect a pair.</p><label class="file">Open comparison report<input type="file" id="paired-file" hidden accept=".json"></label><small id="reference-state" role="status"></small></details></div>':'')+
       '<table><thead><tr><th>Channel</th><th>At cursor</th><th>Mean</th><th>Valid</th>'+(z.pin?'<th>A</th>':'')+'</tr></thead><tbody id="readings"></tbody></table>'+
-      '<small>Window means sample 41 evenly spaced positions per channel. Signed waveforms can average near zero. Spectra show '+bands[z.band]+' nm.</small>'+
+      '<small>Window means sample 41 evenly spaced positions per channel. Signed waveforms can average near zero. Spectra show <span id="reading-band">'+bands[z.band]+'</span> nm.</small>'+
       '<div class="row"><button id="pin">'+(z.pin?'Clear A':'Pin as A')+'</button><button id="region">Zoom to window</button>'+(isSim(s)?'<button id="compare">Compare 100</button>':'')+'<button id="report">Save moment</button>'+(s.source==='ready'?'':'<button class="primary" id="askTime">Ask Universal One</button>')+'</div>')
+    const selectedPatch=s.optical?cheekReview(s,t):null
     if($('#askTime'))$('#askTime').onclick=()=>ask(focus)
     if($('#musicDetail'))$('#musicDetail').onclick=()=>musicPanel()
     if(music)$('#musicFrame').textContent='Local music estimate · '+(s.music.bpm?fmt(s.music.bpm,1)+' BPM · ':'')+(frame.chord||'Harmony uncertain')+' · '+fmt(frame.level,1)+' dBFS'
     let result
     function run(){
+      $('#reading-band').textContent=bands[z.band]
       z.radius=clamp(+$('#radius').value,1,120)
       const rows=z.visible.filter(k=>!['atlas','beats','pitch'].includes(k)).map(k=>[k,numeric(s,k,t,z.band),windowStats(s,k,t,z.radius,z.band)])
       $('#readings').innerHTML=rows.map(([k,v,st])=>'<tr style="color:'+(k===focus?lanes[k][3]:'inherit')+'"><td>'+label(k)+' <small>'+unit(k)+'</small></td><td>'+fmt(v,3)+'</td><td>'+fmt(st.mean,3)+'</td><td>'+st.valid+'/41</td>'+(z.pin?'<td>'+fmt(z.pin.values[k],3)+'</td>':'')+'</tr>').join('')
       result={schema:'crimson/moment-v1',session:s.id,source:s.source,sessionSec:t,trackSec:song,nearestMark:tap,radiusSec:z.radius,bandNm:bands[z.band],atlas,melody,harmony:harmonyAt(s,t),readings:rows.map(([k,v,stats])=>({channel:k,unit:lanes[k][2],value:v,stats})),pin:z.pin}
     }
+    if(s.optical)$('#cheek-band').addEventListener('input',()=>{z.band=s.optical.selection.band;run();render()})
     run();$('#radius').onchange=run
     $('#pin').onclick=()=>{
       z.pin=z.pin?null:{id:s.id,t,source:s.source,band:bands[z.band],values:Object.fromEntries(z.visible.map(k=>[k,numeric(s,k,t,z.band)]))}
       close();api.status(z.pin?'Moment A pinned. Select a second time.':'Pin cleared.')
     }
-    $('#report').onclick=()=>save('crimson-moment.json',JSON.stringify(result))
+    $('#report').onclick=()=>save('crimson-moment.json',JSON.stringify({...result,cheek:selectedPatch?.()}))
     $('#region').onclick=()=>{close();z.view='stack';zoom(2*z.radius);render()}
     if($('#compare'))$('#compare').onclick=compare
   }
@@ -192,12 +244,13 @@ export function panels(api){
     show('Session library','Crimson Lab',
       '<div class="box"><h3>Explore generated examples</h3><div class="row"><select id="person" aria-label="Example listener">'+Array.from({length:100},(_,i)=>'<option value="'+(i+1)+'">Listener '+(i+1)+'</option>').join('')+'</select><select id="visit" aria-label="Visit"><option value="1">Visit 1</option><option value="2">Visit 2</option></select><button id="demo">Open example</button></div></div>'+
       '<div class="box"><h3>Private research</h3><p>Files stay in this tab. Export your session before closing it. Loading a new session replaces the active local session.</p>'+
-      (z.local?'<button id="return">Return to local session</button>':'')+
+      (z.local?'<button id="return">Return to local session</button><details id="discard"><summary>Discard local session</summary><p>Remove this session from the tab, including the saved cube in memory. Exported files remain on disk.</p><button id="discard-local">Confirm discard</button></details>':'')+
       '<div class="row"><button id="begin" class="primary">Connect devices</button><label class="file">Open session<input hidden type="file" id="file" accept=".json"></label></div><details><summary>Import a timed signal</summary><div class="stack"><small>Use CSV with a header, seconds from experiment start and a value in the selected unit. HSI requires 31 relative values from 400 to 700 nm in 10 nm steps. This replaces that channel in the local session.</small>'+
       '<div class="row"><select id="key" aria-label="Signal">'+Object.keys(lanes).filter(k=>k!=='response'&&k!=='atlas').map(k=>'<option value="'+k+'">'+lanes[k][0]+' · '+lanes[k][2]+'</option>').join('')+'</select><label class="file">Load CSV<input hidden type="file" id="csv" accept=".csv"></label></div></div></details><small id="fileError" class="error"></small></div>')
     $('#person').value=z.s.p||1;$('#visit').value=z.s.visit||1
     $('#demo').onclick=()=>load(sim(+$('#person').value,+$('#visit').value),isSim(z.s)?z.t:250)
     $('#begin').onclick=()=>$('#new').click()
+    if($('#discard-local'))$('#discard-local').onclick=()=>{z.local=null;z.pin=null;load(sim(),250)}
     if($('#return'))$('#return').onclick=()=>load(z.local,z.t)
     for(const el of [$('#file'),$('#csv')])el.onchange=async()=>{
       try{
@@ -218,9 +271,10 @@ export function panels(api){
   }
   function output(){
     const s=z.s
+    summarise(s)
     show('Research export',isSim(s)?'Example data':'Private session',
       '<p>Save time-aligned values and markers to this device. No camera images, audio or credentials enter these files. Keep research files in protected storage.</p><div class="row"><button id="json">Session JSON</button><button id="table">1 Hz CSV</button><button id="moment">Inspect and save moment</button></div><small>CSV is a one-second review sample at '+bands[z.band]+' nm. Use the source-rate JSON for imported signals. Empty cells mark gaps.</small>')
-    $('#json').onclick=()=>save('crimson-session.json',JSON.stringify({schema:'crimson/session-v1',...s,cube:undefined,units:Object.fromEntries(Object.keys(lanes).map(k=>[k,lanes[k][2]])),generator:isSim(s)?'crimson-demo-v1':undefined}))
+    $('#json').onclick=()=>save('crimson-session.json',JSON.stringify({schema:'crimson/session-v1',...s,optical:s.optical?{...s.optical,reference:undefined}:undefined,cursor:z.t,cube:undefined,units:Object.fromEntries(Object.keys(lanes).map(k=>[k,lanes[k][2]])),generator:isSim(s)?'crimson-demo-v1':undefined}))
     $('#table').onclick=()=>save('crimson-review.csv',['source,session_s,track_s,'+z.visible.map(k=>k+'_'+lanes[k][2].replace(/[^a-z0-9]/gi,'')).join(','),...Array.from({length:600},(_,t)=>[s.source,t,songTime(s,t),...z.visible.map(k=>numeric(s,k,t,z.band))].join(','))].join('\n'),'text/csv')
     $('#moment').onclick=()=>inspect()
   }

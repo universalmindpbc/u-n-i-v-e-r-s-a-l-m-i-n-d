@@ -1,3 +1,4 @@
+import {restoreOptics,summarise} from './optical.js'
 import {position,demoNote,scaleEstimate,midi,classify,note} from './atlas.js'
 import {bell,clamp,estimate,exampleCurve,project} from './spectra.js'
 export const pad=n=>String(n).padStart(2,'0')
@@ -149,6 +150,13 @@ export function readSession(o){
   if(Array.isArray(o.map)&&o.map.every((p,i)=>Array.isArray(p)&&p.length===3&&p.every(Number.isFinite)&&(!i||p[0]>=o.map[i-1][0])))s.map=o.map
   if(Number.isFinite(o.musicEnd)&&o.musicEnd>=30&&o.musicEnd<=570)s.musicEnd=o.musicEnd
   s.marks=o.marks.slice()
+  if(o.optical){
+    if(!Number.isFinite(o.elapsed)||o.elapsed<0||o.elapsed>600)throw Error('Invalid elapsed time')
+    s.optical=restoreOptics(o.optical)
+    if(s.optical.rows.some(r=>r.t>s.elapsed))throw Error('Sample after session')
+    summarise(s)
+  }
+  if(Number.isFinite(o.cursor)&&o.cursor>=0&&o.cursor<=600)s.cursor=o.cursor
   s.source='import'
   s.quality=o.quality||{}
   s.annotations=(o.annotations||[]).filter(a=>Number.isFinite(a.t)&&typeof a.label==='string').slice(0,2000)

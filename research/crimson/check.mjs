@@ -211,3 +211,44 @@ test('M9 P24 highlights all 24 positions across three 64-beat grids and reports 
   assert.match(report(249.5),/position 8, Alpha 3, Beta 7, Gamma 3/)
   assert.doesNotMatch(report(250)+report(249.5),/Epsilon/)
 })
+
+import {skinModel} from '../../Informatics/lab/minho.js'
+import {initialise,makeSampler,guide,matchEvent,summarise,restoreOptics,spectrum} from '../../Informatics/lab/optical.js'
+test('the deployed RGB31 coefficients reproduce the offline Minho predictions',()=>{
+  const parity=JSON.parse(fs.readFileSync('research/crimson/minho-parity.json'))
+  const report=JSON.parse(fs.readFileSync('research/crimson/minho-report.json'))
+  assert.equal(report.selected,skinModel.id)
+  assert.equal(new Set(report.files.map(f=>f.file_id)).size,29)
+  assert.deepEqual(['train','validation','test'].map(s=>report.files.filter(f=>f.split===s).length),[18,5,6])
+  for(const [i,rgb] of parity.input.entries()){
+    assert.ok(spectrum(rgb).every((v,k)=>Math.abs(v-parity.output[i][k])<1e-8))
+  }
+})
+test('two 30 s summaries keep sides, timing, movement exclusions and missing intervals isolated',()=>{
+  const s=fresh();s.optical=initialise();s.elapsed=600;s.marks=[220,275]
+  assert.deepEqual(guide('left',true),guide('right',false))
+  const sample=makeSampler()
+  let glare=false
+  const ctx={getImageData:x=>({data:new Uint8ClampedArray(36*36*4).fill(glare?255:x<180?122:167)})}
+  for(let t=0;t<600;t+=.25){
+    if(t>=274&&t<=276)continue
+    glare=t===29
+    s.optical.rows.push(sample(ctx,t))
+  }
+  summarise(s)
+  const {opening,closing}=s.optical.snapshots
+  assert.equal(Object.keys(s.optical.snapshots).length,2)
+  assert.equal(opening.left.excluded,2)
+  assert.notDeepEqual(opening.left.curve,opening.right.curve)
+  assert.equal(closing.right.valid,120)
+  assert.equal(s.optical.events[1].observed,null)
+  assert.equal(matchEvent(s.optical,220.03).observed,220)
+  const restored=readSession(JSON.parse(JSON.stringify({schema:'crimson/session-v1',...s})))
+  assert.deepEqual(restored.optical.snapshots,s.optical.snapshots)
+  for(const r of restored.optical.rows)if(r.t>=30)r.left.rgb=[.6,.1,.3]
+  summarise(restored)
+  assert.deepEqual(restored.optical.snapshots.opening,opening)
+  assert.notDeepEqual(restored.optical.snapshots.closing,closing)
+  assert.throws(()=>restoreOptics({...s.optical,model:'unknown'}))
+  assert.throws(()=>restoreOptics({...s.optical,rows:s.optical.rows.slice().reverse()}))
+})

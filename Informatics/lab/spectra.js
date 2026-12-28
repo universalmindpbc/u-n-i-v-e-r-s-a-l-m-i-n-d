@@ -72,6 +72,17 @@ export function exampleCurve(t,p=1,side=0){
     .07*bell(w,485,15)-.06*bell(w,545,9)+.024*Math.cos(t*.23+w*.03+side)+
     (.04+.1*peak)*bell(w,580+side*12,14)+.022*Math.sin(.05*t+p))
 }
+// Optional review state uses the 400 x 300 viewer coordinate system, never image bytes.
+function reviewMeta(c){
+  const {review,sessionSec,model}=c
+  if(model!=null && (typeof model!=='string'||!/^[a-z0-9_.-]{1,64}$/i.test(model)))throw Error('Invalid model label.')
+  if(sessionSec!=null && !(Number.isFinite(sessionSec)&&sessionSec>=0&&sessionSec<=600))throw Error('Invalid snapshot time.')
+  const point=p=>Array.isArray(p)&&p.length===2&&p.every((v,i)=>Number.isFinite(v)&&v>=0&&v<(i?300:400))
+  if(review!=null && (!point(review.point)||(review.pin!=null&&!point(review.pin))||
+    !Number.isInteger(review.band)||review.band<0||review.band>=c.wavelengths.length))throw Error('Invalid review selection.')
+  return {...(review?{review:{band:review.band,point:review.point,pin:review.pin??null}}:{}),
+    ...(model?{model}:{}),...(sessionSec!=null?{sessionSec}:{})}
+}
 export function readCube(c){
   const {width:w,height:h,wavelengths:lambda,values,source,units}=c||{}
   if(c?.schema!=='crimson/cube-v1'||![w,h].every(n=>Number.isInteger(n)&&n>0&&n<=1024)||
@@ -81,7 +92,7 @@ export function readCube(c){
     throw Error('Expected a Crimson cube with ascending wavelengths and one spectrum per pixel.')
   const data=Float32Array.from(values)
   if(!data.every(Number.isFinite))throw Error('Cube values out of range.')
-  return {width:w,height:h,wavelengths:lambda,source,units,data}
+  return {width:w,height:h,wavelengths:lambda,source,units,data,...reviewMeta(c)}
 }
 export function region(cube,x,y,r){
   const {width:w,height:h,wavelengths,data}=cube, mean=wavelengths.map(()=>0)
@@ -131,9 +142,11 @@ export function serializeCube({data,...meta}){
 
 // Full-size photos can exceed the JSON import limit. Keep all 31 float values
 // per pixel without allocating a very large array of decimal strings.
-export function packPhotoCube({width,height,wavelengths,source,units,model,data}){
-  const meta={schema:'crimson/photo-f32le-v1',width,height,wavelengths,source,units,model}
+export function packPhotoCube(cube){
+  const {width,height,wavelengths,source,units,model,data}=cube
+  const meta={schema:'crimson/photo-f32le-v1',width,height,wavelengths,source,units,model,...reviewMeta(cube)}
   const header=new TextEncoder().encode(JSON.stringify(meta))
+  if(header.byteLength>=1024)throw Error('Review metadata too large.')
   const prefix=new Uint8Array(1024)
   prefix.set(header)
   return new Blob([prefix,data],{type:'application/octet-stream'})
@@ -150,5 +163,5 @@ export function unpackPhotoCube(buffer){
   const data=new Float32Array(buffer,1024)
   if(!data.every(v=>v>=0&&v<=1))throw Error('Invalid photo cube samples.')
   return {schema:'crimson/cube-v1',width,height,wavelengths:bands.slice(),source:'estimated',units:'relative',
-    model,encoding:'linear-rgb',data}
+    model,encoding:'linear-rgb',data,...reviewMeta(m)}
 }

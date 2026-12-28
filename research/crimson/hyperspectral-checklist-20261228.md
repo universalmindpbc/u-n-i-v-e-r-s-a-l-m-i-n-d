@@ -1,5 +1,7 @@
 # Crimson Lab · Hyperspectral implementation checklist
 
+Historical review of the earlier build. [Current training results and 14-point checklist](training-and-validation-20261228.md) · [Reproduction guide](reproduce.md)
+
 28 December 2026 · [Staging Lab](https://staging.universalmind.tv/informatics/lab/) · [Source c083259a](https://github.com/universalmindpbc/u-n-i-v-e-r-s-a-l-m-i-n-d/tree/c083259a6bd7863e64f3cc80dbdcc098f4b6decb/Informatics/lab)
 
 **What happened to your photo?** Your browser converted the red, green and blue intensities at each location into one plausible curve at 31 wavelengths. It used a fixed mathematical assumption about how smoothly spectra vary. The default model, `linear-smooth-v1`, contains no learned skin or scene data. Different spectra can yield the same RGB colour. The browser cannot tell which of those spectra the camera actually received.

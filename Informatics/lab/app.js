@@ -75,8 +75,9 @@ api.startShen=()=>experiment(api,true)
 api.openCube=()=>openLens(api,state.s.cube)
 api.importSignal=k=>{p.library();$('#key').value=k;$('#key').closest('details').open=true;$('#key').focus()}
 const p=panels(api)
-function load(s,t=250){
+function load(s,t=s.cursor??250){
   pause();if(isSim(state.s)!==isSim(s))state.pin=null;state.s=s;state.t=t;state.span=600;state.start=0
+  if(s.optical)state.band=s.optical.selection.band
   if(!isSim(s))state.local=s
   state.optics='both'
   state.visible=isSim(s)?ids.slice():[...new Set([...Object.keys(s.data),'response'])]
