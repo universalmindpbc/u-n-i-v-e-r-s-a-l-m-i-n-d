@@ -253,11 +253,18 @@
    const first=document.createElement('section');first.id='milestones-traction';first.className='milestone-introduction';first.append(heading,traction);
    deployment.id='global-deployment';deck.append(first,research,deployment);
    chapterNavigation=initChapters(deck,[first,research,deployment],['Traction','Research & development','Global deployment'],'Milestones & deployment chapters',disposers);
-   const frame=requestAnimationFrame(()=>{
-    const rail=deck.querySelector('.journey-track'),selected=rail?.querySelector('[aria-selected="true"]');
-    if(selected)rail.scrollLeft=selected.offsetLeft-(rail.clientWidth-selected.offsetWidth)/2;
-   });
-   disposers.push(()=>cancelAnimationFrame(frame));
+   const rail=deck.querySelector('.journey-track');
+   if(rail){
+    const centerMilestone=()=>{
+     const selected=rail.querySelector('[aria-selected="true"]');
+     if(!selected || !rail.clientWidth)return;
+     rail.scrollLeft=selected.offsetLeft-(rail.clientWidth-selected.offsetWidth)/2;
+    };
+    centerMilestone();
+    const observer=new ResizeObserver(centerMilestone);
+    observer.observe(rail);
+    disposers.push(()=>observer.disconnect());
+   }
   }
  }
  if(layout)initScrollControl(disposers,chapterNavigation);

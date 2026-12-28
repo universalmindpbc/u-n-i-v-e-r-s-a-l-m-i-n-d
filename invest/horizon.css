@@ -127,3 +127,21 @@
   .room-refined #light-crimson :is(.crimson-layout,.crimson-notes,.light-detail,.horizon-heading){max-width:480px}
   .room-refined #light-crimson :is(.crimson-copy,.crimson-notes) p {font-size:15px}
 }
+
+/* Keep the selected milestone centred and whole dates visible on narrow screens. */
+.room-refined .milestone-top .journey-track {--visible-dates:12}
+.room-refined .milestone-top .journey-track__line {display:none}
+.room-refined .milestone-top .journey-node {
+  flex:0 0 calc(100% / var(--visible-dates)); min-width:0; box-sizing:border-box;
+}
+.room-refined .milestone-top .journey-node:not(:first-of-type)::before,
+.room-refined .milestone-top .journey-node:not(:last-of-type)::after {
+  content:""; position:absolute; top:36px; width:calc(50% - 5px);
+  height:1px; background:#444; pointer-events:none;
+}
+.room-refined .milestone-top .journey-node::before {left:0}
+.room-refined .milestone-top .journey-node::after {right:0}
+@media(max-width:1319px){.room-refined .milestone-top .journey-track {--visible-dates:9}}
+@media(max-width:999px){.room-refined .milestone-top .journey-track {--visible-dates:7}}
+@media(max-width:720px){.room-refined .milestone-top .journey-track {--visible-dates:5}}
+@media(max-width:500px){.room-refined .milestone-top .journey-track {--visible-dates:3}}
