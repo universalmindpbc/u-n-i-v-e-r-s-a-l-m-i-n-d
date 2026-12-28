@@ -163,3 +163,29 @@ test('descriptors omit uncertain frames and never use frisson markers or interpo
   s.marks=[34,35];assert.deepEqual(harmonyAt(s,34),h)
   assert.doesNotMatch(momentSummary(s,34,['hr'],18,5).summary,/C major|musical hypotheses/i)
 })
+
+import {packPhotoCube,unpackPhotoCube} from '../../Informatics/lab/spectra.js'
+test('photo sampling keeps neighbouring pixels separate in the default and optional models',()=>{
+ const frame={width:4,height:3,data:Uint8ClampedArray.from(Array.from({length:12},(_,i)=>[i*21,70,126,255]).flat())}
+ const custom={id:'test',weights:bands.map(()=>[0,0,0,0,0,0,0,.5,0,0])}
+ for(const model of [null,custom]){
+   const cube=createCube(frame,model,1)
+   assert.equal(cube.data.length,4*3*31)
+   for(let i=0;i<12;i++){
+     const expected=estimate([i*21,70,126].map(x=>linear(x/255)),model)
+     expected.forEach((v,k)=>assert.ok(Math.abs(cube.data[i*31+k]-v)<1e-6))
+   }
+ }
+})
+test('full resolution photo export keeps every value and rejects bad sizes and samples',async()=>{
+ const frame={width:800,height:600,data:new Uint8ClampedArray(800*600*4).fill(97)}
+ const cube=createCube(frame,null,1)
+ const buffer=await packPhotoCube(cube).arrayBuffer()
+ assert.equal(buffer.byteLength,1024+800*600*31*4)
+ const restored=unpackPhotoCube(buffer)
+ assert.equal(restored.model,'linear-smooth-v1')
+ assert.deepEqual(restored.data,cube.data)
+ assert.throws(()=>unpackPhotoCube(buffer.slice(0,1500)))
+ restored.data[9]=NaN
+ assert.throws(()=>unpackPhotoCube(buffer))
+})

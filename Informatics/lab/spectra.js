@@ -95,20 +95,60 @@ export function region(cube,x,y,r){
   return n?mean.map(v=>v/n):null
 }
 
-// Each output pixel combines a 2 × 2 patch of linear-light RGB, before any overlay.
-export function createCube(frame,model=null){
+// Keep one spectrum per photo pixel. Live snapshots retain the 2 x 2 linear-light average.
+export function createCube(frame,model=null,step=2){
   const {width:w,height:h,data:rgba}=frame
-  if(w%2||h%2||w<2||h<2||w*h>480000||rgba.length!==w*h*4)throw Error('Expected an even RGB image.')
-  const width=w/2,height=h/2,data=new Float32Array(width*height*bands.length)
+  if(![1,2].includes(step)||w%step||h%step||w<step||h<step||w*h>480000||rgba.length!==w*h*4)throw Error('Invalid RGB dimensions.')
+  const width=w/step,height=h/step,data=new Float32Array(width*height*bands.length)
   const lut=Array.from({length:256},(_,i)=>linear(i/255))
+  const channels=model?.weights||weights
+  const features=new Float64Array(model?10:3)
   for(let y=0;y<height;y++)for(let x=0;x<width;x++){
-    const i=8*(y*w+x),j=i+4*w
-    const rgb=[0,1,2].map(k=>(lut[rgba[i+k]]+lut[rgba[i+k+4]]+lut[rgba[j+k]]+lut[rgba[j+k+4]])*.25)
-    data.set(estimate(rgb,model),(y*width+x)*bands.length)
+    const i=4*step*(y*w+x),j=i+4*w
+    for(let k=0;k<3;k++){
+      features[k+(model?1:0)]=step===1?lut[rgba[i+k]]:
+        (lut[rgba[i+k]]+lut[rgba[i+k+4]]+lut[rgba[j+k]]+lut[rgba[j+k+4]])*.25
+    }
+    if(model){
+      const r=features[1],g=features[2],b=features[3]
+      features[0]=1;features[4]=r*r;features[5]=g*g;features[6]=b*b
+      features[7]=r*g;features[8]=g*b;features[9]=b*r
+    }
+    const base=(y*width+x)*bands.length
+    for(let n=0;n<bands.length;n++){
+      const row=channels[n]
+      let v=0
+      for(let k=0;k<features.length;k++)v+=row[k]*features[k]
+      data[base+n]=clamp(v)
+    }
   }
   return {schema:'crimson/cube-v1',width,height,wavelengths:bands.slice(),source:'estimated',units:'relative',
     model:model?.id||'linear-smooth-v1',encoding:'linear-rgb',data}
 }
 export function serializeCube({data,...meta}){
   return JSON.stringify({...meta,values:Array.from(data,v=>Math.round(v*1e6)/1e6)})
+}
+
+// Full-size photos can exceed the JSON import limit. Keep all 31 float values
+// per pixel without allocating a very large array of decimal strings.
+export function packPhotoCube({width,height,wavelengths,source,units,model,data}){
+  const meta={schema:'crimson/photo-f32le-v1',width,height,wavelengths,source,units,model}
+  const header=new TextEncoder().encode(JSON.stringify(meta))
+  const prefix=new Uint8Array(1024)
+  prefix.set(header)
+  return new Blob([prefix,data],{type:'application/octet-stream'})
+}
+export function unpackPhotoCube(buffer){
+  if(buffer.byteLength<=1024||buffer.byteLength>1024+480000*31*4)throw Error('Invalid photo cube size.')
+  const header=new Uint8Array(buffer,0,1024)
+  const m=JSON.parse(new TextDecoder().decode(header.subarray(0,header.indexOf(0))))
+  const {width,height,model}=m
+  if(m.schema!=='crimson/photo-f32le-v1'||m.source!=='estimated'||m.units!=='relative'||
+    !Number.isInteger(width)||!Number.isInteger(height)||width<4||width>800||width*3!==height*4||
+    buffer.byteLength!==1024+4*width*height*bands.length||JSON.stringify(m.wavelengths)!==JSON.stringify(bands)||
+    typeof model!=='string'||!/^[a-z0-9_.-]{1,64}$/i.test(model))throw Error('Invalid photo cube header.')
+  const data=new Float32Array(buffer,1024)
+  if(!data.every(v=>v>=0&&v<=1))throw Error('Invalid photo cube samples.')
+  return {schema:'crimson/cube-v1',width,height,wavelengths:bands.slice(),source:'estimated',units:'relative',
+    model,encoding:'linear-rgb',data}
 }

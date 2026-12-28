@@ -1,7 +1,7 @@
 import {hasCues,harmonyAt} from './phrasing.js'
 import {note,midi,atlasPaths} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
-import {sim,isSim,fresh,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
+import {sim,isSim,sample,clock,lanes,ids,numeric,songTime,atlasAt,melodyAt} from './session.js'
 import {clamp} from './spectra.js'
 import {timeline,overview,flight,step,fmt} from './charts.js'
 import {panels} from './panels.js'
@@ -10,7 +10,7 @@ import {experiment} from './experiment.js'
 
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
 const modal=$('#modal'), display=$('#display')
-const state={optics:'both',s:{...fresh(),source:'ready',id:'New session',musicEnd:30},t:0,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
+const state={optics:'both',s:sim(),t:250,view:'stack',start:0,span:600,band:18,visible:ids.slice(),radius:5,pin:null,local:null,live:false,playing:false}
 const ranges=[600,300,120,60,30,10,5,2]
 let timer,stopModal,lastFrame=0,animation=0,playStart=0,playTime=0
 const status=msg=>{
@@ -86,7 +86,7 @@ function render(){
   display.dataset.view=view
   const ready=s.source==='ready'
   document.body.classList.toggle('ready',ready)
-  $('#mode').textContent=ready?'Ready':isSim(s)?'Example':state.live?'Recording':s.source==='import'?'Imported':'Local only'
+  $('#mode').textContent=ready?'Ready':isSim(s)?'Illustrative data':state.live?'Recording':s.source==='import'?'Imported':'Local only'
   $('#who').textContent=s.id
   $('#group').hidden=!isSim(s)
   $('#example').hidden=isSim(s)
@@ -96,7 +96,7 @@ function render(){
   for(const id of ['play','back','next','inspect','clock','range'])$('#'+id).disabled=ready
   $('#flight').hidden=view!=='deck'
   $('#marks span').textContent=s.marks.length+' marker'+(s.marks.length===1?'':'s')
-  $('#caption').textContent=ready?'Select a source to start, or explore an example.':isSim(s)?'Example data · 100 generated listeners':'Local session'
+  $('#caption').textContent=ready?'Select a source to start, or explore an example.':isSim(s)?'':'Local session'
   all('[data-view][aria-pressed]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===view))
   const compact=view==='stack'
   const paired={hr:'hrv',bp:'dbp',value:'safety',measured:'estimated'}

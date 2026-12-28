@@ -6,7 +6,8 @@ import fs from 'node:fs'
 const {chromium}=createRequire(import.meta.url)('playwright')
 const stage=process.argv.includes('staging')
 const browser=await chromium.launch({headless:true,args:['--mute-audio','--enable-automation','--allow-file-access-from-files','--disable-background-networking']})
-const dir='/private/tmp/crimson-entry-tests-20261228'
+const dir=process.env.QA_DIR||'/private/tmp/crimson-entry-tests-20261228'
+fs.mkdirSync(dir,{recursive:true})
 let p
 try{
  const cdp=await browser.newBrowserCDPSession()
@@ -38,23 +39,52 @@ try{
  const click=s=>p.locator(s).click()
  await click('#lens')
  const image=await p.evaluate(()=>{
-   const canvas=document.createElement('canvas');canvas.width=480;canvas.height=360
+   const canvas=document.createElement('canvas');canvas.width=1600;canvas.height=1200
    const ctx=canvas.getContext('2d')
    for(let j=0;j<6;j++)for(let i=0;i<8;i++){
      ctx.fillStyle='rgb('+((i+1)*26)+','+((j+1)*36)+','+(220-(i+j)*14)+')'
-     ctx.fillRect(i*60,j*60,60,60)
+     ctx.fillRect(i*200,j*200,200,200)
    }
+   ctx.fillStyle='#ffffff'
+   for(let x=0;x<1600;x+=4)ctx.fillRect(x,400,2,60)
    return canvas.toDataURL().split(',')[1]
  })
  await p.setInputFiles('#photo',{name:'chart.png',mimeType:'image/png',buffer:Buffer.from(image,'base64')})
  await click('#generate')
  await p.waitForSelector('#askCube')
+ assert.match(await p.textContent('#overline'),/800 × 600 × 31/)
+ assert.equal(await p.locator('#image').evaluate(c=>c.width),800)
+ const strip=()=>p.locator('#image').evaluate(c=>Array.from(c.getContext('2d').getImageData(2,210,2,1).data))
+ const smooth=await strip()
+ await click('#soft')
+ const original=await strip()
+ assert.notDeepEqual(original.slice(0,3),original.slice(4,7))
+ assert.notDeepEqual(original,smooth)
+ await click('#soft')
  await click('#pin');await click('[data-x=".49"]')
  const d=p.waitForEvent('download')
  await click('#curve')
  const data=JSON.parse(fs.readFileSync(await (await d).path(),'utf8'))
  assert.equal(data.curve.length,31);assert.notDeepEqual(data.curve,data.pin)
  await p.screenshot({path:dir+'/photo.png'})
+ await click('#soft')
+ const download=p.waitForEvent('download')
+ await click('#saveCube')
+ const saved=await download
+ assert.match(saved.suggestedFilename(),/\.crimson$/)
+ const localPath=await saved.path()
+ assert.equal(fs.statSync(localPath).size,1024+800*600*31*4)
+ await click('#sample')
+ const restoredPath=localPath+'.crimson'
+ await saved.saveAs(restoredPath)
+ await p.setInputFiles('#cube',restoredPath)
+ await p.waitForFunction(()=>document.getElementById('source').textContent.includes('Imported'))
+ assert.match(await p.textContent('#overline'),/800 × 600 × 31/)
+ const back=p.waitForEvent('download');await click('#curve')
+ const restored=JSON.parse(fs.readFileSync(await (await back).path(),'utf8'))
+ assert.deepEqual(restored.curve,data.curve)
+ assert.equal(restored.model,'linear-smooth-v1')
+ console.log('Full photo resolution, adjacent detail, smoothing, export and reimport verified')
  await click('#close')
  await click('#new');await click('#pairWatch')
  await p.waitForFunction(()=>document.getElementById('pairWatch').textContent==='Watch paired')

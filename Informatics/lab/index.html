@@ -6,10 +6,10 @@
 <title>Crimson Lab · Universal Informatics</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#100f13">
-<link rel="stylesheet" href="./lab.css?v=2">
+<link rel="stylesheet" href="./lab.css?v=3">
 <script defer src="../../site-navigation/routes.js?v=2fcbddbeb7b6"></script>
 <script defer src="../global-navigation.js?v=dc91518c8d62"></script>
-<script type="module" src="./app.js?v=2"></script>
+<script type="module" src="./app.js?v=3"></script>
 </head>
 <body>
 <header>
@@ -30,7 +30,7 @@
 </header>
 <main>
  <section class="transport" aria-label="Experiment controls">
-   <button id="library" aria-label="Session library"><div><small id="mode">Ready</small><b id="who"></b></div><i data-icon="down"></i></button>
+   <button id="library" aria-label="Session library"><div><small id="mode">Illustrative data</small><b id="who"></b></div><i data-icon="down"></i></button>
    <div class="playtools"><button id="back" data-icon="back" aria-label="Back five seconds" title="Back five seconds"></button><button id="play" data-icon="play" aria-label="Play timeline"></button><button id="next" data-icon="next" aria-label="Forward five seconds" title="Forward five seconds"></button></div>
    <button id="clock" title="Go to a time"><strong id="when"></strong><small id="secondary"></small></button>
    <div class="overview"><canvas id="overview" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="600" aria-label="Experiment position in seconds"></canvas></div>
@@ -47,7 +47,7 @@
   <button id="mark" data-icon="flag">Mark frisson <kbd>Space</kbd></button>
   <button id="marks" class="quiet"><span></span> <i data-icon="down"></i></button>
   <div id="caption"></div>
-  <button id="example" class="quiet" data-icon="stack">Example session</button>
+  <button id="example" hidden class="quiet" data-icon="stack">Example session</button>
   <button class="quiet" id="home" hidden title="Back to Informatics" aria-label="Back to Informatics" data-icon="home"></button>
   <button class="quiet" data-icon="people" id="group">Compare<span> 100</span></button>
   <button class="quiet" data-icon="orb" id="ask">Universal One</button>

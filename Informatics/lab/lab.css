@@ -34,6 +34,12 @@ main{margin:0 var(--gap);height:calc(100svh - 76px);min-height:620px;display:fle
 .transport button{padding:8px 10px}
 #library{min-width:calc(var(--left) - 12px);padding:6px 10px 6px 0;text-align:left;justify-content:space-between;gap:8px}
 #library small,.modalhead small,.eyebrow{display:block;font:600 10px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b682}
+#library #mode{letter-spacing:.08em}
+@media(max-width:920px){#library #mode{letter-spacing:.025em}}
+@media(max-width:460px){
+ #library #mode{text-transform:none;letter-spacing:0;font-size:9px}
+ #library small:before{display:none}
+}
 #library small:before{content:"";display:inline-block;width:6px;height:6px;border-radius:100%;background:currentColor;margin-right:7px;vertical-align:1px}
 #who{display:block;font-size:16px;margin-top:3px;font-weight:550}
 .playtools{gap:0}
@@ -145,7 +151,8 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 #preview small{position:absolute;left:10px;top:10px;padding:4px 8px;background:#09080bbd;border-radius:5px;pointer-events:none}
 #preview video{display:none}
 #spectrum{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:20px}
-#spectrum input{flex:1}
+#spectrum input[type=range]{flex:1}
+#softRow{justify-self:end;color:var(--muted);font-size:12px}
 .ramp{height:5px;border-radius:5px;background:linear-gradient(90deg,#312061,#1851ab,#0bb2ba,#8dd08a,#fbcc6d,#ef4431,#ffede3)}
 #answer{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:1150px){
