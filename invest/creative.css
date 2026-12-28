@@ -101,3 +101,7 @@
 #opportunity .fund-links{display:flex;flex-wrap:wrap;column-gap:1.55em;align-items:center}
 #opportunity .fund-links a{color:#c9c9c9}
 #opportunity .fund-links a:hover{text-decoration:underline;text-underline-offset:3px}
+
+#universal-light .crimson-news strong{display:block;font-weight:400;margin-bottom:.28em;color:#f2f2f2}
+#universal-light .crimson-links{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1.6em}
+#universal-light .crimson-links a{white-space:nowrap}

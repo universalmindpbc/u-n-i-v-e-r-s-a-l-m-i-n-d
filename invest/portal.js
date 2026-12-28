@@ -213,6 +213,13 @@
       setAccessView(new URLSearchParams(search).get('view'));
     }
     if (focus && next !== 'splash') title?.focus({preventScroll:true});
+    if (next === 'company' && new URLSearchParams(search).get('view') === 'universal-light') {
+      const light = document.getElementById('universal-light');
+      light.open = true;
+      requestAnimationFrame(() => {
+        if (route === 'company') light.scrollIntoView({block:'nearest'});
+      });
+    }
     updateFullscreen();
     syncFlowerMotion();
   }

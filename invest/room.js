@@ -219,6 +219,19 @@
   const chapters=[...research.querySelectorAll(':scope > .light-chapter')];
   const labels=chapters.map(chapter=>chapter.querySelector('h1,h2').textContent);
   chapterNavigation=initChapters(research,chapters,labels,'Universal Light research',disposers);
+  const demo=research.querySelector('[data-crimson-demo]');
+  if(demo){
+   const observer=new IntersectionObserver(entries=>{
+    if(!entries.some(entry=>entry.isIntersecting))return;
+    observer.disconnect();
+    import('./assets/crimson/demo.js').then(module=>module.start(demo)).catch(()=>{
+     demo.querySelector('figcaption').textContent='The portrait preview is unavailable. Explore the photo tool in Crimson Lab.';
+     demo.querySelectorAll('.crimson-pair,label,input,.crimson-scale').forEach(el=>el.remove());
+    });
+   });
+   observer.observe(demo);
+   disposers.push(()=>observer.disconnect());
+  }
  }
  if(layout==='section-06'){
   const gates=main.querySelector('.room-gates');
@@ -250,7 +263,7 @@
  if(layout)initScrollControl(disposers,chapterNavigation);
  cleanup=()=>disposers.forEach(f=>f());
  }
- if(main.querySelector('[data-item="light"]') && ['#light-biomedical','#light-multimodal','#light-signal','#light-proposal'].includes(location.hash)){
+ if(main.querySelector('[data-item="light"]') && ['#light-biomedical','#light-crimson','#light-multimodal','#light-signal','#light-proposal'].includes(location.hash)){
   location.replace('room.php?section=02&item=light-research'+location.hash);return;
  }
  init();
