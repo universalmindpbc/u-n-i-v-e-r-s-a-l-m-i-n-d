@@ -56,3 +56,25 @@
   #landing .research-paths,#landing .access-shell{position:relative;inset:auto;transform:none;flex-shrink:0}
   #landing .ai-wiki-link{position:relative;align-self:flex-start;bottom:auto}
 }
+/* Leave a separate lower edge for the Universal One control and the wiki. */
+@media(min-height:456px) and (max-width:1080px){
+  #landing .research-paths{bottom:max(106px,calc(94px + env(safe-area-inset-bottom)))}
+}
+@media(min-height:456px) and (max-width:610px){
+  #landing .research-paths{bottom:max(88px,calc(82px + env(safe-area-inset-bottom)))}
+}
+@media(max-height:560px) and (min-height:456px){
+  #landing .access-shell{transform:translateY(-15svh)}
+  #landing .access-title{margin-bottom:12px}
+  #landing .access-flower{width:50px}
+}
+@media(max-height:455px){
+  #landing{padding-top:6px;padding-bottom:72px}
+  #landing .access-flower{width:52px}
+  #landing .research-paths{width:min(74vw,810px)}
+  #landing .ai-wiki-link{bottom:auto}
+  #landing .research-paths a{font-size:10px;text-wrap:balance}
+}
+@media(max-height:455px) and (max-width:610px){
+  #landing .research-paths{width:min(70vw,420px)}
+}

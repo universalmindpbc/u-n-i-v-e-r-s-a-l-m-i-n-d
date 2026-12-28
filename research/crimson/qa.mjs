@@ -182,12 +182,14 @@ async function interactions(){
    await page.goto(home,{waitUntil:'domcontentloaded'})
    await page.waitForSelector('#launch:enabled')
    assert.equal(await page.locator('.research-paths a svg').count(),4)
-   if(i===0)for(const [width,height] of [[1440,900],[1280,720],[390,844],[320,640],[844,390]]){
+   if(i===0)for(const [width,height] of [[1440,900],[1280,720],[1024,768],[768,1024],[390,844],[375,667],[320,640],[844,390],[667,375],[568,320]]){
      await page.setViewportSize({width,height});await page.waitForTimeout(200)
      const bounds=await page.evaluate(()=>{
        const box=s=>document.querySelector(s).getBoundingClientRect()
        const links=box('.research-paths')
-       return [links.top>=box('#launch').bottom,links.left>=-1,links.right<=innerWidth+1,links.bottom<=innerHeight+1,links.bottom<=box('.ai-wiki-link').top+1]
+       const orb=box('.uo .iam-realtime-voice__summon')
+       const clear=links.right<=orb.left||links.bottom<=orb.top||links.top>=orb.bottom
+       return [links.top>=box('#launch').bottom,links.left>=-1,links.right<=innerWidth+1,links.bottom<=innerHeight+1,links.bottom<=box('.ai-wiki-link').top+1,clear]
      })
      console.log('Landing bounds',width,height,bounds)
      await shot('landing-'+width)
