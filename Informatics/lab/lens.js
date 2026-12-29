@@ -1,3 +1,5 @@
+import {illuminate,reviewLights} from './illumination.js'
+import {scanBytes,unpackScan} from './illumination-data.js'
 import {pickerMarkup,bindPicker,privateId} from './research-access.js'
 import {skinModel} from './minho.js'
 import {questionBox} from './questions.js'
@@ -57,7 +59,9 @@ export function openLens(api,saved=null,selection=null){
     '<div class="cube-guide"><div class="rainbow"></div><strong>RGB camera</strong><strong>31 bands</strong><strong>Spectral signature</strong></div>'+
     pickerMarkup+'<fieldset class="stack" id="captureControls">'+
     '<div class="row"><button class="primary" id="camera" data-icon="camera">Capture RGB</button><label class="file">Choose a photo<input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden></label></div>'+
-    '<small>Processing stays in this tab. The camera preview starts only when you select Capture RGB. No Shen scan is needed.</small>'+
+    '<small>Processing stays in this tab. Capture RGB takes one frame. No Shen scan is needed.</small>'+
+    '<button id="illumination"><span class="light-wheel" aria-hidden="true"></span>Spectral Illumination</button>'+
+    '<small>Optional · Six light conditions, six estimated cubes from one cheek. No video saved.</small>'+
     '<button id="guided" data-icon="aperture">Guided cheek analysis</button><small>Follow both cheeks over time. The camera starts after consent.</small>'+
     '<button id="trial" data-icon="heart">Combine with Shen Heart Check</button><small>Optional continuous heart rate requires Shen authorisation and may use a scan.</small></fieldset></div>'+
     '<div id="spectrum" hidden><div class="stack"><div id="preview"><canvas id="image" width="400" height="300" aria-label="Select a region of the face" tabindex="0"></canvas><small id="source"></small><video playsinline muted></video></div>'+
@@ -85,6 +89,10 @@ export function openLens(api,saved=null,selection=null){
   const src=document.createElement('canvas');src.width=W;src.height=H
   const layer=document.createElement('canvas'),surface=layer.getContext('2d')
   const c=src.getContext('2d',{willReadFrequently:true})
+  const backToLens=()=>openLens(api)
+  $('#illumination').onclick=()=>{
+    if(mode==='idle'&&!stream&&!$('#captureControls').disabled)illuminate(api,model,camera,backToLens)
+  }
   $('#guided').onclick=()=>api.startGuided(model?.id===privateId?model:null)
   $('#trial').onclick=()=>api.startShen(model?.id===privateId?model:null)
   function selectBand(i){
@@ -257,7 +265,7 @@ export function openLens(api,saved=null,selection=null){
     const file=e.target.files[0]
     if(!file||$('#captureControls').disabled)return
     if(file.size>20*1024**2||!['image/jpeg','image/png','image/webp'].includes(file.type)){notice('Select a JPEG, PNG or WebP under 20 MiB.');return}
-    const btn=$('#camera');btn.disabled=true;$('#method').disabled=true
+    const btn=$('#camera');btn.disabled=true;$('#illumination').disabled=true;$('#method').disabled=true
     try{
       const image=await createImageBitmap(file)
       if(!active||mode!=='idle'){image.close();return}
@@ -278,12 +286,12 @@ export function openLens(api,saved=null,selection=null){
       mode='still';still=true;reset()
       notice('The preview shows the central 4∶3 crop. Select Create 31-band cube to analyse it.')
     }catch{notice('This photo did not open. Try a JPEG or PNG.')}
-    finally{btn.disabled=false;$('#method').disabled=false;e.target.value=''}
+    finally{btn.disabled=false;if(active){$('#illumination').disabled=false;$('#method').disabled=false}e.target.value=''}
   }
   $('#sample').onclick=()=>{stop();cube=null;photo=null;mode='idle';rect=[200,144,93,129];position();c.clearRect(0,0,W,H);out.clearRect(0,0,W,H);$('#paint').checked=false;reset()}
   $('#camera').onclick=async()=>{
     if(stream||mode!=='idle')return
-    const btn=$('#camera');btn.disabled=true;$('#method').disabled=true
+    const btn=$('#camera');btn.disabled=true;$('#illumination').disabled=true;$('#method').disabled=true
     try{
       const acquired=await camera()
       if(!active||mode!=='idle'||document.hidden){stopCamera(acquired);return}
@@ -311,7 +319,7 @@ export function openLens(api,saved=null,selection=null){
       }
       frame(performance.now())
     }catch{stop();if(active)notice('Camera unavailable. Check browser permission or open a saved cube.')}
-    finally{btn.disabled=false;if(active)$('#method').disabled=false}
+    finally{btn.disabled=false;if(active){$('#illumination').disabled=false;$('#method').disabled=false}}
   }
   for(let el of all('#spots button'))el.onclick=()=>{
     spot=+el.dataset.x;position()
@@ -344,6 +352,11 @@ export function openLens(api,saved=null,selection=null){
     try{
       const file=el.files[0],packed=el.id==='cube'&&/\.crimson$/i.test(file?.name)
       if(packed&&file.size>1024+480000*31*4)throw Error('Oversized photo cube.')
+      if(packed&&file.size===scanBytes){
+        const scan=unpackScan(await file.arrayBuffer())
+        if(active)reviewLights(api,scan,backToLens)
+        return
+      }
       const data=packed?unpackPhotoCube(await file.arrayBuffer()):JSON.parse(await readFile(file,el.id==='cube'?48:1))
       if(!active)return
       if(el.id==='model'){
