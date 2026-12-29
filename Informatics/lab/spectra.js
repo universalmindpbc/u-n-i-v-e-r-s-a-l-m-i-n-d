@@ -31,15 +31,32 @@ const prior=multiply(covariance,transpose(sensor))
 const gram=multiply(sensor,prior)
 export const weights=multiply(prior,invert(gram.map((r,i)=>r.map((v,j)=>v+(i===j?.012:0)))))
 export const linear=v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4
+// Match the training design matrix. Both fits share the first ten terms.
+export function featuresFor(f,r,g,b){
+  f[0]=1;f[1]=r;f[2]=g;f[3]=b;f[4]=r*r;f[5]=g*g;f[6]=b*b
+  f[7]=r*g;f[8]=g*b;f[9]=b*r
+  if(f.length===26){
+    f[10]=r*r*r;f[11]=r*r*g;f[12]=r*r*b;f[13]=r*g*g;f[14]=r*g*b;f[15]=r*b*b
+    f[16]=g*g*g;f[17]=g*g*b;f[18]=g*b*b;f[19]=b*b*b
+    f[20]=Math.sqrt(r);f[21]=Math.sqrt(g);f[22]=Math.sqrt(b)
+    f[23]=Math.sqrt(r*g);f[24]=Math.sqrt(g*b);f[25]=Math.sqrt(b*r)
+  }
+  return f
+}
+export function projectBand(row,features){
+  let value=0
+  for(let i=0;i<row.length;i++)value+=row[i]*features[i]
+  return clamp(value)
+}
 export const estimate=(rgb,model)=> {
   if(!model)return weights.map(r=>clamp(dot(r,rgb)))
-  const [r,g,b]=rgb, features=[1,r,g,b,r*r,g*g,b*b,r*g,g*b,b*r]
-  return model.weights.map(row=>clamp(dot(row,features)))
+  const features=featuresFor(new Float64Array(model.weights[0].length),...rgb)
+  return model.weights.map(row=>projectBand(row,features))
 }
 export function readModel(o){
   if(o?.schema!=='crimson/rgb31-v1'||o.encoding!=='linear-rgb'||!Array.isArray(o.weights)||o.weights.length!==31||
     !o.weights.every(r=>Array.isArray(r)&&r.length===10&&r.every(x=>Number.isFinite(x)&&Math.abs(x)<1e4))||
-    typeof o.id!=='string'||!/^[a-z0-9_.-]{1,64}$/i.test(o.id))throw Error('Expected a Crimson RGB31 model.')
+    o.id==='hyper-skin-rgb31-v1'||typeof o.id!=='string'||!/^[a-z0-9_.-]{1,64}$/i.test(o.id))throw Error('Expected a Crimson RGB31 model.')
   return {schema:o.schema,encoding:o.encoding,id:o.id,weights:o.weights}
 }
 export function difference(a,b){
@@ -113,24 +130,17 @@ export function createCube(frame,model=null,step=2){
   const width=w/step,height=h/step,data=new Float32Array(width*height*bands.length)
   const lut=Array.from({length:256},(_,i)=>linear(i/255))
   const channels=model?.weights||weights
-  const features=new Float64Array(model?10:3)
+  const features=new Float64Array(channels[0].length)
   for(let y=0;y<height;y++)for(let x=0;x<width;x++){
     const i=4*step*(y*w+x),j=i+4*w
     for(let k=0;k<3;k++){
       features[k+(model?1:0)]=step===1?lut[rgba[i+k]]:
         (lut[rgba[i+k]]+lut[rgba[i+k+4]]+lut[rgba[j+k]]+lut[rgba[j+k+4]])*.25
     }
-    if(model){
-      const r=features[1],g=features[2],b=features[3]
-      features[0]=1;features[4]=r*r;features[5]=g*g;features[6]=b*b
-      features[7]=r*g;features[8]=g*b;features[9]=b*r
-    }
+    if(model)featuresFor(features,features[1],features[2],features[3])
     const base=(y*width+x)*bands.length
     for(let n=0;n<bands.length;n++){
-      const row=channels[n]
-      let v=0
-      for(let k=0;k<features.length;k++)v+=row[k]*features[k]
-      data[base+n]=clamp(v)
+      data[base+n]=projectBand(channels[n],features)
     }
   }
   return {schema:'crimson/cube-v1',width,height,wavelengths:bands.slice(),source:'estimated',units:'relative',

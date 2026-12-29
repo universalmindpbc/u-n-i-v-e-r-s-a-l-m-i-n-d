@@ -13,3 +13,7 @@ DirectoryIndex index.html
   Header always set Content-Security-Policy "default-src 'none'; script-src 'self' 'unsafe-eval' blob:; worker-src 'self' blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: https://*.shen.ai; frame-ancestors 'self'; base-uri 'none'; form-action 'none'"
  </Files>
 </IfModule>
+
+# Deny the runtime bundle and throttle file, including during writes.
+RewriteEngine On
+RewriteRule ^\.research(?:/|$) - [F,L,NC]

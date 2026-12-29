@@ -29,14 +29,18 @@ export async function startHeart(stream,signal,onSDK,progress){
   if(!initialise)throw Error('The Shen engine did not load. Open the standalone Lab.')
   return initialise(stream,signal,onSDK,progress)
 }
-export function experiment(api,preset=''){
+export function experiment(api,preset='',fit=null){
+  const photoFit=fit||skinModel
   const {$,show,load,state:z}=api
   let stream=null,sdk=null,video,heart,ctx,audio,url,worker,drawId,timeout,recording=false,cancelled=false
   const controller=new AbortController()
   const s=fresh()
+  const locked=()=>{api.close();api.status('Hyper-Skin signed out.')}
+  if(fit)window.addEventListener('crimson-locked',locked)
   let sourceFile=null,grid=null,strapStatus='',watchStatus='',watch=null
   const canRun=window.crossOriginIsolated&&!!window.SharedArrayBuffer
   function release(){
+    window.removeEventListener('crimson-locked',locked)
     if(recording){
       s.elapsed=clockNow()
       summarise(s)
@@ -57,9 +61,10 @@ export function experiment(api,preset=''){
   show('Connect devices','Private · 10 minutes',
     '<div class="device-grid">'+
     '<section class="box"><h3>Camera</h3>'+
-    '<label><input type="checkbox" id="optics"> RGB hyperspectral inference</label><small>Align both cheeks with the guides. Crimson saves two regional summaries at 0–30 and 570–600 seconds, plus timed cheek colours for marker review. Full images stay out of session exports.</small>'+
+    '<label><input type="checkbox" id="optics"> RGB hyperspectral inference'+(fit?' · Hyper-Skin':'')+'</label><small>Align both cheeks with the guides. Crimson saves two regional summaries at 0–30 and 570–600 seconds, plus timed cheek colours for marker review. Full images stay out of session exports.</small>'+
+    (fit?'<small>Hyper-Skin · Private research. Photos and both cheeks use the same 31-band fit. Webcam accuracy remains untested.</small>':
     '<details><summary>How Crimson estimates colour</summary><small>Photos use Minho. Guided cheeks use Minho + ISSA. Both estimate 31 visible bands from RGB under assumed daylight.</small>'+
-    '<small>Adapted from <a href="https://doi.org/10.6084/m9.figshare.c.7163569" target="_blank" rel="noopener noreferrer">UMINHO-HSFD</a> by Gomes, Linhares and Nascimento and <a href="https://doi.org/10.6084/m9.figshare.28228571.v4" target="_blank" rel="noopener noreferrer">ISSA</a> by Lu et al. · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></details>'+
+    '<small>Adapted from <a href="https://doi.org/10.6084/m9.figshare.c.7163569" target="_blank" rel="noopener noreferrer">UMINHO-HSFD</a> by Gomes, Linhares and Nascimento and <a href="https://doi.org/10.6084/m9.figshare.28228571.v4" target="_blank" rel="noopener noreferrer">ISSA</a> by Lu et al. · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></details>')+
     '<label><input type="checkbox" id="shen" '+(canRun?'':'disabled')+'> Shen AI · Heart Check</label>'+
     (canRun?'<small>Continuous heart rate requires online authorisation. Starting may use one scan.</small>':'<small>Shen needs a separate browser window. <a href="/informatics/lab/#shen" target="_blank" rel="noopener">Open standalone Heart Check</a></small>')+
     '</section><section class="box"><h3>Heart sensors</h3>'+
@@ -212,13 +217,13 @@ export function experiment(api,preset=''){
         video=$('video');video.srcObject=stream;await video.play()}
       if(cancelled)return
       const readPatches=makeSampler()
-      if(optics){s.optical=initialise();s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
+      if(optics){s.optical=initialise(fit?.id);s.data.estimated=[];s.data.redness=[];s.gap.redness=.45;s.quality.rgb=[];s.gap.estimated=.45}
       if(shen){s.data.hr=[];s.quality.shen=[];s.gap.hr=1.5}
       if(optics)$('#snap').onclick=()=>{
         if(!recording||video.readyState<2)return
         const t=clockNow()
         drawVideo(c,video)
-        s.cube=createCube(c.getImageData(0,0,400,300),skinModel)
+        s.cube=createCube(c.getImageData(0,0,400,300),photoFit)
         s.cube.sessionSec=t
         s.annotations.push({t,label:'RGB cube · 31-band estimate'})
         $('#snap').disabled=true
@@ -289,7 +294,7 @@ export function experiment(api,preset=''){
               }else quality='Excluded · '+(left.reason||right.reason)
             }
           }
-          if($('#hyperspectral').checked)c.putImageData(applyOverlay(c.getImageData(0,0,400,300),.72,undefined,+$('#liveWave').value,skinModel),0,0)
+          if($('#hyperspectral').checked)c.putImageData(applyOverlay(c.getImageData(0,0,400,300),.72,undefined,+$('#liveWave').value,photoFit),0,0)
           c.beginPath();c.ellipse(200,144,93,129,0,0,2*Math.PI)
           c.strokeStyle='#ffffff85';c.lineWidth=1;c.stroke()
           if(optics){c.strokeStyle='#ffdbab';c.lineWidth=2;for(const side of ['left','right'])c.strokeRect(...guide(side))}

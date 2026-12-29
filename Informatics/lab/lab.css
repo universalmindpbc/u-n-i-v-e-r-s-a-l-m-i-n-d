@@ -502,3 +502,22 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
 .cue-line{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
 .cue-line strong{font-weight:550}
 @media(max-width:640px){.harmony-frames span{font-size:10px}#content .path b{width:45px}}
+
+/* Keep model selection beside the camera and photo controls. */
+.model-picker{display:grid;gap:8px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#ffffff03;min-width:0}
+.model-picker label{font-size:14px;font-weight:600}
+.model-picker select{width:100%;min-width:0;font-size:15px;cursor:pointer;background-color:#211d25}
+.model-picker option:disabled{color:var(--muted)}
+#signInFit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+#fitPassword{min-width:0;font-size:16px;background:#100e14}
+#lockFit{color:var(--rose);border:none;font-size:12px;background:transparent;padding:0 2px}
+#content #lockFit{min-height:24px}
+#fitStatus{color:var(--sun)}
+#captureControls{border:0;padding:0;margin:4px 0 0}
+#captureControls:disabled .file{opacity:.47;cursor:default}
+@media(max-width:460px){
+  .model-picker{padding:12px}
+  #signInFit{gap:6px}
+  #captureControls>.row{gap:6px}
+  #captureControls>.row>*{flex:1 1 auto}
+}
