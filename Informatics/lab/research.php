@@ -97,4 +97,5 @@ if ($action==='login') {
 }
 $remaining=$_SESSION['until']-time();
 session_write_close();
+if (($_SERVER['HTTP_X_CRIMSON_LOG'] ?? '')==='login') finish(200);
 finish(200,'{"remaining":'.$remaining.',"model":'.$result.'}');

@@ -1,3 +1,4 @@
+import {journal} from './journal.js?v=e0b601ef6aa1'
 import {hasCues,harmonyAt} from './phrasing.js'
 import {note,midi,atlasPaths,sequenceSummary} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'
@@ -336,6 +337,7 @@ if(conversationHeader){
   $('.uo .iam-realtime-voice__summon').setAttribute('aria-label','Universal One · Ask a research question')
 }
 for(const key of ['about','inspect','channels','clock','library','marks','group','ask','export'])$('#'+key).onclick=()=>p[key]()
+$('#journal').onclick=()=>journal(api)
 $('#units').onclick=p.clock
 $('#lens').onclick=()=>openLens(api)
 $('#new').onclick=()=>experiment(api)
@@ -359,6 +361,11 @@ let resize
 window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(draw,90)})
 window.addEventListener('pagehide',()=>{pause();clearModal()})
 render()
+function logLink(){
+  if(location.hash==='#research-log'&&!state.live&&!modal.open)journal(api)
+}
+window.addEventListener('hashchange',logLink)
+logLink()
 if(location.hash==='#shen')experiment(api,'shen')
 const nav=$('#navigation'),destinations=$('#destinations')
 function toggleMenu(open,last=false){
