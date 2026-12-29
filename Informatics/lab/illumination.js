@@ -2,33 +2,42 @@ import {bands,clamp,colour} from './spectra.js'
 import {signature} from './charts.js'
 import {save} from './panels.js'
 import {privateId,privateFit} from './research-access.js'
+import {comparison,canRequestHDR,instructions,patternURL,summarise,reviewComparison} from './brightness.js'
 import {steps,width,height,samples,combine,metrics,checks,packScan} from './illumination-data.js'
 
 const strip=steps.map(([name,hex])=>'<span style="--swatch:'+hex+'">'+name+'</span>').join('')
 const title='Spectral Illumination'
 const modelName=id=>id===privateId?'Hyper-Skin':id==='minho-polynomial-d65-v1'?'Minho':id
-const setup=`
-  <section class="light-intro stack">
+const normal=`
     <p>Use your screen to light one cheek. Crimson estimates a 31-band cube for each of six passes in about 10 seconds.</p>
     <div class="light-steps">${strip}</div>
     <p>Choose even, dim room light. Keep your screen at a comfortable brightness. Turn off Night Shift and True Tone if possible.</p>
     <small>The border changes colour every 1–2 seconds. Skip this scan if changing light is uncomfortable. Visible light only. No UV.</small>
+`
+const setup=(compare,passes)=>`
+  <section class="light-intro stack">
+    <div class="choice light-modes" role="group" aria-label="Experiment">
+      <button id="lightCubes" aria-pressed="${!compare}">Six cubes</button>
+      <button id="lightCompare" aria-pressed="${compare}">Compare brightness</button>
+    </div>
+    ${compare?instructions:normal}
     <button class="primary" id="lightCamera" data-icon="camera">Preview camera</button>
     <small id="lightPrivacy">Five samples per pass, processed on this device. No video recording, audio or upload. You choose whether to save the cheek data.</small>
   </section>
+  ${compare?'<div class="white-field" aria-hidden="true"><img id="whitePattern" alt=""><div></div></div>':''}
   <div class="light-stage" hidden>
     <div class="light-view">
       <video playsinline muted aria-label="Mirrored camera preview"></video>
       <div class="light-oval"></div><div class="light-patch"></div>
     </div>
     <div class="light-ready stack">
-      <p>Centre your face in the oval. Tap a cheek or choose a side of the screen to place the box. Keep still until the last white pass.</p>
+      <p>Centre your face in the oval. Tap a cheek or choose a side of the screen to place the box. Stay still until the scan ends.</p>
       <div class="choice"><button id="lightLeft" aria-pressed="true">Left</button><button id="lightRight" aria-pressed="false">Right</button></div>
-      <button id="lightStart" class="primary" disabled>Begin six passes</button>
+      <button id="lightStart" class="primary" disabled>${compare?'Begin comparison':'Begin six passes'}</button>
     </div>
     <div class="light-running stack" hidden>
       <div class="split"><strong id="lightPhase" role="status"></strong><small>Hold still</small></div>
-      <div class="light-progress" aria-hidden="true">${strip}</div>
+      <div class="light-progress" aria-hidden="true">${passes.map(()=>'<span></span>').join('')}</div>
     </div>
     <button id="lightStop">Stop camera</button>
   </div>
@@ -50,7 +59,9 @@ function settings(track){
   return {exposure:describe(s.exposureMode),whiteBalance:describe(s.whiteBalanceMode)}
 }
 
-export function illuminate(api,model,camera,back){
+export function illuminate(api,model,camera,back,compare=false){
+  const passes=compare?comparison:steps
+  const settle=compare?1600:1100
   const {$,show}=api,modal=$('#modal')
   const id=model?.id||'linear-smooth-v1'
   if(id===privateId&&privateFit()!==model)return
@@ -59,7 +70,7 @@ export function illuminate(api,model,camera,back){
   const canvas=document.createElement('canvas')
   canvas.width=width;canvas.height=height
   const context=canvas.getContext('2d',{willReadFrequently:true})
-  show(title,modelName(id)+' · Six estimated cubes',setup,false,()=>{
+  show(title,compare?'Brightness test · Three modes':modelName(id)+' · Six estimated cubes',setup(compare,passes),false,()=>{
     active=false;stop()
     $('#content').replaceChildren()
     document.removeEventListener('visibilitychange',hidden)
@@ -69,6 +80,29 @@ export function illuminate(api,model,camera,back){
   })
   const intro=$('.light-intro'),stage=$('.light-stage'),view=$('.light-view'),video=$('.light-view video')
   const preview=$('#lightCamera'),begin=$('#lightStart'),cancel=$('#lightStop'),error=$('#lightError')
+  const pattern=$('#whitePattern')
+  const reopen=choice=>id===privateId&&privateFit()!==model?back():illuminate(api,model,camera,back,choice)
+  $('#lightCubes').onclick=()=>{if(compare)reopen(false)}
+  $('#lightCompare').onclick=()=>{if(!compare)reopen(true)}
+  let ready=!compare
+  if(compare){
+    const support=$('#whiteSupport')
+    preview.disabled=true
+    function unavailable(reason){
+      if(!active)return
+      support.hidden=false;support.textContent=reason
+      preview.hidden=true
+    }
+    if(!canRequestHDR())unavailable('This browser or display isn’t reporting HDR. Try Safari on an HDR display, or select Six cubes for the standard scan.')
+    else{
+      pattern.src=patternURL
+      pattern.decode().then(()=>{
+        if(!active)return
+        if(pattern.naturalWidth!==64)return unavailable('The HDR pattern did not load. Reload before testing.')
+        ready=true;preview.disabled=false
+      }).catch(()=>unavailable('The browser didn’t decode the HDR pattern. Try updating Safari.'))
+    }
+  }
   const left=$('#lightLeft'),right=$('#lightRight'),guide=$('.light-patch')
   function select(x,y){
     if(scanning)return
@@ -92,16 +126,16 @@ export function illuminate(api,model,camera,back){
     stream=null;video.pause();video.srcObject=null
     canvas.width=width
     rows=[];frames=[];times=[]
-    modal.classList.remove('light-on');modal.style.removeProperty('--illumination')
+    modal.classList.remove('light-on','white-on');delete modal.dataset.pattern;modal.style.removeProperty('--illumination')
     if(!active)return
     stage.hidden=true;intro.hidden=false
     $('.light-ready').hidden=false;$('.light-running').hidden=true
     $('#lightBack').hidden=false;cancel.textContent='Stop camera'
-    begin.disabled=true;preview.disabled=false;preview.textContent='Preview camera'
+    begin.disabled=true;preview.disabled=!ready;preview.textContent='Preview camera'
     error.hidden=!message;error.textContent=message
     preview.focus()
   }
-  function hidden(){if(document.hidden&&(stream||preview.disabled))stop('Scan cancelled while the page was hidden.')}
+  function hidden(){if(document.hidden&&(stream||(ready&&preview.disabled)))stop('Scan cancelled while the page was hidden.')}
   function locked(){if(id===privateId)api.close()}
   function rotate(){if(scanning)stop('Camera orientation changed. Repeat in one position.')}
   window.addEventListener('orientationchange',rotate)
@@ -111,7 +145,7 @@ export function illuminate(api,model,camera,back){
   $('#lightBack').onclick=back
   cancel.onclick=()=>stop()
   preview.onclick=async()=>{
-    if(!active||preview.disabled||document.hidden)return
+    if(!active||!ready||preview.disabled||document.hidden)return
     const current=++generation
     preview.disabled=true;error.hidden=true;preview.textContent='Waiting for camera…'
     try{
@@ -132,14 +166,15 @@ export function illuminate(api,model,camera,back){
   }
   function next(){
     frames=[];times=[]
-    modal.style.setProperty('--illumination',steps[index][1])
-    $('#lightPhase').textContent=(index+1)+' / 6 · '+steps[index][0]
+    if(compare)modal.dataset.pattern=['dark','standard','full','edge'][passes[index][2]]
+    modal.style.setProperty('--illumination',passes[index][1])
+    $('#lightPhase').textContent=(index+1)+' / '+passes.length+' · '+passes[index][0]
     api.all('.light-progress span').forEach((el,i)=>el.classList.toggle('filled',i<=index))
-    phaseTime=performance.now();lastProgress=phaseTime+1100
+    phaseTime=performance.now();lastProgress=phaseTime+settle
     clearTimeout(timeout)
     timeout=setTimeout(()=>{
       const reason=video.paused||stream?.getVideoTracks()[0]?.muted?'Camera paused':'No fresh frames'
-      stop(reason+' during '+steps[index][0]+'. Scan discarded. Try again in Safari with the camera in view.')
+      stop(reason+' during '+passes[index][0]+'. Scan discarded. Try again in Safari with the camera in view.')
     },6500)
   }
   begin.onclick=async()=>{
@@ -165,10 +200,13 @@ export function illuminate(api,model,camera,back){
     if(!valid())return
     const controls=settings(track),dimensions=[video.videoWidth,video.videoHeight]
     $('.light-ready').hidden=true;$('.light-running').hidden=false
+    if(compare)modal.classList.add('white-on')
     modal.classList.add('light-on');modal.scrollTop=0;cancel.focus({preventScroll:true})
     index=0;start=performance.now();next()
     // A live camera can keep presenting frames with an unchanged mediaTime.
     // Schedule reads on our clock. Frame callbacks are evidence, never the timer.
+    const dimensionsChanged=()=>modal.clientWidth!==viewport[0]||modal.clientHeight!==viewport[1]
+    const viewport=[modal.clientWidth,modal.clientHeight]
     let presented=0,lastPresented=0,lastDisplayed=0,resuming=false,retried=-1
     function listen(){
       if(!valid()||!video.requestVideoFrameCallback)return
@@ -190,6 +228,8 @@ export function illuminate(api,model,camera,back){
       if(!valid())return
       try{
         const now=performance.now()
+        if(compare&&(!canRequestHDR()||dimensionsChanged()))
+          return stop('Display settings or window size changed. Repeat under the same conditions.')
         if(track.readyState==='ended')return stop('Camera disconnected. Check access and try again.')
         if(!resuming&&retried!==index&&(video.paused||now-lastProgress>=1300)){
           // Recover once per pass, even if a suspended preview reports 'playing'.
@@ -205,7 +245,7 @@ export function illuminate(api,model,camera,back){
           frames=[];times=[];phaseTime=now
         }else if(video.videoWidth!==dimensions[0]||video.videoHeight!==dimensions[1]){
           return stop('Camera orientation changed. Repeat in one position.')
-        }else if(now-phaseTime>=1100){
+        }else if(now-phaseTime>=settle){
           const count=displayed(),pixels=patch(context,video,point)
           const previous=frames.at(-1)
           // Some in-app browsers expose neither frame signal. A changed patch
@@ -215,11 +255,12 @@ export function illuminate(api,model,camera,back){
             frames.push(pixels);times.push(Math.round(now-start))
             lastPresented=presented;lastDisplayed=count;lastProgress=now
             if(frames.length===samples){
-              rows.push({...combine(frames,model),times})
-              if(++index===steps.length){
+              rows.push(compare?summarise(frames,times,model):{...combine(frames,model),times})
+              if(++index===passes.length){
                 const scan={rows,model:id,point,...controls}
                 stop()
-                reviewLights(api,scan,back,()=>illuminate(api,model,camera,back))
+                if(compare)reviewComparison(api,scan,()=>reopen(true),back,save)
+                else reviewLights(api,scan,back,()=>reopen(false))
                 return
               }
               next()

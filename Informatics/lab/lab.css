@@ -570,3 +570,43 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
   .light-stage .light-view{grid-row:span 2}
   .light-on .light-stage{width:min(100%,580px)}
 }
+
+/* Dedicated white-light comparison. Keep the test image free of blending and filters. */
+#content .light-modes{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto}
+#content .light-modes button{min-height:42px;padding-inline:12px}
+#content .light-modes [aria-pressed=true]{background:#ffffff14;color:#fff}
+.white-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.white-options span{display:grid;justify-items:center;gap:8px;border-radius:10px;border:1px solid #ffffff15;padding:14px 0;font-size:12px;background:#0c0b1080}
+.white-options span:before{content:'';width:40px;height:26px;background:#b2afbb;border-radius:5px}
+.white-options span:nth-child(2):before{background:white}
+.white-options span:last-child:before{background:transparent;box-shadow:inset 0 0 0 4px white}
+#content #whiteSupport{color:#ffd293}
+.white-field,.white-field img,.white-field div{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#modal.white-on{isolation:isolate;transition:none}
+.white-on .white-field{display:block}
+.white-on[data-pattern=full] #whitePattern,.white-on[data-pattern=edge] #whitePattern{display:block;dynamic-range-limit:no-limit}
+.white-on[data-pattern=edge] .white-field div{display:block;inset:12vmin;width:auto;height:auto;background:#000}
+.white-on .light-stage{position:relative;width:min(68vw,270px);padding:12px;gap:10px;border-radius:14px}
+.white-on .light-view{max-width:30svh}
+.white-on .light-progress{grid-template-columns:repeat(9,1fr);gap:4px}
+.white-on #lightPhase{font-size:13px;font-variant-numeric:tabular-nums}
+.white-on .light-running .split{flex-wrap:nowrap}
+.white-on .light-running small{white-space:nowrap}
+.white-review{gap:14px}
+#whiteVerdict{color:#91eed0;font-size:20px}
+.white-review .white-reading{display:grid;gap:5px}
+.white-review .white-reading b{font:600 16px var(--mono)}
+.white-review .white-reading small{font-variant-numeric:tabular-nums;color:#c0bac7}
+.white-rail{height:6px;background:#ffffff12;border-radius:4px;overflow:hidden}
+.white-rail i{height:100%;display:block;background:#75d5c2;border-radius:4px}
+.white-reading:first-of-type i{background:#a7a4b8}
+.white-review .box{gap:5px}
+.white-review .row button{flex:1 1 auto}
+@media(max-width:380px){
+  #content .light-modes button{font-size:12px;padding-inline:7px}
+  .white-on .light-running small{display:none}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .white-on .light-stage{width:min(75vw,450px)}
+  .white-on .light-running small{display:none}
+}
