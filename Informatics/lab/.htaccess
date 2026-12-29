@@ -4,9 +4,13 @@ DirectoryIndex index.html
  Header always set Cross-Origin-Embedder-Policy "require-corp"
  Header always set Referrer-Policy "no-referrer"
  Header always set Permissions-Policy "camera=(self), microphone=(), geolocation=()"
+ # Only the main Lab page offers Universal One's opt-in voice controls.
+ <Files "index.html">
+  Header always set Permissions-Policy "camera=(self), microphone=(self), geolocation=()"
+ </Files>
  Header always set Cache-Control "no-store"
  Header always set X-Content-Type-Options "nosniff"
- Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: https://informatics-universal-one-staging.universalmind.workers.dev https://informatics-universal-one.universalmind.workers.dev https://*.shen.ai; object-src 'none'; frame-ancestors 'self'; base-uri 'none'"
+ Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: https://informatics-universal-one-staging.universalmind.workers.dev https://informatics-universal-one.universalmind.workers.dev https://*.shen.ai https://api.openai.com/v1/realtime/calls; object-src 'none'; frame-ancestors 'self'; base-uri 'none'"
  Header always set Document-Isolation-Policy "isolate-and-require-corp"
  # Only the SDK bootstrap needs runtime JavaScript compilation. No third-party scripts.
  <Files "shen-engine.html">

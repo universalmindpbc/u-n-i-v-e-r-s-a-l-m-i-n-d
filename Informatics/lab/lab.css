@@ -521,3 +521,136 @@ code,pre{font-family:var(--mono);font-size:12px;white-space:pre-wrap;overflow-wr
   #captureControls>.row{gap:6px}
   #captureControls>.row>*{flex:1 1 auto}
 }
+
+/* Spectral Illumination is confined to the optical dialog, outside live sessions. */
+#illumination{border-color:#ffffff30;background:linear-gradient(100deg,#70204035,#35396636,#16454030)}
+.light-wheel{width:16px;height:16px;border-radius:50%;background:conic-gradient(#ff959c,#ffe4ae,#68dfb3,#89b2ff,#e89cff,#ff959c);mask:radial-gradient(transparent 43%,black 48%);-webkit-mask:radial-gradient(transparent 43%,black 48%)}
+.light-intro,.light-review{gap:15px}
+.light-steps,#lights,.light-progress{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.light-steps span,#lights button{display:grid;gap:7px;font-size:12px;text-align:center;justify-content:stretch;padding:10px 5px;white-space:nowrap}
+.light-steps span:before,#lights button:before{content:'';background:var(--swatch);height:6px;border-radius:6px;box-shadow:0 0 0 1px #ffffff24}
+#lights button[aria-pressed=true]{background:#273a39;border-color:#70e0c4;color:#beffed}
+.light-stage{display:grid;gap:12px;justify-items:stretch;margin:auto;width:min(100%,420px)}
+.light-view{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#09090b;cursor:crosshair}
+.light-view video{width:100%;height:100%;object-fit:cover;position:absolute;transform:scaleX(-1);display:block}
+.light-oval,.light-patch{position:absolute;pointer-events:none}
+.light-oval{width:46.5%;height:86%;left:26.75%;top:5%;border:1px dashed #ffffffad;border-radius:50%;box-shadow:0 0 0 500px #09070e57}
+.light-patch{width:16%;height:16%;border:2px solid #fff;box-shadow:0 0 0 1px #111,0 0 0 1px #111 inset;transform:translate(-50%,-50%);border-radius:4px}
+.light-ready .choice{justify-self:center}
+.light-ready .choice button{min-width:84px}
+#modal.light-on{width:100%;height:100%;max-height:100%;max-width:100%;margin:0;padding:0;border-radius:0;border:0;background:var(--illumination,#000);transition:background-color .32s ease-in-out}
+#modal.light-on .modalhead{display:none}
+#modal.light-on #content{min-height:100%;padding:5vh 8vw;display:grid;align-content:center}
+.light-on .light-stage{background:#101015;color:#fafafa;width:min(100%,350px);padding:16px;border-radius:19px}
+.light-on .light-view{cursor:default;max-width:min(100%,45svh);width:100%;margin:auto}
+.light-on .light-view video{opacity:.65}
+.light-progress span{height:4px;background:#ffffff30;color:transparent;font-size:0;border-radius:3px}
+.light-progress .filled{background:#fafafa}
+.light-results{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;align-items:center}
+#lightMap{border-radius:10px;aspect-ratio:4/3}
+#lightWavelength{margin:0;width:100%}
+#lightGraph{height:160px}
+.light-legend{font:12px var(--mono);color:#70e0c4}
+#lightRef{color:var(--sun)}
+#lightReport{gap:5px}
+#lightReport small,.light-review>small,.light-intro small{color:#c9c3ce;line-height:1.5}
+#lightReport small.error,.light-review #lightAlert{color:#ffa4b4}
+#lightAlert{border-left:2px solid #ff8299;padding-left:10px}
+@media(max-width:680px){
+  .light-steps,#lights{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .light-results{grid-template-columns:minmax(0,1fr);gap:12px}
+  #lightMap{max-width:230px;justify-self:center}
+  #lightGraph{height:110px}
+  .light-results .stack,.light-review{gap:8px}
+  .light-review .row button{flex:auto}
+  #content .light-stage button,#content .light-intro button,#content .light-review button,#illumination{min-height:44px}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .light-stage{width:100%;grid-template-columns:1fr 1fr;align-items:center}
+  .light-stage .light-view{grid-row:span 2}
+  .light-on .light-stage{width:min(100%,580px)}
+}
+
+/* Dedicated white-light comparison. Keep the test image free of blending and filters. */
+#content .light-modes{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto}
+#content .light-modes button{min-height:42px;padding-inline:12px}
+#content .light-modes [aria-pressed=true]{background:#ffffff14;color:#fff}
+.white-options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.white-options span{display:grid;justify-items:center;gap:8px;border-radius:10px;border:1px solid #ffffff15;padding:14px 0;font-size:12px;background:#0c0b1080}
+.white-options span:before{content:'';width:40px;height:26px;background:#b2afbb;border-radius:5px}
+.white-options span:nth-child(2):before{background:white}
+.white-options span:last-child:before{background:transparent;box-shadow:inset 0 0 0 4px white}
+#content #whiteSupport{color:#ffd293}
+.white-field,.white-field img,.white-field div{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#modal.white-on{isolation:isolate;transition:none}
+.white-on .white-field{display:block}
+.white-on[data-pattern=full] #whitePattern,.white-on[data-pattern=edge] #whitePattern{display:block;dynamic-range-limit:no-limit}
+.white-on[data-pattern=edge] .white-field div{display:block;inset:12vmin;width:auto;height:auto;background:#000}
+.white-on .light-stage{position:relative;width:min(68vw,270px);padding:12px;gap:10px;border-radius:14px}
+.white-on .light-view{max-width:30svh}
+.white-on .light-progress{grid-template-columns:repeat(9,1fr);gap:4px}
+.white-on #lightPhase{font-size:13px;font-variant-numeric:tabular-nums}
+.white-on .light-running .split{flex-wrap:nowrap}
+.white-on .light-running small{white-space:nowrap}
+.white-review{gap:14px}
+#whiteVerdict{color:#91eed0;font-size:20px}
+.white-review .white-reading{display:grid;gap:5px}
+.white-review .white-reading b{font:600 16px var(--mono)}
+.white-review .white-reading small{font-variant-numeric:tabular-nums;color:#c0bac7}
+.white-rail{height:6px;background:#ffffff12;border-radius:4px;overflow:hidden}
+.white-rail i{height:100%;display:block;background:#75d5c2;border-radius:4px}
+.white-reading:first-of-type i{background:#a7a4b8}
+.white-review .box{gap:5px}
+.white-review .row button{flex:1 1 auto}
+@media(max-width:380px){
+  #content .light-modes button{font-size:12px;padding-inline:7px}
+  .white-on .light-running small{display:none}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .white-on .light-stage{width:min(75vw,450px)}
+  .white-on .light-running small{display:none}
+}
+
+
+/* The shared Informatics globe keeps its original texture, lighting and rotation. */
+dialog>.uo{display:none}
+.uo .iam-realtime-planet{background:#48061c;border-color:#ff829c99}
+.uo .iam-realtime-planet__surface{background-color:#ee1645;background-blend-mode:luminosity;filter:brightness(1.38)}
+.uo .iam-realtime-voice__summon:hover{background:transparent}
+.uo .iam-realtime-voice__invitation{pointer-events:none}
+.uo .uo-header #ask{position:absolute;right:18px;bottom:11px;padding:6px 9px;color:var(--uo-ink);border-color:var(--uo-line);border-radius:18px;font-size:12px}
+.uo[data-mode=voice] #ask{display:none}
+body:has(.uo) footer{padding-right:86px;min-height:82px}
+body>.uo.iam-realtime-voice{bottom:max(6px,env(safe-area-inset-bottom));right:max(var(--gap),env(safe-area-inset-right))}
+@media(max-width:760px){
+ body:has(.uo) footer{position:sticky;bottom:0;z-index:5;background:var(--bg);padding:5px 72px max(5px,env(safe-area-inset-bottom)) 0;grid-template-columns:auto auto;row-gap:0}
+ body:has(.uo) footer button{min-height:34px}
+ body:has(.uo) #home{grid-column:auto}
+ body>.uo.iam-realtime-voice{right:max(14px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}
+ .uo .uo-header #ask{right:12px;font-size:11px;padding-inline:7px}
+ .uo .uo-modes button{padding-inline:9px}
+}
+@media(max-width:365px){
+ .uo .uo-header #ask{font-size:10px;right:8px}
+ .uo .uo-modes button{padding-inline:6px;font-size:12px}
+}
+@media(hover:none){
+ .uo .iam-realtime-voice__invitation{display:none}
+}
+@media(max-height:500px){
+ .uo .uo-panel{bottom:0;height:calc(100dvh - 28px);overflow:auto;z-index:7}
+ .uo .uo-log{min-height:64px}
+ .uo .uo-compose textarea{height:52px}
+}
+@media(prefers-reduced-motion:reduce){
+ .uo .iam-realtime-planet,.uo .iam-realtime-planet__surface{animation:none}
+}
+
+#patchReview{margin-top:4px;border-top:1px solid #ffffff24;padding-top:12px;font-size:.92rem}
+#patchReview small{display:block;margin:8px 0;line-height:1.5}
+#patchReview table{width:100%;font-variant-numeric:tabular-nums;font-size:clamp(.78rem,2.8vw,.9rem);border-collapse:collapse}
+#patchReview :is(th,td){text-align:right;padding:5px 0;border-bottom:1px solid #ffffff18}
+#patchReview :is(th,td):first-child{text-align:left;font-weight:500}
+#patchReview :is(th,td):nth-child(2){color:#70e0c4}
+#patchReview :is(th,td):nth-child(3){color:#ffd293}
+#patchStatus{font-size:.86rem;color:#ffd293}
