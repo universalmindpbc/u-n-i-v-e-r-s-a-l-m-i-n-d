@@ -25,6 +25,8 @@ function pause(){
 function clearModal(){const fn=stopModal;stopModal=null;fn?.()}
 function show(title,overline,html,wide=false,cleanup=null){
   clearModal()
+  // Never leave dictation or a voice conversation running behind a Lab dialog.
+  if(!modal.open && window.UniversalOneResearch?.getState().open)window.UniversalOneResearch.close()
   if(!state.live)pause()
   $('#title').textContent=title;$('#overline').textContent=overline
   $('#content').innerHTML=html
@@ -324,6 +326,15 @@ function mark(t=state.t){
 icons();sigil()
 bindGraph($('#overview'))
 for(const b of all('#views button'))b.onclick=()=>{state.view=b.dataset.view;render()}
+// Keep the Lab's opt-in timeline summary separate from the shared conversation.
+// If the assistant assets fail to load, the original footer action remains available.
+const conversationHeader=$('.uo .uo-header')
+if(conversationHeader){
+  const ask=$('#ask')
+  ask.textContent='Ask about this moment'
+  conversationHeader.append(ask)
+  $('.uo .iam-realtime-voice__summon').setAttribute('aria-label','Universal One · Ask a research question')
+}
 for(const key of ['about','inspect','channels','clock','library','marks','group','ask','export'])$('#'+key).onclick=()=>p[key]()
 $('#units').onclick=p.clock
 $('#lens').onclick=()=>openLens(api)
@@ -338,7 +349,7 @@ $('#range').onclick=()=>zoom(600)
 $('#in').onclick=()=>zoom(ranges.find(r=>r<state.span)??2)
 $('#out').onclick=()=>zoom(ranges.filter(r=>r>state.span).at(-1)??600)
 document.addEventListener('keydown',e=>{
-  if(state.s.source==='ready'||modal.open||e.altKey||e.ctrlKey||e.metaKey||state.live)return
+  if(e.target.closest('.uo')||state.s.source==='ready'||modal.open||e.altKey||e.ctrlKey||e.metaKey||state.live)return
   if(e.code==='Space'&&!e.repeat&&!(e.target.matches('button')&&e.target.matches(':focus-visible'))){e.preventDefault();mark()}
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(state.t+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?5:.1))}
   if(e.key==='+'||e.key==='=')$('#in').click()
