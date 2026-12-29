@@ -1,0 +1,26 @@
+{
+  "source": "1449789ff7580412c3f2337bce4b3e2ff0ed3401",
+  "target": "https://staging.universalmind.tv/informatics/lab/",
+  "local_regression_tests_passed": 22,
+  "browser": "Isolated Chromium with process audio disabled",
+  "viewports": [[1440,958],[390,844],[1470,956]],
+  "access": {
+    "unauthenticated_get_status": 403,
+    "unauthenticated_resume_status": 401,
+    "direct_runtime_read_status": 403,
+    "wrong_password_status": 401,
+    "two_isolated_contexts_signed_in": true,
+    "resumed_after_reload": true,
+    "signed_out_and_rechecked_both_contexts": true,
+    "same_tab_from_quantum": true
+  },
+  "test_image": {
+    "dimensions": [80,60,31],
+    "constant_rgb": [143,95,70],
+    "private_cube_max_absolute_difference_from_offline": 4.686806536757793e-7,
+    "public_model_before_and_after_switch": "minho-polynomial-d65-v1",
+    "private_photo_and_timed_cheek_export": "hyper-skin-rgb31-v1"
+  },
+  "camera": "Generated Chromium video. Short guided capture, marker, saved cube and session export. No physical camera, biometric or clinical validation.",
+  "discovery": "Existing Informatics wiki, both reading guides, HTML and XML maps. Six study files matched source SHA-256."
+}
