@@ -1,0 +1,217 @@
+{
+  "verified_source": "e9c5133cdb4ae939128c65b2bf9522a7d3460900",
+  "files": [
+    "informatics/lab/.htaccess",
+    "informatics/lab/app.js",
+    "informatics/lab/experiment.js",
+    "informatics/lab/index.html",
+    "informatics/lab/lab.css",
+    "informatics/lab/lens.js",
+    "informatics/lab/optical.js",
+    "informatics/lab/research-access.js",
+    "informatics/lab/research.php",
+    "informatics/lab/spectra.js"
+  ],
+  "http": [
+    {
+      "path": "informatics/lab/app.js",
+      "length": 19645,
+      "sha256": "800342727257bc5906595c7ff87c615c45b0c7a17a909b7a4d27d23560a8c4b8",
+      "source_sha256": "800342727257bc5906595c7ff87c615c45b0c7a17a909b7a4d27d23560a8c4b8",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/experiment.js",
+      "length": 19940,
+      "sha256": "5fe09465aa94c25c4a7a6f306e231e36431dcecc507e78dcf1b01ede939d6a47",
+      "source_sha256": "5fe09465aa94c25c4a7a6f306e231e36431dcecc507e78dcf1b01ede939d6a47",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/index.html",
+      "length": 5138,
+      "sha256": "3866cd6b131e43b5882cfc70788c833db6bec5683054b7db2ebf386aabd77a1e",
+      "source_sha256": "3866cd6b131e43b5882cfc70788c833db6bec5683054b7db2ebf386aabd77a1e",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/",
+      "length": 5138,
+      "sha256": "3866cd6b131e43b5882cfc70788c833db6bec5683054b7db2ebf386aabd77a1e",
+      "source_sha256": "3866cd6b131e43b5882cfc70788c833db6bec5683054b7db2ebf386aabd77a1e",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/lab.css",
+      "length": 30452,
+      "sha256": "a1e56c04aae02580a7dad66c275d1745cc6e6684b3c398e082780e6bd2ba29a2",
+      "source_sha256": "a1e56c04aae02580a7dad66c275d1745cc6e6684b3c398e082780e6bd2ba29a2",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/lens.js",
+      "length": 23622,
+      "sha256": "e6030a69b9ad61d2b7ed86e4e6c205246267f307a48caa8a3edb13cb8f10481b",
+      "source_sha256": "e6030a69b9ad61d2b7ed86e4e6c205246267f307a48caa8a3edb13cb8f10481b",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/optical.js",
+      "length": 7658,
+      "sha256": "0b2f011e735d0d2d50194b97af7067b496814631a3cacd25cd1deb5c6f9ae805",
+      "source_sha256": "0b2f011e735d0d2d50194b97af7067b496814631a3cacd25cd1deb5c6f9ae805",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/research-access.js",
+      "length": 5594,
+      "sha256": "943841d6d3facf38eb918d9067461b8ccbd5d3285cbca2cf48000a380ff07cf3",
+      "source_sha256": "943841d6d3facf38eb918d9067461b8ccbd5d3285cbca2cf48000a380ff07cf3",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/spectra.js",
+      "length": 9593,
+      "sha256": "a6b37730a5956ef8589eebe50809d0586dfcdf8ea300146425f0d8f82f842960",
+      "source_sha256": "a6b37730a5956ef8589eebe50809d0586dfcdf8ea300146425f0d8f82f842960",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/minho.js",
+      "length": 4480,
+      "sha256": "05593e0f726571235c2312184c6a89441089df6c7ca640416946db11d046c37a",
+      "source_sha256": "05593e0f726571235c2312184c6a89441089df6c7ca640416946db11d046c37a",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/cheek.js",
+      "length": 6736,
+      "sha256": "bf0acc7bb6832fdf88d5bcf5f89cdf7b207005af055c34034662f7785db150f8",
+      "source_sha256": "bf0acc7bb6832fdf88d5bcf5f89cdf7b207005af055c34034662f7785db150f8",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/lab.css?v=a1e56c04aae0",
+      "length": 30452,
+      "sha256": "a1e56c04aae02580a7dad66c275d1745cc6e6684b3c398e082780e6bd2ba29a2",
+      "source_sha256": "a1e56c04aae02580a7dad66c275d1745cc6e6684b3c398e082780e6bd2ba29a2",
+      "exact": true
+    },
+    {
+      "path": "informatics/lab/app.js?v=46577453f18f",
+      "length": 19645,
+      "sha256": "800342727257bc5906595c7ff87c615c45b0c7a17a909b7a4d27d23560a8c4b8",
+      "source_sha256": "800342727257bc5906595c7ff87c615c45b0c7a17a909b7a4d27d23560a8c4b8",
+      "exact": true
+    }
+  ],
+  "browser": {
+    "site": "https://universalmind.tv",
+    "tests": [
+      {
+        "width": 1440,
+        "height": 915,
+        "order": [
+          "wiki-about",
+          "atlas-topic-directory",
+          "research-access",
+          "learning-summary",
+          "crimson",
+          "study-downloads"
+        ],
+        "loginChecks": [
+          "resume 401",
+          "login 200",
+          "resume 200",
+          "resume 200",
+          "logout 200",
+          "resume 401"
+        ],
+        "validatedBands": 31,
+        "maxError": 4.6868065367577927e-07
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "order": [
+          "wiki-about",
+          "atlas-topic-directory",
+          "research-access",
+          "learning-summary",
+          "crimson",
+          "study-downloads"
+        ],
+        "loginChecks": [
+          "resume 401",
+          "login 200",
+          "resume 200",
+          "resume 200",
+          "logout 200",
+          "resume 401"
+        ],
+        "validatedBands": 31,
+        "maxError": 4.6868065367577927e-07
+      }
+    ],
+    "generatedCameraSamples_1440": 6,
+    "generatedCameraSamples_390": 6
+  },
+  "access_checks": {
+    "direct_get": 403,
+    "anonymous_resume": 401,
+    "cross_origin_resume": 403,
+    "private_directory": 403,
+    "sealed_fit_install": 201,
+    "direct_fit_get": 403
+  },
+  "input": "Generated RGB test image and generated camera feed. Engineering verification only.",
+  "staging_browser": {
+    "site": "https://staging.universalmind.tv",
+    "tests": [
+      {
+        "width": 1440,
+        "height": 915,
+        "order": [
+          "wiki-about",
+          "atlas-topic-directory",
+          "research-access",
+          "learning-summary",
+          "crimson",
+          "study-downloads"
+        ],
+        "loginChecks": [
+          "resume 401",
+          "login 200",
+          "resume 200",
+          "resume 200",
+          "logout 200",
+          "resume 401"
+        ],
+        "validatedBands": 31,
+        "maxError": 4.6868065367577927e-07
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "order": [
+          "wiki-about",
+          "atlas-topic-directory",
+          "research-access",
+          "learning-summary",
+          "crimson",
+          "study-downloads"
+        ],
+        "loginChecks": [
+          "resume 401",
+          "login 200",
+          "resume 200",
+          "logout 200",
+          "resume 401"
+        ],
+        "validatedBands": 31,
+        "maxError": 4.6868065367577927e-07
+      }
+    ],
+    "generatedCameraSamples": 6
+  }
+}
