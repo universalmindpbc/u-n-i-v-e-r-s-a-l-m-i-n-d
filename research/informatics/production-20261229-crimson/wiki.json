@@ -1,0 +1,191 @@
+{
+  "verified_source": "100053602a27f725bcc6267af5d21f6378c799ba",
+  "files": [
+    "informatics/llms.txt",
+    "informatics/read/index.html",
+    "informatics/sitemap/index.html",
+    "llms.txt",
+    "read/index.html",
+    "read/resources.json",
+    "sitemap/index.html",
+    "sitemaps/informatics.xml"
+  ],
+  "http": [
+    {
+      "path": "informatics/llms.txt",
+      "length": 12866,
+      "sha256": "2727d756e13f9011b180914096c59f56d304985b78db917a6840bf319b0c79e1",
+      "source_sha256": "2727d756e13f9011b180914096c59f56d304985b78db917a6840bf319b0c79e1",
+      "exact": true
+    },
+    {
+      "path": "informatics/read/index.html",
+      "length": 12739,
+      "sha256": "dc1c06bc02d0a8a204ad8d72e5653397176acaf89c19a6d8727dbb8da63a83cb",
+      "source_sha256": "dc1c06bc02d0a8a204ad8d72e5653397176acaf89c19a6d8727dbb8da63a83cb",
+      "exact": true
+    },
+    {
+      "path": "informatics/read/",
+      "length": 12739,
+      "sha256": "dc1c06bc02d0a8a204ad8d72e5653397176acaf89c19a6d8727dbb8da63a83cb",
+      "source_sha256": "dc1c06bc02d0a8a204ad8d72e5653397176acaf89c19a6d8727dbb8da63a83cb",
+      "exact": true
+    },
+    {
+      "path": "informatics/sitemap/index.html",
+      "length": 1495,
+      "sha256": "759ddc54c0aab2abd991496fd168bc23e27751a3f3be9e799e3f2d4bef50e50e",
+      "source_sha256": "759ddc54c0aab2abd991496fd168bc23e27751a3f3be9e799e3f2d4bef50e50e",
+      "exact": true
+    },
+    {
+      "path": "informatics/sitemap/",
+      "length": 1495,
+      "sha256": "759ddc54c0aab2abd991496fd168bc23e27751a3f3be9e799e3f2d4bef50e50e",
+      "source_sha256": "759ddc54c0aab2abd991496fd168bc23e27751a3f3be9e799e3f2d4bef50e50e",
+      "exact": true
+    },
+    {
+      "path": "llms.txt",
+      "length": 20007,
+      "sha256": "b3966dcfa652458be0219358692a1130f1717854ae3ad1915cd741c429f18063",
+      "source_sha256": "b3966dcfa652458be0219358692a1130f1717854ae3ad1915cd741c429f18063",
+      "exact": true
+    },
+    {
+      "path": "read/index.html",
+      "length": 23214,
+      "sha256": "ccbb3917d3f183029ca56bef90776f89421e278c75090e15f7023a8f36f4568b",
+      "source_sha256": "ccbb3917d3f183029ca56bef90776f89421e278c75090e15f7023a8f36f4568b",
+      "exact": true
+    },
+    {
+      "path": "read/",
+      "length": 23214,
+      "sha256": "ccbb3917d3f183029ca56bef90776f89421e278c75090e15f7023a8f36f4568b",
+      "source_sha256": "ccbb3917d3f183029ca56bef90776f89421e278c75090e15f7023a8f36f4568b",
+      "exact": true
+    },
+    {
+      "path": "read/resources.json",
+      "length": 32647,
+      "sha256": "6dc3ef25bcdc70dcb0e7fa788bd571bf1b0288bd9099c5ab2e2990ad882f48cf",
+      "source_sha256": "6dc3ef25bcdc70dcb0e7fa788bd571bf1b0288bd9099c5ab2e2990ad882f48cf",
+      "exact": true
+    },
+    {
+      "path": "sitemap/index.html",
+      "length": 3239,
+      "sha256": "b2c79a398383cf58d26a231688e2e7b19a07772ad06d99b910e2e0bc14837d64",
+      "source_sha256": "b2c79a398383cf58d26a231688e2e7b19a07772ad06d99b910e2e0bc14837d64",
+      "exact": true
+    },
+    {
+      "path": "sitemap/",
+      "length": 3239,
+      "sha256": "b2c79a398383cf58d26a231688e2e7b19a07772ad06d99b910e2e0bc14837d64",
+      "source_sha256": "b2c79a398383cf58d26a231688e2e7b19a07772ad06d99b910e2e0bc14837d64",
+      "exact": true
+    },
+    {
+      "path": "sitemaps/informatics.xml",
+      "length": 1438,
+      "sha256": "213deec63bc1f336d757f7be8a251ca33a3b83c8e76436745895cc67ba24d82c",
+      "source_sha256": "213deec63bc1f336d757f7be8a251ca33a3b83c8e76436745895cc67ba24d82c",
+      "exact": true
+    },
+    {
+      "path": "informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/studies.json",
+      "length": 301847,
+      "sha256": "73b83ada4f22caf94c4d039490594d1bd8a84b4c2c41e9801df76261943490d3",
+      "source_sha256": "73b83ada4f22caf94c4d039490594d1bd8a84b4c2c41e9801df76261943490d3",
+      "exact": true
+    },
+    {
+      "path": "informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/studies.csv",
+      "length": 265372,
+      "sha256": "ce4c7e9f8cffc926e3db85b09a2934e238c3f9eb29ff95fc0dda19a1ed6deffc",
+      "source_sha256": "ce4c7e9f8cffc926e3db85b09a2934e238c3f9eb29ff95fc0dda19a1ed6deffc",
+      "exact": true
+    },
+    {
+      "path": "informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.json",
+      "length": 183567,
+      "sha256": "ea623488ca7bbd06b79a83cbace4b6f50260d820ea8e2ea6bb667a4753e1afd0",
+      "source_sha256": "ea623488ca7bbd06b79a83cbace4b6f50260d820ea8e2ea6bb667a4753e1afd0",
+      "exact": true
+    },
+    {
+      "path": "informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.csv",
+      "length": 275827,
+      "sha256": "bd1ddb14d8e01190072efa8fe56af42bf7af175940e6abcf919574b4d8598ead",
+      "source_sha256": "bd1ddb14d8e01190072efa8fe56af42bf7af175940e6abcf919574b4d8598ead",
+      "exact": true
+    },
+    {
+      "path": "informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.json",
+      "length": 843753,
+      "sha256": "adc1914cac349c28afc5f4d8c72dbddf80f38063ab1bef3e93e21cea8d415876",
+      "source_sha256": "adc1914cac349c28afc5f4d8c72dbddf80f38063ab1bef3e93e21cea8d415876",
+      "exact": true
+    },
+    {
+      "path": "informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.csv",
+      "length": 1283763,
+      "sha256": "15ff7773bc65652c10e3598e75c4da01415cc61c58adacdaa8b5b55c6da7bd84",
+      "source_sha256": "15ff7773bc65652c10e3598e75c4da01415cc61c58adacdaa8b5b55c6da7bd84",
+      "exact": true
+    }
+  ],
+  "browser": [
+    {
+      "width": 1440,
+      "height": 915,
+      "intro": "wiki-about",
+      "end": [
+        "learning-summary",
+        "crimson",
+        "study-downloads"
+      ],
+      "sections": [
+        "wiki-about",
+        "atlas-topic-directory",
+        "research-access",
+        "learning-summary",
+        "crimson",
+        "study-downloads"
+      ],
+      "downloads": 6,
+      "horizontalOverflow": 0,
+      "lab": true,
+      "learning": true,
+      "rootWiki": true,
+      "sitemap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "intro": "wiki-about",
+      "end": [
+        "learning-summary",
+        "crimson",
+        "study-downloads"
+      ],
+      "sections": [
+        "wiki-about",
+        "atlas-topic-directory",
+        "research-access",
+        "learning-summary",
+        "crimson",
+        "study-downloads"
+      ],
+      "downloads": 6,
+      "horizontalOverflow": 0,
+      "lab": true,
+      "learning": true,
+      "rootWiki": true,
+      "sitemap": true
+    }
+  ]
+}
