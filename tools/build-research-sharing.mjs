@@ -111,9 +111,19 @@ for(const rel of fs.readdirSync(path.join(site,'read'),{recursive:true}).filter(
 }
 const links=index.collections.map(c=>`<li><a href="${c.reading}">${c.title} research · ${c.chapters.length} chapters</a></li>`).join('');
 const block=`<!-- RESEARCH ACCESS START --><section id="research-access"><h2>Research chapters and AI access</h2><p>Share the ordinary <a href="/informatics/research/">research page</a> or a selected chapter URL. The same approved chapter text and study-design scores are available as readable HTML, JSON, CSV and plain text, without a connector or an account.</p><ul>${links}</ul><p><a href="${index.reading}">All research chapters</a> · <a href="${index.downloads.json}">Complete publication library · JSON</a> · <a href="${index.downloads.csv}">CSV</a> · <a href="${index.downloads.text}">Text</a></p><p>${legend.chapter}</p></section><!-- RESEARCH ACCESS END -->`;
-for(const rel of ['read/index.html','read/data.html']){let s=fs.readFileSync(path.join(site,rel),'utf8').replace(/<!-- RESEARCH ACCESS START -->[\s\S]*?<!-- RESEARCH ACCESS END -->/g,'');s=s.replace('</h1>','</h1>'+block);write(rel,s);}
-let llms=fs.readFileSync(path.join(site,'llms.txt'),'utf8').replace(/\n<!-- RESEARCH ACCESS START -->[\s\S]*?<!-- RESEARCH ACCESS END -->\n?/g,'');
-llms+='\n<!-- RESEARCH ACCESS START -->\n## Complete research access\n\n'+index.chapterCount+' chapters across Sound, Vision, Language and General; '+records.length+' publication records. Ordinary research links return readable chapter text and Trust Factors before JavaScript.\n\n'+index.collections.map(c=>`- [${c.title} research](${origin+c.reading}): all ${c.chapters.length} chapters, with permanent JSON, CSV and text exports.`).join('\n')+'\n\n- [Complete library JSON]('+origin+index.downloads.json+')\n- [Complete library CSV]('+origin+index.downloads.csv+')\n\n'+legend.chapter+'\n<!-- RESEARCH ACCESS END -->\n';write('llms.txt',llms);
+// Keep the project introduction first, including after a standalone chapter rebuild.
+for(const rel of ['read/index.html','read/data.html']){
+  const s=fs.readFileSync(path.join(site,rel),'utf8').replace(/<!-- RESEARCH ACCESS START -->[\s\S]*?<!-- RESEARCH ACCESS END -->/g,'');
+  const overview=rel==='read/index.html';
+  const anchor=overview?'<h2>Research status</h2>':'</h1>';
+  if(!s.includes(anchor))throw Error('Missing research section in '+rel);
+  write(rel,s.replace(anchor,()=>overview?block+anchor:anchor+block));
+}
+const llms=fs.readFileSync(path.join(site,'llms.txt'),'utf8').replace(/<!-- RESEARCH ACCESS START -->[\s\S]*?<!-- RESEARCH ACCESS END -->\n*/g,'').trimEnd()+'\n';
+const chapters='<!-- RESEARCH ACCESS START -->\n## Complete research access\n\n'+index.chapterCount+' chapters across Sound, Vision, Language and General; '+records.length+' publication records. Ordinary research links return readable chapter text and Trust Factors before JavaScript.\n\n'+index.collections.map(c=>`- [${c.title} research](${origin+c.reading}): all ${c.chapters.length} chapters, with permanent JSON, CSV and text exports.`).join('\n')+'\n\n- [Complete library JSON]('+origin+index.downloads.json+')\n- [Complete library CSV]('+origin+index.downloads.csv+')\n\n'+legend.chapter+'\n<!-- RESEARCH ACCESS END -->\n\n';
+const guideAnchor='## Read without a connector';
+if(!llms.includes(guideAnchor))throw Error('Missing research directory in llms.txt');
+write('llms.txt',llms.replace(guideAnchor,()=>chapters+guideAnchor));
 // Preserve all existing sitemap entries and add every generated chapter.
 const paths=[index.reading,...index.collections.flatMap(c=>[c.reading,...c.chapters.map(ch=>ch.reading),...c.chapters.map(ch=>ch.interactive)])];
 const map=path.join(root,'sitemaps/informatics-records.xml');let xml=fs.readFileSync(map,'utf8');
