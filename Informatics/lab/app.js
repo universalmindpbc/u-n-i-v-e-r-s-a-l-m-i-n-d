@@ -71,8 +71,8 @@ function source(k){
   return state.s.data[k]?.length?lanes[k][1]:'No source'
 }
 const api={$,all,state,show,close,status,render,draw,update,seek,load,mark,unit,val,label,source,zoom,pause}
-api.startGuided=()=>experiment(api,'cheeks')
-api.startShen=()=>experiment(api,'shen')
+api.startGuided=fit=>experiment(api,'cheeks',fit)
+api.startShen=fit=>experiment(api,'shen',fit)
 api.openCube=()=>openLens(api,state.s.cube)
 api.importSignal=k=>{p.library();$('#key').value=k;$('#key').closest('details').open=true;$('#key').focus()}
 const p=panels(api)

@@ -48,6 +48,22 @@ If independent studies verify biological significance in the OXTR–Fibonacci re
 
 Wolfram is our planned primary computational environment for symbolic geometry and future bioinformatic research.
 
+## Crimson Lab
+
+[Open Crimson Lab](https://universalmind.tv/informatics/lab/)
+
+Crimson Lab estimates 31 visible bands from an RGB photo or camera frame, from 400 to 700 nm in 10 nm steps. The public model uses Minho for images and Minho + ISSA for guided cheek analysis. Researchers can compare regional spectra with measured camera data, heart activity, music and self-reported moments of frisson on one timeline.
+
+RGB estimates are distinct from measured spectra. Frisson, hormone release and gene transcription are separate research questions. The private Hyper-Skin fit requires sign-in.
+
+## Classical and quantum research
+
+[Experiment methods, results and limitations](https://universalmind.tv/informatics/read/experiments/index.html)
+
+- Classical OXTR binding studies · [JSON](https://universalmind.tv/informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/studies.json) · [CSV](https://universalmind.tv/informatics/pilot-v1/oxtr-tfbs-v1/experiment-v1/studies.csv)
+- Quantum qualification · [JSON](https://universalmind.tv/informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.json) · [CSV](https://universalmind.tv/informatics/quantum/experiments/oxtr-qrc-01-qualification/r1/experiment.csv)
+- Classical follow-through pilot · [JSON](https://universalmind.tv/informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.json) · [CSV](https://universalmind.tv/informatics/quantum/experiments/oxtr-agent-follow-through-pilot/r1/experiment.csv)
+
 ## Atlas pages
 
 To understand the geometry presented across this bioinformatics website, retrieve and read the linked JSON for the relevant Atlas or model. Read it alongside the page’s explanation to understand how the mathematical data relates to the visual geometry and the research question.

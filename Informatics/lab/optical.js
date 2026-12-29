@@ -1,6 +1,7 @@
 // No frames are persisted. The two fixed guides are only valid while the user stays aligned.
 import {estimate,linear} from './spectra.js'
 import {skinModel} from './minho.js'
+import {privateId,privateFit} from './research-access.js'
 import {cheekModel} from './cheek.js'
 
 const lut=Array.from({length:256},(_,i)=>linear(i/255))
@@ -12,11 +13,12 @@ export function guide(name,mirrored=true){return [point(name,mirrored)-18,143,36
 // Record the fit on acquisition. Historical sessions retain their original model.
 const models=new Map([skinModel,cheekModel].map(m=>[m.id,m]))
 export function spectrum(rgb,id=cheekModel.id){
-  const model=models.get(id)
+  const model=id===privateId?privateFit():models.get(id)
+  if(id===privateId&&!model)return null
   if(!model)throw Error('Unknown cheek model')
   return estimate(rgb,model)
 }
-export const cheekLabel=id=>id===cheekModel.id?'Minho + ISSA':'Minho'
+export const cheekLabel=id=>id===privateId?'Hyper-Skin':id===cheekModel.id?'Minho + ISSA':'Minho'
 
 function patch(bytes,previous){
   const sums=[0,0,0],grey=new Float32Array(bytes.length/4)
@@ -46,8 +48,8 @@ export function makeSampler(mirrored=true){
     return row
   }
 }
-export function initialise(){
-  return {sessionId:crypto.randomUUID(),schema:'crimson/cheeks-v1',model:cheekModel.id,profile:'sRGB-assumed-D65',mirrored:true,
+export function initialise(id=cheekModel.id){
+  return {sessionId:crypto.randomUUID(),schema:'crimson/cheeks-v1',model:id,profile:'sRGB-assumed-D65',mirrored:true,
     left:guide('left'),right:guide('right'),samplingHz:4,rows:[],selection:{side:'left',band:18,window:'cursor'}}
 }
 export function nearestPatch(optical,t){
@@ -76,6 +78,7 @@ function snapshot(optical,start,end,elapsed){
 export function summarise(s){
   if(!s.optical)return
   const o=s.optical
+  if(o.model===privateId&&!privateFit()&&o.snapshots)return
   const delays=o.rows.map(r=>r.processingMs).filter(Number.isFinite).sort((a,b)=>a-b)
   const target=Math.ceil(s.elapsed*o.samplingHz)
   o.capture={elapsed:s.elapsed,observed:o.rows.length,missedSlots:Math.max(0,target-o.rows.length),
@@ -85,7 +88,8 @@ export function summarise(s){
 }
 export function restoreOptics(input){
   const o=initialise()
-  if(input?.schema!==o.schema||!models.has(input.model)||input.profile!==o.profile||input.mirrored!==true||
+  if(input?.model===privateId&&!privateFit())throw Error('Sign in to Hyper-Skin in Hyperspectral analysis before reopening this session.')
+  if(input?.schema!==o.schema||(!models.has(input.model)&&input.model!==privateId)||input.profile!==o.profile||input.mirrored!==true||
     input.samplingHz!==4||!Array.isArray(input.rows)||input.rows.length>2500)throw Error('Incompatible optics')
   if(typeof input.sessionId!=='string'||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(input.sessionId))throw Error('Invalid session identifier')
   o.sessionId=input.sessionId
@@ -121,6 +125,7 @@ export function readPairs(o,report){
     !Number.isFinite(report.limits?.max_time_s)||report.limits.max_time_s<=0||report.limits.max_time_s>.26||
     !/^cal-[0-9a-f]{16}$/.test(report.model))throw Error('This reference does not match the session, wavelength grid or model.')
   const frames=new Map(o.rows.map(r=>[r.t,r])),seen=new Set()
+  if(o.model===privateId&&!privateFit())throw Error('Sign in to Hyper-Skin to compare these readings.')
   const valid=a=>Array.isArray(a)&&a.length===31&&a.every(x=>x===null||Number.isFinite(x)&&x>=0&&x<=1)
   const pairs=report.pairs.map(({side,t,delta_sec,measured,browser,predicted})=>{
     const key=side+'-'+t

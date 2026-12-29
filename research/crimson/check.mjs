@@ -276,3 +276,22 @@ test('guided cheek fit matches offline coefficients and older sessions keep Minh
   assert.notDeepEqual(prior,guided)
   assert.throws(()=>spectrum(rgb,'unknown'))
 })
+
+test('all 26 RGB terms preserve training order for photos, live snapshots and region curves',()=>{
+  const rgba=[143,95,70,255]
+  const [r,g,b]=rgba.slice(0,3).map(v=>linear(v/255))
+  const target=[1,r,g,b,r*r,g*g,b*b,r*g,g*b,b*r]
+  const rgb=[r,g,b]
+  for(let i=0;i<3;i++)for(let j=i;j<3;j++)for(let k=j;k<3;k++)target.push(rgb[i]*rgb[j]*rgb[k])
+  target.push(...[r,g,b,r*g,g*b,b*r].map(Math.sqrt))
+  const model={id:'qa-26',weights:bands.map((_,i)=>target.map((_,j)=>+(i===j)))}
+  const frame={data:Uint8ClampedArray.from(Array(4).fill(rgba).flat()),width:2,height:2}
+  const expected=target.concat([0,0,0,0,0])
+  assert.deepEqual(estimate(rgb,model),expected)
+  for(const step of [1,2]){
+    const cube=createCube(frame,model,step)
+    assert.equal(cube.model,model.id)
+    for(let i=0;i<cube.data.length;i++)assert.ok(Math.abs(cube.data[i]-expected[i%31])<1e-7)
+    assert.ok(!serializeCube(cube).includes('weights'))
+  }
+})
