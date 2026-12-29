@@ -11,10 +11,11 @@ function finish(int $code, string $body = '{}'): void {
     echo $body;
     exit;
 }
-const HOST = 'staging.universalmind.tv';
+const HOSTS = ['staging.universalmind.tv', 'universalmind.tv'];
 const BUNDLE = 'c8a020a012ae77ce3a0901dfca59f10686621dbc7055a855ae38fb7bab7f1399';
-if (($_SERVER['HTTP_HOST'] ?? '') !== HOST || ($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST'
-    || ($_SERVER['HTTP_ORIGIN'] ?? '') !== 'https://'.HOST
+$host = $_SERVER['HTTP_HOST'] ?? '';
+if (!in_array($host, HOSTS, true) || ($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST'
+    || ($_SERVER['HTTP_ORIGIN'] ?? '') !== 'https://'.$host
     || ($_SERVER['HTTP_SEC_FETCH_SITE'] ?? 'same-origin') !== 'same-origin') finish(403);
 $action = $_SERVER['HTTP_X_CRIMSON'] ?? '';
 if (!in_array($action, ['install', 'login', 'resume', 'logout'], true)) finish(400);
