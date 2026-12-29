@@ -645,3 +645,12 @@ body>.uo.iam-realtime-voice{bottom:max(6px,env(safe-area-inset-bottom));right:ma
 @media(prefers-reduced-motion:reduce){
  .uo .iam-realtime-planet,.uo .iam-realtime-planet__surface{animation:none}
 }
+
+#patchReview{margin-top:4px;border-top:1px solid #ffffff24;padding-top:12px;font-size:.92rem}
+#patchReview small{display:block;margin:8px 0;line-height:1.5}
+#patchReview table{width:100%;font-variant-numeric:tabular-nums;font-size:clamp(.78rem,2.8vw,.9rem);border-collapse:collapse}
+#patchReview :is(th,td){text-align:right;padding:5px 0;border-bottom:1px solid #ffffff18}
+#patchReview :is(th,td):first-child{text-align:left;font-weight:500}
+#patchReview :is(th,td):nth-child(2){color:#70e0c4}
+#patchReview :is(th,td):nth-child(3){color:#ffd293}
+#patchStatus{font-size:.86rem;color:#ffd293}

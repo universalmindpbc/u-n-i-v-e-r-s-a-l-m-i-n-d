@@ -1,3 +1,4 @@
+import {researchMarkup,patchReview} from './patch-review.js'
 import {illuminate,reviewLights} from './illumination.js'
 import {scanBytes,unpackScan} from './illumination-data.js'
 import {pickerMarkup,bindPicker,privateId} from './research-access.js'
@@ -59,7 +60,7 @@ export function openLens(api,saved=null,selection=null){
     '<div class="cube-guide"><div class="rainbow"></div><strong>RGB camera</strong><strong>31 bands</strong><strong>Spectral signature</strong></div>'+
     pickerMarkup+'<fieldset class="stack" id="captureControls">'+
     '<div class="row"><button class="primary" id="camera" data-icon="camera">Capture RGB</button><label class="file">Choose a photo<input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden></label></div>'+
-    '<small>Processing stays in this tab. Capture RGB takes one frame. No Shen scan is needed.</small>'+
+    '<small>Open HyperSpy &amp; MambaHSI after creating a Minho cube. Processing stays in this tab. Capture RGB takes one frame. No Shen scan is needed.</small>'+
     '<button id="illumination"><span class="light-wheel" aria-hidden="true"></span>Spectral Illumination</button>'+
     '<small>Optional · Six light conditions, six estimated cubes from one cheek. No video saved.</small>'+
     '<button id="guided" data-icon="aperture">Guided cheek analysis</button><small>Follow both cheeks over time. The camera starts after consent.</small>'+
@@ -75,7 +76,7 @@ export function openLens(api,saved=null,selection=null){
     '<input type="range" id="nm" aria-label="Wavelength" min="0" max="30" value="18">'+
     '<div class="choice" id="spots"><button data-x="-.49" aria-pressed="true">Left</button><button data-x=".49">Right</button><button data-x="0">Brow</button></div>'+
     '<h3>Region signature</h3><canvas class="signature"></canvas><small id="quality"></small>'+
-    '<div class="row"><button id="pin">Pin curve</button><button id="curve">Save curve</button><button id="askCube" data-icon="orb" hidden>Ask Universal One</button></div></div></div>'+
+    '<div class="row"><button id="pin">Pin curve</button><button id="curve">Save curve</button><button id="askCube" data-icon="orb" hidden>Ask Universal One</button></div>'+researchMarkup+'</div></div>'+
     '<div class="row" id="cameraOptions"><label class="file">Open spectral cube<input type="file" id="cube" accept=".json,.crimson" hidden></label></div>'+
     '<p id="explain"></p><small id="notice" role="status"></small>'+
     '<details><summary>How the lens works</summary><p>Move the wavelength slider to colour the same face one band at a time. A bright point means a higher value on this display scale. Select a patch, pin its curve in gold, then select another patch to compare. Arrow keys move the patch.</p>'+
@@ -84,7 +85,8 @@ export function openLens(api,saved=null,selection=null){
     '<p>Private fit · <a href="https://openreview.net/forum?id=doV2nhGm1l" target="_blank" rel="noopener">Hyper-Skin</a>, Ng et al. (2023, 2024). Trained on 264 paired views from 44 people using RGB derived from measured spectra. Performance on ordinary webcams remains an open research question.</p>'+
     '<button type="button" id="usePrior">Use smooth prior · baseline</button>'+
     '<div class="row"><label class="file">Load local RGB31 model<input id="model" type="file" accept=".json" hidden></label><small id="modelName">Minho · RGB31</small></div></details>',true,
-    ()=>{active=false;unbind?.();observer.disconnect();stop();document.removeEventListener('visibilitychange',hidden)})
+    ()=>{active=false;review.close();unbind?.();observer.disconnect();stop();document.removeEventListener('visibilitychange',hidden)})
+  const review=patchReview($('#patchReview'),()=>({cube,point,pin:pinPoint}))
   const canvas=$('#image'),out=canvas.getContext('2d'),video=$('#preview video')
   const src=document.createElement('canvas');src.width=W;src.height=H
   const layer=document.createElement('canvas'),surface=layer.getContext('2d')
@@ -191,9 +193,11 @@ export function openLens(api,saved=null,selection=null){
     out.strokeStyle='#fff';out.lineWidth=1.3;out.strokeRect(px-14,py-14,28,28)
     out.strokeStyle='#121016ba';out.strokeRect(px-15,py-15,30,30);out.restore()
     $('#wl').textContent=waves[band]+' nm'
+    review.update()
     signature($('.signature'),[[pin,'#ffd293'],[curve,'#70e0c4']],waves,band)
   }
   function reset(){
+    review.reset()
     layerKey=null
     const detail=!!photo||!!cube
     canvas.width=detail?800:W;canvas.height=detail?600:H
