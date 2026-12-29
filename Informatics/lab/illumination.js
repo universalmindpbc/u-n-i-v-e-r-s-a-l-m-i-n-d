@@ -54,8 +54,8 @@ export function illuminate(api,model,camera,back){
   const {$,show}=api,modal=$('#modal')
   const id=model?.id||'linear-smooth-v1'
   if(id===privateId&&privateFit()!==model)return
-  let active=true,generation=0,stream,timeout,frame,raf,scanning=false
-  let point=[154,163],rows=[],frames=[],times=[],index,start,phaseTime,lastFrame
+  let active=true,generation=0,stream,timeout,frame,poll,scanning=false
+  let point=[154,163],rows=[],frames=[],times=[],index,start,phaseTime,lastProgress
   const canvas=document.createElement('canvas')
   canvas.width=width;canvas.height=height
   const context=canvas.getContext('2d',{willReadFrequently:true})
@@ -86,8 +86,8 @@ export function illuminate(api,model,camera,back){
   function stop(message=''){
     generation++;scanning=false
     clearTimeout(timeout)
-    if(frame!=null)video.cancelVideoFrameCallback?.(frame)
-    cancelAnimationFrame(raf)
+    if(frame!=null){try{video.cancelVideoFrameCallback?.(frame)}catch{/* Generation guard invalidates late frames. */}}
+    frame=null;clearTimeout(poll)
     stream?.getTracks().forEach(track=>track.stop())
     stream=null;video.pause();video.srcObject=null
     canvas.width=width
@@ -122,7 +122,7 @@ export function illuminate(api,model,camera,back){
       track.onended=()=>{if(active&&generation===current)stop('Camera disconnected. Check access and try again.')}
       stage.hidden=false;intro.hidden=true;$('#lightBack').hidden=true
       modal.scrollTop=0
-      video.muted=true;video.srcObject=stream
+      video.playsInline=true;video.defaultMuted=true;video.muted=true;video.srcObject=stream
       timeout=setTimeout(()=>stop('No camera picture. Check camera access and try again.'),12000)
       await video.play()
       if(!active||generation!==current)return
@@ -135,9 +135,12 @@ export function illuminate(api,model,camera,back){
     modal.style.setProperty('--illumination',steps[index][1])
     $('#lightPhase').textContent=(index+1)+' / 6 · '+steps[index][0]
     api.all('.light-progress span').forEach((el,i)=>el.classList.toggle('filled',i<=index))
-    phaseTime=performance.now()
+    phaseTime=performance.now();lastProgress=phaseTime+1100
     clearTimeout(timeout)
-    timeout=setTimeout(()=>stop('The camera paused. Partial results discarded. Try again.'),5500)
+    timeout=setTimeout(()=>{
+      const reason=video.paused||stream?.getVideoTracks()[0]?.muted?'Camera paused':'No fresh frames'
+      stop(reason+' during '+steps[index][0]+'. Scan discarded. Try again in Safari with the camera in view.')
+    },6500)
   }
   begin.onclick=async()=>{
     if(scanning||!stream)return
@@ -163,36 +166,71 @@ export function illuminate(api,model,camera,back){
     const controls=settings(track),dimensions=[video.videoWidth,video.videoHeight]
     $('.light-ready').hidden=true;$('.light-running').hidden=false
     modal.classList.add('light-on');modal.scrollTop=0;cancel.focus({preventScroll:true})
-    index=0;start=performance.now();lastFrame=-1;next()
-    function schedule(){
-      if(video.requestVideoFrameCallback)frame=video.requestVideoFrameCallback(tick)
-      else raf=requestAnimationFrame(tick)
+    index=0;start=performance.now();next()
+    // A live camera can keep presenting frames with an unchanged mediaTime.
+    // Schedule reads on our clock. Frame callbacks are evidence, never the timer.
+    let presented=0,lastPresented=0,lastDisplayed=0,resuming=false,retried=-1
+    function listen(){
+      if(!valid()||!video.requestVideoFrameCallback)return
+      try{
+        frame=video.requestVideoFrameCallback(()=>{
+          if(!valid())return
+          presented++
+          listen()
+        })
+      }catch{/* Continue with the display counter and the cheek pixels. */}
     }
-    function tick(now,meta){
+    function displayed(){
+      try{
+        const quality=video.getVideoPlaybackQuality?.()
+        return quality?quality.totalVideoFrames-quality.droppedVideoFrames:0
+      }catch{return 0}
+    }
+    function tick(){
       if(!valid())return
       try{
-        if(video.videoWidth!==dimensions[0]||video.videoHeight!==dimensions[1])
+        const now=performance.now()
+        if(track.readyState==='ended')return stop('Camera disconnected. Check access and try again.')
+        if(!resuming&&retried!==index&&(video.paused||now-lastProgress>=1300)){
+          // Recover once per pass, even if a suspended preview reports 'playing'.
+          // Reuse the authorised stream and retain the original timeout.
+          retried=index;resuming=true
+          if(!video.paused)video.srcObject=stream
+          video.play().then(()=>{if(valid())resuming=false},()=>{
+            if(valid())stop('Preview interrupted. Open this page in Safari and try again.')
+          })
+        }
+        if(resuming||video.paused||track.muted||video.readyState<2){
+          // A break in delivery invalidates the current burst, not earlier passes.
+          frames=[];times=[];phaseTime=now
+        }else if(video.videoWidth!==dimensions[0]||video.videoHeight!==dimensions[1]){
           return stop('Camera orientation changed. Repeat in one position.')
-        // Allow the screen transition and camera to settle, then use five distinct frames.
-        const media=meta?.mediaTime??video.currentTime
-        if(video.readyState>=2&&now-phaseTime>=1100&&media>lastFrame&&
-          (!times.length||now-start-times.at(-1)>=85)){
-          frames.push(patch(context,video,point));times.push(Math.round(now-start));lastFrame=media
-          if(frames.length===samples){
-            rows.push({...combine(frames,model),times})
-            if(++index===steps.length){
-              const scan={rows,model:id,point,...controls}
-              stop()
-              reviewLights(api,scan,back,()=>illuminate(api,model,camera,back))
-              return
+        }else if(now-phaseTime>=1100){
+          const count=displayed(),pixels=patch(context,video,point)
+          const previous=frames.at(-1)
+          // Some in-app browsers expose neither frame signal. A changed patch
+          // also proves delivery. Wall time alone never qualifies a repeated frame.
+          if(!previous||presented>lastPresented||count>lastDisplayed||
+            pixels.some((value,i)=>value!==previous[i])){
+            frames.push(pixels);times.push(Math.round(now-start))
+            lastPresented=presented;lastDisplayed=count;lastProgress=now
+            if(frames.length===samples){
+              rows.push({...combine(frames,model),times})
+              if(++index===steps.length){
+                const scan={rows,model:id,point,...controls}
+                stop()
+                reviewLights(api,scan,back,()=>illuminate(api,model,camera,back))
+                return
+              }
+              next()
             }
-            next()
           }
         }
-        schedule()
+        poll=setTimeout(tick,100)
       }catch{if(valid())stop('Capture interrupted. No scan saved. Please try again.')}
     }
-    schedule()
+    listen()
+    tick()
   }
 }
 
