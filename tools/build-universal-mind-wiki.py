@@ -111,6 +111,8 @@ resources = [
     resource('Happiness experience and About', '/happiness/', 'Happiness', access='Invitation login'),
     resource('Informatics wiki', '/informatics/read/', 'Universal Informatics'),
     resource('Publication register', '/informatics/read/publications/index.html', 'Universal Informatics'),
+    resource('Crimson Lab', '/informatics/lab/', 'Universal Informatics', description='Estimate 31 visible bands from RGB and compare facial regions with biometric and music timelines.'),
+    resource('Crimson Lab and OXTR study downloads', '/informatics/read/#crimson', 'Universal Informatics', description='Research scope and classical and quantum study data in JSON and CSV.'),
     resource('Hyperspectral Imaging and complete source register', '/informatics/read/hyperspectral/index.html', 'Universal Informatics'),
     resource('Music Atlas: research questions, measurement and musical models', '/informatics/read/music/index.html', 'Universal Informatics'),
     resource('Music Atlas complete data', music_downloads['json'], 'Universal Informatics', 'JSON'),

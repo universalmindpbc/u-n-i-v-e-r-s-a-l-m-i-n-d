@@ -55,6 +55,17 @@ class Document(HTMLParser):
         if tag=='title': self.title=True
         if tag=='base': self.base=a.get('href')
 
+# The overview opens with About. The main navigation leads into Learning and Lab.
+overview=(SITE/'read/index.html').read_text().split('<main>',1)[1].split('</main>',1)[0]
+assert overview.split('</h1>',1)[1].lstrip().startswith('<section id="wiki-about"')
+assert re.findall(r'<section id="([^"]+)"',overview)[-3:]==['learning-summary','crimson','study-downloads']
+for guide, markers in [
+    (overview, ['id="wiki-about"', 'id="atlas-topic-directory"', 'id="research-library-heading"', 'id="research-access"', 'id="learning-summary"', 'id="crimson"', 'id="study-downloads"']),
+    ((SITE/'llms.txt').read_text(), ['## Atlas pages', '## Research library', '## Complete research access', '## Learning', '## Crimson Lab', '## Classical and quantum research'])
+]:
+    positions=[guide.index(marker) for marker in markers]
+    assert positions==sorted(positions) and all(guide.count(marker)==1 for marker in markers), 'Informatics wiki section order'
+
 pages=list((SITE/'read').rglob('*.html'))
 assert len(pages)==report['pages']
 assert hashlib.sha256((SITE/'exports/manifest.json').read_bytes()).hexdigest()==report['datasetManifestSHA256'], 'Reading pages are stale. Run node tools/build-informatics-reading.mjs.'

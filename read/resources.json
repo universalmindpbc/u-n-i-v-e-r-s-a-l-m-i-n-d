@@ -201,7 +201,7 @@
         }
       ],
       "context": [],
-      "source_sha256": "d629fb1139e8961ff02320caafc99895a36b8ba39eb44b741df153b51f482d9e"
+      "source_sha256": "294fb7bdc58be22a23c6f5d31976c7d66df1646758df99e058587f1a88cb7aeb"
     }
   ],
   "resources": [
@@ -406,6 +406,22 @@
       "description": ""
     },
     {
+      "title": "Crimson Lab",
+      "url": "https://universalmind.tv/informatics/lab/",
+      "project": "Universal Informatics",
+      "format": "HTML",
+      "access": "Public",
+      "description": "Estimate 31 visible bands from RGB and compare facial regions with biometric and music timelines."
+    },
+    {
+      "title": "Crimson Lab and OXTR study downloads",
+      "url": "https://universalmind.tv/informatics/read/#crimson",
+      "project": "Universal Informatics",
+      "format": "HTML",
+      "access": "Public",
+      "description": "Research scope and classical and quantum study data in JSON and CSV."
+    },
+    {
       "title": "Hyperspectral Imaging and complete source register",
       "url": "https://universalmind.tv/informatics/read/hyperspectral/index.html",
       "project": "Universal Informatics",
@@ -423,7 +439,7 @@
     },
     {
       "title": "Music Atlas complete data",
-      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.json?v=2026-11-01-page-narrative-3",
+      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.json?v=2026-12-28-crimson-1",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",
@@ -431,7 +447,7 @@
     },
     {
       "title": "Music Atlas complete CSV",
-      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.csv?v=2026-11-01-page-narrative-3",
+      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.csv?v=2026-12-28-crimson-1",
       "project": "Universal Informatics",
       "format": "CSV",
       "access": "Public",
@@ -439,7 +455,7 @@
     },
     {
       "title": "Music Atlas research and explanations",
-      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.md?v=2026-11-01-page-narrative-3",
+      "url": "https://universalmind.tv/informatics/music-atlas/music-atlas.md?v=2026-12-28-crimson-1",
       "project": "Universal Informatics",
       "format": "Markdown",
       "access": "Public",
@@ -551,7 +567,7 @@
     },
     {
       "title": "Complete dataset manifest",
-      "url": "https://universalmind.tv/informatics/exports/manifest-88909d7d4616c7abff11f35f0d1c0f435b3957690feec64bbf8b0b37ad7b2be0.json",
+      "url": "https://universalmind.tv/informatics/exports/manifest-c5c0596cdfd1d2287ea3f4a32a3bdeba18936873b1c045293b767ef265972b88.json",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",
