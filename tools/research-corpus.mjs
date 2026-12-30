@@ -9,7 +9,7 @@ export function researchCorpus(){
   const site=path.join(root,'Informatics'),read=p=>fs.readFileSync(path.join(site,p),'utf8');
   const source=read('library.js');
   const slice=(a,b)=>{const start=source.indexOf(a),end=source.indexOf(b,start);assert(start>=0&&end>start,a);return source.slice(start,end);};
-  const names=['sound-edition','library','publication-access','language-edition','general-edition','mindfulness-expansion','vision-edition','vision-expansion','clinical-conditions','nature-expansion','fulltext-availability','fibonacci-expansion','hyperspectral-expansion','domestic-violence-expansion','youth-expansion','community-index','age-index','masked-language-expansion'];
+  const names=['sound-edition','library','publication-access','language-edition','general-edition','mindfulness-expansion','vision-edition','vision-expansion','clinical-conditions','nature-expansion','fulltext-availability','fibonacci-expansion','hyperspectral-expansion','domestic-violence-expansion','youth-expansion','community-index','age-index','masked-language-expansion','frisson-expansion'];
   const inputs=names.map(n=>JSON.parse(read('library-data/'+n+'.json')));
   const element={innerHTML:'',value:'',checked:false};
   const context=vm.createContext({inputs,URL,URLSearchParams,location:new URL('https://universalmind.tv/informatics/library.html'),document:{querySelector:()=>element,addEventListener:()=>{}},history:{},console});
@@ -25,7 +25,7 @@ export function researchCorpus(){
     const fields=['query','topic','journal','category','physiology','target','condition','community','age','kind','period','trust','jadad','sort'];
     let collection='sound',chapterNumber=0,view='chapters',edition,editions={},records=[],papers=[],publicationAccess={},clinicalConditions={};
     let approvedDV,approvedYouth,ageData,communityData;
-    const [sound,data,access,language,general,expansion,vision,visionExpansion,conditions,natureExpansion,fulltexts,fibonacciExpansion,hyperspectralExpansion,dvExpansion,youthExpansion,communities,ages,maskedLanguage]=inputs;
+    const [sound,data,access,language,general,expansion,vision,visionExpansion,conditions,natureExpansion,fulltexts,fibonacciExpansion,hyperspectralExpansion,dvExpansion,youthExpansion,communities,ages,maskedLanguage,frisson]=inputs;
     ageData=ages;communityData=communities;approvedDV=dvExpansion;approvedYouth=youthExpansion;
     ${slice('  function crosses(','  function filter()')}
     ${slice('  function buildRecords(data) {','  function search()')}

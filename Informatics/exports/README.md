@@ -5,12 +5,12 @@
 * Frisson means musical chills, sometimes felt as goosebumps.
 
 - [Universal Mind’s electronic music and oxytocin hypothesis](https://universalmind.tv/informatics/research/learning/frisson/)
-- [Physiology and neurochemistry collection](https://universalmind.tv/informatics/read/frisson/)
+- [Frisson in Sound chapter 9](https://universalmind.tv/informatics/research/?collection=sound&chapter=9)
 - [Reading list JSON](https://universalmind.tv/informatics/exports/frisson/sources.json) · [CSV](https://universalmind.tv/informatics/exports/frisson/sources.csv) · [Markdown](https://universalmind.tv/informatics/exports/frisson/sources.md)
 
 ### Crimson Research Journal
 
-Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. The Immersion SIX Value score is indirect. Hormone release and OXTR transcription remain separate research questions.
+Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. Crimson uses the Immersion SIX Value score for non-invasive oxytocin inference. Hormone release and OXTR transcription remain separate research questions.
 
 * Frisson means musical chills, sometimes felt as goosebumps.
 

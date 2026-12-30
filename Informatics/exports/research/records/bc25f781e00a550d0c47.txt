@@ -1,0 +1,19 @@
+Frisson Waves: Exploring Automatic Detection, Triggering and Sharing of Aesthetic Chills in Music Performances
+Updated 2026-12-30
+https://universalmind.tv/informatics/read/publications/frisson-waves-bc25f781.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Frisson Waves: Exploring Automatic Detection, Triggering and Sharing of Aesthetic Chills in Music Performances (https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies · 2022
+
+ Wrist pulse, sweat response and button presses
+
+ Study summary
+
+Frisson Waves used the pulse waveform and skin signals to classify a whole minute as containing a reported chill.
+
+A positive minute leaves the exact second open. Music and neck cooling were separate experimental conditions and were also combined.
+
+ Read publication ↗ (https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9)Citation details (/informatics/read/publications/frisson-waves-bc25f781.html)

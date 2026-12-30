@@ -11,6 +11,15 @@
       "status": "available"
     },
     {
+      "id": "006",
+      "slug": "frisson",
+      "title": "Frisson: Can electronic music influence oxytocin pathways?",
+      "subtitle": "Frisson means musical chills, sometimes felt as goosebumps.",
+      "researchAnalyses": 21,
+      "url": "/informatics/research/learning/frisson/",
+      "status": "available"
+    },
+    {
       "id": "001",
       "slug": "528-hz",
       "title": "528 Hz",

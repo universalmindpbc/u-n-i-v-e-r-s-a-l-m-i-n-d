@@ -48,8 +48,8 @@ We built a screen lighting comparison in Crimson Lab. It compares a standard whi
 
 2026-12-30 · Hypothesis
 
-We defined two questions. Does oxytocin change around reported chills? Separately, does activity of OXTR, the oxytocin receptor gene, change? We plan to start with the Immersion SIX Value score.
+We plan to compare the timing of a reported chill with the Immersion SIX Value score. Immersion uses heart rhythm to infer oxytocin and dopamine release.
 
-**Limit** The score uses heart rhythm. Agreement with another heart signal cannot establish oxytocin release or gene activity.
+**Limit** The score gives us a non-invasive clue about timing.
 
-**Next** Look for a repeatable pattern. A later test needs independent hormone measurements and separate evidence of OXTR activity.
+**Next** Check whether the pattern repeats. Later, compare independent oxytocin samples and measure OXTR gene expression.

@@ -112,7 +112,7 @@ resources = [
     resource('Informatics wiki', '/informatics/read/', 'Universal Informatics'),
     resource('Publication register', '/informatics/read/publications/index.html', 'Universal Informatics'),
     resource('Frisson* and oxytocin pathways in electronic music', '/informatics/research/learning/frisson/', 'Universal Informatics', description='* Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis.'),
-    resource('Frisson* · Physiology and neurochemistry', '/informatics/read/frisson/', 'Universal Informatics', description='* Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.'),
+    resource('Frisson* · Sound chapter 9', '/informatics/research/?collection=sound&chapter=9', 'Universal Informatics', description='* Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.'),
     resource('Crimson Research Journal', '/informatics/read/crimson/', 'Universal Informatics', description='Opening hypothesis and public research notes across four stages.'),
     resource('Crimson Research Journal JSON', '/informatics/exports/crimson/journal.json', 'Universal Informatics', 'JSON', description='Public stages and entries with stable identifiers.'),
     resource('Crimson Research Journal CSV', '/informatics/exports/crimson/journal.csv', 'Universal Informatics', 'CSV', description='One public entry per row.'),

@@ -1,0 +1,1300 @@
+{
+  "chapter": {
+    "number": 9,
+    "title": "Frisson*",
+    "footnote": "* Frisson means musical chills, sometimes felt as goosebumps.",
+    "trustScore": 1,
+    "overview": [
+      "* Frisson means musical chills, sometimes felt as goosebumps.",
+      "What changes in the seconds around a chill? Researchers have tracked goosebumps, pulse and breathing as people listen. Other studies compare oxytocin levels before and after music. Can we connect those readings to the moment a listener feels a chill?"
+    ],
+    "topics": [
+      {
+        "id": "frisson-electronic-music",
+        "title": "Electronic music",
+        "papers": [
+          {
+            "id": "frisson-drop",
+            "title": "Peak Experiences with Electronic Dance Music",
+            "authors": "Ragnhild Torvanger Solberg, Nicola Dibben",
+            "year": 2019,
+            "journal": "Music Perception",
+            "urls": [
+              "https://online.ucpress.edu/mp/article-abstract/36/4/371/62966/Peak-Experiences-with-Electronic-Dance"
+            ],
+            "doi": "10.1525/mp.2019.36.4.371",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Skin response and listener reports",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Skin conductance rose more during the drop than during other parts of the break routine. Listeners often described the drop as a peak.",
+            "limitation": "A response to the drop alone cannot tell us who felt a chill or whether oxytocin changed.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-drop"
+          }
+        ]
+      },
+      {
+        "id": "frisson-physiological-markers",
+        "title": "Physiological markers",
+        "papers": [
+          {
+            "id": "frisson-skin",
+            "title": "Physiological correlates and emotional specificity of human piloerection",
+            "authors": "Mathias Benedek, Christian Kaernbach",
+            "year": 2011,
+            "journal": "Biological Psychology",
+            "urls": [
+              "https://www.emotion.uni-kiel.de/en/kaernbach_publications_pdf/peer-reviewed-publications/2011_ben_kae_biolpsychol.pdf#page=5"
+            ],
+            "doi": "10.1016/j.biopsycho.2010.12.012",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Visible goosebumps and skin conductance",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "A fast signal from tiny changes in sweat rose one to three seconds after goosebumps appeared. A slower measure rose about eight seconds after onset.",
+            "limitation": "The clock started at visible goosebumps. A person may feel a chill at another time.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-skin"
+          },
+          {
+            "id": "frisson-heart",
+            "title": "Effects of Aesthetic Chills on a Cardiac Signature of Emotionality",
+            "authors": "Maria Sumpf, Sebastian Jentschke, Stefan Koelsch",
+            "year": 2015,
+            "journal": "PLOS ONE",
+            "urls": [
+              "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130117"
+            ],
+            "doi": "10.1371/journal.pone.0130117",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Heart rate and filmed goosebumps",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The group showed no clear heart rate rise for chills without visible goosebumps. With goosebumps, rises appeared at 3, 10 and 13 seconds after onset.",
+            "limitation": "Participants recalled the timing of felt chills afterwards. This study did not assess heart rate variability.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-heart"
+          },
+          {
+            "id": "frisson-waves",
+            "title": "Frisson Waves: Exploring Automatic Detection, Triggering and Sharing of Aesthetic Chills in Music Performances",
+            "authors": "Yan He, George Chernyshov, Jiawen Han, Dingding Zheng, Ragnar Thomsen, Danny Hynds, Muyu Liu, Yuehui Yang, Yulan Ju, Yun Suen Pai, Kouta Minamizawa, Kai Kunze, Jamie A. Ward",
+            "year": 2022,
+            "journal": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+            "urls": [
+              "https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9"
+            ],
+            "doi": "10.1145/3550324",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Wrist pulse, sweat response and button presses",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Frisson Waves used the pulse waveform and skin signals to classify a whole minute as containing a reported chill.",
+            "limitation": "A positive minute leaves the exact second open. Music and neck cooling were separate experimental conditions and were also combined.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-waves"
+          },
+          {
+            "id": "frisson-average",
+            "title": "The Rewarding Aspects of Music Listening Are Related to Degree of Emotional Arousal",
+            "authors": "Valorie N. Salimpoor, Mitchel Benovoy, Gregory Longo, Jeremy R. Cooperstock, Robert J. Zatorre",
+            "year": 2009,
+            "journal": "PLoS ONE",
+            "urls": [
+              "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007487"
+            ],
+            "doi": "10.1371/journal.pone.0007487",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Listening ratings and body signals",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Heart rate averaged 8.1 beats per minute higher in sections marked as chills than in neutral sections of the same pieces.",
+            "limitation": "An average cannot predict an individual heartbeat at the start of a chill.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-average"
+          },
+          {
+            "id": "frisson-eyes",
+            "title": "Music chills: The eye pupil as a mirror to music's soul",
+            "authors": "Laeng B, Eidet LM, Sulutvedt U, Panksepp J.",
+            "year": 2016,
+            "journal": "Conscious Cogn",
+            "urls": [
+              "https://pubmed.ncbi.nlm.nih.gov/27500655/"
+            ],
+            "doi": "10.1016/j.concog.2016.07.009",
+            "pmid": "27500655",
+            "collections": [
+              "sound"
+            ],
+            "design": "Pupil diameter and button presses",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Pupils widened around moments of musical chills. The researchers also compared listening without a button press.",
+            "limitation": "A change in pupil size has several possible causes. For a camera comparison, screen lighting needs to stay steady.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-eyes"
+          }
+        ],
+        "trustScore": 1
+      },
+      {
+        "id": "frisson-oxytocin",
+        "title": "Oxytocin",
+        "papers": [
+          {
+            "id": "frisson-slow",
+            "title": "Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music",
+            "authors": "Ooishi Y, Mukai H, Watanabe K, Kawato S, Kashino M.",
+            "year": 2017,
+            "journal": "PLoS One",
+            "urls": [
+              "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075"
+            ],
+            "doi": "10.1371/journal.pone.0189075",
+            "pmid": "29211795",
+            "collections": [
+              "sound"
+            ],
+            "design": "Saliva samples from men",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The researchers found higher oxytocin after slow music and lower cortisol after fast music.",
+            "limitation": "The samples cover a listening session. They do not locate a release at a particular chill or test electronic music.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "pmid-29211795"
+          },
+          {
+            "id": "frisson-moved",
+            "title": "Being moved by listening to unfamiliar sad music induces reward‐related hormonal changes in empathic listeners",
+            "authors": "Tuomas Eerola, Jonna K. Vuoskoski, Hannu Kautiainen, Henna‐Riikka Peltola, Vesa Putkinen, Katharina Schäfer",
+            "year": 2021,
+            "journal": "Annals of the New York Academy of Sciences",
+            "urls": [
+              "https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.14660"
+            ],
+            "doi": "10.1111/nyas.14660",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Blood samples, empathy and music ratings",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Women scoring high on empathy had lower blood oxytocin during unfamiliar sad music than during silence, despite reporting that the music moved them.",
+            "limitation": "Feeling moved and feeling a chill are different reports. The result belongs to this subgroup.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-moved"
+          },
+          {
+            "id": "frisson-review",
+            "title": "The role of oxytocin in music interventions: A systematic review",
+            "authors": "Paula Busse, Dennis Anheyer, Julia Stronski, Thomas Ostermann",
+            "year": 2026,
+            "journal": "Musicae Scientiae",
+            "urls": [
+              "https://journals.sagepub.com/doi/full/10.1177/10298649261419786"
+            ],
+            "doi": "10.1177/10298649261419786",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Systematic review of 17 studies",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Four studies found rises, three found falls, five found no clear change and five found mixed results.",
+            "limitation": "The studies covered different musical activities. Their findings leave the timing of individual chills unresolved.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-review"
+          },
+          {
+            "id": "frisson-measure",
+            "title": "Advances in human oxytocin measurement: challenges and proposed solutions",
+            "authors": "Benjamin A. Tabak, Gareth Leng, Angela Szeto, Karen J. Parker, Joseph G. Verbalis, Toni E. Ziegler, Mary R. Lee, Inga D. Neumann, Armando J. Mendez",
+            "year": 2022,
+            "journal": "Molecular Psychiatry",
+            "urls": [
+              "https://www.nature.com/articles/s41380-022-01719-z"
+            ],
+            "doi": "10.1038/s41380-022-01719-z",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Measurement review",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Collection time, sample type and laboratory method affect the interpretation of oxytocin measurements.",
+            "limitation": "A blood or saliva concentration alone cannot establish when the brain released oxytocin.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "hsi-b2ec2b67bc699b"
+          },
+          {
+            "id": "frisson-oxycom",
+            "title": "A dataset on the experimental study of online and offline communication with digital and biomarkers",
+            "authors": "Tsigeman E, Mararitsa L, Lopatina O, Avliyakulyeva A, Kindyakova E, Koltsova O.",
+            "year": 2026,
+            "journal": "Sci Data",
+            "urls": [
+              "https://pubmed.ncbi.nlm.nih.gov/42135355/"
+            ],
+            "doi": "10.1038/s41597-026-07382-1",
+            "pmid": "42135355",
+            "collections": [
+              "sound"
+            ],
+            "design": "Saliva samples and communication measures",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The dataset brings together oxytocin samples and reports around online and face-to-face conversations.",
+            "limitation": "This study involved conversation. Its samples cannot label another person’s musical chills.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-oxycom"
+          },
+          {
+            "id": "frisson-roots",
+            "title": "Explaining Strong Emotional Responses to Music: Sociality and Intimacy",
+            "authors": "Jeanette Bicknell",
+            "year": 2007,
+            "journal": "Journal of Consciousness Studies",
+            "urls": [
+              "https://jeanettebicknell.org/wp-content/uploads/2016/02/BicknellJCS-copy.pdf#page=12"
+            ],
+            "doi": null,
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Theoretical discussion",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Bicknell describes Panksepp’s proposal that oxytocin and the brain’s natural opioids may help regulate musical chills.",
+            "limitation": "The argument draws partly on animal research. A human oxytocin response at the instant of a chill remains a hypothesis.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-roots"
+          }
+        ],
+        "trustScore": 1
+      },
+      {
+        "id": "frisson-dopamine",
+        "title": "Dopamine",
+        "papers": [
+          {
+            "id": "frisson-dopamine",
+            "title": "Anatomically distinct dopamine release during anticipation and experience of peak emotion to music",
+            "authors": "Salimpoor VN, Benovoy M, Larcher K, Dagher A, Zatorre RJ.",
+            "year": 2011,
+            "journal": "Nat Neurosci",
+            "urls": [
+              "https://pubmed.ncbi.nlm.nih.gov/21217764/"
+            ],
+            "doi": "10.1038/nn.2726",
+            "pmid": "21217764",
+            "collections": [
+              "sound"
+            ],
+            "design": "Two types of brain imaging",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "One scan linked pleasurable music with dopamine release. The other showed different patterns of brain activity during anticipation and peak pleasure.",
+            "limitation": "The scans do not give a second-by-second record of hormone release.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "pmid-21217764"
+          },
+          {
+            "id": "frisson-intervention",
+            "title": "Dopamine modulates the reward experiences elicited by music",
+            "authors": "Laura Ferreri, Ernest Mas-Herrero, Robert J. Zatorre, Pablo Ripollés, Alba Gomez-Andres, Helena Alicart, Guillem Olivé, Josep Marco-Pallarés, Rosa M. Antonijoan, Marta Valle, Jordi Riba, Antoni Rodriguez-Fornells",
+            "year": 2019,
+            "journal": "Proceedings of the National Academy of Sciences",
+            "urls": [
+              "https://www.ub.edu/brainvitge/wp-content/uploads/2019/01/Ferreri_PNAS_2019-1.pdf"
+            ],
+            "doi": "10.1073/pnas.1811878116",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Dopamine signalling and reported pleasure",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Changing dopamine signalling in a controlled experiment changed the time listeners reported chills.",
+            "limitation": "The chill analysis involved 16 responders. It tested dopamine signalling and left oxytocin open.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-intervention"
+          }
+        ]
+      },
+      {
+        "id": "frisson-adrenaline",
+        "title": "Adrenaline",
+        "papers": [
+          {
+            "id": "frisson-adrenaline",
+            "title": "Effects of pre-exercise listening to slow and fast rhythm music on supramaximal cycle performance and selected metabolic variables",
+            "authors": "Yamamoto T, Ohkuwa T, Itoh H, Kitoh M, Terasawa J, Tsuda T, Kitagawa S, Sato Y.",
+            "year": 2003,
+            "journal": "Arch Physiol Biochem",
+            "urls": [
+              "https://pubmed.ncbi.nlm.nih.gov/14972741/"
+            ],
+            "doi": "10.1076/apab.111.3.211.23464",
+            "pmid": "14972741",
+            "collections": [
+              "sound"
+            ],
+            "design": "Blood adrenaline",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Blood adrenaline rose near the end of fast music in a small pre-exercise study.",
+            "limitation": "A faster pulse or sweat response alone cannot identify adrenaline. The researchers did not time musical chills.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-adrenaline"
+          }
+        ]
+      },
+      {
+        "id": "frisson-opioids",
+        "title": "Opioids",
+        "papers": [
+          {
+            "id": "frisson-opioids",
+            "title": "Pleasurable music activates cerebral µ-opioid receptors: a combined PET-fMRI study",
+            "authors": "Vesa Putkinen, Kerttu Seppälä, Harri Harju, Jussi Hirvonen, Henry K. Karlsson, Lauri Nummenmaa",
+            "year": 2025,
+            "journal": "European Journal of Nuclear Medicine and Molecular Imaging",
+            "urls": [
+              "https://link.springer.com/article/10.1007/s00259-025-07232-z"
+            ],
+            "doi": "10.1007/s00259-025-07232-z",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Brain scans and chill counts",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The number of pleasurable chills was related to an opioid receptor signal in a brain region involved in reward.",
+            "limitation": "This association does not time a chemical change at an individual chill.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-opioids"
+          }
+        ]
+      },
+      {
+        "id": "frisson-music-and-connection",
+        "title": "Music and connection",
+        "papers": [
+          {
+            "id": "frisson-principles",
+            "title": "Biological principles for music and mental health",
+            "authors": "Bowling DL.",
+            "year": 2023,
+            "journal": "Transl Psychiatry",
+            "urls": [
+              "https://www.nature.com/articles/s41398-023-02671-4"
+            ],
+            "doi": "10.1038/s41398-023-02671-4",
+            "pmid": "38049408",
+            "collections": [
+              "sound"
+            ],
+            "design": "Research review",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
+            "limitation": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "pmid-38049408"
+          },
+          {
+            "id": "frisson-chemistry",
+            "title": "The neurochemistry of music",
+            "authors": "Chanda ML, Levitin DJ.",
+            "year": 2013,
+            "journal": "Trends Cogn Sci",
+            "urls": [
+              "https://pubmed.ncbi.nlm.nih.gov/23541122/"
+            ],
+            "doi": "10.1016/j.tics.2013.02.007",
+            "pmid": "23541122",
+            "collections": [
+              "sound"
+            ],
+            "design": "Scientific review",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The review groups music research around reward, stress, immunity and social connection.",
+            "limitation": "It offers a framework for asking questions about the body. It gives no test for a single chill.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-chemistry"
+          },
+          {
+            "id": "frisson-meaning",
+            "title": "Musical Enjoyment and Reward: From Hedonic Pleasure to Eudaimonic Listening",
+            "authors": "Mark Reybrouck, Tuomas Eerola",
+            "year": 2022,
+            "journal": "Behavioral Sciences",
+            "urls": [
+              "https://www.mdpi.com/2076-328X/12/5/154"
+            ],
+            "doi": "10.3390/bs12050154",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Research review",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "The authors examine pleasure, meaning and the experience of being moved by music.",
+            "limitation": "The review describes different hormonal responses across studies. It gives no single marker of frisson.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-meaning"
+          },
+          {
+            "id": "frisson-tingles",
+            "title": "An fMRI investigation of the neural correlates underlying the autonomous sensory meridian response (ASMR)",
+            "authors": "Bryson C. Lochte, Sean A Guillory, Craig A. H. Richard, William M. Kelley",
+            "year": 2018,
+            "journal": "BioImpacts",
+            "urls": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209833/"
+            ],
+            "doi": "10.15171/bi.2018.32",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Brain imaging and reported tingles",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "People marked tingles while researchers recorded brain activity. The authors proposed a possible role for oxytocin.",
+            "limitation": "The study examined ASMR videos and did not sample oxytocin.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-tingles"
+          },
+          {
+            "id": "frisson-touch",
+            "title": "Robust coupling between the C‐tactile afferent and the hair follicle in humans",
+            "authors": "Warren Moore, Johan Nikesjö, Otmane Bouchatta, Adarsh D. Makdani, Pierre Hakizimana, Mikael Rousson, Basil Duvernoy, Sarah McIntyre, Laura J. Pehkonen, Anders Fridberger, Francis McGlone, Hakan Olausson, Saad S. Nagi, Andrew Marshall",
+            "year": 2025,
+            "journal": "The Journal of Physiology",
+            "urls": [
+              "https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/JP287706"
+            ],
+            "doi": "10.1113/JP287706",
+            "pmid": null,
+            "collections": [
+              "sound"
+            ],
+            "design": "Recordings from human touch nerves",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Touch-sensitive nerves responded to the movement of individual hairs.",
+            "limitation": "A mechanism for sensing touch cannot establish why a piece of music brings on goosebumps.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "frisson-touch"
+          }
+        ],
+        "trustScore": 1
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "frisson-drop",
+      "title": "Peak Experiences with Electronic Dance Music",
+      "authors": "Ragnhild Torvanger Solberg, Nicola Dibben",
+      "year": 2019,
+      "journal": "Music Perception",
+      "urls": [
+        "https://online.ucpress.edu/mp/article-abstract/36/4/371/62966/Peak-Experiences-with-Electronic-Dance"
+      ],
+      "doi": "10.1525/mp.2019.36.4.371",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Skin response and listener reports",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Skin conductance rose more during the drop than during other parts of the break routine. Listeners often described the drop as a peak.",
+      "limitation": "A response to the drop alone cannot tell us who felt a chill or whether oxytocin changed.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-skin",
+      "title": "Physiological correlates and emotional specificity of human piloerection",
+      "authors": "Mathias Benedek, Christian Kaernbach",
+      "year": 2011,
+      "journal": "Biological Psychology",
+      "urls": [
+        "https://www.emotion.uni-kiel.de/en/kaernbach_publications_pdf/peer-reviewed-publications/2011_ben_kae_biolpsychol.pdf#page=5"
+      ],
+      "doi": "10.1016/j.biopsycho.2010.12.012",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Visible goosebumps and skin conductance",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "A fast signal from tiny changes in sweat rose one to three seconds after goosebumps appeared. A slower measure rose about eight seconds after onset.",
+      "limitation": "The clock started at visible goosebumps. A person may feel a chill at another time.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-heart",
+      "title": "Effects of Aesthetic Chills on a Cardiac Signature of Emotionality",
+      "authors": "Maria Sumpf, Sebastian Jentschke, Stefan Koelsch",
+      "year": 2015,
+      "journal": "PLOS ONE",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130117"
+      ],
+      "doi": "10.1371/journal.pone.0130117",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Heart rate and filmed goosebumps",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The group showed no clear heart rate rise for chills without visible goosebumps. With goosebumps, rises appeared at 3, 10 and 13 seconds after onset.",
+      "limitation": "Participants recalled the timing of felt chills afterwards. This study did not assess heart rate variability.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-waves",
+      "title": "Frisson Waves: Exploring Automatic Detection, Triggering and Sharing of Aesthetic Chills in Music Performances",
+      "authors": "Yan He, George Chernyshov, Jiawen Han, Dingding Zheng, Ragnar Thomsen, Danny Hynds, Muyu Liu, Yuehui Yang, Yulan Ju, Yun Suen Pai, Kouta Minamizawa, Kai Kunze, Jamie A. Ward",
+      "year": 2022,
+      "journal": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+      "urls": [
+        "https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9"
+      ],
+      "doi": "10.1145/3550324",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Wrist pulse, sweat response and button presses",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Frisson Waves used the pulse waveform and skin signals to classify a whole minute as containing a reported chill.",
+      "limitation": "A positive minute leaves the exact second open. Music and neck cooling were separate experimental conditions and were also combined.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-average",
+      "title": "The Rewarding Aspects of Music Listening Are Related to Degree of Emotional Arousal",
+      "authors": "Valorie N. Salimpoor, Mitchel Benovoy, Gregory Longo, Jeremy R. Cooperstock, Robert J. Zatorre",
+      "year": 2009,
+      "journal": "PLoS ONE",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007487"
+      ],
+      "doi": "10.1371/journal.pone.0007487",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Listening ratings and body signals",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Heart rate averaged 8.1 beats per minute higher in sections marked as chills than in neutral sections of the same pieces.",
+      "limitation": "An average cannot predict an individual heartbeat at the start of a chill.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-eyes",
+      "title": "Music chills: The eye pupil as a mirror to music's soul",
+      "authors": "Laeng B, Eidet LM, Sulutvedt U, Panksepp J.",
+      "year": 2016,
+      "journal": "Conscious Cogn",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27500655/"
+      ],
+      "doi": "10.1016/j.concog.2016.07.009",
+      "pmid": "27500655",
+      "collections": [
+        "sound"
+      ],
+      "design": "Pupil diameter and button presses",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Pupils widened around moments of musical chills. The researchers also compared listening without a button press.",
+      "limitation": "A change in pupil size has several possible causes. For a camera comparison, screen lighting needs to stay steady.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "pmid-29211795",
+      "title": "Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music",
+      "authors": "Ooishi Y, Mukai H, Watanabe K, Kawato S, Kashino M.",
+      "year": 2017,
+      "journal": "PLoS One",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075"
+      ],
+      "doi": "10.1371/journal.pone.0189075",
+      "pmid": "29211795",
+      "collections": [
+        "sound"
+      ],
+      "design": "Saliva samples from men",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The researchers found higher oxytocin after slow music and lower cortisol after fast music.",
+      "limitation": "The samples cover a listening session. They do not locate a release at a particular chill or test electronic music.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-moved",
+      "title": "Being moved by listening to unfamiliar sad music induces reward‐related hormonal changes in empathic listeners",
+      "authors": "Tuomas Eerola, Jonna K. Vuoskoski, Hannu Kautiainen, Henna‐Riikka Peltola, Vesa Putkinen, Katharina Schäfer",
+      "year": 2021,
+      "journal": "Annals of the New York Academy of Sciences",
+      "urls": [
+        "https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.14660"
+      ],
+      "doi": "10.1111/nyas.14660",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Blood samples, empathy and music ratings",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Women scoring high on empathy had lower blood oxytocin during unfamiliar sad music than during silence, despite reporting that the music moved them.",
+      "limitation": "Feeling moved and feeling a chill are different reports. The result belongs to this subgroup.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-review",
+      "title": "The role of oxytocin in music interventions: A systematic review",
+      "authors": "Paula Busse, Dennis Anheyer, Julia Stronski, Thomas Ostermann",
+      "year": 2026,
+      "journal": "Musicae Scientiae",
+      "urls": [
+        "https://journals.sagepub.com/doi/full/10.1177/10298649261419786"
+      ],
+      "doi": "10.1177/10298649261419786",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Systematic review of 17 studies",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Four studies found rises, three found falls, five found no clear change and five found mixed results.",
+      "limitation": "The studies covered different musical activities. Their findings leave the timing of individual chills unresolved.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "hsi-b2ec2b67bc699b",
+      "title": "Advances in human oxytocin measurement: challenges and proposed solutions",
+      "authors": "Benjamin A. Tabak, Gareth Leng, Angela Szeto, Karen J. Parker, Joseph G. Verbalis, Toni E. Ziegler, Mary R. Lee, Inga D. Neumann, Armando J. Mendez",
+      "year": 2022,
+      "journal": "Molecular Psychiatry",
+      "urls": [
+        "https://www.nature.com/articles/s41380-022-01719-z"
+      ],
+      "doi": "10.1038/s41380-022-01719-z",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Measurement review",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Collection time, sample type and laboratory method affect the interpretation of oxytocin measurements.",
+      "limitation": "A blood or saliva concentration alone cannot establish when the brain released oxytocin.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-oxycom",
+      "title": "A dataset on the experimental study of online and offline communication with digital and biomarkers",
+      "authors": "Tsigeman E, Mararitsa L, Lopatina O, Avliyakulyeva A, Kindyakova E, Koltsova O.",
+      "year": 2026,
+      "journal": "Sci Data",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42135355/"
+      ],
+      "doi": "10.1038/s41597-026-07382-1",
+      "pmid": "42135355",
+      "collections": [
+        "sound"
+      ],
+      "design": "Saliva samples and communication measures",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The dataset brings together oxytocin samples and reports around online and face-to-face conversations.",
+      "limitation": "This study involved conversation. Its samples cannot label another person’s musical chills.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-roots",
+      "title": "Explaining Strong Emotional Responses to Music: Sociality and Intimacy",
+      "authors": "Jeanette Bicknell",
+      "year": 2007,
+      "journal": "Journal of Consciousness Studies",
+      "urls": [
+        "https://jeanettebicknell.org/wp-content/uploads/2016/02/BicknellJCS-copy.pdf#page=12"
+      ],
+      "doi": null,
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Theoretical discussion",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Bicknell describes Panksepp’s proposal that oxytocin and the brain’s natural opioids may help regulate musical chills.",
+      "limitation": "The argument draws partly on animal research. A human oxytocin response at the instant of a chill remains a hypothesis.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "pmid-21217764",
+      "title": "Anatomically distinct dopamine release during anticipation and experience of peak emotion to music",
+      "authors": "Salimpoor VN, Benovoy M, Larcher K, Dagher A, Zatorre RJ.",
+      "year": 2011,
+      "journal": "Nat Neurosci",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/21217764/"
+      ],
+      "doi": "10.1038/nn.2726",
+      "pmid": "21217764",
+      "collections": [
+        "sound"
+      ],
+      "design": "Two types of brain imaging",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "One scan linked pleasurable music with dopamine release. The other showed different patterns of brain activity during anticipation and peak pleasure.",
+      "limitation": "The scans do not give a second-by-second record of hormone release.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-intervention",
+      "title": "Dopamine modulates the reward experiences elicited by music",
+      "authors": "Laura Ferreri, Ernest Mas-Herrero, Robert J. Zatorre, Pablo Ripollés, Alba Gomez-Andres, Helena Alicart, Guillem Olivé, Josep Marco-Pallarés, Rosa M. Antonijoan, Marta Valle, Jordi Riba, Antoni Rodriguez-Fornells",
+      "year": 2019,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "urls": [
+        "https://www.ub.edu/brainvitge/wp-content/uploads/2019/01/Ferreri_PNAS_2019-1.pdf"
+      ],
+      "doi": "10.1073/pnas.1811878116",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Dopamine signalling and reported pleasure",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Changing dopamine signalling in a controlled experiment changed the time listeners reported chills.",
+      "limitation": "The chill analysis involved 16 responders. It tested dopamine signalling and left oxytocin open.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-adrenaline",
+      "title": "Effects of pre-exercise listening to slow and fast rhythm music on supramaximal cycle performance and selected metabolic variables",
+      "authors": "Yamamoto T, Ohkuwa T, Itoh H, Kitoh M, Terasawa J, Tsuda T, Kitagawa S, Sato Y.",
+      "year": 2003,
+      "journal": "Arch Physiol Biochem",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/14972741/"
+      ],
+      "doi": "10.1076/apab.111.3.211.23464",
+      "pmid": "14972741",
+      "collections": [
+        "sound"
+      ],
+      "design": "Blood adrenaline",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Blood adrenaline rose near the end of fast music in a small pre-exercise study.",
+      "limitation": "A faster pulse or sweat response alone cannot identify adrenaline. The researchers did not time musical chills.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-opioids",
+      "title": "Pleasurable music activates cerebral µ-opioid receptors: a combined PET-fMRI study",
+      "authors": "Vesa Putkinen, Kerttu Seppälä, Harri Harju, Jussi Hirvonen, Henry K. Karlsson, Lauri Nummenmaa",
+      "year": 2025,
+      "journal": "European Journal of Nuclear Medicine and Molecular Imaging",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s00259-025-07232-z"
+      ],
+      "doi": "10.1007/s00259-025-07232-z",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Brain scans and chill counts",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The number of pleasurable chills was related to an opioid receptor signal in a brain region involved in reward.",
+      "limitation": "This association does not time a chemical change at an individual chill.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "pmid-38049408",
+      "title": "Biological principles for music and mental health",
+      "authors": "Bowling DL.",
+      "year": 2023,
+      "journal": "Transl Psychiatry",
+      "urls": [
+        "https://www.nature.com/articles/s41398-023-02671-4"
+      ],
+      "doi": "10.1038/s41398-023-02671-4",
+      "pmid": "38049408",
+      "collections": [
+        "sound"
+      ],
+      "design": "Research review",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
+      "limitation": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-chemistry",
+      "title": "The neurochemistry of music",
+      "authors": "Chanda ML, Levitin DJ.",
+      "year": 2013,
+      "journal": "Trends Cogn Sci",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/23541122/"
+      ],
+      "doi": "10.1016/j.tics.2013.02.007",
+      "pmid": "23541122",
+      "collections": [
+        "sound"
+      ],
+      "design": "Scientific review",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The review groups music research around reward, stress, immunity and social connection.",
+      "limitation": "It offers a framework for asking questions about the body. It gives no test for a single chill.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-meaning",
+      "title": "Musical Enjoyment and Reward: From Hedonic Pleasure to Eudaimonic Listening",
+      "authors": "Mark Reybrouck, Tuomas Eerola",
+      "year": 2022,
+      "journal": "Behavioral Sciences",
+      "urls": [
+        "https://www.mdpi.com/2076-328X/12/5/154"
+      ],
+      "doi": "10.3390/bs12050154",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Research review",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "The authors examine pleasure, meaning and the experience of being moved by music.",
+      "limitation": "The review describes different hormonal responses across studies. It gives no single marker of frisson.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-tingles",
+      "title": "An fMRI investigation of the neural correlates underlying the autonomous sensory meridian response (ASMR)",
+      "authors": "Bryson C. Lochte, Sean A Guillory, Craig A. H. Richard, William M. Kelley",
+      "year": 2018,
+      "journal": "BioImpacts",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209833/"
+      ],
+      "doi": "10.15171/bi.2018.32",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Brain imaging and reported tingles",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "People marked tingles while researchers recorded brain activity. The authors proposed a possible role for oxytocin.",
+      "limitation": "The study examined ASMR videos and did not sample oxytocin.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
+      "id": "frisson-touch",
+      "title": "Robust coupling between the C‐tactile afferent and the hair follicle in humans",
+      "authors": "Warren Moore, Johan Nikesjö, Otmane Bouchatta, Adarsh D. Makdani, Pierre Hakizimana, Mikael Rousson, Basil Duvernoy, Sarah McIntyre, Laura J. Pehkonen, Anders Fridberger, Francis McGlone, Hakan Olausson, Saad S. Nagi, Andrew Marshall",
+      "year": 2025,
+      "journal": "The Journal of Physiology",
+      "urls": [
+        "https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/JP287706"
+      ],
+      "doi": "10.1113/JP287706",
+      "pmid": null,
+      "collections": [
+        "sound"
+      ],
+      "design": "Recordings from human touch nerves",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Touch-sensitive nerves responded to the movement of individual hairs.",
+      "limitation": "A mechanism for sensing touch cannot establish why a piece of music brings on goosebumps.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    }
+  ]
+}

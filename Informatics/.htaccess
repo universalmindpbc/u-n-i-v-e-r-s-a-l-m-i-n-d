@@ -8,6 +8,8 @@
 
 # Chapter URLs retain the interactive portal; embedded applications keep their own documents.
 RewriteEngine On
+# Old bookmarks open the native Sound chapter.
+RewriteRule ^read/frisson/?(?:index\.html)?$ /informatics/research/?collection=sound&chapter=9 [R=302,L,NE]
 # Stable, public versions of the same reviewed journal.
 RewriteRule ^read/crimson/(?:index\.html)?$ crimson-public.php?format=html [L]
 RewriteRule ^exports/crimson/journal\.(json|csv|md)$ crimson-public.php?format=$1 [L]

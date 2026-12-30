@@ -11,6 +11,7 @@ SITE = ROOT/'Informatics'
 BASE = 'https://universalmind.tv'
 LEARN = '/informatics/research/learning/frisson/'
 READ = '/informatics/read/frisson/'
+CHAPTER = '/informatics/research/?collection=sound&chapter=9'
 PUBLIC = '/informatics/read/crimson/'
 LAB = '/informatics/lab/#research-log'
 NOTE = 'Frisson means musical chills, sometimes felt as goosebumps.'
@@ -31,9 +32,9 @@ LAUNCH = [
      'The camera can adjust its own exposure and colour balance. An estimate from a colour camera is different from a spectrum measured by an instrument.',
      'Check whether the pattern repeats under steady lighting after allowing for head movement and pulse.'),
     ('oxytocin','Hypothesis','Is there an oxytocin link?',
-     'We defined two questions. Does oxytocin change around reported chills? Separately, does activity of OXTR, the oxytocin receptor gene, change? We plan to start with the Immersion SIX Value score.',
-     'The score uses heart rhythm. Agreement with another heart signal cannot establish oxytocin release or gene activity.',
-     'Look for a repeatable pattern. A later test needs independent hormone measurements and separate evidence of OXTR activity.'),
+     'We plan to compare the timing of a reported chill with the Immersion SIX Value score. Immersion uses heart rhythm to infer oxytocin and dopamine release.',
+     'The score gives us a non-invasive clue about timing.',
+     'Check whether the pattern repeats. Later, compare independent oxytocin samples and measure OXTR gene expression.'),
 ]
 
 def write(path, text):
@@ -64,7 +65,7 @@ def save_exports(topic, payload, rows, md):
         write(SITE/url.removeprefix('/informatics/'),body)
 
 def reading_page(topic, title, description, path, body):
-    items=[(LEARN,'Learning'),(READ,'Research collection'),(PUBLIC,'Research journal'),(LAB,'Crimson Lab')]
+    items=[(LEARN,'Learning'),(CHAPTER,'Frisson research'),(PUBLIC,'Research journal'),(LAB,'Crimson Lab')]
     nav=''.join(link(u,l) for u,l in items if u!=path)
     alternates=''.join(f'<link rel="alternate" type="{mime}" href="{u}">' for u,mime in zip(exports(topic).values(),('application/json','text/csv','text/markdown')))
     return f'''<!doctype html>
@@ -77,29 +78,45 @@ def reading_page(topic, title, description, path, body):
 <footer>{link('/informatics/read/','AI wiki')}{link('/informatics/read/experiments/index.html','Bioinformatics experiments')}{link('/informatics/research/','Research Centre')}</footer></body></html>
 '''
 
+def research_chapter():
+    """One source list feeds the reader, filters, downloads and Learning cards."""
+    records,topics=[],[]
+    for group in dict.fromkeys(r['group'] for r in SOURCES):
+        papers=[]
+        for source in (r for r in SOURCES if r['group']==group):
+            record=dict(id=source['recordId'],title=source['publication'],authors=source['authors'],
+                        year=source['year'],journal=source['journal'],urls=[source['url']],
+                        doi=source['doi'],pmid=source['pmid'],collections=['sound'],
+                        design=source['method'],aliases=[],categories=['Frisson'],targets=[],
+                        summary=source['finding'],limitation=source['limit'],citationCount=None,
+                        quotes=[],sourcePages=[],paperTrustAssessment={'score':1})
+            records.append(record)
+            papers.append({**record,'id':'frisson-'+source['id'],'recordId':record['id']})
+        topic=dict(id='frisson-'+group.lower().replace(' ','-'),title=group,papers=papers)
+        if len(papers)>=3:
+            topic['trustScore']=1
+        topics.append(topic)
+    chapter=dict(number=9,title='Frisson*',footnote='* '+NOTE,trustScore=1,
+                 overview=['* '+NOTE,'What changes in the seconds around a chill? Researchers have tracked goosebumps, pulse and breathing as people listen. Other studies compare oxytocin levels before and after music. Can we connect those readings to the moment a listener feels a chill?'],
+                 topics=topics)
+    write(SITE/'library-data/frisson-expansion.json',
+          json.dumps(dict(chapter=chapter,records=records),ensure_ascii=False,indent=2)+'\n')
+
+
 def sources():
-    groups=list(dict.fromkeys(x['group'] for x in SOURCES))
-    title='Frisson · Physiology and neurochemistry'
-    desc='Explore musical chills, goosebumps, dopamine, oxytocin and the timing of a body response.'
-    nav=''.join(link('#group-'+str(i),g) for i,g in enumerate(groups,1))
-    body=f'''<section class="lead"><div><p class="kicker">Universal Research · Sound</p><h1>Frisson<sup>*</sup></h1>
-<p class="deck">Physiology and neurochemistry</p><p class="note">* {NOTE}</p></div>
-<div><p class="intro">What happens in the seconds around a chill?</p>
-<p>One listener feels a shiver. Another sees goosebumps. A hormone sample may come minutes later. These {len(SOURCES)} sources show what each method can tell us.</p>{buttons('frisson')}</div></section>
-<nav class="topics" aria-label="Research topics">{nav}</nav>'''
-    md=[f'# {title}',NOTE,desc,BASE+READ]
-    for i,g in enumerate(groups,1):
-        body+=f'<section class="topic" id="group-{i}"><h2><small>{i:02d}</small>{h(g)}</h2><div>'
-        md.append('## '+g)
-        for r in (r for r in SOURCES if r['group']==g):
-            body+=f'''<article id="{r['id']}"><p class="meta">{h(r['source'])}</p><h3>{h(r['title'])}</h3>
-<p class="timing">{h(r['method'])} · {h(r['timing'])}</p><p>{h(r['finding'])}</p>
-<p class="limit"><strong>Limit</strong> {h(r['limit'])}</p><a class="source" href="{h(r['url'])}" target="_blank" rel="noopener noreferrer">Read source <span aria-hidden="true">↗</span></a></article>'''
+    title='Frisson · Sound chapter 9'
+    md=[f'# {title}',NOTE,BASE+CHAPTER]
+    for group in dict.fromkeys(r['group'] for r in SOURCES):
+        md.append('## '+group)
+        for r in (r for r in SOURCES if r['group']==group):
             md.extend(['### '+r['title'],f"[{r['source']}]({r['url']})",r['method']+' · '+r['timing'],r['finding'],'**Limit** '+r['limit']])
-        body+='</div></section>'
-    body+=f'<section class="end"><p class="kicker">A Universal Mind hypothesis</p><h2>{QUESTION}</h2>{link(LEARN,"Explore the animated hypothesis")}{link(PUBLIC+"#hypothesis","Follow the investigation")}</section>'
-    write(SITE/'read/frisson/index.html',reading_page('frisson',title,desc,READ,body))
-    save_exports('frisson',dict(title=title,definition=NOTE,html=BASE+READ,sources=SOURCES),
+    # Preserve old bookmarks while keeping the studies in the existing chapter reader.
+    write(SITE/'read/frisson/index.html',f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Frisson · Sound chapter 9</title>
+<meta name="robots" content="index,follow"><link rel="canonical" href="{h(BASE+CHAPTER)}">
+<meta http-equiv="refresh" content="0;url={h(CHAPTER)}"></head>
+<body><a href="{h(CHAPTER)}">Frisson* · Sound chapter 9</a><p>* {NOTE}</p></body></html>''')
+    save_exports('frisson',dict(title=title,definition=NOTE,html=BASE+CHAPTER,sources=SOURCES),
                  [dict(**s,definition=NOTE) for s in SOURCES],'\n\n'.join(md)+'\n')
 
 def seed_journal():
@@ -113,7 +130,7 @@ def seed_journal():
     body=f'''<section class="lead" id="hypothesis"><div><p class="kicker">Crimson Lab · Research &amp; development</p><h1>Crimson<br>Research Journal</h1>
 <p class="note">* {NOTE}</p></div><div><p class="kicker">Our opening hypothesis</p>
 <p class="intro">{QUESTION}</p><p>We hypothesise that frisson<sup>*</sup> during electronic music may coincide with changes in oxytocin. We want to test whether a pattern in light reflected from the face can help us investigate that link.</p>
-<p>{link(LEARN,'Explore the animated hypothesis')} · {link(READ,'Read the evidence')}</p></div></section>
+<p>{link(LEARN,'Explore the animated hypothesis')} · {link(CHAPTER,'Read the Frisson chapter')}</p></div></section>
 <section class="export"><div><strong>Public entries</strong><br><span>Updated <time id="updated">{doc["updated"]}</time> · All four stages</span></div>{buttons('crimson')}</section>
 <nav class="topics" aria-label="Research stages">{nav}</nav>'''
     for r in entries:
@@ -131,7 +148,7 @@ def triangle():
     # Same node positions, paths and animation clock as the Music module.
     from build_music_learning import graph
     svg=graph('frisson-network').replace('0 0 900 730','0 0 900 780')
-    svg=re.sub(r'<title .*?</desc>', '''<title id="frisson-network-title">Frisson and the oxytocin hypothesis</title><desc id="frisson-network-desc">At the centre is a reported musical chill. The top represents biometrics, the lower right represents light reflected from the face and the lower left represents an indirect oxytocin comparison using the Immersion SIX Value score.</desc>''',svg,flags=re.S)
+    svg=re.sub(r'<title .*?</desc>', '''<title id="frisson-network-title">Frisson and the oxytocin hypothesis</title><desc id="frisson-network-desc">At the centre is a reported musical chill. The top represents biometrics, the lower right represents light reflected from the face and the lower left represents oxytocin inference using the Immersion SIX Value score.</desc>''',svg,flags=re.S)
     return svg.split('<g text-anchor="middle">')[0]+'''<g text-anchor="middle">
 <text class="music-tag tag-lyrics" x="450" y="35">Physiological markers</text>
 <text class="music-descriptor" x="450" y="74">(Biometrics)</text>
@@ -149,46 +166,69 @@ def learning():
     head=re.sub(r'<meta name="description"[^>]*>',f'<meta name="description" content="{QUESTION} Explore Universal Mind’s hypothesis.">',head)
     head=re.sub(r'<link rel="canonical"[^>]*>',f'<link rel="canonical" href="{BASE+LEARN}"><meta name="robots" content="index,follow">',head)
     head=re.sub(r'<link [^>]+/recommendations.css[^>]+>|<script [^>]+/recommendations.js[^>]+></script>','',head)
-    head=head.replace('music.js?v=20261207-music-4','music.js?v=20261230-network').replace('</head>','<link rel="stylesheet" href="/informatics/research/learning/frisson/frisson.css?v=1230b"></head>')
+    head=head.replace('music.js?v=20261207-music-4','music.js?v=frisson-1230d').replace('</head>','<link rel="stylesheet" href="/informatics/research/learning/frisson/frisson.css?v=frisson-1230d"></head>')
     pause=re.search(r'<button class="network-motion".*?</button>',src).group()
+    from build_music_learning import ARROW, CHEVRON, study_card, category_tabs
+    diagram=src[src.index('<div class="biology-map">'):src.index('<div class="biology-reader">')]
+    immersion='https://www.getimmersion.com/the-science-of-value-measurement#:~:text=infer%20the%20release%20of%20oxytocin%20and%20dopamine'
+    stages=[
+        ('Frisson','When do you feel the chill?',
+         '<p>The bass drops out. As the beat returns, a shiver runs down your arms. Tap when you feel it. That marks the moment we want to study.</p><p>Now imagine hearing the same drop again without the chill. What changes between those two moments?</p>','drop'),
+        ('Physiological markers','What changes in your body?',
+         '<p>We compare individual heartbeats, breathing and tiny changes in sweat in the seconds around your tap.</p><p>You can feel a chill while your heart rate stays steady. A minute-long average can also hide a brief change.</p>','heart'),
+        ('Spectral fingerprint','Does your skin reflect light differently?',
+         '<p>We look for a pattern in the colours of light reflected from your cheek. If the same pattern returns with each chill, we call it a candidate spectral fingerprint.</p><p>We also check whether a change in lighting, movement or your pulse explains it.</p>',None),
+        ('Oxytocin','Where does oxytocin fit?',
+         f'<p><strong>Inference.</strong> We compare the timing of your chill with your <a href="{immersion}" target="_blank" rel="noopener noreferrer">Immersion SIX Value score</a>. Immersion uses subtle changes in heart rhythm to infer the release of oxytocin and dopamine. This gives us a non-invasive clue about timing.</p>'
+         '<p><strong>Hormone.</strong> Additionally, do independent samples show a difference in oxytocin between listening periods with and without a chill?</p>'
+         '<p><strong>Gene.</strong> We plan to measure OXTR gene expression.</p>','slow'),
+    ]
+    controls=panels=''
+    for i,(label,title,copy,study) in enumerate(stages):
+        controls+=f'<button type="button" data-biology="{i}" aria-pressed="{str(i==0).lower()}">{label}</button>'
+        evidence=f'<a class="text-link" href="#study-{study}">See the study {ARROW}</a>' if study else ''
+        hidden=' hidden' if i else ''
+        panels+=f'<article data-biology-panel="{i}"{hidden}><h3>{title}</h3>{copy}{evidence}</article>'
+    groups=[(g.lower().replace(' ','-'),g,{r['id'] for r in SOURCES if r['group']==g})
+            for g in dict.fromkeys(r['group'] for r in SOURCES)]
+    refs={r['id']:r for r in SOURCES}
+    music=json.loads((SITE/'library-data/learning/music.json').read_text())
+    shared={s['id']:s for s in music['studies']}
+    matches={'dopamine':'salimpoor2011','intervention':'ferreri2019','slow':'ooishi2017'}
+    cards=[]
+    for r in SOURCES:
+        key=r['id']
+        study=dict(id=key,short=r['source'],journal=r['journal'],headline=r['title'],
+                   title=r['publication'],reference=key,design=r['method'],result=r['finding'],
+                   sample=r['group'],limitation=r['limit'],maskedRoles=r['method'],
+                   detailLabel='Method',metrics=[dict(label='Timing',headline=r['timing'],
+                   caption=r['limit'],sourceLocation=r['source'])])
+        if key in matches:
+            original=shared[matches[key]]
+            for field in ['sample','duration','metrics','maskedRoles']:
+                if field in original:
+                    study[field]=original[field]
+            study['detailLabel']='Design & masking'
+        if key=='review':
+            study['metrics']=[dict(label='Oxytocin',headline='17 studies',unit='studies',
+                caption='How did oxytocin change with music?',sourceLocation=r['source'],
+                values=[dict(label=name,value=n) for name,n in [('Increase',4),('Decrease',3),('No clear change',5),('Mixed results',5)]])]
+        cards.append(study_card(study,refs,groups))
     body=f'''<main id="main" class="music-module fr">
-<section class="fr-hero" id="hypothesis"><div>
-<p class="eyebrow">A Universal Mind hypothesis</p>
-<h1>Frisson<sup>*</sup></h1>
-<p class="fr-note">* {NOTE}</p>
-<h2>Can electronic music influence oxytocin pathways?</h2>
-<p>The bass falls away. Tension builds. As the beat returns, you feel a shiver. We want to know whether oxytocin changes around that moment, and whether light reflected from your face can help us recognise it.</p>
-<a class="fr-arrow" href="#four-stages">Explore the four stages ↓</a></div>
-<figure class="network-figure" data-network-playing="false">{triangle()}
-<figcaption><span>The lines show the links we want to test.</span>{pause}</figcaption></figure></section>
-<section class="fr-block" id="four-stages"><div><p class="eyebrow">Inside Crimson Lab</p>
-<h2>One moment.<br> Four questions.</h2><p>Imagine hearing the same passage twice. You feel a chill the first time. The second time, the drop arrives without one. Comparing those moments helps us separate your response from the sound itself.</p></div>
-<div class="fr-steps">
-<details open><summary><b>01</b>When do you feel it?</summary><div>
-<p>Tap when the wave of frisson begins. Your tap marks the report. The sensation may start a little earlier.</p>
-<p>In an <a href="{READ}#drop">electronic dance music study</a>, the skin responded more strongly during the drop. We still need the listener to tell us whether that moment felt like a chill.</p></div></details>
-<details><summary><b>02</b>What changes in your body?</summary><div>
-<p>Line up individual heartbeats, breathing and tiny changes in sweat with the tap. Compare the seconds before and after it. A chill can happen without a spike in heart rate.</p>
-<p>Heart rate variability describes how the gaps between several beats vary. A minute-long average can hide the timing we want. <a href="{READ}#heart">Explore the timing studies</a></p></div></details>
-<details><summary><b>03</b>Does your face reflect light differently?</summary><div>
-<p>We call a repeatable pattern across colours a spectral fingerprint. Crimson estimates a range of colours from a standard camera. A specialised camera can measure the light directly. We plan to compare the two.</p>
-<p>We first need to rule out changes in lighting, head position and pulse. A pattern alone cannot identify a hormone. <a href="/informatics/read/hyperspectral/index.html">Explore the optical research</a></p></div></details>
-<details><summary><b>04</b>Where does oxytocin fit?</summary><div>
-<p>We start by comparing the timing with the <a href="https://apps.apple.com/us/app/six-emotional-fitness-tracker/id6449885349" target="_blank" rel="noopener">Immersion SIX Value score</a>. It draws on heart rhythm, so two matching traces may reflect the same heartbeat. The score gives us an indirect clue.</p>
-<p><strong>Hormone.</strong> Do independent samples show a difference in oxytocin between listening periods with and without a chill?</p>
-<p><strong>Receptor gene.</strong> OXTR contains the instructions for the receptor that responds to oxytocin. Finding out whether cells copy those instructions into RNA takes a separate test. <a href="{READ}#measure">What hormone samples can tell us</a></p></div></details>
-</div></section>
-<section class="fr-block"><div><p class="eyebrow">The evidence so far</p><h2>Two different clocks.</h2></div>
-<div><p><strong>Seconds.</strong> Researchers can time visible goosebumps and changes in skin response. A <a href="{READ}#skin">fast skin response</a> rose one to three seconds after goosebumps appeared in one study.</p>
-<p><strong>Minutes.</strong> A <a href="{READ}#slow">piano listening study</a> found higher oxytocin in saliva after 20 minutes of slow music. Samples taken that far apart leave the moment of a chill unresolved.</p>
-<p><strong>Our test.</strong> If the face and body signals repeat with every drop, even when there is no chill, they tell us more about the music than the chill. If they track the chill, the oxytocin link still needs independent evidence.</p>
-</div></section>
-<nav class="fr-cards" aria-label="Continue exploring"><a href="{READ}"><small>Universal Research</small>Explore the evidence ↗</a><a href="{PUBLIC}#hypothesis"><small>Crimson Research Journal</small>Follow the hypothesis ↗</a></nav>
-</main></body></html>'''
+<section class="hero music-hero"><p class="eyebrow">Universal Learning</p><h1>Frisson: Can electronic music influence oxytocin pathways?</h1><p class="hero-intro"><small>* {NOTE}</small></p></section>
+<nav class="section-nav" aria-label="Module sections"><a href="#brain-body">Brain &amp; body</a><a href="#hypothesis">Our hypothesis</a><a href="#publications">The research</a></nav>
+<section id="brain-body" class="section biology-section"><div class="section-intro"><h2>What happens when the beat returns?</h2><p>Follow a chill from the moment you feel it to the oxytocin question we want to test.</p></div><div class="biology-layout">{diagram}<div class="biology-reader"><div class="biology-buttons" role="group" aria-label="Explore the four stages">{controls}</div><div class="biology-panels">{panels}</div></div></div></section>
+<section id="hypothesis" class="section hypothesis-section"><div class="section-intro"><h2>A Universal Mind hypothesis</h2><p>We think a chill during electronic music may coincide with oxytocin release. Can we recognise that moment in your body signals and the light reflected from your face?</p><p>Crimson Lab compares the same passage with and without a reported chill. We want to see which changes follow the chill and which follow the beat.</p></div>
+<figure class="network-figure" data-network-playing="false">{triangle()}<figcaption><span>These are the links we want to test.</span>{pause}</figcaption></figure>
+<details class="study-detail hypothesis-detail"><summary>Crimson Lab’s opening hypothesis {CHEVRON}</summary><div class="detail-content"><p>{QUESTION}</p><p>{link(PUBLIC+'#hypothesis','Read the original journal entry')}</p></div></details></section>
+<section id="publications" class="section publication-section"><div class="section-intro"><h2>What does the research say?</h2><p>Researchers have linked dopamine release to musical pleasure. Oxytocin studies often compare samples taken minutes apart. We still want to know what happens at the moment of a chill.</p></div>
+<div class="outcome-tabs" role="group" aria-label="Research category">{category_tabs(groups)}</div><p id="music-research-count" data-unit="source" role="status" aria-live="polite">All research · {len(cards)} sources</p>
+<div class="study-grid" id="music-studies">{''.join(cards)}</div>
+<details class="study-detail"><summary>Download the research {CHEVRON}</summary><div class="detail-content">{buttons('frisson')}</div></details></section></main></body></html>'''
     write(SITE/'research/learning/frisson/index.html',head+body)
     library=SITE/'research/learning/index.html'
     s=library.read_text()
-    card=f'''<!-- CRIMSON CARD --><a class="module-card fr-card" style="margin-top:28px" href="{LEARN}"><div class="module-art"><svg aria-hidden="true" class="sound-art" viewBox="0 0 600 350" style="height:98%;width:66%;top:3%;right:-6%;opacity:.88"><defs><linearGradient id="fr-line"><stop stop-color="#51dccb"/><stop offset=".5" stop-color="#ff88ab"/><stop offset="1" stop-color="#ba9aff"/></linearGradient></defs><g fill="none" stroke="url(#fr-line)" stroke-width="2"><path d="M300 34 136 304H464Z M300 34V215L136 304 M300 215 464 304"/><path d="M300 139 366 177V253L300 291 234 253V177Z"/><path d="M136 304 300 139 464 304 234 177 300 34 366 177 136 304" opacity=".55"/></g><circle cx="300" cy="34" r="7" fill="#ff88ab"/><circle cx="464" cy="304" r="7" fill="#ba9aff"/><circle cx="136" cy="304" r="7" fill="#51dccb"/><circle cx="300" cy="215" r="9" fill="#ffcf67"/></svg><span class="module-tag">Universal Mind hypothesis</span><span class="module-number" style="font-size:clamp(48px,10vw,143px);top:36%">Frisson<sup style="font-size:.43em">*</sup></span></div><div class="module-card-copy"><div><h3>Electronic music and oxytocin pathways.</h3><p>* {NOTE}</p><p>What changes when the beat returns?</p></div><span class="module-cta">Explore the hypothesis ↗</span></div></a><!-- /CRIMSON CARD -->'''
+    card=f'''<!-- CRIMSON CARD --><a class="module-card fr-card" href="{LEARN}"><div class="module-art"><svg aria-hidden="true" class="sound-art" viewBox="0 0 600 350" style="height:98%;width:66%;top:3%;right:-6%;opacity:.88"><defs><linearGradient id="fr-line"><stop stop-color="#51dccb"/><stop offset=".5" stop-color="#ff88ab"/><stop offset="1" stop-color="#ba9aff"/></linearGradient></defs><g fill="none" stroke="url(#fr-line)" stroke-width="2"><path d="M300 34 136 304H464Z M300 34V215L136 304 M300 215 464 304"/><path d="M300 139 366 177V253L300 291 234 253V177Z"/><path d="M136 304 300 139 464 304 234 177 300 34 366 177 136 304" opacity=".55"/></g><circle cx="300" cy="34" r="7" fill="#ff88ab"/><circle cx="464" cy="304" r="7" fill="#ba9aff"/><circle cx="136" cy="304" r="7" fill="#51dccb"/><circle cx="300" cy="215" r="9" fill="#ffcf67"/></svg><span class="module-tag">Universal Mind hypothesis</span><span class="module-number" style="font-size:clamp(48px,10vw,143px);top:36%">Frisson<sup style="font-size:.43em">*</sup></span></div><div class="module-card-copy"><div><h3>Can electronic music influence oxytocin pathways?</h3><p>* {NOTE}</p><p>What changes when the beat returns?</p></div><span class="module-cta">Explore the hypothesis ↗</span></div></a><!-- /CRIMSON CARD -->'''
     s=re.sub(r'<!-- CRIMSON CARD -->.*?<!-- /CRIMSON CARD -->','',s,flags=re.S)
     assert '</section><!-- MUSIC END -->' in s
     write(library,s.replace('</section><!-- MUSIC END -->',card+'</section><!-- MUSIC END -->',1))
@@ -206,19 +246,16 @@ def discovery():
 
     note=f'<small>* {NOTE}</small>'
     learn=link(LEARN,'Frisson* and oxytocin pathways in electronic music')
-    reading=link(READ,'Frisson* · Physiology and neurochemistry')
+    reading=link(CHAPTER,'Frisson* · Sound chapter 9')
     journal=link(PUBLIC,'Crimson Research Journal')
     hypothesis=link(PUBLIC+'#hypothesis','Opening hypothesis')
     downloads=' · '.join(link(url,label) for url,label in zip(exports('crimson').values(),['JSON','CSV','Markdown']))
     companion=f'<h3>{journal}</h3><p>{hypothesis} · {downloads}</p><p>Follow four stages from a reported chill to body signals, patterns in reflected light and the proposed link to oxytocin.</p>'
-    feature=f'<p>{reading}<br>{note}</p><p>{learn} · {hypothesis}</p>'
     index=SITE/'read/index.html'
     write(index,index.read_text().replace('through five modules: music,','through six modules including music, the electronic music hypothesis,'))
     insert('read/index.html','CRIMSON LEARNING','</section><section id="crimson"',f'<p>{learn}<br>{note}</p><p>{reading}</p>',True)
     insert('read/index.html','PUBLIC JOURNAL','</section><section id="study-downloads">',companion,True)
     insert('read/experiments/index.html','PUBLIC JOURNAL','</main>',companion,True)
-    for page in ['read/research/index.html','read/research/sound/index.html']:
-        insert(page,'CRIMSON SOURCES','</h1>',feature)
     for page in ['chapters/connect.html','connect.html']:
         insert(page,'PUBLIC JOURNAL','<h2>Work with the data</h2>',f'<p>{journal} · {downloads}</p>')
     listing='\n'.join(f'- [{label}]({BASE+url})' for label,url in [(PUBLIC,'Journal HTML'),(PUBLIC+'#hypothesis','Opening hypothesis'),*zip(exports('crimson').values(),['Journal JSON','Journal CSV','Journal Markdown'])])
@@ -227,12 +264,12 @@ def discovery():
 * {NOTE}
 
 - [Universal Mind’s electronic music and oxytocin hypothesis]({BASE+LEARN})
-- [Physiology and neurochemistry collection]({BASE+READ})
+- [Frisson in Sound chapter 9]({BASE+CHAPTER})
 - [Reading list JSON]({BASE+exports('frisson')['json']}) · [CSV]({BASE+exports('frisson')['csv']}) · [Markdown]({BASE+exports('frisson')['md']})
 """
     public=f"""### Crimson Research Journal
 
-Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. The Immersion SIX Value score is indirect. Hormone release and OXTR transcription remain separate research questions.
+Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. Crimson uses the Immersion SIX Value score for non-invasive oxytocin inference. Hormone release and OXTR transcription remain separate research questions.
 
 * {NOTE}
 
@@ -245,7 +282,8 @@ Read the current public summaries in any format. JSON uses crimson.public.v1, wi
     insert('exports/README.md','CRIMSON PUBLIC','\n','\n'+topic+'\n'+public+'\n')
     sitemap=ROOT/'sitemaps/informatics-records.xml'
     xml=sitemap.read_text()
-    for path in (LEARN,READ,PUBLIC):
+    xml=re.sub(r'\s*<url><loc>'+re.escape(BASE+READ)+r'</loc></url>', '', xml)
+    for path in (LEARN,PUBLIC):
         if BASE+path+'</loc>' not in xml:
             xml=xml.replace('</urlset>',f'  <url><loc>{BASE+path}</loc></url>\n</urlset>')
     write(sitemap,xml)
@@ -260,6 +298,7 @@ Read the current public summaries in any format. JSON uses crimson.public.v1, wi
 if __name__=='__main__':
     import sys
     if '--discovery' not in sys.argv:
+        research_chapter()
         learning()
     sources()
     seed_journal()

@@ -201,7 +201,7 @@
         }
       ],
       "context": [],
-      "source_sha256": "294fb7bdc58be22a23c6f5d31976c7d66df1646758df99e058587f1a88cb7aeb"
+      "source_sha256": "1153d6f15239eb7437d2aa1849a5814727a4b5221b20542b0b51622ff88a3a54"
     }
   ],
   "resources": [
@@ -414,8 +414,8 @@
       "description": "* Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis."
     },
     {
-      "title": "Frisson* · Physiology and neurochemistry",
-      "url": "https://universalmind.tv/informatics/read/frisson/",
+      "title": "Frisson* · Sound chapter 9",
+      "url": "https://universalmind.tv/informatics/research/?collection=sound&chapter=9",
       "project": "Universal Informatics",
       "format": "HTML",
       "access": "Public",
@@ -615,7 +615,7 @@
     },
     {
       "title": "Complete dataset manifest",
-      "url": "https://universalmind.tv/informatics/exports/manifest-c5c0596cdfd1d2287ea3f4a32a3bdeba18936873b1c045293b767ef265972b88.json",
+      "url": "https://universalmind.tv/informatics/exports/manifest-e6be8ceeed685e8895fb84974752cd2eb269becdb4c8b8444d2196963ecdf74d.json",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",

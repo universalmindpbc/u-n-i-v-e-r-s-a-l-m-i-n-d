@@ -6,9 +6,6 @@
  const mantraURL='/informatics/research/learning/subaudible-mantra/';
  const musicURL='/informatics/research/learning/music/';
  const modules={
-  frisson:{id:'frisson',url:'/informatics/research/learning/frisson/',title:'Electronic music and oxytocin',frameTitle:'Universal Mind hypothesis',closeLabel:'Close hypothesis'},
-  sources:{id:'sources',url:'/informatics/read/frisson/',title:'Physiology and neurochemistry',frameTitle:'Musical chills research',closeLabel:'Close collection'},
-  crimson:{id:'crimson',url:'/informatics/read/crimson/',title:'Crimson Research Journal',frameTitle:'Public journal',closeLabel:'Close journal'},
   music:{id:'music',url:musicURL,title:'Universal Learning · Music',frameTitle:'Music · Brain, body and wellbeing',closeLabel:'Close music learning module'},
   emdr:{id:'emdr',url:moduleURL,title:'Universal Learning · EMDR',frameTitle:'EMDR · Movement, memory and recovery',closeLabel:'Close EMDR learning module'},
   mantra:{id:'mantra',url:mantraURL,title:'Universal Learning · Sub-audible mantra',frameTitle:'Sub-audible mantra · Language, mind and connection',closeLabel:'Close mantra learning module'}
@@ -24,9 +21,7 @@
  let dialog,frame,opener,activeModule;
  function closeLearning(){if(dialog?.open)dialog.close();}
  function openLearning(link){
-  opener=link;activeModule=link.hasAttribute('data-frisson-learning')?modules.frisson:
-    link.hasAttribute('data-frisson-reading')?modules.sources:
-    link.hasAttribute('data-crimson-reading')?modules.crimson:link.hasAttribute('data-music-learning')?modules.music:link.hasAttribute('data-mantra-learning')?modules.mantra:modules.emdr;
+  opener=link;activeModule=link.hasAttribute('data-music-learning')?modules.music:link.hasAttribute('data-mantra-learning')?modules.mantra:modules.emdr;
   if(!dialog){
    dialog=host.createElement('dialog');dialog.className='learning-lightbox';
    dialog.setAttribute('aria-labelledby','research-learning-title');
@@ -67,7 +62,7 @@
   frame.src=activeModule.url+'?embedded=1';dialog.showModal();
  }
  document.addEventListener('click',event=>{
-  const link=event.target.closest('[data-frisson-reading],[data-crimson-reading],[data-frisson-learning],[data-emdr-learning],[data-mantra-learning],[data-music-learning]');
+  const link=event.target.closest('[data-emdr-learning],[data-mantra-learning],[data-music-learning]');
   if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
   event.preventDefault();event.stopImmediatePropagation();openLearning(link);
  },true);

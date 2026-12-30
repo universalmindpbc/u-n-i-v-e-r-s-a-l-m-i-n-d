@@ -154,7 +154,7 @@ Access: The research wiki, publication records and download directory are public
 - [Informatics wiki](https://universalmind.tv/informatics/read/): Universal Informatics; HTML; Public.
 - [Publication register](https://universalmind.tv/informatics/read/publications/index.html): Universal Informatics; HTML; Public.
 - [Frisson* and oxytocin pathways in electronic music](https://universalmind.tv/informatics/research/learning/frisson/): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis.
-- [Frisson* · Physiology and neurochemistry](https://universalmind.tv/informatics/read/frisson/): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.
+- [Frisson* · Sound chapter 9](https://universalmind.tv/informatics/research/?collection=sound&chapter=9): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.
 - [Crimson Research Journal](https://universalmind.tv/informatics/read/crimson/): Universal Informatics; HTML; Public. Opening hypothesis and public research notes across four stages.
 - [Crimson Research Journal JSON](https://universalmind.tv/informatics/exports/crimson/journal.json): Universal Informatics; JSON; Public. Public stages and entries with stable identifiers.
 - [Crimson Research Journal CSV](https://universalmind.tv/informatics/exports/crimson/journal.csv): Universal Informatics; CSV; Public. One public entry per row.
@@ -179,7 +179,7 @@ Access: The research wiki, publication records and download directory are public
 - [Archive and timestamp record](https://universalmind.tv/informatics/read/provenance.html): Universal Informatics; HTML; Public.
 - [Informatics AI access and reuse](https://universalmind.tv/informatics/read/access.html): Universal Informatics; HTML; Public.
 - [Connect and download: API, MCP, A2A, JSON and CSV](https://universalmind.tv/informatics/connect/): Universal Informatics; HTML; Public. Connection instructions and complete dataset exports; research scope.
-- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-c5c0596cdfd1d2287ea3f4a32a3bdeba18936873b1c045293b767ef265972b88.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
+- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-e6be8ceeed685e8895fb84974752cd2eb269becdb4c8b8444d2196963ecdf74d.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
 - [Dataset guide](https://universalmind.tv/informatics/exports/README.md): Universal Informatics; Markdown; Public.
 - [Atlas JSON bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-data.zip): Universal Informatics; ZIP / JSON; Public.
 - [Atlas CSV bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-csv.zip): Universal Informatics; ZIP / CSV; Public.

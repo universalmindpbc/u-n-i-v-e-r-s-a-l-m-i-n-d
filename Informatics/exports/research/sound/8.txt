@@ -1,5 +1,5 @@
 AI Guided Youth Research
-Updated 2026-12-03
+Updated 2026-12-30
 https://universalmind.tv/informatics/read/research/sound/8.html
 
 A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
@@ -1634,4 +1634,4 @@ Study source 1 ↗ (https://pubmed.ncbi.nlm.nih.gov/38192586/) · Study source 2
 
  Read publication ↗ (https://doi.org/10.1016/j.eclinm.2023.102288)Citation details (/informatics/read/publications/youth-pmid-38192586-fbbc0e84.html)
 
-← AI Guided Recommendations (/informatics/research/?collection=sound&chapter=7)Back to contents ↑ (/informatics/research/?collection=sound)
+← AI Guided Recommendations (/informatics/research/?collection=sound&chapter=7)Frisson* → (/informatics/research/?collection=sound&chapter=9)

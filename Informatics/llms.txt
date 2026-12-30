@@ -70,9 +70,9 @@ An extensive, clinically searchable research index spanning sound and auditory e
 <!-- RESEARCH ACCESS START -->
 ## Complete research access
 
-37 chapters across Sound, Vision, Language and General; 1621 publication records. Ordinary research links return readable chapter text and Trust Factors before JavaScript.
+38 chapters across Sound, Vision, Language and General; 1638 publication records. Ordinary research links return readable chapter text and Trust Factors before JavaScript.
 
-- [Sound research](https://universalmind.tv/informatics/read/research/sound/index.html): all 8 chapters, with permanent JSON, CSV and text exports.
+- [Sound research](https://universalmind.tv/informatics/read/research/sound/index.html): all 9 chapters, with permanent JSON, CSV and text exports.
 - [Language research](https://universalmind.tv/informatics/read/research/language/index.html): all 7 chapters, with permanent JSON, CSV and text exports.
 - [General research](https://universalmind.tv/informatics/read/research/general/index.html): all 14 chapters, with permanent JSON, CSV and text exports.
 - [Vision research](https://universalmind.tv/informatics/read/research/vision/index.html): all 8 chapters, with permanent JSON, CSV and text exports.
@@ -86,7 +86,7 @@ A chapter or subchapter needs at least three distinct qualifying studies for its
 ## Read without a connector
 
 - [Research and evidence](https://universalmind.tv/informatics/read/): Plain HTML overview.
-- [Publications](https://universalmind.tv/informatics/read/publications/index.html): 1621 approved records, citations, summaries, limitations and topic assessment context.
+- [Publications](https://universalmind.tv/informatics/read/publications/index.html): 1638 approved records, citations, summaries, limitations and topic assessment context.
 - [528 Hz tuning-family research](https://universalmind.tv/informatics/read/528hz/index.html): 12 distinct publications, trial classifications, biomarkers, mixed findings and research quality.
 - [Oxytocin, OXTR and IL-6](https://universalmind.tv/informatics/read/oxtr-il6/index.html): 42 sources on oxytocin/OXTR and inflammation, with clearly separated cell, animal and human findings.
 - [IL-6 and mental health](https://universalmind.tv/informatics/read/il6-mental-health/index.html): A separate chapter with 120 peer-reviewed publications, condition-specific sections, randomized trials and explicit limits.
@@ -113,7 +113,7 @@ A chapter or subchapter needs at least three distinct qualifying studies for its
 * Frisson means musical chills, sometimes felt as goosebumps.
 
 - [Universal Mind’s electronic music and oxytocin hypothesis](https://universalmind.tv/informatics/research/learning/frisson/)
-- [Physiology and neurochemistry collection](https://universalmind.tv/informatics/read/frisson/)
+- [Frisson in Sound chapter 9](https://universalmind.tv/informatics/research/?collection=sound&chapter=9)
 - [Reading list JSON](https://universalmind.tv/informatics/exports/frisson/sources.json) · [CSV](https://universalmind.tv/informatics/exports/frisson/sources.csv) · [Markdown](https://universalmind.tv/informatics/exports/frisson/sources.md)
 
 <!-- /CRIMSON LEARNING -->
@@ -128,7 +128,7 @@ RGB estimates are distinct from measured spectra. Frisson, hormone release and g
 <!-- PUBLIC JOURNAL -->
 ### Crimson Research Journal
 
-Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. The Immersion SIX Value score is indirect. Hormone release and OXTR transcription remain separate research questions.
+Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. Crimson uses the Immersion SIX Value score for non-invasive oxytocin inference. Hormone release and OXTR transcription remain separate research questions.
 
 * Frisson means musical chills, sometimes felt as goosebumps.
 

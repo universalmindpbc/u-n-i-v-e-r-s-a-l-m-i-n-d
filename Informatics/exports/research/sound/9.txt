@@ -1,0 +1,353 @@
+Frisson*
+Updated 2026-12-30
+https://universalmind.tv/informatics/read/research/sound/9.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+Sound · CHAPTER 09
+
+Frisson*
+
+Trust FactorChapter Trust Factor: 1 of 321 papers
+
+* Frisson means musical chills, sometimes felt as goosebumps.
+
+What changes in the seconds around a chill? Researchers have tracked goosebumps, pulse and breathing as people listen. Other studies compare oxytocin levels before and after music. Can we connect those readings to the moment a listener feels a chill?
+
+Electronic music
+
+1 paper
+
+ Peak Experiences with Electronic Dance Music (https://online.ucpress.edu/mp/article-abstract/36/4/371/62966/Peak-Experiences-with-Electronic-Dance) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Music Perception · 2019
+
+ Skin response and listener reports
+
+ Study summary
+
+Skin conductance rose more during the drop than during other parts of the break routine. Listeners often described the drop as a peak.
+
+A response to the drop alone cannot tell us who felt a chill or whether oxytocin changed.
+
+ Read publication ↗ (https://online.ucpress.edu/mp/article-abstract/36/4/371/62966/Peak-Experiences-with-Electronic-Dance)Citation details (/informatics/read/publications/frisson-drop-4c63bee4.html)
+
+Physiological markers
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 papers
+
+ Physiological correlates and emotional specificity of human piloerection (https://www.emotion.uni-kiel.de/en/kaernbach_publications_pdf/peer-reviewed-publications/2011_ben_kae_biolpsychol.pdf#page=5) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Biological Psychology · 2011
+
+ Visible goosebumps and skin conductance
+
+ Study summary
+
+A fast signal from tiny changes in sweat rose one to three seconds after goosebumps appeared. A slower measure rose about eight seconds after onset.
+
+The clock started at visible goosebumps. A person may feel a chill at another time.
+
+ Read publication ↗ (https://www.emotion.uni-kiel.de/en/kaernbach_publications_pdf/peer-reviewed-publications/2011_ben_kae_biolpsychol.pdf#page=5)Citation details (/informatics/read/publications/frisson-skin-4004507e.html)
+
+ Effects of Aesthetic Chills on a Cardiac Signature of Emotionality (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130117) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PLOS ONE · 2015
+
+ Heart rate and filmed goosebumps
+
+ Study summary
+
+The group showed no clear heart rate rise for chills without visible goosebumps. With goosebumps, rises appeared at 3, 10 and 13 seconds after onset.
+
+Participants recalled the timing of felt chills afterwards. This study did not assess heart rate variability.
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130117)Citation details (/informatics/read/publications/frisson-heart-37e2544f.html)
+
+ Frisson Waves: Exploring Automatic Detection, Triggering and Sharing of Aesthetic Chills in Music Performances (https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies · 2022
+
+ Wrist pulse, sweat response and button presses
+
+ Study summary
+
+Frisson Waves used the pulse waveform and skin signals to classify a whole minute as containing a reported chill.
+
+A positive minute leaves the exact second open. Music and neck cooling were separate experimental conditions and were also combined.
+
+ Read publication ↗ (https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9)Citation details (/informatics/read/publications/frisson-waves-bc25f781.html)
+
+ The Rewarding Aspects of Music Listening Are Related to Degree of Emotional Arousal (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007487) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PLoS ONE · 2009
+
+ Listening ratings and body signals
+
+ Study summary
+
+Heart rate averaged 8.1 beats per minute higher in sections marked as chills than in neutral sections of the same pieces.
+
+An average cannot predict an individual heartbeat at the start of a chill.
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007487)Citation details (/informatics/read/publications/frisson-average-d60997b4.html)
+
+ Music chills: The eye pupil as a mirror to music's soul (https://pubmed.ncbi.nlm.nih.gov/27500655/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Conscious Cogn · 2016
+
+ Pupil diameter and button presses
+
+ Study summary
+
+Pupils widened around moments of musical chills. The researchers also compared listening without a button press.
+
+A change in pupil size has several possible causes. For a camera comparison, screen lighting needs to stay steady.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/27500655/)Citation details (/informatics/read/publications/frisson-eyes-dbe97763.html)
+
+Oxytocin
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+6 papers
+
+ Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ PloS one · 2017
+
+ Saliva samples from men
+
+ Study summary
+
+The researchers found higher oxytocin after slow music and lower cortisol after fast music.
+
+The samples cover a listening session. They do not locate a release at a particular chill or test electronic music.
+
+ Read publication ↗ (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075)Citation details (/informatics/read/publications/pmid-29211795-70b3c7c7.html)
+
+ Being moved by listening to unfamiliar sad music induces reward‐related hormonal changes in empathic listeners (https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.14660) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Annals of the New York Academy of Sciences · 2021
+
+ Blood samples, empathy and music ratings
+
+ Study summary
+
+Women scoring high on empathy had lower blood oxytocin during unfamiliar sad music than during silence, despite reporting that the music moved them.
+
+Feeling moved and feeling a chill are different reports. The result belongs to this subgroup.
+
+ Read publication ↗ (https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.14660)Citation details (/informatics/read/publications/frisson-moved-a05ab695.html)
+
+ The role of oxytocin in music interventions: A systematic review (https://journals.sagepub.com/doi/full/10.1177/10298649261419786) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Musicae Scientiae · 2026
+
+ Systematic review of 17 studies
+
+ Study summary
+
+Four studies found rises, three found falls, five found no clear change and five found mixed results.
+
+The studies covered different musical activities. Their findings leave the timing of individual chills unresolved.
+
+ Read publication ↗ (https://journals.sagepub.com/doi/full/10.1177/10298649261419786)Citation details (/informatics/read/publications/frisson-review-55ed8990.html)
+
+ Advances in human oxytocin measurement: challenges and proposed solutions (https://www.nature.com/articles/s41380-022-01719-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Molecular Psychiatry (Nature Portfolio) · 2022
+
+ Measurement review
+
+ Study summary
+
+Collection time, sample type and laboratory method affect the interpretation of oxytocin measurements.
+
+A blood or saliva concentration alone cannot establish when the brain released oxytocin.
+
+ Bibliography provenance · NPL-28
+
+NPL-28 · Metadata matchedReview · Not independently appraised
+
+Original bibliography wording · not independently appraisedTabak BA et al. (2023). "Advances in human oxytocin measurement: challenges and proposed solutions." Molecular Psychiatry (Nature) 28:1–14
+
+Notion source ↗ (https://www.notion.so/3807b9c99c5680599be7d8337c817b15) · Metadata record ↗ (https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Advances+in+human+oxytocin+measurement%3A+challenges+and+proposed+solutions%22&format=json&resultType=core&pageSize=4)
+
+ Read publication ↗ (https://www.nature.com/articles/s41380-022-01719-z)Citation details (/informatics/read/publications/hsi-b2ec2b67bc699b-b3b029c5.html)
+
+ A dataset on the experimental study of online and offline communication with digital and biomarkers (https://pubmed.ncbi.nlm.nih.gov/42135355/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Sci Data · 2026
+
+ Saliva samples and communication measures
+
+ Study summary
+
+The dataset brings together oxytocin samples and reports around online and face-to-face conversations.
+
+This study involved conversation. Its samples cannot label another person’s musical chills.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42135355/)Citation details (/informatics/read/publications/frisson-oxycom-1effc668.html)
+
+ Explaining Strong Emotional Responses to Music: Sociality and Intimacy (https://jeanettebicknell.org/wp-content/uploads/2016/02/BicknellJCS-copy.pdf#page=12) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Journal of Consciousness Studies · 2007
+
+ Theoretical discussion
+
+ Study summary
+
+Bicknell describes Panksepp’s proposal that oxytocin and the brain’s natural opioids may help regulate musical chills.
+
+The argument draws partly on animal research. A human oxytocin response at the instant of a chill remains a hypothesis.
+
+ Read publication ↗ (https://jeanettebicknell.org/wp-content/uploads/2016/02/BicknellJCS-copy.pdf#page=12)Citation details (/informatics/read/publications/frisson-roots-8fca1210.html)
+
+Dopamine
+
+2 papers
+
+ Anatomically distinct dopamine release during anticipation and experience of peak emotion to music (https://pubmed.ncbi.nlm.nih.gov/21217764/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Nature Neuroscience · 2011
+
+ Two types of brain imaging
+
+ Study summary
+
+One scan linked pleasurable music with dopamine release. The other showed different patterns of brain activity during anticipation and peak pleasure.
+
+The scans do not give a second-by-second record of hormone release.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/21217764/)Citation details (/informatics/read/publications/pmid-21217764-d4f20bbc.html)
+
+ Dopamine modulates the reward experiences elicited by music (https://www.ub.edu/brainvitge/wp-content/uploads/2019/01/Ferreri_PNAS_2019-1.pdf) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Proceedings of the National Academy of Sciences · 2019
+
+ Dopamine signalling and reported pleasure
+
+ Study summary
+
+Changing dopamine signalling in a controlled experiment changed the time listeners reported chills.
+
+The chill analysis involved 16 responders. It tested dopamine signalling and left oxytocin open.
+
+ Read publication ↗ (https://www.ub.edu/brainvitge/wp-content/uploads/2019/01/Ferreri_PNAS_2019-1.pdf)Citation details (/informatics/read/publications/frisson-intervention-5a026b46.html)
+
+Adrenaline
+
+1 paper
+
+ Effects of pre-exercise listening to slow and fast rhythm music on supramaximal cycle performance and selected metabolic variables (https://pubmed.ncbi.nlm.nih.gov/14972741/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Arch Physiol Biochem · 2003
+
+ Blood adrenaline
+
+ Study summary
+
+Blood adrenaline rose near the end of fast music in a small pre-exercise study.
+
+A faster pulse or sweat response alone cannot identify adrenaline. The researchers did not time musical chills.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/14972741/)Citation details (/informatics/read/publications/frisson-adrenaline-ec13ba3a.html)
+
+Opioids
+
+1 paper
+
+ Pleasurable music activates cerebral µ-opioid receptors: a combined PET-fMRI study (https://link.springer.com/article/10.1007/s00259-025-07232-z) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ European Journal of Nuclear Medicine and Molecular Imaging · 2025
+
+ Brain scans and chill counts
+
+ Study summary
+
+The number of pleasurable chills was related to an opioid receptor signal in a brain region involved in reward.
+
+This association does not time a chemical change at an individual chill.
+
+ Read publication ↗ (https://link.springer.com/article/10.1007/s00259-025-07232-z)Citation details (/informatics/read/publications/frisson-opioids-8663565d.html)
+
+Music and connection
+
+Trust FactorSubchapter Trust Factor: 1 of 3
+
+5 papers
+
+ Biological principles for music and mental health (https://www.nature.com/articles/s41398-023-02671-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2023
+
+ Research review
+
+ Study summary
+
+The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.
+
+The two lines of evidence do not demonstrate a simultaneous chemical event.
+
+ Read publication ↗ (https://www.nature.com/articles/s41398-023-02671-4)Citation details (/informatics/read/publications/pmid-38049408-98157081.html)
+
+ The neurochemistry of music (https://pubmed.ncbi.nlm.nih.gov/23541122/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Trends Cogn Sci · 2013
+
+ Scientific review
+
+ Study summary
+
+The review groups music research around reward, stress, immunity and social connection.
+
+It offers a framework for asking questions about the body. It gives no test for a single chill.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/23541122/)Citation details (/informatics/read/publications/frisson-chemistry-7eff3b73.html)
+
+ Musical Enjoyment and Reward: From Hedonic Pleasure to Eudaimonic Listening (https://www.mdpi.com/2076-328X/12/5/154) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Behavioral Sciences · 2022
+
+ Research review
+
+ Study summary
+
+The authors examine pleasure, meaning and the experience of being moved by music.
+
+The review describes different hormonal responses across studies. It gives no single marker of frisson.
+
+ Read publication ↗ (https://www.mdpi.com/2076-328X/12/5/154)Citation details (/informatics/read/publications/frisson-meaning-a56a2e94.html)
+
+ An fMRI investigation of the neural correlates underlying the autonomous sensory meridian response (ASMR) (https://pmc.ncbi.nlm.nih.gov/articles/PMC6209833/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ BioImpacts · 2018
+
+ Brain imaging and reported tingles
+
+ Study summary
+
+People marked tingles while researchers recorded brain activity. The authors proposed a possible role for oxytocin.
+
+The study examined ASMR videos and did not sample oxytocin.
+
+ Read publication ↗ (https://pmc.ncbi.nlm.nih.gov/articles/PMC6209833/)Citation details (/informatics/read/publications/frisson-tingles-1463d625.html)
+
+ Robust coupling between the C‐tactile afferent and the hair follicle in humans (https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/JP287706) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ The Journal of Physiology · 2025
+
+ Recordings from human touch nerves
+
+ Study summary
+
+Touch-sensitive nerves responded to the movement of individual hairs.
+
+A mechanism for sensing touch cannot establish why a piece of music brings on goosebumps.
+
+ Read publication ↗ (https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/JP287706)Citation details (/informatics/read/publications/frisson-touch-e9482b98.html)
+
+← AI Guided Youth Research (/informatics/research/?collection=sound&chapter=8)Back to contents ↑ (/informatics/research/?collection=sound)

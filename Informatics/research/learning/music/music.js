@@ -19,7 +19,7 @@
       if (!card.hidden) count++;
     });
     document.querySelector('#music-research-count').textContent =
-      button.textContent + ' · ' + count + (count === 1 ? ' study' : ' studies');
+      button.textContent + ' · ' + count + (document.querySelector('#music-research-count').dataset.unit==='source' ? (count === 1 ? ' source' : ' sources') : (count === 1 ? ' study' : ' studies'));
   }));
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#study-"]');
