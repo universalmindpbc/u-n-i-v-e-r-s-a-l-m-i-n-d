@@ -16,7 +16,7 @@ const legend={paper:{1:'Peer-reviewed publication',2:'Randomized controlled or v
 const rawFiles=['library.js','library-model.js','library-communities.js',...fs.readdirSync(path.join(site,'library-data')).filter(n=>n.endsWith('.json')).map(n=>'library-data/'+n)];
 const sources=rawFiles.map(p=>({path:base+p,sha256:sha(fs.readFileSync(path.join(site,p)))}));
 const version=sha(JSON.stringify(sources));
-const metadata={schema:'universal-informatics/research-sharing/v1',updatedAt:'2026-12-03',version,trustLegend:legend,rights:'Approved research records, attributed extracts and source links. Original articles retain their licences and access restrictions.',sources};
+const metadata={schema:'universal-informatics/research-sharing/v1',updatedAt:'2026-12-30',version,trustLegend:legend,rights:'Approved research records, attributed extracts and source links. Original articles retain their licences and access restrictions.',sources};
 const titles={sound:'Sound',vision:'Vision',language:'Language',general:'General',all:'All research'};
 const index={...metadata,collections:[],records:{},recordCount:records.length,chapterCount:0};
 const publications=new Map();
@@ -51,7 +51,7 @@ function exportsFor(key,title,chapters,selected,html){
   const rows=[['metadata','__metadata__',title,'','','','','','',source],...chapters.map(c=>['chapter',String(c.number),c.title,'','',c.trustScore??'',(c.overview||[]).join('\n'),'','',c]),...selected.map(r=>['publication',r.id,r.title,r.year,r.doi,corpus.score(r)||'',r.summary,r.limitation,r.urls,r])];
   write('exports/research/'+key+'.csv',fields.join(',')+'\r\n'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n');
   const readingPath=key.startsWith('records/')?'read/publications/'+publications.get(selected[0].id):'read/research/'+key+'.html';
-  write('exports/research/'+key+'.txt',title+'\nUpdated '+metadata.updatedAt+'\n'+origin+base+readingPath+'\n\n'+legend.chapter+'\n\n'+text(html)+'\n');
+  write('exports/research/'+key+'.txt',title+'\nUpdated '+source.updatedAt+'\n'+origin+base+readingPath+'\n\n'+legend.chapter+'\n\n'+text(html)+'\n');
   return {json:base+'exports/research/'+key+'.json',csv:base+'exports/research/'+key+'.csv',text:base+'exports/research/'+key+'.txt'};
 }
 function page(key,title,html,downloads,interactive){
@@ -71,7 +71,7 @@ for(const [name,book] of Object.entries(corpus.books)){
     const selected=records.filter(r=>ids.has(r.id)),title=chapter.title,interactive=base+'research/?collection='+name+'&chapter='+chapter.number;
     const downloads=exportsFor(key,title,[chapter],selected,html),reading=page(key,title,html,downloads,interactive);
     collection.chapters.push({number:chapter.number,title,trustScore:chapter.trustScore,recordCount:selected.length,key,interactive,reading,downloads,topics:chapter.topics.map(t=>({id:t.id,title:t.title,trustScore:t.trustScore,recordCount:new Set(t.papers.map(p=>byId.get(p.recordId)?.id||p.recordId)).size}))});
-    index.chapterCount++;directory+=`<li><a href="${interactive}">${esc(title)}</a> ${corpus.crosses(chapter.trustScore,false,'Chapter')}</li>`;
+    index.chapterCount++;directory+=`<li><a href="${interactive}">${esc(title)}</a> ${corpus.crosses(chapter.trustScore,false,'Chapter')}${chapter.footnote ? ' <small>'+esc(chapter.footnote)+'</small>' : ''}</li>`;
   }
   directory+='</ol></section>';
   const key=name+'/index',selected=records.filter(r=>r.collections.includes(name)),html=readable(corpus.contents(name));
@@ -125,6 +125,13 @@ const guideAnchor='## Read without a connector';
 if(!llms.includes(guideAnchor))throw Error('Missing research directory in llms.txt');
 write('llms.txt',llms.replace(guideAnchor,()=>chapters+guideAnchor));
 // Preserve all existing sitemap entries and add every generated chapter.
+const publicationMap=path.join(root,'sitemaps/informatics-publications.xml');
+let publicationXML=fs.readFileSync(publicationMap,'utf8');
+const published=new Set([...publicationXML.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
+for(const url of new Set(Object.values(index.records).map(record=>esc(origin+record.reading)))){
+  if(!published.has(url))publicationXML=publicationXML.replace('</urlset>',`  <url><loc>${url}</loc></url>\n</urlset>`);
+}
+fs.writeFileSync(publicationMap,publicationXML);
 const paths=[index.reading,...index.collections.flatMap(c=>[c.reading,...c.chapters.map(ch=>ch.reading),...c.chapters.map(ch=>ch.interactive)])];
 const map=path.join(root,'sitemaps/informatics-records.xml');let xml=fs.readFileSync(map,'utf8');
 for(const p of paths)if(!xml.includes(esc(origin+p)+'</loc>'))xml=xml.replace('</urlset>',`  <url><loc>${esc(origin+p)}</loc></url>\n</urlset>`);fs.writeFileSync(map,xml);
@@ -132,3 +139,6 @@ const reportFile=path.join(root,'research/informatics/discovery-20261026/build.j
 const pages=fs.readdirSync(path.join(site,'read'),{recursive:true}).filter(p=>p.endsWith('.html')).map(p=>'read/'+p);
 report.pages=pages.length;report.canonicalPaths=[...new Set([...report.canonicalPaths,...pages])];fs.writeFileSync(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({chapters:index.chapterCount,publications:records.length,collections:index.collections.length,version}));
+
+import {execFileSync as buildCrimson} from 'node:child_process';
+buildCrimson('python3',['-B',path.join(root,'tools/build_crimson.py'),'--discovery'],{stdio:'inherit'});

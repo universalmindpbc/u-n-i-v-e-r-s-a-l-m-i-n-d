@@ -206,7 +206,7 @@
     }
   }
   function renderContents() {
-    return `${collection==='language' ? `<section class="masked-feature"><p class="eyebrow">MASKED LANGUAGE · EVIDENCE &amp; MECHANISMS</p><h2><a data-chapter="7" href="${esc(route(7))}">Sub-audible mantra</a></h2><p>How can speech beneath music reach word recognition, meaning and physiological responses? Start with five direct mechanism studies, then explore the supporting evidence and its role.</p><a data-chapter="7" href="${esc(route(7))}">Read the research →</a></section>` : ''}${edition.introduction ? `<section class="collection-introduction">${edition.introduction.title ? `<h2>${esc(edition.introduction.title)}</h2>` : ''}${edition.introduction.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</section>` : ''}<div class="edition-intro"><p class="eyebrow">${esc(collectionTitle(collection))} RESEARCH</p><h2>Contents</h2></div><div class="contents-grid">${edition.chapters.map(chapter => `<section class="contents-chapter"><h3><span class="chapter-number">${String(chapter.number).padStart(2,'0')}</span><a data-chapter="${chapter.number}" href="${esc(route(chapter.number))}">${esc(chapter.title)}</a></h3>${crosses(chapter.trustScore,false,'Chapter')}<p class="paper-count">${chapter.maskedLanguage ? '38 sources · 35 research publications · 3 background references' : chapter.researchRegister ? chapter.researchRegister.count+' sources' : paperCount(chapter.topics.flatMap(t=>t.papers))}</p><ol>${chapter.topics.map(topic => `<li><a data-chapter="${chapter.number}" data-topic="${topic.id}" href="${esc(route(chapter.number,topic.id))}">${esc(topic.title)}${topicCounts(topic)}</a></li>`).join('')}</ol></section>`).join('')}</div>`;
+    return `${collection==='language' ? `<section class="masked-feature"><p class="eyebrow">MASKED LANGUAGE · EVIDENCE &amp; MECHANISMS</p><h2><a data-chapter="7" href="${esc(route(7))}">Sub-audible mantra</a></h2><p>How can speech beneath music reach word recognition, meaning and physiological responses? Start with five direct mechanism studies, then explore the supporting evidence and its role.</p><a data-chapter="7" href="${esc(route(7))}">Read the research →</a></section>` : ''}${edition.introduction ? `<section class="collection-introduction">${edition.introduction.title ? `<h2>${esc(edition.introduction.title)}</h2>` : ''}${edition.introduction.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</section>` : ''}<div class="edition-intro"><p class="eyebrow">${esc(collectionTitle(collection))} RESEARCH</p><h2>Contents</h2></div><div class="contents-grid">${edition.chapters.map(chapter => `<section class="contents-chapter"><h3><span class="chapter-number">${String(chapter.number).padStart(2,'0')}</span><a data-chapter="${chapter.number}" href="${esc(route(chapter.number))}">${esc(chapter.title)}</a></h3>${chapter.footnote ? `<small>${esc(chapter.footnote)}</small>` : ''}${crosses(chapter.trustScore,false,'Chapter')}<p class="paper-count">${chapter.maskedLanguage ? '38 sources · 35 research publications · 3 background references' : chapter.researchRegister ? chapter.researchRegister.count+' sources' : paperCount(chapter.topics.flatMap(t=>t.papers))}</p><ol>${chapter.topics.map(topic => `<li><a data-chapter="${chapter.number}" data-topic="${topic.id}" href="${esc(route(chapter.number,topic.id))}">${esc(topic.title)}${topicCounts(topic)}</a></li>`).join('')}</ol></section>`).join('')}</div>`;
   }
   function renderChapter() {
     const chapter = edition.chapters.find(c => c.number === chapterNumber);
@@ -419,9 +419,9 @@
   async function load() {
     $('#load-error').hidden = true;
     try {
-      const responses = await Promise.all(['sound-edition','library','publication-access','language-edition','general-edition','mindfulness-expansion','vision-edition','vision-expansion','clinical-conditions','nature-expansion','fulltext-availability','fibonacci-expansion','hyperspectral-expansion','domestic-violence-expansion','youth-expansion','community-index','age-index','masked-language-expansion'].map(name=>fetch('library-data/'+name+'.json?v=research-grades-20261128')));
+      const responses = await Promise.all(['sound-edition','library','publication-access','language-edition','general-edition','mindfulness-expansion','vision-edition','vision-expansion','clinical-conditions','nature-expansion','fulltext-availability','fibonacci-expansion','hyperspectral-expansion','domestic-violence-expansion','youth-expansion','community-index','age-index','masked-language-expansion','frisson-expansion'].map(name=>fetch('library-data/'+name+'.json?v='+(name==='frisson-expansion'?'aa95cc6eff9c':'research-grades-20261128'))));
       if (responses.some(response => !response.ok)) throw new Error('Research unavailable');
-      const [sound,data,access,language,general,expansion,vision,visionExpansion,conditions,natureExpansion,fulltexts,fibonacciExpansion,hyperspectralExpansion,dvExpansion,youthExpansion,communities,ages,maskedLanguage] = await Promise.all(responses.map(response=>response.json()));
+      const [sound,data,access,language,general,expansion,vision,visionExpansion,conditions,natureExpansion,fulltexts,fibonacciExpansion,hyperspectralExpansion,dvExpansion,youthExpansion,communities,ages,maskedLanguage,frisson] = await Promise.all(responses.map(response=>response.json()));
       if (communities.schemaVersion!=='communities-contexts/v2' || communities.records.length!==communities.recordCount) throw new Error('Invalid community classifications');
       communityData=communities;
       approvedDV=dvExpansion; approvedYouth=youthExpansion;
@@ -437,6 +437,7 @@
       for (const [name,chapter] of Object.entries(dvExpansion.chapters)) editions[name].chapters.push(chapter);
       for (const [name,chapter] of Object.entries(youthExpansion.chapters)) editions[name].chapters.push(chapter);
       editions.language.chapters.push(maskedLanguage.chapter);
+      editions.sound.chapters.push(frisson.chapter);
       editions.general.chapters.sort((a,b)=>a.number-b.number);
       const byId = new Map(data.records.map(r=>[r.id,r]));
       for (const additional of [...expansion.records,...visionExpansion.records,...natureExpansion.records,...fibonacciExpansion.records,...hyperspectralExpansion.records,...dvExpansion.records,...youthExpansion.records]) {
@@ -459,6 +460,16 @@
         }
         if (additional.filterEvidence.communities.length && !communityData.records.some(row=>row.recordId===additional.id)) communityData.records.push({recordId:additional.id,matches:additional.filterEvidence.communities.map(categoryId=>({categoryId,relation:'direct',basis:additional.design,sourceURL:additional.urls[0]}))});
         if (!ageData.records.some(row=>row.recordId===additional.id)) ageData.records.push({recordId:additional.id,groups:additional.filterEvidence.ageGroups,reportedAges:additional.id==='masked-language-egermann2006' ? 'Adults 19–30 years; children 7–11 years' : null,sourceURL:additional.urls[0],basisType:'curated publication review'});
+      }
+      for (const record of frisson.records) {
+        if (!byId.has(record.id)) {
+          const assessment=record.paperTrustAssessment;
+          if (assessment?.score===1) Object.assign(assessment,{scope:'Paper',status:'assessed'});
+          byId.set(record.id,record);
+        }
+        if (!ageData.records.some(row=>row.recordId===record.id)) {
+          ageData.records.push({recordId:record.id,groups:['not-specified'],reportedAges:null,sourceURL:record.urls[0],basisType:'Age range not separately classified'});
+        }
       }
       data.records = [...byId.values()];
       for (const [name,book] of Object.entries(editions)) for (const chapter of book.chapters) for (const topic of chapter.topics) for (const paper of topic.papers) {
@@ -486,6 +497,9 @@
       for(const record of records){const age=ageById.get(record.id);if(!age)throw new Error('Missing age classification');record.ageGroups=age.groups;record.agePopulation=age;record.conditionEvidence=[record.id,...record.aliases].flatMap(id=>clinicalConditions[id] || []);record.conditions=[...new Set(record.conditionEvidence.map(c=>c.id))];communityModel.attach(record,communityData);}
       populateFilters(); loading = false; render();
       if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      else if (chapterNumber && view==='chapters' && !params.has('record') && !params.has('paper')) {
+        requestAnimationFrame(()=>$('.chapter-opening')?.scrollIntoView({block:'start'}));
+      }
       if (params.get('paper') && papers.some(p=>p.id===params.get('paper'))) showPaper(papers.find(p=>p.id===params.get('paper')));
       else if (params.get('record')) openRecord(params.get('record'));
     } catch (error) {

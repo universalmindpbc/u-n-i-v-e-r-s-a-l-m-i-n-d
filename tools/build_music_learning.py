@@ -65,6 +65,15 @@ def chart(metric):
             rows+=f'<div class="bar-row"><div><span>{E(v["label"])}</span><strong>{v["value"]:g} <small>{E(metric["unit"])}</small></strong></div><div class="bar-track"><span style="width:{abs(v["value"])/maximum*100:.3f}%"></span></div></div>'
     return f'<div class="chart-headline">{E(metric["headline"])}</div><p class="chart-caption">{E(metric["caption"])}</p><div class="bars">{rows}</div><p class="chart-note">{E(metric.get("note",""))}</p>'
 
+def study_card(s,refs,groups=RESEARCH_GROUPS):
+    m=s['metrics'][0]
+    extra=''.join(f'<p><strong>{E(t["headline"])}</strong> — {E(t["caption"])} {E(t.get("note",""))}</p>' for t in s['metrics'][1:])
+    repo=f' · <a href="/informatics/research/?collection=sound&amp;record={E(s["repositoryId"])}">Research record</a>' if s.get('repositoryId') else ''
+    return f'''<article class="study-card" id="study-{s['id']}" data-study="{s['id']}" data-research-groups="{E(' '.join(key for key,_,ids in groups if s['id'] in ids))}"><div class="study-story"><p class="eyebrow">{E(s['short'])} / {E(s['journal'])}</p><p class="study-design">{E(s['design'])}</p><h3>{E(s['headline'])}</h3><p>{E(s['result'])}</p><div class="study-meta"><span>{E(s['sample'])}</span><span>{E(s.get('duration',''))}</span></div></div><div class="study-chart"><div class="chart-controls single-measure">{E(m['label'])}</div><div class="chart-output">{chart(m)}</div></div><details class="study-detail"><summary>Study details &amp; original publication {CHEVRON}</summary><div class="detail-content"><p><strong>{E(s.get('detailLabel','Design & masking'))}.</strong> {E(s['maskedRoles'])}</p><p>{E(s['limitation'])}</p><p class="source-status">{E(m.get('sourceLocation','Original publication, results.'))} {E(m.get('calculation',''))} {E(m.get('test',''))}</p>{extra}<p class="publication-title">{E(s['title'])}</p><p><a href="{E(refs[s['reference']]['url'])}" target="_blank" rel="noopener noreferrer">Read the original publication {ARROW}</a>{repo}</p></div></details></article>'''
+
+def category_tabs(groups=RESEARCH_GROUPS):
+    return '<button type="button" data-research-category="all" aria-controls="music-studies" aria-pressed="true">All research</button>'+''.join(f'<button type="button" data-research-category="{key}" aria-controls="music-studies" aria-pressed="false">{E(label)}</button>' for key,label,_ in groups)
+
 def build(*_):
     d=json.loads((DATA/'music.json').read_text()); refs={r['id']:r for r in d['references']}
     def link(key):
@@ -75,13 +84,8 @@ def build(*_):
     for n,key in enumerate(order,1):
         h=hubs[key]
         foundations+=f'<li><strong>[{n}] {E(h["gene"])} · {E(h["role"])}</strong><p>{E(h["foundation"])} {E(h["boundary"])}</p><p class="source-links">'+ ' · '.join(link(k) for k in h['refs'])+'</p></li>'
-    cards=[]
-    for s in d['studies']:
-        m=s['metrics'][0]
-        extra=''.join(f'<p><strong>{E(t["headline"])}</strong> — {E(t["caption"])} {E(t.get("note",""))}</p>' for t in s['metrics'][1:])
-        repo=f' · <a href="/informatics/research/?collection=sound&amp;record={E(s["repositoryId"])}">Research record</a>' if s.get('repositoryId') else ''
-        cards.append(f'''<article class="study-card" id="study-{s['id']}" data-study="{s['id']}" data-research-groups="{E(' '.join(key for key,_,ids in RESEARCH_GROUPS if s['id'] in ids))}"><div class="study-story"><p class="eyebrow">{E(s['short'])} / {E(s['journal'])}</p><p class="study-design">{E(s['design'])}</p><h3>{E(s['headline'])}</h3><p>{E(s['result'])}</p><div class="study-meta"><span>{E(s['sample'])}</span><span>{E(s.get('duration',''))}</span></div></div><div class="study-chart"><div class="chart-controls single-measure">{E(m['label'])}</div><div class="chart-output">{chart(m)}</div></div><details class="study-detail"><summary>Study details &amp; original publication {CHEVRON}</summary><div class="detail-content"><p><strong>Design &amp; masking.</strong> {E(s['maskedRoles'])}</p><p>{E(s['limitation'])}</p><p class="source-status">{E(m.get('sourceLocation','Original publication, results.'))} {E(m.get('calculation',''))} {E(m.get('test',''))}</p>{extra}<p class="publication-title">{E(s['title'])}</p><p><a href="{E(refs[s['reference']]['url'])}" target="_blank" rel="noopener noreferrer">Read the original publication {ARROW}</a>{repo}</p></div></details></article>''')
-    category_buttons='<button type="button" data-research-category="all" aria-controls="music-studies" aria-pressed="true">All research</button>'+''.join(f'<button type="button" data-research-category="{key}" aria-controls="music-studies" aria-pressed="false">{E(label)}</button>' for key,label,_ in RESEARCH_GROUPS)
+    cards=[study_card(s,refs) for s in d['studies']]
+    category_buttons=category_tabs()
     # Reuse the established Learning anatomy drawing, with music-specific annotations.
     source=(ROOT/'tools/build-learning.py').read_text()
     anatomy=re.search(r'<svg class="anatomy".*?</svg>',source,re.S).group()

@@ -1,14 +1,14 @@
 {
-  "datasetManifestSHA256": "943f4350ba93bd2d06ae74082241a81d92838e841c783bb7075c65a9d78ec0ea",
+  "datasetManifestSHA256": "5755783011f2a3ae94a654de83c68d828fc78db8383969c442f178b70de31024",
   "generatedAt": "2026-10-26",
-  "publications": 1621,
+  "publications": 1638,
   "atlas": 1001,
   "experiments": 2,
-  "pages": 2685,
+  "pages": 2705,
   "sourceHashes": [
     {
       "path": "library.js",
-      "sha256": "259dfad9dcfdcfe7ab2709898b486be2209db9c0766c5daa0d1b1b444c6e9a32"
+      "sha256": "08605535170a58a56328e28d7a9f393387dadb85c92f25f2bb7d3ff359f60fe8"
     },
     {
       "path": "library-data/sound-edition.json",
@@ -75,11 +75,15 @@
       "sha256": "9255e5121593d09ea0989b039428ec65a4d33e813b527e394fb673b0a0ecb550"
     },
     {
+      "path": "library-data/frisson-expansion.json",
+      "sha256": "aa95cc6eff9c216cea2bc5c394aadfb53efb1a111c793d9d7121bd144b800802"
+    },
+    {
       "path": "library-model.js",
       "sha256": "e89672a5800404bbc9b22a61b713c890cec6b2b0da6c21a3f488b95973a6310d"
     }
   ],
-  "publicationRecordSHA256": "3f23627f387072a63b2cdef7e0a250546f73c6db76ed892baa77dd1d91cf3dc0",
+  "publicationRecordSHA256": "403db242c8524696d56c2d094e91678a50f633be166e4dc002932edc86ea6c45",
   "canonicalPaths": [
     "",
     "research/learning/",
@@ -1718,6 +1722,23 @@
     "read/publications/masked-language-emotiv-64d664e7.html",
     "read/publications/masked-language-brainfm-fd6763c1.html",
     "read/publications/masked-language-video-c8ac5bf6.html",
+    "read/publications/frisson-drop-4c63bee4.html",
+    "read/publications/frisson-skin-4004507e.html",
+    "read/publications/frisson-heart-37e2544f.html",
+    "read/publications/frisson-waves-bc25f781.html",
+    "read/publications/frisson-average-d60997b4.html",
+    "read/publications/frisson-eyes-dbe97763.html",
+    "read/publications/frisson-moved-a05ab695.html",
+    "read/publications/frisson-review-55ed8990.html",
+    "read/publications/frisson-oxycom-1effc668.html",
+    "read/publications/frisson-roots-8fca1210.html",
+    "read/publications/frisson-intervention-5a026b46.html",
+    "read/publications/frisson-adrenaline-ec13ba3a.html",
+    "read/publications/frisson-opioids-8663565d.html",
+    "read/publications/frisson-chemistry-7eff3b73.html",
+    "read/publications/frisson-meaning-a56a2e94.html",
+    "read/publications/frisson-tingles-1463d625.html",
+    "read/publications/frisson-touch-e9482b98.html",
     "read/publications/index.html",
     "read/528hz/index.html",
     "read/hyperspectral/index.html",
@@ -2740,6 +2761,8 @@
     "read/vision/index.html",
     "read/language/index.html",
     "read/computer-vision/index.html",
+    "read/crimson/index.html",
+    "read/frisson/index.html",
     "read/research/index.html",
     "read/research/general/1.html",
     "read/research/general/10.html",
@@ -2772,6 +2795,7 @@
     "read/research/sound/6.html",
     "read/research/sound/7.html",
     "read/research/sound/8.html",
+    "read/research/sound/9.html",
     "read/research/sound/index.html",
     "read/research/vision/1.html",
     "read/research/vision/2.html",

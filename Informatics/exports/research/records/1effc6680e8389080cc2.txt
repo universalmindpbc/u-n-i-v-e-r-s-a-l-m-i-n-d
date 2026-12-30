@@ -1,0 +1,19 @@
+A dataset on the experimental study of online and offline communication with digital and biomarkers
+Updated 2026-12-30
+https://universalmind.tv/informatics/read/publications/frisson-oxycom-1effc668.html
+
+A chapter or subchapter needs at least three distinct qualifying studies for its corresponding Trust Factor. Study-design scores are separate from overall certainty and the A–C assessment.
+
+A dataset on the experimental study of online and offline communication with digital and biomarkers (https://pubmed.ncbi.nlm.nih.gov/42135355/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Sci Data · 2026
+
+ Saliva samples and communication measures
+
+ Study summary
+
+The dataset brings together oxytocin samples and reports around online and face-to-face conversations.
+
+This study involved conversation. Its samples cannot label another person’s musical chills.
+
+ Read publication ↗ (https://pubmed.ncbi.nlm.nih.gov/42135355/)Citation details (/informatics/read/publications/frisson-oxycom-1effc668.html)

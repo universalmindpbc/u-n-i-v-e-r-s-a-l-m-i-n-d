@@ -1,0 +1,65 @@
+{
+  "schema": "crimson.public.v1",
+  "title": "Crimson Research Journal",
+  "definition": "Frisson means musical chills, sometimes felt as goosebumps.",
+  "hypothesis": "When electronic music gives someone a chill, does their oxytocin level change?",
+  "links": {
+    "html": "https://universalmind.tv/informatics/read/crimson/",
+    "json": "https://universalmind.tv/informatics/exports/crimson/journal.json",
+    "csv": "https://universalmind.tv/informatics/exports/crimson/journal.csv",
+    "md": "https://universalmind.tv/informatics/exports/crimson/journal.md"
+  },
+  "stages": [
+    "Frisson",
+    "Physiological markers",
+    "Spectral fingerprints",
+    "Oxytocin pathway inference"
+  ],
+  "updated": "2026-12-30",
+  "entries": [
+    {
+      "id": "timing",
+      "date": "2026-12-30",
+      "stage": 1,
+      "stage_name": "Frisson",
+      "type": "Decision",
+      "question": "How do we mark a chill?",
+      "progress": "Crimson Lab lets a listener mark the moment they feel a chill. We selected this mark as our starting point for comparing the same passage with and without a reported chill.",
+      "limit": "A button press can follow the sensation. A musical drop alone does not tell us who felt a chill.",
+      "next": "Check the timing of the Frisson Waves wrist signals and keep music alone separate from neck cooling."
+    },
+    {
+      "id": "heartbeat",
+      "date": "2026-12-30",
+      "stage": 2,
+      "stage_name": "Physiological markers",
+      "type": "Method",
+      "question": "Which body signals can we time?",
+      "progress": "We reviewed the timing of the Frisson Waves method. It looked back over a minute and made a decision every ten seconds. We want to examine individual heartbeats and the fast skin response around each report.",
+      "limit": "A minute can contain a chill without revealing its starting second. Heart rate can stay steady during a chill.",
+      "next": "Compare the seconds around each report with similar passages. Count missed chills, false alerts and the delay to each alert."
+    },
+    {
+      "id": "light",
+      "date": "2026-12-30",
+      "stage": 3,
+      "stage_name": "Spectral fingerprints",
+      "type": "Development",
+      "question": "How can we separate lighting from a change in skin?",
+      "progress": "We built a screen lighting comparison in Crimson Lab. It compares a standard white screen, a full HDR setting and an HDR border against a dark surround.",
+      "limit": "The camera can adjust its own exposure and colour balance. An estimate from a colour camera is different from a spectrum measured by an instrument.",
+      "next": "Check whether the pattern repeats under steady lighting after allowing for head movement and pulse."
+    },
+    {
+      "id": "oxytocin",
+      "date": "2026-12-30",
+      "stage": 4,
+      "stage_name": "Oxytocin pathway inference",
+      "type": "Hypothesis",
+      "question": "Is there an oxytocin link?",
+      "progress": "We plan to compare the timing of a reported chill with the Immersion SIX Value score. Immersion uses heart rhythm to infer oxytocin and dopamine release.",
+      "limit": "The score gives us a non-invasive clue about timing.",
+      "next": "Check whether the pattern repeats. Later, compare independent oxytocin samples and measure OXTR gene expression."
+    }
+  ]
+}

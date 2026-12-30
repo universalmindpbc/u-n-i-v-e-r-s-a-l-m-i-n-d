@@ -85,7 +85,7 @@ function showArea(name,{focus=false}={}){
  menu.querySelectorAll('[data-area]').forEach(button=>button.setAttribute('aria-current',button.dataset.area===name?'page':'false'));
  syncURL();announceRecord();
  closeMenu();document.dispatchEvent(new Event('atlas:close-records'));document.dispatchEvent(new CustomEvent('atlas:area',{detail:name}));
- if(focus){const heading=$('#area-'+name+' h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}else $('#atlas-toggle').focus();}
+ if(focus){const heading=$('#area-'+name+' h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}}
 }
 document.addEventListener('atlas:open-records',()=>closeMenu());
 document.addEventListener('atlas:close-navigation',()=>{closeMenu();document.dispatchEvent(new Event('atlas:close-records'));});
@@ -99,7 +99,7 @@ document.addEventListener('pointerdown',e=>{if(!atlasNav.contains(e.target))clos
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){e.preventDefault();closeMenu({focus:true});}if(e.key==='Escape'&&$('.atlas-brand-wrap').matches(':hover,:focus-within'))$('.atlas-brand-wrap').classList.add('tooltip-dismissed');});
 $('.atlas-brand-wrap').addEventListener('pointerleave',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
 $('.atlas-brand-wrap').addEventListener('focusout',()=>$('.atlas-brand-wrap').classList.remove('tooltip-dismissed'));
-document.addEventListener('click',e=>{const button=e.target.closest('a[data-area],button[data-area]');if(button&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();routeHistoryMode='push';showArea(button.dataset.area,{focus:true});$('#atlas-sections').scrollTop=0;}if(e.target.closest('[data-about],[data-science-tfbs]'))closeMenu();});
+document.addEventListener('click',e=>{const button=e.target.closest('a[data-area],button[data-area]');if(button&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();routeHistoryMode='push';showArea(button.dataset.area,{focus:e.detail===0});$('#atlas-sections').scrollTop=0;}if(e.target.closest('[data-about],[data-science-tfbs]'))closeMenu();});
 document.addEventListener('science:open-atlas',event=>{
  const view=event.detail;if(!['alpha','beta','gamma','epsilon','geometry-summary'].includes(view))return;
  if(!entered)launch.click();chooseRecord(M9,'research',view);
