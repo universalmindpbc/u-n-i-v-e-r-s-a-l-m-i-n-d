@@ -24,8 +24,17 @@ try {
 header('Content-Type: '.$mime[$format].'; charset=utf-8');
 if ($format!=='html') header('Content-Disposition: attachment; filename="journal.'.$format.'"');
 if ($_SERVER['REQUEST_METHOD']==='HEAD') exit;
+if ($format==='html') {
+    $page=file_get_contents($html);
+    // The public hypothesis is available independently of the Lab log.
+    if (!is_file(__DIR__.'/lab/journal.js') || !is_file(__DIR__.'/lab/journal.php')) {
+        $page=preg_replace('~<section class="end"><h2>Contribute a research note</h2>.*?</section>~s','',$page);
+        $page=str_replace('/informatics/lab/#research-log','/informatics/lab/',$page);
+    }
+}
 if (!$items) {
-    readfile($format==='html'?$html:$base.$format);
+    if ($format==='html') echo $page;
+    else readfile($base.$format);
     exit;
 }
 function esc_journal(string $v): string {
@@ -58,7 +67,7 @@ foreach ($doc['stages'] as $index=>$name) {
 }
 if ($format==='html') {
     $insert['<time id="updated">'.$doc['updated'].'</time>']='<time id="updated">'.$latest.'</time>';
-    echo strtr(file_get_contents($html),$insert);
+    echo strtr($page,$insert);
 } elseif ($format==='json') {
     $doc['updated']=$latest;
     $doc['entries']=$rows;
