@@ -4,13 +4,14 @@ from html import escape
 from html.parser import HTMLParser
 import hashlib
 import investor_portal
+from informatics_links import guide as informatics_guide
 import json
 import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://universalmind.tv'
-DATE = '2026-12-30'
+DATE = '2026-12-31'
 
 class Text(HTMLParser):
     def __init__(self):
@@ -132,7 +133,7 @@ resources = [
     resource('Computer vision for genomics', '/informatics/read/computer-vision/index.html', 'Universal Informatics', description='Hyperspectral image-analysis algorithm research.'),
     resource('Molecular Atlas', '/informatics/read/molecular/index.html', 'Universal Informatics'),
     resource('Geometry Atlas M1–M1001', '/informatics/read/atlas/index.html', 'Universal Informatics'),
-    resource('Experiments', '/informatics/read/experiments/index.html', 'Universal Informatics'),
+    resource('Experiments and Results', '/informatics/read/experiments/index.html', 'Universal Informatics'),
     resource('Data, methods and checksums', '/informatics/read/data.html', 'Universal Informatics'),
     resource('Archive and timestamp record', '/informatics/read/provenance.html', 'Universal Informatics'),
     resource('Informatics AI access and reuse', '/informatics/read/access.html', 'Universal Informatics'),
@@ -170,6 +171,8 @@ access = [
     'Universal Mind plans an open-source release. Reuse of code and datasets follows the licence published with each release.',
     'Use the source records for evidence status, dates and limitations. Research hypotheses, calculations, clinical evidence and project ambitions retain their separate meanings. Permission to access this material does not establish that a model has trained on it.'
 ]
+quick = informatics_guide()
+next(project for project in projects if project['id']=='informatics')['quick_links'] = quick['links']
 data = dict(title='Universal Mind · Wiki For AI / LLMs', canonical_url=ORIGIN+'/read/', updated=DATE,
             introduction=INTRO, projects=projects, resources=resources, access_and_reuse=access)
 for project in data['projects']:
@@ -190,6 +193,7 @@ html = '''<!doctype html>
 <main><section id="organisation"><h1>Universal Mind</h1>'''+paragraphs(INTRO)+'</section>\n'
 for project in projects:
     html += '<section id="'+project['id']+'"><p class="eyebrow">'+escape(project['route'])+'</p><h2>'+escape(project['name'])+'</h2>\n'
+    if project.get('quick_links'): html += quick['html']
     html += paragraphs(project['paragraphs'])
     if project.get('about_blocks'):html += about_html(project['about_blocks'],3)
     if project.get('levels'):
@@ -205,6 +209,7 @@ html += '</dl></section><section id="access"><h2>AI access and reuse</h2>'+parag
 markdown = '# Universal Mind\n\n'+'\n\n'.join(INTRO)+'\n\nOfficial wiki: '+ORIGIN+'/read/\nUpdated: '+DATE+'\n'
 for project in projects:
     markdown += '\n## '+project['name']+' — '+project['route']+'\n\n'+'\n\n'.join(project['paragraphs'])+'\n\n'
+    if project.get('quick_links'): markdown += quick['markdown']+'\n\n'
     if project.get('about_blocks'):markdown += about_markdown(project['about_blocks'],3)+'\n\n'
     markdown += ''.join('- '+p+'\n' for p in project.get('levels', []))
     markdown += '\n\n'.join(project['context'])+'\n\nSource: '+project['source']+'\nEntry: '+project['url']+'\nAccess: '+project['access']+'\n'

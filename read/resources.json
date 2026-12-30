@@ -1,7 +1,7 @@
 {
   "title": "Universal Mind · Wiki For AI / LLMs",
   "canonical_url": "https://universalmind.tv/read/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "introduction": [
     "Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.",
     "Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with festival partnerships welcoming more than 60,000 patrons across two weekends.",
@@ -201,7 +201,29 @@
         }
       ],
       "context": [],
-      "source_sha256": "1153d6f15239eb7437d2aa1849a5814727a4b5221b20542b0b51622ff88a3a54"
+      "quick_links": [
+        {
+          "label": "Research Centre",
+          "url": "https://universalmind.tv/informatics/research/"
+        },
+        {
+          "label": "Learning Centre",
+          "url": "https://universalmind.tv/informatics/research/learning/"
+        },
+        {
+          "label": "Lab",
+          "url": "https://universalmind.tv/informatics/lab/"
+        },
+        {
+          "label": "Quantum Bioinformatics Agent",
+          "url": "https://universalmind.tv/informatics/quantum/"
+        },
+        {
+          "label": "View experiments and results",
+          "url": "https://universalmind.tv/informatics/read/experiments/index.html"
+        }
+      ],
+      "source_sha256": "17bcf7cb0d13da07084fcd1bf2df26d5216efeb5f1a96051481e4fa33501abdc"
     }
   ],
   "resources": [
@@ -574,7 +596,7 @@
       "description": ""
     },
     {
-      "title": "Experiments",
+      "title": "Experiments and Results",
       "url": "https://universalmind.tv/informatics/read/experiments/index.html",
       "project": "Universal Informatics",
       "format": "HTML",
@@ -615,7 +637,7 @@
     },
     {
       "title": "Complete dataset manifest",
-      "url": "https://universalmind.tv/informatics/exports/manifest-e6be8ceeed685e8895fb84974752cd2eb269becdb4c8b8444d2196963ecdf74d.json",
+      "url": "https://universalmind.tv/informatics/exports/manifest-8582568d89e1c05e1530311cf25b3a8809094612e262d7f8011cdf9affc35f9e.json",
       "project": "Universal Informatics",
       "format": "JSON",
       "access": "Public",

@@ -122,3 +122,48 @@ html:not(.embedded) .masthead .brand { width: auto }
   #experience .experience-actions { justify-content: flex-end }
   #experience #record-navigation { margin-right: auto }
 }
+
+/* One disclosure across the immersive shell, research pages and Lab. */
+.inf-masthead [data-global-menu] {
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  max-width:calc(100vw - 30px);
+}
+.inf-masthead [data-global-menu] .atlas-group {position:relative}
+.inf-masthead [data-global-menu] .atlas-disclosure {
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  width:100%;box-sizing:border-box;cursor:pointer;text-align:left;
+  color:var(--copy,inherit);background:transparent;border:0;padding:10px 18px;
+  font:11px/1.6 Arial,sans-serif;letter-spacing:.05em;min-height:42px;
+}
+.inf-masthead [data-global-menu] .atlas-disclosure::after {
+  content:"";width:6px;height:6px;flex:none;border-right:1.5px solid;border-bottom:1.5px solid;
+  transform:rotate(45deg);margin:0 2px 3px auto
+}
+.inf-masthead [data-global-menu] .atlas-disclosure[aria-expanded=true]::after {transform:rotate(225deg);margin-bottom:-2px}
+.inf-masthead [data-global-menu] .atlas-group [hidden] {display:none!important}
+.inf-masthead [data-global-menu] .atlas-group [role=menu] {margin-left:16px;border-left:1px solid #949da559}
+.inf-masthead [data-global-menu] .atlas-disclosure:is(:hover,:focus-visible,[aria-expanded=true]),
+.inf-masthead [data-global-menu] .atlas-group:has(a[aria-current=page]) .atlas-disclosure {background:var(--selected,#ffffff10);color:var(--ink,inherit)}
+.inf-masthead [data-global-menu] .atlas-disclosure:focus-visible {outline:1px solid currentColor;outline-offset:-4px}
+.inf-masthead [data-global-menu=lab] .atlas-disclosure {font:inherit;font-size:13px;letter-spacing:normal;padding:9px 12px;min-height:0;color:#e1dce3;text-transform:none}
+.inf-masthead [data-global-menu=quantum] .atlas-disclosure {font:inherit;padding:6px;min-height:0}
+.inf-masthead [data-global-menu].atlas-side {overflow:visible}
+.inf-masthead [data-global-menu].atlas-side .atlas-disclosure::after {transform:rotate(-45deg);margin-bottom:0}
+.inf-masthead [data-global-menu].atlas-side .atlas-group [role=menu] {
+  position:absolute;z-index:2;inset:-8px auto auto calc(100% + 6px);margin:0;min-width:174px;
+  background:var(--panel,#0b1116);border:1px solid var(--rule,#ffffff26);
+  border-radius:10px;padding:7px 0;box-shadow:0 14px 32px #0005;
+}
+.inf-masthead [data-global-menu].atlas-side .atlas-group [role=menu]::before {
+  content:"";position:absolute;inset:0 100% 0 -10px
+}
+.inf-masthead #destinations.atlas-side .atlas-group [role=menu] {background:#1b1820;padding:6px}
+.inf-masthead [data-global-menu=quantum].atlas-side .atlas-group [role=menu] {left:calc(100% + 12px);padding:8px}
+@media (pointer:coarse) {
+  .inf-masthead [data-global-menu] [role=menuitem] {min-height:44px}
+}
+
+#experience .inf-masthead #atlas-menu[data-global-menu],
+#experience .inf-masthead #atlas-menu .atlas-group [role=menu] {background:#0b1116fc}
+#experience .inf-masthead #atlas-menu .atlas-disclosure[aria-expanded=true] {color:#fff;background:#ffffff0e}

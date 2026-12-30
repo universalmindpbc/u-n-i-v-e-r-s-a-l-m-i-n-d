@@ -7,7 +7,7 @@ Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 
 Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.
 
 Official wiki: https://universalmind.tv/read/
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 ## I AM — Watch TV
 
@@ -73,6 +73,12 @@ Access: The festival experience uses the existing invitation login. These About 
 ## Universal Informatics — Explore Research
 
 Bioinformatics platform for mental health. Investigating potential relationships between the Fibonacci sequence and OXTR gene expression.
+
+- [Research Centre](https://universalmind.tv/informatics/research/)
+- [Learning Centre](https://universalmind.tv/informatics/research/learning/)
+- [Lab](https://universalmind.tv/informatics/lab/)
+- [Quantum Bioinformatics Agent](https://universalmind.tv/informatics/quantum/)
+- [View experiments and results](https://universalmind.tv/informatics/read/experiments/index.html)
 
 Does modular compression reveal statistically significant patterns, or merely mathematical elegance?
 
@@ -174,12 +180,12 @@ Access: The research wiki, publication records and download directory are public
 - [Computer vision for genomics](https://universalmind.tv/informatics/read/computer-vision/index.html): Universal Informatics; HTML; Public. Hyperspectral image-analysis algorithm research.
 - [Molecular Atlas](https://universalmind.tv/informatics/read/molecular/index.html): Universal Informatics; HTML; Public.
 - [Geometry Atlas M1–M1001](https://universalmind.tv/informatics/read/atlas/index.html): Universal Informatics; HTML; Public.
-- [Experiments](https://universalmind.tv/informatics/read/experiments/index.html): Universal Informatics; HTML; Public.
+- [Experiments and Results](https://universalmind.tv/informatics/read/experiments/index.html): Universal Informatics; HTML; Public.
 - [Data, methods and checksums](https://universalmind.tv/informatics/read/data.html): Universal Informatics; HTML; Public.
 - [Archive and timestamp record](https://universalmind.tv/informatics/read/provenance.html): Universal Informatics; HTML; Public.
 - [Informatics AI access and reuse](https://universalmind.tv/informatics/read/access.html): Universal Informatics; HTML; Public.
 - [Connect and download: API, MCP, A2A, JSON and CSV](https://universalmind.tv/informatics/connect/): Universal Informatics; HTML; Public. Connection instructions and complete dataset exports; research scope.
-- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-e6be8ceeed685e8895fb84974752cd2eb269becdb4c8b8444d2196963ecdf74d.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
+- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-8582568d89e1c05e1530311cf25b3a8809094612e262d7f8011cdf9affc35f9e.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
 - [Dataset guide](https://universalmind.tv/informatics/exports/README.md): Universal Informatics; Markdown; Public.
 - [Atlas JSON bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-data.zip): Universal Informatics; ZIP / JSON; Public.
 - [Atlas CSV bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-csv.zip): Universal Informatics; ZIP / CSV; Public.

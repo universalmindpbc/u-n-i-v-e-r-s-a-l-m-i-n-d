@@ -3,6 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote, urljoin
 import hashlib, json, re, xml.etree.ElementTree as ET
+import informatics_links
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'Informatics'
@@ -54,6 +55,24 @@ class Document(HTMLParser):
         if tag=='script': self.scripts+=1
         if tag=='title': self.title=True
         if tag=='base': self.base=a.get('href')
+
+# Readers and agents get the same five priorities directly from the landing page.
+quick=informatics_links.guide()
+assert [item['label'] for item in quick['links']]==[
+    'Research Centre','Learning Centre','Lab','Quantum Bioinformatics Agent','View experiments and results']
+assert quick['html'] in (SITE/'read/index.html').read_text()
+assert quick['markdown'] in (SITE/'llms.txt').read_text()
+atlas_labels=['Geometry','Transcription','Molecular','Quantum','Sound','Vision','Language']
+site_map=(SITE/'sitemap/index.html').read_text().split('<main>')[1].split('</main>')[0]
+assert re.findall(r'<(?:summary|a)\b[^>]*>([^<]+)',site_map)==[
+    'About','Atlas',*atlas_labels,'Universal Research','Learning Centre','Lab',
+    'Experiments and Results','Connect your AI','Partners','AI / LLM guide']
+directory=(SITE/'read/experiments/index.html').read_text()
+for record in json.loads((SITE/'quantum/experiments/index.json').read_text())['experiments']:
+    assert 'href="{id}-{revision}.html"'.format(**record) in directory
+for target in ('/informatics/read/crimson/','/informatics/exports/crimson/journal.json',
+               '/informatics/exports/crimson/journal.csv','/informatics/exports/crimson/journal.md'):
+    assert 'href="'+target+'"' in directory
 
 # The overview opens with About. The main navigation leads into Learning and Lab.
 overview=(SITE/'read/index.html').read_text().split('<main>',1)[1].split('</main>',1)[0]

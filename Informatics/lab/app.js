@@ -370,7 +370,7 @@ if(location.hash==='#shen')experiment(api,'shen')
 const nav=$('#navigation'),destinations=$('#destinations')
 function toggleMenu(open,last=false){
   destinations.hidden=!open;nav.setAttribute('aria-expanded',open)
-  if(open)destinations.querySelector(last?'a:last-child':'a')?.focus()
+  if(open)destinations.querySelector(last?':scope > a:last-child':'a')?.focus()
 }
 nav.onclick=()=>toggleMenu(destinations.hidden)
 nav.addEventListener('keydown',e=>{

@@ -1,7 +1,18 @@
 /* Direct paths into the four research experiences. Keep the existing launch centre. */
+#landing .research-shortcuts {
+  position:absolute;left:50%;transform:translateX(-50%);bottom:max(16px,calc(9svh - 50px));
+  width:min(820px,91vw);display:flex;flex-direction:column;align-items:center;
+}
+#landing .experiment-link {
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:44px;margin-top:6px;padding:0 12px;text-decoration:none;
+  color:#d5dde0;background:#030407b8;font:400 12px/1.45 Arial,Helvetica,sans-serif;letter-spacing:.075em
+}
+#landing .experiment-link svg {width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+#landing .experiment-link:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:5px}
+#landing .experiment-link:focus-visible{outline:1px solid #cddfea;outline-offset:1px}
 #landing .research-paths {
-  position:absolute;left:50%;transform:translateX(-50%);bottom:max(60px,9svh);
-  width:min(820px,91vw);display:grid;grid-template-columns:repeat(4,1fr);
+  position:relative;width:100%;display:grid;grid-template-columns:repeat(4,1fr);
   order:0;gap:0;padding:12px 0;isolation:isolate;
   background:linear-gradient(90deg,transparent,#06070ae6 12%,#08090bf0 50%,#06070ae6 88%,transparent);
   backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)
@@ -33,18 +44,18 @@
 .research-paths a:focus-visible{outline:1px solid var(--pearl);outline-offset:-2px}
 @media(prefers-reduced-motion:no-preference){.research-paths a:is(:hover,:focus-visible) svg{transform:translateY(-2px) scale(1.09)}}
 @media(max-width:780px){
-  #landing .research-paths{width:min(96vw,620px)}
+  #landing .research-shortcuts{width:min(96vw,620px)}
   #landing .research-paths a{font-size:11px;letter-spacing:.04em}
   .research-paths svg{width:32px;height:32px}
 }
 @media(max-width:610px){
-  #landing .research-paths{grid-template-columns:1fr 1fr;bottom:max(48px,7svh);width:min(96vw,410px);padding:4px 0}
+  #landing .research-paths{grid-template-columns:1fr 1fr;width:min(96vw,410px);padding:4px 0}
   .research-paths a:nth-child(3)::before{display:none}
   #landing .research-paths a{min-height:73px;gap:5px;letter-spacing:.025em}
   #landing .access-shell{transform:translateY(-6svh)}
 }
 @media(max-height:660px){
-  #landing .research-paths{bottom:39px;padding:2px 0}
+  #landing .research-paths{padding:2px 0}
   #landing .research-paths a{min-height:55px;font-size:10px;gap:4px}
   .research-paths svg{width:25px;height:25px}
   #landing .access-shell{transform:translateY(-9svh);padding:6px}
@@ -53,15 +64,15 @@
 }
 @media(max-height:455px){
   #landing{overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;padding:18px 0 40px}
-  #landing .research-paths,#landing .access-shell{position:relative;inset:auto;transform:none;flex-shrink:0}
+  #landing .research-shortcuts,#landing .access-shell{position:relative;inset:auto;transform:none;flex-shrink:0}
   #landing .ai-wiki-link{position:relative;align-self:flex-start;bottom:auto}
 }
 /* Leave a separate lower edge for the Universal One control and the wiki. */
 @media(min-height:456px) and (max-width:1080px){
-  #landing .research-paths{bottom:max(106px,calc(94px + env(safe-area-inset-bottom)))}
+  #landing .research-shortcuts{bottom:max(56px,calc(44px + env(safe-area-inset-bottom)))}
 }
 @media(min-height:456px) and (max-width:610px){
-  #landing .research-paths{bottom:max(88px,calc(82px + env(safe-area-inset-bottom)))}
+  #landing .research-shortcuts{bottom:max(76px,calc(64px + env(safe-area-inset-bottom)))}
 }
 @media(max-height:560px) and (min-height:456px){
   #landing .access-shell{transform:translateY(-15svh)}
@@ -86,4 +97,16 @@
   #landing .access-shell{padding:3px}
   #landing .access-flower{width:40px}
   #landing .access-title{margin-bottom:12px}
+}
+
+@media (max-width:610px) {
+  #landing .experiment-link{font-size:11px;letter-spacing:.05em;margin-top:2px}
+  #landing .access-shell{transform:translateY(-10svh)}
+}
+@media (min-height:456px) and (max-height:660px) and (max-width:610px) {
+  #landing .access-shell{transform:translateY(-19svh)}
+}
+@media (max-height:455px) {
+  #landing .research-shortcuts{width:100%}
+  #landing .experiment-link{min-height:38px;margin-top:0}
 }
