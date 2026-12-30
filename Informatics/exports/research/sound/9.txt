@@ -112,7 +112,21 @@ Oxytocin
 
 Trust FactorSubchapter Trust Factor: 1 of 3
 
-6 papers
+7 papers
+
+ Biological principles for music and mental health (https://www.nature.com/articles/s41398-023-02671-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
+
+ Translational Psychiatry (Nature Portfolio) · 2023
+
+ Research review
+
+ Study summary
+
+Daniel L. Bowling describes the role of dopamine in musical chills. He proposes that when people share music, oxytocin may heighten their pleasure by strengthening dopamine signals.
+
+The review leaves open whether oxytocin is released at the moment of a chill.
+
+ Read publication ↗ (https://www.nature.com/articles/s41398-023-02671-4)Citation details (/informatics/read/publications/pmid-38049408-98157081.html)
 
  Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 
@@ -278,21 +292,7 @@ Music and connection
 
 Trust FactorSubchapter Trust Factor: 1 of 3
 
-5 papers
-
- Biological principles for music and mental health (https://www.nature.com/articles/s41398-023-02671-4) Paper Trust Factor: 1 of 3 · peer-reviewed publication
-
- Translational Psychiatry (Nature Portfolio) · 2023
-
- Research review
-
- Study summary
-
-The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.
-
-The two lines of evidence do not demonstrate a simultaneous chemical event.
-
- Read publication ↗ (https://www.nature.com/articles/s41398-023-02671-4)Citation details (/informatics/read/publications/pmid-38049408-98157081.html)
+4 papers
 
  The neurochemistry of music (https://pubmed.ncbi.nlm.nih.gov/23541122/) Paper Trust Factor: 1 of 3 · peer-reviewed publication
 

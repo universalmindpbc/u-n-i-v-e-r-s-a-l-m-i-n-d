@@ -207,6 +207,36 @@
         "title": "Oxytocin",
         "papers": [
           {
+            "id": "frisson-principles",
+            "title": "Biological principles for music and mental health",
+            "authors": "Daniel L. Bowling",
+            "year": 2023,
+            "journal": "Translational Psychiatry",
+            "urls": [
+              "https://www.nature.com/articles/s41398-023-02671-4"
+            ],
+            "doi": "10.1038/s41398-023-02671-4",
+            "pmid": "38049408",
+            "collections": [
+              "sound"
+            ],
+            "design": "Research review",
+            "aliases": [],
+            "categories": [
+              "Frisson"
+            ],
+            "targets": [],
+            "summary": "Daniel L. Bowling describes the role of dopamine in musical chills. He proposes that when people share music, oxytocin may heighten their pleasure by strengthening dopamine signals.",
+            "limitation": "The review leaves open whether oxytocin is released at the moment of a chill.",
+            "citationCount": null,
+            "quotes": [],
+            "sourcePages": [],
+            "paperTrustAssessment": {
+              "score": 1
+            },
+            "recordId": "pmid-38049408"
+          },
+          {
             "id": "frisson-slow",
             "title": "Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music",
             "authors": "Ooishi Y, Mukai H, Watanabe K, Kawato S, Kashino M.",
@@ -532,36 +562,6 @@
         "title": "Music and connection",
         "papers": [
           {
-            "id": "frisson-principles",
-            "title": "Biological principles for music and mental health",
-            "authors": "Bowling DL.",
-            "year": 2023,
-            "journal": "Transl Psychiatry",
-            "urls": [
-              "https://www.nature.com/articles/s41398-023-02671-4"
-            ],
-            "doi": "10.1038/s41398-023-02671-4",
-            "pmid": "38049408",
-            "collections": [
-              "sound"
-            ],
-            "design": "Research review",
-            "aliases": [],
-            "categories": [
-              "Frisson"
-            ],
-            "targets": [],
-            "summary": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
-            "limitation": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
-            "citationCount": null,
-            "quotes": [],
-            "sourcePages": [],
-            "paperTrustAssessment": {
-              "score": 1
-            },
-            "recordId": "pmid-38049408"
-          },
-          {
             "id": "frisson-chemistry",
             "title": "The neurochemistry of music",
             "authors": "Chanda ML, Levitin DJ.",
@@ -862,6 +862,35 @@
       }
     },
     {
+      "id": "pmid-38049408",
+      "title": "Biological principles for music and mental health",
+      "authors": "Daniel L. Bowling",
+      "year": 2023,
+      "journal": "Translational Psychiatry",
+      "urls": [
+        "https://www.nature.com/articles/s41398-023-02671-4"
+      ],
+      "doi": "10.1038/s41398-023-02671-4",
+      "pmid": "38049408",
+      "collections": [
+        "sound"
+      ],
+      "design": "Research review",
+      "aliases": [],
+      "categories": [
+        "Frisson"
+      ],
+      "targets": [],
+      "summary": "Daniel L. Bowling describes the role of dopamine in musical chills. He proposes that when people share music, oxytocin may heighten their pleasure by strengthening dopamine signals.",
+      "limitation": "The review leaves open whether oxytocin is released at the moment of a chill.",
+      "citationCount": null,
+      "quotes": [],
+      "sourcePages": [],
+      "paperTrustAssessment": {
+        "score": 1
+      }
+    },
+    {
       "id": "pmid-29211795",
       "title": "Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music",
       "authors": "Ooishi Y, Mukai H, Watanabe K, Kawato S, Kashino M.",
@@ -1144,35 +1173,6 @@
       "targets": [],
       "summary": "The number of pleasurable chills was related to an opioid receptor signal in a brain region involved in reward.",
       "limitation": "This association does not time a chemical change at an individual chill.",
-      "citationCount": null,
-      "quotes": [],
-      "sourcePages": [],
-      "paperTrustAssessment": {
-        "score": 1
-      }
-    },
-    {
-      "id": "pmid-38049408",
-      "title": "Biological principles for music and mental health",
-      "authors": "Bowling DL.",
-      "year": 2023,
-      "journal": "Transl Psychiatry",
-      "urls": [
-        "https://www.nature.com/articles/s41398-023-02671-4"
-      ],
-      "doi": "10.1038/s41398-023-02671-4",
-      "pmid": "38049408",
-      "collections": [
-        "sound"
-      ],
-      "design": "Research review",
-      "aliases": [],
-      "categories": [
-        "Frisson"
-      ],
-      "targets": [],
-      "summary": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
-      "limitation": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
       "citationCount": null,
       "quotes": [],
       "sourcePages": [],

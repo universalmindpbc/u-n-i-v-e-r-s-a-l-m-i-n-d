@@ -112,6 +112,24 @@
       "recordId": "frisson-eyes"
     },
     {
+      "id": "principles",
+      "group": "Oxytocin",
+      "title": "What might link musical chills and oxytocin?",
+      "source": "Daniel L. Bowling · 2023",
+      "method": "Research review",
+      "timing": "Across studies",
+      "finding": "Daniel L. Bowling describes the role of dopamine in musical chills. He proposes that when people share music, oxytocin may heighten their pleasure by strengthening dopamine signals.",
+      "limit": "The review leaves open whether oxytocin is released at the moment of a chill.",
+      "url": "https://www.nature.com/articles/s41398-023-02671-4",
+      "publication": "Biological principles for music and mental health",
+      "journal": "Translational Psychiatry",
+      "year": 2023,
+      "authors": "Daniel L. Bowling",
+      "doi": "10.1038/s41398-023-02671-4",
+      "pmid": "38049408",
+      "recordId": "pmid-38049408"
+    },
+    {
       "id": "slow",
       "group": "Oxytocin",
       "title": "Oxytocin after slow piano music",
@@ -290,24 +308,6 @@
       "doi": "10.1007/s00259-025-07232-z",
       "pmid": null,
       "recordId": "frisson-opioids"
-    },
-    {
-      "id": "principles",
-      "group": "Music and connection",
-      "title": "How music brings people together",
-      "source": "Biological principles for music and mental health · Translational Psychiatry",
-      "method": "Research review",
-      "timing": "Across studies",
-      "finding": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
-      "limit": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
-      "url": "https://www.nature.com/articles/s41398-023-02671-4",
-      "publication": "Biological principles for music and mental health",
-      "journal": "Transl Psychiatry",
-      "year": 2023,
-      "authors": "Bowling DL.",
-      "doi": "10.1038/s41398-023-02671-4",
-      "pmid": "38049408",
-      "recordId": "pmid-38049408"
     },
     {
       "id": "chemistry",

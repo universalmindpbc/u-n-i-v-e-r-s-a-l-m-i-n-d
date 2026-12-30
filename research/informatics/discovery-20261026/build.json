@@ -1,5 +1,5 @@
 {
-  "datasetManifestSHA256": "4eacf08afa2dd75384b93c579806211820b05691ddc6f31206d90b449738ec90",
+  "datasetManifestSHA256": "5755783011f2a3ae94a654de83c68d828fc78db8383969c442f178b70de31024",
   "generatedAt": "2026-10-26",
   "publications": 1638,
   "atlas": 1001,
@@ -8,7 +8,7 @@
   "sourceHashes": [
     {
       "path": "library.js",
-      "sha256": "a9a1b3e97af5e86dfe47a6c1f6d69a3cb994de951937d035980cda5a38032d08"
+      "sha256": "08605535170a58a56328e28d7a9f393387dadb85c92f25f2bb7d3ff359f60fe8"
     },
     {
       "path": "library-data/sound-edition.json",
@@ -76,14 +76,14 @@
     },
     {
       "path": "library-data/frisson-expansion.json",
-      "sha256": "b03e73907c369ea3de9217d9c0709b8f02a6ea5fc994a52b9fa5ec8db4b7c68b"
+      "sha256": "aa95cc6eff9c216cea2bc5c394aadfb53efb1a111c793d9d7121bd144b800802"
     },
     {
       "path": "library-model.js",
       "sha256": "e89672a5800404bbc9b22a61b713c890cec6b2b0da6c21a3f488b95973a6310d"
     }
   ],
-  "publicationRecordSHA256": "8eab4d2b8133c8e1c9c63d364100def0d9ce38399fcb6448bdc465fd0121488b",
+  "publicationRecordSHA256": "403db242c8524696d56c2d094e91678a50f633be166e4dc002932edc86ea6c45",
   "canonicalPaths": [
     "",
     "research/learning/",

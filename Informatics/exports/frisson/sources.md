@@ -70,6 +70,16 @@ Pupils widened around moments of musical chills. The researchers also compared l
 
 ## Oxytocin
 
+### What might link musical chills and oxytocin?
+
+[Daniel L. Bowling · 2023](https://www.nature.com/articles/s41398-023-02671-4)
+
+Research review · Across studies
+
+Daniel L. Bowling describes the role of dopamine in musical chills. He proposes that when people share music, oxytocin may heighten their pleasure by strengthening dopamine signals.
+
+**Limit** The review leaves open whether oxytocin is released at the moment of a chill.
+
 ### Oxytocin after slow piano music
 
 [Ooishi and colleagues · 2017](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075)
@@ -177,16 +187,6 @@ The number of pleasurable chills was related to an opioid receptor signal in a b
 **Limit** This association does not time a chemical change at an individual chill.
 
 ## Music and connection
-
-### How music brings people together
-
-[Biological principles for music and mental health · Translational Psychiatry](https://www.nature.com/articles/s41398-023-02671-4)
-
-Research review · Across studies
-
-The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.
-
-**Limit** The two lines of evidence do not demonstrate a simultaneous chemical event.
 
 ### Music and the chemistry of connection
 

@@ -1,6 +1,6 @@
 {
   "schema": "universal-informatics/complete-dataset/v1",
-  "dataset_version": "e6be8ceeed685e8895fb84974752cd2eb269becdb4c8b8444d2196963ecdf74d",
+  "dataset_version": "8582568d89e1c05e1530311cf25b3a8809094612e262d7f8011cdf9affc35f9e",
   "sources": [
     {
       "id": "atlas-guides/computer-vision-atlas.csv",
@@ -137,7 +137,7 @@
     {
       "id": "library-data/frisson-expansion.json",
       "source_path": "library-data/frisson-expansion.json",
-      "sha256": "b03e73907c369ea3de9217d9c0709b8f02a6ea5fc994a52b9fa5ec8db4b7c68b",
+      "sha256": "aa95cc6eff9c216cea2bc5c394aadfb53efb1a111c793d9d7121bd144b800802",
       "format": "json"
     },
     {
@@ -52422,49 +52422,49 @@
   "downloads": {
     "json": {
       "file": "informatics-complete.json.gz",
-      "bytes": 81878346,
-      "uncompressed_bytes": 795755133,
-      "sha256": "a1b7cb4741f7d860eb03ec3e0ebc6e1013c56430a9044e806afba136459b7c31",
-      "uncompressed_sha256": "2ca6cbb40479c9b8420a3767cd09f6b5a94e33a31e4acb474a8f512cbef349cb",
+      "bytes": 81878263,
+      "uncompressed_bytes": 795755301,
+      "sha256": "b7bc13ee97c6100d01444702fb834108864493d7cdb3436657d23b48e8a1bf3e",
+      "uncompressed_sha256": "ee7c2dfc2b71124e5a69db0822cecb6785f5cc16d4fad40a2781dd39188bc789",
       "parts": [
         {
-          "file": "part-6fd8cb699597869c27ddcca8069250fcde9952fc6b0c971fdccca4ec9d96331b.bin",
+          "file": "part-d64b9de1a2a9e92e7efe28d58a6be309b7bcd1166e89fef64865492193334f91.bin",
           "bytes": 50331648,
-          "sha256": "6fd8cb699597869c27ddcca8069250fcde9952fc6b0c971fdccca4ec9d96331b"
+          "sha256": "d64b9de1a2a9e92e7efe28d58a6be309b7bcd1166e89fef64865492193334f91"
         },
         {
-          "file": "part-2b6ca29eb1f1e1c0423485211efe5814b93a4f911428acb5e29aa250bc6633f6.bin",
-          "bytes": 31546698,
-          "sha256": "2b6ca29eb1f1e1c0423485211efe5814b93a4f911428acb5e29aa250bc6633f6"
+          "file": "part-212f7bfe56670f91ad0e990348e8887e33844929c75c76797d4c4a2d8728b1d3.bin",
+          "bytes": 31546615,
+          "sha256": "212f7bfe56670f91ad0e990348e8887e33844929c75c76797d4c4a2d8728b1d3"
         }
       ]
     },
     "csv": {
       "file": "informatics-complete.csv.gz",
-      "bytes": 152158359,
-      "uncompressed_bytes": 2485956301,
-      "sha256": "708d6d5185a69f79665a95d27dc55bbd2ae4e6e3c4b0159db3afe3ee7d26afb2",
-      "uncompressed_sha256": "ac7d540e0dabe21ce917899f904cd32d64d4977785ecc1965e5705f94e36760e",
+      "bytes": 152158186,
+      "uncompressed_bytes": 2485956469,
+      "sha256": "bc929992f3b5555408feb1062ec19c9b8f165daa6f5008ae77f92ce150537afc",
+      "uncompressed_sha256": "8e1a8c8e9e044536f732f381cc66ebed2e4ed06ec53b20a105e2b9447eede059",
       "parts": [
         {
-          "file": "part-af46de8bdd6981692a129e71558315bdd18a69f217b095ee7183e235f5c654f1.bin",
+          "file": "part-e3a61e1724fd01a0a42ceb17d9eb6980cdbffce684a675cd214e0f64fe944495.bin",
           "bytes": 50331648,
-          "sha256": "af46de8bdd6981692a129e71558315bdd18a69f217b095ee7183e235f5c654f1"
+          "sha256": "e3a61e1724fd01a0a42ceb17d9eb6980cdbffce684a675cd214e0f64fe944495"
         },
         {
-          "file": "part-52a037a9e460d42ccdf4d4ed985c918658f883dbf9f12daced8e7f79c66875e0.bin",
+          "file": "part-21aea0ed3b97f22db0397ac5886fb0415b349bd0644d74d0546256715cea1c10.bin",
           "bytes": 50331648,
-          "sha256": "52a037a9e460d42ccdf4d4ed985c918658f883dbf9f12daced8e7f79c66875e0"
+          "sha256": "21aea0ed3b97f22db0397ac5886fb0415b349bd0644d74d0546256715cea1c10"
         },
         {
-          "file": "part-804da642ec4b6e7cd40563b06b91d2ce6e227c8ff8e6185b22b0648bad06ddb5.bin",
+          "file": "part-66bccdb0d7a22b5a5713ec8e9c0b89eb45866872f4922845dc0953069f38f1ba.bin",
           "bytes": 50331648,
-          "sha256": "804da642ec4b6e7cd40563b06b91d2ce6e227c8ff8e6185b22b0648bad06ddb5"
+          "sha256": "66bccdb0d7a22b5a5713ec8e9c0b89eb45866872f4922845dc0953069f38f1ba"
         },
         {
-          "file": "part-8068ee30b477bd3b068f08d1da95f509b9381bfbd4bd6fd7ca8c781c1c683e7d.bin",
-          "bytes": 1163415,
-          "sha256": "8068ee30b477bd3b068f08d1da95f509b9381bfbd4bd6fd7ca8c781c1c683e7d"
+          "file": "part-e402a42b10dcb024a103b08b58bfcd577ee49df7fa476be5b1d0d8a3b0972736.bin",
+          "bytes": 1163242,
+          "sha256": "e402a42b10dcb024a103b08b58bfcd577ee49df7fa476be5b1d0d8a3b0972736"
         }
       ]
     }
