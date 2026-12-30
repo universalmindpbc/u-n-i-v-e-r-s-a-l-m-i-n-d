@@ -168,27 +168,26 @@ def learning():
     head=re.sub(r'<link [^>]+/recommendations.css[^>]+>|<script [^>]+/recommendations.js[^>]+></script>','',head)
     head=head.replace('music.js?v=20261207-music-4','music.js?v=frisson-1230d').replace('</head>','<link rel="stylesheet" href="/informatics/research/learning/frisson/frisson.css?v=frisson-1230d"></head>')
     pause=re.search(r'<button class="network-motion".*?</button>',src).group()
-    from build_music_learning import ARROW, CHEVRON, study_card, category_tabs
+    from build_music_learning import CHEVRON, study_card, category_tabs
     diagram=src[src.index('<div class="biology-map">'):src.index('<div class="biology-reader">')]
     immersion='https://www.getimmersion.com/the-science-of-value-measurement#:~:text=infer%20the%20release%20of%20oxytocin%20and%20dopamine'
     stages=[
         ('Frisson','When do you feel the chill?',
-         '<p>The bass drops out. As the beat returns, a shiver runs down your arms. Tap when you feel it. That marks the moment we want to study.</p><p>Now imagine hearing the same drop again without the chill. What changes between those two moments?</p>','drop'),
+         '<p>The bass drops out. As the beat returns, a shiver runs down your arms. Tap when you feel it. That marks the moment we want to study.</p><p>Now imagine hearing the same drop again without the chill. What changes between those two moments?</p>'),
         ('Physiological markers','What changes in your body?',
-         '<p>We compare individual heartbeats, breathing and tiny changes in sweat in the seconds around your tap.</p><p>You can feel a chill while your heart rate stays steady. A minute-long average can also hide a brief change.</p>','heart'),
+         '<p>We compare individual heartbeats, breathing and tiny changes in sweat in the seconds around your tap.</p><p>You can feel a chill while your heart rate stays steady. A minute-long average can also hide a brief change.</p>'),
         ('Spectral fingerprint','Does your skin reflect light differently?',
-         '<p>We look for a pattern in the colours of light reflected from your cheek. If the same pattern returns with each chill, we call it a candidate spectral fingerprint.</p><p>We also check whether a change in lighting, movement or your pulse explains it.</p>',None),
+         '<p>We look for a pattern in the colours of light reflected from your cheek. If the same pattern returns with each chill, we call it a candidate spectral fingerprint.</p><p>We also check whether a change in lighting, movement or your pulse explains it.</p>'),
         ('Oxytocin','Where does oxytocin fit?',
          f'<p><strong>Inference.</strong> We compare the timing of your chill with your <a href="{immersion}" target="_blank" rel="noopener noreferrer">Immersion SIX Value score</a>. Immersion uses subtle changes in heart rhythm to infer the release of oxytocin and dopamine. This gives us a non-invasive clue about timing.</p>'
          '<p><strong>Hormone.</strong> Additionally, do independent samples show a difference in oxytocin between listening periods with and without a chill?</p>'
-         '<p><strong>Gene.</strong> We plan to measure OXTR gene expression.</p>','slow'),
+         '<p><strong>Gene.</strong> Our PhD research investigates whether OXTR gene transcription changes during frisson.</p>'),
     ]
     controls=panels=''
-    for i,(label,title,copy,study) in enumerate(stages):
+    for i,(label,title,copy) in enumerate(stages):
         controls+=f'<button type="button" data-biology="{i}" aria-pressed="{str(i==0).lower()}">{label}</button>'
-        evidence=f'<a class="text-link" href="#study-{study}">See the study {ARROW}</a>' if study else ''
         hidden=' hidden' if i else ''
-        panels+=f'<article data-biology-panel="{i}"{hidden}><h3>{title}</h3>{copy}{evidence}</article>'
+        panels+=f'<article data-biology-panel="{i}"{hidden}><h3>{title}</h3>{copy}</article>'
     groups=[(g.lower().replace(' ','-'),g,{r['id'] for r in SOURCES if r['group']==g})
             for g in dict.fromkeys(r['group'] for r in SOURCES)]
     refs={r['id']:r for r in SOURCES}
@@ -221,7 +220,7 @@ def learning():
 <section id="hypothesis" class="section hypothesis-section"><div class="section-intro"><h2>A Universal Mind hypothesis</h2><p>We think a chill during electronic music may coincide with oxytocin release. Can we recognise that moment in your body signals and the light reflected from your face?</p><p>Crimson Lab compares the same passage with and without a reported chill. We want to see which changes follow the chill and which follow the beat.</p></div>
 <figure class="network-figure" data-network-playing="false">{triangle()}<figcaption><span>These are the links we want to test.</span>{pause}</figcaption></figure>
 <details class="study-detail hypothesis-detail"><summary>Crimson Lab’s opening hypothesis {CHEVRON}</summary><div class="detail-content"><p>{QUESTION}</p><p>{link(PUBLIC+'#hypothesis','Read the original journal entry')}</p></div></details></section>
-<section id="publications" class="section publication-section"><div class="section-intro"><h2>What does the research say?</h2><p>Researchers have linked dopamine release to musical pleasure. Oxytocin studies often compare samples taken minutes apart. We still want to know what happens at the moment of a chill.</p></div>
+<section id="publications" class="section publication-section"><div class="section-intro"><h2>What have other researchers found?</h2><p>Researchers have linked dopamine release to musical pleasure. Oxytocin studies often compare samples taken minutes apart. Our question is what happens at the moment of a chill.</p></div>
 <div class="outcome-tabs" role="group" aria-label="Research category">{category_tabs(groups)}</div><p id="music-research-count" data-unit="source" role="status" aria-live="polite">All research · {len(cards)} sources</p>
 <div class="study-grid" id="music-studies">{''.join(cards)}</div>
 <details class="study-detail"><summary>Download the research {CHEVRON}</summary><div class="detail-content">{buttons('frisson')}</div></details></section></main></body></html>'''

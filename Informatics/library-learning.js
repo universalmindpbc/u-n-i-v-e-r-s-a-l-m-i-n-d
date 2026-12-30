@@ -6,6 +6,7 @@
  const mantraURL='/informatics/research/learning/subaudible-mantra/';
  const musicURL='/informatics/research/learning/music/';
  const modules={
+  frisson:{id:'frisson',url:'/informatics/research/learning/frisson/',title:'Universal Learning · Frisson',frameTitle:'Frisson: Can electronic music influence oxytocin pathways?',closeLabel:'Close Frisson learning module'},
   music:{id:'music',url:musicURL,title:'Universal Learning · Music',frameTitle:'Music · Brain, body and wellbeing',closeLabel:'Close music learning module'},
   emdr:{id:'emdr',url:moduleURL,title:'Universal Learning · EMDR',frameTitle:'EMDR · Movement, memory and recovery',closeLabel:'Close EMDR learning module'},
   mantra:{id:'mantra',url:mantraURL,title:'Universal Learning · Sub-audible mantra',frameTitle:'Sub-audible mantra · Language, mind and connection',closeLabel:'Close mantra learning module'}
@@ -21,7 +22,9 @@
  let dialog,frame,opener,activeModule;
  function closeLearning(){if(dialog?.open)dialog.close();}
  function openLearning(link){
-  opener=link;activeModule=link.hasAttribute('data-music-learning')?modules.music:link.hasAttribute('data-mantra-learning')?modules.mantra:modules.emdr;
+  activeModule=Object.values(modules).find(module=>link.hasAttribute(`data-${module.id}-learning`));
+  if(!activeModule)return;
+  opener=link;
   if(!dialog){
    dialog=host.createElement('dialog');dialog.className='learning-lightbox';
    dialog.setAttribute('aria-labelledby','research-learning-title');
@@ -61,8 +64,9 @@
   frame.title=activeModule.frameTitle;
   frame.src=activeModule.url+'?embedded=1';dialog.showModal();
  }
+ const learningSelector=Object.keys(modules).map(id=>`[data-${id}-learning]`).join(',');
  document.addEventListener('click',event=>{
-  const link=event.target.closest('[data-emdr-learning],[data-mantra-learning],[data-music-learning]');
+  const link=event.target.closest(learningSelector);
   if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
   event.preventDefault();event.stopImmediatePropagation();openLearning(link);
  },true);
@@ -70,12 +74,28 @@
  function attach(){
   const contents=content.querySelector('.edition-intro');
   const soundOpening=contents||content.querySelector('.chapter-opening');
-  if(soundOpening&&document.querySelector('[data-collection="sound"][aria-pressed="true"]')&&window.UniversalResearchContext?.().collection==='sound'&&!content.querySelector('[data-music-learning]')){
-   const card=document.createElement('a');card.href=musicURL;
-   card.className='research-learning-card music-learning-card';card.dataset.musicLearning='';
+  const context=window.UniversalResearchContext?.();
+  if(soundOpening&&context?.collection==='sound'&&document.querySelector('[data-collection="sound"][aria-pressed="true"]')&&!content.querySelector('[data-music-learning],[data-frisson-learning]')){
+   const isFrisson=!contents&&context.chapter===9;
+   const lesson=isFrisson?modules.frisson:modules.music;
+   const card=document.createElement('a');
+   card.href=lesson.url;
+   card.className=`research-learning-card ${lesson.id}-learning-card`;
+   card.setAttribute(`data-${lesson.id}-learning`,'');
    card.setAttribute('aria-haspopup','dialog');
-   card.innerHTML='<span class="learning-card-art" aria-hidden="true"><svg viewBox="0 0 500 420" class="music-entry-graph"><path d="M20 210h35l20-30 20 70 20-140 20 190 20-240 20 285 20-200 20 120 20-70 20 15 20-50 20 130 20-190 20 250 20-200 20 95 20-40h55"/></svg></span><span class="learning-card-copy"><span class="eyebrow">Universal Learning / Music</span><strong>How music affects us.</strong><span>Explore the brain, body, human needs and research.</span><span class="learning-card-link">Explore music <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>';
-   soundOpening.before(card);
+   const art=isFrisson
+    ? '<svg class="frisson-entry-graph" viewBox="88 0 424 350"><defs><linearGradient id="frisson-entry-line"><stop stop-color="#51dccb"/><stop offset=".5" stop-color="#ff88ab"/><stop offset="1" stop-color="#ba9aff"/></linearGradient></defs><g fill="none" stroke="url(#frisson-entry-line)" stroke-width="3"><path d="M300 34 136 304H464Z M300 34V215L136 304 M300 215 464 304"/><path d="M300 139 366 177V253L300 291 234 253V177Z"/><path d="M136 304 300 139 464 304 234 177 300 34 366 177 136 304" opacity=".55"/></g><circle cx="300" cy="34" r="7" fill="#ff88ab"/><circle cx="464" cy="304" r="7" fill="#ba9aff"/><circle cx="136" cy="304" r="7" fill="#51dccb"/><circle cx="300" cy="215" r="9" fill="#ffcf67"/></svg>'
+    : '<svg viewBox="0 0 500 420" class="music-entry-graph"><path d="M20 210h35l20-30 20 70 20-140 20 190 20-240 20 285 20-200 20 120 20-70 20 15 20-50 20 130 20-190 20 250 20-200 20 95 20-40h55"/></svg>';
+   card.innerHTML=`<span class="learning-card-art" aria-hidden="true">${art}</span>
+    <span class="learning-card-copy">
+     <span class="eyebrow">Universal Learning / ${isFrisson?'Frisson*':'Music'}</span>
+     <strong>${isFrisson?'Can electronic music influence oxytocin pathways?':'How music affects us.'}</strong>
+     <span>${isFrisson?'* Frisson means musical chills, sometimes felt as goosebumps.':'Explore the brain, body, human needs and research.'}</span>
+     <span class="learning-card-link">Explore ${isFrisson?'Frisson':'music'} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+    </span>`;
+   // Direct links scroll to .chapter-opening. Keep the Frisson lesson in that opening.
+   if(isFrisson)soundOpening.prepend(card);
+   else soundOpening.before(card);
   }
   if(contents&&document.querySelector('[data-collection="vision"][aria-pressed="true"]')&&window.UniversalResearchContext?.().collection==='vision'&&!content.querySelector('[data-emdr-learning]')){
    const card=document.createElement('a');card.href=moduleURL;
