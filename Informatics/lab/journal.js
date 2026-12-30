@@ -11,7 +11,7 @@ const steps=[
    'Look for changes in the light reflected by the skin. Track ordinary camera colour, estimated bands and measured spectra separately.',
    'Check if the pattern tells us more than lighting, movement and pulse alone. Test again with different people.'],
   ['Oxytocin pathway inference','layers','Does the pattern relate to oxytocin?',
-   'First compare the timing with the Immersion Value score. That score is an indirect clue. A match leaves two questions open.',
+   'First compare the timing with the Immersion SIX Value score. That score is an indirect clue. A match leaves two questions open.',
    'Study hormone release and OXTR transcription separately. Start with existing data before investing in blood tests or RNA sequencing.']
 ]
 const types=['Plan','Observation','Comparison','Decision','Correction','Limitation']
@@ -36,6 +36,7 @@ const button=(name,text,cls='')=>'<button type="button" data-do="'+name+'" class
 
 export function journal({show,$}){
   let stage=1, signed=false, active=true, rows=[], expiry, busy=false, review=null, draftId
+  let published=new Set()
   const abort=new AbortController()
   const end=()=>{
     active=false
@@ -48,7 +49,7 @@ export function journal({show,$}){
   }
   function revoke(){
     if(!active)return
-    signed=false; rows=[]; review=null
+    signed=false; rows=[]; review=null; published.clear()
     clearTimeout(expiry)
     render()
     message('The private log is locked.')
@@ -61,8 +62,9 @@ export function journal({show,$}){
     if(!active)return
     const [,,title,body,next]=steps[stage-1], current=rows.filter(r=>r.stage===stage)
     root.innerHTML='<div class="rd-steps" role="group" aria-label="Research stages">'+steps.map(([label,glyph],i)=>
-      '<button data-stage="'+(i+1)+'" aria-pressed="'+(stage===i+1)+'"><span>0'+(i+1)+icon(glyph)+'</span>'+label+'</button>'
+      '<button data-stage="'+(i+1)+'" aria-pressed="'+(stage===i+1)+'"><span>0'+(i+1)+icon(glyph)+'</span>'+label+(i===0?"*":"")+'</button>'
     ).join('')+'</div>'+
+    '<div class="rd-public"><small>* Frisson means musical chills, sometimes felt as goosebumps.</small><a target="_blank" rel="noopener" href="/informatics/read/crimson/">Public research journal ↗</a></div>'+
     '<section class="rd-focus"><h3>'+title+'</h3><p>'+body+'</p>'+
     (stage===4?'<dl><dt>Hormone</dt><dd>Was oxytocin released?</dd><dt>Receptor gene</dt><dd>Was the OXTR gene being copied into RNA?</dd></dl>':'')+
     '<div class="rd-next"><strong>Next step</strong><span>'+esc(current[0]?.next||next)+'</span></div></section>'+
@@ -88,7 +90,8 @@ export function journal({show,$}){
     find('#rd-list').innerHTML=selection.map((r,i)=>
       '<details'+(!i?' open':'')+'><summary><small>'+esc(steps[r.stage-1][0])+' · '+esc(r.type)+' · '+fmt(r.at)+' Sydney</small><b>'+esc(r.question)+'</b></summary>'+
       '<p>'+esc(r.result)+'</p><dl>'+fields.filter(([k])=>!['question','result'].includes(k)).map(([k,label])=>'<dt>'+label+'</dt><dd>'+esc(r[k])+'</dd>').join('')+
-      '</dl><small>'+esc(r.author)+' · '+r.id.slice(0,8)+(r.parent?' · Follows '+r.parent.slice(0,8):'')+'</small><div class="rd-actions">'+button('follow-'+r.id,'Add follow-up')+button('save-'+r.id,'Export entry')+'</div></details>'
+      '</dl><small>'+esc(r.author)+' · '+r.id.slice(0,8)+(r.parent?' · Follows '+r.parent.slice(0,8):'')+'</small><div class="rd-actions">'+button('follow-'+r.id,'Add follow-up')+button('save-'+r.id,'Export entry')+
+      (published.has(r.id)?button('withdraw-'+r.id,'Withdraw public summary'):button('publish-'+r.id,'Publish to research journal'))+'</div></details>'
     ).join('')||'<p>No entries in this view.</p>'
   }
   async function request(action,body=''){
@@ -110,6 +113,7 @@ export function journal({show,$}){
     if(!active || !result)return
     if(result.schema!=='crimson.log.v1'||!Array.isArray(result.entries)||!result.entries.every(good)||
         !(result.remaining>0))throw Error('Unable to verify the private record.')
+    published=new Set(result.published||[])
     signed=true
     rows=result.entries.slice().reverse()
     clearTimeout(expiry)
@@ -186,6 +190,34 @@ export function journal({show,$}){
       })
     }
   }
+  function publish(row){
+    const items=[['question','Public question',220],['progress','What we did or plan to do',1000],['limit','What remains uncertain',600],['next','Next step',420]]
+    find('#rd-edit').innerHTML='<form method="dialog"><h3>Review public summary</h3>'+
+      '<p>'+esc(steps[row.stage-1][0])+' · '+esc(row.type)+'</p><small>Only the stage, type, publication date and the four fields below appear in the public journal and its downloads. '+guidance+' Use one paragraph per field.</small>'+
+      items.map(([key,label,limit])=>'<label>'+label+'<textarea required rows="3" name="'+key+'" maxlength="'+limit+'"></textarea></label>').join('')+
+      '<label class="rd-approve"><input name="approved" type="checkbox" required> I reviewed this summary and approve it for public download.</label>'+
+      '<div class="rd-actions"><button type="submit" class="primary">Publish public summary</button>'+button('cancel','Cancel')+'</div></form>'
+    const form=find('form')
+    form.elements.question.focus()
+    form.onsubmit=e=>{
+      e.preventDefault()
+      if(!signed||!form.elements.approved.checked)return
+      const data={id:row.id,approved:true}
+      for(const [key] of items){
+        const text=form.elements[key].value.trim()
+        if(!text||/[<>@\\\x00-\x1f\x7f]|^[=+\-]|:\/\/|www\.|\/(?:Users|Volumes|private|home|var|tmp)\/|[0-9a-f]{24,}/i.test(text)){
+          form.elements[key].focus()
+          return message('Use one paragraph per field. Remove links, contact details, file paths and identifiers.')
+        }
+        data[key]=text
+      }
+      run(async()=>{
+        await request('publish',JSON.stringify(data))
+        if(!active||!signed)return
+        published.add(row.id);render();top();message('Public summary added to the journal and downloads.')
+      })
+    }
+  }
   function download(op){
     if(op==='json')save('crimson-log.json',snapshot(rows))
     if(op==='csv')save('crimson-log.csv','\uFEFF'+[columns,...rows.map(r=>columns.map(k=>r[k]))].map(line=>line.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8')
@@ -208,6 +240,20 @@ export function journal({show,$}){
       if('BroadcastChannel' in window){const channel=new BroadcastChannel('crimson-access');channel.postMessage('lock');channel.close()}
       revoke()
     })
+    if(signed&&(op.startsWith('publish-')||op.startsWith('withdraw-'))){
+      const row=rows.find(r=>r.id===op.split('-')[1])
+      if(!row)return
+      if(op.startsWith('publish-')){
+        stage=row.stage;render();publish(row)
+      }else if(confirm('Remove this summary from the public journal and all current downloads? The private record stays intact.')){
+        run(async()=>{
+          await request('withdraw',JSON.stringify({id:row.id,approved:true}))
+          if(!active||!signed)return
+          published.delete(row.id);render();message('Public summary withdrawn. Previous downloads remain with their recipients.')
+        })
+      }
+      return
+    }
     if(op==='create')edit()
     if(op==='import')find('[type=file]').click()
     if(['json','csv','text'].includes(op))download(op)

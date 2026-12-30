@@ -1,4 +1,4 @@
-import {journal} from './journal.js?v=e0b601ef6aa1'
+import {journal} from './journal.js?v=a4c4fc494a48'
 import {hasCues,harmonyAt} from './phrasing.js'
 import {note,midi,atlasPaths,sequenceSummary} from './atlas.js'
 import {icons,icon,sigil} from './icons.js'

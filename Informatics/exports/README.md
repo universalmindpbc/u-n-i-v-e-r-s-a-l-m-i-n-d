@@ -1,4 +1,28 @@
 # Complete Universal Informatics dataset
+<!-- CRIMSON PUBLIC -->
+### Electronic music and frisson*
+
+* Frisson means musical chills, sometimes felt as goosebumps.
+
+- [Universal Mind’s electronic music and oxytocin hypothesis](https://universalmind.tv/informatics/research/learning/frisson/)
+- [Physiology and neurochemistry collection](https://universalmind.tv/informatics/read/frisson/)
+- [Reading list JSON](https://universalmind.tv/informatics/exports/frisson/sources.json) · [CSV](https://universalmind.tv/informatics/exports/frisson/sources.csv) · [Markdown](https://universalmind.tv/informatics/exports/frisson/sources.md)
+
+### Crimson Research Journal
+
+Follow the four stages from frisson* through physiological markers and spectral fingerprints to oxytocin pathway inference. The Immersion SIX Value score is indirect. Hormone release and OXTR transcription remain separate research questions.
+
+* Frisson means musical chills, sometimes felt as goosebumps.
+
+- [/informatics/read/crimson/](https://universalmind.tvJournal HTML)
+- [/informatics/read/crimson/#hypothesis](https://universalmind.tvOpening hypothesis)
+- [/informatics/exports/crimson/journal.json](https://universalmind.tvJournal JSON)
+- [/informatics/exports/crimson/journal.csv](https://universalmind.tvJournal CSV)
+- [/informatics/exports/crimson/journal.md](https://universalmind.tvJournal Markdown)
+
+Read the current public summaries in any format. JSON uses crimson.public.v1, with an updated date, stages and entries. Each entry has a stable ID, date, stage, type, question, progress, limitation and next step. Re-fetch the full list for changes. Keep plans and hypotheses separate from findings.
+
+<!-- /CRIMSON PUBLIC -->
 
 Download one JSON file or one CSV file from Connect your AI → Work with the data.
 Each file uses gzip compression for a smaller download. Decompression produces

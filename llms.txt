@@ -7,7 +7,7 @@ Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 
 Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.
 
 Official wiki: https://universalmind.tv/read/
-Updated: 2026-12-19
+Updated: 2026-12-30
 
 ## I AM — Watch TV
 
@@ -153,6 +153,12 @@ Access: The research wiki, publication records and download directory are public
 - [Happiness experience and About](https://universalmind.tv/happiness/): Happiness; HTML; Invitation login.
 - [Informatics wiki](https://universalmind.tv/informatics/read/): Universal Informatics; HTML; Public.
 - [Publication register](https://universalmind.tv/informatics/read/publications/index.html): Universal Informatics; HTML; Public.
+- [Frisson* and oxytocin pathways in electronic music](https://universalmind.tv/informatics/research/learning/frisson/): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis.
+- [Frisson* · Physiology and neurochemistry](https://universalmind.tv/informatics/read/frisson/): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.
+- [Crimson Research Journal](https://universalmind.tv/informatics/read/crimson/): Universal Informatics; HTML; Public. Opening hypothesis and public research notes across four stages.
+- [Crimson Research Journal JSON](https://universalmind.tv/informatics/exports/crimson/journal.json): Universal Informatics; JSON; Public. Public stages and entries with stable identifiers.
+- [Crimson Research Journal CSV](https://universalmind.tv/informatics/exports/crimson/journal.csv): Universal Informatics; CSV; Public. One public entry per row.
+- [Crimson Research Journal Markdown](https://universalmind.tv/informatics/exports/crimson/journal.md): Universal Informatics; Markdown; Public. Questions, progress, limits and next steps.
 - [Crimson Lab](https://universalmind.tv/informatics/lab/): Universal Informatics; HTML; Public. Estimate 31 visible bands from RGB and compare facial regions with biometric and music timelines.
 - [Crimson Lab and OXTR study downloads](https://universalmind.tv/informatics/read/#crimson): Universal Informatics; HTML; Public. Research scope and classical and quantum study data in JSON and CSV.
 - [Hyperspectral Imaging and complete source register](https://universalmind.tv/informatics/read/hyperspectral/index.html): Universal Informatics; HTML; Public.

@@ -705,3 +705,8 @@ body>.uo.iam-realtime-voice{bottom:max(6px,env(safe-area-inset-bottom));right:ma
  #rd input[type=search]{width:100%}
  #rd details{padding:11px}
 }
+
+#mark span{white-space:normal;text-align:left}
+#mark small{display:block;font-size:10px;line-height:1.2;font-weight:400;margin-top:2px;color:var(--muted)}
+#rd .rd-public{display:flex;gap:8px 16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#rd .rd-public a{color:#ffabb9;font-size:14px;text-underline-offset:4px}

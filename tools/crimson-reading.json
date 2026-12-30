@@ -1,0 +1,233 @@
+[
+  {
+    "id": "drop",
+    "group": "Electronic music",
+    "title": "When the bass returns",
+    "source": "Solberg & Dibben · 2019",
+    "method": "Skin response and listener reports",
+    "timing": "Across sections of a dance track",
+    "finding": "Skin conductance rose more during the drop than during other parts of the break routine. Listeners often described the drop as a peak.",
+    "limit": "A response to the drop alone cannot tell us who felt a chill or whether oxytocin changed.",
+    "url": "https://online.ucpress.edu/mp/article-abstract/36/4/371/62966/Peak-Experiences-with-Electronic-Dance"
+  },
+  {
+    "id": "waves",
+    "group": "Timing",
+    "title": "How precise is a live chill detector?",
+    "source": "He and colleagues · 2022",
+    "method": "Wrist pulse, sweat response and button presses",
+    "timing": "One minute of history, checked every ten seconds",
+    "finding": "Frisson Waves used the pulse waveform and skin signals to classify a whole minute as containing a reported chill.",
+    "limit": "A positive minute leaves the exact second open. Music and neck cooling were separate experimental conditions and were also combined.",
+    "url": "https://kaikunze.de/papers/pdf/he2022frisson.pdf#page=9"
+  },
+  {
+    "id": "skin",
+    "group": "Timing",
+    "title": "When goosebumps appear",
+    "source": "Benedek & Kaernbach · 2011",
+    "method": "Visible goosebumps and skin conductance",
+    "timing": "Seconds around visible onset",
+    "finding": "A fast signal from tiny changes in sweat rose one to three seconds after goosebumps appeared. A slower measure rose about eight seconds after onset.",
+    "limit": "The clock started at visible goosebumps. A person may feel a chill at another time.",
+    "url": "https://www.emotion.uni-kiel.de/en/kaernbach_publications_pdf/peer-reviewed-publications/2011_ben_kae_biolpsychol.pdf#page=5"
+  },
+  {
+    "id": "heart",
+    "group": "Timing",
+    "title": "A chill without a racing heart",
+    "source": "Sumpf and colleagues · 2015",
+    "method": "Heart rate and filmed goosebumps",
+    "timing": "Second by second during music and film",
+    "finding": "The group showed no clear heart rate rise for chills without visible goosebumps. With goosebumps, rises appeared at 3, 10 and 13 seconds after onset.",
+    "limit": "Participants recalled the timing of felt chills afterwards. This study did not assess heart rate variability.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130117"
+  },
+  {
+    "id": "average",
+    "group": "Timing",
+    "title": "What a heart rate average can hide",
+    "source": "Salimpoor and colleagues · 2009",
+    "method": "Listening ratings and body signals",
+    "timing": "Three-second sections",
+    "finding": "Heart rate averaged 8.1 beats per minute higher in sections marked as chills than in neutral sections of the same pieces.",
+    "limit": "An average cannot predict an individual heartbeat at the start of a chill.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007487"
+  },
+  {
+    "id": "eyes",
+    "group": "Timing",
+    "title": "What the eyes reveal",
+    "source": "Laeng and colleagues · 2016",
+    "method": "Pupil diameter and button presses",
+    "timing": "Around reported chills",
+    "finding": "Pupils widened around moments of musical chills. The researchers also compared listening without a button press.",
+    "limit": "A change in pupil size has several possible causes. For a camera comparison, screen lighting needs to stay steady.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27500655/"
+  },
+  {
+    "id": "dopamine",
+    "group": "Reward",
+    "title": "Anticipation and peak pleasure",
+    "source": "Salimpoor and colleagues · 2011",
+    "method": "Two types of brain imaging",
+    "timing": "Anticipation and peak listening periods",
+    "finding": "One scan linked pleasurable music with dopamine release. The other showed different patterns of brain activity during anticipation and peak pleasure.",
+    "limit": "The scans do not give a second-by-second record of hormone release.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21217764/"
+  },
+  {
+    "id": "intervention",
+    "group": "Reward",
+    "title": "Does dopamine affect musical pleasure?",
+    "source": "Ferreri and colleagues · 2019",
+    "method": "Dopamine signalling and reported pleasure",
+    "timing": "Time spent reporting chills across listening sessions",
+    "finding": "Changing dopamine signalling in a controlled experiment changed the time listeners reported chills.",
+    "limit": "The chill analysis involved 16 responders. It tested dopamine signalling and left oxytocin open.",
+    "url": "https://www.ub.edu/brainvitge/wp-content/uploads/2019/01/Ferreri_PNAS_2019-1.pdf"
+  },
+  {
+    "id": "opioids",
+    "group": "Reward",
+    "title": "The brain’s natural opioids",
+    "source": "Putkinen and colleagues · 2025",
+    "method": "Brain scans and chill counts",
+    "timing": "Across listening periods",
+    "finding": "The number of pleasurable chills was related to an opioid receptor signal in a brain region involved in reward.",
+    "limit": "This association does not time a chemical change at an individual chill.",
+    "url": "https://link.springer.com/article/10.1007/s00259-025-07232-z"
+  },
+  {
+    "id": "slow",
+    "group": "Hormones",
+    "title": "Slow music, fast music and two hormones",
+    "source": "Ooishi and colleagues · 2017",
+    "method": "Saliva samples from men",
+    "timing": "Before and after 20 minutes of piano music",
+    "finding": "The researchers found higher oxytocin after slow music and lower cortisol after fast music.",
+    "limit": "The samples cover a listening session. They do not locate a release at a particular chill or test electronic music.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0189075"
+  },
+  {
+    "id": "moved",
+    "group": "Hormones",
+    "title": "Feeling moved as oxytocin falls",
+    "source": "Eerola and colleagues · 2021",
+    "method": "Blood samples, empathy and music ratings",
+    "timing": "Sad music compared with silence",
+    "finding": "Women scoring high on empathy had lower blood oxytocin during unfamiliar sad music than during silence, despite reporting that the music moved them.",
+    "limit": "Feeling moved and feeling a chill are different reports. The result belongs to this subgroup.",
+    "url": "https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.14660"
+  },
+  {
+    "id": "adrenaline",
+    "group": "Hormones",
+    "title": "Adrenaline before exercise",
+    "source": "Yamamoto and colleagues · 2003",
+    "method": "Blood adrenaline",
+    "timing": "Before and near the end of listening",
+    "finding": "Blood adrenaline rose near the end of fast music in a small pre-exercise study.",
+    "limit": "A faster pulse or sweat response alone cannot identify adrenaline. The researchers did not time musical chills.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14972741/"
+  },
+  {
+    "id": "review",
+    "group": "Hormones",
+    "title": "Does music reliably raise oxytocin?",
+    "source": "Busse and colleagues · 2026",
+    "method": "Systematic review of 17 studies",
+    "timing": "Across music activities and sampling schedules",
+    "finding": "Four studies found rises, three found falls, five found no clear change and five found mixed results.",
+    "limit": "The studies covered different musical activities. Their findings leave the timing of individual chills unresolved.",
+    "url": "https://journals.sagepub.com/doi/full/10.1177/10298649261419786"
+  },
+  {
+    "id": "roots",
+    "group": "Origins and context",
+    "title": "Where the oxytocin idea began",
+    "source": "Bicknell · Sociality and intimacy",
+    "method": "Theoretical discussion",
+    "timing": "No hormone samples",
+    "finding": "Bicknell describes Panksepp’s proposal that oxytocin and the brain’s natural opioids may help regulate musical chills.",
+    "limit": "The argument draws partly on animal research. A human oxytocin response at the instant of a chill remains a hypothesis.",
+    "url": "https://jeanettebicknell.org/wp-content/uploads/2016/02/BicknellJCS-copy.pdf#page=12"
+  },
+  {
+    "id": "principles",
+    "group": "Origins and context",
+    "title": "Music, reward and social connection",
+    "source": "Biological principles for music and mental health · Translational Psychiatry",
+    "method": "Research review",
+    "timing": "Across studies",
+    "finding": "The review discusses dopamine in musical chills and oxytocin in social connection, including group music making.",
+    "limit": "The two lines of evidence do not demonstrate a simultaneous chemical event.",
+    "url": "https://www.nature.com/articles/s41398-023-02671-4"
+  },
+  {
+    "id": "tingles",
+    "group": "Origins and context",
+    "title": "Tingles during ASMR",
+    "source": "Lochte and colleagues · 2018",
+    "method": "Brain imaging and reported tingles",
+    "timing": "During videos",
+    "finding": "People marked tingles while researchers recorded brain activity. The authors proposed a possible role for oxytocin.",
+    "limit": "The study examined ASMR videos and did not sample oxytocin.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209833/"
+  },
+  {
+    "id": "touch",
+    "group": "Origins and context",
+    "title": "Why a moving hair can be felt",
+    "source": "Moore and colleagues · 2025",
+    "method": "Recordings from human touch nerves",
+    "timing": "During individual hair movements",
+    "finding": "Touch-sensitive nerves responded to the movement of individual hairs.",
+    "limit": "A mechanism for sensing touch cannot establish why a piece of music brings on goosebumps.",
+    "url": "https://physoc.onlinelibrary.wiley.com/doi/abs/10.1113/JP287706"
+  },
+  {
+    "id": "chemistry",
+    "group": "Origins and context",
+    "title": "Music and the chemistry of connection",
+    "source": "Chanda & Levitin · 2013",
+    "method": "Scientific review",
+    "timing": "Across studies",
+    "finding": "The review groups music research around reward, stress, immunity and social connection.",
+    "limit": "It offers a framework for asking questions about the body. It gives no test for a single chill.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23541122/"
+  },
+  {
+    "id": "meaning",
+    "group": "Origins and context",
+    "title": "Musical pleasure and meaning",
+    "source": "Musical Enjoyment and Reward · 2022",
+    "method": "Research review",
+    "timing": "Across studies",
+    "finding": "The authors examine pleasure, meaning and the experience of being moved by music.",
+    "limit": "The review describes different hormonal responses across studies. It gives no single marker of frisson.",
+    "url": "https://www.mdpi.com/2076-328X/12/5/154"
+  },
+  {
+    "id": "measure",
+    "group": "Measuring oxytocin",
+    "title": "What a hormone sample tells us",
+    "source": "Tabak and colleagues · Molecular Psychiatry",
+    "method": "Measurement review",
+    "timing": "Sampling depends on the question",
+    "finding": "Collection time, sample type and laboratory method affect the interpretation of oxytocin measurements.",
+    "limit": "A blood or saliva concentration alone cannot establish when the brain released oxytocin.",
+    "url": "https://www.nature.com/articles/s41380-022-01719-z"
+  },
+  {
+    "id": "oxycom",
+    "group": "Measuring oxytocin",
+    "title": "Six samples around a conversation",
+    "source": "OxyCom · Data publication",
+    "method": "Saliva samples and communication measures",
+    "timing": "Six sampling points",
+    "finding": "The dataset brings together oxytocin samples and reports around online and face-to-face conversations.",
+    "limit": "This study involved conversation. Its samples cannot label another person’s musical chills.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42135355/"
+  }
+]

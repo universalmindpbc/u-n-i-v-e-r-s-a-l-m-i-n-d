@@ -29,6 +29,7 @@
   });
   // Pause the decorative clip when its section leaves the viewport.
   const frame = document.querySelector('#needs-frame');
+  if (!frame) return;
   let visible = false;
   const notify = () => frame.contentWindow?.postMessage(
     {type:'music:needs-visibility', visible:visible && !document.hidden}, location.origin);

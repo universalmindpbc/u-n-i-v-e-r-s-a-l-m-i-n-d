@@ -18,10 +18,12 @@ if (!in_array($host,['staging.universalmind.tv','universalmind.tv'],true)
     || ($_SERVER['HTTP_ORIGIN']??'')!=='https://'.$host
     || ($_SERVER['HTTP_SEC_FETCH_SITE']??'same-origin')!=='same-origin') reply(403);
 $action=$_SERVER['HTTP_X_CRIMSON_LOG']??'';
-if (!in_array($action,['list','add'],true)) reply(400);
+if (!in_array($action,['list','add','publish','withdraw'],true)) reply(400);
 // Staging only. This separate permission cannot open the model or establish a session.
 $agent=($host==='staging.universalmind.tv' && hash_equals(
     '52618613e5e6422384dd79008d69b6edbbec953014085f0251f5501aa9fbf4d4',hash('sha256',$_SERVER['HTTP_X_LOG_CLIENT']??'')));
+if ($agent && !in_array($action,['list','add'],true)) reply(403);
+require_once __DIR__.'/public-summaries.php';
 $remaining=0;
 if (!$agent) {
     ini_set('session.use_strict_mode','1');
@@ -47,10 +49,48 @@ if (is_file($file)) {
     $entries=json_decode((string)base64_decode(substr($saved,strlen($prefix)),true),true);
     if (!is_array($entries) || !$entries) reply(503);
 }
-if ($action==='list') reply(200,['schema'=>'crimson.log.v1','remaining'=>$remaining,'entries'=>array_values($entries)]);
+if (!$agent && $action!=='add') {
+    try { $published=approved_summaries($host); } catch (Throwable $e) { reply(503); }
+}
+if ($action==='list') {
+    $result=['schema'=>'crimson.log.v1','remaining'=>$remaining,'entries'=>array_values($entries)];
+    if (!$agent) {
+        $result['published']=[];
+        foreach ($entries as $id=>$entry) if (isset($published[public_key($id)])) $result['published'][]=$id;
+    }
+    reply(200,$result);
+}
 $raw=file_get_contents('php://input',false,null,0,16385);
 if (!$raw || strlen($raw)>16384) reply(413);
 $row=json_decode($raw,true,5);
+if ($action==='publish' || $action==='withdraw') {
+    if (!is_array($row) || ($row['approved']??false)!==true || !is_string($row['id']??null)
+        || !isset($entries[$row['id']])) reply(422);
+    $original=$entries[$row['id']];
+    $key=public_key($row['id']);
+    $summary=['id'=>$key,'date'=>gmdate('Y-m-d'),'stage'=>$original['stage'],'type'=>$original['type']];
+    $limits=$action==='publish'?public_limits():[];
+    if (array_diff(array_keys($row),array_merge(['id','approved'],array_keys($limits)))) reply(422);
+    foreach ($limits as $field=>$max) {
+        if (!public_text($row[$field]??null,$max)) reply(422);
+        $summary[$field]=trim($row[$field]);
+    }
+    if ($action==='publish') {
+        if (isset($published[$key])) reply(409);
+        $published[$key]=$summary;
+    } else {
+        if (!isset($published[$key])) reply(409);
+        unset($published[$key]);
+    }
+    $payload=public_prefix().base64_encode(json_encode($published,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR));
+    if (strlen($payload)>8*1024*1024) reply(507);
+    $tmp=$dir.'/summary-'.bin2hex(random_bytes(12)).'.php';
+    if (file_put_contents($tmp,$payload,LOCK_EX)!==strlen($payload) || !rename($tmp,journal_path($host))) {
+        @unlink($tmp);
+        reply(503);
+    }
+    reply(200,['published'=>$action==='publish']);
+}
 $limits=['question'=>220,'source'=>360,'method'=>600,'result'=>1000,'limit'=>600,'next'=>420];
 $keys=array_merge(['id','stage','type','parent'],array_keys($limits));
 if (!is_array($row) || array_diff(array_keys($row),$keys) || array_diff($keys,array_keys($row))) reply(422);

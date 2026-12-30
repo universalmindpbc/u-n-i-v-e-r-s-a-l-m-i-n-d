@@ -1,7 +1,7 @@
 {
   "title": "Universal Mind · Wiki For AI / LLMs",
   "canonical_url": "https://universalmind.tv/read/",
-  "updated": "2026-12-19",
+  "updated": "2026-12-30",
   "introduction": [
     "Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.",
     "Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with festival partnerships welcoming more than 60,000 patrons across two weekends.",
@@ -404,6 +404,54 @@
       "format": "HTML",
       "access": "Public",
       "description": ""
+    },
+    {
+      "title": "Frisson* and oxytocin pathways in electronic music",
+      "url": "https://universalmind.tv/informatics/research/learning/frisson/",
+      "project": "Universal Informatics",
+      "format": "HTML",
+      "access": "Public",
+      "description": "* Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis."
+    },
+    {
+      "title": "Frisson* · Physiology and neurochemistry",
+      "url": "https://universalmind.tv/informatics/read/frisson/",
+      "project": "Universal Informatics",
+      "format": "HTML",
+      "access": "Public",
+      "description": "* Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones."
+    },
+    {
+      "title": "Crimson Research Journal",
+      "url": "https://universalmind.tv/informatics/read/crimson/",
+      "project": "Universal Informatics",
+      "format": "HTML",
+      "access": "Public",
+      "description": "Opening hypothesis and public research notes across four stages."
+    },
+    {
+      "title": "Crimson Research Journal JSON",
+      "url": "https://universalmind.tv/informatics/exports/crimson/journal.json",
+      "project": "Universal Informatics",
+      "format": "JSON",
+      "access": "Public",
+      "description": "Public stages and entries with stable identifiers."
+    },
+    {
+      "title": "Crimson Research Journal CSV",
+      "url": "https://universalmind.tv/informatics/exports/crimson/journal.csv",
+      "project": "Universal Informatics",
+      "format": "CSV",
+      "access": "Public",
+      "description": "One public entry per row."
+    },
+    {
+      "title": "Crimson Research Journal Markdown",
+      "url": "https://universalmind.tv/informatics/exports/crimson/journal.md",
+      "project": "Universal Informatics",
+      "format": "Markdown",
+      "access": "Public",
+      "description": "Questions, progress, limits and next steps."
     },
     {
       "title": "Crimson Lab",

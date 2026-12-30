@@ -4,7 +4,7 @@
   "publications": 1621,
   "atlas": 1001,
   "experiments": 2,
-  "pages": 2685,
+  "pages": 2687,
   "sourceHashes": [
     {
       "path": "library.js",
@@ -2781,6 +2781,8 @@
     "read/research/vision/6.html",
     "read/research/vision/7.html",
     "read/research/vision/8.html",
-    "read/research/vision/index.html"
+    "read/research/vision/index.html",
+    "read/frisson/index.html",
+    "read/crimson/index.html"
   ]
 }

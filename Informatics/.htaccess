@@ -8,6 +8,9 @@
 
 # Chapter URLs retain the interactive portal; embedded applications keep their own documents.
 RewriteEngine On
+# Stable, public versions of the same reviewed journal.
+RewriteRule ^read/crimson/(?:index\.html)?$ crimson-public.php?format=html [L]
+RewriteRule ^exports/crimson/journal\.(json|csv|md)$ crimson-public.php?format=$1 [L]
 RewriteCond %{QUERY_STRING} !(^|&)(embedded|adaptiveFrame|musicTelevisionFrame)=1(&|$) [NC]
 RewriteCond %{QUERY_STRING} (^|&)(area=(about|geometry|transcription|molecular|quantum|sound|vision|language|research|connect|partners)|atlas=1|about(?:=|&|$)) [NC]
 RewriteRule ^(?:index\.html)?$ /site-navigation/legacy.php [L]
@@ -15,7 +18,7 @@ RewriteCond %{QUERY_STRING} !(^|&)(embedded|adaptiveFrame|musicTelevisionFrame)=
 RewriteRule ^(library\.html|connect\.html|research\.html|genomics\.html|molecular/index\.html|quantum/index\.html)$ /site-navigation/legacy.php [L]
 RewriteRule ^(about|geometry|transcription|molecular|quantum|sound|vision|language|research|connect|partners)$ /informatics/$1/ [R=301,L,NE]
 RewriteCond %{QUERY_STRING} !(^|&)embedded=1(&|$) [NC]
-RewriteRule ^research/learning/(?:(?:music|528-hz|brain-entrainment|emdr|subaudible-mantra)/)?(?:index\.html)?$ learning-reader.php [L]
+RewriteRule ^research/learning/(?:(?:music|528-hz|brain-entrainment|emdr|subaudible-mantra|frisson)/)?(?:index\.html)?$ learning-reader.php [L]
 RewriteRule ^research/$ research-reader.php [L]
 RewriteCond %{QUERY_STRING} (^|&)embedded=1(&|$) [NC]
 RewriteRule ^library\.html$ research-reader.php [L]

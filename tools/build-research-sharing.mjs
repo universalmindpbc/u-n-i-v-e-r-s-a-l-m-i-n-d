@@ -132,3 +132,6 @@ const reportFile=path.join(root,'research/informatics/discovery-20261026/build.j
 const pages=fs.readdirSync(path.join(site,'read'),{recursive:true}).filter(p=>p.endsWith('.html')).map(p=>'read/'+p);
 report.pages=pages.length;report.canonicalPaths=[...new Set([...report.canonicalPaths,...pages])];fs.writeFileSync(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({chapters:index.chapterCount,publications:records.length,collections:index.collections.length,version}));
+
+import {execFileSync as buildCrimson} from 'node:child_process';
+buildCrimson('python3',['-B',path.join(root,'tools/build_crimson.py'),'--discovery'],{stdio:'inherit'});

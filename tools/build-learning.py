@@ -80,3 +80,6 @@ build_mantra(shell,arrow,wave)
 
 from build_music_learning import build as build_music
 build_music()
+
+from build_crimson import learning as build_frisson
+build_frisson()

@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://universalmind.tv'
-DATE = '2026-12-19'
+DATE = '2026-12-30'
 
 class Text(HTMLParser):
     def __init__(self):
@@ -111,6 +111,12 @@ resources = [
     resource('Happiness experience and About', '/happiness/', 'Happiness', access='Invitation login'),
     resource('Informatics wiki', '/informatics/read/', 'Universal Informatics'),
     resource('Publication register', '/informatics/read/publications/index.html', 'Universal Informatics'),
+    resource('Frisson* and oxytocin pathways in electronic music', '/informatics/research/learning/frisson/', 'Universal Informatics', description='* Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis.'),
+    resource('Frisson* · Physiology and neurochemistry', '/informatics/read/frisson/', 'Universal Informatics', description='* Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.'),
+    resource('Crimson Research Journal', '/informatics/read/crimson/', 'Universal Informatics', description='Opening hypothesis and public research notes across four stages.'),
+    resource('Crimson Research Journal JSON', '/informatics/exports/crimson/journal.json', 'Universal Informatics', 'JSON', description='Public stages and entries with stable identifiers.'),
+    resource('Crimson Research Journal CSV', '/informatics/exports/crimson/journal.csv', 'Universal Informatics', 'CSV', description='One public entry per row.'),
+    resource('Crimson Research Journal Markdown', '/informatics/exports/crimson/journal.md', 'Universal Informatics', 'Markdown', description='Questions, progress, limits and next steps.'),
     resource('Crimson Lab', '/informatics/lab/', 'Universal Informatics', description='Estimate 31 visible bands from RGB and compare facial regions with biometric and music timelines.'),
     resource('Crimson Lab and OXTR study downloads', '/informatics/read/#crimson', 'Universal Informatics', description='Research scope and classical and quantum study data in JSON and CSV.'),
     resource('Hyperspectral Imaging and complete source register', '/informatics/read/hyperspectral/index.html', 'Universal Informatics'),
