@@ -39,3 +39,11 @@ body{isolation:isolate}
 :is(.learning-embedded,.embedded) .site-head nav a{display:inline-flex;align-items:center;min-height:44px}
 :is(.learning-embedded,.embedded) .site-head .background-control{margin-left:auto}
 @media(max-width:360px){:is(.learning-embedded,.embedded) .site-head{padding-inline:12px;gap:8px}:is(.learning-embedded,.embedded) .site-head nav{gap:12px;font-size:13px}}
+/* A single row matching the lesson navigation, including in the embedded reader. */
+.section-nav.learning-index-links{position:relative;top:auto;z-index:auto;justify-content:center;gap:clamp(12px,4vw,46px);border-top:0;padding:0 10px;overflow:visible}
+.learning-index-links a{display:inline-flex;align-items:center;min-height:44px;padding:3px 0;font-weight:600;color:var(--accent);text-decoration:none}
+.learning-index-links a:hover,.learning-index-links a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.learning-index-links ~ .library-section{scroll-margin-top:20px}
+.learning-index-links ~ .library-section:focus{outline:none}
+@media(max-width:380px){.section-nav.learning-index-links{font-size:12px;gap:12px;padding-inline:4px}}
+@media print{.section-nav.learning-index-links{display:none}}

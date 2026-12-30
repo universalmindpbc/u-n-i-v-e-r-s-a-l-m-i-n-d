@@ -74,7 +74,7 @@ Access: The festival experience uses the existing invitation login. These About 
 
 Bioinformatics platform for mental health. Investigating potential relationships between the Fibonacci sequence and OXTR gene expression.
 
-- [Research Centre](https://universalmind.tv/informatics/research/)
+- [Research Center](https://universalmind.tv/informatics/research/)
 - [Learning Centre](https://universalmind.tv/informatics/research/learning/)
 - [Lab](https://universalmind.tv/informatics/lab/)
 - [Quantum Bioinformatics Agent](https://universalmind.tv/informatics/quantum/)

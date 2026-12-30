@@ -59,13 +59,13 @@ class Document(HTMLParser):
 # Readers and agents get the same five priorities directly from the landing page.
 quick=informatics_links.guide()
 assert [item['label'] for item in quick['links']]==[
-    'Research Centre','Learning Centre','Lab','Quantum Bioinformatics Agent','View experiments and results']
+    'Research Center','Learning Centre','Lab','Quantum Bioinformatics Agent','View experiments and results']
 assert quick['html'] in (SITE/'read/index.html').read_text()
 assert quick['markdown'] in (SITE/'llms.txt').read_text()
 atlas_labels=['Geometry','Transcription','Molecular','Quantum','Sound','Vision','Language']
 site_map=(SITE/'sitemap/index.html').read_text().split('<main>')[1].split('</main>')[0]
 assert re.findall(r'<(?:summary|a)\b[^>]*>([^<]+)',site_map)==[
-    'About','Atlas',*atlas_labels,'Universal Research','Learning Centre','Lab',
+    'About','Atlas',*atlas_labels,'Research Center','Learning Centre','Lab',
     'Experiments and Results','Connect your AI','Partners','AI / LLM guide']
 directory=(SITE/'read/experiments/index.html').read_text()
 for record in json.loads((SITE/'quantum/experiments/index.json').read_text())['experiments']:
@@ -130,3 +130,21 @@ assert inline and json.loads(inline[1])==music,'Embedded Music data differs from
 assert len(music['models'])==6
 assert 'read/music/index.html' in (SITE/'llms.txt').read_text()
 print(json.dumps({'passed':True,'robotDecisions':len(agents)*len(routes)*2,'HTMLPages':len(pages),'localLinks':links,'publicationRecords':report['publications'],'atlasRecords':1001,'experimentRecords':report['experiments'],'sourceFilesMatched':len(report['sourceHashes'])}))
+
+# Learning citations must show the publisher without requiring a click.
+learning=SITE/'research/learning'
+for lesson in learning.glob('*/index.html'):
+    source=lesson.read_text()
+    for article in re.findall(r'<article\b[^>]*>.*?</article>',source,re.S):
+        if re.search(r'www\.nature\.com/articles/|doi\.org/10\.1038/',article):
+            assert 'Nature' in re.sub('<[^>]+>', '', article), lesson
+    for label in re.findall(r'<a\b[^>]*href="https://doi\.org/10\.1038/[^"]+"[^>]*>(.*?)</a>',source,re.S):
+        assert 'Nature' in re.sub('<[^>]+>', '', label), lesson
+frisson=(learning/'frisson/index.html').read_text()
+assert 'Translational Psychiatry · Nature Portfolio' in frisson
+assert 'Molecular Psychiatry · Nature Portfolio' in frisson
+assert 'Scientific Data · Nature Portfolio' in frisson
+assert 'class="atlas-page-marker">Universal Research</p><h1>Research Center</h1>' in (SITE/'library.html').read_text()
+home=(learning/'index.html').read_text()
+for name in ('music','sound','vision','language'):
+    assert f'href="#{name}">{name.title()}</a>' in home and f'<section id="{name}"' in home

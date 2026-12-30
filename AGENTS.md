@@ -175,3 +175,7 @@ After changing published data, run `python3 tools/export-informatics.py` and ver
 ## First-load link and brand QA
 
 For every new page and every change to navigation, open the actual incoming link and inspect the destination before any extra click or tap. Check direct entry, in-site navigation, Back and Forward in a normal desktop window, a fullscreen-sized viewport and a phone viewport. Keep native fullscreen off. Capture the first settled header, inspect focus in the page and embedded documents, and confirm that no brand mark or HTML link acquires an unsolicited white outline or box. Treat a box that disappears after a click as a failed check. Fix the focus transfer at its source. Verify keyboard navigation with Tab and Escape and keep intentional keyboard focus visible. Repeat on staging before handoff.
+
+## Nature publication credits
+
+Always make Nature visible in Informatics publication credits. Keep the exact journal title. For a verified Nature Portfolio journal without Nature in its name, add “ · Nature Portfolio” next to the journal. Expand abbreviated Nature journal names. Check the visible credit under the relevant Learning filter and in Research results. Verify the publication family before applying this label.

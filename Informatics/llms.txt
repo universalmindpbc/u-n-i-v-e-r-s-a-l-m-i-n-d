@@ -2,7 +2,7 @@
 
 ## Quick links
 
-- [Research Centre](https://universalmind.tv/informatics/research/)
+- [Research Center](https://universalmind.tv/informatics/research/)
 - [Learning Centre](https://universalmind.tv/informatics/research/learning/)
 - [Lab](https://universalmind.tv/informatics/lab/)
 - [Quantum Bioinformatics Agent](https://universalmind.tv/informatics/quantum/)

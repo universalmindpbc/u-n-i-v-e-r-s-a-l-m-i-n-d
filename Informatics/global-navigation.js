@@ -8,7 +8,7 @@
     {id:'results',label:'Experiments and Results',url:'/informatics/read/experiments/index.html'}
   ];
   const entries = Object.freeze(window.PortalRoutes.data.portals.find(p=>p.id==='informatics').entries.flatMap(item=>
-    item.id==='research' ? [item,...destinations] : [item]
+    item.id==='research' ? [{...item,label:'Research Center'},...destinations] : [item]
   ).map(item=>Object.freeze({...item})));
   window.InformaticsNavigation = Object.freeze({entries});
   const entryURL=id=>new URL(entries.find(e=>e.id===id).url,location.origin).href;

@@ -22,7 +22,7 @@ function research_normalize(string $value): string {
 $collection = research_param('collection');
 $chapter = research_param('chapter');
 $record = research_param('record');
-$key = 'index'; $title = 'Universal Research'; $reading = $index['reading']; $downloads = $index['downloads'];
+$key = 'index'; $title = 'Research Center'; $reading = $index['reading']; $downloads = $index['downloads'];
 $canonical = '/informatics/research/';
 foreach ($index['collections'] as $book) {
     if ($book['id'] !== $collection) continue;

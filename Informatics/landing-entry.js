@@ -8,7 +8,7 @@
     try{request?.call(element)?.catch(()=>{})}catch{}
   }
   window.addEventListener('click',event=>{
-    const a=event.target.closest('.research-paths a')
+    const a=event.target.closest('#landing .research-shortcuts a')
     if(!a||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return
     const lab=a.pathname==='/informatics/lab/'
     if(!lab&&!window.PortalRoutes?.resolve(a.href))return

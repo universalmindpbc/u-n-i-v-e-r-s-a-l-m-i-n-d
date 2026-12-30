@@ -47,7 +47,7 @@ async function test(browser, width, height) {
     const menu = page.locator('#atlas-menu')
     await page.locator('#atlas-toggle').click()
     assert.deepEqual(await menu.locator(':scope > a, :scope > .atlas-group > button').allTextContents(),
-      ['About','Atlas','Universal Research','Learning Centre','Lab','Experiments and Results','Connect your AI','Partners'])
+      ['About','Atlas','Research Center','Learning Centre','Lab','Experiments and Results','Connect your AI','Partners'])
     const toggle = menu.locator('.atlas-disclosure')
     if (width < 600) await toggle.tap()
     else await toggle.hover()

@@ -29,7 +29,7 @@ def menu(portal):
              for entry in portal['entries'] if entry['label'].endswith(' Atlas')]
     assert len(atlas)==7
     paths = shortcuts()
-    return [items['about'],dict(id='atlas',label='Atlas',children=atlas),items['research'],
+    return [items['about'],dict(id='atlas',label='Atlas',children=atlas),dict(items['research'],label='Research Center'),
             dict(paths[1],id='learning'),dict(paths[2],id='lab'),
             dict(id='results', label='Experiments and Results', url=paths[4]['url']),
             items['connect'],items['partners']]
