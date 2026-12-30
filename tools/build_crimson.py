@@ -181,7 +181,7 @@ def learning():
         ('Oxytocin','Where does oxytocin fit?',
          f'<p><strong>Inference.</strong> We compare the timing of your chill with your <a href="{immersion}" target="_blank" rel="noopener noreferrer">Immersion SIX Value score</a>. Immersion uses subtle changes in heart rhythm to infer the release of oxytocin and dopamine. This gives us a non-invasive clue about timing.</p>'
          '<p><strong>Hormone.</strong> Additionally, do independent samples show a difference in oxytocin between listening periods with and without a chill?</p>'
-         '<p><strong>Gene.</strong> Our PhD research investigates whether OXTR gene transcription changes during frisson.</p>'),
+         '<p><strong>Gene.</strong> Our research investigates whether OXTR gene transcription changes during frisson.</p>'),
     ]
     controls=panels=''
     for i,(label,title,copy) in enumerate(stages):
