@@ -205,8 +205,8 @@ export function experiment(api,preset='',fit=null){
       $('#content').innerHTML='<div class="split"><h2 id="timer"></h2><span class="tag" id="phase"></span></div>'+
         (stream?'<div id="preview" style="max-width:400px"><video muted playsinline></video><canvas id="cam" width="400" height="300"></canvas><small id="previewMode">Camera · RGB</small></div><div class="split"><label><input id="hyperspectral" type="checkbox">Hyperspectral overlay</label><label id="liveBand" hidden><input type="range" min="0" max="30" value="18" id="liveWave" aria-label="Estimated wavelength"><span id="liveNm">580 nm</span></label></div><small>Align your face inside the guide. Colours illustrate an RGB estimate only.</small>':'')+
         (optics?'<div class="row"><button id="snap" class="primary">Capture 31-band cube</button><small id="snapStatus">One frame stays in this tab for review.</small></div>':'')+
-        '<div id="streaming"></div><div class="stack"><p id="sensor"></p><p id="trackStatus"></p><small id="last">Keep this tab visible. Press Space to mark frisson.</small></div>'+
-        '<div class="row"><button id="tap" class="primary">Mark frisson</button><button id="finish">End and review</button></div>'
+        '<div id="streaming"></div><div class="stack"><p id="sensor"></p><p id="trackStatus"></p><small id="last">Keep this tab visible. Press Space to mark frisson*.</small><small>* Frisson means musical chills, sometimes felt as goosebumps.</small></div>'+
+        '<div class="row"><button id="tap" class="primary">Mark frisson*</button><button id="finish">End and review</button></div>'
       const canvas=$('#cam'),c=canvas?.getContext('2d',{willReadFrequently:true})
       if(stream){
         $('#hyperspectral').onchange=e=>{

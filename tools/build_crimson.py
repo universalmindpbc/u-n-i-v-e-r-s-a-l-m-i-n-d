@@ -130,15 +130,15 @@ def seed_journal():
 def triangle():
     # Same node positions, paths and animation clock as the Music module.
     from build_music_learning import graph
-    svg=graph('frisson-network')
+    svg=graph('frisson-network').replace('0 0 900 730','0 0 900 780')
     svg=re.sub(r'<title .*?</desc>', '''<title id="frisson-network-title">Frisson and the oxytocin hypothesis</title><desc id="frisson-network-desc">At the centre is a reported musical chill. The top represents biometrics, the lower right represents light reflected from the face and the lower left represents an indirect oxytocin comparison using the Immersion SIX Value score.</desc>''',svg,flags=re.S)
     return svg.split('<g text-anchor="middle">')[0]+'''<g text-anchor="middle">
 <text class="music-tag tag-lyrics" x="450" y="35">Physiological markers</text>
 <text class="music-descriptor" x="450" y="74">(Biometrics)</text>
-<text class="music-tag tag-melody" x="170" y="673">Oxytocin inference</text>
-<text class="music-descriptor" x="170" y="713">(Immersion SIX Value score)</text>
-<text class="music-tag tag-rhythm" x="730" y="673">Spectral fingerprint</text>
-<text class="music-descriptor" x="730" y="713">(Light reflected from skin)</text>
+<text class="music-tag tag-melody" x="188" y="675">Oxytocin inference</text>
+<text class="music-descriptor" x="188" y="716"><tspan x="188">(Immersion SIX </tspan><tspan x="188" dy="36">Value score)</tspan></text>
+<text class="music-tag tag-rhythm" x="712" y="675">Spectral fingerprint</text>
+<text class="music-descriptor" x="712" y="716"><tspan x="712">(Light reflected </tspan><tspan x="712" dy="36">from skin)</tspan></text>
 <rect class="oxtr-well" x="377" y="422" width="146" height="56" rx="28"/>
 <text class="oxtr-label" x="450" y="461">Frisson</text></g></svg>'''
 
@@ -149,7 +149,7 @@ def learning():
     head=re.sub(r'<meta name="description"[^>]*>',f'<meta name="description" content="{QUESTION} Explore Universal Mind’s hypothesis.">',head)
     head=re.sub(r'<link rel="canonical"[^>]*>',f'<link rel="canonical" href="{BASE+LEARN}"><meta name="robots" content="index,follow">',head)
     head=re.sub(r'<link [^>]+/recommendations.css[^>]+>|<script [^>]+/recommendations.js[^>]+></script>','',head)
-    head=head.replace('music.js?v=20261207-music-4','music.js?v=20261230-network').replace('</head>','<link rel="stylesheet" href="/informatics/research/learning/frisson/frisson.css?v=1230"></head>')
+    head=head.replace('music.js?v=20261207-music-4','music.js?v=20261230-network').replace('</head>','<link rel="stylesheet" href="/informatics/research/learning/frisson/frisson.css?v=1230b"></head>')
     pause=re.search(r'<button class="network-motion".*?</button>',src).group()
     body=f'''<main id="main" class="music-module fr">
 <section class="fr-hero" id="hypothesis"><div>

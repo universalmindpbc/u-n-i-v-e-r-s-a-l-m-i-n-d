@@ -7,7 +7,7 @@ import {clamp} from './spectra.js'
 import {timeline,overview,flight,step,fmt} from './charts.js'
 import {panels} from './panels.js'
 import {openLens} from './lens.js'
-import {experiment} from './experiment.js'
+import {experiment} from './experiment.js?v=c619f6649bdb'
 
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
 const modal=$('#modal'), display=$('#display')
