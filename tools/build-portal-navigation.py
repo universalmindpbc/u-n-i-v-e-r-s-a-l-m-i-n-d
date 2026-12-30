@@ -4,6 +4,7 @@ from html import escape, unescape
 import json,re,hashlib,sys,xml.etree.ElementTree as ET
 from urllib.parse import urljoin
 import investor_portal
+import informatics_links
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://universalmind.tv'
 config=json.loads((ROOT/'site-navigation/portals.json').read_text())
@@ -66,14 +67,20 @@ def plain(s):return re.sub(r'\s+',' ',unescape(re.sub('<[^>]+>',' ',s))).strip()
 def page(title,body,url):
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+' · Universal Mind</title><meta name="description" content="'+escape(title)+' · pages in navigation order"><link rel="canonical" href="'+ORIGIN+url+'"><link rel="stylesheet" href="/read/wiki.css"><script src="/site-navigation/routes.js?v='+runtime_hash+'"></script></head><body><header><a href="/home/">Universal Mind</a><nav><a href="/sitemap/">Website map</a><a href="/read/">AI / LLM guide</a></nav></header><main><h1>'+escape(title)+'</h1>'+body+'</main></body></html>\n'
 def items(entries):
- return '<ul>'+''.join('<li><a href="'+escape(e['url'],quote=True)+'"'+(' target="_blank" rel="noopener noreferrer"'if e.get('target')=='_blank'else'')+'>'+escape(e['label'])+'</a>'+ (items(e['children'])if e.get('children')else'')+'</li>'for e in entries)+'</ul>'
+    def item(entry):
+        nested = items(entry['children']) if entry.get('children') else ''
+        if 'url' not in entry:
+            return '<li style="list-style:none"><details><summary style="cursor:pointer">'+escape(entry['label'])+'</summary>'+nested+'</details></li>'
+        extra = ' target="_blank" rel="noopener noreferrer"' if entry.get('target')=='_blank' else ''
+        return '<li><a href="'+escape(entry['url'],quote=True)+'"'+extra+'>'+escape(entry['label'])+'</a>'+nested+'</li>'
+    return '<ul>'+''.join(item(e) for e in entries)+'</ul>'
 def map_entries(portal):
-    # Learning and Lab are direct destinations outside the chapter router.
-    links=list(portal['entries'])
-    if portal['id']=='informatics':
-        pos=next(i for i,e in enumerate(links) if e['id']=='research')+1
-        links[pos:pos]=[dict(label='Learning',url='/informatics/research/learning/'),dict(label='Lab',url='/informatics/lab/')]
-    return links
+    return informatics_links.menu(portal) if portal['id']=='informatics' else portal['entries']
+def portal_map(name):
+    portal=portals[name]
+    guide='/informatics/read/' if name=='informatics' else '/read/#iam'
+    body=items(map_entries(portal))+'<p><a href="'+guide+'">AI / LLM guide</a></p>'
+    write(('Informatics' if name=='informatics' else 'iam')+'/sitemap/index.html',page(portal['title']+' sitemap',body,portal['map']))
 def business_sitemap():
     map_version = hashlib.sha256((ROOT/'sitemap/map.css').read_bytes()).hexdigest()[:12]
     iam, events = portals['iam'], portals['events']
@@ -125,6 +132,11 @@ def write_sitemap_index():
     write('sitemaps/invest.xml', xml_urls([investor_portal.URL]))
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="'+ns+'">\n'+''.join('  <sitemap><loc>'+ORIGIN+'/sitemaps/'+name+'.xml</loc></sitemap>\n'for name in files)+'</sitemapindex>\n')
 
+if sys.argv[1:] == ['--informatics-maps']:
+    runtime_hash=hashlib.sha256((ROOT/'site-navigation/routes.js').read_bytes()).hexdigest()[:12]
+    write('sitemap/index.html',business_sitemap())
+    portal_map('informatics')
+    sys.exit(0)
 if sys.argv[1:] == ['--business-sitemap']:
     write_sitemap_index()
     write('sitemap/index.html', business_sitemap())
@@ -168,11 +180,7 @@ for folder,names in [('Informatics',['app.js','atlas.css','global-navigation.js'
    path.write_text(re.sub(pattern,lambda m:m[1]+'?v='+token+m[2],path.read_text()))
 # Readable portal maps, retaining the approved landing copy.
 write('sitemap/index.html', business_sitemap())
-for name in ['informatics','iam']:
- p=portals[name];body=items(map_entries(p))
- guide='/informatics/read/'if name=='informatics'else'/read/#iam'
- body+='<p><a href="'+guide+'">AI / LLM guide</a></p>'
- write(('Informatics'if name=='informatics'else'iam')+'/sitemap/index.html',page(p['title']+' sitemap',body,p['map']))
+for name in ['informatics','iam']:portal_map(name)
 # Every chapter is a direct HTTP document using the original interactive source.
 def chapter(source,e,base,explanation=''):
  s=source
@@ -198,7 +206,7 @@ def chapter(source,e,base,explanation=''):
   s=re.sub(r'(<body\b[^>]*>)',lambda m:m[1]+article,s,count=1)
  return re.sub(r'(?m)^[ \t]+$', '', s)
 ip=ROOT/'Informatics/index.html';inf_source=ip.read_text()
-static_nav=''.join('<a href="'+e['url']+'" role="menuitem" '+('data-about'if e['id']=='about'else'data-area="'+e['id']+'"')+'>'+escape(e['label'])+'</a>'for e in portals['informatics']['entries'])
+static_nav=informatics_links.fallback(portals['informatics'])
 inf_source=re.sub(r'(<div[^>]*data-global-menu="main"[^>]*>)[\s\S]*?</div>',lambda m:m[1]+static_nav+'</div>',inf_source,count=1);ip.write_text(inf_source)
 for e in portals['informatics']['entries']:
  wiki=ROOT/e['wiki'].replace('/informatics/','Informatics/').lstrip('/')
@@ -223,7 +231,7 @@ for e in flat(portals['iam']):
 # Sitemap index separates navigation pages from research records.
 write('sitemaps/portals.xml',xml_urls(['/sitemap/','/home/','/read/',*[p['url']for p in config['portals']]]))
 for name in ['iam','informatics']:
- p=portals[name];urls=[e['url']for e in flat(dict(p,entries=map_entries(p)))if e['url'].startswith('/')]+[p['map'],'/informatics/read/'if name=='informatics'else'/read/#iam']
+ p=portals[name];urls=[e['url']for e in flat(dict(p,entries=map_entries(p)))if e.get('url','').startswith('/') and e.get('id')!='results']+[p['map'],'/informatics/read/'if name=='informatics'else'/read/#iam']
  urls=[u for u in urls if '#'not in u]
  if name=='informatics':urls += ['/informatics/research/?collection='+collection for collection in ['vision','sound','language']]
  write('sitemaps/'+name+'.xml',xml_urls(urls))

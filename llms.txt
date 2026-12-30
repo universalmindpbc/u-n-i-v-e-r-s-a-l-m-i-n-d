@@ -7,7 +7,7 @@ Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 
 Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.
 
 Official wiki: https://universalmind.tv/read/
-Updated: 2026-12-19
+Updated: 2026-12-31
 
 ## I AM — Watch TV
 
@@ -73,6 +73,12 @@ Access: The festival experience uses the existing invitation login. These About 
 ## Universal Informatics — Explore Research
 
 Bioinformatics platform for mental health. Investigating potential relationships between the Fibonacci sequence and OXTR gene expression.
+
+- [Research Center](https://universalmind.tv/informatics/research/)
+- [Learning Centre](https://universalmind.tv/informatics/research/learning/)
+- [Lab](https://universalmind.tv/informatics/lab/)
+- [Quantum Bioinformatics Agent](https://universalmind.tv/informatics/quantum/)
+- [View experiments and results](https://universalmind.tv/informatics/read/experiments/index.html)
 
 Does modular compression reveal statistically significant patterns, or merely mathematical elegance?
 
@@ -153,6 +159,12 @@ Access: The research wiki, publication records and download directory are public
 - [Happiness experience and About](https://universalmind.tv/happiness/): Happiness; HTML; Invitation login.
 - [Informatics wiki](https://universalmind.tv/informatics/read/): Universal Informatics; HTML; Public.
 - [Publication register](https://universalmind.tv/informatics/read/publications/index.html): Universal Informatics; HTML; Public.
+- [Frisson* and oxytocin pathways in electronic music](https://universalmind.tv/informatics/research/learning/frisson/): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Explore a Universal Mind hypothesis.
+- [Frisson* · Sound chapter 9](https://universalmind.tv/informatics/research/?collection=sound&chapter=9): Universal Informatics; HTML; Public. * Frisson means musical chills, sometimes felt as goosebumps. Evidence on timing, body signals and hormones.
+- [Crimson Research Journal](https://universalmind.tv/informatics/read/crimson/): Universal Informatics; HTML; Public. Opening hypothesis and public research notes across four stages.
+- [Crimson Research Journal JSON](https://universalmind.tv/informatics/exports/crimson/journal.json): Universal Informatics; JSON; Public. Public stages and entries with stable identifiers.
+- [Crimson Research Journal CSV](https://universalmind.tv/informatics/exports/crimson/journal.csv): Universal Informatics; CSV; Public. One public entry per row.
+- [Crimson Research Journal Markdown](https://universalmind.tv/informatics/exports/crimson/journal.md): Universal Informatics; Markdown; Public. Questions, progress, limits and next steps.
 - [Crimson Lab](https://universalmind.tv/informatics/lab/): Universal Informatics; HTML; Public. Estimate 31 visible bands from RGB and compare facial regions with biometric and music timelines.
 - [Crimson Lab and OXTR study downloads](https://universalmind.tv/informatics/read/#crimson): Universal Informatics; HTML; Public. Research scope and classical and quantum study data in JSON and CSV.
 - [Hyperspectral Imaging and complete source register](https://universalmind.tv/informatics/read/hyperspectral/index.html): Universal Informatics; HTML; Public.
@@ -168,12 +180,12 @@ Access: The research wiki, publication records and download directory are public
 - [Computer vision for genomics](https://universalmind.tv/informatics/read/computer-vision/index.html): Universal Informatics; HTML; Public. Hyperspectral image-analysis algorithm research.
 - [Molecular Atlas](https://universalmind.tv/informatics/read/molecular/index.html): Universal Informatics; HTML; Public.
 - [Geometry Atlas M1–M1001](https://universalmind.tv/informatics/read/atlas/index.html): Universal Informatics; HTML; Public.
-- [Experiments](https://universalmind.tv/informatics/read/experiments/index.html): Universal Informatics; HTML; Public.
+- [Experiments and Results](https://universalmind.tv/informatics/read/experiments/index.html): Universal Informatics; HTML; Public.
 - [Data, methods and checksums](https://universalmind.tv/informatics/read/data.html): Universal Informatics; HTML; Public.
 - [Archive and timestamp record](https://universalmind.tv/informatics/read/provenance.html): Universal Informatics; HTML; Public.
 - [Informatics AI access and reuse](https://universalmind.tv/informatics/read/access.html): Universal Informatics; HTML; Public.
 - [Connect and download: API, MCP, A2A, JSON and CSV](https://universalmind.tv/informatics/connect/): Universal Informatics; HTML; Public. Connection instructions and complete dataset exports; research scope.
-- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-c5c0596cdfd1d2287ea3f4a32a3bdeba18936873b1c045293b767ef265972b88.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
+- [Complete dataset manifest](https://universalmind.tv/informatics/exports/manifest-8582568d89e1c05e1530311cf25b3a8809094612e262d7f8011cdf9affc35f9e.json): Universal Informatics; JSON; Public. Current export files, sizes and checksums.
 - [Dataset guide](https://universalmind.tv/informatics/exports/README.md): Universal Informatics; Markdown; Public.
 - [Atlas JSON bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-data.zip): Universal Informatics; ZIP / JSON; Public.
 - [Atlas CSV bundle](https://universalmind.tv/informatics/pilot-v1/m1-m1001-csv.zip): Universal Informatics; ZIP / CSV; Public.

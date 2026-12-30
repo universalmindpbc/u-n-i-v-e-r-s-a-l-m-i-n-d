@@ -1,7 +1,12 @@
 // I Am contract: 15% programme mix, 800 ms down, 1000 ms restore.
 // Retain the actual previous level and mute state; never start programme media.
 (() => {
- const host=window.parent!==window&&window.parent.location.origin===location.origin?window.parent:window;
+ // The embedded Lab has its own isolated document and its own Crimson control.
+ let host=window;
+ if(window.parent!==window && !location.pathname.startsWith('/informatics/lab/')){
+  try{if(window.parent.location.origin===location.origin)host=window.parent;}
+  catch{ /* An isolated frame keeps its own controls. */ }
+ }
  if(host.UniversalOneAudio){window.UniversalOneAudio=host.UniversalOneAudio;return;}
  const baselines=new Map(),frames=new Map(),owners=new Set();
  function fade(media,target,duration,complete){

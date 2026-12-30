@@ -141,7 +141,7 @@
       experience.hidden=true
       landing.hidden=false
       landing.querySelector('a[href="/informatics/lab/"]')?.focus()
-    }else document.querySelector('#atlas-toggle')?.focus({preventScroll:true})
+    }
   }
   // A late geometry selection belongs to the chapter underneath the Lab.
   document.addEventListener('atlas:record',event=>{
@@ -149,7 +149,12 @@
   },true)
   // Restore the overlay before the shared route handler runs on Back or Forward.
   window.addEventListener('popstate',event=>{
-    if(location.pathname===labPath&&event.state?.crimson){
+    if(location.pathname==='/informatics/' && event.state?.fromResultsLink){
+      event.stopImmediatePropagation()
+      if(previous)leaveLab()
+      document.querySelector('#back').click()
+      history.replaceState({...event.state,fromResultsLink:false},'',location.href)
+    }else if(location.pathname===labPath&&event.state?.crimson){
       event.stopImmediatePropagation()
       openLab(false,event.state.fromLanding)
     }else if(previous){
@@ -163,6 +168,9 @@
     const link = event.target.closest('a[href]');
     if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target === '_blank' || link.hasAttribute('download') || link.getAttribute('href').startsWith('#')) return;
     const target=new URL(link.href)
+    if(link.matches('#landing .experiment-link') && location.pathname==='/informatics/'){
+      history.replaceState({...history.state,fromResultsLink:true},'',location.href)
+    }
     if(target.origin===location.origin&&target.pathname===labPath&&!target.hash&&!target.search){
       event.preventDefault()
       if(!previous)openLab(true)

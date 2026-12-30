@@ -254,7 +254,10 @@ def discovery():
     write(index,index.read_text().replace('through five modules: music,','through six modules including music, the electronic music hypothesis,'))
     insert('read/index.html','CRIMSON LEARNING','</section><section id="crimson"',f'<p>{learn}<br>{note}</p><p>{reading}</p>',True)
     insert('read/index.html','PUBLIC JOURNAL','</section><section id="study-downloads">',companion,True)
-    insert('read/experiments/index.html','PUBLIC JOURNAL','</main>',companion,True)
+    method=f"""<section><p class="eyebrow">Crimson Lab</p><h2>Can we identify the moment someone feels musical chills?</h2>
+<p><strong>Method in development.</strong> We built a way for listeners to mark a chill during electronic music and a test for the effect of screen lighting on camera readings. We are investigating whether changes in body signals and reflected light coincide with these reports. The link to oxytocin remains a hypothesis.</p>
+<p class="record-links">{journal} · {hypothesis} · {downloads}</p></section>"""
+    insert('read/experiments/index.html','PUBLIC JOURNAL','</main>',method,True)
     for page in ['chapters/connect.html','connect.html']:
         insert(page,'PUBLIC JOURNAL','<h2>Work with the data</h2>',f'<p>{journal} · {downloads}</p>')
     listing='\n'.join(f'- [{label}]({BASE+url})' for label,url in [(PUBLIC,'Journal HTML'),(PUBLIC+'#hypothesis','Opening hypothesis'),*zip(exports('crimson').values(),['Journal JSON','Journal CSV','Journal Markdown'])])
