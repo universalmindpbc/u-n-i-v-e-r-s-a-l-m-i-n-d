@@ -11,7 +11,12 @@
  }
  if(!endpoint||!window.UniversalOneIdentity)return;
  ensureHelpers().catch(()=>{});
- const host=window.parent!==window&&window.parent.location.origin===location.origin?window.parent:window;
+ // The embedded Lab has its own isolated document and its own Crimson control.
+ let host=window;
+ if(window.parent!==window && !location.pathname.startsWith('/informatics/lab/')){
+  try{if(window.parent.location.origin===location.origin)host=window.parent;}
+  catch{ /* An isolated frame keeps its own controls. */ }
+ }
  if(host!==window&&host.UniversalOneResearch){window.UniversalOneResearch=host.UniversalOneResearch;return;}
  const root=document.createElement('section');root.className='uo iam-realtime-voice';root.dataset.mode='text';root.dataset.state='idle';
  root.setAttribute('aria-label','Universal One research assistant');
