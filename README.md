@@ -2,7 +2,7 @@
 
 An adaptive audiovisual portal exploring the relationship between music, visual experience, self-report and wellbeing research.
 
-**Founder and maintainer:** Ben Korbel<br>
+**Founder and maintainer:** [Ben Korbel](https://universalmind.tv/ben-korbel/)<br>
 **Copyright holder:** Universal Mind TV, Public Benefit Corporation<br>
 **Website:** [universalmind.tv](https://universalmind.tv)<br>
 **Proofing environment:** [staging.universalmind.tv](https://staging.universalmind.tv)
