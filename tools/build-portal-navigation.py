@@ -185,7 +185,7 @@ for name in ['informatics','iam']:portal_map(name)
 PROFILE_METADATA = {
  "our-team": [
   "Ben Korbel and the Universal Mind team | I AM",
-  "Meet Ben Korbel, founder and CEO of Universal Mind, and explore his background in electronic music, festivals and mental health."
+  "Meet Ben Korbel, founder and CEO of Universal Mind, and explore his work in electronic music and youth mental health."
  ],
  "about": [
   "About I AM | Universal Mind",

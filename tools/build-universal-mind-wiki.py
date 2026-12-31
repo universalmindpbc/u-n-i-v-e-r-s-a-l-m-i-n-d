@@ -11,7 +11,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://universalmind.tv'
-DATE = '2026-12-31'
+DATE = '2027-01-01'
 
 class Text(HTMLParser):
     def __init__(self):
@@ -35,8 +35,8 @@ def paragraph_with(document, text):
 
 INTRO = [
     'Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.',
-    'Ben Korbel is the founder and CEO of Universal Mind, leads Universal Informatics and is co-founder and director of Re-Model. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with the We Love Sounds tour selling around 60,000 tickets across two weekends in 2009.',
-    'Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.'
+    'Ben Korbel is the founder and CEO of Universal Mind. Since 2015, he has led research and software development in electronic music and youth mental health. Through I AM, Universal Mind aims to bring free digital mental health support to young people through music television.',
+    'Ben leads Universal Informatics, where he has indexed more than 1,000 peer-reviewed papers by hand. He has also developed software for a proposed randomised controlled trial of I AM. The research question is whether a ten-minute music television experience can reduce short-term stress and increase feelings of connection.'
 ]
 lab = source('lab/index.html')
 iam = source('i  a m/about.html')
@@ -87,7 +87,7 @@ music_downloads=json.loads((ROOT/'Informatics/music-atlas/music-atlas.json').rea
 quantum_downloads=json.loads((ROOT/'Informatics/quantum/reading/quantum-atlas.json').read_text())['downloads']
 resources = [
     resource('Universal Mind', '/', 'Universal Mind', access='Invitation entry; wiki link is public'),
-    resource('Ben Korbel · Biography', '/ben-korbel/', 'Universal Mind', description='Music, festivals, Re-Model, I AM and Universal Informatics.'),
+    resource('Ben Korbel · Biography', '/ben-korbel/', 'Universal Mind', description='Founder and CEO of Universal Mind. Electronic music, youth mental health and Universal Informatics.'),
     resource('Four project paths', '/home/', 'Universal Mind', access='Public directory'),
     resource(investor_portal.TITLE, investor_portal.URL, 'Universal Mind',
              access='Public overview', description=investor_portal.SUMMARY),
