@@ -79,6 +79,11 @@ if [[ "${1:-}" == research-routing ]]; then
   "$NODE_BIN" "$ROOT_DIR/tools/check-research-canonical.mjs"
   "$NODE_BIN" --check "$ROOT_DIR/site-navigation/runtime.js"
   "$NODE_BIN" --check "$ROOT_DIR/site-navigation/routes.js"
+elif [[ "${1:-}" == founder ]]; then
+  bash -n "$ROOT_DIR/deploy-panthurlive.sh"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-public-crawler-surface.mjs"
+  "$NODE_BIN" "$ROOT_DIR/tools/check-founder.mjs"
+  python3 "$ROOT_DIR/tools/check-universal-mind-wiki.py"
 elif [[ "${1:-}" == iam-navigation ]]; then
   "$NODE_BIN" --test "$ROOT_DIR/tools/check-heart-check-context.test.mjs" "$ROOT_DIR/tools/check-heart-check-completion.test.mjs" "$ROOT_DIR/tools/check-program-embedded.test.mjs" "$ROOT_DIR/tools/check-fashion-track-continuity.test.mjs"
   "$NODE_BIN" "$ROOT_DIR/tools/check-fashion-emdr-gif-mix.mjs"

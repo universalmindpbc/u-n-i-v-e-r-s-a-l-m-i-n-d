@@ -13,7 +13,8 @@ const llms = read("llms.txt");
 
 const publicPaths = [
   "/vogue/iam/induction.html",
-  "/vogue/iam/index.html",
+  "/iam/tv/",
+  "/ben-korbel/",
   "/vogue/iam/vogue-self-report.html",
   "/vogue/iam/about.html",
   "/vogue/iam/program.html",
@@ -68,7 +69,7 @@ for (const forbidden of [
 }
 
 assert.match(llms, /Universal Mind is a multidisciplinary organisation/);
-assert.match(llms, /Universal Mind is a project of Ben Korbel/);
+assert.match(llms, /Ben Korbel is the founder and CEO of Universal Mind/);
 for (const project of ["I AM", "athousandminds", "Happiness", "Universal Informatics"]) assert.ok(llms.includes(project));
 assert.match(robots, /Sitemap: https:\/\/universalmind\.tv\/sitemap\.xml/);
 

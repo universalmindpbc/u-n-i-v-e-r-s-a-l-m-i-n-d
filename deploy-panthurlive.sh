@@ -938,9 +938,22 @@ deploy_iam_navigation() {
   local relative remote manifest_key manifest_tmp
   local paths=()
   local release_list="$ROOT_DIR/tools/iam-navigation-release-files.txt"
-  git -C "$ROOT_DIR" diff --quiet HEAD -- tools/iam-navigation-release-files.txt deploy-panthurlive.sh || return 1
+  if [[ "$DEPLOY_MODE" == founder ]]; then
+    release_list="$ROOT_DIR/tools/founder-release-files.txt"
+  fi
+  git -C "$ROOT_DIR" ls-files --error-unmatch "${release_list#"$ROOT_DIR/"}" >/dev/null || return 1
+  git -C "$ROOT_DIR" diff --quiet HEAD -- "$release_list" deploy-panthurlive.sh deploy-panthur-staging.sh || return 1
   while IFS= read -r relative; do
-    [[ "$relative" != *".."* && ( "$relative" == "i  a m/"* || "$relative" == "iam/"* ) ]] || return 1
+    [[ "$relative" != *".."* ]] || return 1
+    if [[ "$DEPLOY_MODE" == founder ]]; then
+      case "$relative" in
+        ben-korbel/index.html|ben-korbel/profile.css|ben-korbel/space-2010.jpg|Informatics/read/index.html|read/index.html|read/resources.json|llms.txt|sitemaps/iam.xml|sitemaps/other-public-pages.xml|sitemaps/portals.xml) ;;
+        "i  a m/our-team.html"|"i  a m/traction.html"|"i  a m/about.html"|"i  a m/privacy-first.html"|iam/our-team/index.html|iam/traction/index.html|iam/about/index.html|iam/privacy-first/index.html) ;;
+        *) return 1 ;;
+      esac
+    else
+      [[ "$relative" == "i  a m/"* || "$relative" == "iam/"* ]] || return 1
+    fi
     paths+=("$relative")
   done < "$release_list"
   [[ ${#paths[@]} -gt 0 ]] || return 1
@@ -957,6 +970,7 @@ deploy_iam_navigation() {
   for relative in "${paths[@]}"; do
     remote="$relative"
     if [[ "$relative" == "i  a m/"* ]]; then remote="vogue/iam/${relative#i  a m/}"; fi
+    if [[ "$relative" == "Informatics/read/index.html" ]]; then remote="informatics/read/index.html"; fi
     manifest_key="${remote#vogue/iam/}"
     put_file "$ROOT_DIR/$relative" "$remote" || { rm -f "$manifest_tmp"; return 1; }
     awk -F '\t' -v key="$manifest_key" '$2 != key' "$manifest_tmp" > "$manifest_tmp.next"
@@ -964,7 +978,7 @@ deploy_iam_navigation() {
     printf '%s\t%s\n' "$(file_hash "$ROOT_DIR/$relative")" "$manifest_key" >> "$manifest_tmp"
   done
   mv "$manifest_tmp" "$MANIFEST_FILE"
-  echo "I AM navigation: ${#paths[@]} committed files published through Panthur FTP."
+  echo "$DEPLOY_MODE: ${#paths[@]} committed files published through Panthur FTP."
 }
 
 # Publish both RCT reading routes and their PDF through the existing transport.
@@ -1232,7 +1246,7 @@ case "$DEPLOY_MODE" in
   research-routing)
     deploy_research_routing
     ;;
-  iam-navigation)
+  iam-navigation|founder)
     deploy_iam_navigation
     ;;
   heart-check)
@@ -1320,7 +1334,7 @@ case "$DEPLOY_MODE" in
     provision_sovereignty_runtime configure
     ;;
   *)
-    echo "Usage: $0 [iam-navigation|heart-check|rct-research|lab|ai-wiki|happiness|directory|events|iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
+    echo "Usage: $0 [founder|iam-navigation|heart-check|rct-research|lab|ai-wiki|happiness|directory|events|iam|iam-fast|fast|changed|iam-changed|mark|media|redirects|all|all-fast|all-changed|seed-owner-state|owner-password-reset|sovereignty-seed|sovereignty-configure]" >&2
     exit 2
     ;;
 esac

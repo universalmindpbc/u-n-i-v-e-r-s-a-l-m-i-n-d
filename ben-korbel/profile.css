@@ -1,0 +1,45 @@
+:root {color:#161612;background:#f5f3ec;font:18px/1.52 "Helvetica Neue",Helvetica,Arial,sans-serif;scroll-padding-top:28px}
+* {box-sizing:border-box}
+body {width:min(88%,1260px);margin:auto}
+a {color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover {text-decoration-thickness:2px}
+a:focus-visible {outline:3px solid #3852a0;outline-offset:5px}
+header,footer,.brand,.links {display:flex;align-items:center;justify-content:space-between}
+header,footer {padding:26px 0}
+header a,footer a {text-decoration:none}
+header a:hover,footer a:hover {text-decoration:underline}
+.brand {font-size:26px;letter-spacing:-.065em;font-weight:400;gap:10px}
+.label,small {font:600 12px/1.4 "SFMono-Regular",Menlo,monospace;letter-spacing:.07em;text-transform:uppercase}
+.intro,.chapter {display:grid;align-items:center;grid-template-columns:1fr 28%;gap:6%;padding:clamp(40px,4.8vw,72px) 0}
+.intro {border-block:1px solid #bdbcb3}
+h1,h2,p {margin:0}
+h1,h2 {font-weight:500;letter-spacing:-.075em;line-height:1.02}
+h1 {font-size:clamp(68px,10.5vw,150px);margin:.12em 0 .23em}
+h1 i {font:italic 1.03em/1 Didot,"Bodoni 72","Times New Roman",serif;letter-spacing:-.07em}
+.lead {font-size:clamp(23px,2.22vw,33px);line-height:1.2;letter-spacing:-.033em;max-width:34em;text-wrap:pretty}
+.portrait {border-radius:50%;mix-blend-mode:multiply;width:100%;height:auto}
+.chapter {grid-template-columns:37% 1fr;align-items:start;gap:10%;border-bottom:1px solid #bbb9b1}
+h2 {font-size:clamp(40px,4vw,58px);font-weight:400;letter-spacing:-.06em;text-wrap:balance}
+small {display:block;margin:0 0 16px}
+section:not(.intro) p {margin-top:1em;letter-spacing:-.012em}
+.chapter div p:first-child {margin-top:0}
+.links {justify-content:start;flex-wrap:wrap;gap:12px 22px;font-size:15px;margin-top:24px}
+footer {padding:34px 0 45px}
+@media(max-width:800px){
+ :root {font-size:17px}
+ .chapter {grid-template-columns:32% 1fr;gap:6%}
+ .label,small {font-size:10px}
+}
+@media(max-width:670px){
+ header {padding:16px 0}
+ .brand {font-size:21px;gap:7px}
+ .brand img {width:29px;height:29px}
+ .intro {display:block;position:relative;padding:36px 0}
+ h1 {font-size:13vw;margin:12px 0 .58em}
+ .portrait {width:21vw;position:absolute;right:0;top:29px}
+ .lead {font-size:clamp(21px,5.7vw,27px)}
+ .chapter {display:block;padding:38px 0}
+ small {margin-bottom:10px}
+ .chapter h2 {margin-bottom:23px}
+ footer.label {font-size:9px;letter-spacing:0}
+}
