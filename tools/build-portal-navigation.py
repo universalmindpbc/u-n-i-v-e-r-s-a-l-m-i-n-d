@@ -182,16 +182,36 @@ for folder,names in [('Informatics',['app.js','atlas.css','global-navigation.js'
 write('sitemap/index.html', business_sitemap())
 for name in ['informatics','iam']:portal_map(name)
 # Every chapter is a direct HTTP document using the original interactive source.
+PROFILE_METADATA = {
+ "our-team": [
+  "Ben Korbel and the Universal Mind team | I AM",
+  "Meet Ben Korbel, founder and CEO of Universal Mind, and explore his background in electronic music, festivals and mental health."
+ ],
+ "about": [
+  "About I AM | Universal Mind",
+  "Explore I AM, a Universal Mind project founded by Ben Korbel bringing electronic music, fashion and youth mental health together."
+ ],
+ "traction": [
+  "Ben Korbel’s festival and project history | Universal Mind",
+  "Explore Ben Korbel’s work from We Love Sounds, Space Ibiza and Playground Weekender to youth education and Universal Mind."
+ ],
+ "privacy-first": [
+  "Privacy First | Universal Mind",
+  "How I AM handles voluntary participation, personal data and privacy controls."
+ ]
+}
 def chapter(source,e,base,explanation=''):
  s=source
  if base=='/informatics/':s=re.sub(r'<!-- (MUSIC ATLAS|QUANTUM ATLAS|ATLAS TOPICS|ATLAS NARRATIVE) (METADATA|MACHINE) START -->[\s\S]*?<!-- \1 \2 END -->\n?', '', s)
  s=re.sub(r'<base[^>]*>','',s)
  s=s.replace('<head>','<head><base href="'+base+'">',1)
  title=e['label']+(' · Universal Informatics'if base=='/informatics/'else' · I AM')
+ if base=='/vogue/iam/' and e['id'] in PROFILE_METADATA:title=PROFILE_METADATA[e['id']][0]
  s=re.sub(r'<title>[\s\S]*?</title>','<title>'+escape(title)+'</title>',s,count=1)
  s=re.sub(r'<link\b(?=[^>]*rel="canonical")[^>]*>','',s)
  s=re.sub(r'<meta\b(?=[^>]*(?:name="description"|property="og:(?:title|description|url)"))[^>]*>','',s)
  description=plain(explanation)[:280]if explanation else plain(re.search(r'<main\b[^>]*>([\s\S]*?)</main>',source)[1])[:220]if re.search(r'<main\b[^>]*>([\s\S]*?)</main>',source)else title
+ if base=='/vogue/iam/' and e['id'] in PROFILE_METADATA:description=PROFILE_METADATA[e['id']][1]
  metadata='<link rel="canonical" href="'+ORIGIN+e['url']+'"><meta name="description" content="'+escape(description,quote=True)+'"><meta property="og:title" content="'+escape(title,quote=True)+'"><meta property="og:url" content="'+ORIGIN+e['url']+'">'
  if base=='/informatics/':
   guide=ROOT/'Informatics'/({'sound':'music-atlas/music-atlas.json','quantum':'quantum/reading/quantum-atlas.json'}.get(e['id'],'atlas-guides/'+e['id']+'-atlas.json'))
@@ -229,10 +249,11 @@ for e in flat(portals['iam']):
  if not e.get('source')or e['url']in seen:continue
  seen.add(e['url']);write(e['url'].strip('/')+'/index.html',chapter((ROOT/'i  a m'/e['source']).read_text(),e,'/vogue/iam/'))
 # Sitemap index separates navigation pages from research records.
-write('sitemaps/portals.xml',xml_urls(['/sitemap/','/home/','/read/',*[p['url']for p in config['portals']]]))
+write('sitemaps/portals.xml',xml_urls(['/sitemap/','/home/','/read/','/ben-korbel/','/informatics/']))
 for name in ['iam','informatics']:
  p=portals[name];urls=[e['url']for e in flat(dict(p,entries=map_entries(p)))if e.get('url','').startswith('/') and e.get('id')!='results']+[p['map'],'/informatics/read/'if name=='informatics'else'/read/#iam']
  urls=[u for u in urls if '#'not in u]
+ if name=='iam':urls=[u for u in urls if u not in {'/study','/iam/shop/','/iam/research/computer-vision/','/informatics/'}]
  if name=='informatics':urls += ['/informatics/research/?collection='+collection for collection in ['vision','sound','language']]
  write('sitemaps/'+name+'.xml',xml_urls(urls))
 records=json.loads((ROOT/'research/informatics/discovery-20261026/build.json').read_text())['canonicalPaths']

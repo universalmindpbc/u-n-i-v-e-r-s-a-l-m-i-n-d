@@ -35,7 +35,7 @@ def paragraph_with(document, text):
 
 INTRO = [
     'Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.',
-    'Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with festival partnerships welcoming more than 60,000 patrons across two weekends.',
+    'Ben Korbel is the founder and CEO of Universal Mind, leads Universal Informatics and is co-founder and director of Re-Model. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with the We Love Sounds tour selling around 60,000 tickets across two weekends in 2009.',
     'Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.'
 ]
 lab = source('lab/index.html')
@@ -87,6 +87,7 @@ music_downloads=json.loads((ROOT/'Informatics/music-atlas/music-atlas.json').rea
 quantum_downloads=json.loads((ROOT/'Informatics/quantum/reading/quantum-atlas.json').read_text())['downloads']
 resources = [
     resource('Universal Mind', '/', 'Universal Mind', access='Invitation entry; wiki link is public'),
+    resource('Ben Korbel · Biography', '/ben-korbel/', 'Universal Mind', description='Music, festivals, Re-Model, I AM and Universal Informatics.'),
     resource('Four project paths', '/home/', 'Universal Mind', access='Public directory'),
     resource(investor_portal.TITLE, investor_portal.URL, 'Universal Mind',
              access='Public overview', description=investor_portal.SUMMARY),
@@ -100,7 +101,7 @@ resources = [
     resource('Sound prototype research record', '/vogue/iam/sound-prototype-research.html', 'I AM'),
     resource('Our Team', '/vogue/iam/our-team.html', 'I AM'),
     resource('Voluntary check-in', '/vogue/iam/vogue-self-report.html', 'I AM', access='Voluntary participation'),
-    resource('Electronic music television', '/vogue/iam/index.html', 'I AM', access='Interactive experience'),
+    resource('Electronic music television', '/iam/tv/', 'I AM', access='Interactive experience'),
     resource('Citizen Needs technology', '/vogue/iam/technology-citizen-needs.html', 'I AM'),
     resource('Adaptive Content Matrix', '/vogue/iam/technology-inference-engine.html', 'I AM'),
     resource('athousandminds experience and About', '/events/', 'athousandminds', access='Invitation login'),
@@ -190,7 +191,7 @@ html = '''<!doctype html>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="AI reading guide"><link rel="alternate" type="application/json" href="resources.json" title="Structured guide">
 </head><body><header><a href="/home/">Universal Mind</a><p>Wiki For AI / LLMs</p>
 <nav aria-label="Wiki navigation"><a href="#organisation">Organisation</a><a href="#iam">I AM</a><a href="#events">athousandminds</a><a href="#lab">Universal Mind Lab</a><a href="#happiness">Happiness</a><a href="#informatics">Informatics</a><a href="#invest">Investors</a><a href="#resources">Resources</a><a href="#access">AI access</a></nav></header>
-<main><section id="organisation"><h1>Universal Mind</h1>'''+paragraphs(INTRO)+'</section>\n'
+<main><section id="organisation"><h1>Universal Mind</h1>'''+paragraphs(INTRO)+'<p><a href="/ben-korbel/">Ben Korbel · Biography</a></p></section>\n'
 for project in projects:
     html += '<section id="'+project['id']+'"><p class="eyebrow">'+escape(project['route'])+'</p><h2>'+escape(project['name'])+'</h2>\n'
     if project.get('quick_links'): html += quick['html']

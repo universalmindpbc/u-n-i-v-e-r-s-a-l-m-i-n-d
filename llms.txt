@@ -2,7 +2,7 @@
 
 Universal Mind is a multidisciplinary organisation focused on electronic music and mental health. Its work connects music television, live events, festival participation and bioinformatics research—bringing cultural experiences, community participation and scientific investigation together.
 
-Universal Mind is a project of Ben Korbel. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with festival partnerships welcoming more than 60,000 patrons across two weekends.
+Ben Korbel is the founder and CEO of Universal Mind, leads Universal Informatics and is co-founder and director of Re-Model. Voted Australia’s number one DJ in 2001, Ben built a career across Australia, Berlin and Ibiza. He also became one of Australia’s major electronic music festival promoters, with the We Love Sounds tour selling around 60,000 tickets across two weekends in 2009.
 
 Over the past decade, Ben has increasingly turned his attention towards mental health. That focus grew from curiosity, his own lived experience, and the experiences of many people within the electronic music community. Universal Mind brings these parts of his life together: a connection to music and the people around it, and a desire to explore how those connections can support mental health.
 
@@ -13,7 +13,7 @@ Updated: 2026-12-31
 
 I AM is a free online mental health resource for young people, framed through the lens of electronic music, fashion and online support, together as one.
 
-I AM brings electronic music, fashion and human connection together as a safe refuge in the moment.
+I AM brings electronic music, fashion and human connection together as a safe refuge in the moment. The project was created by Universal Mind founder Ben Korbel.
 
 When anxiety or crisis arrives, we can’t always reach a doctor or therapist straight away. I AM is designed to be there in that gap.
 
@@ -135,6 +135,7 @@ Access: The research wiki, publication records and download directory are public
 ## Resource directory
 
 - [Universal Mind](https://universalmind.tv/): Universal Mind; HTML; Invitation entry; wiki link is public.
+- [Ben Korbel · Biography](https://universalmind.tv/ben-korbel/): Universal Mind; HTML; Public. Music, festivals, Re-Model, I AM and Universal Informatics.
 - [Four project paths](https://universalmind.tv/home/): Universal Mind; HTML; Public directory.
 - [Investor portal](https://invest.universalmind.tv/): Universal Mind; HTML; Public overview. Explore Universal Mind’s work in electronic music and mental health, its research plans and the investment opportunity. Investors can request access to the private data room.
 - [Wiki For AI / LLMs](https://universalmind.tv/read/): Universal Mind; HTML; Public.
@@ -147,7 +148,7 @@ Access: The research wiki, publication records and download directory are public
 - [Sound prototype research record](https://universalmind.tv/vogue/iam/sound-prototype-research.html): I AM; HTML; Public.
 - [Our Team](https://universalmind.tv/iam/our-team/): I AM; HTML; Public.
 - [Voluntary check-in](https://universalmind.tv/iam/check-in/): I AM; HTML; Voluntary participation.
-- [Electronic music television](https://universalmind.tv/vogue/iam/index.html): I AM; HTML; Interactive experience.
+- [Electronic music television](https://universalmind.tv/iam/tv/): I AM; HTML; Interactive experience.
 - [Citizen Needs technology](https://universalmind.tv/iam/technology/): I AM; HTML; Public.
 - [Adaptive Content Matrix](https://universalmind.tv/iam/technology/recommendations/): I AM; HTML; Public.
 - [athousandminds experience and About](https://universalmind.tv/events/): athousandminds; HTML; Invitation login.
